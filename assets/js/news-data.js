@@ -2,6 +2,20 @@ window.PRESENCE_NEWS = [
   {
     "category": "crypto",
     "type": "NEWS",
+    "title": "Tether Increases Bitdeer Stake Amid Revenue Surge and Share Price Dip",
+    "summary": "Tether acquired $10 million in Bitdeer shares, raising its holding to 41.45 million as the mining firm reported record revenue but widened losses.",
+    "author": "Presence Editorial",
+    "date": "2026-11-29",
+    "readingTime": "5 min read",
+    "url": "/articles/2026-11-29_tether-increases-bitdeer-stake-amid-revenue-surge-and-share-price-34bfcadfd8/",
+    "promotable": true,
+    "image": "/assets/img/articles/2026-11-29_tether-increases-bitdeer-stake-amid-revenue-surge-and-share-price-34bfcadfd8/illustration-7597e93e.webp",
+    "imageAlt": "Original Presence illustration of connected digital asset networks.",
+    "imageCredit": "Illustration: Presence"
+  },
+  {
+    "category": "crypto",
+    "type": "NEWS",
     "title": "ESMA to Launch Automated Crypto Register by Mid-2027",
     "summary": "ESMA plans to replace its interim MiCA crypto register with a searchable, automated online platform by mid-2027.",
     "author": "Presence Editorial",
