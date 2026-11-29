@@ -2,6 +2,20 @@ window.PRESENCE_NEWS = [
   {
     "category": "crypto",
     "type": "NEWS",
+    "title": "ESMA to Launch Automated Crypto Register by Mid-2027",
+    "summary": "ESMA plans to replace its interim MiCA crypto register with a searchable, automated online platform by mid-2027.",
+    "author": "Presence Editorial",
+    "date": "2026-11-29",
+    "readingTime": "4 min read",
+    "url": "/articles/2026-11-29_esma-to-launch-automated-crypto-register-by-mid-2027-ee591c45c4/",
+    "promotable": true,
+    "image": "/assets/img/articles/2026-11-29_esma-to-launch-automated-crypto-register-by-mid-2027-ee591c45c4/illustration-a46ca900.webp",
+    "imageAlt": "Original Presence illustration of connected digital asset networks.",
+    "imageCredit": "Illustration: Presence"
+  },
+  {
+    "category": "crypto",
+    "type": "NEWS",
     "title": "Bitcoin ETFs Hit Record Outflows as Borrowers Slash Debt",
     "summary": "U.S. spot Bitcoin ETFs saw $5.39B in November withdrawals, driven by crypto borrowers selling assets to repay loans and avoid liquidations.",
     "author": "Presence Editorial",
