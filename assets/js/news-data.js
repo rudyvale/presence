@@ -2,6 +2,20 @@ window.PRESENCE_NEWS = [
   {
     "category": "crypto",
     "type": "NEWS",
+    "title": "Hyperliquid Rally: ETF Inclusion and Buybacks Drive Price Surge",
+    "summary": "Hyperliquid's price jumped over 7% as investors anticipate its inclusion in Franklin Templeton's index ETF, supported by significant token buybacks.",
+    "author": "Presence Editorial",
+    "date": "2026-11-30",
+    "readingTime": "4 min read",
+    "url": "/articles/2026-11-30_hyperliquid-rally-etf-inclusion-and-buybacks-drive-price-surge-17660dabcb/",
+    "promotable": true,
+    "image": "/assets/img/articles/2026-11-30_hyperliquid-rally-etf-inclusion-and-buybacks-drive-price-surge-17660dabcb/illustration-1bc2e6f9.webp",
+    "imageAlt": "Original Presence illustration of connected digital asset networks.",
+    "imageCredit": "Illustration: Presence"
+  },
+  {
+    "category": "crypto",
+    "type": "NEWS",
     "title": "Atoshi Bridge Drained of 201M Tokens Following Developer Phishing",
     "summary": "Atoshi halted trading after an attacker drained roughly 201 million ATOS tokens via a compromised bridge key linked to a developer opening a phishing link.",
     "author": "Presence Editorial",
