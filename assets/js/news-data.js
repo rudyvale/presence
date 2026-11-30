@@ -2,6 +2,20 @@ window.PRESENCE_NEWS = [
   {
     "category": "crypto",
     "type": "NEWS",
+    "title": "Atoshi Bridge Drained of 201M Tokens Following Developer Phishing",
+    "summary": "Atoshi halted trading after an attacker drained roughly 201 million ATOS tokens via a compromised bridge key linked to a developer opening a phishing link.",
+    "author": "Presence Editorial",
+    "date": "2026-11-30",
+    "readingTime": "4 min read",
+    "url": "/articles/2026-11-30_atoshi-bridge-drained-of-201m-tokens-following-developer-phishing-18675c267b/",
+    "promotable": true,
+    "image": "/assets/img/articles/2026-11-30_atoshi-bridge-drained-of-201m-tokens-following-developer-phishing-18675c267b/illustration-011a5fb1.webp",
+    "imageAlt": "Original Presence illustration of connected digital asset networks.",
+    "imageCredit": "Illustration: Presence"
+  },
+  {
+    "category": "crypto",
+    "type": "NEWS",
     "title": "Tether Increases Bitdeer Stake Amid Revenue Surge and Share Price Dip",
     "summary": "Tether acquired $10 million in Bitdeer shares, raising its holding to 41.45 million as the mining firm reported record revenue but widened losses.",
     "author": "Presence Editorial",
