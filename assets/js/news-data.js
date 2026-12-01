@@ -2,6 +2,20 @@ window.PRESENCE_NEWS = [
   {
     "category": "crypto",
     "type": "NEWS",
+    "title": "Sberbank Launches Regulated Crypto Pilot in Russia",
+    "summary": "Russia's Sberbank completed its first pilot Bitcoin and Ethereum trades via the Moscow Exchange as it rolls out a regulated digital asset market.",
+    "author": "Presence Editorial",
+    "date": "2026-12-01",
+    "readingTime": "4 min read",
+    "url": "/articles/2026-12-01_sberbank-launches-regulated-crypto-pilot-in-russia-173f9c6b97/",
+    "promotable": true,
+    "image": "/assets/img/articles/2026-12-01_sberbank-launches-regulated-crypto-pilot-in-russia-173f9c6b97/illustration-b770f88f.webp",
+    "imageAlt": "Original Presence illustration of connected digital asset networks.",
+    "imageCredit": "Illustration: Presence"
+  },
+  {
+    "category": "crypto",
+    "type": "NEWS",
     "title": "Bitcoin Traders Seek Stability Above $62,200 Amid Record ETF Outflows",
     "summary": "Bitcoin traders target a close above $62,200 for stability following $5.78 billion in U.S. spot Bitcoin ETF outflows through late November.",
     "author": "Presence Editorial",
