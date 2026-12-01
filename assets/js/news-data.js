@@ -2,6 +2,20 @@ window.PRESENCE_NEWS = [
   {
     "category": "crypto",
     "type": "NEWS",
+    "title": "Bitcoin Traders Seek Stability Above $62,200 Amid Record ETF Outflows",
+    "summary": "Bitcoin traders target a close above $62,200 for stability following $5.78 billion in U.S. spot Bitcoin ETF outflows through late November.",
+    "author": "Presence Editorial",
+    "date": "2026-12-01",
+    "readingTime": "4 min read",
+    "url": "/articles/2026-12-01_bitcoin-traders-seek-stability-above-62-200-amid-record-etf-outfl-3aeca330c3/",
+    "promotable": true,
+    "image": "/assets/img/articles/2026-12-01_bitcoin-traders-seek-stability-above-62-200-amid-record-etf-outfl-3aeca330c3/illustration-d1105ba2.webp",
+    "imageAlt": "Original Presence illustration of Bitcoin, leverage and the inflation reading.",
+    "imageCredit": "Illustration: Presence"
+  },
+  {
+    "category": "crypto",
+    "type": "NEWS",
     "title": "Hyperliquid Rally: ETF Inclusion and Buybacks Drive Price Surge",
     "summary": "Hyperliquid's price jumped over 7% as investors anticipate its inclusion in Franklin Templeton's index ETF, supported by significant token buybacks.",
     "author": "Presence Editorial",
