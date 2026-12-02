@@ -2,6 +2,20 @@ window.PRESENCE_NEWS = [
   {
     "category": "crypto",
     "type": "NEWS",
+    "title": "Binance Lists Monad with Marketing Fund and Seed Tag Restrictions",
+    "summary": "Binance will list Monad on Dec. 2 with a waived fee, an 850 million MON marketing fund, and seed tag risk requirements for traders.",
+    "author": "Presence Editorial",
+    "date": "2026-12-02",
+    "readingTime": "4 min read",
+    "url": "/articles/2026-12-02_binance-lists-monad-with-marketing-fund-and-seed-tag-restrictions-da66596e29/",
+    "promotable": true,
+    "image": "/assets/img/articles/2026-12-02_binance-lists-monad-with-marketing-fund-and-seed-tag-restrictions-da66596e29/illustration-c5a78195.webp",
+    "imageAlt": "Original Presence illustration of connected digital asset networks.",
+    "imageCredit": "Illustration: Presence"
+  },
+  {
+    "category": "crypto",
+    "type": "NEWS",
     "title": "Putin Targets Crypto Taxation as Russian Market Expands",
     "summary": "President Putin estimates 3.7 trillion rubles in Russian crypto investments while new tax rules and trading restrictions take effect.",
     "author": "Presence Editorial",
