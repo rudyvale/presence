@@ -2,6 +2,20 @@ window.PRESENCE_NEWS = [
   {
     "category": "crypto",
     "type": "NEWS",
+    "title": "Putin Targets Crypto Taxation as Russian Market Expands",
+    "summary": "President Putin estimates 3.7 trillion rubles in Russian crypto investments while new tax rules and trading restrictions take effect.",
+    "author": "Presence Editorial",
+    "date": "2026-12-02",
+    "readingTime": "4 min read",
+    "url": "/articles/2026-12-02_putin-targets-crypto-taxation-as-russian-market-expands-6910854743/",
+    "promotable": true,
+    "image": "/assets/img/articles/2026-12-02_putin-targets-crypto-taxation-as-russian-market-expands-6910854743/illustration-545e77c0.webp",
+    "imageAlt": "Original Presence illustration of connected digital asset networks.",
+    "imageCredit": "Illustration: Presence"
+  },
+  {
+    "category": "crypto",
+    "type": "NEWS",
     "title": "Sberbank Launches Regulated Crypto Pilot in Russia",
     "summary": "Russia's Sberbank completed its first pilot Bitcoin and Ethereum trades via the Moscow Exchange as it rolls out a regulated digital asset market.",
     "author": "Presence Editorial",
