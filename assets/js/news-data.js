@@ -2,6 +2,20 @@ window.PRESENCE_NEWS = [
   {
     "category": "crypto",
     "type": "NEWS",
+    "title": "ApeChain Network Halted Following Massive Yield Mechanism Exploit",
+    "summary": "ApeChain suspended operations after an attacker exploited a yield vulnerability to steal roughly $9.87 million in APE tokens, freezing only 130 million while the rest were moved to Ethereum.",
+    "author": "Presence Editorial",
+    "date": "2026-12-03",
+    "readingTime": "4 min read",
+    "url": "/articles/2026-12-03_apechain-network-halted-following-massive-yield-mechanism-exploit-eb612d11a2/",
+    "promotable": true,
+    "image": "/assets/img/articles/2026-12-03_apechain-network-halted-following-massive-yield-mechanism-exploit-eb612d11a2/illustration-1a87d141.webp",
+    "imageAlt": "Original Presence illustration of connected digital asset networks.",
+    "imageCredit": "Illustration: Presence"
+  },
+  {
+    "category": "crypto",
+    "type": "NEWS",
     "title": "Hong Kong Advances Licensing Bill for Four New Crypto Service Categories",
     "summary": "Hong Kong introduced a bill to license four additional crypto service types, bringing dealers and custodians under a new regulatory regime with no immediate start date set.",
     "author": "Presence Editorial",
