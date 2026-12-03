@@ -2,6 +2,20 @@ window.PRESENCE_NEWS = [
   {
     "category": "crypto",
     "type": "NEWS",
+    "title": "Hong Kong Advances Licensing Bill for Four New Crypto Service Categories",
+    "summary": "Hong Kong introduced a bill to license four additional crypto service types, bringing dealers and custodians under a new regulatory regime with no immediate start date set.",
+    "author": "Presence Editorial",
+    "date": "2026-12-03",
+    "readingTime": "4 min read",
+    "url": "/articles/2026-12-03_hong-kong-advances-licensing-bill-for-four-new-crypto-service-cat-e2f86041b5/",
+    "promotable": true,
+    "image": "/assets/img/articles/2026-12-03_hong-kong-advances-licensing-bill-for-four-new-crypto-service-cat-e2f86041b5/illustration-9a89ef3c.webp",
+    "imageAlt": "Original Presence illustration of connected digital asset networks.",
+    "imageCredit": "Illustration: Presence"
+  },
+  {
+    "category": "crypto",
+    "type": "NEWS",
     "title": "Binance Lists Monad with Marketing Fund and Seed Tag Restrictions",
     "summary": "Binance will list Monad on Dec. 2 with a waived fee, an 850 million MON marketing fund, and seed tag risk requirements for traders.",
     "author": "Presence Editorial",
