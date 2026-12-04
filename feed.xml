@@ -6,7 +6,14 @@
     <atom:link href="https://presence.news/feed.xml" rel="self" type="application/rss+xml" />
     <description>Technology, crypto, science, and the companies shaping what comes next.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 03 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>OpenAI Halts Crypto Research Amid Quantum Threat Fears</title>
+      <link>https://presence.news/articles/2026-12-04_openai-halts-crypto-research-amid-quantum-threat-fears-abc44633bc/</link>
+      <guid isPermaLink="false">presence:articles/2026-12-04_openai-halts-crypto-research-amid-quantum-threat-fears-abc44633bc</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <description>OpenAI restricts internal AI research into cryptography to prevent potential breakthroughs that could compromise Bitcoin and Ethereum security.</description>
+    </item>
     <item>
       <title>ApeChain Network Halted Following Massive Yield Mechanism Exploit</title>
       <link>https://presence.news/articles/2026-12-03_apechain-network-halted-following-massive-yield-mechanism-exploit-eb612d11a2/</link>

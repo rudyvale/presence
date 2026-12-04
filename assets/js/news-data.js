@@ -2,6 +2,20 @@ window.PRESENCE_NEWS = [
   {
     "category": "crypto",
     "type": "NEWS",
+    "title": "OpenAI Halts Crypto Research Amid Quantum Threat Fears",
+    "summary": "OpenAI restricts internal AI research into cryptography to prevent potential breakthroughs that could compromise Bitcoin and Ethereum security.",
+    "author": "Presence Editorial",
+    "date": "2026-12-04",
+    "readingTime": "4 min read",
+    "url": "/articles/2026-12-04_openai-halts-crypto-research-amid-quantum-threat-fears-abc44633bc/",
+    "promotable": true,
+    "image": "/assets/img/articles/2026-12-04_openai-halts-crypto-research-amid-quantum-threat-fears-abc44633bc/illustration-fb9764dc.webp",
+    "imageAlt": "Original Presence illustration of connected digital asset networks.",
+    "imageCredit": "Illustration: Presence"
+  },
+  {
+    "category": "crypto",
+    "type": "NEWS",
     "title": "ApeChain Network Halted Following Massive Yield Mechanism Exploit",
     "summary": "ApeChain suspended operations after an attacker exploited a yield vulnerability to steal roughly $9.87 million in APE tokens, freezing only 130 million while the rest were moved to Ethereum.",
     "author": "Presence Editorial",
