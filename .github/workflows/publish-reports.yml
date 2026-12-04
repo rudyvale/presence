@@ -9,6 +9,15 @@ on:
   schedule:
     - cron: '9,29,49 * * * *'
   workflow_dispatch:
+    inputs:
+      reader_project_url:
+        description: Reader project URL
+        type: string
+        required: false
+      reader_publishable_key:
+        description: Reader publishable key
+        type: string
+        required: false
   workflow_run:
     workflows: [Daily news]
     branches: [main]
@@ -60,6 +69,7 @@ jobs:
       commit: ${{ steps.export.outputs.commit }}
       articles: ${{ steps.collect.outputs.articles }}
       delivery: ${{ steps.mode.outputs.mode }}
+      reader_setup: ${{ steps.readers.outputs.activated }}
     steps:
       - uses: actions/checkout@v6
         with:
@@ -73,6 +83,13 @@ jobs:
           python -m pip install --quiet cryptography==46.0.3
           python .github/site_services.py restore
           python .github/site_services.py run dependencies
+      - name: Connect reader accounts
+        id: readers
+        if: github.event_name == 'workflow_dispatch' && (inputs.reader_project_url != '' || inputs.reader_publishable_key != '')
+        env:
+          READER_PROJECT_URL: ${{ inputs.reader_project_url }}
+          READER_PUBLISHABLE_KEY: ${{ inputs.reader_publishable_key }}
+        run: python .github/site_services.py run connect-readers
       - name: Collect independently validated reports
         id: collect
         env:
@@ -92,11 +109,11 @@ jobs:
           python .github/site_services.py run publish
       - name: Check unfinished delivery
         id: delivery
-        if: steps.publish.outputs.updated != 'true'
+        if: steps.publish.outputs.updated != 'true' && steps.readers.outputs.activated != 'true'
         run: python .github/site_services.py run delivery
       - name: Export public site
         id: export
-        if: steps.publish.outputs.updated == 'true' || steps.delivery.outputs.pending == 'true'
+        if: steps.publish.outputs.updated == 'true' || steps.delivery.outputs.pending == 'true' || steps.readers.outputs.activated == 'true'
         run: python .github/site_services.py run export "$RUNNER_TEMP/presence-pages"
       - uses: actions/upload-pages-artifact@v4
         if: steps.export.outputs.ready == 'true' && steps.mode.outputs.mode == 'workflow'
@@ -115,7 +132,7 @@ jobs:
     needs: publish
     if: needs.publish.outputs.deploy == 'true'
     runs-on: ubuntu-24.04
-    timeout-minutes: 10
+    timeout-minutes: ${{ needs.publish.outputs.reader_setup == 'true' && 18 || 10 }}
     permissions:
       contents: read
       pages: write
@@ -138,11 +155,26 @@ jobs:
       - uses: actions/deploy-pages@v4
         if: needs.publish.outputs.delivery == 'workflow'
         id: deployment
+      - name: Request Pages build for reader accounts
+        if: needs.publish.outputs.reader_setup == 'true' && needs.publish.outputs.delivery == 'legacy'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RELEASE: ${{ needs.publish.outputs.commit }}
+        run: |
+          latest=$(gh api "repos/$GITHUB_REPOSITORY/pages/builds/latest" --jq 'select(.status != "errored") | .commit') || latest=''
+          if [ "$latest" != "$RELEASE" ]; then
+            gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds" --silent || echo "::warning::Could not request a Pages build. Checking the live release."
+          fi
       - name: Verify complete published reports
         env:
           EXPECTED_ARTICLES_JSON: ${{ needs.publish.outputs.articles }}
           EXPECTED_DEPLOYMENT_SHA: ${{ needs.publish.outputs.commit }}
         run: python .github/site_services.py run check
+      - name: Verify live reader registration
+        if: ${{ !cancelled() && needs.publish.outputs.reader_setup == 'true' }}
+        env:
+          EXPECTED_DEPLOYMENT_SHA: ${{ needs.publish.outputs.commit }}
+        run: python .github/site_services.py run verify-readers
       - name: Preserve publication delivery evidence
         if: always()
         uses: actions/upload-artifact@v4
