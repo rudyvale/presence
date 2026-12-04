@@ -1,4 +1,8 @@
 {
   "signupUrl": null,
-  "supabase": null
+  "supabase": {
+    "url": "https://cjcbyilefrieeshjlhor.supabase.co",
+    "publishableKey": "sb_publishable_1pncCoAIAAySvY8uwj9Mqg_VoAVvl_n",
+    "providers": []
+  }
 }

@@ -1,0 +1,127 @@
+.reader-page {
+  display: grid;
+  place-items: center;
+  min-height: 65svh;
+  padding: clamp(40px, 8vw, 100px) var(--page-gutter-left);
+}
+
+.reader-card {
+  width: min(440px, 100%);
+  padding: clamp(24px, 5vw, 44px);
+  border: 1px solid rgba(160, 150, 178, 0.25);
+  border-radius: 12px;
+  background: var(--bg-elev);
+}
+
+.reader-mark {
+  margin-bottom: 22px;
+}
+
+.reader-card h1 {
+  font: 600 clamp(2.1rem, 5vw, 2.8rem)/1.08 var(--font-display);
+  letter-spacing: -0.035em;
+}
+
+.reader-intro,
+.reader-state p {
+  margin-top: 12px;
+  color: #c4bdcf;
+  overflow-wrap: anywhere;
+}
+
+.reader-form {
+  display: grid;
+  gap: 8px;
+  margin-top: 28px;
+}
+
+.reader-form label {
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.reader-form input,
+.reader-card button {
+  min-height: 46px;
+  border-radius: 6px;
+  font: inherit;
+}
+
+.reader-form input {
+  width: 100%;
+  min-width: 0;
+  padding: 8px 12px;
+  border: 1px solid #756d84;
+  color: var(--text);
+  background: var(--bg);
+}
+
+.reader-card button {
+  width: 100%;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.reader-primary {
+  margin-top: 8px;
+  padding: 10px 16px;
+  border: 0;
+  background: #e8e4ed;
+  color: #19141f;
+}
+
+.reader-primary:hover {
+  background: white;
+}
+
+.reader-secondary {
+  padding: 8px 14px;
+  border: 1px solid #675e76;
+  background: transparent;
+  color: var(--text);
+}
+
+.reader-secondary:hover {
+  border-color: var(--text);
+}
+
+.reader-card button:disabled {
+  opacity: 0.66;
+  cursor: wait;
+}
+
+.reader-providers {
+  display: grid;
+  gap: 8px;
+  margin-top: 18px;
+  padding-top: 18px;
+  border-top: 1px solid var(--line);
+}
+
+.reader-note,
+.reader-status {
+  margin-top: 20px;
+  font-size: 0.875rem;
+  line-height: 1.5;
+}
+
+.reader-note {
+  color: var(--muted);
+}
+
+.reader-state h2 {
+  margin-top: 24px;
+  font: 600 1.375rem var(--font-display);
+}
+
+.reader-state button {
+  margin-top: 20px;
+}
+
+.reader-status {
+  color: var(--text);
+}
+
+.reader-status:empty {
+  margin: 0;
+}
