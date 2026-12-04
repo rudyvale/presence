@@ -187,6 +187,37 @@ textarea:focus-visible {
   padding: 0 16px;
 }
 
+.nav-account-link {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  color: var(--text);
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.nav-account-link:hover {
+  text-decoration: underline;
+}
+
+@media (min-width: 901px) and (max-width: 1024px) {
+  .nav__inner:has(.nav-account-link) .nav__links {
+    gap: 12px;
+  }
+}
+
+@media (min-width: 431px) and (max-width: 600px) {
+  .nav__cta:has(.nav-account-link) .nav-search {
+    width: clamp(7rem, calc(100vw - 285px), 13rem);
+  }
+}
+
+@media (max-width: 430px) {
+  .nav__inner:has(.nav-account-link) .brand__word {
+    display: none;
+  }
+}
+
 .nav-search {
   width: clamp(7rem, 15vw, 13rem);
   margin: 0;
@@ -3680,65 +3711,30 @@ textarea:focus-visible {
 }
 
 .index-ad {
-  width: 100%;
-  max-width: 24rem;
+  width: min(100%, 300px);
   justify-self: end;
 }
 
-.index-ad__panel {
-  position: relative;
-  isolation: isolate;
-  overflow: hidden;
-  display: grid;
-  padding: clamp(18px, 2.4vw, 32px);
-  border: 1px solid #937ded;
-  background: #d3cbff;
-  color: #18132a;
+.index-ad p {
+  margin-bottom: 8px;
+  color: var(--muted);
+  font-size: 0.8rem;
 }
 
-.index-ad__panel::before {
-  content: "";
-  position: absolute;
-  z-index: -1;
-  inset: -55% -18% -45% 60%;
-  transform: rotate(30deg);
-  background: repeating-linear-gradient(90deg, transparent 0 11px, #7762ba 11px 13px);
-  opacity: 0.55;
+.index-ad a,
+.index-ad img {
+  display: block;
 }
 
-.index-ad__label {
-  font-size: 0.68rem;
-  font-weight: 700;
-  letter-spacing: 0.09em;
-  text-transform: uppercase;
-}
-
-.index-ad__panel strong {
-  max-width: 9ch;
-  margin-block: 18px 22px;
-  font-family: var(--font-display);
-  font-size: clamp(2.15rem, 3.25vw, 3.05rem);
-  line-height: 1;
-  letter-spacing: -0.035em;
-}
-
-.index-ad__link {
-  width: fit-content;
-  padding-bottom: 3px;
-  border-bottom: 1px solid currentColor;
-  font-size: 0.85rem;
-  font-weight: 700;
-}
-
-.index-ad__panel:hover,
-.index-ad__panel:focus-visible {
-  background: #e3ddff;
-  color: #18132a;
+.index-ad img {
+  width: 100%;
+  height: auto;
 }
 
 @media (max-width: 760px) {
   .index-ad {
-    max-width: none;
+    width: min(100%, 240px);
+    justify-self: center;
   }
 
   .index-route {
