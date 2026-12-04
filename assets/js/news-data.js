@@ -1724,8 +1724,9 @@ window.PRESENCE_NEWS = [
     "author": "Jacob Westphal",
     "date": "2022-05-18",
     "readingTime": "19 min read",
-    "url": "/articles/2022-05-18_college-ambassador-program-how-to-for-startups/",
-    "promotable": true
+    "url": "/articles/2026-04-12_college-ambassador-program-how-to-for-startups/",
+    "promotable": true,
+    "republishedDate": "2026-04-12"
   },
   {
     "category": "companies",

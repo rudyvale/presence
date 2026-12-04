@@ -52,6 +52,34 @@
     });
   }
 
+  const headerSearchLink = document.querySelector(".nav__cta .nav-search-link");
+  if (headerSearchLink) {
+    const form = document.createElement("form");
+    form.className = "nav-search";
+    form.setAttribute("role", "search");
+    form.setAttribute("aria-label", "Site search");
+
+    const field = document.createElement("input");
+    field.type = "search";
+    field.name = "q";
+    field.maxLength = 300;
+    field.placeholder = "Search";
+    field.setAttribute("aria-label", "Search Presence");
+
+    const submit = document.createElement("button");
+    submit.type = "submit";
+    submit.setAttribute("aria-label", "Submit search");
+    form.append(field, submit);
+    form.addEventListener("submit", (event) => {
+      event.preventDefault();
+      const destination = new URL(headerSearchLink.href);
+      const query = field.value.trim();
+      if (query) destination.searchParams.set("q", query);
+      window.location.assign(destination.href);
+    });
+    headerSearchLink.replaceWith(form);
+  }
+
   const year = document.querySelector("[data-year]");
   if (year) year.textContent = String(new Date().getFullYear());
 
@@ -428,7 +456,7 @@
       ));
     const otherStories = editorialStories.filter((story) => story.featuredRank === null);
     const featured = [...pinnedFeatured, ...otherStories].slice(0, 3);
-    const latestStories = editorialStories.slice(0, 4);
+    const latestStories = editorialStories.filter((story) => story.type === "NEWS").slice(0, 4);
 
     const featuredRows = featured.map((story) => {
       const article = document.createElement("article");
@@ -480,6 +508,28 @@
     if (!latestRoot.querySelector(".latest-row")) latestRoot.replaceChildren(...latestRows);
   }
 
+  const newsTimes = latestRoot?.querySelectorAll(".latest-row__time[title]");
+  if (newsTimes?.length) {
+    const refreshAges = () => {
+      const now = Date.now();
+      newsTimes.forEach((time) => {
+        const minutes = Math.floor((now - Date.parse(time.dateTime)) / 60000);
+        let label = time.title;
+        if (minutes >= 0) {
+          if (minutes < 1) label = "Just now";
+          else if (minutes < 60) label = `${minutes}m ago`;
+          else if (minutes < 1440) label = `${Math.floor(minutes / 60)}h ago`;
+          else label = `${Math.floor(minutes / 1440)}d ago`;
+        }
+        if (time.textContent !== label) time.textContent = label;
+        time.setAttribute("aria-label", label === time.title ? label : `${label}, ${time.title}`);
+      });
+    };
+    refreshAges();
+    window.setInterval(refreshAges, 60000);
+    window.addEventListener("pageshow", refreshAges);
+  }
+
   const ticker = document.querySelector("[data-story-ticker]");
   if (ticker && editorialStories.length) {
     const tickerRegion = ticker.closest(".story-ticker");
@@ -525,8 +575,7 @@
   const archiveControls = document.querySelector("[data-archive-controls]");
   const archiveMore = document.querySelector("[data-archive-more]");
   const archiveSearch = document.getElementById("archive-search");
-  const archiveCategory = document.getElementById("archive-category");
-  const archiveState = { items: [], visible: 24 };
+  const archiveState = { items: [], visible: 24, category: "all" };
 
   if (!archiveCount || !archiveStatus || !archiveControls || !archiveMore) return;
 
@@ -548,7 +597,7 @@
     const query = params.get("q") ?? params.get("author") ?? "";
     if (archiveSearch) archiveSearch.value = cleanText(query.trim(), 300) || "";
     const category = params.get("topic") || "all";
-    if (archiveCategory) archiveCategory.value = archiveCategories.has(category) ? category : "all";
+    archiveState.category = archiveCategories.has(category) ? category : "all";
     const visible = Number(params.get("count"));
     archiveState.visible = Number.isSafeInteger(visible) && visible >= 24
       ? Math.min(visible, Math.max(24, archiveState.items.length))
@@ -558,7 +607,7 @@
   const saveArchiveLocation = () => {
     const url = new URL(window.location.href);
     const query = archiveSearch?.value.trim() || "";
-    const category = archiveCategory?.value || "all";
+    const category = archiveState.category;
     url.searchParams.delete("author");
     if (query) url.searchParams.set("q", query);
     else url.searchParams.delete("q");
@@ -609,18 +658,30 @@
     return article;
   };
 
-  const filteredArchiveItems = () => {
-    const query = normalize(archiveSearch?.value);
-    const category = archiveCategory?.value || "all";
+  const filteredArchiveItems = (terms) => {
+    const category = archiveState.category;
     return archiveState.items.filter((item) => {
       const matchesCategory = category === "all" || item.category === category;
-      const haystack = normalize(`${item.title} ${item.authors}`);
-      return matchesCategory && (!query || haystack.includes(query));
+      return matchesCategory && terms.every((term) => item.searchText.includes(term));
     });
   };
 
+  const pageResults = document.querySelector("[data-search-pages]");
+  const siteLinks = [...(menu?.querySelectorAll("a[href]") || [])];
+  const renderMatchingPages = (terms) => {
+    if (!pageResults) return;
+    const matches = terms.length ? siteLinks.filter((link) => {
+      const label = normalize(link.textContent);
+      return terms.every((term) => label.includes(term));
+    }) : [];
+    pageResults.replaceChildren(...matches.map((link) => link.cloneNode(true)));
+    pageResults.parentElement.hidden = matches.length === 0;
+  };
+
   const renderArchive = ({ append = false, focusNew = false } = {}) => {
-    const filtered = filteredArchiveItems();
+    const terms = normalize(archiveSearch?.value).split(/\s+/).filter(Boolean);
+    renderMatchingPages(terms);
+    const filtered = filteredArchiveItems(terms);
     const visible = filtered.slice(0, archiveState.visible);
     const previousCount = append ? archiveRoot.children.length : 0;
     const rows = visible.slice(previousCount).map(makeArchiveRow);
@@ -628,19 +689,20 @@
     else archiveRoot.replaceChildren(...rows);
     if (focusNew) rows[0]?.querySelector("h3 a")?.focus();
     archiveMore.hidden = visible.length >= filtered.length;
+    const section = archiveState.category === "all" ? "" : ` in ${categoryLabel(archiveState.category)}`;
     archiveStatus.textContent = filtered.length
-      ? `Showing ${visible.length} of ${filtered.length} articles.`
+      ? `Showing ${visible.length} of ${filtered.length} articles${section}.`
       : "No articles match this search.";
   };
 
   const resetAndRenderArchive = () => {
+    archiveState.category = "all";
     archiveState.visible = 24;
     saveArchiveLocation();
     renderArchive();
   };
 
   archiveSearch?.addEventListener("input", resetAndRenderArchive);
-  archiveCategory?.addEventListener("change", resetAndRenderArchive);
   archiveMore?.addEventListener("click", (event) => {
     archiveState.visible += 24;
     saveArchiveLocation();
@@ -653,6 +715,7 @@
 
   const localArchiveItems = publishedStories.map((story) => Object.freeze({
     key: `story:${story.url}`,
+    searchText: normalize([story.title, story.author, story.summary, story.category, story.type].join(" ")),
     title: story.title,
     authors: story.author,
     date: story.date,

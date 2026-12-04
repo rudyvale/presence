@@ -15,7 +15,7 @@
 <meta name="twitter:description" content="The promise of decentralization has been heavily discussed and debated, from why it matters to the bigger question of who will control the software that powers the internet. These questions are critical, because as…">
 <link rel="icon" href="/assets/img/presence-icon.png" type="image/png">
 <link rel="stylesheet" href="/assets/css/fonts.css?v=6b18cb5c4169e6e4">
-<link rel="stylesheet" href="/assets/css/site.css?v=8b0f5911c5ae3bdd">
+<link rel="stylesheet" href="/assets/css/site.css?v=75c3cdb80ca9a0df">
 <template data-presence-slot="SEO:START"></template>
 <link rel="canonical" href="https://presence.news/articles/2022-04-07_web3-decentralization-models-framework-principles-how-to/">
 <link rel="alternate" type="application/rss+xml" title="PRESENCE RSS" href="https://presence.news/feed.xml">
@@ -85,12 +85,13 @@
       <a href="/crypto/">Crypto</a>
       <a href="/technology/">Technology</a>
       <a href="/companies/">Companies</a>
-      <a class="nav-search-link" href="/#search">Search</a>
 
+      <a href="/mcp/">MCP</a>
       <a href="/about/">About</a>
       <a href="/contact/">Contact</a>
     </nav>
     <div class="nav__cta">
+      <a class="nav-search-link" href="/#search">Search</a>
       <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Menu">
         <span></span><span></span>
       </button>
@@ -106,7 +107,12 @@
 
     <div class="article__body">
       <p class="article__image"><img src="/assets/img/articles/2022-04-07_web3-decentralization-models-framework-principles-how-to/images/01_175800c9.webp" alt="" width="2560" height="2464" loading="eager" fetchpriority="high" decoding="async"></p>
-      <h2>related must-readsThe Web3 Playbook: Using Token Incentives to Bootstrap New NetworksChris DixonDesigning Internet-Native Economies: A Guide to Crypto TokensPatrick RiveraGo-to-Market in Web3: New Mindsets, Tactics, MetricsMaggie Hsu</h2>
+      <h2>Related reading</h2>
+      <ul>
+        <li>The Web3 Playbook: Using Token Incentives to Bootstrap New Networks — Chris Dixon</li>
+        <li>Designing Internet-Native Economies: A Guide to Crypto Tokens — Patrick Rivera</li>
+        <li>Go-to-Market in Web3: New Mindsets, Tactics, Metrics — Maggie Hsu</li>
+      </ul>
       <p>Decentralization’s promise has been widely explored and argued over, from why it matters to the larger issue of who will govern the software that runs the internet. These are vital questions, because as we have learned, when control sits in the hands of very few, intrusions on personal freedom, choice, and privacy are built in. “Don’t be evil” is very different from “can’t be evil” when a CEO chooses one path or another.</p>
       <p>Yet making the internet decentralized has proven difficult. Compared with the long-tested efficiency and reliability of centralized systems, decentralized ones have had trouble keeping up. Now, though, the developing crypto and web3 stack — especially programmable blockchains, composable smart contracts, and digital assets — makes it feasible for decentralized systems to reach extraordinary levels of coordination and operational capability. This shift makes possible new kinds of governance and organizations, community-owned-and-operated networks and services, strong economies, and many other innovations.</p>
       <p>We’ve already seen categories like decentralized finance (“DeFi”) and core infrastructure projects gain traction, and we will soon see decentralized versions of existing web2 categories such as social media, video games, music, and marketplaces. The success of these systems will hinge on their capacity to provide the real benefits of decentralization, including more even ownership among stakeholders, less censorship, and broader diversity. But the more familiar decentralization models used for DeFi will not necessarily fit these more complex systems (that is, those with more UI features, richer client experiences, centralized products or services, or licensed IP).</p>
@@ -114,7 +120,6 @@
       <ul>
         <li>a framework for understanding the design challenge of web3 decentralization; a summary of how builders can use the novel components of web3 systems to achieve decentralization; an analysis of several models of decentralization and how they apply in practice.</li>
       </ul>
-      <h2>(1) design challenge of decentralization</h2>
       <h2>(1) The design challenge of web3 decentralization</h2>
       <p>Decentralization can be seen as one design challenge that covers three different, yet connected, elements: technical, economic, and legal. Grasping how these elements differ is essential to designing web3 systems because design choices in regard to one affect the others.</p>
       <h2>Technical decentralization</h2>
@@ -132,7 +137,6 @@
       <p>From the above and SEC guidance, we can infer that if a web3 system can (a) remove the potential for significant information asymmetries to emerge and (b) remove reliance on essential managerial efforts of others to determine the success or failure of that enterprise, then the system may be “sufficiently decentralized” such that the application of U.S. securities laws to its digital assets shouldn’t be required. For the purposes of this piece, I call these systems legally decentralized. Admittedly, the legal decentralization threshold will not be attainable by most businesses, but as I explain below, the novel components of web3 systems uniquely place them to reach such a threshold.</p>
       <p>Taken together, these three distinct aspects of decentralization — technical, economic, legal — must be considered holistically, as one design challenge, because design decisions regarding one will influence another. In general, the relationship between technical, economic, and legal is mainly additive, not subtractive — developments in one open up more possibilities in the others. For example: Decentralized economies help push systems toward legal decentralization by emphasizing decentralized ownership among stakeholders, value accretion from decentralized sources, and value distribution to decentralized stakeholders. All of these reduce the risk of information asymmetries and the need to depend on managerial efforts of individuals.</p>
       <p>For more background on legal and economic decentralization and how these aspects fit together, see the full paper.</p>
-      <h2>(2) components for decentralization</h2>
       <h2>(2) How web3 system components can be used to achieve decentralization</h2>
       <p>When web3 systems are built well, decentralization turns into a virtuous, not vicious, cycle. Now that we have a framework for the design challenge of decentralization, let’s briefly review how builders can use the novel components below of web3 systems to advance decentralization in practice:</p>
       <p class="article__image"><img src="/assets/img/articles/2022-04-07_web3-decentralization-models-framework-principles-how-to/images/02_7d3f9776.webp" alt="web3 components of decentralized systems" width="1024" height="513" loading="lazy" decoding="async"></p>
@@ -166,10 +170,8 @@
       <p>Ultimately, web3 builders should avoid concentrating too much power in insiders’ hands. Instead, meaningful control should be placed with the community. When power is unevenly distributed, web3 builders should consider delegate programs to help spread it out.</p>
       <p>To strike this balance, web3 builders should also put in place safeguards against hostile attacks, including possible manipulation of decentralized governance for gain. Although off-chain governance tools and multisigs (where control requires several multi-signature holders, each using their own keys, to approve an action) have commonly been used as protections for this reason, they have recently faced substantial criticism, including concerns that they may weaken decentralization.</p>
       <p>For additional examples of how all of the above pieces can be structured to improve decentralization, along with a discussion of more best practices, see the full paper.</p>
-      <h2>(3) models of decentralization</h2>
       <h2>(3) Models of decentralization in practice</h2>
       <p>Let’s now examine how the technical-economic-legal framework I introduced earlier applies to several distinct models of decentralization in practice. These models range from “full” decentralization (where every part of a system is decentralized) to “open” decentralization (where independent third parties all take part in a shared decentralized system). I have also included models for particular uses of open decentralization, such as NFTs projects and tokenization protocols.</p>
-      <h2>how to decentralize DeFi &amp; simple apps</h2>
       <h2>Full decentralization: How to decentralize DeFi and other simple applications</h2>
       <p>Full decentralization is currently the most common model of decentralization within the DeFi sector. As reflected in the images below, the shift from a centralized model (as in web2) to a decentralized model (as in web3) involves:</p>
       <ul>
@@ -187,7 +189,6 @@
       <p>Ongoing operations. Developer companies may plan to carry out significant operations to increase the value of their web3 system after launch of their digital asset. This could weaken the system’s decentralization if extra contributions of value do not also come from independent third parties. Moreover, because governance tokens usually do not grant any rights to future products and services that a developer company may create, developer companies should be careful not to suggest to token holders that any such relationship exists.</p>
       <p>Retention of exclusive rights. If the original developer company (or others) keep exclusive rights to any intellectual property used in the system, it may weaken the system’s full decentralization. For example, if developers of complex clients for web3 social media wanted to keep those clients proprietary, full decentralization could be impossible.</p>
       <p>Each of these limitations can be addressed by web3 systems that can encourage substantial economic decentralization, creating functioning decentralized economies. If a decentralized group of developers, contributors, and consumers creates and receives substantial value — thereby reducing the significance of the original developer to the system as a whole — it shifts the system from a full decentralization model to an open decentralization model.</p>
-      <h2>how to decentralize complex apps</h2>
       <h2>Open decentralization: How to decentralize complex web3 applications</h2>
       <p>As with the full decentralization model, the open decentralization model includes a decentralized blockchain and smart contract protocol layer, digital assets, and a DAO.</p>
       <p>But unlike the fully decentralized model, an open decentralization model would also include independent developers who build and run several clients, which may be centralized, on top of a shared smart contract protocol layer. For example, consider potentially rich and complex clients for web3 social media with capabilities similar to web2 applications such as Twitter and Instagram, yet all relying on a shared smart contract protocol instead of separate proprietary backend systems.</p>
@@ -210,7 +211,6 @@
       <h2>Progressive open decentralization</h2>
       <p>One difficulty created by the interaction between economic decentralization and legal decentralization in the open decentralization model is that it frequently creates a chicken-or-the-egg paradox: genuine economic decentralization may require the use of digital assets (i.e., legal decentralization), but the use of digital assets requires economic and, as a result, legal decentralization. This issue is especially sharp in open decentralization models, which depend on fully working decentralized economies (as compared with DeFi protocols using full decentralization models, which do not always need economic decentralization).</p>
       <p>Although there are many ways to tackle this issue from technical and practical angles, web3 systems can follow a process of progressive decentralization and take safeguards regarding digital asset distributions before full decentralization is reached. These safeguards include, among other things, restricting transferability and limiting issuances and listings in the United States until the system becomes fully decentralized.</p>
-      <h2>how to decentralize with IP &amp; third-party resources</h2>
       <h2>Open decentralization: How to decentralize projects with IP (and third-party resources)</h2>
       <p>One version of the open decentralized model that deserves additional examination is one in which a third party supplies a resource to the web3 system, intending that the system clients will use it for their products and services.</p>
       <p>This may take the shape of licensing intellectual property (a video game engine, a data asset, a marketplace, etc.), along with a range of services (including regulatory compliance, marketing and business development) that anyone in the ecosystem could use for or build into their own client. The model below shows intellectual property being contributed to the web3 system:</p>
@@ -221,7 +221,6 @@
       <p>From a legal decentralization standpoint, the main issues to weigh are: Are the provider’s essential managerial efforts for the intellectual property needed to determine whether the web3 system succeeds or fails? Could major information asymmetries emerge? Even where the intellectual property is vital to the system’s success, if the intellectual property owner cannot revoke it at any time, then the answer to both questions may be no — which would support the system’s legal decentralization. The same would be true if the intellectual property owners were required to obtain DAO approval before making any material changes to the intellectual property.</p>
       <p>This concept can be extended beyond intellectual property to other resources that might be contributed or licensed to a web3 system as well. For instance, if a third-party regulatory compliance service enabled DeFi protocols to confirm their users were verified U.S. persons, such a service should not undermine the decentralization of the web3 system. Similarly, one could imagine third parties providing marketing and business development-related services to the protocol — independent of the activities of the individual client businesses.</p>
       <p>While there are many ways in which the introduction of third-party resources could harm the decentralization of the system, such risks (as with the above) can generally be mitigated through structural and contractual mechanisms.</p>
-      <h2>how to decentralize NFTs</h2>
       <h2>Open decentralization: How to decentralize NFT projects</h2>
       <p>Non-fungible token (NFT) projects and their communities are a new and increasingly popular kind of web3 system that provide a useful chance to examine several additional ideas of open decentralization.</p>
       <p>First, it’s important to understand the legal basis for why most artistic NFTs can be excluded from U.S. securities law, which is that they fail the fourth prong of the Howey test: The value of an NFT is largely intrinsic and not derived from the managerial efforts of others. But as NFT projects have grown in complexity, the Howey analysis has become less straightforward. NFT projects now often involve additional content creation/ additional NFT drops, implementation of NFTs in video games, community-driven product development, and other activities — all of which potentially increase the reliance of NFT holders on the managerial efforts of others.</p>
@@ -235,7 +234,6 @@
       <p>From a legal decentralization perspective, the key questions would again be: Are the essential managerial efforts of any third party necessary to drive the success or failure of the web3 system? And is there potential for significant information asymmetries to arise? The answer to both questions would depend on many of the same considerations discussed above.</p>
       <p>But in this instance, the intellectual property in the NFT setting likely helps, rather than obstructs, the community’s broader decentralization. Why? Because the intellectual property comes into the DAO from a decentralized source (the NFT holders). In addition, if the DAO were to govern token distributions, further NFT minting, and decentralized intellectual property — together with decentralized revenue flows (either from royalties or derivative projects) — the system would be unlikely to create major information asymmetries.</p>
       <p>Most NFT projects are still at an early stage, so we have not yet seen many NFT projects using decentralized tokenomics, but we expect to see many different mechanisms. For now, many lessons can also be brought into NFT projects from other web3 systems.</p>
-      <h2>how to decentralize tokenization protocols</h2>
       <h2>Open decentralization: How to decentralize tokenization protocols</h2>
       <p>Tokenization protocols are another kind of developing web3 system. In these systems, assets are introduced onto a blockchain, tokenized through a smart contract protocol, and then sold or put to other uses. Tokenization protocol types include serial NFT-minting projects, digital asset marketplaces, and protocols that tokenize real-world assets.</p>
       <p>The open decentralization model below includes:</p>
@@ -252,7 +250,7 @@
       <p>As time passes, the direct incentives could also be revised to reflect possible shortages on either the supply side or the demand side. In a decentralized marketplace for instance, token incentives to sellers (the supply side) could be raised to attract more goods for sale onto the platform; and token incentives to buyers (the demand side) could be raised to encourage more purchases.</p>
       <p>From a legal decentralization perspective, the key questions, yet again, would be: Are the essential managerial efforts of any third party necessary to drive the success or failure of the web3 system? And would there be the potential for significant information asymmetries to arise? The answer to both questions depends on whether the DAO could effectively manage its incentives to balance supply and demand as in the example above — but more broadly, it’s really about preventing any single asset provider, asset acquiror, or client from becoming so important that the success of the entire system relies on any one entity’s efforts.</p>
       <p>For additional models and use cases, as well as more details relating to the above models, please see the full paper.</p>
-      <h2>conclusion</h2>
+      <h2>Conclusion</h2>
       <p>* * *</p>
       <p>Builders of web3 systems still face many challenges in starting, governing, and scaling decentralization. Yet treating decentralization as one design problem with three dimensions — technical, economic, and legal — can serve as a solid guide as builders use the new pieces of web3 systems to meet these challenges, even as regulatory requirements change.</p>
       <p>Failure to account for all three of these elements will lead us to a web3 that falls short of the future that blockchain technology and cryptocurrencies make possible. No one wants a “web3“ that’s built on new tech, but that is otherwise indistinguishable from web2. Instead, by building systems that carefully and deliberately design for decentralization, builders can create digital infrastructure, and give life to decentralized economies, which will form the foundation of the internet for decades to come. It’s time to build that internet, and that future.</p>
@@ -280,9 +278,7 @@
 
     <template data-presence-slot="FOLLOW:START"></template>
     <aside class="article-follow" aria-labelledby="follow-presence-title">
-      <p class="article-follow__kicker">Follow PRESENCE</p>
-      <h2 id="follow-presence-title">New stories, without the noise.</h2>
-      <p>Follow PRESENCE on Telegram and X, or read new stories in your RSS reader.</p>
+      <h2 id="follow-presence-title">Follow Presence</h2>
       <div class="article-follow__actions">
         <a class="btn btn--grad" href="https://t.me/presencemedia" target="_blank" rel="noopener noreferrer">Join Telegram</a>
         <a class="btn btn--quiet" href="https://x.com/PresenceWeb3" target="_blank" rel="noopener noreferrer">Follow on X</a>
@@ -308,38 +304,45 @@
 
 <footer class="footer">
   <div class="wrap footer__inner">
-    <div class="footer__col footer__brand">
+    <div class="footer__brand">
       <a class="brand" href="/">
-        <img class="brand__mark" src="/assets/img/presence-logo.webp" alt="" decoding="async">
+        <img class="brand__mark" src="/assets/img/presence-logo.webp" width="32" height="32" alt="" loading="lazy" decoding="async">
         <span class="brand__word">PRESENCE</span>
       </a>
-      <p>Understand what is coming, and how it gets built.</p>
+      <p>Independent reporting on crypto markets, technology and the companies behind them.</p>
+      <p class="footer__disclosure">Market coverage is for general information. Investment decisions are the reader’s own.</p>
     </div>
-    <div class="footer__col">
-      <h4>Sections</h4>
+    <nav aria-label="Footer sections">
+      <h2>Sections</h2>
       <ul>
         <li><a href="/news/">News</a></li>
         <li><a href="/crypto/">Crypto</a></li>
         <li><a href="/technology/">Technology</a></li>
         <li><a href="/companies/">Companies</a></li>
       </ul>
-    </div>
-    <div class="footer__col">
-      <h4>PRESENCE</h4>
+    </nav>
+    <nav aria-label="Newsroom">
+      <h2>Newsroom</h2>
       <ul>
-        <li><a href="/about/">About</a></li>
-        <li><a href="/contact/">Contact</a></li>
+        <li><a href="/about/">About Presence</a></li>
+        <li><a href="/contact/">Tips &amp; corrections</a></li>
+        <li><a href="/contact/?reason=advertising#contact-form">Advertise with us</a></li>
+        <li><a href="/mcp/">MCP server</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="wrap footer__legal">
+    <span>&copy; <span data-year>2026</span> PRESENCE | All Rights Reserved.</span>
+    <nav aria-label="Follow Presence">
+      <ul>
         <li><a href="https://t.me/presencemedia" target="_blank" rel="noopener noreferrer">Telegram</a></li>
         <li><a href="https://x.com/PresenceWeb3" target="_blank" rel="noopener noreferrer">X</a></li>
         <li><a href="/feed.xml">RSS</a></li>
       </ul>
-    </div>
-  </div>
-  <div class="wrap footer__legal">
-    <span>&copy; <span data-year>2026</span> PRESENCE | All Rights Reserved.</span>
+    </nav>
   </div>
 </footer>
 
-<script src="/assets/js/site.js?v=c946a4acb4a92268"></script>
+<script src="/assets/js/site.js?v=bb552de411aac570"></script>
 </body>
 </html>

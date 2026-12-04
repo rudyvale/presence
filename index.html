@@ -15,7 +15,7 @@
 <meta property="og:description" content="Focused coverage of technology, crypto, science, and the companies shaping what comes next.">
 
 <link rel="stylesheet" href="/assets/css/fonts.css?v=6b18cb5c4169e6e4">
-<link rel="stylesheet" href="/assets/css/site.css?v=8b0f5911c5ae3bdd">
+<link rel="stylesheet" href="/assets/css/site.css?v=75c3cdb80ca9a0df">
 <template data-presence-slot="SEO:START"></template>
 <link rel="canonical" href="https://presence.news/">
 <link rel="alternate" type="application/rss+xml" title="PRESENCE RSS" href="https://presence.news/feed.xml">
@@ -95,13 +95,13 @@
       <a href="/crypto/">Crypto</a>
       <a href="/technology/">Technology</a>
       <a href="/companies/">Companies</a>
-      <a class="nav-search-link" href="/#search">Search</a>
       <a href="/mcp/">MCP</a>
 
       <a href="/about/">About</a>
       <a href="/contact/">Contact</a>
     </nav>
     <div class="nav__cta">
+      <a class="nav-search-link" href="/#search">Search</a>
       <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Menu">
         <span></span><span></span>
       </button>
@@ -172,27 +172,27 @@
 
         <aside class="latest-column" aria-labelledby="latest-title">
           <div class="catalog-heading">
-            <p class="catalog-kicker" id="latest-title">Latest stories</p>
+            <p class="catalog-kicker" id="latest-title">News</p>
             <a class="catalog-see-all" href="/news/">See all</a>
           </div>
 
           <div class="latest-list" id="latest-edits">
             <template data-presence-slot="LATEST-CARDS:START"></template>
             <article class="latest-row">
-              <h2><a href="/articles/2026-12-04_openai-halts-crypto-research-amid-quantum-threat-fears-abc44633bc/">OpenAI Halts Crypto Research Amid Quantum Threat Fears</a></h2>
-              <p class="story-author">Presence Editorial · <time datetime="2026-12-04">December 4, 2026</time> · 4 min read</p>
+              <h2><a href="/articles/2026-12-04_polygon-labs-integrates-base-network-into-open-money-stack-for-cr-9237798a5e/">Polygon Labs Integrates Base Network into Open Money Stack for Cross-Border Settlements</a></h2>
+              <p class="story-author">Presence Editorial · <time class="latest-row__time" datetime="2026-12-04T15:01:31+00:00" title="December 4, 2026 at 15:01 UTC">December 4, 2026 at 15:01 UTC</time> · 4 min read</p>
             </article>
             <article class="latest-row">
-              <h2><a href="/articles/2026-12-04_polygon-labs-integrates-base-network-into-open-money-stack-for-cr-9237798a5e/">Polygon Labs Integrates Base Network into Open Money Stack for Cross-Border Settlements</a></h2>
-              <p class="story-author">Presence Editorial · <time datetime="2026-12-04">December 4, 2026</time> · 4 min read</p>
+              <h2><a href="/articles/2026-12-04_openai-halts-crypto-research-amid-quantum-threat-fears-abc44633bc/">OpenAI Halts Crypto Research Amid Quantum Threat Fears</a></h2>
+              <p class="story-author">Presence Editorial · <time class="latest-row__time" datetime="2026-12-04T07:00:51+00:00" title="December 4, 2026 at 07:00 UTC">December 4, 2026 at 07:00 UTC</time> · 4 min read</p>
             </article>
             <article class="latest-row">
               <h2><a href="/articles/2026-12-03_apechain-network-halted-following-massive-yield-mechanism-exploit-eb612d11a2/">ApeChain Network Halted Following Massive Yield Mechanism Exploit</a></h2>
-              <p class="story-author">Presence Editorial · <time datetime="2026-12-03">December 3, 2026</time> · 4 min read</p>
+              <p class="story-author">Presence Editorial · <time class="latest-row__time" datetime="2026-12-03T15:02:46+00:00" title="December 3, 2026 at 15:02 UTC">December 3, 2026 at 15:02 UTC</time> · 4 min read</p>
             </article>
             <article class="latest-row">
               <h2><a href="/articles/2026-12-03_hong-kong-advances-licensing-bill-for-four-new-crypto-service-cat-e2f86041b5/">Hong Kong Advances Licensing Bill for Four New Crypto Service Categories</a></h2>
-              <p class="story-author">Presence Editorial · <time datetime="2026-12-03">December 3, 2026</time> · 4 min read</p>
+              <p class="story-author">Presence Editorial · <time class="latest-row__time" datetime="2026-12-03T07:02:43+00:00" title="December 3, 2026 at 07:02 UTC">December 3, 2026 at 07:02 UTC</time> · 4 min read</p>
             </article>
             <template data-presence-slot="LATEST-CARDS:END"></template>
           </div>
@@ -207,9 +207,15 @@
       <div class="index-intro">
         <div>
           <p class="index-kicker">The Presence Index</p>
-          <h2 id="presence-index-title">Read the systems,<br>not the noise.</h2>
+          <h2 id="presence-index-title">Technology, markets and institutions.</h2>
         </div>
-        <p>Three connected fields define the next era: intelligent tools, open infrastructure, and the institutions built around them.</p>
+        <aside class="index-ad" aria-label="Presence advertising">
+          <a class="index-ad__panel" href="/contact/?reason=advertising#contact-form">
+            <span class="index-ad__label">Advertisement · Presence</span>
+            <strong>Advertise with Presence</strong>
+            <span class="index-ad__link">Get in touch</span>
+          </a>
+        </aside>
       </div>
 
       <div class="index-routes" aria-label="Explore PRESENCE coverage">
@@ -253,27 +259,22 @@
         <div>
           <p class="catalog-kicker">PRESENCE archive</p>
           <h2 id="archive-title">The full collection</h2>
-          <p>Browse every article by topic, author, and estimated reading time.</p>
+          <p>Search reporting, interviews and guides across the Presence archive.</p>
         </div>
         <p class="archive-total"><strong data-archive-count>—</strong><span>articles</span></p>
       </div>
 
       <div class="archive-controls" data-archive-controls hidden>
         <label class="archive-search">
-          <span>Search titles and authors</span>
+          <span>Search by keyword or author</span>
           <input type="search" id="archive-search" autocomplete="off" maxlength="300" placeholder="Search the archive">
-        </label>
-        <label class="archive-select">
-          <span>Topic</span>
-          <select id="archive-category">
-            <option value="all">All topics</option>
-            <option value="crypto">Crypto</option>
-            <option value="technology">Technology</option>
-            <option value="companies">Companies</option>
-          </select>
         </label>
       </div>
 
+      <nav class="archive-pages" aria-label="Matching site pages" hidden>
+        <span>Pages</span>
+        <div data-search-pages></div>
+      </nav>
       <p class="archive-status" data-archive-status aria-live="polite"><a href="/news/">Browse every story in the newsroom.</a></p>
       <div class="archive-grid" data-archive-grid></div>
       <button class="archive-more" type="button" data-archive-more hidden>Show more</button>
@@ -284,39 +285,46 @@
 
 <footer class="footer">
   <div class="wrap footer__inner">
-    <div class="footer__col footer__brand">
-      <a class="brand" href="/">
-        <img class="brand__mark" src="/assets/img/presence-logo.webp" alt="" decoding="async">
+    <div class="footer__brand">
+      <a class="brand" href="/" aria-current="page">
+        <img class="brand__mark" src="/assets/img/presence-logo.webp" width="32" height="32" alt="" loading="lazy" decoding="async">
         <span class="brand__word">PRESENCE</span>
       </a>
-      <p>Technology, power, and the ideas shaping what comes next.</p>
+      <p>Independent reporting on crypto markets, technology and the companies behind them.</p>
+      <p class="footer__disclosure">Market coverage is for general information. Investment decisions are the reader’s own.</p>
     </div>
-    <div class="footer__col">
-      <h4>Sections</h4>
+    <nav aria-label="Footer sections">
+      <h2>Sections</h2>
       <ul>
         <li><a href="/news/">News</a></li>
         <li><a href="/crypto/">Crypto</a></li>
         <li><a href="/technology/">Technology</a></li>
         <li><a href="/companies/">Companies</a></li>
       </ul>
-    </div>
-    <div class="footer__col">
-      <h4>Presence</h4>
+    </nav>
+    <nav aria-label="Newsroom">
+      <h2>Newsroom</h2>
       <ul>
-        <li><a href="/about/">About</a></li>
-        <li><a href="/contact/">Contact</a></li>
+        <li><a href="/about/">About Presence</a></li>
+        <li><a href="/contact/">Tips &amp; corrections</a></li>
+        <li><a href="/contact/?reason=advertising#contact-form">Advertise with us</a></li>
+        <li><a href="/mcp/">MCP server</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="wrap footer__legal">
+    <span>&copy; <span data-year>2026</span> PRESENCE | All Rights Reserved.</span>
+    <nav aria-label="Follow Presence">
+      <ul>
         <li><a href="https://t.me/presencemedia" target="_blank" rel="noopener noreferrer">Telegram</a></li>
         <li><a href="https://x.com/PresenceWeb3" target="_blank" rel="noopener noreferrer">X</a></li>
         <li><a href="/feed.xml">RSS</a></li>
       </ul>
-    </div>
-  </div>
-  <div class="wrap footer__legal">
-    <span>&copy; <span data-year>2026</span> PRESENCE | All Rights Reserved.</span>
+    </nav>
   </div>
 </footer>
 
-<script src="/assets/js/news-data.js?v=d03e6ba2f29b5954"></script>
-<script src="/assets/js/site.js?v=c946a4acb4a92268"></script>
+<script src="/assets/js/news-data.js?v=24955a7b8e5d1c26"></script>
+<script src="/assets/js/site.js?v=bb552de411aac570"></script>
 </body>
 </html>

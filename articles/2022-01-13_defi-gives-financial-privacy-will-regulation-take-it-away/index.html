@@ -15,7 +15,7 @@
 <meta name="twitter:description" content="The Fourth Amendment protects our privacy rights in material that we keep private. The government can’t search our homes or computers, for instance, unless it has a warrant based on specific probable cause to believe…">
 <link rel="icon" href="/assets/img/presence-icon.png" type="image/png">
 <link rel="stylesheet" href="/assets/css/fonts.css?v=6b18cb5c4169e6e4">
-<link rel="stylesheet" href="/assets/css/site.css?v=8b0f5911c5ae3bdd">
+<link rel="stylesheet" href="/assets/css/site.css?v=75c3cdb80ca9a0df">
 <template data-presence-slot="SEO:START"></template>
 <link rel="canonical" href="https://presence.news/articles/2022-01-13_defi-gives-financial-privacy-will-regulation-take-it-away/">
 <link rel="alternate" type="application/rss+xml" title="PRESENCE RSS" href="https://presence.news/feed.xml">
@@ -85,12 +85,13 @@
       <a href="/crypto/">Crypto</a>
       <a href="/technology/">Technology</a>
       <a href="/companies/">Companies</a>
-      <a class="nav-search-link" href="/#search">Search</a>
 
+      <a href="/mcp/">MCP</a>
       <a href="/about/">About</a>
       <a href="/contact/">Contact</a>
     </nav>
     <div class="nav__cta">
+      <a class="nav-search-link" href="/#search">Search</a>
       <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Menu">
         <span></span><span></span>
       </button>
@@ -132,7 +133,7 @@
       <h2>From cash, to credit cards, to DeFi</h2>
       <p>Now enters modern financial technology: By allowing us to eliminate the intermediary, it lets us have the old advantages of cash along with the modern advantages of electronic transactions. The balance of power is moving back from the government to individuals. And, as expected, the government is considering how to move that balance back to itself. To sketch a timeline:</p>
       <p class="article__image"><img src="/assets/img/articles/2022-01-13_defi-gives-financial-privacy-will-regulation-take-it-away/images/02_1a80d25b.webp" alt="" width="2000" height="680" loading="lazy" decoding="async"></p>
-      <h2>A right to use rights-protecting technologies?Possible violations of the Fourth Amendment</h2>
+      <h2>Possible violations of the Fourth Amendment</h2>
       <p>Still, a requirement that coders track who uses their code — in effect, a ban on privacy-protecting financial technologies — may well run afoul of the Fourth Amendment. That conclusion is itself a reason not to read HR 3684 as reaching coders: When there are “competing plausible interpretations of a statutory text,” “the canon of constitutional avoidance” chooses “the reasonable presumption that Congress did not intend the alternative which raises serious constitutional doubts.”[5] And that conclusion may also provide a basis for striking down any statutory provisions that are in fact construed this broadly.</p>
       <h2>Injecting third parties precisely to facilitate surveillance</h2>
       <p>To start with, if the government aims to halt the creation and spread of intermediary-less DeFi code,[6] it would be doing so specifically in order to restore the third party — not because of financial need (as when a third party historically had to exist for electronic transactions), but for the convenience of surveillance.[7] The third-party doctrine rests on the idea that “a person has no legitimate expectation of privacy in information he voluntarily turns over to third parties,” because he “assume[s] the risk that the [third party] would reveal to police the [information].”[8] If the government removes the option of a private transaction, and compels information to be handed to third parties, then the handing over is no longer truly voluntary. Nor are such people taking on the risk of disclosure: the government, by mandate, is imposing that risk on them.[9]</p>
@@ -146,7 +147,7 @@
         <p>Suppose a state required that all cars on the road have no separate trunk, specifically so that drivers would have fewer Fourth Amendment protections.</p>
       </div>
       <p>Although there is no precedent directly on point, this would probably be unconstitutional as an evasion of the ordinary Fourth Amendment rules. Just as the government cannot, for example, get around the Fifth Amendment’s ban on “be[ing] compelled in any criminal case to be a witness against [your]self” by forcing you to testify in a civil case and then using that information in a criminal case,[12] it should not be able to evade the Fourth Amendment’s privacy protection by depriving you of privacy-protecting tools.</p>
-      <h2>Constitutional rights to technologies that protect other constitutional rightsThe courts and technology</h2>
+      <h2>The courts and technology</h2>
       <p>Indeed, courts have long acknowledged that some technologies are needed to safeguard constitutional rights, and that barring their use would therefore violate those rights. For example, lower courts have held that the First Amendment includes the right to video-record government employees (such as police officers) in public places.[13] The courts started from the premise that the public has a First Amendment right to “access … information about their officials’ public activities.”[14] They therefore concluded that the First Amendment must also protect the technology required to gather that information effectively — technology that allows one to “record what there is the right for the eye to see or the ear to hear,” “corroborat[ing] or lay[ing] aside subjective impressions for objective facts.”[15]</p>
       <p>Of course, for much of the nation’s history, that kind of spontaneous video-recording was simply not technologically available, at least for ordinary laypeople. But once the technology exists, the government may not ban it and thereby force people to depend on perception unaided by technology.</p>
       <div class="article__callout">
@@ -203,9 +204,7 @@
 
     <template data-presence-slot="FOLLOW:START"></template>
     <aside class="article-follow" aria-labelledby="follow-presence-title">
-      <p class="article-follow__kicker">Follow PRESENCE</p>
-      <h2 id="follow-presence-title">New stories, without the noise.</h2>
-      <p>Follow PRESENCE on Telegram and X, or read new stories in your RSS reader.</p>
+      <h2 id="follow-presence-title">Follow Presence</h2>
       <div class="article-follow__actions">
         <a class="btn btn--grad" href="https://t.me/presencemedia" target="_blank" rel="noopener noreferrer">Join Telegram</a>
         <a class="btn btn--quiet" href="https://x.com/PresenceWeb3" target="_blank" rel="noopener noreferrer">Follow on X</a>
@@ -231,38 +230,45 @@
 
 <footer class="footer">
   <div class="wrap footer__inner">
-    <div class="footer__col footer__brand">
+    <div class="footer__brand">
       <a class="brand" href="/">
-        <img class="brand__mark" src="/assets/img/presence-logo.webp" alt="" decoding="async">
+        <img class="brand__mark" src="/assets/img/presence-logo.webp" width="32" height="32" alt="" loading="lazy" decoding="async">
         <span class="brand__word">PRESENCE</span>
       </a>
-      <p>Understand what is coming, and how it gets built.</p>
+      <p>Independent reporting on crypto markets, technology and the companies behind them.</p>
+      <p class="footer__disclosure">Market coverage is for general information. Investment decisions are the reader’s own.</p>
     </div>
-    <div class="footer__col">
-      <h4>Sections</h4>
+    <nav aria-label="Footer sections">
+      <h2>Sections</h2>
       <ul>
         <li><a href="/news/">News</a></li>
         <li><a href="/crypto/">Crypto</a></li>
         <li><a href="/technology/">Technology</a></li>
         <li><a href="/companies/">Companies</a></li>
       </ul>
-    </div>
-    <div class="footer__col">
-      <h4>PRESENCE</h4>
+    </nav>
+    <nav aria-label="Newsroom">
+      <h2>Newsroom</h2>
       <ul>
-        <li><a href="/about/">About</a></li>
-        <li><a href="/contact/">Contact</a></li>
+        <li><a href="/about/">About Presence</a></li>
+        <li><a href="/contact/">Tips &amp; corrections</a></li>
+        <li><a href="/contact/?reason=advertising#contact-form">Advertise with us</a></li>
+        <li><a href="/mcp/">MCP server</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="wrap footer__legal">
+    <span>&copy; <span data-year>2026</span> PRESENCE | All Rights Reserved.</span>
+    <nav aria-label="Follow Presence">
+      <ul>
         <li><a href="https://t.me/presencemedia" target="_blank" rel="noopener noreferrer">Telegram</a></li>
         <li><a href="https://x.com/PresenceWeb3" target="_blank" rel="noopener noreferrer">X</a></li>
         <li><a href="/feed.xml">RSS</a></li>
       </ul>
-    </div>
-  </div>
-  <div class="wrap footer__legal">
-    <span>&copy; <span data-year>2026</span> PRESENCE | All Rights Reserved.</span>
+    </nav>
   </div>
 </footer>
 
-<script src="/assets/js/site.js?v=c946a4acb4a92268"></script>
+<script src="/assets/js/site.js?v=bb552de411aac570"></script>
 </body>
 </html>

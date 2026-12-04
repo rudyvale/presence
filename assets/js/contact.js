@@ -9,6 +9,12 @@
 
   const submitButton = form.querySelector('[type="submit"]');
   const fields = ["name", "email", "reason", "subject", "message"].map((name) => form.elements.namedItem(name));
+  const reasonSelect = form.elements.namedItem("reason");
+  const requestedReason = new URLSearchParams(location.search).get("reason")?.toLowerCase();
+  if (requestedReason && reasonSelect instanceof HTMLSelectElement && !reasonSelect.value) {
+    const option = Array.from(reasonSelect.options).find((item) => item.value.toLowerCase() === requestedReason);
+    if (option) option.selected = true;
+  }
   let submissionVersion = 0;
 
   const clearFeedback = () => {

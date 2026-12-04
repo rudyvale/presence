@@ -13,7 +13,7 @@
 <meta property="og:description" content="Contact PRESENCE with a news tip, correction, partnership request, press inquiry, or general question.">
 <link rel="icon" href="/assets/img/presence-icon.png" type="image/png">
 <link rel="stylesheet" href="/assets/css/fonts.css?v=6b18cb5c4169e6e4">
-<link rel="stylesheet" href="/assets/css/site.css?v=8b0f5911c5ae3bdd">
+<link rel="stylesheet" href="/assets/css/site.css?v=75c3cdb80ca9a0df">
 <template data-presence-slot="SEO:START"></template>
 <link rel="canonical" href="https://presence.news/contact/">
 <link rel="alternate" type="application/rss+xml" title="PRESENCE RSS" href="https://presence.news/feed.xml">
@@ -93,13 +93,13 @@
       <a href="/crypto/">Crypto</a>
       <a href="/technology/">Technology</a>
       <a href="/companies/">Companies</a>
-      <a class="nav-search-link" href="/#search">Search</a>
       <a href="/mcp/">MCP</a>
 
       <a href="/about/">About</a>
       <a href="/contact/" aria-current="page">Contact</a>
     </nav>
     <div class="nav__cta">
+      <a class="nav-search-link" href="/#search">Search</a>
       <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Menu">
         <span></span><span></span>
       </button>
@@ -131,6 +131,7 @@
               <option value="" selected disabled>Select a reason</option>
               <option>News tip</option>
               <option>Correction</option>
+              <option>Advertising</option>
               <option>Partnership</option>
               <option>Press inquiry</option>
               <option>General question</option>
@@ -168,39 +169,46 @@
 
 <footer class="footer">
   <div class="wrap footer__inner">
-    <div class="footer__col footer__brand">
+    <div class="footer__brand">
       <a class="brand" href="/">
-        <img class="brand__mark" src="/assets/img/presence-logo.webp" alt="" decoding="async">
+        <img class="brand__mark" src="/assets/img/presence-logo.webp" width="32" height="32" alt="" loading="lazy" decoding="async">
         <span class="brand__word">PRESENCE</span>
       </a>
-      <p>Understand what is coming, and how it gets built.</p>
+      <p>Independent reporting on crypto markets, technology and the companies behind them.</p>
+      <p class="footer__disclosure">Market coverage is for general information. Investment decisions are the reader’s own.</p>
     </div>
-    <div class="footer__col">
-      <h4>Sections</h4>
+    <nav aria-label="Footer sections">
+      <h2>Sections</h2>
       <ul>
         <li><a href="/news/">News</a></li>
         <li><a href="/crypto/">Crypto</a></li>
         <li><a href="/technology/">Technology</a></li>
         <li><a href="/companies/">Companies</a></li>
       </ul>
-    </div>
-    <div class="footer__col">
-      <h4>PRESENCE</h4>
+    </nav>
+    <nav aria-label="Newsroom">
+      <h2>Newsroom</h2>
       <ul>
-        <li><a href="/about/">About</a></li>
-        <li><a href="/contact/" aria-current="page">Contact</a></li>
+        <li><a href="/about/">About Presence</a></li>
+        <li><a href="/contact/" aria-current="page">Tips &amp; corrections</a></li>
+        <li><a href="/contact/?reason=advertising#contact-form">Advertise with us</a></li>
+        <li><a href="/mcp/">MCP server</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="wrap footer__legal">
+    <span>&copy; <span data-year>2026</span> PRESENCE | All Rights Reserved.</span>
+    <nav aria-label="Follow Presence">
+      <ul>
         <li><a href="https://t.me/presencemedia" target="_blank" rel="noopener noreferrer">Telegram</a></li>
         <li><a href="https://x.com/PresenceWeb3" target="_blank" rel="noopener noreferrer">X</a></li>
         <li><a href="/feed.xml">RSS</a></li>
       </ul>
-    </div>
-  </div>
-  <div class="wrap footer__legal">
-    <span>&copy; <span data-year>2026</span> PRESENCE | All Rights Reserved.</span>
+    </nav>
   </div>
 </footer>
 
-<script src="/assets/js/site.js?v=c946a4acb4a92268"></script>
-<script src="/assets/js/contact.js?v=83624464fc213a10"></script>
+<script src="/assets/js/site.js?v=bb552de411aac570"></script>
+<script src="/assets/js/contact.js?v=20908e42a88670cb"></script>
 </body>
 </html>
