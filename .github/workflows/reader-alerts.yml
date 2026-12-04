@@ -1,0 +1,53 @@
+name: Reader alerts
+
+on:
+  workflow_run:
+    workflows: [Publish validated reports]
+    branches: [main]
+    types: [completed]
+  schedule:
+    - cron: '24,54 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: presence-reader-alert-delivery
+  cancel-in-progress: false
+
+jobs:
+  deliver:
+    if: github.ref == 'refs/heads/main' && (github.event_name != 'workflow_run' || (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.head_repository.full_name == github.repository))
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+      - name: Check reader alerts configuration
+        id: alerts
+        env:
+          HAS_SENDER: ${{ secrets.PRESENCE_ONESIGNAL_API_KEY != '' }}
+        run: |
+          python - <<'PY'
+          import json, os
+          from pathlib import Path
+          config = Path("assets/data/push-alerts.json")
+          enabled = os.environ["HAS_SENDER"] == "true" and config.is_file() and bool(json.loads(config.read_text()).get("appId"))
+          with open(os.environ["GITHUB_OUTPUT"], "a") as output:
+              print(f"enabled={str(enabled).lower()}", file=output)
+          PY
+      - name: Open publishing services
+        if: steps.alerts.outputs.enabled == 'true'
+        env:
+          PUBLISHING_KEY: ${{ secrets.PUBLISHING_KEY }}
+        run: |
+          python -m pip install --quiet cryptography==46.0.3
+          python .github/site_services.py restore
+      - name: Deliver new live news
+        if: steps.alerts.outputs.enabled == 'true'
+        env:
+          PRESENCE_ONESIGNAL_APP_ID: ${{ vars.PRESENCE_ONESIGNAL_APP_ID }}
+          PRESENCE_ONESIGNAL_API_KEY: ${{ secrets.PRESENCE_ONESIGNAL_API_KEY }}
+        run: python scripts/reader_alert_delivery.py

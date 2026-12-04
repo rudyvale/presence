@@ -4,512 +4,513 @@
     <title>PRESENCE</title>
     <link>https://presence.news/</link>
     <atom:link href="https://presence.news/feed.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
     <description>Technology, crypto, science, and the companies shaping what comes next.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 04 Dec 2026 00:00:00 GMT</lastBuildDate>
-    <item>
-      <title>OpenAI Halts Crypto Research Amid Quantum Threat Fears</title>
-      <link>https://presence.news/articles/2026-12-04_openai-halts-crypto-research-amid-quantum-threat-fears-abc44633bc/</link>
-      <guid isPermaLink="false">presence:articles/2026-12-04_openai-halts-crypto-research-amid-quantum-threat-fears-abc44633bc</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
-      <description>OpenAI restricts internal AI research into cryptography to prevent potential breakthroughs that could compromise Bitcoin and Ethereum security.</description>
-    </item>
+    <lastBuildDate>Fri, 04 Dec 2026 15:01:31 GMT</lastBuildDate>
     <item>
       <title>Polygon Labs Integrates Base Network into Open Money Stack for Cross-Border Settlements</title>
       <link>https://presence.news/articles/2026-12-04_polygon-labs-integrates-base-network-into-open-money-stack-for-cr-9237798a5e/</link>
       <guid isPermaLink="false">presence:articles/2026-12-04_polygon-labs-integrates-base-network-into-open-money-stack-for-cr-9237798a5e</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Fri, 04 Dec 2026 15:01:31 GMT</pubDate>
       <description>Polygon Labs has launched its Open Money Stack on Coinbase's Base network, enabling businesses to settle cross-border payments in USDC or local currency within a single integration.</description>
+    </item>
+    <item>
+      <title>OpenAI Halts Crypto Research Amid Quantum Threat Fears</title>
+      <link>https://presence.news/articles/2026-12-04_openai-halts-crypto-research-amid-quantum-threat-fears-abc44633bc/</link>
+      <guid isPermaLink="false">presence:articles/2026-12-04_openai-halts-crypto-research-amid-quantum-threat-fears-abc44633bc</guid>
+      <pubDate>Fri, 04 Dec 2026 07:00:51 GMT</pubDate>
+      <description>OpenAI restricts internal AI research into cryptography to prevent potential breakthroughs that could compromise Bitcoin and Ethereum security.</description>
     </item>
     <item>
       <title>ApeChain Network Halted Following Massive Yield Mechanism Exploit</title>
       <link>https://presence.news/articles/2026-12-03_apechain-network-halted-following-massive-yield-mechanism-exploit-eb612d11a2/</link>
       <guid isPermaLink="false">presence:articles/2026-12-03_apechain-network-halted-following-massive-yield-mechanism-exploit-eb612d11a2</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Thu, 03 Dec 2026 15:02:46 GMT</pubDate>
       <description>ApeChain suspended operations after an attacker exploited a yield vulnerability to steal roughly $9.87 million in APE tokens, freezing only 130 million while the rest were moved to Ethereum.</description>
     </item>
     <item>
       <title>Hong Kong Advances Licensing Bill for Four New Crypto Service Categories</title>
       <link>https://presence.news/articles/2026-12-03_hong-kong-advances-licensing-bill-for-four-new-crypto-service-cat-e2f86041b5/</link>
       <guid isPermaLink="false">presence:articles/2026-12-03_hong-kong-advances-licensing-bill-for-four-new-crypto-service-cat-e2f86041b5</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Thu, 03 Dec 2026 07:02:43 GMT</pubDate>
       <description>Hong Kong introduced a bill to license four additional crypto service types, bringing dealers and custodians under a new regulatory regime with no immediate start date set.</description>
     </item>
     <item>
       <title>Binance Lists Monad with Marketing Fund and Seed Tag Restrictions</title>
       <link>https://presence.news/articles/2026-12-02_binance-lists-monad-with-marketing-fund-and-seed-tag-restrictions-da66596e29/</link>
       <guid isPermaLink="false">presence:articles/2026-12-02_binance-lists-monad-with-marketing-fund-and-seed-tag-restrictions-da66596e29</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Wed, 02 Dec 2026 15:00:36 GMT</pubDate>
       <description>Binance will list Monad on Dec. 2 with a waived fee, an 850 million MON marketing fund, and seed tag risk requirements for traders.</description>
     </item>
     <item>
       <title>Putin Targets Crypto Taxation as Russian Market Expands</title>
       <link>https://presence.news/articles/2026-12-02_putin-targets-crypto-taxation-as-russian-market-expands-6910854743/</link>
       <guid isPermaLink="false">presence:articles/2026-12-02_putin-targets-crypto-taxation-as-russian-market-expands-6910854743</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Wed, 02 Dec 2026 07:00:09 GMT</pubDate>
       <description>President Putin estimates 3.7 trillion rubles in Russian crypto investments while new tax rules and trading restrictions take effect.</description>
-    </item>
-    <item>
-      <title>Bitcoin Traders Seek Stability Above $62,200 Amid Record ETF Outflows</title>
-      <link>https://presence.news/articles/2026-12-01_bitcoin-traders-seek-stability-above-62-200-amid-record-etf-outfl-3aeca330c3/</link>
-      <guid isPermaLink="false">presence:articles/2026-12-01_bitcoin-traders-seek-stability-above-62-200-amid-record-etf-outfl-3aeca330c3</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Bitcoin traders target a close above $62,200 for stability following $5.78 billion in U.S. spot Bitcoin ETF outflows through late November.</description>
     </item>
     <item>
       <title>Sberbank Launches Regulated Crypto Pilot in Russia</title>
       <link>https://presence.news/articles/2026-12-01_sberbank-launches-regulated-crypto-pilot-in-russia-173f9c6b97/</link>
       <guid isPermaLink="false">presence:articles/2026-12-01_sberbank-launches-regulated-crypto-pilot-in-russia-173f9c6b97</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Tue, 01 Dec 2026 15:01:36 GMT</pubDate>
       <description>Russia's Sberbank completed its first pilot Bitcoin and Ethereum trades via the Moscow Exchange as it rolls out a regulated digital asset market.</description>
     </item>
     <item>
-      <title>Atoshi Bridge Drained of 201M Tokens Following Developer Phishing</title>
-      <link>https://presence.news/articles/2026-11-30_atoshi-bridge-drained-of-201m-tokens-following-developer-phishing-18675c267b/</link>
-      <guid isPermaLink="false">presence:articles/2026-11-30_atoshi-bridge-drained-of-201m-tokens-following-developer-phishing-18675c267b</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Atoshi halted trading after an attacker drained roughly 201 million ATOS tokens via a compromised bridge key linked to a developer opening a phishing link.</description>
+      <title>Bitcoin Traders Seek Stability Above $62,200 Amid Record ETF Outflows</title>
+      <link>https://presence.news/articles/2026-12-01_bitcoin-traders-seek-stability-above-62-200-amid-record-etf-outfl-3aeca330c3/</link>
+      <guid isPermaLink="false">presence:articles/2026-12-01_bitcoin-traders-seek-stability-above-62-200-amid-record-etf-outfl-3aeca330c3</guid>
+      <pubDate>Tue, 01 Dec 2026 07:01:25 GMT</pubDate>
+      <description>Bitcoin traders target a close above $62,200 for stability following $5.78 billion in U.S. spot Bitcoin ETF outflows through late November.</description>
     </item>
     <item>
       <title>Hyperliquid Rally: ETF Inclusion and Buybacks Drive Price Surge</title>
       <link>https://presence.news/articles/2026-11-30_hyperliquid-rally-etf-inclusion-and-buybacks-drive-price-surge-17660dabcb/</link>
       <guid isPermaLink="false">presence:articles/2026-11-30_hyperliquid-rally-etf-inclusion-and-buybacks-drive-price-surge-17660dabcb</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+      <pubDate>Mon, 30 Nov 2026 15:00:29 GMT</pubDate>
       <description>Hyperliquid's price jumped over 7% as investors anticipate its inclusion in Franklin Templeton's index ETF, supported by significant token buybacks.</description>
     </item>
     <item>
-      <title>ESMA to Launch Automated Crypto Register by Mid-2027</title>
-      <link>https://presence.news/articles/2026-11-29_esma-to-launch-automated-crypto-register-by-mid-2027-ee591c45c4/</link>
-      <guid isPermaLink="false">presence:articles/2026-11-29_esma-to-launch-automated-crypto-register-by-mid-2027-ee591c45c4</guid>
-      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
-      <description>ESMA plans to replace its interim MiCA crypto register with a searchable, automated online platform by mid-2027.</description>
+      <title>Atoshi Bridge Drained of 201M Tokens Following Developer Phishing</title>
+      <link>https://presence.news/articles/2026-11-30_atoshi-bridge-drained-of-201m-tokens-following-developer-phishing-18675c267b/</link>
+      <guid isPermaLink="false">presence:articles/2026-11-30_atoshi-bridge-drained-of-201m-tokens-following-developer-phishing-18675c267b</guid>
+      <pubDate>Mon, 30 Nov 2026 07:02:55 GMT</pubDate>
+      <description>Atoshi halted trading after an attacker drained roughly 201 million ATOS tokens via a compromised bridge key linked to a developer opening a phishing link.</description>
     </item>
     <item>
       <title>Tether Increases Bitdeer Stake Amid Revenue Surge and Share Price Dip</title>
       <link>https://presence.news/articles/2026-11-29_tether-increases-bitdeer-stake-amid-revenue-surge-and-share-price-34bfcadfd8/</link>
       <guid isPermaLink="false">presence:articles/2026-11-29_tether-increases-bitdeer-stake-amid-revenue-surge-and-share-price-34bfcadfd8</guid>
-      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+      <pubDate>Sun, 29 Nov 2026 15:01:58 GMT</pubDate>
       <description>Tether acquired $10 million in Bitdeer shares, raising its holding to 41.45 million as the mining firm reported record revenue but widened losses.</description>
+    </item>
+    <item>
+      <title>ESMA to Launch Automated Crypto Register by Mid-2027</title>
+      <link>https://presence.news/articles/2026-11-29_esma-to-launch-automated-crypto-register-by-mid-2027-ee591c45c4/</link>
+      <guid isPermaLink="false">presence:articles/2026-11-29_esma-to-launch-automated-crypto-register-by-mid-2027-ee591c45c4</guid>
+      <pubDate>Sun, 29 Nov 2026 07:01:20 GMT</pubDate>
+      <description>ESMA plans to replace its interim MiCA crypto register with a searchable, automated online platform by mid-2027.</description>
     </item>
     <item>
       <title>Bitcoin ETFs Hit Record Outflows as Borrowers Slash Debt</title>
       <link>https://presence.news/articles/2026-11-28_bitcoin-etfs-hit-record-outflows-as-borrowers-slash-debt-6cad785c4f/</link>
       <guid isPermaLink="false">presence:articles/2026-11-28_bitcoin-etfs-hit-record-outflows-as-borrowers-slash-debt-6cad785c4f</guid>
-      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+      <pubDate>Sat, 28 Nov 2026 15:03:13 GMT</pubDate>
       <description>U.S. spot Bitcoin ETFs saw $5.39B in November withdrawals, driven by crypto borrowers selling assets to repay loans and avoid liquidations.</description>
     </item>
     <item>
       <title>Bitcoin Recovery Threatened by Stablecoin Liquidity Drop</title>
       <link>https://presence.news/articles/2026-11-28_bitcoin-recovery-threatened-by-stablecoin-liquidity-drop-3fb2186b31/</link>
       <guid isPermaLink="false">presence:articles/2026-11-28_bitcoin-recovery-threatened-by-stablecoin-liquidity-drop-3fb2186b31</guid>
-      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+      <pubDate>Sat, 28 Nov 2026 07:02:32 GMT</pubDate>
       <description>Bitcoin's short-term price rise faces risks as the stablecoin market cap shrinks 12% in 30 days, reducing available capital to absorb selling pressure.</description>
     </item>
     <item>
       <title>Binance Recruits Capital Markets Experts for On-Chain IPO Expansion</title>
       <link>https://presence.news/articles/2026-11-27_binance-recruits-capital-markets-experts-for-on-chain-ipo-expansi-1790b6a3e1/</link>
       <guid isPermaLink="false">presence:articles/2026-11-27_binance-recruits-capital-markets-experts-for-on-chain-ipo-expansi-1790b6a3e1</guid>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
+      <pubDate>Fri, 27 Nov 2026 21:32:08 GMT</pubDate>
       <description>Binance is hiring equity specialists to build tokenized financial products that could support future on-chain initial public offerings.</description>
     </item>
     <item>
       <title>Binance Restarts Withdrawals Following $6.34 Billion Hack</title>
       <link>https://presence.news/articles/2026-11-27_binance-restarts-withdrawals-following-6-34-billion-hack-f8cd342589/</link>
       <guid isPermaLink="false">presence:articles/2026-11-27_binance-restarts-withdrawals-following-6-34-billion-hack-f8cd342589</guid>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
+      <pubDate>Fri, 27 Nov 2026 19:47:41 GMT</pubDate>
       <description>Binance has lifted its withdrawal suspension after a phased recovery, covering affected assets with company funds while some networks remain under maintenance.</description>
     </item>
     <item>
       <title>0G Foundation Faces Disclosure Scrutiny After Upbit Warning</title>
       <link>https://presence.news/articles/2026-11-24_0g-foundation-faces-disclosure-scrutiny-after-upbit-warning-9c8dbaaa22/</link>
       <guid isPermaLink="false">presence:articles/2026-11-24_0g-foundation-faces-disclosure-scrutiny-after-upbit-warning-9c8dbaaa22</guid>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
+      <pubDate>Tue, 24 Nov 2026 15:02:18 GMT</pubDate>
       <description>The 0G Foundation pledges a review of its disclosure practices after South Korean exchange Upbit designated its token an investment caution asset and suspended deposits due to concerns over material information transparency.</description>
     </item>
     <item>
       <title>Crypto Wallets Drained: Trezor and Exodus Victims Report $600K Theft</title>
       <link>https://presence.news/articles/2026-11-24_crypto-wallets-drained-trezor-and-exodus-victims-report-600k-thef-7115e3dfad/</link>
       <guid isPermaLink="false">presence:articles/2026-11-24_crypto-wallets-drained-trezor-and-exodus-victims-report-600k-thef-7115e3dfad</guid>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
+      <pubDate>Tue, 24 Nov 2026 07:01:17 GMT</pubDate>
       <description>Blockchain analysts report over $600,000 stolen from a Trezor Safe 7 and Exodus wallet on an iPhone, with funds traced to Bybit-associated addresses.</description>
     </item>
     <item>
       <title>Clapp Crypto Card Enables Direct Stablecoin Spending</title>
       <link>https://presence.news/articles/2026-11-23_clapp-crypto-card-enables-direct-stablecoin-spending-b9a4be6545/</link>
       <guid isPermaLink="false">presence:articles/2026-11-23_clapp-crypto-card-enables-direct-stablecoin-spending-b9a4be6545</guid>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
+      <pubDate>Mon, 23 Nov 2026 15:18:08 GMT</pubDate>
       <description>Clapp Finance launches a Visa card allowing users to spend USDT and USDC balances directly at merchants without prior conversion.</description>
     </item>
     <item>
       <title>ECB Opens Appia Initiative for Tokenized Deposit and Securities Trials</title>
       <link>https://presence.news/articles/2026-11-23_ecb-opens-appia-initiative-for-tokenized-deposit-and-securities-t-7b28fe0bbe/</link>
       <guid isPermaLink="false">presence:articles/2026-11-23_ecb-opens-appia-initiative-for-tokenized-deposit-and-securities-t-7b28fe0bbe</guid>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
+      <pubDate>Mon, 23 Nov 2026 07:02:28 GMT</pubDate>
       <description>The European Central Bank invites financial groups to test tokenized deposits and securities under its Appia initiative, with applications due Dec. 11.</description>
-    </item>
-    <item>
-      <title>Ethereum Surges as NFT Market Hits $33M Weekly High</title>
-      <link>https://presence.news/articles/2026-11-22_ethereum-surges-as-nft-market-hits-33m-weekly-high-c059ac5a33/</link>
-      <guid isPermaLink="false">presence:articles/2026-11-22_ethereum-surges-as-nft-market-hits-33m-weekly-high-c059ac5a33</guid>
-      <pubDate>Sun, 22 Nov 2026 00:00:00 GMT</pubDate>
-      <description>NFT sales rose 3.88% to $33 million in seven days through Nov. 21, with Ethereum leading blockchains and a Bitcoin collectible fetching the week's highest price.</description>
     </item>
     <item>
       <title>MoldyRoost Campaign Exploits iPhones to Steal Crypto Wallets Across 47 Nations</title>
       <link>https://presence.news/articles/2026-11-22_moldyroost-campaign-exploits-iphones-to-steal-crypto-wallets-acro-748ce36ee4/</link>
       <guid isPermaLink="false">presence:articles/2026-11-22_moldyroost-campaign-exploits-iphones-to-steal-crypto-wallets-acro-748ce36ee4</guid>
-      <pubDate>Sun, 22 Nov 2026 00:00:00 GMT</pubDate>
+      <pubDate>Sun, 22 Nov 2026 16:22:11 GMT</pubDate>
       <description>Security firm Confiant identified a malicious ad operation called MoldyRoost that exploited vulnerable iPhones in over 47 countries to steal cryptocurrency wallet recovery phrases and personal data without requiring user interaction.</description>
+    </item>
+    <item>
+      <title>Ethereum Surges as NFT Market Hits $33M Weekly High</title>
+      <link>https://presence.news/articles/2026-11-22_ethereum-surges-as-nft-market-hits-33m-weekly-high-c059ac5a33/</link>
+      <guid isPermaLink="false">presence:articles/2026-11-22_ethereum-surges-as-nft-market-hits-33m-weekly-high-c059ac5a33</guid>
+      <pubDate>Sun, 22 Nov 2026 07:01:54 GMT</pubDate>
+      <description>NFT sales rose 3.88% to $33 million in seven days through Nov. 21, with Ethereum leading blockchains and a Bitcoin collectible fetching the week's highest price.</description>
     </item>
     <item>
       <title>Hong Kong Bill Penalizes Fake Crypto License Claims</title>
       <link>https://presence.news/articles/2026-11-21_hong-kong-bill-penalizes-fake-crypto-license-claims-b4d20225c7/</link>
       <guid isPermaLink="false">presence:articles/2026-11-21_hong-kong-bill-penalizes-fake-crypto-license-claims-b4d20225c7</guid>
-      <pubDate>Sat, 21 Nov 2026 00:00:00 GMT</pubDate>
+      <pubDate>Sat, 21 Nov 2026 15:00:51 GMT</pubDate>
       <description>Hong Kong's new crypto bill introduces prison terms and fines for falsely claiming license applications or unauthorized use of regulated titles.</description>
     </item>
     <item>
       <title>Solana Retreats Amid ETF Inflow Reversal</title>
       <link>https://presence.news/articles/2026-11-21_solana-retreats-amid-etf-inflow-reversal-8443798358/</link>
       <guid isPermaLink="false">presence:articles/2026-11-21_solana-retreats-amid-etf-inflow-reversal-8443798358</guid>
-      <pubDate>Sat, 21 Nov 2026 00:00:00 GMT</pubDate>
+      <pubDate>Sat, 21 Nov 2026 07:03:12 GMT</pubDate>
       <description>Solana dropped 6.1% to $68.68 on Nov. 20, erasing recent gains despite a brief surge in U.S. spot ETF inflows earlier that week.</description>
     </item>
     <item>
       <title>Deribit Restarts Trading Following Scheduled Patch and Market Disruption</title>
       <link>https://presence.news/articles/2026-11-20_deribit-restarts-trading-following-scheduled-patch-and-market-dis-b4e4472b3a/</link>
       <guid isPermaLink="false">presence:articles/2026-11-20_deribit-restarts-trading-following-scheduled-patch-and-market-dis-b4e4472b3a</guid>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
+      <pubDate>Fri, 20 Nov 2026 18:56:47 GMT</pubDate>
       <description>Deribit resumed trading on Nov. 20 after a scheduled security patch caused an outage affecting crypto perpetuals, equity-linked contracts, and transfers.</description>
     </item>
     <item>
       <title>Solana Tokenized Equities Surge Past $1 Billion Mark Amid Institutional Expansion</title>
       <link>https://presence.news/articles/2026-11-20_solana-tokenized-equities-surge-past-1-billion-mark-amid-institut-8fdee36847/</link>
       <guid isPermaLink="false">presence:articles/2026-11-20_solana-tokenized-equities-surge-past-1-billion-mark-amid-institut-8fdee36847</guid>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
+      <pubDate>Fri, 20 Nov 2026 07:01:33 GMT</pubDate>
       <description>Tokenized equities on Solana reached $1.22 billion in circulating value by November 2026, nearly doubling October levels as firms like Ondo and Securitize expand offerings.</description>
     </item>
     <item>
       <title>Russia Authorizes 30 Crypto Firms as EU Prepares Sanctions</title>
       <link>https://presence.news/articles/2026-11-19_russia-authorizes-30-crypto-firms-as-eu-prepares-sanctions-b82bcfbe19/</link>
       <guid isPermaLink="false">presence:articles/2026-11-19_russia-authorizes-30-crypto-firms-as-eu-prepares-sanctions-b82bcfbe19</guid>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
+      <pubDate>Thu, 19 Nov 2026 15:02:59 GMT</pubDate>
       <description>Russia's central bank registered 30 crypto operators for retail trading while the EU prepares new sanctions targeting Russian banks and digital assets.</description>
     </item>
     <item>
       <title>Stablecoin Reserves Plummet $16 Billion Amid Bitcoin Slump</title>
       <link>https://presence.news/articles/2026-11-19_stablecoin-reserves-plummet-16-billion-amid-bitcoin-slump-c290609a62/</link>
       <guid isPermaLink="false">presence:articles/2026-11-19_stablecoin-reserves-plummet-16-billion-amid-bitcoin-slump-c290609a62</guid>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
+      <pubDate>Thu, 19 Nov 2026 07:02:22 GMT</pubDate>
       <description>Global stablecoin supply dropped approximately $16 billion in thirty days as falling crypto prices and higher interest rates drove traders to redeem tokens for cash.</description>
     </item>
     <item>
       <title>Coinbase Unveils ChatGPT Trading Plugin with Mandatory User Approval</title>
       <link>https://presence.news/articles/2026-11-18_coinbase-unveils-chatgpt-trading-plugin-with-mandatory-user-appro-a8f2fcd0b0/</link>
       <guid isPermaLink="false">presence:articles/2026-11-18_coinbase-unveils-chatgpt-trading-plugin-with-mandatory-user-appro-a8f2fcd0b0</guid>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
+      <pubDate>Wed, 18 Nov 2026 15:01:02 GMT</pubDate>
       <description>Coinbase launched a ChatGPT plugin on Nov. 17 allowing US customers to trade stocks, crypto, and derivatives via conversation while requiring explicit approval for every order.</description>
     </item>
     <item>
       <title>Monero FCMP++ Upgrade Passes zkSecurity Audit with No Critical Flaws</title>
       <link>https://presence.news/articles/2026-11-18_monero-fcmp-upgrade-passes-zksecurity-audit-with-no-critical-flaw-436b36f7f2/</link>
       <guid isPermaLink="false">presence:articles/2026-11-18_monero-fcmp-upgrade-passes-zksecurity-audit-with-no-critical-flaw-436b36f7f2</guid>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
+      <pubDate>Wed, 18 Nov 2026 07:00:29 GMT</pubDate>
       <description>Monero's upcoming FCMP++ upgrade has successfully cleared a zkSecurity audit, finding no high or medium severity vulnerabilities in its Generalized Bulletproofs implementation.</description>
     </item>
     <item>
       <title>Intesa Sanpaolo Shifts Crypto Strategy: Boosting XRP and Solana While Trimming Bitcoin</title>
       <link>https://presence.news/articles/2026-11-17_intesa-sanpaolo-shifts-crypto-strategy-boosting-xrp-and-solana-wh-26fd855619/</link>
       <guid isPermaLink="false">presence:articles/2026-11-17_intesa-sanpaolo-shifts-crypto-strategy-boosting-xrp-and-solana-wh-26fd855619</guid>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 GMT</pubDate>
+      <pubDate>Tue, 17 Nov 2026 15:02:57 GMT</pubDate>
       <description>Italy's Intesa Sanpaolo increased its crypto ETF portfolio to $108.56 million in Q3 2026 by adding XRP and Solana while significantly reducing Bitcoin and Ethereum positions.</description>
     </item>
     <item>
       <title>Solmate Unveils AI GPU Service on Solana Amid Corporate Restructuring</title>
       <link>https://presence.news/articles/2026-11-17_solmate-unveils-ai-gpu-service-on-solana-amid-corporate-restructu-6a80316ceb/</link>
       <guid isPermaLink="false">presence:articles/2026-11-17_solmate-unveils-ai-gpu-service-on-solana-amid-corporate-restructu-6a80316ceb</guid>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 GMT</pubDate>
+      <pubDate>Tue, 17 Nov 2026 07:02:02 GMT</pubDate>
       <description>Nasdaq-listed Solmate Infrastructure plans an asset-light AI GPU service in the UAE accepting US dollars and stablecoins, while rebranding from Brera Holdings.</description>
     </item>
     <item>
       <title>California Voters Enact Constitutional Ban on New Wealth Taxes</title>
       <link>https://presence.news/articles/2026-11-16_california-voters-enact-constitutional-ban-on-new-wealth-taxes-9cb1af2781/</link>
       <guid isPermaLink="false">presence:articles/2026-11-16_california-voters-enact-constitutional-ban-on-new-wealth-taxes-9cb1af2781</guid>
-      <pubDate>Mon, 16 Nov 2026 00:00:00 GMT</pubDate>
+      <pubDate>Mon, 16 Nov 2026 15:01:08 GMT</pubDate>
       <description>California voters approved Proposition 42, a constitutional amendment prohibiting new state taxes on personal asset ownership including crypto, while rejecting a separate billionaire wealth tax.</description>
     </item>
     <item>
       <title>Ethereum Draft Introduces Shared Payment Model for Batch Proofs</title>
       <link>https://presence.news/articles/2026-11-16_ethereum-draft-introduces-shared-payment-model-for-batch-proofs-a506ff16c1/</link>
       <guid isPermaLink="false">presence:articles/2026-11-16_ethereum-draft-introduces-shared-payment-model-for-batch-proofs-a506ff16c1</guid>
-      <pubDate>Mon, 16 Nov 2026 00:00:00 GMT</pubDate>
+      <pubDate>Mon, 16 Nov 2026 07:00:19 GMT</pubDate>
       <description>An Ethereum draft by Marchhill proposes a system where sponsors pay for batch proofs while individual transactions retain separate payments and signatures.</description>
-    </item>
-    <item>
-      <title>Crypto ETFs Face $1.53 Billion Weekly Exodus as Bitcoin Drains Lead</title>
-      <link>https://presence.news/articles/2026-11-15_crypto-etfs-face-1-53-billion-weekly-exodus-as-bitcoin-drains-lea-196f4f49e8/</link>
-      <guid isPermaLink="false">presence:articles/2026-11-15_crypto-etfs-face-1-53-billion-weekly-exodus-as-bitcoin-drains-lea-196f4f49e8</guid>
-      <pubDate>Sun, 15 Nov 2026 00:00:00 GMT</pubDate>
-      <description>US crypto ETFs tracking Bitcoin, Ethereum, Solana, Hyperliquid and Zcash recorded a combined $1.53 billion in net outflows during the trading week of Nov. 9–13.</description>
     </item>
     <item>
       <title>House Oversight Committee Pushes for Ban on Official Prediction Market Trading</title>
       <link>https://presence.news/articles/2026-11-15_house-oversight-committee-pushes-for-ban-on-official-prediction-m-8f47cbb730/</link>
       <guid isPermaLink="false">presence:articles/2026-11-15_house-oversight-committee-pushes-for-ban-on-official-prediction-m-8f47cbb730</guid>
-      <pubDate>Sun, 15 Nov 2026 00:00:00 GMT</pubDate>
+      <pubDate>Sun, 15 Nov 2026 15:02:05 GMT</pubDate>
       <description>House Oversight Chair James Comer urges Congress to restrict or ban government officials from prediction markets following a review of 1,700 documents and recent insider trading cases.</description>
     </item>
     <item>
-      <title>Fed's Collins Warns Rate Hikes May Be Needed Despite Housing Strain</title>
-      <link>https://presence.news/articles/2026-11-14_fed-s-collins-warns-rate-hikes-may-be-needed-despite-housing-stra-2a31be4cce/</link>
-      <guid isPermaLink="false">presence:articles/2026-11-14_fed-s-collins-warns-rate-hikes-may-be-needed-despite-housing-stra-2a31be4cce</guid>
-      <pubDate>Sat, 14 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Federal Reserve President Susan Collins warns that higher interest rates may be necessary to control inflation, even as they make housing less affordable and weigh on crypto markets.</description>
+      <title>Crypto ETFs Face $1.53 Billion Weekly Exodus as Bitcoin Drains Lead</title>
+      <link>https://presence.news/articles/2026-11-15_crypto-etfs-face-1-53-billion-weekly-exodus-as-bitcoin-drains-lea-196f4f49e8/</link>
+      <guid isPermaLink="false">presence:articles/2026-11-15_crypto-etfs-face-1-53-billion-weekly-exodus-as-bitcoin-drains-lea-196f4f49e8</guid>
+      <pubDate>Sun, 15 Nov 2026 07:01:53 GMT</pubDate>
+      <description>US crypto ETFs tracking Bitcoin, Ethereum, Solana, Hyperliquid and Zcash recorded a combined $1.53 billion in net outflows during the trading week of Nov. 9–13.</description>
     </item>
     <item>
       <title>Monero Miners Target Exposed SQL Servers via Weak Credentials</title>
       <link>https://presence.news/articles/2026-11-14_monero-miners-target-exposed-sql-servers-via-weak-credentials-5feb92dcd8/</link>
       <guid isPermaLink="false">presence:articles/2026-11-14_monero-miners-target-exposed-sql-servers-via-weak-credentials-5feb92dcd8</guid>
-      <pubDate>Sat, 14 Nov 2026 00:00:00 GMT</pubDate>
+      <pubDate>Sat, 14 Nov 2026 15:00:32 GMT</pubDate>
       <description>FortiGuard Labs reports attackers exploiting weak passwords on Microsoft SQL Servers to deploy Monero miners and Gh0st RAT malware.</description>
+    </item>
+    <item>
+      <title>Fed's Collins Warns Rate Hikes May Be Needed Despite Housing Strain</title>
+      <link>https://presence.news/articles/2026-11-14_fed-s-collins-warns-rate-hikes-may-be-needed-despite-housing-stra-2a31be4cce/</link>
+      <guid isPermaLink="false">presence:articles/2026-11-14_fed-s-collins-warns-rate-hikes-may-be-needed-despite-housing-stra-2a31be4cce</guid>
+      <pubDate>Sat, 14 Nov 2026 07:03:17 GMT</pubDate>
+      <description>Federal Reserve President Susan Collins warns that higher interest rates may be necessary to control inflation, even as they make housing less affordable and weigh on crypto markets.</description>
     </item>
     <item>
       <title>Jane Street Swaps Bitcoin ETFs as Holdings Surge</title>
       <link>https://presence.news/articles/2026-11-13_jane-street-swaps-bitcoin-etfs-as-holdings-surge-9557fa6b6a/</link>
       <guid isPermaLink="false">presence:articles/2026-11-13_jane-street-swaps-bitcoin-etfs-as-holdings-surge-9557fa6b6a</guid>
-      <pubDate>Fri, 13 Nov 2026 00:00:00 GMT</pubDate>
+      <pubDate>Fri, 13 Nov 2026 15:02:19 GMT</pubDate>
       <description>Jane Street boosted its Fidelity Bitcoin ETF stake to $509M while cutting BlackRock IBIT shares by nearly 19% in Q3 2026.</description>
     </item>
     <item>
       <title>Securitize and Ethena Launch $100M Liquidity Bridge for BlackRock's BUIDL</title>
       <link>https://presence.news/articles/2026-11-13_securitize-and-ethena-launch-100m-liquidity-bridge-for-blackrock-a2df0819c8/</link>
       <guid isPermaLink="false">presence:articles/2026-11-13_securitize-and-ethena-launch-100m-liquidity-bridge-for-blackrock-a2df0819c8</guid>
-      <pubDate>Fri, 13 Nov 2026 00:00:00 GMT</pubDate>
+      <pubDate>Fri, 13 Nov 2026 07:01:44 GMT</pubDate>
       <description>Securitize and Ethena launched a liquidity facility allowing eligible BlackRock BUIDL holders to swap tokens for stablecoins around the clock with up to $100 million in total capacity.</description>
-    </item>
-    <item>
-      <title>Binance Executive Yi He Promises Legal Shield for Women Targeted by Sexual Rumors</title>
-      <link>https://presence.news/articles/2026-11-12_binance-executive-yi-he-promises-legal-shield-for-women-targeted-d7732bd5c5/</link>
-      <guid isPermaLink="false">presence:articles/2026-11-12_binance-executive-yi-he-promises-legal-shield-for-women-targeted-d7732bd5c5</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Binance co-CEO Yi He pledged legal protection for female employees facing fabricated sexual rumors, citing a broader industry pattern of gender-based attacks.</description>
     </item>
     <item>
       <title>Israel Discount Bank Launches Crypto Trading Ahead of Rivals</title>
       <link>https://presence.news/articles/2026-11-12_israel-discount-bank-launches-crypto-trading-ahead-of-rivals-ca4c410a8c/</link>
       <guid isPermaLink="false">presence:articles/2026-11-12_israel-discount-bank-launches-crypto-trading-ahead-of-rivals-ca4c410a8c</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
+      <pubDate>Thu, 12 Nov 2026 15:00:49 GMT</pubDate>
       <description>Israel Discount Bank will let eligible adults trade Bitcoin and Ether via its app starting Nov. 26, waiving fees for six months while integrating tax handling.</description>
     </item>
     <item>
-      <title>Crypto Debit Cards Leave Brands Exposed to Upstream Failures</title>
-      <link>https://presence.news/articles/2026-11-11_crypto-debit-cards-leave-brands-exposed-to-upstream-failures-a6be3eee04/</link>
-      <guid isPermaLink="false">presence:articles/2026-11-11_crypto-debit-cards-leave-brands-exposed-to-upstream-failures-a6be3eee04</guid>
-      <pubDate>Wed, 11 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Recent exploits and insolvencies reveal that crypto fintech brands often lack control over shared banking infrastructure, leaving customer funds vulnerable despite strong consumer-facing brands.</description>
+      <title>Binance Executive Yi He Promises Legal Shield for Women Targeted by Sexual Rumors</title>
+      <link>https://presence.news/articles/2026-11-12_binance-executive-yi-he-promises-legal-shield-for-women-targeted-d7732bd5c5/</link>
+      <guid isPermaLink="false">presence:articles/2026-11-12_binance-executive-yi-he-promises-legal-shield-for-women-targeted-d7732bd5c5</guid>
+      <pubDate>Thu, 12 Nov 2026 07:02:53 GMT</pubDate>
+      <description>Binance co-CEO Yi He pledged legal protection for female employees facing fabricated sexual rumors, citing a broader industry pattern of gender-based attacks.</description>
     </item>
     <item>
       <title>Poland Advances Crypto Freeze Legislation in Lower House</title>
       <link>https://presence.news/articles/2026-11-11_poland-advances-crypto-freeze-legislation-in-lower-house-d37e5ed61e/</link>
       <guid isPermaLink="false">presence:articles/2026-11-11_poland-advances-crypto-freeze-legislation-in-lower-house-d37e5ed61e</guid>
-      <pubDate>Wed, 11 Nov 2026 00:00:00 GMT</pubDate>
+      <pubDate>Wed, 11 Nov 2026 15:02:06 GMT</pubDate>
       <description>Poland's lower house passed a bill freezing crypto assets for sanctioned entities by 240-202 votes, sending it to the Senate.</description>
+    </item>
+    <item>
+      <title>Crypto Debit Cards Leave Brands Exposed to Upstream Failures</title>
+      <link>https://presence.news/articles/2026-11-11_crypto-debit-cards-leave-brands-exposed-to-upstream-failures-a6be3eee04/</link>
+      <guid isPermaLink="false">presence:articles/2026-11-11_crypto-debit-cards-leave-brands-exposed-to-upstream-failures-a6be3eee04</guid>
+      <pubDate>Wed, 11 Nov 2026 07:01:27 GMT</pubDate>
+      <description>Recent exploits and insolvencies reveal that crypto fintech brands often lack control over shared banking infrastructure, leaving customer funds vulnerable despite strong consumer-facing brands.</description>
     </item>
     <item>
       <title>Memecoin Laundering and Frozen Assets in the Binance Hack</title>
       <link>https://presence.news/articles/2026-11-10_memecoin-laundering-and-frozen-assets-in-the-binance-hack-2e751374e9/</link>
       <guid isPermaLink="false">presence:articles/2026-11-10_memecoin-laundering-and-frozen-assets-in-the-binance-hack-2e751374e9</guid>
-      <pubDate>Tue, 10 Nov 2026 00:00:00 GMT</pubDate>
+      <pubDate>Tue, 10 Nov 2026 15:00:23 GMT</pubDate>
       <description>North Korea-linked launderers used throwaway memecoins to move $430,000 from the $6.4 billion Binance hack while over $2.85 billion remains frozen.</description>
     </item>
     <item>
       <title>TRON Hits 413 Million Accounts Amid Mixed DeFi Performance</title>
       <link>https://presence.news/articles/2026-11-10_tron-hits-413-million-accounts-amid-mixed-defi-performance-58641e5f0d/</link>
       <guid isPermaLink="false">presence:articles/2026-11-10_tron-hits-413-million-accounts-amid-mixed-defi-performance-58641e5f0d</guid>
-      <pubDate>Tue, 10 Nov 2026 00:00:00 GMT</pubDate>
+      <pubDate>Tue, 10 Nov 2026 11:43:56 GMT</pubDate>
       <description>TRON surpassed 413 million total accounts on November 8, averaging 4.52 million daily active addresses and $24.86 billion in USDT transfers while DeFi TVL fell to $4.96 billion.</description>
     </item>
     <item>
       <title>Binance Dismisses ShinyHunters Data Breach Claims as Likely Scam</title>
       <link>https://presence.news/articles/2026-11-09_binance-dismisses-shinyhunters-data-breach-claims-as-likely-scam-4d8de9e3be/</link>
       <guid isPermaLink="false">presence:articles/2026-11-09_binance-dismisses-shinyhunters-data-breach-claims-as-likely-scam-4d8de9e3be</guid>
-      <pubDate>Mon, 09 Nov 2026 00:00:00 GMT</pubDate>
+      <pubDate>Mon, 09 Nov 2026 16:41:19 GMT</pubDate>
       <description>Binance rejects allegations of a 335 million record breach by ShinyHunters, citing technical inconsistencies and suggesting the data likely stems from infostealer malware.</description>
     </item>
     <item>
       <title>Bitcoin Struggles Near $76K as ETF Outflows Mount</title>
       <link>https://presence.news/articles/2026-11-09_bitcoin-struggles-near-76k-as-etf-outflows-mount-037761e0e1/</link>
       <guid isPermaLink="false">presence:articles/2026-11-09_bitcoin-struggles-near-76k-as-etf-outflows-mount-037761e0e1</guid>
-      <pubDate>Mon, 09 Nov 2026 00:00:00 GMT</pubDate>
+      <pubDate>Mon, 09 Nov 2026 07:01:30 GMT</pubDate>
       <description>Bitcoin trades near $76,000 on Nov. 7 despite weak momentum and significant U.S. spot ETF withdrawals totaling over $1.28 billion this week.</description>
-    </item>
-    <item>
-      <title>Blockworks Staff Exodus Coincides with Strategic Pivot to AI Products</title>
-      <link>https://presence.news/articles/2026-11-08_blockworks-staff-exodus-coincides-with-strategic-pivot-to-ai-prod-72385361fc/</link>
-      <guid isPermaLink="false">presence:articles/2026-11-08_blockworks-staff-exodus-coincides-with-strategic-pivot-to-ai-prod-72385361fc</guid>
-      <pubDate>Sun, 08 Nov 2026 00:00:00 GMT</pubDate>
-      <description>At least seven employees left crypto data firm Blockworks in October and November as the company shifted focus toward AI product development.</description>
     </item>
     <item>
       <title>Kalshi Midterm Volume Surges Amid High Prediction Accuracy</title>
       <link>https://presence.news/articles/2026-11-08_kalshi-midterm-volume-surges-amid-high-prediction-accuracy-3470a90329/</link>
       <guid isPermaLink="false">presence:articles/2026-11-08_kalshi-midterm-volume-surges-amid-high-prediction-accuracy-3470a90329</guid>
-      <pubDate>Sun, 08 Nov 2026 00:00:00 GMT</pubDate>
+      <pubDate>Sun, 08 Nov 2026 15:00:40 GMT</pubDate>
       <description>Kalshi reported over $2.5 billion in midterm trading volume with a 98.2% winner-prediction accuracy rate as Democrats won most resolved races.</description>
     </item>
     <item>
-      <title>Crypto ETFs Retreat $530M Amid Shift to Hedging Strategies</title>
-      <link>https://presence.news/articles/2026-11-07_crypto-etfs-retreat-530m-amid-shift-to-hedging-strategies-61458e28af/</link>
-      <guid isPermaLink="false">presence:articles/2026-11-07_crypto-etfs-retreat-530m-amid-shift-to-hedging-strategies-61458e28af</guid>
-      <pubDate>Sat, 07 Nov 2026 00:00:00 GMT</pubDate>
-      <description>U.S. crypto ETFs saw $530M outflows on Nov. 5, with AMINA Bank's Andreja Cobeljic citing a shift toward hedging and institutional rotation as potential recovery signals.</description>
+      <title>Blockworks Staff Exodus Coincides with Strategic Pivot to AI Products</title>
+      <link>https://presence.news/articles/2026-11-08_blockworks-staff-exodus-coincides-with-strategic-pivot-to-ai-prod-72385361fc/</link>
+      <guid isPermaLink="false">presence:articles/2026-11-08_blockworks-staff-exodus-coincides-with-strategic-pivot-to-ai-prod-72385361fc</guid>
+      <pubDate>Sun, 08 Nov 2026 07:15:12 GMT</pubDate>
+      <description>At least seven employees left crypto data firm Blockworks in October and November as the company shifted focus toward AI product development.</description>
     </item>
     <item>
       <title>NFT Market Slips as Courtyard Dominates Sales Despite Platform Shifts</title>
       <link>https://presence.news/articles/2026-11-07_nft-market-slips-as-courtyard-dominates-sales-despite-platform-sh-9141e1beda/</link>
       <guid isPermaLink="false">presence:articles/2026-11-07_nft-market-slips-as-courtyard-dominates-sales-despite-platform-sh-9141e1beda</guid>
-      <pubDate>Sat, 07 Nov 2026 00:00:00 GMT</pubDate>
+      <pubDate>Sat, 07 Nov 2026 15:02:12 GMT</pubDate>
       <description>Global NFT sales dropped 19.61% to $32.05 million over seven days, with Courtyard leading collections and Ethereum outperforming other chains.</description>
+    </item>
+    <item>
+      <title>Crypto ETFs Retreat $530M Amid Shift to Hedging Strategies</title>
+      <link>https://presence.news/articles/2026-11-07_crypto-etfs-retreat-530m-amid-shift-to-hedging-strategies-61458e28af/</link>
+      <guid isPermaLink="false">presence:articles/2026-11-07_crypto-etfs-retreat-530m-amid-shift-to-hedging-strategies-61458e28af</guid>
+      <pubDate>Sat, 07 Nov 2026 07:01:39 GMT</pubDate>
+      <description>U.S. crypto ETFs saw $530M outflows on Nov. 5, with AMINA Bank's Andreja Cobeljic citing a shift toward hedging and institutional rotation as potential recovery signals.</description>
     </item>
     <item>
       <title>Binance Initiates Lengthy Arbitrum Governance Vote to Recover Stolen Assets</title>
       <link>https://presence.news/articles/2026-11-06_binance-initiates-lengthy-arbitrum-governance-vote-to-recover-sto-62f2c2e449/</link>
       <guid isPermaLink="false">presence:articles/2026-11-06_binance-initiates-lengthy-arbitrum-governance-vote-to-recover-sto-62f2c2e449</guid>
-      <pubDate>Fri, 06 Nov 2026 00:00:00 GMT</pubDate>
+      <pubDate>Fri, 06 Nov 2026 15:00:46 GMT</pubDate>
       <description>Binance has requested a seven-week governance process on Arbitrum to release 8,426 ETH and 74.56 million ARB frozen following a hot-wallet exploit.</description>
     </item>
     <item>
       <title>Bitcoin Dips Below $80k as Robust US Jobs Data Complicates Fed Rate Cut Hopes</title>
       <link>https://presence.news/articles/2026-11-06_bitcoin-dips-below-80k-as-robust-us-jobs-data-complicates-fed-rat-f30a2e82f9/</link>
       <guid isPermaLink="false">presence:articles/2026-11-06_bitcoin-dips-below-80k-as-robust-us-jobs-data-complicates-fed-rat-f30a2e82f9</guid>
-      <pubDate>Fri, 06 Nov 2026 00:00:00 GMT</pubDate>
+      <pubDate>Fri, 06 Nov 2026 07:00:07 GMT</pubDate>
       <description>Bitcoin fell below $80,000 after US jobless claims hit a 57-year low, raising doubts about further Federal Reserve interest rate cuts.</description>
     </item>
     <item>
       <title>Coinbase Reassures Clients Amid Binance Hack Fallout</title>
       <link>https://presence.news/articles/2026-11-05_coinbase-reassures-clients-amid-binance-hack-fallout-20019a7030/</link>
       <guid isPermaLink="false">presence:articles/2026-11-05_coinbase-reassures-clients-amid-binance-hack-fallout-20019a7030</guid>
-      <pubDate>Thu, 05 Nov 2026 00:00:00 GMT</pubDate>
+      <pubDate>Thu, 05 Nov 2026 15:02:05 GMT</pubDate>
       <description>Coinbase states its systems remain unaffected by the $6.34B Binance hack, citing that over 99% of customer assets are secured in cold storage.</description>
     </item>
     <item>
       <title>New Congress Faces Stalled CLARITY Act Amid Parallel Regulatory Moves</title>
       <link>https://presence.news/articles/2026-11-05_new-congress-faces-stalled-clarity-act-amid-parallel-regulatory-m-f8d4ed2be3/</link>
       <guid isPermaLink="false">presence:articles/2026-11-05_new-congress-faces-stalled-clarity-act-amid-parallel-regulatory-m-f8d4ed2be3</guid>
-      <pubDate>Thu, 05 Nov 2026 00:00:00 GMT</pubDate>
+      <pubDate>Thu, 05 Nov 2026 07:01:50 GMT</pubDate>
       <description>Democrats' midterm victory leaves the stalled CLARITY Act facing a new Congress while federal regulators advance separate crypto rules.</description>
     </item>
     <item>
       <title>CFTC Clears First US Equity Perpetual Futures Amid Regulatory Debate</title>
       <link>https://presence.news/articles/2026-11-04_cftc-clears-first-us-equity-perpetual-futures-amid-regulatory-deb-4016420364/</link>
       <guid isPermaLink="false">presence:articles/2026-11-04_cftc-clears-first-us-equity-perpetual-futures-amid-regulatory-deb-4016420364</guid>
-      <pubDate>Wed, 04 Nov 2026 00:00:00 GMT</pubDate>
+      <pubDate>Wed, 04 Nov 2026 15:00:31 GMT</pubDate>
       <description>The CFTC has approved the first perpetual futures contracts for individual stocks on eligible US exchanges, marking a new chapter in regulated American equity derivatives.</description>
     </item>
     <item>
       <title>Zcash Foundation Unveils Seven Security Patches for NU7 Upgrade</title>
       <link>https://presence.news/articles/2026-11-04_zcash-foundation-unveils-seven-security-patches-for-nu7-upgrade-64c019b0fb/</link>
       <guid isPermaLink="false">presence:articles/2026-11-04_zcash-foundation-unveils-seven-security-patches-for-nu7-upgrade-64c019b0fb</guid>
-      <pubDate>Wed, 04 Nov 2026 00:00:00 GMT</pubDate>
+      <pubDate>Wed, 04 Nov 2026 07:03:15 GMT</pubDate>
       <description>The Zcash Foundation released seven security fixes in Zebra 7.0.0 ahead of the NU7 mainnet upgrade scheduled for November 5.</description>
-    </item>
-    <item>
-      <title>BlackRock Ethereum Fund Sees Major Outflows as Competitors Struggle</title>
-      <link>https://presence.news/articles/2026-11-03_blackrock-ethereum-fund-sees-major-outflows-as-competitors-strugg-e22dfca7db/</link>
-      <guid isPermaLink="false">presence:articles/2026-11-03_blackrock-ethereum-fund-sees-major-outflows-as-competitors-strugg-e22dfca7db</guid>
-      <pubDate>Tue, 03 Nov 2026 00:00:00 GMT</pubDate>
-      <description>BlackRock's ETHA fund recorded massive monthly withdrawals of over 580K ETH, accounting for the vast majority of net outflows across tracked Ethereum ETFs.</description>
     </item>
     <item>
       <title>XRP Ledger Patches Token Minting Flaw Ahead of Nov. 4 Deadline</title>
       <link>https://presence.news/articles/2026-11-03_xrp-ledger-patches-token-minting-flaw-ahead-of-nov-4-deadline-e6d14928a2/</link>
       <guid isPermaLink="false">presence:articles/2026-11-03_xrp-ledger-patches-token-minting-flaw-ahead-of-nov-4-deadline-e6d14928a2</guid>
-      <pubDate>Tue, 03 Nov 2026 00:00:00 GMT</pubDate>
+      <pubDate>Tue, 03 Nov 2026 16:06:09 GMT</pubDate>
       <description>The XRP Ledger plans a November 4 fix for a bug allowing unauthorized token minting via delegated PaymentBurn permissions, pending validator support.</description>
+    </item>
+    <item>
+      <title>BlackRock Ethereum Fund Sees Major Outflows as Competitors Struggle</title>
+      <link>https://presence.news/articles/2026-11-03_blackrock-ethereum-fund-sees-major-outflows-as-competitors-strugg-e22dfca7db/</link>
+      <guid isPermaLink="false">presence:articles/2026-11-03_blackrock-ethereum-fund-sees-major-outflows-as-competitors-strugg-e22dfca7db</guid>
+      <pubDate>Tue, 03 Nov 2026 07:00:21 GMT</pubDate>
+      <description>BlackRock's ETHA fund recorded massive monthly withdrawals of over 580K ETH, accounting for the vast majority of net outflows across tracked Ethereum ETFs.</description>
     </item>
     <item>
       <title>Cardano Advances Quantum Security and Stablecoin Standards in November Update</title>
       <link>https://presence.news/articles/2026-11-02_cardano-advances-quantum-security-and-stablecoin-standards-in-nov-5c1f9881b2/</link>
       <guid isPermaLink="false">presence:articles/2026-11-02_cardano-advances-quantum-security-and-stablecoin-standards-in-nov-5c1f9881b2</guid>
-      <pubDate>Mon, 02 Nov 2026 00:00:00 GMT</pubDate>
+      <pubDate>Mon, 02 Nov 2026 15:02:20 GMT</pubDate>
       <description>Cardano's latest proposals introduce quantum-resistant signatures, regulated stablecoin compliance frameworks, and governance metadata clarifications.</description>
     </item>
     <item>
       <title>Pi Network Unveils Developer Tools Ahead of November Summit</title>
       <link>https://presence.news/articles/2026-11-02_pi-network-unveils-developer-tools-ahead-of-november-summit-7d37e8f411/</link>
       <guid isPermaLink="false">presence:articles/2026-11-02_pi-network-unveils-developer-tools-ahead-of-november-summit-7d37e8f411</guid>
-      <pubDate>Mon, 02 Nov 2026 00:00:00 GMT</pubDate>
+      <pubDate>Mon, 02 Nov 2026 07:01:39 GMT</pubDate>
       <description>Pi Network released four updates including AI packaging and identity checks before its upcoming Ecosystem Summit.</description>
     </item>
     <item>
       <title>Bitcoin ETFs Net $440.8m Amid Binance Hack Fallout</title>
       <link>https://presence.news/articles/2026-11-01_bitcoin-etfs-net-440-8m-amid-binance-hack-fallout-1e42daf8e2/</link>
       <guid isPermaLink="false">presence:articles/2026-11-01_bitcoin-etfs-net-440-8m-amid-binance-hack-fallout-1e42daf8e2</guid>
-      <pubDate>Sun, 01 Nov 2026 00:00:00 GMT</pubDate>
+      <pubDate>Sun, 01 Nov 2026 15:00:53 GMT</pubDate>
       <description>U.S. spot Bitcoin ETFs recorded $440.8 million in net inflows through Oct. 29, led by BlackRock's IBIT, despite market volatility following a major Binance hack.</description>
     </item>
     <item>
       <title>Bitcoin Tumbles Toward $77k as Nasdaq Drops 2.9% and Gold Slides</title>
       <link>https://presence.news/articles/2026-11-01_bitcoin-tumbles-toward-77k-as-nasdaq-drops-2-9-and-gold-slides-b28c7fe68b/</link>
       <guid isPermaLink="false">presence:articles/2026-11-01_bitcoin-tumbles-toward-77k-as-nasdaq-drops-2-9-and-gold-slides-b28c7fe68b</guid>
-      <pubDate>Sun, 01 Nov 2026 00:00:00 GMT</pubDate>
+      <pubDate>Sun, 01 Nov 2026 07:03:18 GMT</pubDate>
       <description>Bitcoin fell toward $77,000 on Friday as U.S. tech stocks and gold declined, marking a potential second consecutive October loss for the cryptocurrency.</description>
     </item>
     <item>
       <title>Bitcoin ETFs Face Largest Daily Outflow Since June</title>
       <link>https://presence.news/articles/2026-10-31_bitcoin-etfs-face-largest-daily-outflow-since-june-66eb3059ba/</link>
       <guid isPermaLink="false">presence:articles/2026-10-31_bitcoin-etfs-face-largest-daily-outflow-since-june-66eb3059ba</guid>
-      <pubDate>Sat, 31 Oct 2026 00:00:00 GMT</pubDate>
+      <pubDate>Sat, 31 Oct 2026 15:02:34 GMT</pubDate>
       <description>U.S. spot Bitcoin ETFs recorded $643.2 million in net outflows on Oct. 30, their largest daily withdrawal since June.</description>
     </item>
     <item>
       <title>Tether Q3 Profit Surges as Reserve Buffer Grows Nearly Twice</title>
       <link>https://presence.news/articles/2026-10-31_tether-q3-profit-surges-as-reserve-buffer-grows-nearly-twice-5f16c747c6/</link>
       <guid isPermaLink="false">presence:articles/2026-10-31_tether-q3-profit-surges-as-reserve-buffer-grows-nearly-twice-5f16c747c6</guid>
-      <pubDate>Sat, 31 Oct 2026 00:00:00 GMT</pubDate>
+      <pubDate>Sat, 31 Oct 2026 07:02:07 GMT</pubDate>
       <description>Tether reported $1.5B third-quarter profit while rebuilding excess reserves to nearly $8B, driven by Treasury yields and stable token issuance.</description>
     </item>
     <item>
       <title>CertiK Joins Arbitrum and Robinhood Crypto to Secure Web3 Startups</title>
       <link>https://presence.news/articles/2026-10-30_certik-joins-arbitrum-and-robinhood-crypto-to-secure-web3-startup-64ddda4c3c/</link>
       <guid isPermaLink="false">presence:articles/2026-10-30_certik-joins-arbitrum-and-robinhood-crypto-to-secure-web3-startup-64ddda4c3c</guid>
-      <pubDate>Fri, 30 Oct 2026 00:00:00 GMT</pubDate>
+      <pubDate>Fri, 30 Oct 2026 15:01:05 GMT</pubDate>
       <description>CertiK partners with Arbitrum and Robinhood Crypto to offer security tools and mentorship to early-stage Web3 startups via the Arbitrum Mentorship Program.</description>
     </item>
     <item>
       <title>Frontrun Offers $50k to Acquire Struggling Blast Blockchain</title>
       <link>https://presence.news/articles/2026-10-30_frontrun-offers-50k-to-acquire-struggling-blast-blockchain-949fd09d0f/</link>
       <guid isPermaLink="false">presence:articles/2026-10-30_frontrun-offers-50k-to-acquire-struggling-blast-blockchain-949fd09d0f</guid>
-      <pubDate>Fri, 30 Oct 2026 00:00:00 GMT</pubDate>
+      <pubDate>Fri, 30 Oct 2026 07:00:44 GMT</pubDate>
       <description>Crypto platform Frontrun publicly proposed buying the financially strained Blast blockchain for an initial $50,000, though no final price or technical plan was disclosed.</description>
     </item>
     <item>
       <title>Allium Security Breach Disrupts Services for Major Financial Clients</title>
       <link>https://presence.news/articles/2026-10-29_allium-security-breach-disrupts-services-for-major-financial-clie-75dbd2f393/</link>
       <guid isPermaLink="false">presence:articles/2026-10-29_allium-security-breach-disrupts-services-for-major-financial-clie-75dbd2f393</guid>
-      <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
+      <pubDate>Thu, 29 Oct 2026 15:02:56 GMT</pubDate>
       <description>Blockchain data provider Allium confirmed an October 25 security breach affecting major financial clients, leading to API revocations, service interruptions, and ongoing data verification efforts.</description>
     </item>
     <item>
       <title>Bitcoin Braces for Potential Second Consecutive 'Downtober' Amid Weakening US Spot Demand</title>
       <link>https://presence.news/articles/2026-10-29_bitcoin-braces-for-potential-second-consecutive-downtober-amid-we-497b5e589a/</link>
       <guid isPermaLink="false">presence:articles/2026-10-29_bitcoin-braces-for-potential-second-consecutive-downtober-amid-we-497b5e589a</guid>
-      <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
+      <pubDate>Thu, 29 Oct 2026 07:00:29 GMT</pubDate>
       <description>Bitcoin faces a potential second losing October as weak U.S. spot demand offsets ETF inflows ahead of the Federal Reserve decision.</description>
-    </item>
-    <item>
-      <title>RedotPay Eyes Year-End US IPO Filing with $5B Valuation Talks</title>
-      <link>https://presence.news/articles/2026-10-28_redotpay-eyes-year-end-us-ipo-filing-with-5b-valuation-talks-65afd4c1c1/</link>
-      <guid isPermaLink="false">presence:articles/2026-10-28_redotpay-eyes-year-end-us-ipo-filing-with-5b-valuation-talks-65afd4c1c1</guid>
-      <pubDate>Wed, 28 Oct 2026 00:00:00 GMT</pubDate>
-      <description>Hong Kong-based RedotPay is considering a confidential U.S. IPO filing by year-end, with potential valuation talks reaching up to $5 billion, amid ongoing legal disputes.</description>
     </item>
     <item>
       <title>Securitize Adds Stellar as 17th Blockchain for Institutional Tokenization</title>
       <link>https://presence.news/articles/2026-10-28_securitize-adds-stellar-as-17th-blockchain-for-institutional-toke-973e900214/</link>
       <guid isPermaLink="false">presence:articles/2026-10-28_securitize-adds-stellar-as-17th-blockchain-for-institutional-toke-973e900214</guid>
-      <pubDate>Wed, 28 Oct 2026 00:00:00 GMT</pubDate>
+      <pubDate>Wed, 28 Oct 2026 15:01:28 GMT</pubDate>
       <description>Securitize announced plans to integrate the Stellar network as its 17th blockchain option for issuing regulated financial products, though no specific launch date or assets were confirmed.</description>
+    </item>
+    <item>
+      <title>RedotPay Eyes Year-End US IPO Filing with $5B Valuation Talks</title>
+      <link>https://presence.news/articles/2026-10-28_redotpay-eyes-year-end-us-ipo-filing-with-5b-valuation-talks-65afd4c1c1/</link>
+      <guid isPermaLink="false">presence:articles/2026-10-28_redotpay-eyes-year-end-us-ipo-filing-with-5b-valuation-talks-65afd4c1c1</guid>
+      <pubDate>Wed, 28 Oct 2026 07:00:45 GMT</pubDate>
+      <description>Hong Kong-based RedotPay is considering a confidential U.S. IPO filing by year-end, with potential valuation talks reaching up to $5 billion, amid ongoing legal disputes.</description>
     </item>
     <item>
       <title>Crypto Industry Unveils $176M Midterm Push via Fairshake</title>
@@ -645,11 +646,11 @@
       <description>Abstract and Blast are winding down, exposing the economic pressures facing independent Ethereum Layer 2 networks.</description>
     </item>
     <item>
-      <title>Vitalik Buterin on Building Systems People Can Trust as Fair</title>
-      <link>https://presence.news/articles/2026-09-09_credible-neutrality-guiding-principle/</link>
-      <guid isPermaLink="false">presence:2020-01-03_credible-neutrality-guiding-principle:2020-01-03</guid>
-      <pubDate>Wed, 09 Sep 2026 00:00:00 GMT</pubDate>
-      <description>Vitalik Buterin argues that mechanisms governing high-stakes outcomes must be credibly neutral, then sets out practical rules for making them fair, legible, and effective.</description>
+      <title>How Growing Companies Can Stay Close to Their Users</title>
+      <link>https://presence.news/articles/2026-09-09_user-research-as-you-grow/</link>
+      <guid isPermaLink="false">presence:future:2022-09-01_user-research-as-you-grow:2022-09-01</guid>
+      <pubDate>Wed, 09 Sep 2026 14:00:09 GMT</pubDate>
+      <description>Sprig founder and CEO Ryan Glasgow explains why the key to building successful products is understanding your users and what they want.</description>
     </item>
     <item>
       <title>Finding the Metric That Guides Your Business</title>
@@ -666,11 +667,11 @@
       <description>Product thinking is the skill of knowing what makes a product useful — and loved — by people. As with all skills, it can be nurtured and developed.</description>
     </item>
     <item>
-      <title>How Growing Companies Can Stay Close to Their Users</title>
-      <link>https://presence.news/articles/2026-09-09_user-research-as-you-grow/</link>
-      <guid isPermaLink="false">presence:future:2022-09-01_user-research-as-you-grow:2022-09-01</guid>
-      <pubDate>Wed, 09 Sep 2026 14:00:09 GMT</pubDate>
-      <description>Sprig founder and CEO Ryan Glasgow explains why the key to building successful products is understanding your users and what they want.</description>
+      <title>Vitalik Buterin on Building Systems People Can Trust as Fair</title>
+      <link>https://presence.news/articles/2026-09-09_credible-neutrality-guiding-principle/</link>
+      <guid isPermaLink="false">presence:2020-01-03_credible-neutrality-guiding-principle:2020-01-03</guid>
+      <pubDate>Wed, 09 Sep 2026 00:00:00 GMT</pubDate>
+      <description>Vitalik Buterin argues that mechanisms governing high-stakes outcomes must be credibly neutral, then sets out practical rules for making them fair, legible, and effective.</description>
     </item>
     <item>
       <title>CZ on Bitcoin’s Correction, 2027 Outlook and Corporate Adoption</title>
@@ -1338,20 +1339,6 @@
       <description>When people talk about the recent past and envision the distant future of crypto, conversation always comes back to the cycle of wealth creation and redistribution. Consciously or unconsciously, there’s an…</description>
     </item>
     <item>
-      <title>Why Esports Needs Its Own Business Model</title>
-      <link>https://presence.news/articles/2021-09-08_esports-business-models/</link>
-      <guid isPermaLink="false">presence:future:2021-09-08_esports-business-models:2021-09-08</guid>
-      <pubDate>Wed, 08 Sep 2021 07:56:52 GMT</pubDate>
-      <description>Esports are pioneering the future of sports engagement. But to succeed, they need to stop chasing the NBA and NFL.</description>
-    </item>
-    <item>
-      <title>Building Developer Tools for Messy, Evolving Systems</title>
-      <link>https://presence.news/articles/2021-09-08_the-case-for-developer-experience/</link>
-      <guid isPermaLink="false">presence:future:2021-09-08_the-case-for-developer-experience:2021-09-08</guid>
-      <pubDate>Wed, 08 Sep 2021 07:57:54 GMT</pubDate>
-      <description>How are developers supposed to manage and coordinate fast-moving, heterogeneous systems including maintenance &amp; operations — and free themselves to build?</description>
-    </item>
-    <item>
       <title>What Virtual Therapy Changes About Connection and Care</title>
       <link>https://presence.news/articles/2021-09-08_virtual-therapy-distanced-intimacy/</link>
       <guid isPermaLink="false">presence:future:2021-09-08_virtual-therapy-distanced-intimacy:2021-09-08</guid>
@@ -1366,18 +1353,25 @@
       <description>“There is broad consensus in the scientific community that wildfire behavior is changing across the American West in general, and in California in particular. … All indicators shown—wildfire occurrence, total area…</description>
     </item>
     <item>
+      <title>Building Developer Tools for Messy, Evolving Systems</title>
+      <link>https://presence.news/articles/2021-09-08_the-case-for-developer-experience/</link>
+      <guid isPermaLink="false">presence:future:2021-09-08_the-case-for-developer-experience:2021-09-08</guid>
+      <pubDate>Wed, 08 Sep 2021 07:57:54 GMT</pubDate>
+      <description>How are developers supposed to manage and coordinate fast-moving, heterogeneous systems including maintenance &amp; operations — and free themselves to build?</description>
+    </item>
+    <item>
+      <title>Why Esports Needs Its Own Business Model</title>
+      <link>https://presence.news/articles/2021-09-08_esports-business-models/</link>
+      <guid isPermaLink="false">presence:future:2021-09-08_esports-business-models:2021-09-08</guid>
+      <pubDate>Wed, 08 Sep 2021 07:56:52 GMT</pubDate>
+      <description>Esports are pioneering the future of sports engagement. But to succeed, they need to stop chasing the NBA and NFL.</description>
+    </item>
+    <item>
       <title>What the Ever Given Exposed About Global Shipping</title>
       <link>https://presence.news/articles/2021-06-24_global-shipping-infrastructure-and-ever-given/</link>
       <guid isPermaLink="false">presence:future:2021-06-24_global-shipping-infrastructure-and-ever-given:2021-06-24</guid>
       <pubDate>Thu, 24 Jun 2021 00:00:09 GMT</pubDate>
       <description>The Ever Given container ship blocked the Suez Canal in March 2021 and cost the world time and money. This is not a one-off disaster. It’s an omen of a global problem.</description>
-    </item>
-    <item>
-      <title>What Extinct Life Can Teach Us About Solving New Problems</title>
-      <link>https://presence.news/articles/2021-06-16_extinction-mining-ancient-innovation-future-solutions/</link>
-      <guid isPermaLink="false">presence:future:2021-06-16_extinction-mining-ancient-innovation-future-solutions:2021-06-16</guid>
-      <pubDate>Wed, 16 Jun 2021 00:00:19 GMT</pubDate>
-      <description>It's easy to think extinction equals failure, but in fact, past life may encode the solutions to our most pressing future problems.</description>
     </item>
     <item>
       <title>The Difficult Choices Behind Making Hybrid Work Succeed</title>
@@ -1387,18 +1381,25 @@
       <description>We will inevitably blend distributed work with in-person, but the details are much harder than they appear.</description>
     </item>
     <item>
-      <title>Rebuilding the Web Around Personal Data Privacy</title>
-      <link>https://presence.news/articles/2021-06-15_a-privacy-layer-for-the-web-can-change-everything/</link>
-      <guid isPermaLink="false">presence:future:2021-06-15_a-privacy-layer-for-the-web-can-change-everything:2021-06-15</guid>
-      <pubDate>Tue, 15 Jun 2021 00:01:12 GMT</pubDate>
-      <description>Our private lives have become a public commodity. Today, the business model of the web is to provide free services in exchange for personal data. Web services then sell this data. The user is not given a choice and…</description>
+      <title>What Extinct Life Can Teach Us About Solving New Problems</title>
+      <link>https://presence.news/articles/2021-06-16_extinction-mining-ancient-innovation-future-solutions/</link>
+      <guid isPermaLink="false">presence:future:2021-06-16_extinction-mining-ancient-innovation-future-solutions:2021-06-16</guid>
+      <pubDate>Wed, 16 Jun 2021 00:00:19 GMT</pubDate>
+      <description>It's easy to think extinction equals failure, but in fact, past life may encode the solutions to our most pressing future problems.</description>
     </item>
     <item>
-      <title>The Different Roles Tokens Play in Digital Economies</title>
-      <link>https://presence.news/articles/2021-06-15_a-taxonomy-of-tokens-distinctions-with-a-difference/</link>
-      <guid isPermaLink="false">presence:future:2021-06-15_a-taxonomy-of-tokens-distinctions-with-a-difference:2021-06-15</guid>
-      <pubDate>Tue, 15 Jun 2021 00:01:45 GMT</pubDate>
-      <description>One of the big, frequently discussed ideas of crypto is that it enables creators and communities to build their own internet-native economies. A key component of these economies is tokens, which got a bad rap during…</description>
+      <title>Measuring Productivity by Outcomes Instead of Activity</title>
+      <link>https://presence.news/articles/2021-06-15_on-workplace-productivity/</link>
+      <guid isPermaLink="false">presence:future:2021-06-15_on-workplace-productivity:2021-06-15</guid>
+      <pubDate>Tue, 15 Jun 2021 00:07:32 GMT</pubDate>
+      <description>What does it mean to be productive? At the beginning of the pandemic, when many workers went remote, some managers were tempted to start counting things — whether hours, objects, or other things. But they’re about…</description>
+    </item>
+    <item>
+      <title>A Plan to Close the Global COVID-19 Vaccine Gap</title>
+      <link>https://presence.news/articles/2021-06-15_marshall-plan-to-solve-global-vaccine-shortfall/</link>
+      <guid isPermaLink="false">presence:future:2021-06-15_marshall-plan-to-solve-global-vaccine-shortfall:2021-06-15</guid>
+      <pubDate>Tue, 15 Jun 2021 00:06:51 GMT</pubDate>
+      <description>While COVID-19 vaccinations in the U.S. are continuing apace, calls are growing for a more ambitious strategy to rapidly vaccinate the entire world, and especially in developing nations. Legal proceedings around this…</description>
     </item>
     <item>
       <title>Why Learning Together Gives Online Courses an Edge</title>
@@ -1408,11 +1409,18 @@
       <description>Consumers pay for what’s scarce. And within the crowded, cheap, content-rich world of online education, what's scarce is community.</description>
     </item>
     <item>
-      <title>Why Building a Community Requires More Than Marketing</title>
-      <link>https://presence.news/articles/2021-06-15_community-e2-89-a0-marketing-why-we-need-go-to-community-not-just-go-to-market/</link>
-      <guid isPermaLink="false">presence:future:2021-06-15_community-e2-89-a0-marketing-why-we-need-go-to-community-not-just-go-to-market:2021-06-15</guid>
-      <pubDate>Tue, 15 Jun 2021 00:01:44 GMT</pubDate>
-      <description>Community is the “new” moat (or so some have said), and it’s true: Having a community helps protect against competitor companies or products entering your territory. Whether that community is a group of power users…</description>
+      <title>Understanding the Building Blocks of Decentralized Finance</title>
+      <link>https://presence.news/articles/2021-06-15_what-is-decentralized-finance/</link>
+      <guid isPermaLink="false">presence:future:2021-06-15_what-is-decentralized-finance:2021-06-15</guid>
+      <pubDate>Tue, 15 Jun 2021 00:04:13 GMT</pubDate>
+      <description>There’s been a lot of hype, buzz, skepticism, confusion, and excitement around decentralized finance aka “DeFi,” the ecosystem of blockchain-enabled products and services that replace traditional financial…</description>
+    </item>
+    <item>
+      <title>How Software Could Reshape Legal Systems</title>
+      <link>https://presence.news/articles/2021-06-15_law-as-code/</link>
+      <guid isPermaLink="false">presence:future:2021-06-15_law-as-code:2021-06-15</guid>
+      <pubDate>Tue, 15 Jun 2021 00:03:58 GMT</pubDate>
+      <description>With software we can improve transparency, automate tedious processes, and in some cases, even avoid the need for costly lawyers altogether.</description>
     </item>
     <item>
       <title>How Creator Tokens Could Pave the Way for Community Tokens</title>
@@ -1429,11 +1437,53 @@
       <description>Every day we consume popular entertainment centered on characters. A collection of successful characters can become the foundation for a franchise — e.g. Star Wars, Marvel, Harry Potter — that can span decades, and…</description>
     </item>
     <item>
+      <title>Channeling Speculation Toward Productive Investment</title>
+      <link>https://presence.news/articles/2021-06-15_speculation-is-necessary-governments-can-help/</link>
+      <guid isPermaLink="false">presence:future:2021-06-15_speculation-is-necessary-governments-can-help:2021-06-15</guid>
+      <pubDate>Tue, 15 Jun 2021 00:01:51 GMT</pubDate>
+      <description>Instead of trying to eradicate speculative manias, we should channel investors’ innate affinity for speculation into productive ventures.</description>
+    </item>
+    <item>
+      <title>The Different Roles Tokens Play in Digital Economies</title>
+      <link>https://presence.news/articles/2021-06-15_a-taxonomy-of-tokens-distinctions-with-a-difference/</link>
+      <guid isPermaLink="false">presence:future:2021-06-15_a-taxonomy-of-tokens-distinctions-with-a-difference:2021-06-15</guid>
+      <pubDate>Tue, 15 Jun 2021 00:01:45 GMT</pubDate>
+      <description>One of the big, frequently discussed ideas of crypto is that it enables creators and communities to build their own internet-native economies. A key component of these economies is tokens, which got a bad rap during…</description>
+    </item>
+    <item>
+      <title>Why Building a Community Requires More Than Marketing</title>
+      <link>https://presence.news/articles/2021-06-15_community-e2-89-a0-marketing-why-we-need-go-to-community-not-just-go-to-market/</link>
+      <guid isPermaLink="false">presence:future:2021-06-15_community-e2-89-a0-marketing-why-we-need-go-to-community-not-just-go-to-market:2021-06-15</guid>
+      <pubDate>Tue, 15 Jun 2021 00:01:44 GMT</pubDate>
+      <description>Community is the “new” moat (or so some have said), and it’s true: Having a community helps protect against competitor companies or products entering your territory. Whether that community is a group of power users…</description>
+    </item>
+    <item>
+      <title>Fast Grants and the Case for More Flexible Science Funding</title>
+      <link>https://presence.news/articles/2021-06-15_what-we-learned-doing-fast-grants/</link>
+      <guid isPermaLink="false">presence:future:2021-06-15_what-we-learned-doing-fast-grants:2021-06-15</guid>
+      <pubDate>Tue, 15 Jun 2021 00:01:43 GMT</pubDate>
+      <description>We launched an abnormally fast source of emergency science funding during COVID-19. The results revealed flaws in current science funding models.</description>
+    </item>
+    <item>
+      <title>How Technology Changes the Rules of Global Competition</title>
+      <link>https://presence.news/articles/2021-06-15_the-world-game/</link>
+      <guid isPermaLink="false">presence:future:2021-06-15_the-world-game:2021-06-15</guid>
+      <pubDate>Tue, 15 Jun 2021 00:01:28 GMT</pubDate>
+      <description>Technology is the set of rules that now governs global shifts. The task for builders and technologists is to discover all possibilities contained therein.</description>
+    </item>
+    <item>
       <title>How Fans Help Build Enduring Entertainment Franchises</title>
       <link>https://presence.news/articles/2021-06-15_fans-drive-hit-ips/</link>
       <guid isPermaLink="false">presence:future:2021-06-15_fans-drive-hit-ips:2021-06-15</guid>
       <pubDate>Tue, 15 Jun 2021 00:01:27 GMT</pubDate>
       <description>The franchises of the future need to be designed to ensure quality and canon even when we hand over ownership to the fans.</description>
+    </item>
+    <item>
+      <title>Using Technical Indicators to Read Shifts in Market Momentum</title>
+      <link>https://presence.news/articles/2021-06-15_the-new-market-momentum-reading-the-technical-indicators/</link>
+      <guid isPermaLink="false">presence:future:2021-06-15_the-new-market-momentum-reading-the-technical-indicators:2021-06-15</guid>
+      <pubDate>Tue, 15 Jun 2021 00:01:22 GMT</pubDate>
+      <description>Given the emergence of new forms of unpredictability, mathematical indicators that can isolate breakouts and trend shifts are crucial.</description>
     </item>
     <item>
       <title>How Composable Software Creates Room for New Ideas</title>
@@ -1443,25 +1493,18 @@
       <description>While many in tech and beyond have heard of bitcoin, cryptocurrency, and the concept of a blockchain, less well-known are smart contracts, the major innovation of Ethereum. They’re programs that anyone can write and…</description>
     </item>
     <item>
-      <title>How Software Could Reshape Legal Systems</title>
-      <link>https://presence.news/articles/2021-06-15_law-as-code/</link>
-      <guid isPermaLink="false">presence:future:2021-06-15_law-as-code:2021-06-15</guid>
-      <pubDate>Tue, 15 Jun 2021 00:03:58 GMT</pubDate>
-      <description>With software we can improve transparency, automate tedious processes, and in some cases, even avoid the need for costly lawyers altogether.</description>
+      <title>Rebuilding the Web Around Personal Data Privacy</title>
+      <link>https://presence.news/articles/2021-06-15_a-privacy-layer-for-the-web-can-change-everything/</link>
+      <guid isPermaLink="false">presence:future:2021-06-15_a-privacy-layer-for-the-web-can-change-everything:2021-06-15</guid>
+      <pubDate>Tue, 15 Jun 2021 00:01:12 GMT</pubDate>
+      <description>Our private lives have become a public commodity. Today, the business model of the web is to provide free services in exchange for personal data. Web services then sell this data. The user is not given a choice and…</description>
     </item>
     <item>
-      <title>A Plan to Close the Global COVID-19 Vaccine Gap</title>
-      <link>https://presence.news/articles/2021-06-15_marshall-plan-to-solve-global-vaccine-shortfall/</link>
-      <guid isPermaLink="false">presence:future:2021-06-15_marshall-plan-to-solve-global-vaccine-shortfall:2021-06-15</guid>
-      <pubDate>Tue, 15 Jun 2021 00:06:51 GMT</pubDate>
-      <description>While COVID-19 vaccinations in the U.S. are continuing apace, calls are growing for a more ambitious strategy to rapidly vaccinate the entire world, and especially in developing nations. Legal proceedings around this…</description>
-    </item>
-    <item>
-      <title>Measuring Productivity by Outcomes Instead of Activity</title>
-      <link>https://presence.news/articles/2021-06-15_on-workplace-productivity/</link>
-      <guid isPermaLink="false">presence:future:2021-06-15_on-workplace-productivity:2021-06-15</guid>
-      <pubDate>Tue, 15 Jun 2021 00:07:32 GMT</pubDate>
-      <description>What does it mean to be productive? At the beginning of the pandemic, when many workers went remote, some managers were tempted to start counting things — whether hours, objects, or other things. But they’re about…</description>
+      <title>When Speculative Bubbles Help Coordinate Innovation</title>
+      <link>https://presence.news/articles/2021-06-15_well-behaved-bubbles-history-innovation/</link>
+      <guid isPermaLink="false">presence:future:2021-06-15_well-behaved-bubbles-history-innovation:2021-06-15</guid>
+      <pubDate>Tue, 15 Jun 2021 00:01:11 GMT</pubDate>
+      <description>The right kind of bubble brings together the right group of people at the right time — it's a coordinating mechanism that can do a surprising amount of good.</description>
     </item>
     <item>
       <title>Using Large-Scale Literature Analysis to Tackle the Replication Crisis</title>
@@ -1469,27 +1512,6 @@
       <guid isPermaLink="false">presence:future:2021-06-15_publomics-replication-crisis:2021-06-15</guid>
       <pubDate>Tue, 15 Jun 2021 00:01:10 GMT</pubDate>
       <description>One possible solution to the replication crisis is to apply big data, "omics"-like approaches to the scientific literature: aka Publomics.</description>
-    </item>
-    <item>
-      <title>Channeling Speculation Toward Productive Investment</title>
-      <link>https://presence.news/articles/2021-06-15_speculation-is-necessary-governments-can-help/</link>
-      <guid isPermaLink="false">presence:future:2021-06-15_speculation-is-necessary-governments-can-help:2021-06-15</guid>
-      <pubDate>Tue, 15 Jun 2021 00:01:51 GMT</pubDate>
-      <description>Instead of trying to eradicate speculative manias, we should channel investors’ innate affinity for speculation into productive ventures.</description>
-    </item>
-    <item>
-      <title>How Players Are Becoming Creators and Earning Through Games</title>
-      <link>https://presence.news/articles/2021-06-15_the-creator-economy-for-gaming/</link>
-      <guid isPermaLink="false">presence:future:2021-06-15_the-creator-economy-for-gaming:2021-06-15</guid>
-      <pubDate>Tue, 15 Jun 2021 00:01:01 GMT</pubDate>
-      <description>Players are finding new ways to monetize, whether by building original game worlds, selling in-game goods, or engaging with fans using new streamer tools.</description>
-    </item>
-    <item>
-      <title>Using Technical Indicators to Read Shifts in Market Momentum</title>
-      <link>https://presence.news/articles/2021-06-15_the-new-market-momentum-reading-the-technical-indicators/</link>
-      <guid isPermaLink="false">presence:future:2021-06-15_the-new-market-momentum-reading-the-technical-indicators:2021-06-15</guid>
-      <pubDate>Tue, 15 Jun 2021 00:01:22 GMT</pubDate>
-      <description>Given the emergence of new forms of unpredictability, mathematical indicators that can isolate breakouts and trend shifts are crucial.</description>
     </item>
     <item>
       <title>Why Progress in the Physical World Still Matters to Tech</title>
@@ -1506,32 +1528,11 @@
       <description>To harness the untapped power of subtraction in the future, we need to understand why we haven’t embraced it in the past.</description>
     </item>
     <item>
-      <title>How Technology Changes the Rules of Global Competition</title>
-      <link>https://presence.news/articles/2021-06-15_the-world-game/</link>
-      <guid isPermaLink="false">presence:future:2021-06-15_the-world-game:2021-06-15</guid>
-      <pubDate>Tue, 15 Jun 2021 00:01:28 GMT</pubDate>
-      <description>Technology is the set of rules that now governs global shifts. The task for builders and technologists is to discover all possibilities contained therein.</description>
-    </item>
-    <item>
-      <title>When Speculative Bubbles Help Coordinate Innovation</title>
-      <link>https://presence.news/articles/2021-06-15_well-behaved-bubbles-history-innovation/</link>
-      <guid isPermaLink="false">presence:future:2021-06-15_well-behaved-bubbles-history-innovation:2021-06-15</guid>
-      <pubDate>Tue, 15 Jun 2021 00:01:11 GMT</pubDate>
-      <description>The right kind of bubble brings together the right group of people at the right time — it's a coordinating mechanism that can do a surprising amount of good.</description>
-    </item>
-    <item>
-      <title>Understanding the Building Blocks of Decentralized Finance</title>
-      <link>https://presence.news/articles/2021-06-15_what-is-decentralized-finance/</link>
-      <guid isPermaLink="false">presence:future:2021-06-15_what-is-decentralized-finance:2021-06-15</guid>
-      <pubDate>Tue, 15 Jun 2021 00:04:13 GMT</pubDate>
-      <description>There’s been a lot of hype, buzz, skepticism, confusion, and excitement around decentralized finance aka “DeFi,” the ecosystem of blockchain-enabled products and services that replace traditional financial…</description>
-    </item>
-    <item>
-      <title>Fast Grants and the Case for More Flexible Science Funding</title>
-      <link>https://presence.news/articles/2021-06-15_what-we-learned-doing-fast-grants/</link>
-      <guid isPermaLink="false">presence:future:2021-06-15_what-we-learned-doing-fast-grants:2021-06-15</guid>
-      <pubDate>Tue, 15 Jun 2021 00:01:43 GMT</pubDate>
-      <description>We launched an abnormally fast source of emergency science funding during COVID-19. The results revealed flaws in current science funding models.</description>
+      <title>How Players Are Becoming Creators and Earning Through Games</title>
+      <link>https://presence.news/articles/2021-06-15_the-creator-economy-for-gaming/</link>
+      <guid isPermaLink="false">presence:future:2021-06-15_the-creator-economy-for-gaming:2021-06-15</guid>
+      <pubDate>Tue, 15 Jun 2021 00:01:01 GMT</pubDate>
+      <description>Players are finding new ways to monetize, whether by building original game worlds, selling in-game goods, or engaging with fans using new streamer tools.</description>
     </item>
     <item>
       <title>A Curated Guide to Understanding and Building With NFTs</title>

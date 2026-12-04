@@ -6,6 +6,7 @@ on:
     paths:
       - '.github/publishing.bin'
       - '.github/workflows/publish-reports.yml'
+      - 'feed.xml'
   schedule:
     - cron: '9,29,49 * * * *'
   workflow_dispatch:
@@ -16,6 +17,10 @@ on:
         required: false
       reader_publishable_key:
         description: Reader publishable key
+        type: string
+        required: false
+      push_app_id:
+        description: Public OneSignal App ID for native browser alerts
         type: string
         required: false
   workflow_run:
@@ -68,8 +73,10 @@ jobs:
       deploy: ${{ steps.export.outputs.ready }}
       commit: ${{ steps.export.outputs.commit }}
       articles: ${{ steps.collect.outputs.articles }}
+      feed_changed: ${{ steps.feed.outputs.changed }}
       delivery: ${{ steps.mode.outputs.mode }}
       reader_setup: ${{ steps.readers.outputs.activated }}
+      push_setup: ${{ steps.push_setup.outputs.activated }}
     steps:
       - uses: actions/checkout@v6
         with:
@@ -90,6 +97,15 @@ jobs:
           READER_PROJECT_URL: ${{ inputs.reader_project_url }}
           READER_PUBLISHABLE_KEY: ${{ inputs.reader_publishable_key }}
         run: python .github/site_services.py run connect-readers
+      - name: Connect native browser alerts
+        id: push_setup
+        if: inputs.push_app_id != '' || vars.PRESENCE_ONESIGNAL_APP_ID != ''
+        continue-on-error: ${{ inputs.push_app_id == '' }}
+        env:
+          PUSH_APP_ID: ${{ inputs.push_app_id || vars.PRESENCE_ONESIGNAL_APP_ID }}
+          PUSH_API_KEY: ${{ secrets.PRESENCE_ONESIGNAL_API_KEY }}
+          PUSH_EXPLICIT: ${{ inputs.push_app_id != '' }}
+        run: python .github/site_services.py run connect-push
       - name: Collect independently validated reports
         id: collect
         env:
@@ -109,11 +125,25 @@ jobs:
           python .github/site_services.py run publish
       - name: Check unfinished delivery
         id: delivery
-        if: steps.publish.outputs.updated != 'true' && steps.readers.outputs.activated != 'true'
+        if: steps.publish.outputs.updated != 'true' && steps.readers.outputs.activated != 'true' && steps.push_setup.outputs.activated != 'true'
         run: python .github/site_services.py run delivery
+      - name: Check for a changed RSS feed
+        id: feed
+        if: github.event_name == 'push' || steps.publish.outputs.updated == 'true' || steps.delivery.outputs.pending == 'true'
+        env:
+          PUSH_BASE: ${{ github.event.before }}
+        run: |
+          if [ -n "$PUSH_BASE" ] && git cat-file -e "$PUSH_BASE^{commit}" 2>/dev/null; then
+            paths=$(git diff --name-only "$PUSH_BASE" HEAD -- feed.xml)
+          else
+            paths=$(git diff-tree --root --no-commit-id --name-only -r HEAD -- feed.xml)
+          fi
+          if [ -n "$paths" ]; then
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
       - name: Export public site
         id: export
-        if: steps.publish.outputs.updated == 'true' || steps.delivery.outputs.pending == 'true' || steps.readers.outputs.activated == 'true'
+        if: steps.publish.outputs.updated == 'true' || steps.delivery.outputs.pending == 'true' || steps.readers.outputs.activated == 'true' || steps.feed.outputs.changed == 'true' || steps.push_setup.outputs.activated == 'true'
         run: python .github/site_services.py run export "$RUNNER_TEMP/presence-pages"
       - uses: actions/upload-pages-artifact@v4
         if: steps.export.outputs.ready == 'true' && steps.mode.outputs.mode == 'workflow'
@@ -132,7 +162,7 @@ jobs:
     needs: publish
     if: needs.publish.outputs.deploy == 'true'
     runs-on: ubuntu-24.04
-    timeout-minutes: ${{ needs.publish.outputs.reader_setup == 'true' && 18 || 10 }}
+    timeout-minutes: ${{ (needs.publish.outputs.reader_setup == 'true' || needs.publish.outputs.push_setup == 'true') && 18 || 10 }}
     permissions:
       contents: read
       pages: write
@@ -155,8 +185,8 @@ jobs:
       - uses: actions/deploy-pages@v4
         if: needs.publish.outputs.delivery == 'workflow'
         id: deployment
-      - name: Request Pages build for reader accounts
-        if: needs.publish.outputs.reader_setup == 'true' && needs.publish.outputs.delivery == 'legacy'
+      - name: Request Pages build for activated reader services
+        if: (needs.publish.outputs.reader_setup == 'true' || needs.publish.outputs.push_setup == 'true') && needs.publish.outputs.delivery == 'legacy'
         env:
           GH_TOKEN: ${{ github.token }}
           RELEASE: ${{ needs.publish.outputs.commit }}
@@ -175,6 +205,11 @@ jobs:
         env:
           EXPECTED_DEPLOYMENT_SHA: ${{ needs.publish.outputs.commit }}
         run: python .github/site_services.py run verify-readers
+      - name: Verify live browser alerts
+        if: ${{ !cancelled() && needs.publish.outputs.push_setup == 'true' }}
+        env:
+          EXPECTED_DEPLOYMENT_SHA: ${{ needs.publish.outputs.commit }}
+        run: python .github/site_services.py run verify-push
       - name: Preserve publication delivery evidence
         if: always()
         uses: actions/upload-artifact@v4
@@ -183,3 +218,8 @@ jobs:
           path: ${{ runner.temp }}/presence-delivery/delivery.bin
           if-no-files-found: ignore
           retention-days: 30
+      - name: Notify RSS subscribers
+        if: success() && needs.publish.outputs.feed_changed == 'true'
+        continue-on-error: true
+        timeout-minutes: 1
+        run: python scripts/feed_notifications.py
