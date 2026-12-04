@@ -2,6 +2,20 @@ window.PRESENCE_NEWS = [
   {
     "category": "crypto",
     "type": "NEWS",
+    "title": "Polygon Labs Integrates Base Network into Open Money Stack for Cross-Border Settlements",
+    "summary": "Polygon Labs has launched its Open Money Stack on Coinbase's Base network, enabling businesses to settle cross-border payments in USDC or local currency within a single integration.",
+    "author": "Presence Editorial",
+    "date": "2026-12-04",
+    "readingTime": "4 min read",
+    "url": "/articles/2026-12-04_polygon-labs-integrates-base-network-into-open-money-stack-for-cr-9237798a5e/",
+    "promotable": true,
+    "image": "/assets/img/articles/2026-12-04_polygon-labs-integrates-base-network-into-open-money-stack-for-cr-9237798a5e/illustration-50b25770.webp",
+    "imageAlt": "Original Presence illustration of connected digital asset networks.",
+    "imageCredit": "Illustration: Presence"
+  },
+  {
+    "category": "crypto",
+    "type": "NEWS",
     "title": "OpenAI Halts Crypto Research Amid Quantum Threat Fears",
     "summary": "OpenAI restricts internal AI research into cryptography to prevent potential breakthroughs that could compromise Bitcoin and Ethereum security.",
     "author": "Presence Editorial",
