@@ -2,6 +2,20 @@ window.PRESENCE_NEWS = [
   {
     "category": "crypto",
     "type": "NEWS",
+    "title": "Maverick Protocol Hit by Suspected $180K Exploit Across Ethereum and BNB",
+    "summary": "Decentralized finance platform Maverick Protocol reportedly suffered a security exploit involving approximately $180,000 in losses across Ethereum and BNB Smart Chain.",
+    "author": "Presence Editorial",
+    "date": "2026-12-05",
+    "readingTime": "4 min read",
+    "url": "/articles/2026-12-05_maverick-protocol-hit-by-suspected-180k-exploit-across-ethereum-a-7407e8a966/",
+    "promotable": true,
+    "image": "/assets/img/articles/2026-12-05_maverick-protocol-hit-by-suspected-180k-exploit-across-ethereum-a-7407e8a966/illustration-e382c270.webp",
+    "imageAlt": "Original Presence illustration of connected digital asset networks.",
+    "imageCredit": "Illustration: Presence"
+  },
+  {
+    "category": "crypto",
+    "type": "NEWS",
     "title": "Polygon Labs Integrates Base Network into Open Money Stack for Cross-Border Settlements",
     "summary": "Polygon Labs has launched its Open Money Stack on Coinbase's Base network, enabling businesses to settle cross-border payments in USDC or local currency within a single integration.",
     "author": "Presence Editorial",
