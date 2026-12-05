@@ -2,6 +2,20 @@ window.PRESENCE_NEWS = [
   {
     "category": "crypto",
     "type": "NEWS",
+    "title": "Mark Cuban Trims Crypto Stakes Amid Utility Critique",
+    "summary": "Billionaire Mark Cuban reduced his cryptocurrency holdings significantly, citing the industry's failure to deliver meaningful consumer applications.",
+    "author": "Presence Editorial",
+    "date": "2026-12-05",
+    "readingTime": "4 min read",
+    "url": "/articles/2026-12-05_mark-cuban-trims-crypto-stakes-amid-utility-critique-0cce69b0cf/",
+    "promotable": true,
+    "image": "/assets/img/articles/2026-12-05_mark-cuban-trims-crypto-stakes-amid-utility-critique-0cce69b0cf/illustration-124d714e.webp",
+    "imageAlt": "Original Presence illustration of connected digital asset networks.",
+    "imageCredit": "Illustration: Presence"
+  },
+  {
+    "category": "crypto",
+    "type": "NEWS",
     "title": "Maverick Protocol Hit by Suspected $180K Exploit Across Ethereum and BNB",
     "summary": "Decentralized finance platform Maverick Protocol reportedly suffered a security exploit involving approximately $180,000 in losses across Ethereum and BNB Smart Chain.",
     "author": "Presence Editorial",
