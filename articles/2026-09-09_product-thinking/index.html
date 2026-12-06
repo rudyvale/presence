@@ -15,7 +15,7 @@
 <meta name="twitter:description" content="Product thinking is the skill of knowing what makes a product useful — and loved — by people. As with all skills, it can be nurtured and developed.">
 <link rel="icon" href="/assets/img/presence-icon.png" type="image/png">
 <link rel="stylesheet" href="/assets/css/fonts.css?v=6b18cb5c4169e6e4">
-<link rel="stylesheet" href="/assets/css/site.css?v=c9331444da26bd2e">
+<link rel="stylesheet" href="/assets/css/site.css?v=8d3e9212c8c201f8">
 <template data-presence-slot="SEO:START"></template>
 <link rel="canonical" href="https://presence.news/articles/2026-09-09_product-thinking/">
 <link rel="alternate" type="application/rss+xml" title="PRESENCE RSS" href="https://presence.news/feed.xml">
@@ -93,7 +93,7 @@
       <a href="/contact/">Contact</a>
     </nav>
     <div class="nav__cta">
-      <a class="nav-search-link" href="/#search">Search</a>
+      <a class="nav-search-link" href="/search/">Search</a>
       <a class="nav-account-link" href="/account/" aria-label="Create an account or sign in">Account</a>
       <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Menu">
         <span></span><span></span>
@@ -170,7 +170,7 @@
         <p class="author__bio"><strong>Julie Zhuo</strong> is the co-founder of Sundial. Previously, she was the VP, Product Design for the Facebook app for 14 years. She also wrote a best-selling book, &quot;The Making of a Manager&quot;, a field guide to management.</p>
         <div class="author__links">
           <span>Explore</span>
-          <a href="/?author=Julie%20Zhuo#search" aria-label="More articles by Julie Zhuo">More articles</a>
+          <a href="/search/?author=Julie%20Zhuo" aria-label="More articles by Julie Zhuo">More articles</a>
         </div>
       </div>
     </section>
@@ -196,13 +196,19 @@
 
   </article>
 
-  <aside class="sidebar">
-    <h2>Sections</h2>
-    <ul class="popular">
-      <li><a href="/crypto/">Crypto</a></li>
-      <li><a href="/technology/">Technology</a></li>
-      <li><a href="/companies/">Companies</a></li>
-    </ul>
+  <aside class="sidebar article-sidebar" aria-label="Sponsored and related coverage">
+    <a class="article-sponsor" href="https://vizor.cash/" rel="sponsored noopener noreferrer" target="_blank">
+      <img src="/assets/img/vizor-zcash-landscape-a15c1b40.webp" alt="Your balance is nobody’s business. Store and spend Zcash with Vizor Wallet." width="1400" height="800" loading="lazy" decoding="async">
+      <span>Sponsored · Vizor</span>
+    </a>
+    <nav class="article-related" aria-labelledby="more-from-presence">
+      <h2 id="more-from-presence">More from Presence</h2>
+      <ul>
+        <li><a href="/articles/2022-08-04_applications-ai-models-of-the-brain-aka-neuroai/">Modeling the Brain to Predict What People See and Hear</a></li>
+        <li><a href="/articles/2021-10-19_strategy-behind-china-tech/">Why China’s Tech Companies Keep Reinventing Their Core Products</a></li>
+        <li><a href="/articles/2021-10-08_software-style-over-branding/">Making Software People Can Recognize Themselves In</a></li>
+      </ul>
+    </nav>
   </aside>
 </main>
 
@@ -217,7 +223,6 @@
       <p class="footer__disclosure">Market coverage is for general information. Investment decisions are the reader’s own.</p>
     </div>
     <nav aria-label="Footer sections">
-      <h2>Sections</h2>
       <ul>
         <li><a href="/news/">News</a></li>
         <li><a href="/crypto/">Crypto</a></li>
@@ -225,8 +230,7 @@
         <li><a href="/companies/">Companies</a></li>
       </ul>
     </nav>
-    <nav aria-label="Newsroom">
-      <h2>Newsroom</h2>
+    <nav aria-label="About and contact">
       <ul>
         <li><a href="/about/">About Presence</a></li>
         <li><a href="/contact/">Tips &amp; corrections</a></li>
@@ -235,31 +239,43 @@
       </ul>
     </nav>
   </div>
-  <details class="wrap footer-alerts">
-    <summary>Get publication alerts</summary>
-    <div class="footer-alerts__body">
-      <div>
-        <h2><a href="https://feedrabbit.com/subscriptions/new?url=https%3A%2F%2Fpresence.news%2Ffeed.xml" rel="external">Email alerts with Feedrabbit</a></h2>
-        <p>Feedrabbit uses Google reCAPTCHA when you create an account. You can unsubscribe in your Feedrabbit account.</p>
-      </div>
-      <div>
-        <h2><a href="https://feeder.co/discover/20d79fa7b4/presence-news" rel="external">Desktop and mobile alerts with Feeder</a></h2>
-        <p>Choose Follow now on the Presence feed. In Feeder’s notification settings, turn Desktop or Mobile alerts on or off for Presence.</p>
-      </div>
-    </div>
-  </details>
   <div class="wrap footer__legal">
     <span>&copy; <span data-year>2026</span> PRESENCE | All Rights Reserved.</span>
-    <nav aria-label="Follow Presence">
+    <nav class="footer__updates" aria-label="Publication updates">
+      <a href="/newsletter/">Newsletter</a>
+    </nav>
+    <nav class="footer__social" aria-label="Follow Presence">
       <ul>
-        <li><a href="https://t.me/presencemedia" target="_blank" rel="noopener noreferrer">Telegram</a></li>
-        <li><a href="https://x.com/PresenceWeb3" target="_blank" rel="noopener noreferrer">X</a></li>
-        <li><a href="/feed.xml">RSS</a></li>
+        <li>
+          <a href="https://x.com/PresenceWeb3" target="_blank" rel="noopener noreferrer" aria-label="Presence on X" title="X">
+            <img src="/assets/img/social-x.svg" alt="" width="17" height="17">
+          </a>
+        </li>
+        <li>
+          <a href="https://t.me/presencemedia" target="_blank" rel="noopener noreferrer" aria-label="Presence on Telegram" title="Telegram">
+            <img src="/assets/img/social-telegram.svg" alt="" width="20" height="20">
+          </a>
+        </li>
+        <li>
+          <a href="/feed.xml" aria-label="Presence RSS feed" title="RSS">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true" focusable="false">
+              <circle cx="5" cy="19" r="2" fill="currentColor" stroke="none"/>
+              <path d="M4 11a9 9 0 0 1 9 9M4 4a16 16 0 0 1 16 16"/>
+            </svg>
+          </a>
+        </li>
       </ul>
     </nav>
   </div>
+  <template data-newsletter-invite>
+    <aside class="newsletter-invite" aria-label="Presence newsletter">
+      <p>Get new stories by email.</p>
+      <a href="/newsletter/#subscribe">Subscribe</a>
+      <button type="button" aria-label="Dismiss newsletter invitation"><span aria-hidden="true">&times;</span></button>
+    </aside>
+  </template>
 </footer>
 
-<script src="/assets/js/site.js?v=bb552de411aac570"></script>
+<script src="/assets/js/site.js?v=8b41045724e6961c"></script>
 </body>
 </html>

@@ -52,36 +52,87 @@
     });
   }
 
-  const headerSearchLink = document.querySelector(".nav__cta .nav-search-link");
-  if (headerSearchLink) {
-    const form = document.createElement("form");
-    form.className = "nav-search";
-    form.setAttribute("role", "search");
-    form.setAttribute("aria-label", "Site search");
-
-    const field = document.createElement("input");
-    field.type = "search";
-    field.name = "q";
-    field.maxLength = 300;
-    field.placeholder = "Search";
-    field.setAttribute("aria-label", "Search Presence");
-
-    const submit = document.createElement("button");
-    submit.type = "submit";
-    submit.setAttribute("aria-label", "Submit search");
-    form.append(field, submit);
-    form.addEventListener("submit", (event) => {
-      event.preventDefault();
-      const destination = new URL(headerSearchLink.href);
-      const query = field.value.trim();
-      if (query) destination.searchParams.set("q", query);
-      window.location.assign(destination.href);
-    });
-    headerSearchLink.replaceWith(form);
-  }
-
   const year = document.querySelector("[data-year]");
   if (year) year.textContent = String(new Date().getFullYear());
+
+  const inviteTemplate = document.querySelector("template[data-newsletter-invite]");
+  const readingRoute = /^\/(?:articles\/[^/]+\/|(?:news|crypto|technology|companies)\/)?$/;
+  if (inviteTemplate && readingRoute.test(window.location.pathname)) {
+    const preference = "presence-newsletter-invite-dismissed";
+    const tracking = new AbortController();
+    const passive = { passive: true, signal: tracking.signal };
+    const invite = inviteTemplate.content.firstElementChild.cloneNode(true);
+    const footerLink = inviteTemplate.closest("footer")?.querySelector('a[href="/newsletter/"]');
+    let intentUntil = -1;
+    let touchY = 0;
+
+    const removeInvite = () => {
+      tracking.abort();
+      if (invite.contains(document.activeElement)) footerLink?.focus({ preventScroll: true });
+      invite.remove();
+    };
+
+    const dismissInvite = () => {
+      try { window.localStorage.setItem(preference, "1"); } catch {}
+      removeInvite();
+    };
+
+    const syncDismissal = () => {
+      try {
+        if (window.localStorage.getItem(preference) === "1") removeInvite();
+      } catch {}
+    };
+
+    const revealAtEnd = () => {
+      const scroller = document.scrollingElement;
+      if (tracking.signal.aborted || performance.now() > intentUntil || !scroller || scroller.scrollTop <= 0) return;
+      if (scroller.scrollHeight - scroller.clientHeight - scroller.scrollTop > 32) return;
+      tracking.abort();
+      inviteTemplate.after(invite);
+    };
+
+    const trackScrollIntent = () => {
+      intentUntil = performance.now() + 2000;
+      window.requestAnimationFrame(revealAtEnd);
+    };
+
+    syncDismissal();
+    if (!tracking.signal.aborted) {
+      window.addEventListener("wheel", (event) => {
+        if (!event.ctrlKey && event.deltaY > 0) trackScrollIntent();
+      }, passive);
+      window.addEventListener("touchstart", (event) => {
+        touchY = event.touches[0].clientY;
+      }, passive);
+      window.addEventListener("touchmove", (event) => {
+        const nextY = event.touches[0].clientY;
+        if (event.touches.length === 1 && nextY < touchY) trackScrollIntent();
+        touchY = nextY;
+      }, passive);
+      document.addEventListener("pointerdown", (event) => {
+        if (event.clientX >= document.documentElement.clientWidth) trackScrollIntent();
+      }, passive);
+      document.addEventListener("keydown", (event) => {
+        if (event.defaultPrevented || event.altKey || event.metaKey || event.shiftKey) return;
+        if (event.target.closest?.("input, textarea, select, [contenteditable=true]")) return;
+        if (["End", "PageDown", "ArrowDown", " "].includes(event.key)) trackScrollIntent();
+      }, passive);
+      window.addEventListener("scroll", revealAtEnd, passive);
+      window.addEventListener("pageshow", syncDismissal);
+      window.addEventListener("storage", (event) => {
+        if (event.key === preference && event.newValue === "1") removeInvite();
+      });
+      document.addEventListener("keydown", (event) => {
+        if (event.key === "Escape" && invite.isConnected) dismissInvite();
+      });
+      invite.querySelector("button").addEventListener("click", dismissInvite);
+      const subscribeLink = invite.querySelector("a");
+      subscribeLink.addEventListener("click", dismissInvite);
+      subscribeLink.addEventListener("auxclick", (event) => {
+        if (event.button === 1) dismissInvite();
+      });
+    }
+  }
 
   const publicationMonths = Object.freeze([
     "January", "February", "March", "April", "May", "June",
@@ -455,8 +506,8 @@
         left.url.localeCompare(right.url)
       ));
     const otherStories = editorialStories.filter((story) => story.featuredRank === null);
-    const featured = [...pinnedFeatured, ...otherStories].slice(0, 3);
-    const latestStories = editorialStories.filter((story) => story.type === "NEWS").slice(0, 4);
+    const featured = [...pinnedFeatured, ...otherStories].slice(0, 4);
+    const latestStories = editorialStories.filter((story) => story.type === "NEWS").slice(0, 5);
 
     const featuredRows = featured.map((story) => {
       const article = document.createElement("article");
@@ -570,6 +621,7 @@
   const archiveRoot = document.querySelector("[data-archive-grid]");
   if (!archiveRoot) return;
 
+  const suggestions = document.querySelector("[data-search-suggestions]");
   const archiveCount = document.querySelector("[data-archive-count]");
   const archiveStatus = document.querySelector("[data-archive-status]");
   const archiveControls = document.querySelector("[data-archive-controls]");
@@ -577,7 +629,7 @@
   const archiveSearch = document.getElementById("archive-search");
   const archiveState = { items: [], visible: 24, category: "all" };
 
-  if (!archiveCount || !archiveStatus || !archiveControls || !archiveMore) return;
+  if (!archiveSearch || !archiveStatus || !archiveControls || !archiveMore) return;
 
   const normalizeArchiveHash = () => {
     if (window.location.hash !== "#future-archive") return;
@@ -615,7 +667,7 @@
     else url.searchParams.delete("topic");
     if (archiveState.visible > 24) url.searchParams.set("count", String(archiveState.visible));
     else url.searchParams.delete("count");
-    url.hash = "search";
+    url.hash = suggestions ? "" : "search";
     window.history.replaceState(null, "", url);
   };
 
@@ -625,6 +677,21 @@
     technology: "Technology",
     companies: "Companies"
   })[category] || "Technology";
+
+  const makeSearchRow = (item) => {
+    const row = document.createElement("article");
+    row.className = "search-hit";
+    const heading = document.createElement("h3");
+    const link = appendText(heading, "a", "", item.title);
+    link.href = item.localUrl;
+    const meta = document.createElement("p");
+    const date = makeStoryTime(item);
+    if (date) meta.append(date);
+    appendText(meta, "span", "", categoryLabel(item.category));
+    if (item.authors) appendText(meta, "span", "", item.authors);
+    row.append(heading, meta);
+    return row;
+  };
 
   const makeArchiveRow = (item) => {
     const article = document.createElement("article");
@@ -681,10 +748,20 @@
   const renderArchive = ({ append = false, focusNew = false } = {}) => {
     const terms = normalize(archiveSearch?.value).split(/\s+/).filter(Boolean);
     renderMatchingPages(terms);
+    if (suggestions) {
+      suggestions.hidden = terms.length > 0 || archiveState.category !== "all";
+      archiveRoot.hidden = !suggestions.hidden;
+      archiveStatus.hidden = !suggestions.hidden;
+      if (!suggestions.hidden) {
+        archiveMore.hidden = true;
+        archiveRoot.replaceChildren();
+        return;
+      }
+    }
     const filtered = filteredArchiveItems(terms);
     const visible = filtered.slice(0, archiveState.visible);
     const previousCount = append ? archiveRoot.children.length : 0;
-    const rows = visible.slice(previousCount).map(makeArchiveRow);
+    const rows = visible.slice(previousCount).map(suggestions ? makeSearchRow : makeArchiveRow);
     if (append) archiveRoot.append(...rows);
     else archiveRoot.replaceChildren(...rows);
     if (focusNew) rows[0]?.querySelector("h3 a")?.focus();
@@ -734,12 +811,15 @@
     archiveState.items = [...unique.values()].sort((left, right) => (
       listingDate(right).localeCompare(listingDate(left)) || left.title.localeCompare(right.title, "en")
     ));
-    archiveCount.textContent = String(archiveState.items.length);
+    if (archiveCount) archiveCount.textContent = String(archiveState.items.length);
     archiveControls.hidden = archiveState.items.length === 0;
     restoreArchiveLocation();
     renderArchive();
   };
 
   updateArchive();
+  if (suggestions && !window.location.search && document.activeElement === document.body && window.matchMedia("(pointer: fine)").matches) {
+    archiveSearch.focus({ preventScroll: true });
+  }
 
 })();

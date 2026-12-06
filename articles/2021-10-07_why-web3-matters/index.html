@@ -15,7 +15,7 @@
 <meta name="twitter:description" content="Web1 (roughly 1990-2005) was about open protocols that were decentralized and community-governed. Most of the value accrued to the edges of the network — users and builders. Web2 (roughly 2005-2020) was about siloed…">
 <link rel="icon" href="/assets/img/presence-icon.png" type="image/png">
 <link rel="stylesheet" href="/assets/css/fonts.css?v=6b18cb5c4169e6e4">
-<link rel="stylesheet" href="/assets/css/site.css?v=c9331444da26bd2e">
+<link rel="stylesheet" href="/assets/css/site.css?v=8d3e9212c8c201f8">
 <template data-presence-slot="SEO:START"></template>
 <link rel="canonical" href="https://presence.news/articles/2021-10-07_why-web3-matters/">
 <link rel="alternate" type="application/rss+xml" title="PRESENCE RSS" href="https://presence.news/feed.xml">
@@ -91,7 +91,7 @@
       <a href="/contact/">Contact</a>
     </nav>
     <div class="nav__cta">
-      <a class="nav-search-link" href="/#search">Search</a>
+      <a class="nav-search-link" href="/search/">Search</a>
       <a class="nav-account-link" href="/account/" aria-label="Create an account or sign in">Account</a>
       <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Menu">
         <span></span><span></span>
@@ -145,7 +145,7 @@
         <p class="author__bio"><strong>Zoran Basich</strong> is an editor and podcast host who covered crypto and web3 at Andreessen Horowitz.</p>
         <div class="author__links">
           <span>Explore</span>
-          <a href="/?author=Zoran%20Basich#search" aria-label="More articles by Zoran Basich">More articles</a>
+          <a href="/search/?author=Zoran%20Basich" aria-label="More articles by Zoran Basich">More articles</a>
         </div>
       </div>
     </section>
@@ -171,13 +171,19 @@
 
   </article>
 
-  <aside class="sidebar">
-    <h2>Sections</h2>
-    <ul class="popular">
-      <li><a href="/crypto/">Crypto</a></li>
-      <li><a href="/technology/">Technology</a></li>
-      <li><a href="/companies/">Companies</a></li>
-    </ul>
+  <aside class="sidebar article-sidebar" aria-label="Sponsored and related coverage">
+    <a class="article-sponsor" href="https://vizor.cash/" rel="sponsored noopener noreferrer" target="_blank">
+      <img src="/assets/img/vizor-zcash-landscape-a15c1b40.webp" alt="Your balance is nobody’s business. Store and spend Zcash with Vizor Wallet." width="1400" height="800" loading="lazy" decoding="async">
+      <span>Sponsored · Vizor</span>
+    </a>
+    <nav class="article-related" aria-labelledby="more-from-presence">
+      <h2 id="more-from-presence">More from Presence</h2>
+      <ul>
+        <li><a href="/articles/2021-12-09_the-web3-playbook-using-token-incentives-to-bootstrap-new-networks/">How Token Incentives Help New Networks Get Started</a></li>
+        <li><a href="/articles/2021-12-17_the-future-of-work-daos-crypto-networks/">Earning a Living Through DAOs and Crypto Networks</a></li>
+        <li><a href="/articles/2022-02-04_go-to-market-in-web3/">Launching in Web3: Communities, Incentives, and Growth Metrics</a></li>
+      </ul>
+    </nav>
   </aside>
 </main>
 
@@ -192,7 +198,6 @@
       <p class="footer__disclosure">Market coverage is for general information. Investment decisions are the reader’s own.</p>
     </div>
     <nav aria-label="Footer sections">
-      <h2>Sections</h2>
       <ul>
         <li><a href="/news/">News</a></li>
         <li><a href="/crypto/">Crypto</a></li>
@@ -200,8 +205,7 @@
         <li><a href="/companies/">Companies</a></li>
       </ul>
     </nav>
-    <nav aria-label="Newsroom">
-      <h2>Newsroom</h2>
+    <nav aria-label="About and contact">
       <ul>
         <li><a href="/about/">About Presence</a></li>
         <li><a href="/contact/">Tips &amp; corrections</a></li>
@@ -210,31 +214,43 @@
       </ul>
     </nav>
   </div>
-  <details class="wrap footer-alerts">
-    <summary>Get publication alerts</summary>
-    <div class="footer-alerts__body">
-      <div>
-        <h2><a href="https://feedrabbit.com/subscriptions/new?url=https%3A%2F%2Fpresence.news%2Ffeed.xml" rel="external">Email alerts with Feedrabbit</a></h2>
-        <p>Feedrabbit uses Google reCAPTCHA when you create an account. You can unsubscribe in your Feedrabbit account.</p>
-      </div>
-      <div>
-        <h2><a href="https://feeder.co/discover/20d79fa7b4/presence-news" rel="external">Desktop and mobile alerts with Feeder</a></h2>
-        <p>Choose Follow now on the Presence feed. In Feeder’s notification settings, turn Desktop or Mobile alerts on or off for Presence.</p>
-      </div>
-    </div>
-  </details>
   <div class="wrap footer__legal">
     <span>&copy; <span data-year>2026</span> PRESENCE | All Rights Reserved.</span>
-    <nav aria-label="Follow Presence">
+    <nav class="footer__updates" aria-label="Publication updates">
+      <a href="/newsletter/">Newsletter</a>
+    </nav>
+    <nav class="footer__social" aria-label="Follow Presence">
       <ul>
-        <li><a href="https://t.me/presencemedia" target="_blank" rel="noopener noreferrer">Telegram</a></li>
-        <li><a href="https://x.com/PresenceWeb3" target="_blank" rel="noopener noreferrer">X</a></li>
-        <li><a href="/feed.xml">RSS</a></li>
+        <li>
+          <a href="https://x.com/PresenceWeb3" target="_blank" rel="noopener noreferrer" aria-label="Presence on X" title="X">
+            <img src="/assets/img/social-x.svg" alt="" width="17" height="17">
+          </a>
+        </li>
+        <li>
+          <a href="https://t.me/presencemedia" target="_blank" rel="noopener noreferrer" aria-label="Presence on Telegram" title="Telegram">
+            <img src="/assets/img/social-telegram.svg" alt="" width="20" height="20">
+          </a>
+        </li>
+        <li>
+          <a href="/feed.xml" aria-label="Presence RSS feed" title="RSS">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true" focusable="false">
+              <circle cx="5" cy="19" r="2" fill="currentColor" stroke="none"/>
+              <path d="M4 11a9 9 0 0 1 9 9M4 4a16 16 0 0 1 16 16"/>
+            </svg>
+          </a>
+        </li>
       </ul>
     </nav>
   </div>
+  <template data-newsletter-invite>
+    <aside class="newsletter-invite" aria-label="Presence newsletter">
+      <p>Get new stories by email.</p>
+      <a href="/newsletter/#subscribe">Subscribe</a>
+      <button type="button" aria-label="Dismiss newsletter invitation"><span aria-hidden="true">&times;</span></button>
+    </aside>
+  </template>
 </footer>
 
-<script src="/assets/js/site.js?v=bb552de411aac570"></script>
+<script src="/assets/js/site.js?v=8b41045724e6961c"></script>
 </body>
 </html>

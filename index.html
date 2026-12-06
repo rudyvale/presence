@@ -15,7 +15,7 @@
 <meta property="og:description" content="Focused coverage of technology, crypto, science, and the companies shaping what comes next.">
 
 <link rel="stylesheet" href="/assets/css/fonts.css?v=6b18cb5c4169e6e4">
-<link rel="stylesheet" href="/assets/css/site.css?v=c9331444da26bd2e">
+<link rel="stylesheet" href="/assets/css/site.css?v=8d3e9212c8c201f8">
 <template data-presence-slot="SEO:START"></template>
 <link rel="canonical" href="https://presence.news/">
 <link rel="alternate" type="application/rss+xml" title="PRESENCE RSS" href="https://presence.news/feed.xml">
@@ -101,7 +101,7 @@
       <a href="/contact/">Contact</a>
     </nav>
     <div class="nav__cta">
-      <a class="nav-search-link" href="/#search">Search</a>
+      <a class="nav-search-link" href="/search/">Search</a>
       <a class="nav-account-link" href="/account/" aria-label="Create an account or sign in">Account</a>
       <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Menu">
         <span></span><span></span>
@@ -167,6 +167,13 @@
               </div>
               <p class="featured-row__summary">Binance co-founder Changpeng Zhao explains why bitcoin corrections are normal, what institutional adoption could mean for 2027, and how exchanges scale through record volumes.</p>
             </article>
+            <article class="featured-row">
+              <div class="featured-row__main">
+                <h2><a href="/articles/2023-09-20_nansen-alex-svanevik-ai-asia-onchain-intelligence/">AI, Asia and Onchain Intelligence: An Interview With Nansen’s Alex Svanevik</a></h2>
+                <p class="story-author">Alex Svanevik · <time datetime="2023-09-20">September 20, 2023</time> · 9 min read</p>
+              </div>
+              <p class="featured-row__summary">Nansen CEO Alex Svanevik on building through the bear market, moving AI to the front of the product, exchange transparency after FTX, and why Asia matters for the next stage of crypto.</p>
+            </article>
             <template data-presence-slot="FEATURED-CARDS:END"></template>
           </div>
         </section>
@@ -195,29 +202,31 @@
               <h2><a href="/articles/2026-12-04_polygon-labs-integrates-base-network-into-open-money-stack-for-cr-9237798a5e/">Polygon Labs Integrates Base Network into Open Money Stack for Cross-Border Settlements</a></h2>
               <p class="story-author">Presence Editorial · <time class="latest-row__time" datetime="2026-12-04T15:01:31+00:00" title="December 4, 2026 at 15:01 UTC">December 4, 2026 at 15:01 UTC</time> · 4 min read</p>
             </article>
+            <article class="latest-row">
+              <h2><a href="/articles/2026-12-04_openai-halts-crypto-research-amid-quantum-threat-fears-abc44633bc/">OpenAI Halts Crypto Research Amid Quantum Threat Fears</a></h2>
+              <p class="story-author">Presence Editorial · <time class="latest-row__time" datetime="2026-12-04T07:00:51+00:00" title="December 4, 2026 at 07:00 UTC">December 4, 2026 at 07:00 UTC</time> · 4 min read</p>
+            </article>
             <template data-presence-slot="LATEST-CARDS:END"></template>
           </div>
+          <div class="index-ad" role="group" aria-labelledby="index-sponsor">
+            <p id="index-sponsor">Sponsored</p>
+            <a href="https://vizor.cash/" rel="sponsored noopener noreferrer" target="_blank">
+              <img src="/assets/img/vizor-zcash-800538c7.png" width="600" height="1000" loading="lazy" decoding="async" alt="Your balance is nobody’s business. Store and spend Zcash with Vizor Wallet.">
+            </a>
+          </div>
         </aside>
+        <div class="index-intro">
+          <div>
+            <p class="index-kicker">The Presence Index</p>
+            <h2 id="presence-index-title">Technology, markets and institutions.</h2>
+          </div>
+        </div>
       </div>
-
     </div>
   </section>
 
   <section class="presence-index" aria-labelledby="presence-index-title">
     <div class="catalog-wrap">
-      <div class="index-intro">
-        <div>
-          <p class="index-kicker">The Presence Index</p>
-          <h2 id="presence-index-title">Technology, markets and institutions.</h2>
-        </div>
-        <aside class="index-ad" aria-labelledby="index-sponsor">
-          <p id="index-sponsor">Sponsored</p>
-          <a href="https://vizor.cash/" rel="sponsored noopener noreferrer" target="_blank">
-            <img src="/assets/img/vizor-zcash-800538c7.png" width="600" height="1000" loading="lazy" decoding="async" alt="Your balance is nobody’s business. Store and spend Zcash with Vizor Wallet.">
-          </a>
-        </aside>
-      </div>
-
       <div class="index-routes" aria-label="Explore PRESENCE coverage">
         <a class="index-route index-route--technology" href="/technology/">
           <span class="index-route__number">01</span>
@@ -294,7 +303,6 @@
       <p class="footer__disclosure">Market coverage is for general information. Investment decisions are the reader’s own.</p>
     </div>
     <nav aria-label="Footer sections">
-      <h2>Sections</h2>
       <ul>
         <li><a href="/news/">News</a></li>
         <li><a href="/crypto/">Crypto</a></li>
@@ -302,8 +310,7 @@
         <li><a href="/companies/">Companies</a></li>
       </ul>
     </nav>
-    <nav aria-label="Newsroom">
-      <h2>Newsroom</h2>
+    <nav aria-label="About and contact">
       <ul>
         <li><a href="/about/">About Presence</a></li>
         <li><a href="/contact/">Tips &amp; corrections</a></li>
@@ -312,32 +319,44 @@
       </ul>
     </nav>
   </div>
-  <details class="wrap footer-alerts">
-    <summary>Get publication alerts</summary>
-    <div class="footer-alerts__body">
-      <div>
-        <h2><a href="https://feedrabbit.com/subscriptions/new?url=https%3A%2F%2Fpresence.news%2Ffeed.xml" rel="external">Email alerts with Feedrabbit</a></h2>
-        <p>Feedrabbit uses Google reCAPTCHA when you create an account. You can unsubscribe in your Feedrabbit account.</p>
-      </div>
-      <div>
-        <h2><a href="https://feeder.co/discover/20d79fa7b4/presence-news" rel="external">Desktop and mobile alerts with Feeder</a></h2>
-        <p>Choose Follow now on the Presence feed. In Feeder’s notification settings, turn Desktop or Mobile alerts on or off for Presence.</p>
-      </div>
-    </div>
-  </details>
   <div class="wrap footer__legal">
     <span>&copy; <span data-year>2026</span> PRESENCE | All Rights Reserved.</span>
-    <nav aria-label="Follow Presence">
+    <nav class="footer__updates" aria-label="Publication updates">
+      <a href="/newsletter/">Newsletter</a>
+    </nav>
+    <nav class="footer__social" aria-label="Follow Presence">
       <ul>
-        <li><a href="https://t.me/presencemedia" target="_blank" rel="noopener noreferrer">Telegram</a></li>
-        <li><a href="https://x.com/PresenceWeb3" target="_blank" rel="noopener noreferrer">X</a></li>
-        <li><a href="/feed.xml">RSS</a></li>
+        <li>
+          <a href="https://x.com/PresenceWeb3" target="_blank" rel="noopener noreferrer" aria-label="Presence on X" title="X">
+            <img src="/assets/img/social-x.svg" alt="" width="17" height="17">
+          </a>
+        </li>
+        <li>
+          <a href="https://t.me/presencemedia" target="_blank" rel="noopener noreferrer" aria-label="Presence on Telegram" title="Telegram">
+            <img src="/assets/img/social-telegram.svg" alt="" width="20" height="20">
+          </a>
+        </li>
+        <li>
+          <a href="/feed.xml" aria-label="Presence RSS feed" title="RSS">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true" focusable="false">
+              <circle cx="5" cy="19" r="2" fill="currentColor" stroke="none"/>
+              <path d="M4 11a9 9 0 0 1 9 9M4 4a16 16 0 0 1 16 16"/>
+            </svg>
+          </a>
+        </li>
       </ul>
     </nav>
   </div>
+  <template data-newsletter-invite>
+    <aside class="newsletter-invite" aria-label="Presence newsletter">
+      <p>Get new stories by email.</p>
+      <a href="/newsletter/#subscribe">Subscribe</a>
+      <button type="button" aria-label="Dismiss newsletter invitation"><span aria-hidden="true">&times;</span></button>
+    </aside>
+  </template>
 </footer>
 
 <script src="/assets/js/news-data.js?v=6d9d796964e65634"></script>
-<script src="/assets/js/site.js?v=bb552de411aac570"></script>
+<script src="/assets/js/site.js?v=8b41045724e6961c"></script>
 </body>
 </html>

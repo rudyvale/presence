@@ -20,7 +20,6 @@
 
   const grid = document.getElementById("news-grid");
   const empty = document.getElementById("news-empty");
-  const filters = Array.from(document.querySelectorAll("[data-news-filter]"));
   const search = document.querySelector("[data-news-search]");
   const results = document.querySelector("[data-news-results]");
   if (!listing || !grid || !empty || !(search instanceof HTMLInputElement)) return;
@@ -55,12 +54,6 @@
     if (results) {
       results.textContent = `${visibleStories.length} ${visibleStories.length === 1 ? "story" : "stories"}`;
     }
-
-    filters.forEach((button) => {
-      const active = button.dataset.newsFilter === category;
-      button.classList.toggle("is-active", active);
-      button.setAttribute("aria-pressed", String(active));
-    });
   };
 
   const categoryFromLocation = () => new URLSearchParams(window.location.search).get("category") || "all";
@@ -69,20 +62,6 @@
     search.value = new URLSearchParams(window.location.search).get("q") || "";
     render(categoryFromLocation());
   };
-
-  filters.forEach((button) => {
-    button.addEventListener("click", () => {
-      const category = button.dataset.newsFilter;
-      if (category !== categoryFromLocation()) {
-        const url = new URL(window.location.href);
-        url.hash = "";
-        if (category === "all") url.searchParams.delete("category");
-        else url.searchParams.set("category", category);
-        window.history.pushState(null, "", url);
-      }
-      render(category);
-    });
-  });
 
   window.addEventListener("hashchange", restoreLocation);
   window.addEventListener("popstate", restoreLocation);

@@ -7,6 +7,7 @@ on:
       - '.github/publishing.bin'
       - '.github/workflows/publish-reports.yml'
       - 'feed.xml'
+      - 'newsletter/feed.xml'
   schedule:
     - cron: '9,29,49 * * * *'
   workflow_dispatch:
@@ -74,6 +75,8 @@ jobs:
       commit: ${{ steps.export.outputs.commit }}
       articles: ${{ steps.collect.outputs.articles }}
       feed_changed: ${{ steps.feed.outputs.changed }}
+      newsletter_changed: ${{ steps.feed.outputs.newsletter_changed }}
+      delivery_pending: ${{ steps.delivery.outputs.pending }}
       delivery: ${{ steps.mode.outputs.mode }}
       reader_setup: ${{ steps.readers.outputs.activated }}
       push_setup: ${{ steps.push_setup.outputs.activated }}
@@ -127,23 +130,26 @@ jobs:
         id: delivery
         if: steps.publish.outputs.updated != 'true' && steps.readers.outputs.activated != 'true' && steps.push_setup.outputs.activated != 'true'
         run: python .github/site_services.py run delivery
-      - name: Check for a changed RSS feed
+      - name: Check for changed RSS feeds
         id: feed
         if: github.event_name == 'push' || steps.publish.outputs.updated == 'true' || steps.delivery.outputs.pending == 'true'
         env:
           PUSH_BASE: ${{ github.event.before }}
         run: |
           if [ -n "$PUSH_BASE" ] && git cat-file -e "$PUSH_BASE^{commit}" 2>/dev/null; then
-            paths=$(git diff --name-only "$PUSH_BASE" HEAD -- feed.xml)
+            paths=$(git diff --name-only "$PUSH_BASE" HEAD -- feed.xml newsletter/feed.xml)
           else
-            paths=$(git diff-tree --root --no-commit-id --name-only -r HEAD -- feed.xml)
+            paths=$(git diff-tree --root --no-commit-id --name-only -r HEAD -- feed.xml newsletter/feed.xml)
           fi
-          if [ -n "$paths" ]; then
-            echo "changed=true" >> "$GITHUB_OUTPUT"
-          fi
+          while IFS= read -r path; do
+            case "$path" in
+              feed.xml) echo 'changed=true' >> "$GITHUB_OUTPUT" ;;
+              newsletter/feed.xml) echo 'newsletter_changed=true' >> "$GITHUB_OUTPUT" ;;
+            esac
+          done <<< "$paths"
       - name: Export public site
         id: export
-        if: steps.publish.outputs.updated == 'true' || steps.delivery.outputs.pending == 'true' || steps.readers.outputs.activated == 'true' || steps.feed.outputs.changed == 'true' || steps.push_setup.outputs.activated == 'true'
+        if: steps.publish.outputs.updated == 'true' || steps.delivery.outputs.pending == 'true' || steps.readers.outputs.activated == 'true' || steps.feed.outputs.changed == 'true' || steps.feed.outputs.newsletter_changed == 'true' || steps.push_setup.outputs.activated == 'true'
         run: python .github/site_services.py run export "$RUNNER_TEMP/presence-pages"
       - uses: actions/upload-pages-artifact@v4
         if: steps.export.outputs.ready == 'true' && steps.mode.outputs.mode == 'workflow'
@@ -185,8 +191,8 @@ jobs:
       - uses: actions/deploy-pages@v4
         if: needs.publish.outputs.delivery == 'workflow'
         id: deployment
-      - name: Request Pages build for activated reader services
-        if: (needs.publish.outputs.reader_setup == 'true' || needs.publish.outputs.push_setup == 'true') && needs.publish.outputs.delivery == 'legacy'
+      - name: Request Pages build for reader services or pending delivery
+        if: needs.publish.outputs.delivery == 'legacy' && (needs.publish.outputs.reader_setup == 'true' || needs.publish.outputs.push_setup == 'true' || needs.publish.outputs.newsletter_changed == 'true' || needs.publish.outputs.delivery_pending == 'true')
         env:
           GH_TOKEN: ${{ github.token }}
           RELEASE: ${{ needs.publish.outputs.commit }}

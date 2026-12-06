@@ -703,6 +703,12 @@
     <loc>https://presence.news/news/</loc>
   </url>
   <url>
+    <loc>https://presence.news/newsletter/</loc>
+  </url>
+  <url>
+    <loc>https://presence.news/search/</loc>
+  </url>
+  <url>
     <loc>https://presence.news/technology/</loc>
   </url>
 </urlset>
