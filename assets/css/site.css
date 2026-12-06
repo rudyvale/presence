@@ -1518,8 +1518,8 @@ textarea:focus-visible {
 
 .footer__inner {
   display: grid;
-  grid-template-columns: minmax(0, 2fr) minmax(0, 0.8fr) minmax(0, 1fr);
-  column-gap: clamp(24px, 5vw, 72px);
+  grid-template-columns: minmax(0, 1.9fr) repeat(3, minmax(0, 0.8fr));
+  column-gap: clamp(16px, 3vw, 48px);
   row-gap: 24px;
   margin-bottom: 32px;
 }
@@ -1557,7 +1557,7 @@ textarea:focus-visible {
 .footer__legal {
   display: flex;
   align-items: center;
-  gap: 12px 24px;
+  gap: 12px 10px;
   flex-wrap: wrap;
   color: #aaa2b9;
   font-size: 0.8125rem;
@@ -1570,11 +1570,14 @@ textarea:focus-visible {
   flex-wrap: wrap;
   gap: 8px 18px;
   margin-inline-start: auto;
+  justify-content: flex-end;
+  text-align: end;
+  font-size: 0.75rem;
 }
 
 .footer__social ul {
   display: flex;
-  gap: 4px;
+  gap: 0;
 }
 
 .footer__social a {
@@ -1582,16 +1585,33 @@ textarea:focus-visible {
   width: 44px;
   height: 44px;
   align-items: center;
-  justify-content: center;
+  justify-content: flex-end;
   color: white;
-  border: 1px solid var(--line);
-  border-radius: 6px;
 }
 
-.footer__social a:hover,
-.footer__social a:focus-visible {
-  color: white;
+.footer__social a > img,
+.footer__social a > svg {
+  box-sizing: content-box;
+  width: 16px;
+  height: 16px;
+  padding: 7px;
+  border: 1px solid var(--line);
+  border-radius: 5px;
+}
+
+.footer__social a:hover > *,
+.footer__social a:focus-visible > * {
   border-color: var(--cyan);
+}
+
+@media (max-width: 760px) {
+  .footer__inner {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .footer__brand {
+    grid-column: 1 / -1;
+  }
 }
 
 .newsletter-invite {
@@ -1938,13 +1958,8 @@ textarea:focus-visible {
   }
 
   .footer__inner {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 20px;
+    gap: 20px 12px;
     margin-bottom: 24px;
-  }
-
-  .footer__brand {
-    grid-column: 1 / -1;
   }
 
   .footer__inner ul {
@@ -1954,7 +1969,7 @@ textarea:focus-visible {
   .footer__legal {
     display: grid;
     grid-template-columns: minmax(0, 1fr) auto;
-    gap: 12px 16px;
+    gap: 12px 8px;
   }
 
   .footer__legal > span {
@@ -1964,6 +1979,7 @@ textarea:focus-visible {
 
   .footer__updates {
     margin-inline-start: 0;
+    justify-self: end;
   }
 
   .reading-progress {
@@ -3775,17 +3791,30 @@ textarea:focus-visible {
 }
 
 .home-page .index-ad {
-  width: min(100%, clamp(148px, 14vw, 180px));
+  position: relative;
+  isolation: isolate;
   margin-top: 16px;
+}
+
+.home-page .index-ad::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: auto 0 0 -18%;
+  height: min(60%, 190px);
+  background: radial-gradient(ellipse at 42% 100%, rgba(245, 163, 53, 0.23), rgba(240, 138, 75, 0.07) 58%, transparent 76%);
+  pointer-events: none;
 }
 
 .home-page .index-ad p {
   margin-bottom: 5px;
   color: var(--muted);
   font-size: 0.75rem;
+  text-align: right;
 }
 
 .home-page .index-ad a,
+.home-page .index-ad picture,
 .home-page .index-ad img {
   display: block;
 }
@@ -3796,15 +3825,48 @@ textarea:focus-visible {
 }
 
 @media (min-width: 761px) {
+  .home-page .presence-index {
+    padding-top: 0;
+  }
+
   .home-page .catalog-layout {
-    grid-template-rows: max-content 1fr;
+    grid-template-rows: 1fr auto;
     row-gap: clamp(24px, 3vw, 40px);
   }
 
+  .home-page .featured-column,
+  .home-page .featured-list,
+  .home-page .latest-list {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .home-page .featured-list,
+  .home-page .featured-row {
+    flex: 1 0 auto;
+  }
+
+  .home-page .featured-row {
+    align-content: center;
+  }
+
   .home-page .latest-column {
+    display: grid;
     grid-column: 2;
     grid-row: 1 / span 2;
-    align-self: start;
+    grid-template-rows: auto 1fr auto;
+  }
+
+  .home-page .latest-row {
+    display: flex;
+    flex: 1 0 auto;
+    flex-direction: column;
+    justify-content: center;
+  }
+
+  .home-page .index-intro {
+    align-self: end;
+    padding-bottom: clamp(24px, 3vw, 40px);
   }
 
   .home-page .index-routes {
@@ -3824,6 +3886,10 @@ textarea:focus-visible {
   .home-page .index-route__body {
     display: contents;
   }
+
+  .home-page .index-route--companies {
+    background-image: linear-gradient(rgba(240, 138, 75, 0.09), transparent 80px);
+  }
 }
 
 @media (max-width: 760px) {
@@ -3832,8 +3898,11 @@ textarea:focus-visible {
   }
 
   .home-page .index-ad {
-    width: min(100%, 144px);
-    margin-inline: auto;
+    border-bottom: 3px solid var(--warm);
+  }
+
+  .home-page .index-ad::before {
+    inset-inline-start: 0;
   }
 
   .home-page .index-route {
