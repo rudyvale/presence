@@ -128,8 +128,8 @@
 
       <div class="news-filters" aria-label="Filter news by topic">
         <template data-presence-slot="NEWS-FILTERS:START"></template>
-        <button class="news-filter" id="all" type="button" data-news-filter="all" aria-pressed="true">All <span data-news-count="all">92</span></button>
-        <button class="news-filter" id="crypto" type="button" data-news-filter="crypto" aria-pressed="false">Crypto <span data-news-count="crypto">92</span></button>
+        <button class="news-filter" id="all" type="button" data-news-filter="all" aria-pressed="true">All <span data-news-count="all">93</span></button>
+        <button class="news-filter" id="crypto" type="button" data-news-filter="crypto" aria-pressed="false">Crypto <span data-news-count="crypto">93</span></button>
         <button class="news-filter" id="technology" type="button" data-news-filter="technology" aria-pressed="false">Technology <span data-news-count="technology">0</span></button>
         <button class="news-filter" id="companies" type="button" data-news-filter="companies" aria-pressed="false">Companies <span data-news-count="companies">0</span></button>
         <template data-presence-slot="NEWS-FILTERS:END"></template>
@@ -137,12 +137,29 @@
 
       <div class="news-search">
         <label for="news-search">Search headlines and authors</label>
-        <input type="search" id="news-search" data-news-search autocomplete="off" placeholder="Search 92 news stories">
+        <input type="search" id="news-search" data-news-search autocomplete="off" placeholder="Search 93 news stories">
         <span data-news-results aria-live="polite"></span>
       </div>
 
       <div class="news-grid" id="news-grid">
         <template data-presence-slot="NEWS-CARDS:START"></template>
+        <article class="news-card news-card--crypto news-card--with-image">
+          <a class="news-card__media" href="/articles/2026-12-06_quantum-fears-shake-crypto-markets-more-than-banks-41eb8bf767/" aria-label="Read Quantum Fears Shake Crypto Markets More Than Banks">
+            <img src="/assets/img/articles/2026-12-06_quantum-fears-shake-crypto-markets-more-than-banks-41eb8bf767/illustration-76d2396d.webp" alt="Original Presence illustration of connected digital asset networks." width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2026-12-06">December 6, 2026</time>
+          </div>
+          <h2><a href="/articles/2026-12-06_quantum-fears-shake-crypto-markets-more-than-banks-41eb8bf767/">Quantum Fears Shake Crypto Markets More Than Banks</a></h2>
+          <p class="news-card__summary">Executives warn that perceived quantum computing threats are driving Bitcoin&#x27;s decline while traditional banking systems face potentially greater long-term security risks.</p>
+          <div class="news-card__foot">
+            <span>Presence Editorial</span>
+            <span>4 min read</span>
+          </div>
+        </article>
+
         <article class="news-card news-card--crypto news-card--with-image">
           <a class="news-card__media" href="/articles/2026-12-05_mark-cuban-trims-crypto-stakes-amid-utility-critique-0cce69b0cf/" aria-label="Read Mark Cuban Trims Crypto Stakes Amid Utility Critique">
             <img src="/assets/img/articles/2026-12-05_mark-cuban-trims-crypto-stakes-amid-utility-critique-0cce69b0cf/illustration-124d714e.webp" alt="Original Presence illustration of connected digital asset networks." width="1280" height="720" decoding="async" loading="lazy">
@@ -1769,7 +1786,7 @@
 </footer>
 
 <script src="/assets/js/site.js?v=bb552de411aac570"></script>
-<script src="/assets/js/news-data.js?v=369647ac251101ca"></script>
+<script src="/assets/js/news-data.js?v=6d9d796964e65634"></script>
 <script src="/assets/js/news.js?v=ea325cd728358892"></script>
 </body>
 </html>

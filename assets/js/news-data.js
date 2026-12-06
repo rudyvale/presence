@@ -2,6 +2,20 @@ window.PRESENCE_NEWS = [
   {
     "category": "crypto",
     "type": "NEWS",
+    "title": "Quantum Fears Shake Crypto Markets More Than Banks",
+    "summary": "Executives warn that perceived quantum computing threats are driving Bitcoin's decline while traditional banking systems face potentially greater long-term security risks.",
+    "author": "Presence Editorial",
+    "date": "2026-12-06",
+    "readingTime": "4 min read",
+    "url": "/articles/2026-12-06_quantum-fears-shake-crypto-markets-more-than-banks-41eb8bf767/",
+    "promotable": true,
+    "image": "/assets/img/articles/2026-12-06_quantum-fears-shake-crypto-markets-more-than-banks-41eb8bf767/illustration-76d2396d.webp",
+    "imageAlt": "Original Presence illustration of connected digital asset networks.",
+    "imageCredit": "Illustration: Presence"
+  },
+  {
+    "category": "crypto",
+    "type": "NEWS",
     "title": "Mark Cuban Trims Crypto Stakes Amid Utility Critique",
     "summary": "Billionaire Mark Cuban reduced his cryptocurrency holdings significantly, citing the industry's failure to deliver meaningful consumer applications.",
     "author": "Presence Editorial",
