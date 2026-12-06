@@ -72,8 +72,12 @@
       invite.remove();
     };
 
-    const dismissInvite = () => {
+    const rememberDismissal = () => {
       try { window.localStorage.setItem(preference, "1"); } catch {}
+    };
+
+    const dismissInvite = () => {
+      rememberDismissal();
       removeInvite();
     };
 
@@ -123,14 +127,41 @@
         if (event.key === preference && event.newValue === "1") removeInvite();
       });
       document.addEventListener("keydown", (event) => {
-        if (event.key === "Escape" && invite.isConnected) dismissInvite();
+        if (event.key === "Escape" && invite.isConnected && !invite.hidden) dismissInvite();
       });
-      invite.querySelector("button").addEventListener("click", dismissInvite);
-      const subscribeLink = invite.querySelector("a");
-      subscribeLink.addEventListener("click", dismissInvite);
-      subscribeLink.addEventListener("auxclick", (event) => {
-        if (event.button === 1) dismissInvite();
-      });
+      invite.querySelector('button[aria-label="Dismiss newsletter invitation"]').addEventListener("click", dismissInvite);
+      const subscribeLink = invite.querySelector('a[href="/newsletter/#subscribe"]');
+      const form = invite.querySelector("form[data-newsletter-subscribe]");
+      const emailInput = form?.querySelector('input[type="email"]');
+      if (form?.method === "post" && emailInput) {
+        form.hidden = true;
+        form.id = "newsletter-invite-form";
+        const reveal = document.createElement("button");
+        reveal.type = "button";
+        reveal.className = subscribeLink.className;
+        reveal.textContent = subscribeLink.textContent;
+        reveal.setAttribute("aria-controls", form.id);
+        reveal.setAttribute("aria-expanded", "false");
+        reveal.addEventListener("click", () => {
+          invite.classList.add("newsletter-invite--form");
+          reveal.setAttribute("aria-expanded", "true");
+          reveal.hidden = true;
+          form.hidden = false;
+          emailInput.focus();
+        });
+        subscribeLink.replaceWith(reveal);
+        form.addEventListener("submit", (event) => {
+          if (event.defaultPrevented) return;
+          rememberDismissal();
+          if (invite.contains(document.activeElement)) footerLink?.focus({ preventScroll: true });
+          invite.hidden = true;
+        });
+      } else {
+        subscribeLink.addEventListener("click", dismissInvite);
+        subscribeLink.addEventListener("auxclick", (event) => {
+          if (event.button === 1) dismissInvite();
+        });
+      }
     }
   }
 

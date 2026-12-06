@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; connect-src 'self'; font-src 'self'; form-action 'none'; frame-src 'none'; img-src 'self'; manifest-src 'none'; media-src 'none'; object-src 'none'; script-src 'self'; style-src 'self'; worker-src 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; connect-src 'self'; font-src 'self'; form-action https://api.follow.it/subscription-form/V2w0UFFkM1RLNnc4YjRxR2FId1NSZnJkdWpTQjNHVnlWY0lBdzhJMmtCcytNMmFEaXN5WGR3WkpWUGpaZUpMQWYrcitCTXF1U3p4VGJMU2FMR1lHNDV3VG5tU2RvZUd5VGkxd20wSW5vcVp2MExYZm8vTUtlZzd2REFpV0JDamJ8aUFYRDNXQ0xLd3VXeDhCendaQVhaNDNvZDZIY2ZNd2NWdVBNWW92eTJVaz0=/8 https://follow.it; frame-src 'none'; img-src 'self'; manifest-src 'none'; media-src 'none'; object-src 'none'; script-src 'self'; style-src 'self'; worker-src 'none'; upgrade-insecure-requests">
 <meta name="referrer" content="no-referrer">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -9,7 +9,7 @@
 <meta name="description" content="A daily email edition of Presence’s reporting on crypto and technology. Browse past issues or subscribe.">
 <link rel="icon" href="/assets/img/presence-icon.png" type="image/png">
 <link rel="stylesheet" href="/assets/css/fonts.css?v=6b18cb5c4169e6e4">
-<link rel="stylesheet" href="/assets/css/site.css?v=8d3e9212c8c201f8">
+<link rel="stylesheet" href="/assets/css/site.css?v=717e3d5c8d4082f2">
 <link rel="stylesheet" href="/assets/css/newsletter.css?v=387f2665f706581e">
 <template data-presence-slot="SEO:START"></template>
 <link rel="canonical" href="https://presence.news/newsletter/">
@@ -114,8 +114,16 @@
       <p>The day’s crypto and technology stories, in one email.</p>
     </div>
     <div class="newsletter-signup">
-      <a class="btn btn--grad" href="https://feedrabbit.com/subscriptions/new?url=https%3A%2F%2Fpresence.news%2Fnewsletter%2Ffeed.xml" rel="external">Subscribe by email</a>
-      <p>Subscribe through Feedrabbit. You can unsubscribe at any time.</p>
+      <template data-presence-slot="NEWSLETTER-SIGNUP:START"></template>
+<form data-newsletter-subscribe method="post" action="https://api.follow.it/subscription-form/V2w0UFFkM1RLNnc4YjRxR2FId1NSZnJkdWpTQjNHVnlWY0lBdzhJMmtCcytNMmFEaXN5WGR3WkpWUGpaZUpMQWYrcitCTXF1U3p4VGJMU2FMR1lHNDV3VG5tU2RvZUd5VGkxd20wSW5vcVp2MExYZm8vTUtlZzd2REFpV0JDamJ8aUFYRDNXQ0xLd3VXeDhCendaQVhaNDNvZDZIY2ZNd2NWdVBNWW92eTJVaz0=/8">
+        <label for="newsletter-email">Email address</label>
+        <div class="newsletter-form-row">
+          <input type="email" name="email" id="newsletter-email" placeholder="you@example.com" autocomplete="email" maxlength="254" required>
+          <button type="submit" class="btn btn--grad">Subscribe</button>
+        </div>
+        <p>Email delivery by follow.it. Unsubscribe in any email.</p>
+      </form>
+      <template data-presence-slot="NEWSLETTER-SIGNUP:END"></template>
     </div>
   </header>
   <section class="newsletter-editions" aria-labelledby="newsletter-issues-heading">
@@ -278,14 +286,7 @@
       </ul>
     </nav>
   </div>
-  <template data-newsletter-invite>
-    <aside class="newsletter-invite" aria-label="Presence newsletter">
-      <p>Get new stories by email.</p>
-      <a href="/newsletter/#subscribe">Subscribe</a>
-      <button type="button" aria-label="Dismiss newsletter invitation"><span aria-hidden="true">&times;</span></button>
-    </aside>
-  </template>
 </footer>
-<script src="/assets/js/site.js?v=8b41045724e6961c" defer></script>
+<script src="/assets/js/site.js?v=2fb0c97280698880" defer></script>
 </body>
 </html>
