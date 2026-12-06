@@ -2,6 +2,20 @@ window.PRESENCE_NEWS = [
   {
     "category": "crypto",
     "type": "NEWS",
+    "title": "Bitcoin Cash-Out Rankings: Wyoming Tops Index as California Lags",
+    "summary": "Arch Lending's new index ranks Wyoming first for Bitcoin cash-outs due to favorable tax rates, while California trails last because of high capital gains taxes and strict kiosk limits.",
+    "author": "Presence Editorial",
+    "date": "2026-12-06",
+    "readingTime": "4 min read",
+    "url": "/articles/2026-12-06_bitcoin-cash-out-rankings-wyoming-tops-index-as-california-lags-0e827a3478/",
+    "promotable": true,
+    "image": "/assets/img/articles/2026-12-06_bitcoin-cash-out-rankings-wyoming-tops-index-as-california-lags-0e827a3478/illustration-a23d683f.webp",
+    "imageAlt": "Original Presence illustration of Bitcoin, leverage and the inflation reading.",
+    "imageCredit": "Illustration: Presence"
+  },
+  {
+    "category": "crypto",
+    "type": "NEWS",
     "title": "Quantum Fears Shake Crypto Markets More Than Banks",
     "summary": "Executives warn that perceived quantum computing threats are driving Bitcoin's decline while traditional banking systems face potentially greater long-term security risks.",
     "author": "Presence Editorial",
