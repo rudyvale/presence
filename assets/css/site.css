@@ -2386,7 +2386,8 @@ textarea:focus-visible {
   }
 }
 
-.visually-hidden {
+.visually-hidden,
+.story-ticker__control:not(:focus-visible) {
   position: absolute !important;
   width: 1px !important;
   height: 1px !important;
@@ -2421,7 +2422,6 @@ textarea:focus-visible {
   overflow: hidden;
   margin-right: env(safe-area-inset-right);
   margin-left: env(safe-area-inset-left);
-  padding-right: 78px;
 }
 
 .story-ticker__viewport:focus-visible {
@@ -2445,39 +2445,18 @@ textarea:focus-visible {
   animation-play-state: paused;
 }
 
-.story-ticker__control {
+.story-ticker__control:focus-visible {
   position: absolute;
   top: 0;
-  right: env(safe-area-inset-right);
+  left: env(safe-area-inset-left);
   z-index: 2;
-  min-width: 78px;
   min-height: 44px;
-  padding: 0 10px;
+  padding-inline: 12px;
   border: 0;
-  border-left: 1px solid var(--line);
-  color: var(--muted);
+  outline-offset: -3px;
+  color: var(--text);
   background: #0d0a17;
   font: inherit;
-  font-size: 0;
-  font-weight: 700;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  cursor: pointer;
-  white-space: nowrap;
-  box-shadow: -16px 0 22px #0d0a17;
-}
-
-.story-ticker__control::after {
-  content: "Pause";
-  font-size: 0.68rem;
-}
-
-.story-ticker.is-paused .story-ticker__control::after {
-  content: "Play";
-}
-
-.story-ticker__control:hover {
-  color: var(--cyan);
 }
 
 .story-ticker__sequence {
@@ -3323,20 +3302,6 @@ textarea:focus-visible {
     font-size: 0.82rem;
   }
 
-  .story-ticker__viewport {
-    padding-right: 72px;
-  }
-
-  .story-ticker__control {
-    min-width: 72px;
-    min-height: 44px;
-    padding-inline: 8px;
-  }
-
-  .story-ticker__control::after {
-    font-size: 0.64rem;
-  }
-
   .reading-progress {
     grid-template-columns: minmax(0, 1fr);
   }
@@ -3367,7 +3332,6 @@ textarea:focus-visible {
 @media (prefers-reduced-motion: reduce) {
   .story-ticker__viewport {
     overflow-x: auto;
-    padding-right: 0;
     scrollbar-width: thin;
   }
 
@@ -3387,7 +3351,6 @@ textarea:focus-visible {
 
 @media (pointer: coarse) {
   .story-ticker__item,
-  .story-ticker__control,
   .news-filter,
   .archive-more {
     min-height: 44px;
