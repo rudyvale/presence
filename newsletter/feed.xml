@@ -6,7 +6,17 @@
     <description>A daily digest of news, interviews and essays published by Presence.</description>
     <language>en</language>
     <atom:link rel="self" type="application/rss+xml" href="https://presence.news/newsletter/feed.xml" />
-    <lastBuildDate>Sat, 05 Dec 2026 21:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 21:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Presence Newsletter · Sunday, December 6, 2026</title>
+      <link>https://presence.news/newsletter/#issue-2026-12-06</link>
+      <guid isPermaLink="true">https://presence.news/newsletter/#issue-2026-12-06</guid>
+      <pubDate>Sun, 06 Dec 2026 21:00:00 GMT</pubDate>
+      <description>&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://presence.news/articles/2026-12-06_bitcoin-cash-out-rankings-wyoming-tops-index-as-california-lags-0e827a3478/"&gt;Bitcoin Cash-Out Rankings: Wyoming Tops Index as California Lags&lt;/a&gt;&lt;p&gt;Arch Lending&amp;#x27;s new index ranks Wyoming first for Bitcoin cash-outs due to favorable tax rates, while California trails last because of high capital gains taxes and strict kiosk limits.&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://presence.news/articles/2026-12-06_quantum-fears-shake-crypto-markets-more-than-banks-41eb8bf767/"&gt;Quantum Fears Shake Crypto Markets More Than Banks&lt;/a&gt;&lt;p&gt;Executives warn that perceived quantum computing threats are driving Bitcoin&amp;#x27;s decline while traditional banking systems face potentially greater long-term security risks.&lt;/p&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
+    </item>
     <item>
       <title>Presence Newsletter · Saturday, December 5, 2026</title>
       <link>https://presence.news/newsletter/#issue-2026-12-05</link>
@@ -135,16 +145,6 @@
       <description>&lt;ul&gt;
 &lt;li&gt;&lt;a href="https://presence.news/articles/2026-11-21_hong-kong-bill-penalizes-fake-crypto-license-claims-b4d20225c7/"&gt;Hong Kong Bill Penalizes Fake Crypto License Claims&lt;/a&gt;&lt;p&gt;Hong Kong&amp;#x27;s new crypto bill introduces prison terms and fines for falsely claiming license applications or unauthorized use of regulated titles.&lt;/p&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href="https://presence.news/articles/2026-11-21_solana-retreats-amid-etf-inflow-reversal-8443798358/"&gt;Solana Retreats Amid ETF Inflow Reversal&lt;/a&gt;&lt;p&gt;Solana dropped 6.1% to $68.68 on Nov. 20, erasing recent gains despite a brief surge in U.S. spot ETF inflows earlier that week.&lt;/p&gt;&lt;/li&gt;
-&lt;/ul&gt;</description>
-    </item>
-    <item>
-      <title>Presence Newsletter · Friday, November 20, 2026</title>
-      <link>https://presence.news/newsletter/#issue-2026-11-20</link>
-      <guid isPermaLink="true">https://presence.news/newsletter/#issue-2026-11-20</guid>
-      <pubDate>Fri, 20 Nov 2026 21:00:00 GMT</pubDate>
-      <description>&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://presence.news/articles/2026-11-20_deribit-restarts-trading-following-scheduled-patch-and-market-dis-b4e4472b3a/"&gt;Deribit Restarts Trading Following Scheduled Patch and Market Disruption&lt;/a&gt;&lt;p&gt;Deribit resumed trading on Nov. 20 after a scheduled security patch caused an outage affecting crypto perpetuals, equity-linked contracts, and transfers.&lt;/p&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://presence.news/articles/2026-11-20_solana-tokenized-equities-surge-past-1-billion-mark-amid-institut-8fdee36847/"&gt;Solana Tokenized Equities Surge Past $1 Billion Mark Amid Institutional Expansion&lt;/a&gt;&lt;p&gt;Tokenized equities on Solana reached $1.22 billion in circulating value by November 2026, nearly doubling October levels as firms like Ondo and Securitize expand offerings.&lt;/p&gt;&lt;/li&gt;
 &lt;/ul&gt;</description>
     </item>
   </channel>
