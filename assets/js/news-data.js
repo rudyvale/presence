@@ -2,6 +2,20 @@ window.PRESENCE_NEWS = [
   {
     "category": "crypto",
     "type": "NEWS",
+    "title": "Bitmine Approaches 5% Ethereum Supply Target Amid Market Volatility",
+    "summary": "Bitmine Immersion Technologies increased its Ethereum holdings by 8,623 tokens last week, nearing a 5% supply target while navigating post-quantum cryptography concerns and market downturns.",
+    "author": "Presence Editorial",
+    "date": "2026-12-07",
+    "readingTime": "4 min read",
+    "url": "/articles/2026-12-07_bitmine-approaches-5-ethereum-supply-target-amid-market-volatilit-dccc55056d/",
+    "promotable": true,
+    "image": "/assets/img/articles/2026-12-07_bitmine-approaches-5-ethereum-supply-target-amid-market-volatilit-dccc55056d/illustration-68b3fd76.webp",
+    "imageAlt": "Original Presence illustration of connected digital asset networks.",
+    "imageCredit": "Illustration: Presence"
+  },
+  {
+    "category": "crypto",
+    "type": "NEWS",
     "title": "Wall Street Crypto Assets Face Massive Paper Losses Amid Security Fears",
     "summary": "US spot Bitcoin ETFs excluding Grayscale hold $35 billion in unrealized losses as withdrawals continue despite a history of net inflows.",
     "author": "Presence Editorial",
