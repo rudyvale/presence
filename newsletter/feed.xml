@@ -6,7 +6,17 @@
     <description>A daily digest of news, interviews and essays published by Presence.</description>
     <language>en</language>
     <atom:link rel="self" type="application/rss+xml" href="https://presence.news/newsletter/feed.xml" />
-    <lastBuildDate>Sun, 06 Dec 2026 21:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 21:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Presence Newsletter · Monday, December 7, 2026</title>
+      <link>https://presence.news/newsletter/#issue-2026-12-07</link>
+      <guid isPermaLink="true">https://presence.news/newsletter/#issue-2026-12-07</guid>
+      <pubDate>Mon, 07 Dec 2026 21:00:00 GMT</pubDate>
+      <description>&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://presence.news/articles/2026-12-07_bitmine-approaches-5-ethereum-supply-target-amid-market-volatilit-dccc55056d/"&gt;Bitmine Approaches 5% Ethereum Supply Target Amid Market Volatility&lt;/a&gt;&lt;p&gt;Bitmine Immersion Technologies increased its Ethereum holdings by 8,623 tokens last week, nearing a 5% supply target while navigating post-quantum cryptography concerns and market downturns.&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://presence.news/articles/2026-12-07_wall-street-crypto-assets-face-massive-paper-losses-amid-security-74176e67cc/"&gt;Wall Street Crypto Assets Face Massive Paper Losses Amid Security Fears&lt;/a&gt;&lt;p&gt;US spot Bitcoin ETFs excluding Grayscale hold $35 billion in unrealized losses as withdrawals continue despite a history of net inflows.&lt;/p&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
+    </item>
     <item>
       <title>Presence Newsletter · Sunday, December 6, 2026</title>
       <link>https://presence.news/newsletter/#issue-2026-12-06</link>
@@ -135,16 +145,6 @@
       <description>&lt;ul&gt;
 &lt;li&gt;&lt;a href="https://presence.news/articles/2026-11-22_moldyroost-campaign-exploits-iphones-to-steal-crypto-wallets-acro-748ce36ee4/"&gt;MoldyRoost Campaign Exploits iPhones to Steal Crypto Wallets Across 47 Nations&lt;/a&gt;&lt;p&gt;Security firm Confiant identified a malicious ad operation called MoldyRoost that exploited vulnerable iPhones in over 47 countries to steal cryptocurrency wallet recovery phrases and personal data without requiring user interaction.&lt;/p&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href="https://presence.news/articles/2026-11-22_ethereum-surges-as-nft-market-hits-33m-weekly-high-c059ac5a33/"&gt;Ethereum Surges as NFT Market Hits $33M Weekly High&lt;/a&gt;&lt;p&gt;NFT sales rose 3.88% to $33 million in seven days through Nov. 21, with Ethereum leading blockchains and a Bitcoin collectible fetching the week&amp;#x27;s highest price.&lt;/p&gt;&lt;/li&gt;
-&lt;/ul&gt;</description>
-    </item>
-    <item>
-      <title>Presence Newsletter · Saturday, November 21, 2026</title>
-      <link>https://presence.news/newsletter/#issue-2026-11-21</link>
-      <guid isPermaLink="true">https://presence.news/newsletter/#issue-2026-11-21</guid>
-      <pubDate>Sat, 21 Nov 2026 21:00:00 GMT</pubDate>
-      <description>&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://presence.news/articles/2026-11-21_hong-kong-bill-penalizes-fake-crypto-license-claims-b4d20225c7/"&gt;Hong Kong Bill Penalizes Fake Crypto License Claims&lt;/a&gt;&lt;p&gt;Hong Kong&amp;#x27;s new crypto bill introduces prison terms and fines for falsely claiming license applications or unauthorized use of regulated titles.&lt;/p&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://presence.news/articles/2026-11-21_solana-retreats-amid-etf-inflow-reversal-8443798358/"&gt;Solana Retreats Amid ETF Inflow Reversal&lt;/a&gt;&lt;p&gt;Solana dropped 6.1% to $68.68 on Nov. 20, erasing recent gains despite a brief surge in U.S. spot ETF inflows earlier that week.&lt;/p&gt;&lt;/li&gt;
 &lt;/ul&gt;</description>
     </item>
   </channel>
