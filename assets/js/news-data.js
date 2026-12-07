@@ -2,6 +2,20 @@ window.PRESENCE_NEWS = [
   {
     "category": "crypto",
     "type": "NEWS",
+    "title": "Wall Street Crypto Assets Face Massive Paper Losses Amid Security Fears",
+    "summary": "US spot Bitcoin ETFs excluding Grayscale hold $35 billion in unrealized losses as withdrawals continue despite a history of net inflows.",
+    "author": "Presence Editorial",
+    "date": "2026-12-07",
+    "readingTime": "5 min read",
+    "url": "/articles/2026-12-07_wall-street-crypto-assets-face-massive-paper-losses-amid-security-74176e67cc/",
+    "promotable": true,
+    "image": "/assets/img/articles/2026-12-07_wall-street-crypto-assets-face-massive-paper-losses-amid-security-74176e67cc/illustration-3b30c253.webp",
+    "imageAlt": "Original Presence illustration of connected digital asset networks.",
+    "imageCredit": "Illustration: Presence"
+  },
+  {
+    "category": "crypto",
+    "type": "NEWS",
     "title": "Bitcoin Cash-Out Rankings: Wyoming Tops Index as California Lags",
     "summary": "Arch Lending's new index ranks Wyoming first for Bitcoin cash-outs due to favorable tax rates, while California trails last because of high capital gains taxes and strict kiosk limits.",
     "author": "Presence Editorial",
