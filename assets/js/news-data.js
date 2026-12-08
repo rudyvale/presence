@@ -2,6 +2,20 @@ window.PRESENCE_NEWS = [
   {
     "category": "crypto",
     "type": "NEWS",
+    "title": "Remixpoint Shifts Strategy: Bitcoin Sales Opened, Warrants Rejected",
+    "summary": "Japanese firm Remixpoint allows partial Bitcoin sales while rejecting warrant fundraising, citing recent share weakness and a focus on financial stability.",
+    "author": "Presence Editorial",
+    "date": "2026-12-08",
+    "readingTime": "4 min read",
+    "url": "/articles/2026-12-08_remixpoint-shifts-strategy-bitcoin-sales-opened-warrants-rejected-66e45c74ec/",
+    "promotable": true,
+    "image": "/assets/img/articles/2026-12-08_remixpoint-shifts-strategy-bitcoin-sales-opened-warrants-rejected-66e45c74ec/illustration-37c75074.webp",
+    "imageAlt": "Original Presence illustration of Bitcoin, leverage and the inflation reading.",
+    "imageCredit": "Illustration: Presence"
+  },
+  {
+    "category": "crypto",
+    "type": "NEWS",
     "title": "DocSend Phishing Campaign Targets Ledger and Trezor Users",
     "summary": "SlowMist uncovered a phishing campaign using DocSend to distribute counterfeit wallet apps that steal recovery phrases via Telegram.",
     "author": "Presence Editorial",
