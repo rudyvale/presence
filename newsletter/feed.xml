@@ -6,7 +6,17 @@
     <description>A daily digest of news, interviews and essays published by Presence.</description>
     <language>en</language>
     <atom:link rel="self" type="application/rss+xml" href="https://presence.news/newsletter/feed.xml" />
-    <lastBuildDate>Mon, 07 Dec 2026 21:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 21:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Presence Newsletter · Tuesday, December 8, 2026</title>
+      <link>https://presence.news/newsletter/#issue-2026-12-08</link>
+      <guid isPermaLink="true">https://presence.news/newsletter/#issue-2026-12-08</guid>
+      <pubDate>Tue, 08 Dec 2026 21:00:00 GMT</pubDate>
+      <description>&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://presence.news/articles/2026-12-08_remixpoint-shifts-strategy-bitcoin-sales-opened-warrants-rejected-66e45c74ec/"&gt;Remixpoint Shifts Strategy: Bitcoin Sales Opened, Warrants Rejected&lt;/a&gt;&lt;p&gt;Japanese firm Remixpoint allows partial Bitcoin sales while rejecting warrant fundraising, citing recent share weakness and a focus on financial stability.&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://presence.news/articles/2026-12-08_docsend-phishing-campaign-targets-ledger-and-trezor-users-c9814c7d61/"&gt;DocSend Phishing Campaign Targets Ledger and Trezor Users&lt;/a&gt;&lt;p&gt;SlowMist uncovered a phishing campaign using DocSend to distribute counterfeit wallet apps that steal recovery phrases via Telegram.&lt;/p&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
+    </item>
     <item>
       <title>Presence Newsletter · Monday, December 7, 2026</title>
       <link>https://presence.news/newsletter/#issue-2026-12-07</link>
@@ -135,16 +145,6 @@
       <description>&lt;ul&gt;
 &lt;li&gt;&lt;a href="https://presence.news/articles/2026-11-23_clapp-crypto-card-enables-direct-stablecoin-spending-b9a4be6545/"&gt;Clapp Crypto Card Enables Direct Stablecoin Spending&lt;/a&gt;&lt;p&gt;Clapp Finance launches a Visa card allowing users to spend USDT and USDC balances directly at merchants without prior conversion.&lt;/p&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href="https://presence.news/articles/2026-11-23_ecb-opens-appia-initiative-for-tokenized-deposit-and-securities-t-7b28fe0bbe/"&gt;ECB Opens Appia Initiative for Tokenized Deposit and Securities Trials&lt;/a&gt;&lt;p&gt;The European Central Bank invites financial groups to test tokenized deposits and securities under its Appia initiative, with applications due Dec. 11.&lt;/p&gt;&lt;/li&gt;
-&lt;/ul&gt;</description>
-    </item>
-    <item>
-      <title>Presence Newsletter · Sunday, November 22, 2026</title>
-      <link>https://presence.news/newsletter/#issue-2026-11-22</link>
-      <guid isPermaLink="true">https://presence.news/newsletter/#issue-2026-11-22</guid>
-      <pubDate>Sun, 22 Nov 2026 21:00:00 GMT</pubDate>
-      <description>&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://presence.news/articles/2026-11-22_moldyroost-campaign-exploits-iphones-to-steal-crypto-wallets-acro-748ce36ee4/"&gt;MoldyRoost Campaign Exploits iPhones to Steal Crypto Wallets Across 47 Nations&lt;/a&gt;&lt;p&gt;Security firm Confiant identified a malicious ad operation called MoldyRoost that exploited vulnerable iPhones in over 47 countries to steal cryptocurrency wallet recovery phrases and personal data without requiring user interaction.&lt;/p&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://presence.news/articles/2026-11-22_ethereum-surges-as-nft-market-hits-33m-weekly-high-c059ac5a33/"&gt;Ethereum Surges as NFT Market Hits $33M Weekly High&lt;/a&gt;&lt;p&gt;NFT sales rose 3.88% to $33 million in seven days through Nov. 21, with Ethereum leading blockchains and a Bitcoin collectible fetching the week&amp;#x27;s highest price.&lt;/p&gt;&lt;/li&gt;
 &lt;/ul&gt;</description>
     </item>
   </channel>
