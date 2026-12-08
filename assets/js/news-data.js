@@ -2,6 +2,20 @@ window.PRESENCE_NEWS = [
   {
     "category": "crypto",
     "type": "NEWS",
+    "title": "DocSend Phishing Campaign Targets Ledger and Trezor Users",
+    "summary": "SlowMist uncovered a phishing campaign using DocSend to distribute counterfeit wallet apps that steal recovery phrases via Telegram.",
+    "author": "Presence Editorial",
+    "date": "2026-12-08",
+    "readingTime": "4 min read",
+    "url": "/articles/2026-12-08_docsend-phishing-campaign-targets-ledger-and-trezor-users-c9814c7d61/",
+    "promotable": true,
+    "image": "/assets/img/articles/2026-12-08_docsend-phishing-campaign-targets-ledger-and-trezor-users-c9814c7d61/illustration-d476ee12.webp",
+    "imageAlt": "Original Presence illustration of connected digital asset networks.",
+    "imageCredit": "Illustration: Presence"
+  },
+  {
+    "category": "crypto",
+    "type": "NEWS",
     "title": "Bitmine Approaches 5% Ethereum Supply Target Amid Market Volatility",
     "summary": "Bitmine Immersion Technologies increased its Ethereum holdings by 8,623 tokens last week, nearing a 5% supply target while navigating post-quantum cryptography concerns and market downturns.",
     "author": "Presence Editorial",

@@ -7,7 +7,14 @@
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
     <description>Technology, crypto, science, and the companies shaping what comes next.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 07 Dec 2026 15:26:05 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 07:01:19 GMT</lastBuildDate>
+    <item>
+      <title>DocSend Phishing Campaign Targets Ledger and Trezor Users</title>
+      <link>https://presence.news/articles/2026-12-08_docsend-phishing-campaign-targets-ledger-and-trezor-users-c9814c7d61/</link>
+      <guid isPermaLink="false">presence:articles/2026-12-08_docsend-phishing-campaign-targets-ledger-and-trezor-users-c9814c7d61</guid>
+      <pubDate>Tue, 08 Dec 2026 07:01:19 GMT</pubDate>
+      <description>SlowMist uncovered a phishing campaign using DocSend to distribute counterfeit wallet apps that steal recovery phrases via Telegram.</description>
+    </item>
     <item>
       <title>Bitmine Approaches 5% Ethereum Supply Target Amid Market Volatility</title>
       <link>https://presence.news/articles/2026-12-07_bitmine-approaches-5-ethereum-supply-target-amid-market-volatilit-dccc55056d/</link>
