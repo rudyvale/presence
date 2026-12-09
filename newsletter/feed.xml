@@ -6,7 +6,17 @@
     <description>A daily digest of news, interviews and essays published by Presence.</description>
     <language>en</language>
     <atom:link rel="self" type="application/rss+xml" href="https://presence.news/newsletter/feed.xml" />
-    <lastBuildDate>Tue, 08 Dec 2026 21:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 21:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Presence Newsletter · Wednesday, December 9, 2026</title>
+      <link>https://presence.news/newsletter/#issue-2026-12-09</link>
+      <guid isPermaLink="true">https://presence.news/newsletter/#issue-2026-12-09</guid>
+      <pubDate>Wed, 09 Dec 2026 21:00:00 GMT</pubDate>
+      <description>&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://presence.news/articles/2026-12-09_tether-to-invest-in-ethena-labs-for-stablecoin-expansion-7e4250748e/"&gt;Tether to Invest in Ethena Labs for Stablecoin Expansion&lt;/a&gt;&lt;p&gt;Tether announced an undisclosed strategic investment in Ethena Labs to deploy USDT and USAT across decentralized finance, aiming to expand stablecoin adoption.&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://presence.news/articles/2026-12-09_argentine-trader-demands-refund-after-crypto-exchange-liquidates-60c425df7a/"&gt;Argentine Trader Demands Refund After Crypto Exchange Liquidates Position Due to Payment Error&lt;/a&gt;&lt;p&gt;Argentine trader Javier Caruso seeks a refund of 15,284.8809 USDT from LBank after his Bitcoin futures position was liquidated on July 10 due to payment errors he attributes to an undisclosed address-length limit.&lt;/p&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
+    </item>
     <item>
       <title>Presence Newsletter · Tuesday, December 8, 2026</title>
       <link>https://presence.news/newsletter/#issue-2026-12-08</link>
@@ -135,16 +145,6 @@
       <description>&lt;ul&gt;
 &lt;li&gt;&lt;a href="https://presence.news/articles/2026-11-24_0g-foundation-faces-disclosure-scrutiny-after-upbit-warning-9c8dbaaa22/"&gt;0G Foundation Faces Disclosure Scrutiny After Upbit Warning&lt;/a&gt;&lt;p&gt;The 0G Foundation pledges a review of its disclosure practices after South Korean exchange Upbit designated its token an investment caution asset and suspended deposits due to concerns over material information transparency.&lt;/p&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href="https://presence.news/articles/2026-11-24_crypto-wallets-drained-trezor-and-exodus-victims-report-600k-thef-7115e3dfad/"&gt;Crypto Wallets Drained: Trezor and Exodus Victims Report $600K Theft&lt;/a&gt;&lt;p&gt;Blockchain analysts report over $600,000 stolen from a Trezor Safe 7 and Exodus wallet on an iPhone, with funds traced to Bybit-associated addresses.&lt;/p&gt;&lt;/li&gt;
-&lt;/ul&gt;</description>
-    </item>
-    <item>
-      <title>Presence Newsletter · Monday, November 23, 2026</title>
-      <link>https://presence.news/newsletter/#issue-2026-11-23</link>
-      <guid isPermaLink="true">https://presence.news/newsletter/#issue-2026-11-23</guid>
-      <pubDate>Mon, 23 Nov 2026 21:00:00 GMT</pubDate>
-      <description>&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://presence.news/articles/2026-11-23_clapp-crypto-card-enables-direct-stablecoin-spending-b9a4be6545/"&gt;Clapp Crypto Card Enables Direct Stablecoin Spending&lt;/a&gt;&lt;p&gt;Clapp Finance launches a Visa card allowing users to spend USDT and USDC balances directly at merchants without prior conversion.&lt;/p&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://presence.news/articles/2026-11-23_ecb-opens-appia-initiative-for-tokenized-deposit-and-securities-t-7b28fe0bbe/"&gt;ECB Opens Appia Initiative for Tokenized Deposit and Securities Trials&lt;/a&gt;&lt;p&gt;The European Central Bank invites financial groups to test tokenized deposits and securities under its Appia initiative, with applications due Dec. 11.&lt;/p&gt;&lt;/li&gt;
 &lt;/ul&gt;</description>
     </item>
   </channel>
