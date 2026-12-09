@@ -2,6 +2,20 @@ window.PRESENCE_NEWS = [
   {
     "category": "crypto",
     "type": "NEWS",
+    "title": "Argentine Trader Demands Refund After Crypto Exchange Liquidates Position Due to Payment Error",
+    "summary": "Argentine trader Javier Caruso seeks a refund of 15,284.8809 USDT from LBank after his Bitcoin futures position was liquidated on July 10 due to payment errors he attributes to an undisclosed address-length limit.",
+    "author": "Presence Editorial",
+    "date": "2026-12-09",
+    "readingTime": "4 min read",
+    "url": "/articles/2026-12-09_argentine-trader-demands-refund-after-crypto-exchange-liquidates-60c425df7a/",
+    "promotable": true,
+    "image": "/assets/img/articles/2026-12-09_argentine-trader-demands-refund-after-crypto-exchange-liquidates-60c425df7a/illustration-33116c51.webp",
+    "imageAlt": "Original Presence illustration of connected digital asset networks.",
+    "imageCredit": "Illustration: Presence"
+  },
+  {
+    "category": "crypto",
+    "type": "NEWS",
     "title": "Remixpoint Shifts Strategy: Bitcoin Sales Opened, Warrants Rejected",
     "summary": "Japanese firm Remixpoint allows partial Bitcoin sales while rejecting warrant fundraising, citing recent share weakness and a focus on financial stability.",
     "author": "Presence Editorial",
