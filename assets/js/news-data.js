@@ -2,6 +2,20 @@ window.PRESENCE_NEWS = [
   {
     "category": "crypto",
     "type": "NEWS",
+    "title": "Tether to Invest in Ethena Labs for Stablecoin Expansion",
+    "summary": "Tether announced an undisclosed strategic investment in Ethena Labs to deploy USDT and USAT across decentralized finance, aiming to expand stablecoin adoption.",
+    "author": "Presence Editorial",
+    "date": "2026-12-09",
+    "readingTime": "4 min read",
+    "url": "/articles/2026-12-09_tether-to-invest-in-ethena-labs-for-stablecoin-expansion-7e4250748e/",
+    "promotable": true,
+    "image": "/assets/img/articles/2026-12-09_tether-to-invest-in-ethena-labs-for-stablecoin-expansion-7e4250748e/illustration-7b8851a7.webp",
+    "imageAlt": "Original Presence illustration of connected digital asset networks.",
+    "imageCredit": "Illustration: Presence"
+  },
+  {
+    "category": "crypto",
+    "type": "NEWS",
     "title": "Argentine Trader Demands Refund After Crypto Exchange Liquidates Position Due to Payment Error",
     "summary": "Argentine trader Javier Caruso seeks a refund of 15,284.8809 USDT from LBank after his Bitcoin futures position was liquidated on July 10 due to payment errors he attributes to an undisclosed address-length limit.",
     "author": "Presence Editorial",
