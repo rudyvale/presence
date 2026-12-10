@@ -2,6 +2,20 @@ window.PRESENCE_NEWS = [
   {
     "category": "crypto",
     "type": "NEWS",
+    "title": "South Korea Unveils AI-Driven Cyber Strategy to Combat Crypto Theft",
+    "summary": "South Korea's National Security Office has launched a new cybersecurity strategy prioritizing crypto theft prevention, AI defense systems, and quantum computing readiness.",
+    "author": "Presence Editorial",
+    "date": "2026-12-10",
+    "readingTime": "4 min read",
+    "url": "/articles/2026-12-10_south-korea-unveils-ai-driven-cyber-strategy-to-combat-crypto-the-2c1b6ff211/",
+    "promotable": true,
+    "image": "/assets/img/articles/2026-12-10_south-korea-unveils-ai-driven-cyber-strategy-to-combat-crypto-the-2c1b6ff211/illustration-cdb9f89f.webp",
+    "imageAlt": "Original Presence illustration of software agents connected through a digital payment network.",
+    "imageCredit": "Illustration: Presence"
+  },
+  {
+    "category": "crypto",
+    "type": "NEWS",
     "title": "Sui Mainnet Activates Quantum-Resistant Signatures Without Fund Migration",
     "summary": "Sui has enabled quantum-resistant ML-DSA-65 signatures on mainnet, allowing users to rotate signing keys via address aliases while retaining their funds and recovery phrases.",
     "author": "Presence Editorial",
