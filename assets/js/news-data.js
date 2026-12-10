@@ -2,6 +2,20 @@ window.PRESENCE_NEWS = [
   {
     "category": "crypto",
     "type": "NEWS",
+    "title": "Sui Mainnet Activates Quantum-Resistant Signatures Without Fund Migration",
+    "summary": "Sui has enabled quantum-resistant ML-DSA-65 signatures on mainnet, allowing users to rotate signing keys via address aliases while retaining their funds and recovery phrases.",
+    "author": "Presence Editorial",
+    "date": "2026-12-10",
+    "readingTime": "4 min read",
+    "url": "/articles/2026-12-10_sui-mainnet-activates-quantum-resistant-signatures-without-fund-m-ace6ee2d42/",
+    "promotable": true,
+    "image": "/assets/img/articles/2026-12-10_sui-mainnet-activates-quantum-resistant-signatures-without-fund-m-ace6ee2d42/illustration-2e8a5fac.webp",
+    "imageAlt": "Original Presence illustration of connected digital asset networks.",
+    "imageCredit": "Illustration: Presence"
+  },
+  {
+    "category": "crypto",
+    "type": "NEWS",
     "title": "Tether to Invest in Ethena Labs for Stablecoin Expansion",
     "summary": "Tether announced an undisclosed strategic investment in Ethena Labs to deploy USDT and USAT across decentralized finance, aiming to expand stablecoin adoption.",
     "author": "Presence Editorial",
