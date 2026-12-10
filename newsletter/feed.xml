@@ -6,7 +6,17 @@
     <description>A daily digest of news, interviews and essays published by Presence.</description>
     <language>en</language>
     <atom:link rel="self" type="application/rss+xml" href="https://presence.news/newsletter/feed.xml" />
-    <lastBuildDate>Wed, 09 Dec 2026 21:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 21:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Presence Newsletter · Thursday, December 10, 2026</title>
+      <link>https://presence.news/newsletter/#issue-2026-12-10</link>
+      <guid isPermaLink="true">https://presence.news/newsletter/#issue-2026-12-10</guid>
+      <pubDate>Thu, 10 Dec 2026 21:00:00 GMT</pubDate>
+      <description>&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://presence.news/articles/2026-12-10_south-korea-unveils-ai-driven-cyber-strategy-to-combat-crypto-the-2c1b6ff211/"&gt;South Korea Unveils AI-Driven Cyber Strategy to Combat Crypto Theft&lt;/a&gt;&lt;p&gt;South Korea&amp;#x27;s National Security Office has launched a new cybersecurity strategy prioritizing crypto theft prevention, AI defense systems, and quantum computing readiness.&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://presence.news/articles/2026-12-10_sui-mainnet-activates-quantum-resistant-signatures-without-fund-m-ace6ee2d42/"&gt;Sui Mainnet Activates Quantum-Resistant Signatures Without Fund Migration&lt;/a&gt;&lt;p&gt;Sui has enabled quantum-resistant ML-DSA-65 signatures on mainnet, allowing users to rotate signing keys via address aliases while retaining their funds and recovery phrases.&lt;/p&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
+    </item>
     <item>
       <title>Presence Newsletter · Wednesday, December 9, 2026</title>
       <link>https://presence.news/newsletter/#issue-2026-12-09</link>
@@ -135,16 +145,6 @@
       <pubDate>Fri, 27 Nov 2026 21:00:00 GMT</pubDate>
       <description>&lt;ul&gt;
 &lt;li&gt;&lt;a href="https://presence.news/articles/2026-11-27_binance-restarts-withdrawals-following-6-34-billion-hack-f8cd342589/"&gt;Binance Restarts Withdrawals Following $6.34 Billion Hack&lt;/a&gt;&lt;p&gt;Binance has lifted its withdrawal suspension after a phased recovery, covering affected assets with company funds while some networks remain under maintenance.&lt;/p&gt;&lt;/li&gt;
-&lt;/ul&gt;</description>
-    </item>
-    <item>
-      <title>Presence Newsletter · Tuesday, November 24, 2026</title>
-      <link>https://presence.news/newsletter/#issue-2026-11-24</link>
-      <guid isPermaLink="true">https://presence.news/newsletter/#issue-2026-11-24</guid>
-      <pubDate>Tue, 24 Nov 2026 21:00:00 GMT</pubDate>
-      <description>&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://presence.news/articles/2026-11-24_0g-foundation-faces-disclosure-scrutiny-after-upbit-warning-9c8dbaaa22/"&gt;0G Foundation Faces Disclosure Scrutiny After Upbit Warning&lt;/a&gt;&lt;p&gt;The 0G Foundation pledges a review of its disclosure practices after South Korean exchange Upbit designated its token an investment caution asset and suspended deposits due to concerns over material information transparency.&lt;/p&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://presence.news/articles/2026-11-24_crypto-wallets-drained-trezor-and-exodus-victims-report-600k-thef-7115e3dfad/"&gt;Crypto Wallets Drained: Trezor and Exodus Victims Report $600K Theft&lt;/a&gt;&lt;p&gt;Blockchain analysts report over $600,000 stolen from a Trezor Safe 7 and Exodus wallet on an iPhone, with funds traced to Bybit-associated addresses.&lt;/p&gt;&lt;/li&gt;
 &lt;/ul&gt;</description>
     </item>
   </channel>
