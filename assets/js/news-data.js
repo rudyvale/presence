@@ -2,6 +2,20 @@ window.PRESENCE_NEWS = [
   {
     "category": "crypto",
     "type": "NEWS",
+    "title": "BNB Chain Resets Devnet-3 Ahead of New Layer-1 Rollout",
+    "summary": "BNB Chain schedules a December 14 reset for its new layer-1 devnet, urging users to bridge testnet tokens before the operation.",
+    "author": "Presence Editorial",
+    "date": "2026-12-11",
+    "readingTime": "4 min read",
+    "url": "/articles/2026-12-11_bnb-chain-resets-devnet-3-ahead-of-new-layer-1-rollout-35900583c1/",
+    "promotable": true,
+    "image": "/assets/img/articles/2026-12-11_bnb-chain-resets-devnet-3-ahead-of-new-layer-1-rollout-35900583c1/illustration-4a497299.webp",
+    "imageAlt": "Original Presence illustration of connected digital asset networks.",
+    "imageCredit": "Illustration: Presence"
+  },
+  {
+    "category": "crypto",
+    "type": "NEWS",
     "title": "Remixpoint Authorizes ¥500 Million Bitcoin Buy Amid Lending Strategy",
     "summary": "Japanese firm Remixpoint approved buying up to ¥500 million in Bitcoin using surplus cash while committing 1,200 BTC to an 180-day lending deal.",
     "author": "Presence Editorial",
