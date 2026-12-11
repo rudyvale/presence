@@ -2,6 +2,20 @@ window.PRESENCE_NEWS = [
   {
     "category": "crypto",
     "type": "NEWS",
+    "title": "Remixpoint Authorizes ¥500 Million Bitcoin Buy Amid Lending Strategy",
+    "summary": "Japanese firm Remixpoint approved buying up to ¥500 million in Bitcoin using surplus cash while committing 1,200 BTC to an 180-day lending deal.",
+    "author": "Presence Editorial",
+    "date": "2026-12-11",
+    "readingTime": "4 min read",
+    "url": "/articles/2026-12-11_remixpoint-authorizes-500-million-bitcoin-buy-amid-lending-strate-89750c6f2f/",
+    "promotable": true,
+    "image": "/assets/img/articles/2026-12-11_remixpoint-authorizes-500-million-bitcoin-buy-amid-lending-strate-89750c6f2f/illustration-3315bc37.webp",
+    "imageAlt": "Original Presence illustration of Bitcoin, leverage and the inflation reading.",
+    "imageCredit": "Illustration: Presence"
+  },
+  {
+    "category": "crypto",
+    "type": "NEWS",
     "title": "South Korea Unveils AI-Driven Cyber Strategy to Combat Crypto Theft",
     "summary": "South Korea's National Security Office has launched a new cybersecurity strategy prioritizing crypto theft prevention, AI defense systems, and quantum computing readiness.",
     "author": "Presence Editorial",
