@@ -3688,16 +3688,12 @@ window.PRESENCE_NEWS = [
     "author": "Vitalik Buterin",
     "date": "2020-01-03",
     "readingTime": "11 min read",
-    "image": "/assets/img/articles/2026-09-09_credible-neutrality-guiding-principle/illustration-58a1da9e0958.webp",
-    "imageAlt": "An illustrated portrait of Vitalik Buterin beside a blue Ethereum crystal.",
-    "featuredImage": "/assets/img/articles/2020-01-03_credible-neutrality-guiding-principle/vitalik-buterin.webp",
-    "featuredImageAlt": "Vitalik Buterin speaking on stage against a purple network with the Ethereum symbol.",
+    "image": "/assets/img/articles/2020-01-03_credible-neutrality-guiding-principle/vitalik-buterin.webp",
+    "imageAlt": "Vitalik Buterin speaking on stage against a purple network with the Ethereum symbol.",
     "url": "/articles/2026-09-09_credible-neutrality-guiding-principle/",
     "promotable": true,
     "featuredRank": 2,
-    "republishedDate": "2026-09-09",
-    "thumbnail": "/assets/img/articles/2026-09-09_credible-neutrality-guiding-principle/thumbnail-58a1da9e0958.webp",
-    "backdrop": "/assets/img/articles/2026-09-09_credible-neutrality-guiding-principle/backdrop-58a1da9e0958.webp"
+    "republishedDate": "2026-09-09"
   },
   {
     "category": "companies",
