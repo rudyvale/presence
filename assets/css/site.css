@@ -892,7 +892,19 @@ textarea:focus-visible {
   text-align: right;
 }
 
+.article-backdrop {
+  position: absolute;
+  inset: var(--nav-height) 0 auto;
+  width: 100%;
+  height: clamp(340px, 42vw, 600px);
+  object-fit: cover;
+  pointer-events: none;
+  opacity: 0.32;
+  mask-image: linear-gradient(to bottom, #000 0%, #000a 42%, transparent);
+}
+
 .article-layout {
+  position: relative;
   display: grid;
   grid-template-columns: minmax(0, 1fr) 280px;
   gap: 40px;
@@ -930,9 +942,7 @@ textarea:focus-visible {
   margin: 32px 0 38px;
   overflow: hidden;
   border: 1px solid var(--line);
-  border-radius: 16px;
   background: var(--bg-soft);
-  box-shadow: 0 24px 64px rgba(0, 0, 0, 0.3);
 }
 
 .article__hero-media img {

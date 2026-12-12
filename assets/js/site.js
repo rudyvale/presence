@@ -565,14 +565,18 @@
     article.append(title);
     appendText(article, "p", "front-summary", note?.textContent || story.summary);
     appendStoryMeta(article, story);
-    if (story.image) article.append(storyImageLink(story, "front-image"));
+    if (story.image) {
+      const media = className === "front-lead" ? story : { ...story, image: story.thumbnail };
+      article.append(storyImageLink(media, "front-image"));
+    }
     return article;
   };
 
   const showFrontPage = (pinned, others) => {
     const layout = document.querySelector(".catalog-layout");
     if (!layout) return;
-    const lead = pinned.find((story) => story.image);
+    const leadUrl = frontNotes?.querySelector("[data-lead]")?.getAttribute("href");
+    const lead = pinned.find((story) => story.url === leadUrl && story.image) || pinned.find((story) => story.image);
     const picks = pinned.filter((story) => story !== lead);
     const spotlightUrl = frontNotes?.querySelector("[data-spotlight]")?.getAttribute("href");
     const spotlight = others.find((story) => story.url === spotlightUrl);
@@ -630,7 +634,7 @@
         media.setAttribute("aria-label", `Read ${story.title}`);
 
         const image = document.createElement("img");
-        image.src = story.image;
+        image.src = story.thumbnail;
         image.alt = story.imageAlt || "";
         image.width = 1280;
         image.height = 720;

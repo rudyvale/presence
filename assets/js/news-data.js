@@ -9,9 +9,11 @@ window.PRESENCE_NEWS = [
     "readingTime": "4 min read",
     "url": "/articles/2026-12-12_tangem-executes-first-quantum-safe-ethereum-transfer-without-bloc-2c633f0587/",
     "promotable": true,
-    "image": "/assets/img/articles/2026-12-12_tangem-executes-first-quantum-safe-ethereum-transfer-without-bloc-2c633f0587/illustration-f640695c.webp",
-    "imageAlt": "Original Presence illustration of connected digital asset networks.",
-    "imageCredit": "Illustration: Presence"
+    "image": "/assets/img/articles/2026-12-12_tangem-executes-first-quantum-safe-ethereum-transfer-without-bloc-2c633f0587/illustration-3af1c15e846c.webp",
+    "imageAlt": "A faceted Ethereum diamond encircled by light trails.",
+    "imageCredit": "Illustration: Presence",
+    "thumbnail": "/assets/img/articles/2026-12-12_tangem-executes-first-quantum-safe-ethereum-transfer-without-bloc-2c633f0587/thumbnail-3af1c15e846c.webp",
+    "backdrop": "/assets/img/articles/2026-12-12_tangem-executes-first-quantum-safe-ethereum-transfer-without-bloc-2c633f0587/backdrop-3af1c15e846c.webp"
   },
   {
     "category": "crypto",
@@ -23,9 +25,11 @@ window.PRESENCE_NEWS = [
     "readingTime": "4 min read",
     "url": "/articles/2026-12-12_figure-technology-solutions-launches-first-aaa-rated-on-chain-bon-5ba30515fd/",
     "promotable": true,
-    "image": "/assets/img/articles/2026-12-12_figure-technology-solutions-launches-first-aaa-rated-on-chain-bon-5ba30515fd/illustration-9f4b9052.webp",
-    "imageAlt": "Original Presence illustration of connected digital asset networks.",
-    "imageCredit": "Illustration: Presence"
+    "image": "/assets/img/articles/2026-12-12_figure-technology-solutions-launches-first-aaa-rated-on-chain-bon-5ba30515fd/illustration-fee829b1cca2.webp",
+    "imageAlt": "A stack of certificates with a metallic seal above a city skyline.",
+    "imageCredit": "Illustration: Presence",
+    "thumbnail": "/assets/img/articles/2026-12-12_figure-technology-solutions-launches-first-aaa-rated-on-chain-bon-5ba30515fd/thumbnail-fee829b1cca2.webp",
+    "backdrop": "/assets/img/articles/2026-12-12_figure-technology-solutions-launches-first-aaa-rated-on-chain-bon-5ba30515fd/backdrop-fee829b1cca2.webp"
   },
   {
     "category": "crypto",
@@ -37,9 +41,11 @@ window.PRESENCE_NEWS = [
     "readingTime": "4 min read",
     "url": "/articles/2026-12-11_bnb-chain-resets-devnet-3-ahead-of-new-layer-1-rollout-35900583c1/",
     "promotable": true,
-    "image": "/assets/img/articles/2026-12-11_bnb-chain-resets-devnet-3-ahead-of-new-layer-1-rollout-35900583c1/illustration-4a497299.webp",
-    "imageAlt": "Original Presence illustration of connected digital asset networks.",
-    "imageCredit": "Illustration: Presence"
+    "image": "/assets/img/articles/2026-12-11_bnb-chain-resets-devnet-3-ahead-of-new-layer-1-rollout-35900583c1/illustration-5596cce9d606.webp",
+    "imageAlt": "A set of separated layers against a bright disk.",
+    "imageCredit": "Illustration: Presence",
+    "thumbnail": "/assets/img/articles/2026-12-11_bnb-chain-resets-devnet-3-ahead-of-new-layer-1-rollout-35900583c1/thumbnail-5596cce9d606.webp",
+    "backdrop": "/assets/img/articles/2026-12-11_bnb-chain-resets-devnet-3-ahead-of-new-layer-1-rollout-35900583c1/backdrop-5596cce9d606.webp"
   },
   {
     "category": "crypto",
@@ -51,9 +57,11 @@ window.PRESENCE_NEWS = [
     "readingTime": "4 min read",
     "url": "/articles/2026-12-11_remixpoint-authorizes-500-million-bitcoin-buy-amid-lending-strate-89750c6f2f/",
     "promotable": true,
-    "image": "/assets/img/articles/2026-12-11_remixpoint-authorizes-500-million-bitcoin-buy-amid-lending-strate-89750c6f2f/illustration-3315bc37.webp",
-    "imageAlt": "Original Presence illustration of Bitcoin, leverage and the inflation reading.",
-    "imageCredit": "Illustration: Presence"
+    "image": "/assets/img/articles/2026-12-11_remixpoint-authorizes-500-million-bitcoin-buy-amid-lending-strate-89750c6f2f/illustration-c7268ddb3670.webp",
+    "imageAlt": "A gold Bitcoin medallion above a city skyline.",
+    "imageCredit": "Illustration: Presence",
+    "thumbnail": "/assets/img/articles/2026-12-11_remixpoint-authorizes-500-million-bitcoin-buy-amid-lending-strate-89750c6f2f/thumbnail-c7268ddb3670.webp",
+    "backdrop": "/assets/img/articles/2026-12-11_remixpoint-authorizes-500-million-bitcoin-buy-amid-lending-strate-89750c6f2f/backdrop-c7268ddb3670.webp"
   },
   {
     "category": "crypto",
@@ -65,9 +73,11 @@ window.PRESENCE_NEWS = [
     "readingTime": "4 min read",
     "url": "/articles/2026-12-10_south-korea-unveils-ai-driven-cyber-strategy-to-combat-crypto-the-2c1b6ff211/",
     "promotable": true,
-    "image": "/assets/img/articles/2026-12-10_south-korea-unveils-ai-driven-cyber-strategy-to-combat-crypto-the-2c1b6ff211/illustration-cdb9f89f.webp",
-    "imageAlt": "Original Presence illustration of software agents connected through a digital payment network.",
-    "imageCredit": "Illustration: Presence"
+    "image": "/assets/img/articles/2026-12-10_south-korea-unveils-ai-driven-cyber-strategy-to-combat-crypto-the-2c1b6ff211/illustration-09b9a0c7e241.webp",
+    "imageAlt": "A steel padlock among connected points of light.",
+    "imageCredit": "Illustration: Presence",
+    "thumbnail": "/assets/img/articles/2026-12-10_south-korea-unveils-ai-driven-cyber-strategy-to-combat-crypto-the-2c1b6ff211/thumbnail-09b9a0c7e241.webp",
+    "backdrop": "/assets/img/articles/2026-12-10_south-korea-unveils-ai-driven-cyber-strategy-to-combat-crypto-the-2c1b6ff211/backdrop-09b9a0c7e241.webp"
   },
   {
     "category": "crypto",
@@ -79,9 +89,11 @@ window.PRESENCE_NEWS = [
     "readingTime": "4 min read",
     "url": "/articles/2026-12-10_sui-mainnet-activates-quantum-resistant-signatures-without-fund-m-ace6ee2d42/",
     "promotable": true,
-    "image": "/assets/img/articles/2026-12-10_sui-mainnet-activates-quantum-resistant-signatures-without-fund-m-ace6ee2d42/illustration-2e8a5fac.webp",
-    "imageAlt": "Original Presence illustration of connected digital asset networks.",
-    "imageCredit": "Illustration: Presence"
+    "image": "/assets/img/articles/2026-12-10_sui-mainnet-activates-quantum-resistant-signatures-without-fund-m-ace6ee2d42/illustration-13c8f455d710.webp",
+    "imageAlt": "An atom with crossing orbital rings against a sweeping beam of light.",
+    "imageCredit": "Illustration: Presence",
+    "thumbnail": "/assets/img/articles/2026-12-10_sui-mainnet-activates-quantum-resistant-signatures-without-fund-m-ace6ee2d42/thumbnail-13c8f455d710.webp",
+    "backdrop": "/assets/img/articles/2026-12-10_sui-mainnet-activates-quantum-resistant-signatures-without-fund-m-ace6ee2d42/backdrop-13c8f455d710.webp"
   },
   {
     "category": "crypto",
@@ -93,9 +105,11 @@ window.PRESENCE_NEWS = [
     "readingTime": "4 min read",
     "url": "/articles/2026-12-09_tether-to-invest-in-ethena-labs-for-stablecoin-expansion-7e4250748e/",
     "promotable": true,
-    "image": "/assets/img/articles/2026-12-09_tether-to-invest-in-ethena-labs-for-stablecoin-expansion-7e4250748e/illustration-7b8851a7.webp",
-    "imageAlt": "Original Presence illustration of connected digital asset networks.",
-    "imageCredit": "Illustration: Presence"
+    "image": "/assets/img/articles/2026-12-09_tether-to-invest-in-ethena-labs-for-stablecoin-expansion-7e4250748e/illustration-64a70505aeeb.webp",
+    "imageAlt": "Stacks of gold and silver coins over a stylized market chart.",
+    "imageCredit": "Illustration: Presence",
+    "thumbnail": "/assets/img/articles/2026-12-09_tether-to-invest-in-ethena-labs-for-stablecoin-expansion-7e4250748e/thumbnail-64a70505aeeb.webp",
+    "backdrop": "/assets/img/articles/2026-12-09_tether-to-invest-in-ethena-labs-for-stablecoin-expansion-7e4250748e/backdrop-64a70505aeeb.webp"
   },
   {
     "category": "crypto",
@@ -107,9 +121,11 @@ window.PRESENCE_NEWS = [
     "readingTime": "4 min read",
     "url": "/articles/2026-12-09_argentine-trader-demands-refund-after-crypto-exchange-liquidates-60c425df7a/",
     "promotable": true,
-    "image": "/assets/img/articles/2026-12-09_argentine-trader-demands-refund-after-crypto-exchange-liquidates-60c425df7a/illustration-33116c51.webp",
-    "imageAlt": "Original Presence illustration of connected digital asset networks.",
-    "imageCredit": "Illustration: Presence"
+    "image": "/assets/img/articles/2026-12-09_argentine-trader-demands-refund-after-crypto-exchange-liquidates-60c425df7a/illustration-095262e40577.webp",
+    "imageAlt": "A cluster of trading candlesticks in front of a dark circular field.",
+    "imageCredit": "Illustration: Presence",
+    "thumbnail": "/assets/img/articles/2026-12-09_argentine-trader-demands-refund-after-crypto-exchange-liquidates-60c425df7a/thumbnail-095262e40577.webp",
+    "backdrop": "/assets/img/articles/2026-12-09_argentine-trader-demands-refund-after-crypto-exchange-liquidates-60c425df7a/backdrop-095262e40577.webp"
   },
   {
     "category": "crypto",
@@ -121,9 +137,11 @@ window.PRESENCE_NEWS = [
     "readingTime": "4 min read",
     "url": "/articles/2026-12-08_remixpoint-shifts-strategy-bitcoin-sales-opened-warrants-rejected-66e45c74ec/",
     "promotable": true,
-    "image": "/assets/img/articles/2026-12-08_remixpoint-shifts-strategy-bitcoin-sales-opened-warrants-rejected-66e45c74ec/illustration-37c75074.webp",
-    "imageAlt": "Original Presence illustration of Bitcoin, leverage and the inflation reading.",
-    "imageCredit": "Illustration: Presence"
+    "image": "/assets/img/articles/2026-12-08_remixpoint-shifts-strategy-bitcoin-sales-opened-warrants-rejected-66e45c74ec/illustration-196394aebebd.webp",
+    "imageAlt": "A gold Bitcoin medallion over a stylized market chart.",
+    "imageCredit": "Illustration: Presence",
+    "thumbnail": "/assets/img/articles/2026-12-08_remixpoint-shifts-strategy-bitcoin-sales-opened-warrants-rejected-66e45c74ec/thumbnail-196394aebebd.webp",
+    "backdrop": "/assets/img/articles/2026-12-08_remixpoint-shifts-strategy-bitcoin-sales-opened-warrants-rejected-66e45c74ec/backdrop-196394aebebd.webp"
   },
   {
     "category": "crypto",
@@ -135,9 +153,11 @@ window.PRESENCE_NEWS = [
     "readingTime": "4 min read",
     "url": "/articles/2026-12-08_docsend-phishing-campaign-targets-ledger-and-trezor-users-c9814c7d61/",
     "promotable": true,
-    "image": "/assets/img/articles/2026-12-08_docsend-phishing-campaign-targets-ledger-and-trezor-users-c9814c7d61/illustration-d476ee12.webp",
-    "imageAlt": "Original Presence illustration of connected digital asset networks.",
-    "imageCredit": "Illustration: Presence"
+    "image": "/assets/img/articles/2026-12-08_docsend-phishing-campaign-targets-ledger-and-trezor-users-c9814c7d61/illustration-56cbcf1948df.webp",
+    "imageAlt": "An open padlock over a network of intersecting arcs.",
+    "imageCredit": "Illustration: Presence",
+    "thumbnail": "/assets/img/articles/2026-12-08_docsend-phishing-campaign-targets-ledger-and-trezor-users-c9814c7d61/thumbnail-56cbcf1948df.webp",
+    "backdrop": "/assets/img/articles/2026-12-08_docsend-phishing-campaign-targets-ledger-and-trezor-users-c9814c7d61/backdrop-56cbcf1948df.webp"
   },
   {
     "category": "crypto",
@@ -149,9 +169,11 @@ window.PRESENCE_NEWS = [
     "readingTime": "4 min read",
     "url": "/articles/2026-12-07_bitmine-approaches-5-ethereum-supply-target-amid-market-volatilit-dccc55056d/",
     "promotable": true,
-    "image": "/assets/img/articles/2026-12-07_bitmine-approaches-5-ethereum-supply-target-amid-market-volatilit-dccc55056d/illustration-68b3fd76.webp",
-    "imageAlt": "Original Presence illustration of connected digital asset networks.",
-    "imageCredit": "Illustration: Presence"
+    "image": "/assets/img/articles/2026-12-07_bitmine-approaches-5-ethereum-supply-target-amid-market-volatilit-dccc55056d/illustration-c4e8e41029f5.webp",
+    "imageAlt": "A faceted Ethereum diamond inside a series of luminous orbits.",
+    "imageCredit": "Illustration: Presence",
+    "thumbnail": "/assets/img/articles/2026-12-07_bitmine-approaches-5-ethereum-supply-target-amid-market-volatilit-dccc55056d/thumbnail-c4e8e41029f5.webp",
+    "backdrop": "/assets/img/articles/2026-12-07_bitmine-approaches-5-ethereum-supply-target-amid-market-volatilit-dccc55056d/backdrop-c4e8e41029f5.webp"
   },
   {
     "category": "crypto",
@@ -163,9 +185,11 @@ window.PRESENCE_NEWS = [
     "readingTime": "5 min read",
     "url": "/articles/2026-12-07_wall-street-crypto-assets-face-massive-paper-losses-amid-security-74176e67cc/",
     "promotable": true,
-    "image": "/assets/img/articles/2026-12-07_wall-street-crypto-assets-face-massive-paper-losses-amid-security-74176e67cc/illustration-3b30c253.webp",
-    "imageAlt": "Original Presence illustration of connected digital asset networks.",
-    "imageCredit": "Illustration: Presence"
+    "image": "/assets/img/articles/2026-12-07_wall-street-crypto-assets-face-massive-paper-losses-amid-security-74176e67cc/illustration-ecd60d676b05.webp",
+    "imageAlt": "A group of high-rise buildings over a stylized market chart.",
+    "imageCredit": "Illustration: Presence",
+    "thumbnail": "/assets/img/articles/2026-12-07_wall-street-crypto-assets-face-massive-paper-losses-amid-security-74176e67cc/thumbnail-ecd60d676b05.webp",
+    "backdrop": "/assets/img/articles/2026-12-07_wall-street-crypto-assets-face-massive-paper-losses-amid-security-74176e67cc/backdrop-ecd60d676b05.webp"
   },
   {
     "category": "crypto",
@@ -177,9 +201,11 @@ window.PRESENCE_NEWS = [
     "readingTime": "4 min read",
     "url": "/articles/2026-12-06_bitcoin-cash-out-rankings-wyoming-tops-index-as-california-lags-0e827a3478/",
     "promotable": true,
-    "image": "/assets/img/articles/2026-12-06_bitcoin-cash-out-rankings-wyoming-tops-index-as-california-lags-0e827a3478/illustration-a23d683f.webp",
-    "imageAlt": "Original Presence illustration of Bitcoin, leverage and the inflation reading.",
-    "imageCredit": "Illustration: Presence"
+    "image": "/assets/img/articles/2026-12-06_bitcoin-cash-out-rankings-wyoming-tops-index-as-california-lags-0e827a3478/illustration-b661b8c70e01.webp",
+    "imageAlt": "A gold Bitcoin medallion against a layered mountain landscape.",
+    "imageCredit": "Illustration: Presence",
+    "thumbnail": "/assets/img/articles/2026-12-06_bitcoin-cash-out-rankings-wyoming-tops-index-as-california-lags-0e827a3478/thumbnail-b661b8c70e01.webp",
+    "backdrop": "/assets/img/articles/2026-12-06_bitcoin-cash-out-rankings-wyoming-tops-index-as-california-lags-0e827a3478/backdrop-b661b8c70e01.webp"
   },
   {
     "category": "crypto",
@@ -191,9 +217,11 @@ window.PRESENCE_NEWS = [
     "readingTime": "4 min read",
     "url": "/articles/2026-12-06_quantum-fears-shake-crypto-markets-more-than-banks-41eb8bf767/",
     "promotable": true,
-    "image": "/assets/img/articles/2026-12-06_quantum-fears-shake-crypto-markets-more-than-banks-41eb8bf767/illustration-76d2396d.webp",
-    "imageAlt": "Original Presence illustration of connected digital asset networks.",
-    "imageCredit": "Illustration: Presence"
+    "image": "/assets/img/articles/2026-12-06_quantum-fears-shake-crypto-markets-more-than-banks-41eb8bf767/illustration-efad0b3e9492.webp",
+    "imageAlt": "An atom with crossing orbital rings against a bright disk.",
+    "imageCredit": "Illustration: Presence",
+    "thumbnail": "/assets/img/articles/2026-12-06_quantum-fears-shake-crypto-markets-more-than-banks-41eb8bf767/thumbnail-efad0b3e9492.webp",
+    "backdrop": "/assets/img/articles/2026-12-06_quantum-fears-shake-crypto-markets-more-than-banks-41eb8bf767/backdrop-efad0b3e9492.webp"
   },
   {
     "category": "crypto",
@@ -205,9 +233,11 @@ window.PRESENCE_NEWS = [
     "readingTime": "4 min read",
     "url": "/articles/2026-12-05_mark-cuban-trims-crypto-stakes-amid-utility-critique-0cce69b0cf/",
     "promotable": true,
-    "image": "/assets/img/articles/2026-12-05_mark-cuban-trims-crypto-stakes-amid-utility-critique-0cce69b0cf/illustration-124d714e.webp",
-    "imageAlt": "Original Presence illustration of connected digital asset networks.",
-    "imageCredit": "Illustration: Presence"
+    "image": "/assets/img/articles/2026-12-05_mark-cuban-trims-crypto-stakes-amid-utility-critique-0cce69b0cf/illustration-6a2df889859b.webp",
+    "imageAlt": "An illustrated portrait of Mark Cuban beside four digital coins dissolving into pixels.",
+    "imageCredit": "Illustration: Presence",
+    "thumbnail": "/assets/img/articles/2026-12-05_mark-cuban-trims-crypto-stakes-amid-utility-critique-0cce69b0cf/thumbnail-6a2df889859b.webp",
+    "backdrop": "/assets/img/articles/2026-12-05_mark-cuban-trims-crypto-stakes-amid-utility-critique-0cce69b0cf/backdrop-6a2df889859b.webp"
   },
   {
     "category": "crypto",
@@ -219,9 +249,11 @@ window.PRESENCE_NEWS = [
     "readingTime": "4 min read",
     "url": "/articles/2026-12-05_maverick-protocol-hit-by-suspected-180k-exploit-across-ethereum-a-7407e8a966/",
     "promotable": true,
-    "image": "/assets/img/articles/2026-12-05_maverick-protocol-hit-by-suspected-180k-exploit-across-ethereum-a-7407e8a966/illustration-e382c270.webp",
-    "imageAlt": "Original Presence illustration of connected digital asset networks.",
-    "imageCredit": "Illustration: Presence"
+    "image": "/assets/img/articles/2026-12-05_maverick-protocol-hit-by-suspected-180k-exploit-across-ethereum-a-7407e8a966/illustration-5761ae509933.webp",
+    "imageAlt": "An open padlock among connected points of light.",
+    "imageCredit": "Illustration: Presence",
+    "thumbnail": "/assets/img/articles/2026-12-05_maverick-protocol-hit-by-suspected-180k-exploit-across-ethereum-a-7407e8a966/thumbnail-5761ae509933.webp",
+    "backdrop": "/assets/img/articles/2026-12-05_maverick-protocol-hit-by-suspected-180k-exploit-across-ethereum-a-7407e8a966/backdrop-5761ae509933.webp"
   },
   {
     "category": "crypto",
@@ -233,9 +265,11 @@ window.PRESENCE_NEWS = [
     "readingTime": "4 min read",
     "url": "/articles/2026-12-04_polygon-labs-integrates-base-network-into-open-money-stack-for-cr-9237798a5e/",
     "promotable": true,
-    "image": "/assets/img/articles/2026-12-04_polygon-labs-integrates-base-network-into-open-money-stack-for-cr-9237798a5e/illustration-50b25770.webp",
-    "imageAlt": "Original Presence illustration of connected digital asset networks.",
-    "imageCredit": "Illustration: Presence"
+    "image": "/assets/img/articles/2026-12-04_polygon-labs-integrates-base-network-into-open-money-stack-for-cr-9237798a5e/illustration-eb6ed1fb2df5.webp",
+    "imageAlt": "Three interlocking metal links amid waves of fine lines.",
+    "imageCredit": "Illustration: Presence",
+    "thumbnail": "/assets/img/articles/2026-12-04_polygon-labs-integrates-base-network-into-open-money-stack-for-cr-9237798a5e/thumbnail-eb6ed1fb2df5.webp",
+    "backdrop": "/assets/img/articles/2026-12-04_polygon-labs-integrates-base-network-into-open-money-stack-for-cr-9237798a5e/backdrop-eb6ed1fb2df5.webp"
   },
   {
     "category": "crypto",
@@ -247,9 +281,11 @@ window.PRESENCE_NEWS = [
     "readingTime": "4 min read",
     "url": "/articles/2026-12-04_openai-halts-crypto-research-amid-quantum-threat-fears-abc44633bc/",
     "promotable": true,
-    "image": "/assets/img/articles/2026-12-04_openai-halts-crypto-research-amid-quantum-threat-fears-abc44633bc/illustration-fb9764dc.webp",
-    "imageAlt": "Original Presence illustration of connected digital asset networks.",
-    "imageCredit": "Illustration: Presence"
+    "image": "/assets/img/articles/2026-12-04_openai-halts-crypto-research-amid-quantum-threat-fears-abc44633bc/illustration-630fa60bb13b.webp",
+    "imageAlt": "An atom with crossing orbital rings in front of a dark circular field.",
+    "imageCredit": "Illustration: Presence",
+    "thumbnail": "/assets/img/articles/2026-12-04_openai-halts-crypto-research-amid-quantum-threat-fears-abc44633bc/thumbnail-630fa60bb13b.webp",
+    "backdrop": "/assets/img/articles/2026-12-04_openai-halts-crypto-research-amid-quantum-threat-fears-abc44633bc/backdrop-630fa60bb13b.webp"
   },
   {
     "category": "crypto",
@@ -261,9 +297,11 @@ window.PRESENCE_NEWS = [
     "readingTime": "4 min read",
     "url": "/articles/2026-12-03_apechain-network-halted-following-massive-yield-mechanism-exploit-eb612d11a2/",
     "promotable": true,
-    "image": "/assets/img/articles/2026-12-03_apechain-network-halted-following-massive-yield-mechanism-exploit-eb612d11a2/illustration-1a87d141.webp",
-    "imageAlt": "Original Presence illustration of connected digital asset networks.",
-    "imageCredit": "Illustration: Presence"
+    "image": "/assets/img/articles/2026-12-03_apechain-network-halted-following-massive-yield-mechanism-exploit-eb612d11a2/illustration-f8347d671986.webp",
+    "imageAlt": "A floating cube made of smaller blocks above a range of hills.",
+    "imageCredit": "Illustration: Presence",
+    "thumbnail": "/assets/img/articles/2026-12-03_apechain-network-halted-following-massive-yield-mechanism-exploit-eb612d11a2/thumbnail-f8347d671986.webp",
+    "backdrop": "/assets/img/articles/2026-12-03_apechain-network-halted-following-massive-yield-mechanism-exploit-eb612d11a2/backdrop-f8347d671986.webp"
   },
   {
     "category": "crypto",
@@ -275,9 +313,11 @@ window.PRESENCE_NEWS = [
     "readingTime": "4 min read",
     "url": "/articles/2026-12-03_hong-kong-advances-licensing-bill-for-four-new-crypto-service-cat-e2f86041b5/",
     "promotable": true,
-    "image": "/assets/img/articles/2026-12-03_hong-kong-advances-licensing-bill-for-four-new-crypto-service-cat-e2f86041b5/illustration-9a89ef3c.webp",
-    "imageAlt": "Original Presence illustration of connected digital asset networks.",
-    "imageCredit": "Illustration: Presence"
+    "image": "/assets/img/articles/2026-12-03_hong-kong-advances-licensing-bill-for-four-new-crypto-service-cat-e2f86041b5/illustration-fb8601bf5d49.webp",
+    "imageAlt": "A classical columned facade above a city skyline.",
+    "imageCredit": "Illustration: Presence",
+    "thumbnail": "/assets/img/articles/2026-12-03_hong-kong-advances-licensing-bill-for-four-new-crypto-service-cat-e2f86041b5/thumbnail-fb8601bf5d49.webp",
+    "backdrop": "/assets/img/articles/2026-12-03_hong-kong-advances-licensing-bill-for-four-new-crypto-service-cat-e2f86041b5/backdrop-fb8601bf5d49.webp"
   },
   {
     "category": "crypto",
@@ -289,9 +329,11 @@ window.PRESENCE_NEWS = [
     "readingTime": "4 min read",
     "url": "/articles/2026-12-02_binance-lists-monad-with-marketing-fund-and-seed-tag-restrictions-da66596e29/",
     "promotable": true,
-    "image": "/assets/img/articles/2026-12-02_binance-lists-monad-with-marketing-fund-and-seed-tag-restrictions-da66596e29/illustration-c5a78195.webp",
-    "imageAlt": "Original Presence illustration of connected digital asset networks.",
-    "imageCredit": "Illustration: Presence"
+    "image": "/assets/img/articles/2026-12-02_binance-lists-monad-with-marketing-fund-and-seed-tag-restrictions-da66596e29/illustration-2cf8347f86a9.webp",
+    "imageAlt": "A cut gemstone inside a series of luminous orbits.",
+    "imageCredit": "Illustration: Presence",
+    "thumbnail": "/assets/img/articles/2026-12-02_binance-lists-monad-with-marketing-fund-and-seed-tag-restrictions-da66596e29/thumbnail-2cf8347f86a9.webp",
+    "backdrop": "/assets/img/articles/2026-12-02_binance-lists-monad-with-marketing-fund-and-seed-tag-restrictions-da66596e29/backdrop-2cf8347f86a9.webp"
   },
   {
     "category": "crypto",
@@ -303,9 +345,11 @@ window.PRESENCE_NEWS = [
     "readingTime": "4 min read",
     "url": "/articles/2026-12-02_putin-targets-crypto-taxation-as-russian-market-expands-6910854743/",
     "promotable": true,
-    "image": "/assets/img/articles/2026-12-02_putin-targets-crypto-taxation-as-russian-market-expands-6910854743/illustration-545e77c0.webp",
-    "imageAlt": "Original Presence illustration of connected digital asset networks.",
-    "imageCredit": "Illustration: Presence"
+    "image": "/assets/img/articles/2026-12-02_putin-targets-crypto-taxation-as-russian-market-expands-6910854743/illustration-c994037ac26e.webp",
+    "imageAlt": "A stack of certificates with a metallic seal against a layered mountain landscape.",
+    "imageCredit": "Illustration: Presence",
+    "thumbnail": "/assets/img/articles/2026-12-02_putin-targets-crypto-taxation-as-russian-market-expands-6910854743/thumbnail-c994037ac26e.webp",
+    "backdrop": "/assets/img/articles/2026-12-02_putin-targets-crypto-taxation-as-russian-market-expands-6910854743/backdrop-c994037ac26e.webp"
   },
   {
     "category": "crypto",
@@ -317,9 +361,11 @@ window.PRESENCE_NEWS = [
     "readingTime": "4 min read",
     "url": "/articles/2026-12-01_sberbank-launches-regulated-crypto-pilot-in-russia-173f9c6b97/",
     "promotable": true,
-    "image": "/assets/img/articles/2026-12-01_sberbank-launches-regulated-crypto-pilot-in-russia-173f9c6b97/illustration-b770f88f.webp",
-    "imageAlt": "Original Presence illustration of connected digital asset networks.",
-    "imageCredit": "Illustration: Presence"
+    "image": "/assets/img/articles/2026-12-01_sberbank-launches-regulated-crypto-pilot-in-russia-173f9c6b97/illustration-b88b13513b2a.webp",
+    "imageAlt": "A classical columned facade among connected points of light.",
+    "imageCredit": "Illustration: Presence",
+    "thumbnail": "/assets/img/articles/2026-12-01_sberbank-launches-regulated-crypto-pilot-in-russia-173f9c6b97/thumbnail-b88b13513b2a.webp",
+    "backdrop": "/assets/img/articles/2026-12-01_sberbank-launches-regulated-crypto-pilot-in-russia-173f9c6b97/backdrop-b88b13513b2a.webp"
   },
   {
     "category": "crypto",
@@ -331,9 +377,11 @@ window.PRESENCE_NEWS = [
     "readingTime": "4 min read",
     "url": "/articles/2026-12-01_bitcoin-traders-seek-stability-above-62-200-amid-record-etf-outfl-3aeca330c3/",
     "promotable": true,
-    "image": "/assets/img/articles/2026-12-01_bitcoin-traders-seek-stability-above-62-200-amid-record-etf-outfl-3aeca330c3/illustration-d1105ba2.webp",
-    "imageAlt": "Original Presence illustration of Bitcoin, leverage and the inflation reading.",
-    "imageCredit": "Illustration: Presence"
+    "image": "/assets/img/articles/2026-12-01_bitcoin-traders-seek-stability-above-62-200-amid-record-etf-outfl-3aeca330c3/illustration-10888187bf89.webp",
+    "imageAlt": "A gold Bitcoin medallion against a dark field of candlesticks.",
+    "imageCredit": "Illustration: Presence",
+    "thumbnail": "/assets/img/articles/2026-12-01_bitcoin-traders-seek-stability-above-62-200-amid-record-etf-outfl-3aeca330c3/thumbnail-10888187bf89.webp",
+    "backdrop": "/assets/img/articles/2026-12-01_bitcoin-traders-seek-stability-above-62-200-amid-record-etf-outfl-3aeca330c3/backdrop-10888187bf89.webp"
   },
   {
     "category": "crypto",
@@ -345,9 +393,11 @@ window.PRESENCE_NEWS = [
     "readingTime": "4 min read",
     "url": "/articles/2026-11-30_hyperliquid-rally-etf-inclusion-and-buybacks-drive-price-surge-17660dabcb/",
     "promotable": true,
-    "image": "/assets/img/articles/2026-11-30_hyperliquid-rally-etf-inclusion-and-buybacks-drive-price-surge-17660dabcb/illustration-1bc2e6f9.webp",
-    "imageAlt": "Original Presence illustration of connected digital asset networks.",
-    "imageCredit": "Illustration: Presence"
+    "image": "/assets/img/articles/2026-11-30_hyperliquid-rally-etf-inclusion-and-buybacks-drive-price-surge-17660dabcb/illustration-080529dfe0e5.webp",
+    "imageAlt": "A row of rising metallic bars over a stylized market chart.",
+    "imageCredit": "Illustration: Presence",
+    "thumbnail": "/assets/img/articles/2026-11-30_hyperliquid-rally-etf-inclusion-and-buybacks-drive-price-surge-17660dabcb/thumbnail-080529dfe0e5.webp",
+    "backdrop": "/assets/img/articles/2026-11-30_hyperliquid-rally-etf-inclusion-and-buybacks-drive-price-surge-17660dabcb/backdrop-080529dfe0e5.webp"
   },
   {
     "category": "crypto",
@@ -359,9 +409,11 @@ window.PRESENCE_NEWS = [
     "readingTime": "4 min read",
     "url": "/articles/2026-11-30_atoshi-bridge-drained-of-201m-tokens-following-developer-phishing-18675c267b/",
     "promotable": true,
-    "image": "/assets/img/articles/2026-11-30_atoshi-bridge-drained-of-201m-tokens-following-developer-phishing-18675c267b/illustration-011a5fb1.webp",
-    "imageAlt": "Original Presence illustration of connected digital asset networks.",
-    "imageCredit": "Illustration: Presence"
+    "image": "/assets/img/articles/2026-11-30_atoshi-bridge-drained-of-201m-tokens-following-developer-phishing-18675c267b/illustration-58737acbf35f.webp",
+    "imageAlt": "A cable-stayed bridge against a sweeping beam of light.",
+    "imageCredit": "Illustration: Presence",
+    "thumbnail": "/assets/img/articles/2026-11-30_atoshi-bridge-drained-of-201m-tokens-following-developer-phishing-18675c267b/thumbnail-58737acbf35f.webp",
+    "backdrop": "/assets/img/articles/2026-11-30_atoshi-bridge-drained-of-201m-tokens-following-developer-phishing-18675c267b/backdrop-58737acbf35f.webp"
   },
   {
     "category": "crypto",
@@ -373,9 +425,11 @@ window.PRESENCE_NEWS = [
     "readingTime": "5 min read",
     "url": "/articles/2026-11-29_tether-increases-bitdeer-stake-amid-revenue-surge-and-share-price-34bfcadfd8/",
     "promotable": true,
-    "image": "/assets/img/articles/2026-11-29_tether-increases-bitdeer-stake-amid-revenue-surge-and-share-price-34bfcadfd8/illustration-7597e93e.webp",
-    "imageAlt": "Original Presence illustration of connected digital asset networks.",
-    "imageCredit": "Illustration: Presence"
+    "image": "/assets/img/articles/2026-11-29_tether-increases-bitdeer-stake-amid-revenue-surge-and-share-price-34bfcadfd8/illustration-9cba8c15bdf6.webp",
+    "imageAlt": "A group of high-rise buildings among connected points of light.",
+    "imageCredit": "Illustration: Presence",
+    "thumbnail": "/assets/img/articles/2026-11-29_tether-increases-bitdeer-stake-amid-revenue-surge-and-share-price-34bfcadfd8/thumbnail-9cba8c15bdf6.webp",
+    "backdrop": "/assets/img/articles/2026-11-29_tether-increases-bitdeer-stake-amid-revenue-surge-and-share-price-34bfcadfd8/backdrop-9cba8c15bdf6.webp"
   },
   {
     "category": "crypto",
@@ -387,9 +441,11 @@ window.PRESENCE_NEWS = [
     "readingTime": "4 min read",
     "url": "/articles/2026-11-29_esma-to-launch-automated-crypto-register-by-mid-2027-ee591c45c4/",
     "promotable": true,
-    "image": "/assets/img/articles/2026-11-29_esma-to-launch-automated-crypto-register-by-mid-2027-ee591c45c4/illustration-a46ca900.webp",
-    "imageAlt": "Original Presence illustration of connected digital asset networks.",
-    "imageCredit": "Illustration: Presence"
+    "image": "/assets/img/articles/2026-11-29_esma-to-launch-automated-crypto-register-by-mid-2027-ee591c45c4/illustration-e9ce9b8b1f1b.webp",
+    "imageAlt": "A stack of metallic data disks against a bright disk.",
+    "imageCredit": "Illustration: Presence",
+    "thumbnail": "/assets/img/articles/2026-11-29_esma-to-launch-automated-crypto-register-by-mid-2027-ee591c45c4/thumbnail-e9ce9b8b1f1b.webp",
+    "backdrop": "/assets/img/articles/2026-11-29_esma-to-launch-automated-crypto-register-by-mid-2027-ee591c45c4/backdrop-e9ce9b8b1f1b.webp"
   },
   {
     "category": "crypto",
@@ -401,9 +457,11 @@ window.PRESENCE_NEWS = [
     "readingTime": "4 min read",
     "url": "/articles/2026-11-28_bitcoin-etfs-hit-record-outflows-as-borrowers-slash-debt-6cad785c4f/",
     "promotable": true,
-    "image": "/assets/img/articles/2026-11-28_bitcoin-etfs-hit-record-outflows-as-borrowers-slash-debt-6cad785c4f/illustration-eaf5698b.webp",
-    "imageAlt": "Original Presence illustration of Bitcoin, leverage and the inflation reading.",
-    "imageCredit": "Illustration: Presence"
+    "image": "/assets/img/articles/2026-11-28_bitcoin-etfs-hit-record-outflows-as-borrowers-slash-debt-6cad785c4f/illustration-9b3163d914a5.webp",
+    "imageAlt": "A gold Bitcoin medallion over a stylized market chart.",
+    "imageCredit": "Illustration: Presence",
+    "thumbnail": "/assets/img/articles/2026-11-28_bitcoin-etfs-hit-record-outflows-as-borrowers-slash-debt-6cad785c4f/thumbnail-9b3163d914a5.webp",
+    "backdrop": "/assets/img/articles/2026-11-28_bitcoin-etfs-hit-record-outflows-as-borrowers-slash-debt-6cad785c4f/backdrop-9b3163d914a5.webp"
   },
   {
     "category": "crypto",
@@ -415,9 +473,11 @@ window.PRESENCE_NEWS = [
     "readingTime": "4 min read",
     "url": "/articles/2026-11-28_bitcoin-recovery-threatened-by-stablecoin-liquidity-drop-3fb2186b31/",
     "promotable": true,
-    "image": "/assets/img/articles/2026-11-28_bitcoin-recovery-threatened-by-stablecoin-liquidity-drop-3fb2186b31/illustration-f49ff454.webp",
-    "imageAlt": "Original Presence illustration of Bitcoin, leverage and the inflation reading.",
-    "imageCredit": "Illustration: Presence"
+    "image": "/assets/img/articles/2026-11-28_bitcoin-recovery-threatened-by-stablecoin-liquidity-drop-3fb2186b31/illustration-c2fd2db9fb70.webp",
+    "imageAlt": "Stacks of gold and silver coins against a sweeping beam of light.",
+    "imageCredit": "Illustration: Presence",
+    "thumbnail": "/assets/img/articles/2026-11-28_bitcoin-recovery-threatened-by-stablecoin-liquidity-drop-3fb2186b31/thumbnail-c2fd2db9fb70.webp",
+    "backdrop": "/assets/img/articles/2026-11-28_bitcoin-recovery-threatened-by-stablecoin-liquidity-drop-3fb2186b31/backdrop-c2fd2db9fb70.webp"
   },
   {
     "category": "crypto",
@@ -429,9 +489,11 @@ window.PRESENCE_NEWS = [
     "readingTime": "4 min read",
     "url": "/articles/2026-11-27_binance-recruits-capital-markets-experts-for-on-chain-ipo-expansi-1790b6a3e1/",
     "promotable": true,
-    "image": "/assets/img/articles/2026-11-27_binance-recruits-capital-markets-experts-for-on-chain-ipo-expansi-1790b6a3e1/illustration-06621805.webp",
-    "imageAlt": "Original Presence illustration of connected digital asset networks.",
-    "imageCredit": "Illustration: Presence"
+    "image": "/assets/img/articles/2026-11-27_binance-recruits-capital-markets-experts-for-on-chain-ipo-expansi-1790b6a3e1/illustration-ee2cd2ee3fd3.webp",
+    "imageAlt": "A stack of certificates with a metallic seal over a stylized market chart.",
+    "imageCredit": "Illustration: Presence",
+    "thumbnail": "/assets/img/articles/2026-11-27_binance-recruits-capital-markets-experts-for-on-chain-ipo-expansi-1790b6a3e1/thumbnail-ee2cd2ee3fd3.webp",
+    "backdrop": "/assets/img/articles/2026-11-27_binance-recruits-capital-markets-experts-for-on-chain-ipo-expansi-1790b6a3e1/backdrop-ee2cd2ee3fd3.webp"
   },
   {
     "category": "crypto",
@@ -443,9 +505,11 @@ window.PRESENCE_NEWS = [
     "readingTime": "4 min read",
     "url": "/articles/2026-11-27_binance-restarts-withdrawals-following-6-34-billion-hack-f8cd342589/",
     "promotable": true,
-    "image": "/assets/img/articles/2026-11-27_binance-restarts-withdrawals-following-6-34-billion-hack-f8cd342589/illustration-7541dfc8.webp",
-    "imageAlt": "Original Presence illustration of connected digital asset networks.",
-    "imageCredit": "Illustration: Presence"
+    "image": "/assets/img/articles/2026-11-27_binance-restarts-withdrawals-following-6-34-billion-hack-f8cd342589/illustration-5b2eb8b94adc.webp",
+    "imageAlt": "The combination dial of a steel vault in front of a dark circular field.",
+    "imageCredit": "Illustration: Presence",
+    "thumbnail": "/assets/img/articles/2026-11-27_binance-restarts-withdrawals-following-6-34-billion-hack-f8cd342589/thumbnail-5b2eb8b94adc.webp",
+    "backdrop": "/assets/img/articles/2026-11-27_binance-restarts-withdrawals-following-6-34-billion-hack-f8cd342589/backdrop-5b2eb8b94adc.webp"
   },
   {
     "category": "crypto",
@@ -457,9 +521,11 @@ window.PRESENCE_NEWS = [
     "readingTime": "4 min read",
     "url": "/articles/2026-11-24_0g-foundation-faces-disclosure-scrutiny-after-upbit-warning-9c8dbaaa22/",
     "promotable": true,
-    "image": "/assets/img/articles/2026-11-24_0g-foundation-faces-disclosure-scrutiny-after-upbit-warning-9c8dbaaa22/illustration-c72b466b.webp",
-    "imageAlt": "Original Presence illustration of connected digital asset networks.",
-    "imageCredit": "Illustration: Presence"
+    "image": "/assets/img/articles/2026-11-24_0g-foundation-faces-disclosure-scrutiny-after-upbit-warning-9c8dbaaa22/illustration-1b628ea322a3.webp",
+    "imageAlt": "A magnifying glass among connected points of light.",
+    "imageCredit": "Illustration: Presence",
+    "thumbnail": "/assets/img/articles/2026-11-24_0g-foundation-faces-disclosure-scrutiny-after-upbit-warning-9c8dbaaa22/thumbnail-1b628ea322a3.webp",
+    "backdrop": "/assets/img/articles/2026-11-24_0g-foundation-faces-disclosure-scrutiny-after-upbit-warning-9c8dbaaa22/backdrop-1b628ea322a3.webp"
   },
   {
     "category": "crypto",
@@ -471,9 +537,11 @@ window.PRESENCE_NEWS = [
     "readingTime": "4 min read",
     "url": "/articles/2026-11-24_crypto-wallets-drained-trezor-and-exodus-victims-report-600k-thef-7115e3dfad/",
     "promotable": true,
-    "image": "/assets/img/articles/2026-11-24_crypto-wallets-drained-trezor-and-exodus-victims-report-600k-thef-7115e3dfad/illustration-94b3767b.webp",
-    "imageAlt": "Original Presence illustration of connected digital asset networks.",
-    "imageCredit": "Illustration: Presence"
+    "image": "/assets/img/articles/2026-11-24_crypto-wallets-drained-trezor-and-exodus-victims-report-600k-thef-7115e3dfad/illustration-d02700fc6b1c.webp",
+    "imageAlt": "An open padlock against a bright disk.",
+    "imageCredit": "Illustration: Presence",
+    "thumbnail": "/assets/img/articles/2026-11-24_crypto-wallets-drained-trezor-and-exodus-victims-report-600k-thef-7115e3dfad/thumbnail-d02700fc6b1c.webp",
+    "backdrop": "/assets/img/articles/2026-11-24_crypto-wallets-drained-trezor-and-exodus-victims-report-600k-thef-7115e3dfad/backdrop-d02700fc6b1c.webp"
   },
   {
     "category": "crypto",
@@ -485,9 +553,11 @@ window.PRESENCE_NEWS = [
     "readingTime": "4 min read",
     "url": "/articles/2026-11-23_clapp-crypto-card-enables-direct-stablecoin-spending-b9a4be6545/",
     "promotable": true,
-    "image": "/assets/img/articles/2026-11-23_clapp-crypto-card-enables-direct-stablecoin-spending-b9a4be6545/illustration-4be9bf6b.webp",
-    "imageAlt": "Original Presence illustration of connected digital asset networks.",
-    "imageCredit": "Illustration: Presence"
+    "image": "/assets/img/articles/2026-11-23_clapp-crypto-card-enables-direct-stablecoin-spending-b9a4be6545/illustration-c4e4c37a851f.webp",
+    "imageAlt": "A contactless payment card amid waves of fine lines.",
+    "imageCredit": "Illustration: Presence",
+    "thumbnail": "/assets/img/articles/2026-11-23_clapp-crypto-card-enables-direct-stablecoin-spending-b9a4be6545/thumbnail-c4e4c37a851f.webp",
+    "backdrop": "/assets/img/articles/2026-11-23_clapp-crypto-card-enables-direct-stablecoin-spending-b9a4be6545/backdrop-c4e4c37a851f.webp"
   },
   {
     "category": "crypto",
@@ -499,9 +569,11 @@ window.PRESENCE_NEWS = [
     "readingTime": "4 min read",
     "url": "/articles/2026-11-23_ecb-opens-appia-initiative-for-tokenized-deposit-and-securities-t-7b28fe0bbe/",
     "promotable": true,
-    "image": "/assets/img/articles/2026-11-23_ecb-opens-appia-initiative-for-tokenized-deposit-and-securities-t-7b28fe0bbe/illustration-418fcc02.webp",
-    "imageAlt": "Original Presence illustration of equity certificates connected to digital tokens.",
-    "imageCredit": "Illustration: Presence"
+    "image": "/assets/img/articles/2026-11-23_ecb-opens-appia-initiative-for-tokenized-deposit-and-securities-t-7b28fe0bbe/illustration-69ed732f6d8f.webp",
+    "imageAlt": "A classical columned facade inside a series of luminous orbits.",
+    "imageCredit": "Illustration: Presence",
+    "thumbnail": "/assets/img/articles/2026-11-23_ecb-opens-appia-initiative-for-tokenized-deposit-and-securities-t-7b28fe0bbe/thumbnail-69ed732f6d8f.webp",
+    "backdrop": "/assets/img/articles/2026-11-23_ecb-opens-appia-initiative-for-tokenized-deposit-and-securities-t-7b28fe0bbe/backdrop-69ed732f6d8f.webp"
   },
   {
     "category": "crypto",
@@ -513,9 +585,11 @@ window.PRESENCE_NEWS = [
     "readingTime": "4 min read",
     "url": "/articles/2026-11-22_moldyroost-campaign-exploits-iphones-to-steal-crypto-wallets-acro-748ce36ee4/",
     "promotable": true,
-    "image": "/assets/img/articles/2026-11-22_moldyroost-campaign-exploits-iphones-to-steal-crypto-wallets-acro-748ce36ee4/illustration-82b15530.webp",
-    "imageAlt": "Original Presence illustration of connected digital asset networks.",
-    "imageCredit": "Illustration: Presence"
+    "image": "/assets/img/articles/2026-11-22_moldyroost-campaign-exploits-iphones-to-steal-crypto-wallets-acro-748ce36ee4/illustration-1690d911f861.webp",
+    "imageAlt": "A steel padlock in front of a dark circular field.",
+    "imageCredit": "Illustration: Presence",
+    "thumbnail": "/assets/img/articles/2026-11-22_moldyroost-campaign-exploits-iphones-to-steal-crypto-wallets-acro-748ce36ee4/thumbnail-1690d911f861.webp",
+    "backdrop": "/assets/img/articles/2026-11-22_moldyroost-campaign-exploits-iphones-to-steal-crypto-wallets-acro-748ce36ee4/backdrop-1690d911f861.webp"
   },
   {
     "category": "crypto",
@@ -527,9 +601,11 @@ window.PRESENCE_NEWS = [
     "readingTime": "5 min read",
     "url": "/articles/2026-11-22_ethereum-surges-as-nft-market-hits-33m-weekly-high-c059ac5a33/",
     "promotable": true,
-    "image": "/assets/img/articles/2026-11-22_ethereum-surges-as-nft-market-hits-33m-weekly-high-c059ac5a33/illustration-8cc1cff2.webp",
-    "imageAlt": "Original Presence illustration of connected digital asset networks.",
-    "imageCredit": "Illustration: Presence"
+    "image": "/assets/img/articles/2026-11-22_ethereum-surges-as-nft-market-hits-33m-weekly-high-c059ac5a33/illustration-857af917d778.webp",
+    "imageAlt": "A faceted Ethereum diamond against a sweeping beam of light.",
+    "imageCredit": "Illustration: Presence",
+    "thumbnail": "/assets/img/articles/2026-11-22_ethereum-surges-as-nft-market-hits-33m-weekly-high-c059ac5a33/thumbnail-857af917d778.webp",
+    "backdrop": "/assets/img/articles/2026-11-22_ethereum-surges-as-nft-market-hits-33m-weekly-high-c059ac5a33/backdrop-857af917d778.webp"
   },
   {
     "category": "crypto",
@@ -541,9 +617,11 @@ window.PRESENCE_NEWS = [
     "readingTime": "4 min read",
     "url": "/articles/2026-11-21_hong-kong-bill-penalizes-fake-crypto-license-claims-b4d20225c7/",
     "promotable": true,
-    "image": "/assets/img/articles/2026-11-21_hong-kong-bill-penalizes-fake-crypto-license-claims-b4d20225c7/illustration-10c6e551.webp",
-    "imageAlt": "Original Presence illustration of connected digital asset networks.",
-    "imageCredit": "Illustration: Presence"
+    "image": "/assets/img/articles/2026-11-21_hong-kong-bill-penalizes-fake-crypto-license-claims-b4d20225c7/illustration-7f913376fbe9.webp",
+    "imageAlt": "A stack of certificates with a metallic seal over a network of intersecting arcs.",
+    "imageCredit": "Illustration: Presence",
+    "thumbnail": "/assets/img/articles/2026-11-21_hong-kong-bill-penalizes-fake-crypto-license-claims-b4d20225c7/thumbnail-7f913376fbe9.webp",
+    "backdrop": "/assets/img/articles/2026-11-21_hong-kong-bill-penalizes-fake-crypto-license-claims-b4d20225c7/backdrop-7f913376fbe9.webp"
   },
   {
     "category": "crypto",
@@ -555,9 +633,11 @@ window.PRESENCE_NEWS = [
     "readingTime": "4 min read",
     "url": "/articles/2026-11-21_solana-retreats-amid-etf-inflow-reversal-8443798358/",
     "promotable": true,
-    "image": "/assets/img/articles/2026-11-21_solana-retreats-amid-etf-inflow-reversal-8443798358/illustration-0bd4e25a.webp",
-    "imageAlt": "Original Presence illustration of connected digital asset networks.",
-    "imageCredit": "Illustration: Presence"
+    "image": "/assets/img/articles/2026-11-21_solana-retreats-amid-etf-inflow-reversal-8443798358/illustration-97fd95818e43.webp",
+    "imageAlt": "A cluster of trading candlesticks against a dark field of candlesticks.",
+    "imageCredit": "Illustration: Presence",
+    "thumbnail": "/assets/img/articles/2026-11-21_solana-retreats-amid-etf-inflow-reversal-8443798358/thumbnail-97fd95818e43.webp",
+    "backdrop": "/assets/img/articles/2026-11-21_solana-retreats-amid-etf-inflow-reversal-8443798358/backdrop-97fd95818e43.webp"
   },
   {
     "category": "crypto",
@@ -569,9 +649,11 @@ window.PRESENCE_NEWS = [
     "readingTime": "4 min read",
     "url": "/articles/2026-11-20_deribit-restarts-trading-following-scheduled-patch-and-market-dis-b4e4472b3a/",
     "promotable": true,
-    "image": "/assets/img/articles/2026-11-20_deribit-restarts-trading-following-scheduled-patch-and-market-dis-b4e4472b3a/illustration-3fba3e32.webp",
-    "imageAlt": "Original Presence illustration of connected digital asset networks.",
-    "imageCredit": "Illustration: Presence"
+    "image": "/assets/img/articles/2026-11-20_deribit-restarts-trading-following-scheduled-patch-and-market-dis-b4e4472b3a/illustration-a624f3ba40c7.webp",
+    "imageAlt": "A tunnel of rotating square frames over a stylized market chart.",
+    "imageCredit": "Illustration: Presence",
+    "thumbnail": "/assets/img/articles/2026-11-20_deribit-restarts-trading-following-scheduled-patch-and-market-dis-b4e4472b3a/thumbnail-a624f3ba40c7.webp",
+    "backdrop": "/assets/img/articles/2026-11-20_deribit-restarts-trading-following-scheduled-patch-and-market-dis-b4e4472b3a/backdrop-a624f3ba40c7.webp"
   },
   {
     "category": "crypto",
@@ -583,9 +665,11 @@ window.PRESENCE_NEWS = [
     "readingTime": "4 min read",
     "url": "/articles/2026-11-20_solana-tokenized-equities-surge-past-1-billion-mark-amid-institut-8fdee36847/",
     "promotable": true,
-    "image": "/assets/img/articles/2026-11-20_solana-tokenized-equities-surge-past-1-billion-mark-amid-institut-8fdee36847/illustration-e74e6c42.webp",
-    "imageAlt": "Original Presence illustration of equity certificates connected to digital tokens.",
-    "imageCredit": "Illustration: Presence"
+    "image": "/assets/img/articles/2026-11-20_solana-tokenized-equities-surge-past-1-billion-mark-amid-institut-8fdee36847/illustration-3d5172a1c5d0.webp",
+    "imageAlt": "A set of separated layers over a stylized market chart.",
+    "imageCredit": "Illustration: Presence",
+    "thumbnail": "/assets/img/articles/2026-11-20_solana-tokenized-equities-surge-past-1-billion-mark-amid-institut-8fdee36847/thumbnail-3d5172a1c5d0.webp",
+    "backdrop": "/assets/img/articles/2026-11-20_solana-tokenized-equities-surge-past-1-billion-mark-amid-institut-8fdee36847/backdrop-3d5172a1c5d0.webp"
   },
   {
     "category": "crypto",
@@ -597,9 +681,11 @@ window.PRESENCE_NEWS = [
     "readingTime": "4 min read",
     "url": "/articles/2026-11-19_russia-authorizes-30-crypto-firms-as-eu-prepares-sanctions-b82bcfbe19/",
     "promotable": true,
-    "image": "/assets/img/articles/2026-11-19_russia-authorizes-30-crypto-firms-as-eu-prepares-sanctions-b82bcfbe19/illustration-4ce9e7bf.webp",
-    "imageAlt": "Original Presence illustration of connected digital asset networks.",
-    "imageCredit": "Illustration: Presence"
+    "image": "/assets/img/articles/2026-11-19_russia-authorizes-30-crypto-firms-as-eu-prepares-sanctions-b82bcfbe19/illustration-c20ad5d9f9d1.webp",
+    "imageAlt": "A classical columned facade above a range of hills.",
+    "imageCredit": "Illustration: Presence",
+    "thumbnail": "/assets/img/articles/2026-11-19_russia-authorizes-30-crypto-firms-as-eu-prepares-sanctions-b82bcfbe19/thumbnail-c20ad5d9f9d1.webp",
+    "backdrop": "/assets/img/articles/2026-11-19_russia-authorizes-30-crypto-firms-as-eu-prepares-sanctions-b82bcfbe19/backdrop-c20ad5d9f9d1.webp"
   },
   {
     "category": "crypto",
@@ -611,9 +697,11 @@ window.PRESENCE_NEWS = [
     "readingTime": "4 min read",
     "url": "/articles/2026-11-19_stablecoin-reserves-plummet-16-billion-amid-bitcoin-slump-c290609a62/",
     "promotable": true,
-    "image": "/assets/img/articles/2026-11-19_stablecoin-reserves-plummet-16-billion-amid-bitcoin-slump-c290609a62/illustration-976d9cdf.webp",
-    "imageAlt": "Original Presence illustration of Bitcoin, leverage and the inflation reading.",
-    "imageCredit": "Illustration: Presence"
+    "image": "/assets/img/articles/2026-11-19_stablecoin-reserves-plummet-16-billion-amid-bitcoin-slump-c290609a62/illustration-3d975a029b47.webp",
+    "imageAlt": "Stacks of gold and silver coins against a dark field of candlesticks.",
+    "imageCredit": "Illustration: Presence",
+    "thumbnail": "/assets/img/articles/2026-11-19_stablecoin-reserves-plummet-16-billion-amid-bitcoin-slump-c290609a62/thumbnail-3d975a029b47.webp",
+    "backdrop": "/assets/img/articles/2026-11-19_stablecoin-reserves-plummet-16-billion-amid-bitcoin-slump-c290609a62/backdrop-3d975a029b47.webp"
   },
   {
     "category": "crypto",
@@ -625,9 +713,11 @@ window.PRESENCE_NEWS = [
     "readingTime": "5 min read",
     "url": "/articles/2026-11-18_coinbase-unveils-chatgpt-trading-plugin-with-mandatory-user-appro-a8f2fcd0b0/",
     "promotable": true,
-    "image": "/assets/img/articles/2026-11-18_coinbase-unveils-chatgpt-trading-plugin-with-mandatory-user-appro-a8f2fcd0b0/illustration-ef022161.webp",
-    "imageAlt": "Original Presence illustration of connected digital asset networks.",
-    "imageCredit": "Illustration: Presence"
+    "image": "/assets/img/articles/2026-11-18_coinbase-unveils-chatgpt-trading-plugin-with-mandatory-user-appro-a8f2fcd0b0/illustration-f7528bae89e1.webp",
+    "imageAlt": "A contactless payment card among connected points of light.",
+    "imageCredit": "Illustration: Presence",
+    "thumbnail": "/assets/img/articles/2026-11-18_coinbase-unveils-chatgpt-trading-plugin-with-mandatory-user-appro-a8f2fcd0b0/thumbnail-f7528bae89e1.webp",
+    "backdrop": "/assets/img/articles/2026-11-18_coinbase-unveils-chatgpt-trading-plugin-with-mandatory-user-appro-a8f2fcd0b0/backdrop-f7528bae89e1.webp"
   },
   {
     "category": "crypto",
@@ -639,9 +729,11 @@ window.PRESENCE_NEWS = [
     "readingTime": "4 min read",
     "url": "/articles/2026-11-18_monero-fcmp-upgrade-passes-zksecurity-audit-with-no-critical-flaw-436b36f7f2/",
     "promotable": true,
-    "image": "/assets/img/articles/2026-11-18_monero-fcmp-upgrade-passes-zksecurity-audit-with-no-critical-flaw-436b36f7f2/illustration-37b56fb6.webp",
-    "imageAlt": "Original Presence illustration of connected digital asset networks.",
-    "imageCredit": "Illustration: Presence"
+    "image": "/assets/img/articles/2026-11-18_monero-fcmp-upgrade-passes-zksecurity-audit-with-no-critical-flaw-436b36f7f2/illustration-e6c2d92330c4.webp",
+    "imageAlt": "A steel padlock encircled by light trails.",
+    "imageCredit": "Illustration: Presence",
+    "thumbnail": "/assets/img/articles/2026-11-18_monero-fcmp-upgrade-passes-zksecurity-audit-with-no-critical-flaw-436b36f7f2/thumbnail-e6c2d92330c4.webp",
+    "backdrop": "/assets/img/articles/2026-11-18_monero-fcmp-upgrade-passes-zksecurity-audit-with-no-critical-flaw-436b36f7f2/backdrop-e6c2d92330c4.webp"
   },
   {
     "category": "crypto",
@@ -653,9 +745,11 @@ window.PRESENCE_NEWS = [
     "readingTime": "4 min read",
     "url": "/articles/2026-11-17_intesa-sanpaolo-shifts-crypto-strategy-boosting-xrp-and-solana-wh-26fd855619/",
     "promotable": true,
-    "image": "/assets/img/articles/2026-11-17_intesa-sanpaolo-shifts-crypto-strategy-boosting-xrp-and-solana-wh-26fd855619/illustration-3e53ecc5.webp",
-    "imageAlt": "Original Presence illustration of Bitcoin, leverage and the inflation reading.",
-    "imageCredit": "Illustration: Presence"
+    "image": "/assets/img/articles/2026-11-17_intesa-sanpaolo-shifts-crypto-strategy-boosting-xrp-and-solana-wh-26fd855619/illustration-a1a40219f978.webp",
+    "imageAlt": "A cluster of trading candlesticks amid waves of fine lines.",
+    "imageCredit": "Illustration: Presence",
+    "thumbnail": "/assets/img/articles/2026-11-17_intesa-sanpaolo-shifts-crypto-strategy-boosting-xrp-and-solana-wh-26fd855619/thumbnail-a1a40219f978.webp",
+    "backdrop": "/assets/img/articles/2026-11-17_intesa-sanpaolo-shifts-crypto-strategy-boosting-xrp-and-solana-wh-26fd855619/backdrop-a1a40219f978.webp"
   },
   {
     "category": "crypto",
@@ -667,9 +761,11 @@ window.PRESENCE_NEWS = [
     "readingTime": "4 min read",
     "url": "/articles/2026-11-17_solmate-unveils-ai-gpu-service-on-solana-amid-corporate-restructu-6a80316ceb/",
     "promotable": true,
-    "image": "/assets/img/articles/2026-11-17_solmate-unveils-ai-gpu-service-on-solana-amid-corporate-restructu-6a80316ceb/illustration-e6927a87.webp",
-    "imageAlt": "Original Presence illustration of software agents connected through a digital payment network.",
-    "imageCredit": "Illustration: Presence"
+    "image": "/assets/img/articles/2026-11-17_solmate-unveils-ai-gpu-service-on-solana-amid-corporate-restructu-6a80316ceb/illustration-6fb81ddf334c.webp",
+    "imageAlt": "A graphics processor and its circuitry against a dark field of candlesticks.",
+    "imageCredit": "Illustration: Presence",
+    "thumbnail": "/assets/img/articles/2026-11-17_solmate-unveils-ai-gpu-service-on-solana-amid-corporate-restructu-6a80316ceb/thumbnail-6fb81ddf334c.webp",
+    "backdrop": "/assets/img/articles/2026-11-17_solmate-unveils-ai-gpu-service-on-solana-amid-corporate-restructu-6a80316ceb/backdrop-6fb81ddf334c.webp"
   },
   {
     "category": "crypto",
@@ -681,9 +777,11 @@ window.PRESENCE_NEWS = [
     "readingTime": "4 min read",
     "url": "/articles/2026-11-16_california-voters-enact-constitutional-ban-on-new-wealth-taxes-9cb1af2781/",
     "promotable": true,
-    "image": "/assets/img/articles/2026-11-16_california-voters-enact-constitutional-ban-on-new-wealth-taxes-9cb1af2781/illustration-9ccc06dc.webp",
-    "imageAlt": "Original Presence illustration of connected digital asset networks.",
-    "imageCredit": "Illustration: Presence"
+    "image": "/assets/img/articles/2026-11-16_california-voters-enact-constitutional-ban-on-new-wealth-taxes-9cb1af2781/illustration-ddc42d2bb892.webp",
+    "imageAlt": "A classical columned facade against a bright disk.",
+    "imageCredit": "Illustration: Presence",
+    "thumbnail": "/assets/img/articles/2026-11-16_california-voters-enact-constitutional-ban-on-new-wealth-taxes-9cb1af2781/thumbnail-ddc42d2bb892.webp",
+    "backdrop": "/assets/img/articles/2026-11-16_california-voters-enact-constitutional-ban-on-new-wealth-taxes-9cb1af2781/backdrop-ddc42d2bb892.webp"
   },
   {
     "category": "crypto",
@@ -695,9 +793,11 @@ window.PRESENCE_NEWS = [
     "readingTime": "4 min read",
     "url": "/articles/2026-11-16_ethereum-draft-introduces-shared-payment-model-for-batch-proofs-a506ff16c1/",
     "promotable": true,
-    "image": "/assets/img/articles/2026-11-16_ethereum-draft-introduces-shared-payment-model-for-batch-proofs-a506ff16c1/illustration-962188de.webp",
-    "imageAlt": "Original Presence illustration of connected digital asset networks.",
-    "imageCredit": "Illustration: Presence"
+    "image": "/assets/img/articles/2026-11-16_ethereum-draft-introduces-shared-payment-model-for-batch-proofs-a506ff16c1/illustration-0ca1b0dff1fd.webp",
+    "imageAlt": "A faceted Ethereum diamond among connected points of light.",
+    "imageCredit": "Illustration: Presence",
+    "thumbnail": "/assets/img/articles/2026-11-16_ethereum-draft-introduces-shared-payment-model-for-batch-proofs-a506ff16c1/thumbnail-0ca1b0dff1fd.webp",
+    "backdrop": "/assets/img/articles/2026-11-16_ethereum-draft-introduces-shared-payment-model-for-batch-proofs-a506ff16c1/backdrop-0ca1b0dff1fd.webp"
   },
   {
     "category": "crypto",
@@ -709,9 +809,11 @@ window.PRESENCE_NEWS = [
     "readingTime": "4 min read",
     "url": "/articles/2026-11-15_house-oversight-committee-pushes-for-ban-on-official-prediction-m-8f47cbb730/",
     "promotable": true,
-    "image": "/assets/img/articles/2026-11-15_house-oversight-committee-pushes-for-ban-on-official-prediction-m-8f47cbb730/illustration-cc327258.webp",
-    "imageAlt": "Original Presence illustration of connected digital asset networks.",
-    "imageCredit": "Illustration: Presence"
+    "image": "/assets/img/articles/2026-11-15_house-oversight-committee-pushes-for-ban-on-official-prediction-m-8f47cbb730/illustration-6dbbe3e1616c.webp",
+    "imageAlt": "A stack of certificates with a metallic seal against a bright disk.",
+    "imageCredit": "Illustration: Presence",
+    "thumbnail": "/assets/img/articles/2026-11-15_house-oversight-committee-pushes-for-ban-on-official-prediction-m-8f47cbb730/thumbnail-6dbbe3e1616c.webp",
+    "backdrop": "/assets/img/articles/2026-11-15_house-oversight-committee-pushes-for-ban-on-official-prediction-m-8f47cbb730/backdrop-6dbbe3e1616c.webp"
   },
   {
     "category": "crypto",
@@ -723,9 +825,11 @@ window.PRESENCE_NEWS = [
     "readingTime": "4 min read",
     "url": "/articles/2026-11-15_crypto-etfs-face-1-53-billion-weekly-exodus-as-bitcoin-drains-lea-196f4f49e8/",
     "promotable": true,
-    "image": "/assets/img/articles/2026-11-15_crypto-etfs-face-1-53-billion-weekly-exodus-as-bitcoin-drains-lea-196f4f49e8/illustration-c0138404.webp",
-    "imageAlt": "Original Presence illustration of Bitcoin, leverage and the inflation reading.",
-    "imageCredit": "Illustration: Presence"
+    "image": "/assets/img/articles/2026-11-15_crypto-etfs-face-1-53-billion-weekly-exodus-as-bitcoin-drains-lea-196f4f49e8/illustration-0cff7ec8c061.webp",
+    "imageAlt": "A row of rising metallic bars against a dark field of candlesticks.",
+    "imageCredit": "Illustration: Presence",
+    "thumbnail": "/assets/img/articles/2026-11-15_crypto-etfs-face-1-53-billion-weekly-exodus-as-bitcoin-drains-lea-196f4f49e8/thumbnail-0cff7ec8c061.webp",
+    "backdrop": "/assets/img/articles/2026-11-15_crypto-etfs-face-1-53-billion-weekly-exodus-as-bitcoin-drains-lea-196f4f49e8/backdrop-0cff7ec8c061.webp"
   },
   {
     "category": "crypto",
@@ -737,9 +841,11 @@ window.PRESENCE_NEWS = [
     "readingTime": "4 min read",
     "url": "/articles/2026-11-14_monero-miners-target-exposed-sql-servers-via-weak-credentials-5feb92dcd8/",
     "promotable": true,
-    "image": "/assets/img/articles/2026-11-14_monero-miners-target-exposed-sql-servers-via-weak-credentials-5feb92dcd8/illustration-f851204f.webp",
-    "imageAlt": "Original Presence illustration of connected digital asset networks.",
-    "imageCredit": "Illustration: Presence"
+    "image": "/assets/img/articles/2026-11-14_monero-miners-target-exposed-sql-servers-via-weak-credentials-5feb92dcd8/illustration-ee1ee68142d5.webp",
+    "imageAlt": "A stack of metallic data disks among connected points of light.",
+    "imageCredit": "Illustration: Presence",
+    "thumbnail": "/assets/img/articles/2026-11-14_monero-miners-target-exposed-sql-servers-via-weak-credentials-5feb92dcd8/thumbnail-ee1ee68142d5.webp",
+    "backdrop": "/assets/img/articles/2026-11-14_monero-miners-target-exposed-sql-servers-via-weak-credentials-5feb92dcd8/backdrop-ee1ee68142d5.webp"
   },
   {
     "category": "crypto",
@@ -751,9 +857,11 @@ window.PRESENCE_NEWS = [
     "readingTime": "4 min read",
     "url": "/articles/2026-11-14_fed-s-collins-warns-rate-hikes-may-be-needed-despite-housing-stra-2a31be4cce/",
     "promotable": true,
-    "image": "/assets/img/articles/2026-11-14_fed-s-collins-warns-rate-hikes-may-be-needed-despite-housing-stra-2a31be4cce/illustration-8010fbd6.webp",
-    "imageAlt": "Original Presence illustration of connected digital asset networks.",
-    "imageCredit": "Illustration: Presence"
+    "image": "/assets/img/articles/2026-11-14_fed-s-collins-warns-rate-hikes-may-be-needed-despite-housing-stra-2a31be4cce/illustration-46416a387dcf.webp",
+    "imageAlt": "A classical columned facade over a stylized market chart.",
+    "imageCredit": "Illustration: Presence",
+    "thumbnail": "/assets/img/articles/2026-11-14_fed-s-collins-warns-rate-hikes-may-be-needed-despite-housing-stra-2a31be4cce/thumbnail-46416a387dcf.webp",
+    "backdrop": "/assets/img/articles/2026-11-14_fed-s-collins-warns-rate-hikes-may-be-needed-despite-housing-stra-2a31be4cce/backdrop-46416a387dcf.webp"
   },
   {
     "category": "crypto",
@@ -765,9 +873,11 @@ window.PRESENCE_NEWS = [
     "readingTime": "4 min read",
     "url": "/articles/2026-11-13_jane-street-swaps-bitcoin-etfs-as-holdings-surge-9557fa6b6a/",
     "promotable": true,
-    "image": "/assets/img/articles/2026-11-13_jane-street-swaps-bitcoin-etfs-as-holdings-surge-9557fa6b6a/illustration-4fae7098.webp",
-    "imageAlt": "Original Presence illustration of Bitcoin, leverage and the inflation reading.",
-    "imageCredit": "Illustration: Presence"
+    "image": "/assets/img/articles/2026-11-13_jane-street-swaps-bitcoin-etfs-as-holdings-surge-9557fa6b6a/illustration-e0152d1cbf9b.webp",
+    "imageAlt": "A gold Bitcoin medallion amid waves of fine lines.",
+    "imageCredit": "Illustration: Presence",
+    "thumbnail": "/assets/img/articles/2026-11-13_jane-street-swaps-bitcoin-etfs-as-holdings-surge-9557fa6b6a/thumbnail-e0152d1cbf9b.webp",
+    "backdrop": "/assets/img/articles/2026-11-13_jane-street-swaps-bitcoin-etfs-as-holdings-surge-9557fa6b6a/backdrop-e0152d1cbf9b.webp"
   },
   {
     "category": "crypto",
@@ -779,9 +889,11 @@ window.PRESENCE_NEWS = [
     "readingTime": "4 min read",
     "url": "/articles/2026-11-13_securitize-and-ethena-launch-100m-liquidity-bridge-for-blackrock-a2df0819c8/",
     "promotable": true,
-    "image": "/assets/img/articles/2026-11-13_securitize-and-ethena-launch-100m-liquidity-bridge-for-blackrock-a2df0819c8/illustration-b1070227.webp",
-    "imageAlt": "Original Presence illustration of connected digital asset networks.",
-    "imageCredit": "Illustration: Presence"
+    "image": "/assets/img/articles/2026-11-13_securitize-and-ethena-launch-100m-liquidity-bridge-for-blackrock-a2df0819c8/illustration-09eb80d53949.webp",
+    "imageAlt": "A cable-stayed bridge among connected points of light.",
+    "imageCredit": "Illustration: Presence",
+    "thumbnail": "/assets/img/articles/2026-11-13_securitize-and-ethena-launch-100m-liquidity-bridge-for-blackrock-a2df0819c8/thumbnail-09eb80d53949.webp",
+    "backdrop": "/assets/img/articles/2026-11-13_securitize-and-ethena-launch-100m-liquidity-bridge-for-blackrock-a2df0819c8/backdrop-09eb80d53949.webp"
   },
   {
     "category": "crypto",
@@ -793,9 +905,11 @@ window.PRESENCE_NEWS = [
     "readingTime": "4 min read",
     "url": "/articles/2026-11-12_israel-discount-bank-launches-crypto-trading-ahead-of-rivals-ca4c410a8c/",
     "promotable": true,
-    "image": "/assets/img/articles/2026-11-12_israel-discount-bank-launches-crypto-trading-ahead-of-rivals-ca4c410a8c/illustration-1f58973f.webp",
-    "imageAlt": "Original Presence illustration of connected digital asset networks.",
-    "imageCredit": "Illustration: Presence"
+    "image": "/assets/img/articles/2026-11-12_israel-discount-bank-launches-crypto-trading-ahead-of-rivals-ca4c410a8c/illustration-4ea6275248d2.webp",
+    "imageAlt": "A classical columned facade against a sweeping beam of light.",
+    "imageCredit": "Illustration: Presence",
+    "thumbnail": "/assets/img/articles/2026-11-12_israel-discount-bank-launches-crypto-trading-ahead-of-rivals-ca4c410a8c/thumbnail-4ea6275248d2.webp",
+    "backdrop": "/assets/img/articles/2026-11-12_israel-discount-bank-launches-crypto-trading-ahead-of-rivals-ca4c410a8c/backdrop-4ea6275248d2.webp"
   },
   {
     "category": "crypto",
@@ -807,9 +921,11 @@ window.PRESENCE_NEWS = [
     "readingTime": "4 min read",
     "url": "/articles/2026-11-12_binance-executive-yi-he-promises-legal-shield-for-women-targeted-d7732bd5c5/",
     "promotable": true,
-    "image": "/assets/img/articles/2026-11-12_binance-executive-yi-he-promises-legal-shield-for-women-targeted-d7732bd5c5/illustration-058cbe91.webp",
-    "imageAlt": "Original Presence illustration of connected digital asset networks.",
-    "imageCredit": "Illustration: Presence"
+    "image": "/assets/img/articles/2026-11-12_binance-executive-yi-he-promises-legal-shield-for-women-targeted-d7732bd5c5/illustration-e3a244f8f6cb.webp",
+    "imageAlt": "A steel padlock above a city skyline.",
+    "imageCredit": "Illustration: Presence",
+    "thumbnail": "/assets/img/articles/2026-11-12_binance-executive-yi-he-promises-legal-shield-for-women-targeted-d7732bd5c5/thumbnail-e3a244f8f6cb.webp",
+    "backdrop": "/assets/img/articles/2026-11-12_binance-executive-yi-he-promises-legal-shield-for-women-targeted-d7732bd5c5/backdrop-e3a244f8f6cb.webp"
   },
   {
     "category": "crypto",
@@ -821,9 +937,11 @@ window.PRESENCE_NEWS = [
     "readingTime": "4 min read",
     "url": "/articles/2026-11-11_poland-advances-crypto-freeze-legislation-in-lower-house-d37e5ed61e/",
     "promotable": true,
-    "image": "/assets/img/articles/2026-11-11_poland-advances-crypto-freeze-legislation-in-lower-house-d37e5ed61e/illustration-683f3492.webp",
-    "imageAlt": "Original Presence illustration of connected digital asset networks.",
-    "imageCredit": "Illustration: Presence"
+    "image": "/assets/img/articles/2026-11-11_poland-advances-crypto-freeze-legislation-in-lower-house-d37e5ed61e/illustration-e8910f541857.webp",
+    "imageAlt": "A classical columned facade over a network of intersecting arcs.",
+    "imageCredit": "Illustration: Presence",
+    "thumbnail": "/assets/img/articles/2026-11-11_poland-advances-crypto-freeze-legislation-in-lower-house-d37e5ed61e/thumbnail-e8910f541857.webp",
+    "backdrop": "/assets/img/articles/2026-11-11_poland-advances-crypto-freeze-legislation-in-lower-house-d37e5ed61e/backdrop-e8910f541857.webp"
   },
   {
     "category": "crypto",
@@ -835,9 +953,11 @@ window.PRESENCE_NEWS = [
     "readingTime": "4 min read",
     "url": "/articles/2026-11-11_crypto-debit-cards-leave-brands-exposed-to-upstream-failures-a6be3eee04/",
     "promotable": true,
-    "image": "/assets/img/articles/2026-11-11_crypto-debit-cards-leave-brands-exposed-to-upstream-failures-a6be3eee04/illustration-91faae90.webp",
-    "imageAlt": "Original Presence illustration of connected digital asset networks.",
-    "imageCredit": "Illustration: Presence"
+    "image": "/assets/img/articles/2026-11-11_crypto-debit-cards-leave-brands-exposed-to-upstream-failures-a6be3eee04/illustration-52030e8e20f3.webp",
+    "imageAlt": "A contactless payment card over a stylized market chart.",
+    "imageCredit": "Illustration: Presence",
+    "thumbnail": "/assets/img/articles/2026-11-11_crypto-debit-cards-leave-brands-exposed-to-upstream-failures-a6be3eee04/thumbnail-52030e8e20f3.webp",
+    "backdrop": "/assets/img/articles/2026-11-11_crypto-debit-cards-leave-brands-exposed-to-upstream-failures-a6be3eee04/backdrop-52030e8e20f3.webp"
   },
   {
     "category": "crypto",
@@ -849,9 +969,11 @@ window.PRESENCE_NEWS = [
     "readingTime": "4 min read",
     "url": "/articles/2026-11-10_memecoin-laundering-and-frozen-assets-in-the-binance-hack-2e751374e9/",
     "promotable": true,
-    "image": "/assets/img/articles/2026-11-10_memecoin-laundering-and-frozen-assets-in-the-binance-hack-2e751374e9/illustration-7e182c3b.webp",
-    "imageAlt": "Original Presence illustration of connected digital asset networks.",
-    "imageCredit": "Illustration: Presence"
+    "image": "/assets/img/articles/2026-11-10_memecoin-laundering-and-frozen-assets-in-the-binance-hack-2e751374e9/illustration-fa899c7c854d.webp",
+    "imageAlt": "The combination dial of a steel vault among connected points of light.",
+    "imageCredit": "Illustration: Presence",
+    "thumbnail": "/assets/img/articles/2026-11-10_memecoin-laundering-and-frozen-assets-in-the-binance-hack-2e751374e9/thumbnail-fa899c7c854d.webp",
+    "backdrop": "/assets/img/articles/2026-11-10_memecoin-laundering-and-frozen-assets-in-the-binance-hack-2e751374e9/backdrop-fa899c7c854d.webp"
   },
   {
     "category": "crypto",
@@ -863,9 +985,11 @@ window.PRESENCE_NEWS = [
     "readingTime": "4 min read",
     "url": "/articles/2026-11-10_tron-hits-413-million-accounts-amid-mixed-defi-performance-58641e5f0d/",
     "promotable": true,
-    "image": "/assets/img/articles/2026-11-10_tron-hits-413-million-accounts-amid-mixed-defi-performance-58641e5f0d/illustration-c4ccd448.webp",
-    "imageAlt": "Original Presence illustration of connected digital asset networks.",
-    "imageCredit": "Illustration: Presence"
+    "image": "/assets/img/articles/2026-11-10_tron-hits-413-million-accounts-amid-mixed-defi-performance-58641e5f0d/illustration-fb876fb8a96c.webp",
+    "imageAlt": "A lattice of connected spheres inside a series of luminous orbits.",
+    "imageCredit": "Illustration: Presence",
+    "thumbnail": "/assets/img/articles/2026-11-10_tron-hits-413-million-accounts-amid-mixed-defi-performance-58641e5f0d/thumbnail-fb876fb8a96c.webp",
+    "backdrop": "/assets/img/articles/2026-11-10_tron-hits-413-million-accounts-amid-mixed-defi-performance-58641e5f0d/backdrop-fb876fb8a96c.webp"
   },
   {
     "category": "crypto",
@@ -877,9 +1001,11 @@ window.PRESENCE_NEWS = [
     "readingTime": "4 min read",
     "url": "/articles/2026-11-09_binance-dismisses-shinyhunters-data-breach-claims-as-likely-scam-4d8de9e3be/",
     "promotable": true,
-    "image": "/assets/img/articles/2026-11-09_binance-dismisses-shinyhunters-data-breach-claims-as-likely-scam-4d8de9e3be/illustration-58e87c28.webp",
-    "imageAlt": "Original Presence illustration of connected digital asset networks.",
-    "imageCredit": "Illustration: Presence"
+    "image": "/assets/img/articles/2026-11-09_binance-dismisses-shinyhunters-data-breach-claims-as-likely-scam-4d8de9e3be/illustration-961aced11990.webp",
+    "imageAlt": "An open padlock above a city skyline.",
+    "imageCredit": "Illustration: Presence",
+    "thumbnail": "/assets/img/articles/2026-11-09_binance-dismisses-shinyhunters-data-breach-claims-as-likely-scam-4d8de9e3be/thumbnail-961aced11990.webp",
+    "backdrop": "/assets/img/articles/2026-11-09_binance-dismisses-shinyhunters-data-breach-claims-as-likely-scam-4d8de9e3be/backdrop-961aced11990.webp"
   },
   {
     "category": "crypto",
@@ -891,9 +1017,11 @@ window.PRESENCE_NEWS = [
     "readingTime": "4 min read",
     "url": "/articles/2026-11-09_bitcoin-struggles-near-76k-as-etf-outflows-mount-037761e0e1/",
     "promotable": true,
-    "image": "/assets/img/articles/2026-11-09_bitcoin-struggles-near-76k-as-etf-outflows-mount-037761e0e1/illustration-08ca67d9.webp",
-    "imageAlt": "Original Presence illustration of Bitcoin, leverage and the inflation reading.",
-    "imageCredit": "Illustration: Presence"
+    "image": "/assets/img/articles/2026-11-09_bitcoin-struggles-near-76k-as-etf-outflows-mount-037761e0e1/illustration-10b0972a9571.webp",
+    "imageAlt": "A gold Bitcoin medallion against a bright disk.",
+    "imageCredit": "Illustration: Presence",
+    "thumbnail": "/assets/img/articles/2026-11-09_bitcoin-struggles-near-76k-as-etf-outflows-mount-037761e0e1/thumbnail-10b0972a9571.webp",
+    "backdrop": "/assets/img/articles/2026-11-09_bitcoin-struggles-near-76k-as-etf-outflows-mount-037761e0e1/backdrop-10b0972a9571.webp"
   },
   {
     "category": "crypto",
@@ -905,9 +1033,11 @@ window.PRESENCE_NEWS = [
     "readingTime": "4 min read",
     "url": "/articles/2026-11-08_kalshi-midterm-volume-surges-amid-high-prediction-accuracy-3470a90329/",
     "promotable": true,
-    "image": "/assets/img/articles/2026-11-08_kalshi-midterm-volume-surges-amid-high-prediction-accuracy-3470a90329/illustration-c867cfc6.webp",
-    "imageAlt": "Original Presence illustration of connected digital asset networks.",
-    "imageCredit": "Illustration: Presence"
+    "image": "/assets/img/articles/2026-11-08_kalshi-midterm-volume-surges-amid-high-prediction-accuracy-3470a90329/illustration-8d1c1465594a.webp",
+    "imageAlt": "A row of rising metallic bars in front of a dark circular field.",
+    "imageCredit": "Illustration: Presence",
+    "thumbnail": "/assets/img/articles/2026-11-08_kalshi-midterm-volume-surges-amid-high-prediction-accuracy-3470a90329/thumbnail-8d1c1465594a.webp",
+    "backdrop": "/assets/img/articles/2026-11-08_kalshi-midterm-volume-surges-amid-high-prediction-accuracy-3470a90329/backdrop-8d1c1465594a.webp"
   },
   {
     "category": "crypto",
@@ -919,9 +1049,11 @@ window.PRESENCE_NEWS = [
     "readingTime": "4 min read",
     "url": "/articles/2026-11-08_blockworks-staff-exodus-coincides-with-strategic-pivot-to-ai-prod-72385361fc/",
     "promotable": true,
-    "image": "/assets/img/articles/2026-11-08_blockworks-staff-exodus-coincides-with-strategic-pivot-to-ai-prod-72385361fc/illustration-d0188a0c.webp",
-    "imageAlt": "Original Presence illustration of software agents connected through a digital payment network.",
-    "imageCredit": "Illustration: Presence"
+    "image": "/assets/img/articles/2026-11-08_blockworks-staff-exodus-coincides-with-strategic-pivot-to-ai-prod-72385361fc/illustration-de58e832aff2.webp",
+    "imageAlt": "A sphere at the top of a floating staircase above a city skyline.",
+    "imageCredit": "Illustration: Presence",
+    "thumbnail": "/assets/img/articles/2026-11-08_blockworks-staff-exodus-coincides-with-strategic-pivot-to-ai-prod-72385361fc/thumbnail-de58e832aff2.webp",
+    "backdrop": "/assets/img/articles/2026-11-08_blockworks-staff-exodus-coincides-with-strategic-pivot-to-ai-prod-72385361fc/backdrop-de58e832aff2.webp"
   },
   {
     "category": "crypto",
@@ -933,9 +1065,11 @@ window.PRESENCE_NEWS = [
     "readingTime": "4 min read",
     "url": "/articles/2026-11-07_nft-market-slips-as-courtyard-dominates-sales-despite-platform-sh-9141e1beda/",
     "promotable": true,
-    "image": "/assets/img/articles/2026-11-07_nft-market-slips-as-courtyard-dominates-sales-despite-platform-sh-9141e1beda/illustration-8c94402d.webp",
-    "imageAlt": "Original Presence illustration of connected digital asset networks.",
-    "imageCredit": "Illustration: Presence"
+    "image": "/assets/img/articles/2026-11-07_nft-market-slips-as-courtyard-dominates-sales-despite-platform-sh-9141e1beda/illustration-b286b15ad5c6.webp",
+    "imageAlt": "A cut gemstone in front of a dark circular field.",
+    "imageCredit": "Illustration: Presence",
+    "thumbnail": "/assets/img/articles/2026-11-07_nft-market-slips-as-courtyard-dominates-sales-despite-platform-sh-9141e1beda/thumbnail-b286b15ad5c6.webp",
+    "backdrop": "/assets/img/articles/2026-11-07_nft-market-slips-as-courtyard-dominates-sales-despite-platform-sh-9141e1beda/backdrop-b286b15ad5c6.webp"
   },
   {
     "category": "crypto",
@@ -947,9 +1081,11 @@ window.PRESENCE_NEWS = [
     "readingTime": "4 min read",
     "url": "/articles/2026-11-07_crypto-etfs-retreat-530m-amid-shift-to-hedging-strategies-61458e28af/",
     "promotable": true,
-    "image": "/assets/img/articles/2026-11-07_crypto-etfs-retreat-530m-amid-shift-to-hedging-strategies-61458e28af/illustration-11110970.webp",
-    "imageAlt": "Original Presence illustration of connected digital asset networks.",
-    "imageCredit": "Illustration: Presence"
+    "image": "/assets/img/articles/2026-11-07_crypto-etfs-retreat-530m-amid-shift-to-hedging-strategies-61458e28af/illustration-ffd98e2fd70d.webp",
+    "imageAlt": "A cluster of trading candlesticks above a city skyline.",
+    "imageCredit": "Illustration: Presence",
+    "thumbnail": "/assets/img/articles/2026-11-07_crypto-etfs-retreat-530m-amid-shift-to-hedging-strategies-61458e28af/thumbnail-ffd98e2fd70d.webp",
+    "backdrop": "/assets/img/articles/2026-11-07_crypto-etfs-retreat-530m-amid-shift-to-hedging-strategies-61458e28af/backdrop-ffd98e2fd70d.webp"
   },
   {
     "category": "crypto",
@@ -961,9 +1097,11 @@ window.PRESENCE_NEWS = [
     "readingTime": "4 min read",
     "url": "/articles/2026-11-06_binance-initiates-lengthy-arbitrum-governance-vote-to-recover-sto-62f2c2e449/",
     "promotable": true,
-    "image": "/assets/img/articles/2026-11-06_binance-initiates-lengthy-arbitrum-governance-vote-to-recover-sto-62f2c2e449/illustration-6bfe489f.webp",
-    "imageAlt": "Original Presence illustration of connected digital asset networks.",
-    "imageCredit": "Illustration: Presence"
+    "image": "/assets/img/articles/2026-11-06_binance-initiates-lengthy-arbitrum-governance-vote-to-recover-sto-62f2c2e449/illustration-5c8bd09506c2.webp",
+    "imageAlt": "A circle of reflective game pieces over a network of intersecting arcs.",
+    "imageCredit": "Illustration: Presence",
+    "thumbnail": "/assets/img/articles/2026-11-06_binance-initiates-lengthy-arbitrum-governance-vote-to-recover-sto-62f2c2e449/thumbnail-5c8bd09506c2.webp",
+    "backdrop": "/assets/img/articles/2026-11-06_binance-initiates-lengthy-arbitrum-governance-vote-to-recover-sto-62f2c2e449/backdrop-5c8bd09506c2.webp"
   },
   {
     "category": "crypto",
@@ -975,9 +1113,11 @@ window.PRESENCE_NEWS = [
     "readingTime": "4 min read",
     "url": "/articles/2026-11-06_bitcoin-dips-below-80k-as-robust-us-jobs-data-complicates-fed-rat-f30a2e82f9/",
     "promotable": true,
-    "image": "/assets/img/articles/2026-11-06_bitcoin-dips-below-80k-as-robust-us-jobs-data-complicates-fed-rat-f30a2e82f9/illustration-012a19e3.webp",
-    "imageAlt": "Original Presence illustration of Bitcoin, leverage and the inflation reading.",
-    "imageCredit": "Illustration: Presence"
+    "image": "/assets/img/articles/2026-11-06_bitcoin-dips-below-80k-as-robust-us-jobs-data-complicates-fed-rat-f30a2e82f9/illustration-aac6a631982f.webp",
+    "imageAlt": "A gold Bitcoin medallion against a sweeping beam of light.",
+    "imageCredit": "Illustration: Presence",
+    "thumbnail": "/assets/img/articles/2026-11-06_bitcoin-dips-below-80k-as-robust-us-jobs-data-complicates-fed-rat-f30a2e82f9/thumbnail-aac6a631982f.webp",
+    "backdrop": "/assets/img/articles/2026-11-06_bitcoin-dips-below-80k-as-robust-us-jobs-data-complicates-fed-rat-f30a2e82f9/backdrop-aac6a631982f.webp"
   },
   {
     "category": "crypto",
@@ -989,9 +1129,11 @@ window.PRESENCE_NEWS = [
     "readingTime": "4 min read",
     "url": "/articles/2026-11-05_coinbase-reassures-clients-amid-binance-hack-fallout-20019a7030/",
     "promotable": true,
-    "image": "/assets/img/articles/2026-11-05_coinbase-reassures-clients-amid-binance-hack-fallout-20019a7030/illustration-e6816097.webp",
-    "imageAlt": "Original Presence illustration of connected digital asset networks.",
-    "imageCredit": "Illustration: Presence"
+    "image": "/assets/img/articles/2026-11-05_coinbase-reassures-clients-amid-binance-hack-fallout-20019a7030/illustration-c395292ca358.webp",
+    "imageAlt": "The combination dial of a steel vault against a dark field of candlesticks.",
+    "imageCredit": "Illustration: Presence",
+    "thumbnail": "/assets/img/articles/2026-11-05_coinbase-reassures-clients-amid-binance-hack-fallout-20019a7030/thumbnail-c395292ca358.webp",
+    "backdrop": "/assets/img/articles/2026-11-05_coinbase-reassures-clients-amid-binance-hack-fallout-20019a7030/backdrop-c395292ca358.webp"
   },
   {
     "category": "crypto",
@@ -1003,9 +1145,11 @@ window.PRESENCE_NEWS = [
     "readingTime": "4 min read",
     "url": "/articles/2026-11-05_new-congress-faces-stalled-clarity-act-amid-parallel-regulatory-m-f8d4ed2be3/",
     "promotable": true,
-    "image": "/assets/img/articles/2026-11-05_new-congress-faces-stalled-clarity-act-amid-parallel-regulatory-m-f8d4ed2be3/illustration-022bb84b.webp",
-    "imageAlt": "Original Presence illustration of connected digital asset networks.",
-    "imageCredit": "Illustration: Presence"
+    "image": "/assets/img/articles/2026-11-05_new-congress-faces-stalled-clarity-act-amid-parallel-regulatory-m-f8d4ed2be3/illustration-f364ac044801.webp",
+    "imageAlt": "A classical columned facade above a city skyline.",
+    "imageCredit": "Illustration: Presence",
+    "thumbnail": "/assets/img/articles/2026-11-05_new-congress-faces-stalled-clarity-act-amid-parallel-regulatory-m-f8d4ed2be3/thumbnail-f364ac044801.webp",
+    "backdrop": "/assets/img/articles/2026-11-05_new-congress-faces-stalled-clarity-act-amid-parallel-regulatory-m-f8d4ed2be3/backdrop-f364ac044801.webp"
   },
   {
     "category": "crypto",
@@ -1017,9 +1161,11 @@ window.PRESENCE_NEWS = [
     "readingTime": "4 min read",
     "url": "/articles/2026-11-04_cftc-clears-first-us-equity-perpetual-futures-amid-regulatory-deb-4016420364/",
     "promotable": true,
-    "image": "/assets/img/articles/2026-11-04_cftc-clears-first-us-equity-perpetual-futures-amid-regulatory-deb-4016420364/illustration-efdaa200.webp",
-    "imageAlt": "Original Presence illustration of connected digital asset networks.",
-    "imageCredit": "Illustration: Presence"
+    "image": "/assets/img/articles/2026-11-04_cftc-clears-first-us-equity-perpetual-futures-amid-regulatory-deb-4016420364/illustration-60681a3b345e.webp",
+    "imageAlt": "A stack of certificates with a metallic seal against a sweeping beam of light.",
+    "imageCredit": "Illustration: Presence",
+    "thumbnail": "/assets/img/articles/2026-11-04_cftc-clears-first-us-equity-perpetual-futures-amid-regulatory-deb-4016420364/thumbnail-60681a3b345e.webp",
+    "backdrop": "/assets/img/articles/2026-11-04_cftc-clears-first-us-equity-perpetual-futures-amid-regulatory-deb-4016420364/backdrop-60681a3b345e.webp"
   },
   {
     "category": "crypto",
@@ -1031,9 +1177,11 @@ window.PRESENCE_NEWS = [
     "readingTime": "4 min read",
     "url": "/articles/2026-11-04_zcash-foundation-unveils-seven-security-patches-for-nu7-upgrade-64c019b0fb/",
     "promotable": true,
-    "image": "/assets/img/articles/2026-11-04_zcash-foundation-unveils-seven-security-patches-for-nu7-upgrade-64c019b0fb/illustration-e26afdff.webp",
-    "imageAlt": "Original Presence illustration of connected digital asset networks.",
-    "imageCredit": "Illustration: Presence"
+    "image": "/assets/img/articles/2026-11-04_zcash-foundation-unveils-seven-security-patches-for-nu7-upgrade-64c019b0fb/illustration-c97fe55eeac1.webp",
+    "imageAlt": "A steel padlock inside a series of luminous orbits.",
+    "imageCredit": "Illustration: Presence",
+    "thumbnail": "/assets/img/articles/2026-11-04_zcash-foundation-unveils-seven-security-patches-for-nu7-upgrade-64c019b0fb/thumbnail-c97fe55eeac1.webp",
+    "backdrop": "/assets/img/articles/2026-11-04_zcash-foundation-unveils-seven-security-patches-for-nu7-upgrade-64c019b0fb/backdrop-c97fe55eeac1.webp"
   },
   {
     "category": "crypto",
@@ -1045,9 +1193,11 @@ window.PRESENCE_NEWS = [
     "readingTime": "4 min read",
     "url": "/articles/2026-11-03_xrp-ledger-patches-token-minting-flaw-ahead-of-nov-4-deadline-e6d14928a2/",
     "promotable": true,
-    "image": "/assets/img/articles/2026-11-03_xrp-ledger-patches-token-minting-flaw-ahead-of-nov-4-deadline-e6d14928a2/illustration-364a1b4a.webp",
-    "imageAlt": "Original Presence illustration of connected digital asset networks.",
-    "imageCredit": "Illustration: Presence"
+    "image": "/assets/img/articles/2026-11-03_xrp-ledger-patches-token-minting-flaw-ahead-of-nov-4-deadline-e6d14928a2/illustration-a81279e7323d.webp",
+    "imageAlt": "Three interlocking metal links among connected points of light.",
+    "imageCredit": "Illustration: Presence",
+    "thumbnail": "/assets/img/articles/2026-11-03_xrp-ledger-patches-token-minting-flaw-ahead-of-nov-4-deadline-e6d14928a2/thumbnail-a81279e7323d.webp",
+    "backdrop": "/assets/img/articles/2026-11-03_xrp-ledger-patches-token-minting-flaw-ahead-of-nov-4-deadline-e6d14928a2/backdrop-a81279e7323d.webp"
   },
   {
     "category": "crypto",
@@ -1059,9 +1209,11 @@ window.PRESENCE_NEWS = [
     "readingTime": "4 min read",
     "url": "/articles/2026-11-03_blackrock-ethereum-fund-sees-major-outflows-as-competitors-strugg-e22dfca7db/",
     "promotable": true,
-    "image": "/assets/img/articles/2026-11-03_blackrock-ethereum-fund-sees-major-outflows-as-competitors-strugg-e22dfca7db/illustration-7cabe802.webp",
-    "imageAlt": "Original Presence illustration of connected digital asset networks.",
-    "imageCredit": "Illustration: Presence"
+    "image": "/assets/img/articles/2026-11-03_blackrock-ethereum-fund-sees-major-outflows-as-competitors-strugg-e22dfca7db/illustration-571601a3dbce.webp",
+    "imageAlt": "A faceted Ethereum diamond over a stylized market chart.",
+    "imageCredit": "Illustration: Presence",
+    "thumbnail": "/assets/img/articles/2026-11-03_blackrock-ethereum-fund-sees-major-outflows-as-competitors-strugg-e22dfca7db/thumbnail-571601a3dbce.webp",
+    "backdrop": "/assets/img/articles/2026-11-03_blackrock-ethereum-fund-sees-major-outflows-as-competitors-strugg-e22dfca7db/backdrop-571601a3dbce.webp"
   },
   {
     "category": "crypto",
@@ -1073,9 +1225,11 @@ window.PRESENCE_NEWS = [
     "readingTime": "4 min read",
     "url": "/articles/2026-11-02_cardano-advances-quantum-security-and-stablecoin-standards-in-nov-5c1f9881b2/",
     "promotable": true,
-    "image": "/assets/img/articles/2026-11-02_cardano-advances-quantum-security-and-stablecoin-standards-in-nov-5c1f9881b2/illustration-a99c826e.webp",
-    "imageAlt": "Original Presence illustration of connected digital asset networks.",
-    "imageCredit": "Illustration: Presence"
+    "image": "/assets/img/articles/2026-11-02_cardano-advances-quantum-security-and-stablecoin-standards-in-nov-5c1f9881b2/illustration-c6474c64cc33.webp",
+    "imageAlt": "An atom with crossing orbital rings inside a series of luminous orbits.",
+    "imageCredit": "Illustration: Presence",
+    "thumbnail": "/assets/img/articles/2026-11-02_cardano-advances-quantum-security-and-stablecoin-standards-in-nov-5c1f9881b2/thumbnail-c6474c64cc33.webp",
+    "backdrop": "/assets/img/articles/2026-11-02_cardano-advances-quantum-security-and-stablecoin-standards-in-nov-5c1f9881b2/backdrop-c6474c64cc33.webp"
   },
   {
     "category": "crypto",
@@ -1087,9 +1241,11 @@ window.PRESENCE_NEWS = [
     "readingTime": "4 min read",
     "url": "/articles/2026-11-02_pi-network-unveils-developer-tools-ahead-of-november-summit-7d37e8f411/",
     "promotable": true,
-    "image": "/assets/img/articles/2026-11-02_pi-network-unveils-developer-tools-ahead-of-november-summit-7d37e8f411/illustration-a5d32e02.webp",
-    "imageAlt": "Original Presence illustration of connected digital asset networks.",
-    "imageCredit": "Illustration: Presence"
+    "image": "/assets/img/articles/2026-11-02_pi-network-unveils-developer-tools-ahead-of-november-summit-7d37e8f411/illustration-5d9be8d7ee1d.webp",
+    "imageAlt": "A floating cube made of smaller blocks against a sweeping beam of light.",
+    "imageCredit": "Illustration: Presence",
+    "thumbnail": "/assets/img/articles/2026-11-02_pi-network-unveils-developer-tools-ahead-of-november-summit-7d37e8f411/thumbnail-5d9be8d7ee1d.webp",
+    "backdrop": "/assets/img/articles/2026-11-02_pi-network-unveils-developer-tools-ahead-of-november-summit-7d37e8f411/backdrop-5d9be8d7ee1d.webp"
   },
   {
     "category": "crypto",
@@ -1101,9 +1257,11 @@ window.PRESENCE_NEWS = [
     "readingTime": "5 min read",
     "url": "/articles/2026-11-01_bitcoin-etfs-net-440-8m-amid-binance-hack-fallout-1e42daf8e2/",
     "promotable": true,
-    "image": "/assets/img/articles/2026-11-01_bitcoin-etfs-net-440-8m-amid-binance-hack-fallout-1e42daf8e2/illustration-2a53abee.webp",
-    "imageAlt": "Original Presence illustration of Bitcoin, leverage and the inflation reading.",
-    "imageCredit": "Illustration: Presence"
+    "image": "/assets/img/articles/2026-11-01_bitcoin-etfs-net-440-8m-amid-binance-hack-fallout-1e42daf8e2/illustration-62f8ad0dc194.webp",
+    "imageAlt": "A gold Bitcoin medallion inside a series of luminous orbits.",
+    "imageCredit": "Illustration: Presence",
+    "thumbnail": "/assets/img/articles/2026-11-01_bitcoin-etfs-net-440-8m-amid-binance-hack-fallout-1e42daf8e2/thumbnail-62f8ad0dc194.webp",
+    "backdrop": "/assets/img/articles/2026-11-01_bitcoin-etfs-net-440-8m-amid-binance-hack-fallout-1e42daf8e2/backdrop-62f8ad0dc194.webp"
   },
   {
     "category": "crypto",
@@ -1115,9 +1273,11 @@ window.PRESENCE_NEWS = [
     "readingTime": "4 min read",
     "url": "/articles/2026-11-01_bitcoin-tumbles-toward-77k-as-nasdaq-drops-2-9-and-gold-slides-b28c7fe68b/",
     "promotable": true,
-    "image": "/assets/img/articles/2026-11-01_bitcoin-tumbles-toward-77k-as-nasdaq-drops-2-9-and-gold-slides-b28c7fe68b/illustration-10f42381.webp",
-    "imageAlt": "Original Presence illustration of Bitcoin, leverage and the inflation reading.",
-    "imageCredit": "Illustration: Presence"
+    "image": "/assets/img/articles/2026-11-01_bitcoin-tumbles-toward-77k-as-nasdaq-drops-2-9-and-gold-slides-b28c7fe68b/illustration-95d390d70a82.webp",
+    "imageAlt": "A cluster of trading candlesticks over a stylized market chart.",
+    "imageCredit": "Illustration: Presence",
+    "thumbnail": "/assets/img/articles/2026-11-01_bitcoin-tumbles-toward-77k-as-nasdaq-drops-2-9-and-gold-slides-b28c7fe68b/thumbnail-95d390d70a82.webp",
+    "backdrop": "/assets/img/articles/2026-11-01_bitcoin-tumbles-toward-77k-as-nasdaq-drops-2-9-and-gold-slides-b28c7fe68b/backdrop-95d390d70a82.webp"
   },
   {
     "category": "crypto",
@@ -1129,9 +1289,11 @@ window.PRESENCE_NEWS = [
     "readingTime": "4 min read",
     "url": "/articles/2026-10-31_bitcoin-etfs-face-largest-daily-outflow-since-june-66eb3059ba/",
     "promotable": true,
-    "image": "/assets/img/articles/2026-10-31_bitcoin-etfs-face-largest-daily-outflow-since-june-66eb3059ba/illustration-f2bdc0b3.webp",
-    "imageAlt": "Original Presence illustration of Bitcoin, leverage and the inflation reading.",
-    "imageCredit": "Illustration: Presence"
+    "image": "/assets/img/articles/2026-10-31_bitcoin-etfs-face-largest-daily-outflow-since-june-66eb3059ba/illustration-2ec1a5cbfbd5.webp",
+    "imageAlt": "A gold Bitcoin medallion in front of a dark circular field.",
+    "imageCredit": "Illustration: Presence",
+    "thumbnail": "/assets/img/articles/2026-10-31_bitcoin-etfs-face-largest-daily-outflow-since-june-66eb3059ba/thumbnail-2ec1a5cbfbd5.webp",
+    "backdrop": "/assets/img/articles/2026-10-31_bitcoin-etfs-face-largest-daily-outflow-since-june-66eb3059ba/backdrop-2ec1a5cbfbd5.webp"
   },
   {
     "category": "crypto",
@@ -1143,9 +1305,11 @@ window.PRESENCE_NEWS = [
     "readingTime": "4 min read",
     "url": "/articles/2026-10-31_tether-q3-profit-surges-as-reserve-buffer-grows-nearly-twice-5f16c747c6/",
     "promotable": true,
-    "image": "/assets/img/articles/2026-10-31_tether-q3-profit-surges-as-reserve-buffer-grows-nearly-twice-5f16c747c6/illustration-15a1d82e.webp",
-    "imageAlt": "Original Presence illustration of connected digital asset networks.",
-    "imageCredit": "Illustration: Presence"
+    "image": "/assets/img/articles/2026-10-31_tether-q3-profit-surges-as-reserve-buffer-grows-nearly-twice-5f16c747c6/illustration-9565150d4dad.webp",
+    "imageAlt": "Stacks of gold and silver coins against a bright disk.",
+    "imageCredit": "Illustration: Presence",
+    "thumbnail": "/assets/img/articles/2026-10-31_tether-q3-profit-surges-as-reserve-buffer-grows-nearly-twice-5f16c747c6/thumbnail-9565150d4dad.webp",
+    "backdrop": "/assets/img/articles/2026-10-31_tether-q3-profit-surges-as-reserve-buffer-grows-nearly-twice-5f16c747c6/backdrop-9565150d4dad.webp"
   },
   {
     "category": "crypto",
@@ -1157,9 +1321,11 @@ window.PRESENCE_NEWS = [
     "readingTime": "2 min read",
     "url": "/articles/2026-10-30_certik-joins-arbitrum-and-robinhood-crypto-to-secure-web3-startup-64ddda4c3c/",
     "promotable": true,
-    "image": "/assets/img/articles/2026-10-30_certik-joins-arbitrum-and-robinhood-crypto-to-secure-web3-startup-64ddda4c3c/illustration-ceb22e4d.webp",
-    "imageAlt": "Original Presence illustration of connected digital asset networks.",
-    "imageCredit": "Illustration: Presence"
+    "image": "/assets/img/articles/2026-10-30_certik-joins-arbitrum-and-robinhood-crypto-to-secure-web3-startup-64ddda4c3c/illustration-58a066cb1fdf.webp",
+    "imageAlt": "A steel padlock against a sweeping beam of light.",
+    "imageCredit": "Illustration: Presence",
+    "thumbnail": "/assets/img/articles/2026-10-30_certik-joins-arbitrum-and-robinhood-crypto-to-secure-web3-startup-64ddda4c3c/thumbnail-58a066cb1fdf.webp",
+    "backdrop": "/assets/img/articles/2026-10-30_certik-joins-arbitrum-and-robinhood-crypto-to-secure-web3-startup-64ddda4c3c/backdrop-58a066cb1fdf.webp"
   },
   {
     "category": "crypto",
@@ -1171,9 +1337,11 @@ window.PRESENCE_NEWS = [
     "readingTime": "4 min read",
     "url": "/articles/2026-10-30_frontrun-offers-50k-to-acquire-struggling-blast-blockchain-949fd09d0f/",
     "promotable": true,
-    "image": "/assets/img/articles/2026-10-30_frontrun-offers-50k-to-acquire-struggling-blast-blockchain-949fd09d0f/illustration-95003609.webp",
-    "imageAlt": "Original Presence illustration of connected digital asset networks.",
-    "imageCredit": "Illustration: Presence"
+    "image": "/assets/img/articles/2026-10-30_frontrun-offers-50k-to-acquire-struggling-blast-blockchain-949fd09d0f/illustration-640269905acd.webp",
+    "imageAlt": "A set of separated layers inside a series of luminous orbits.",
+    "imageCredit": "Illustration: Presence",
+    "thumbnail": "/assets/img/articles/2026-10-30_frontrun-offers-50k-to-acquire-struggling-blast-blockchain-949fd09d0f/thumbnail-640269905acd.webp",
+    "backdrop": "/assets/img/articles/2026-10-30_frontrun-offers-50k-to-acquire-struggling-blast-blockchain-949fd09d0f/backdrop-640269905acd.webp"
   },
   {
     "category": "crypto",
@@ -1185,9 +1353,11 @@ window.PRESENCE_NEWS = [
     "readingTime": "4 min read",
     "url": "/articles/2026-10-29_allium-security-breach-disrupts-services-for-major-financial-clie-75dbd2f393/",
     "promotable": true,
-    "image": "/assets/img/articles/2026-10-29_allium-security-breach-disrupts-services-for-major-financial-clie-75dbd2f393/illustration-8cc950d0.webp",
-    "imageAlt": "Original Presence illustration of connected digital asset networks.",
-    "imageCredit": "Illustration: Presence"
+    "image": "/assets/img/articles/2026-10-29_allium-security-breach-disrupts-services-for-major-financial-clie-75dbd2f393/illustration-6c9b50e421b9.webp",
+    "imageAlt": "An open padlock amid waves of fine lines.",
+    "imageCredit": "Illustration: Presence",
+    "thumbnail": "/assets/img/articles/2026-10-29_allium-security-breach-disrupts-services-for-major-financial-clie-75dbd2f393/thumbnail-6c9b50e421b9.webp",
+    "backdrop": "/assets/img/articles/2026-10-29_allium-security-breach-disrupts-services-for-major-financial-clie-75dbd2f393/backdrop-6c9b50e421b9.webp"
   },
   {
     "category": "crypto",
@@ -1199,9 +1369,11 @@ window.PRESENCE_NEWS = [
     "readingTime": "5 min read",
     "url": "/articles/2026-10-29_bitcoin-braces-for-potential-second-consecutive-downtober-amid-we-497b5e589a/",
     "promotable": true,
-    "image": "/assets/img/articles/2026-10-29_bitcoin-braces-for-potential-second-consecutive-downtober-amid-we-497b5e589a/illustration-3fc3756b.webp",
-    "imageAlt": "Original Presence illustration of Bitcoin, leverage and the inflation reading.",
-    "imageCredit": "Illustration: Presence"
+    "image": "/assets/img/articles/2026-10-29_bitcoin-braces-for-potential-second-consecutive-downtober-amid-we-497b5e589a/illustration-f4c9001e98bb.webp",
+    "imageAlt": "A gold Bitcoin medallion above a city skyline.",
+    "imageCredit": "Illustration: Presence",
+    "thumbnail": "/assets/img/articles/2026-10-29_bitcoin-braces-for-potential-second-consecutive-downtober-amid-we-497b5e589a/thumbnail-f4c9001e98bb.webp",
+    "backdrop": "/assets/img/articles/2026-10-29_bitcoin-braces-for-potential-second-consecutive-downtober-amid-we-497b5e589a/backdrop-f4c9001e98bb.webp"
   },
   {
     "category": "crypto",
@@ -1213,9 +1385,11 @@ window.PRESENCE_NEWS = [
     "readingTime": "5 min read",
     "url": "/articles/2026-10-28_securitize-adds-stellar-as-17th-blockchain-for-institutional-toke-973e900214/",
     "promotable": true,
-    "image": "/assets/img/articles/2026-10-28_securitize-adds-stellar-as-17th-blockchain-for-institutional-toke-973e900214/illustration-ca069458.webp",
-    "imageAlt": "Original Presence illustration of equity certificates connected to digital tokens.",
-    "imageCredit": "Illustration: Presence"
+    "image": "/assets/img/articles/2026-10-28_securitize-adds-stellar-as-17th-blockchain-for-institutional-toke-973e900214/illustration-6ac86d91d668.webp",
+    "imageAlt": "A lattice of connected spheres against a sweeping beam of light.",
+    "imageCredit": "Illustration: Presence",
+    "thumbnail": "/assets/img/articles/2026-10-28_securitize-adds-stellar-as-17th-blockchain-for-institutional-toke-973e900214/thumbnail-6ac86d91d668.webp",
+    "backdrop": "/assets/img/articles/2026-10-28_securitize-adds-stellar-as-17th-blockchain-for-institutional-toke-973e900214/backdrop-6ac86d91d668.webp"
   },
   {
     "category": "crypto",
@@ -1227,9 +1401,11 @@ window.PRESENCE_NEWS = [
     "readingTime": "4 min read",
     "url": "/articles/2026-10-28_redotpay-eyes-year-end-us-ipo-filing-with-5b-valuation-talks-65afd4c1c1/",
     "promotable": true,
-    "image": "/assets/img/articles/2026-10-28_redotpay-eyes-year-end-us-ipo-filing-with-5b-valuation-talks-65afd4c1c1/illustration-62a30026.webp",
-    "imageAlt": "Original Presence illustration of connected digital asset networks.",
-    "imageCredit": "Illustration: Presence"
+    "image": "/assets/img/articles/2026-10-28_redotpay-eyes-year-end-us-ipo-filing-with-5b-valuation-talks-65afd4c1c1/illustration-214d4b0c06e9.webp",
+    "imageAlt": "A stack of certificates with a metallic seal in front of a dark circular field.",
+    "imageCredit": "Illustration: Presence",
+    "thumbnail": "/assets/img/articles/2026-10-28_redotpay-eyes-year-end-us-ipo-filing-with-5b-valuation-talks-65afd4c1c1/thumbnail-214d4b0c06e9.webp",
+    "backdrop": "/assets/img/articles/2026-10-28_redotpay-eyes-year-end-us-ipo-filing-with-5b-valuation-talks-65afd4c1c1/backdrop-214d4b0c06e9.webp"
   },
   {
     "category": "crypto",
@@ -1241,9 +1417,11 @@ window.PRESENCE_NEWS = [
     "readingTime": "4 min read",
     "url": "/articles/2026-10-27_cyber-extortion-group-demands-15m-bitcoin-from-gamdom-casino-f0cd9978de/",
     "promotable": true,
-    "image": "/assets/img/articles/2026-10-27_cyber-extortion-group-demands-15m-bitcoin-from-gamdom-casino-f0cd9978de/illustration-13ecc045.webp",
-    "imageAlt": "Original Presence illustration of Bitcoin, leverage and the inflation reading.",
-    "imageCredit": "Illustration: Presence"
+    "image": "/assets/img/articles/2026-10-27_cyber-extortion-group-demands-15m-bitcoin-from-gamdom-casino-f0cd9978de/illustration-aec5668d8458.webp",
+    "imageAlt": "The combination dial of a steel vault over a stylized market chart.",
+    "imageCredit": "Illustration: Presence",
+    "thumbnail": "/assets/img/articles/2026-10-27_cyber-extortion-group-demands-15m-bitcoin-from-gamdom-casino-f0cd9978de/thumbnail-aec5668d8458.webp",
+    "backdrop": "/assets/img/articles/2026-10-27_cyber-extortion-group-demands-15m-bitcoin-from-gamdom-casino-f0cd9978de/backdrop-aec5668d8458.webp"
   },
   {
     "category": "crypto",
@@ -1255,9 +1433,11 @@ window.PRESENCE_NEWS = [
     "readingTime": "5 min read",
     "url": "/articles/2026-10-27_crypto-industry-unveils-176m-midterm-push-via-fairshake-515451c0df/",
     "promotable": true,
-    "image": "/assets/img/articles/2026-10-27_crypto-industry-unveils-176m-midterm-push-via-fairshake-515451c0df/illustration-1ac23fcc.webp",
-    "imageAlt": "Original Presence illustration of connected digital asset networks.",
-    "imageCredit": "Illustration: Presence"
+    "image": "/assets/img/articles/2026-10-27_crypto-industry-unveils-176m-midterm-push-via-fairshake-515451c0df/illustration-31d54e76f30c.webp",
+    "imageAlt": "A circle of reflective game pieces above a city skyline.",
+    "imageCredit": "Illustration: Presence",
+    "thumbnail": "/assets/img/articles/2026-10-27_crypto-industry-unveils-176m-midterm-push-via-fairshake-515451c0df/thumbnail-31d54e76f30c.webp",
+    "backdrop": "/assets/img/articles/2026-10-27_crypto-industry-unveils-176m-midterm-push-via-fairshake-515451c0df/backdrop-31d54e76f30c.webp"
   },
   {
     "category": "crypto",
@@ -1269,9 +1449,11 @@ window.PRESENCE_NEWS = [
     "readingTime": "4 min read",
     "url": "/articles/2026-10-26_fhenix-deploys-encrypted-computation-on-ethereum-and-arbitrum-9bdaafef7c/",
     "promotable": true,
-    "image": "/assets/img/articles/2026-10-26_fhenix-deploys-encrypted-computation-on-ethereum-and-arbitrum-9bdaafef7c/illustration-b10e99ca.webp",
-    "imageAlt": "Original Presence illustration of connected digital asset networks.",
-    "imageCredit": "Illustration: Presence"
+    "image": "/assets/img/articles/2026-10-26_fhenix-deploys-encrypted-computation-on-ethereum-and-arbitrum-9bdaafef7c/illustration-435507226bd3.webp",
+    "imageAlt": "A steel padlock inside a series of luminous orbits.",
+    "imageCredit": "Illustration: Presence",
+    "thumbnail": "/assets/img/articles/2026-10-26_fhenix-deploys-encrypted-computation-on-ethereum-and-arbitrum-9bdaafef7c/thumbnail-435507226bd3.webp",
+    "backdrop": "/assets/img/articles/2026-10-26_fhenix-deploys-encrypted-computation-on-ethereum-and-arbitrum-9bdaafef7c/backdrop-435507226bd3.webp"
   },
   {
     "category": "crypto",
@@ -1283,9 +1465,11 @@ window.PRESENCE_NEWS = [
     "readingTime": "4 min read",
     "url": "/articles/2026-10-26_strategy-halts-bitcoin-accumulation-as-strc-repurchases-continue-336a69adfc/",
     "promotable": true,
-    "image": "/assets/img/articles/2026-10-26_strategy-halts-bitcoin-accumulation-as-strc-repurchases-continue-336a69adfc/illustration-7b139a3a.webp",
-    "imageAlt": "Original Presence illustration of Bitcoin, leverage and the inflation reading.",
-    "imageCredit": "Illustration: Presence"
+    "image": "/assets/img/articles/2026-10-26_strategy-halts-bitcoin-accumulation-as-strc-repurchases-continue-336a69adfc/illustration-da6ea6b7b12f.webp",
+    "imageAlt": "A gold Bitcoin medallion against a dark field of candlesticks.",
+    "imageCredit": "Illustration: Presence",
+    "thumbnail": "/assets/img/articles/2026-10-26_strategy-halts-bitcoin-accumulation-as-strc-repurchases-continue-336a69adfc/thumbnail-da6ea6b7b12f.webp",
+    "backdrop": "/assets/img/articles/2026-10-26_strategy-halts-bitcoin-accumulation-as-strc-repurchases-continue-336a69adfc/backdrop-da6ea6b7b12f.webp"
   },
   {
     "category": "crypto",
@@ -1297,9 +1481,11 @@ window.PRESENCE_NEWS = [
     "readingTime": "4 min read",
     "url": "/articles/2026-10-25_uk-banks-face-complaints-on-crypto-payment-restrictions-amid-regu-699534cac7/",
     "promotable": true,
-    "image": "/assets/img/articles/2026-10-25_uk-banks-face-complaints-on-crypto-payment-restrictions-amid-regu-699534cac7/illustration-2e4ace7d.webp",
-    "imageAlt": "Original Presence illustration of connected digital asset networks.",
-    "imageCredit": "Illustration: Presence"
+    "image": "/assets/img/articles/2026-10-25_uk-banks-face-complaints-on-crypto-payment-restrictions-amid-regu-699534cac7/illustration-16e4a5442d07.webp",
+    "imageAlt": "A classical columned facade in front of a dark circular field.",
+    "imageCredit": "Illustration: Presence",
+    "thumbnail": "/assets/img/articles/2026-10-25_uk-banks-face-complaints-on-crypto-payment-restrictions-amid-regu-699534cac7/thumbnail-16e4a5442d07.webp",
+    "backdrop": "/assets/img/articles/2026-10-25_uk-banks-face-complaints-on-crypto-payment-restrictions-amid-regu-699534cac7/backdrop-16e4a5442d07.webp"
   },
   {
     "category": "crypto",
@@ -1311,9 +1497,11 @@ window.PRESENCE_NEWS = [
     "readingTime": "5 min read",
     "url": "/articles/2026-10-24_cftc-monitors-prediction-markets-ahead-of-2026-midterms-56418a1a9a/",
     "promotable": true,
-    "image": "/assets/img/articles/2026-10-24_cftc-monitors-prediction-markets-ahead-of-2026-midterms-56418a1a9a/illustration-a167e5a5.webp",
-    "imageAlt": "Original Presence illustration of connected digital asset networks.",
-    "imageCredit": "Illustration: Presence"
+    "image": "/assets/img/articles/2026-10-24_cftc-monitors-prediction-markets-ahead-of-2026-midterms-56418a1a9a/illustration-2d1e0455f9f3.webp",
+    "imageAlt": "A magnifying glass over a stylized market chart.",
+    "imageCredit": "Illustration: Presence",
+    "thumbnail": "/assets/img/articles/2026-10-24_cftc-monitors-prediction-markets-ahead-of-2026-midterms-56418a1a9a/thumbnail-2d1e0455f9f3.webp",
+    "backdrop": "/assets/img/articles/2026-10-24_cftc-monitors-prediction-markets-ahead-of-2026-midterms-56418a1a9a/backdrop-2d1e0455f9f3.webp"
   },
   {
     "category": "crypto",
@@ -1325,9 +1513,11 @@ window.PRESENCE_NEWS = [
     "readingTime": "5 min read",
     "url": "/articles/2026-10-25_tether-secures-15-partners-for-open-source-bitcoin-mining-automat-4b28a8b559/",
     "promotable": true,
-    "image": "/assets/img/articles/2026-10-25_tether-secures-15-partners-for-open-source-bitcoin-mining-automat-4b28a8b559/illustration-17c492c9.webp",
-    "imageAlt": "Original Presence illustration of Bitcoin, leverage and the inflation reading.",
-    "imageCredit": "Illustration: Presence"
+    "image": "/assets/img/articles/2026-10-25_tether-secures-15-partners-for-open-source-bitcoin-mining-automat-4b28a8b559/illustration-03bb16b814fd.webp",
+    "imageAlt": "A gold Bitcoin medallion among connected points of light.",
+    "imageCredit": "Illustration: Presence",
+    "thumbnail": "/assets/img/articles/2026-10-25_tether-secures-15-partners-for-open-source-bitcoin-mining-automat-4b28a8b559/thumbnail-03bb16b814fd.webp",
+    "backdrop": "/assets/img/articles/2026-10-25_tether-secures-15-partners-for-open-source-bitcoin-mining-automat-4b28a8b559/backdrop-03bb16b814fd.webp"
   },
   {
     "category": "crypto",
@@ -1339,9 +1529,11 @@ window.PRESENCE_NEWS = [
     "readingTime": "4 min read",
     "url": "/articles/2026-10-19_multicoin-capital-doubles-down-on-hype-amid-crypto-focus-88b2bc6a29/",
     "promotable": true,
-    "image": "/assets/img/articles/2026-10-19_multicoin-capital-doubles-down-on-hype-amid-crypto-focus-88b2bc6a29/illustration-bd2c31cb.webp",
-    "imageAlt": "Original Presence illustration of connected digital asset networks.",
-    "imageCredit": "Illustration: Presence"
+    "image": "/assets/img/articles/2026-10-19_multicoin-capital-doubles-down-on-hype-amid-crypto-focus-88b2bc6a29/illustration-2dba620d9aa6.webp",
+    "imageAlt": "A cluster of trading candlesticks among connected points of light.",
+    "imageCredit": "Illustration: Presence",
+    "thumbnail": "/assets/img/articles/2026-10-19_multicoin-capital-doubles-down-on-hype-amid-crypto-focus-88b2bc6a29/thumbnail-2dba620d9aa6.webp",
+    "backdrop": "/assets/img/articles/2026-10-19_multicoin-capital-doubles-down-on-hype-amid-crypto-focus-88b2bc6a29/backdrop-2dba620d9aa6.webp"
   },
   {
     "category": "crypto",
@@ -1353,9 +1545,11 @@ window.PRESENCE_NEWS = [
     "readingTime": "3 min read",
     "url": "/articles/2026-10-19_ripple-welcomes-new-xrp-account-on-x-with-a-nod-to-ledger-contrib-18e501f857/",
     "promotable": true,
-    "image": "/assets/img/articles/2026-10-19_ripple-welcomes-new-xrp-account-on-x-with-a-nod-to-ledger-contrib-18e501f857/illustration-33e49d41.webp",
-    "imageAlt": "Original Presence illustration of connected digital asset networks.",
-    "imageCredit": "Illustration: Presence"
+    "image": "/assets/img/articles/2026-10-19_ripple-welcomes-new-xrp-account-on-x-with-a-nod-to-ledger-contrib-18e501f857/illustration-59881c8b4bae.webp",
+    "imageAlt": "Three interlocking metal links against a bright disk.",
+    "imageCredit": "Illustration: Presence",
+    "thumbnail": "/assets/img/articles/2026-10-19_ripple-welcomes-new-xrp-account-on-x-with-a-nod-to-ledger-contrib-18e501f857/thumbnail-59881c8b4bae.webp",
+    "backdrop": "/assets/img/articles/2026-10-19_ripple-welcomes-new-xrp-account-on-x-with-a-nod-to-ledger-contrib-18e501f857/backdrop-59881c8b4bae.webp"
   },
   {
     "category": "crypto",
@@ -1367,9 +1561,11 @@ window.PRESENCE_NEWS = [
     "readingTime": "2 min read",
     "url": "/articles/2026-10-17_dogecoin-price-drops-below-analyst-s-support-level-despite-whale-2fd0aaa8f0/",
     "promotable": true,
-    "image": "/assets/img/articles/2026-10-17_dogecoin-price-drops-below-analyst-s-support-level-despite-whale-2fd0aaa8f0/illustration-9604a9d2.webp",
-    "imageAlt": "Original Presence illustration of connected digital asset networks.",
-    "imageCredit": "Illustration: Presence"
+    "image": "/assets/img/articles/2026-10-17_dogecoin-price-drops-below-analyst-s-support-level-despite-whale-2fd0aaa8f0/illustration-65438bbc11db.webp",
+    "imageAlt": "Stacks of gold and silver coins above a city skyline.",
+    "imageCredit": "Illustration: Presence",
+    "thumbnail": "/assets/img/articles/2026-10-17_dogecoin-price-drops-below-analyst-s-support-level-despite-whale-2fd0aaa8f0/thumbnail-65438bbc11db.webp",
+    "backdrop": "/assets/img/articles/2026-10-17_dogecoin-price-drops-below-analyst-s-support-level-despite-whale-2fd0aaa8f0/backdrop-65438bbc11db.webp"
   },
   {
     "category": "crypto",
@@ -1381,9 +1577,11 @@ window.PRESENCE_NEWS = [
     "readingTime": "2 min read",
     "url": "/articles/2026-10-16_tesla-crypto-futures-drop-after-roadster-presentation-d6e2d8f9d4/",
     "promotable": true,
-    "image": "/assets/img/articles/2026-10-16_tesla-crypto-futures-drop-after-roadster-presentation-d6e2d8f9d4/illustration-f5255d9a.webp",
-    "imageAlt": "Original Presence illustration of connected digital asset networks.",
-    "imageCredit": "Illustration: Presence"
+    "image": "/assets/img/articles/2026-10-16_tesla-crypto-futures-drop-after-roadster-presentation-d6e2d8f9d4/illustration-192c985c2e38.webp",
+    "imageAlt": "A red sports car beneath a falling market chart.",
+    "imageCredit": "Illustration: Presence",
+    "thumbnail": "/assets/img/articles/2026-10-16_tesla-crypto-futures-drop-after-roadster-presentation-d6e2d8f9d4/thumbnail-192c985c2e38.webp",
+    "backdrop": "/assets/img/articles/2026-10-16_tesla-crypto-futures-drop-after-roadster-presentation-d6e2d8f9d4/backdrop-192c985c2e38.webp"
   },
   {
     "category": "crypto",
@@ -1395,9 +1593,11 @@ window.PRESENCE_NEWS = [
     "readingTime": "2 min read",
     "url": "/articles/2026-10-15_curve-finance-sees-significant-loan-growth-amidst-sectoral-recove-8cc2734309/",
     "promotable": true,
-    "image": "/assets/img/articles/2026-10-15_curve-finance-sees-significant-loan-growth-amidst-sectoral-recove-8cc2734309/illustration-b9cf85c6.webp",
-    "imageAlt": "Original Presence illustration of connected digital asset networks.",
-    "imageCredit": "Illustration: Presence"
+    "image": "/assets/img/articles/2026-10-15_curve-finance-sees-significant-loan-growth-amidst-sectoral-recove-8cc2734309/illustration-8b804603927d.webp",
+    "imageAlt": "A row of rising metallic bars against a sweeping beam of light.",
+    "imageCredit": "Illustration: Presence",
+    "thumbnail": "/assets/img/articles/2026-10-15_curve-finance-sees-significant-loan-growth-amidst-sectoral-recove-8cc2734309/thumbnail-8b804603927d.webp",
+    "backdrop": "/assets/img/articles/2026-10-15_curve-finance-sees-significant-loan-growth-amidst-sectoral-recove-8cc2734309/backdrop-8b804603927d.webp"
   },
   {
     "category": "crypto",
@@ -1409,9 +1609,11 @@ window.PRESENCE_NEWS = [
     "readingTime": "2 min read",
     "url": "/articles/2026-10-15_base-138-million-x402-payments-and-agent-attribution-a1375a43f0/",
     "promotable": true,
-    "image": "/assets/img/articles/2026-10-15_base-138-million-x402-payments-and-agent-attribution-a1375a43f0/illustration-f4a5fc8f.webp",
-    "imageAlt": "Original Presence illustration of software agents connected through a digital payment network.",
-    "imageCredit": "Illustration: Presence"
+    "image": "/assets/img/articles/2026-10-15_base-138-million-x402-payments-and-agent-attribution-a1375a43f0/illustration-e1ba86c938ab.webp",
+    "imageAlt": "A lattice of connected spheres amid waves of fine lines.",
+    "imageCredit": "Illustration: Presence",
+    "thumbnail": "/assets/img/articles/2026-10-15_base-138-million-x402-payments-and-agent-attribution-a1375a43f0/thumbnail-e1ba86c938ab.webp",
+    "backdrop": "/assets/img/articles/2026-10-15_base-138-million-x402-payments-and-agent-attribution-a1375a43f0/backdrop-e1ba86c938ab.webp"
   },
   {
     "category": "crypto",
@@ -1423,9 +1625,11 @@ window.PRESENCE_NEWS = [
     "readingTime": "5 min read",
     "url": "/articles/2026-10-14_bitcoin-risks-another-leverage-shakeout-if-us-cpi-runs-hot-analys-5c48598ca4/",
     "promotable": true,
-    "image": "/assets/img/articles/2026-10-14_bitcoin-risks-another-leverage-shakeout-if-us-cpi-runs-hot-analys-5c48598ca4/illustration-7cd6cd4b.webp",
-    "imageAlt": "Original Presence illustration of Bitcoin, leverage and the inflation reading.",
-    "imageCredit": "Illustration: Presence"
+    "image": "/assets/img/articles/2026-10-14_bitcoin-risks-another-leverage-shakeout-if-us-cpi-runs-hot-analys-5c48598ca4/illustration-03fe04b5bf32.webp",
+    "imageAlt": "A gold Bitcoin medallion over a stylized market chart.",
+    "imageCredit": "Illustration: Presence",
+    "thumbnail": "/assets/img/articles/2026-10-14_bitcoin-risks-another-leverage-shakeout-if-us-cpi-runs-hot-analys-5c48598ca4/thumbnail-03fe04b5bf32.webp",
+    "backdrop": "/assets/img/articles/2026-10-14_bitcoin-risks-another-leverage-shakeout-if-us-cpi-runs-hot-analys-5c48598ca4/backdrop-03fe04b5bf32.webp"
   },
   {
     "category": "crypto",
@@ -1437,9 +1641,11 @@ window.PRESENCE_NEWS = [
     "readingTime": "2 min read",
     "url": "/articles/2026-10-14_perpetuals-plans-tokenized-us-stocks-under-sec-innovation-exempti-4b583546d4/",
     "promotable": true,
-    "image": "/assets/img/articles/2026-10-14_perpetuals-plans-tokenized-us-stocks-under-sec-innovation-exempti-4b583546d4/illustration-4053201d.webp",
-    "imageAlt": "Original Presence illustration of equity certificates connected to digital tokens.",
-    "imageCredit": "Illustration: Presence"
+    "image": "/assets/img/articles/2026-10-14_perpetuals-plans-tokenized-us-stocks-under-sec-innovation-exempti-4b583546d4/illustration-d81d533af007.webp",
+    "imageAlt": "A stack of certificates with a metallic seal inside a series of luminous orbits.",
+    "imageCredit": "Illustration: Presence",
+    "thumbnail": "/assets/img/articles/2026-10-14_perpetuals-plans-tokenized-us-stocks-under-sec-innovation-exempti-4b583546d4/thumbnail-d81d533af007.webp",
+    "backdrop": "/assets/img/articles/2026-10-14_perpetuals-plans-tokenized-us-stocks-under-sec-innovation-exempti-4b583546d4/backdrop-d81d533af007.webp"
   },
   {
     "category": "crypto",
@@ -1451,8 +1657,10 @@ window.PRESENCE_NEWS = [
     "readingTime": "8 min read",
     "url": "/articles/2026-10-14_ripple-meritz-korea-xrp/",
     "promotable": true,
-    "image": "/assets/img/articles/2026-10-14_ripple-meritz-korea-xrp/presence-ripple-meritz.jpg",
-    "imageAlt": "Illustration of a handshake representing an institutional partnership."
+    "image": "/assets/img/articles/2026-10-14_ripple-meritz-korea-xrp/illustration-c79afa7394f4.webp",
+    "imageAlt": "A group of high-rise buildings against a sweeping beam of light.",
+    "thumbnail": "/assets/img/articles/2026-10-14_ripple-meritz-korea-xrp/thumbnail-c79afa7394f4.webp",
+    "backdrop": "/assets/img/articles/2026-10-14_ripple-meritz-korea-xrp/backdrop-c79afa7394f4.webp"
   },
   {
     "category": "crypto",
@@ -1464,8 +1672,10 @@ window.PRESENCE_NEWS = [
     "readingTime": "11 min read",
     "url": "/articles/2026-10-08_orca-loopscale-formation/",
     "promotable": true,
-    "image": "/assets/img/articles/2026-10-08_orca-loopscale-formation/presence-formation.jpg",
-    "imageAlt": "Illustration of three figures climbing toward a classical financial institution, with the Orca mark."
+    "image": "/assets/img/articles/2026-10-08_orca-loopscale-formation/illustration-7857ef962355.webp",
+    "imageAlt": "A leaping orca passing through two linked silver rings.",
+    "thumbnail": "/assets/img/articles/2026-10-08_orca-loopscale-formation/thumbnail-7857ef962355.webp",
+    "backdrop": "/assets/img/articles/2026-10-08_orca-loopscale-formation/backdrop-7857ef962355.webp"
   },
   {
     "category": "crypto",
@@ -1477,8 +1687,10 @@ window.PRESENCE_NEWS = [
     "readingTime": "11 min read",
     "url": "/articles/2026-10-06_ethereum-layer-2-shakeout/",
     "promotable": true,
-    "image": "/assets/img/articles/2026-10-06_ethereum-layer-2-shakeout/presence-abstract.jpg",
-    "imageAlt": "Penguin in front of the Abstract wordmark."
+    "image": "/assets/img/articles/2026-10-06_ethereum-layer-2-shakeout/illustration-82bc1b492083.webp",
+    "imageAlt": "A faceted Ethereum diamond against a bright disk.",
+    "thumbnail": "/assets/img/articles/2026-10-06_ethereum-layer-2-shakeout/thumbnail-82bc1b492083.webp",
+    "backdrop": "/assets/img/articles/2026-10-06_ethereum-layer-2-shakeout/backdrop-82bc1b492083.webp"
   },
   {
     "category": "crypto",
@@ -1491,7 +1703,10 @@ window.PRESENCE_NEWS = [
     "url": "/articles/2026-10-11_joe-lubin-decentralization-ai-web3/",
     "promotable": true,
     "featuredRank": 1,
-    "thumbnail": "/assets/img/presence-editorial-cover-23d892572b.jpg"
+    "thumbnail": "/assets/img/articles/2026-10-11_joe-lubin-decentralization-ai-web3/thumbnail-f5648572a4ed.webp",
+    "image": "/assets/img/articles/2026-10-11_joe-lubin-decentralization-ai-web3/illustration-f5648572a4ed.webp",
+    "backdrop": "/assets/img/articles/2026-10-11_joe-lubin-decentralization-ai-web3/backdrop-f5648572a4ed.webp",
+    "imageAlt": "An illustrated portrait of Joe Lubin with an Ethereum diamond and a scattering of digital blocks."
   },
   {
     "category": "crypto",
@@ -1504,7 +1719,10 @@ window.PRESENCE_NEWS = [
     "url": "/articles/2026-08-19_changpeng-zhao-bitcoin-outlook-2027/",
     "promotable": true,
     "featuredRank": 3,
-    "thumbnail": "/assets/img/presence-editorial-cover-23d892572b.jpg"
+    "thumbnail": "/assets/img/articles/2026-08-19_changpeng-zhao-bitcoin-outlook-2027/thumbnail-8fd42eb34997.webp",
+    "image": "/assets/img/articles/2026-08-19_changpeng-zhao-bitcoin-outlook-2027/illustration-8fd42eb34997.webp",
+    "backdrop": "/assets/img/articles/2026-08-19_changpeng-zhao-bitcoin-outlook-2027/backdrop-8fd42eb34997.webp",
+    "imageAlt": "An illustrated portrait of Changpeng Zhao beside a Bitcoin medallion over the financial district."
   },
   {
     "category": "crypto",
@@ -1517,7 +1735,10 @@ window.PRESENCE_NEWS = [
     "url": "/articles/2023-09-20_nansen-alex-svanevik-ai-asia-onchain-intelligence/",
     "promotable": true,
     "featuredRank": 4,
-    "thumbnail": "/assets/img/presence-editorial-cover-23d892572b.jpg"
+    "thumbnail": "/assets/img/articles/2023-09-20_nansen-alex-svanevik-ai-asia-onchain-intelligence/thumbnail-2feb354a8562.webp",
+    "image": "/assets/img/articles/2023-09-20_nansen-alex-svanevik-ai-asia-onchain-intelligence/illustration-2feb354a8562.webp",
+    "backdrop": "/assets/img/articles/2023-09-20_nansen-alex-svanevik-ai-asia-onchain-intelligence/backdrop-2feb354a8562.webp",
+    "imageAlt": "An eye with a digital iris above Singapore’s illuminated waterfront."
   },
   {
     "category": "crypto",
@@ -1530,7 +1751,10 @@ window.PRESENCE_NEWS = [
     "url": "/articles/2023-09-20_yat-siu-ownership-economy-will-be-worth-trillions/",
     "promotable": true,
     "featuredRank": 5,
-    "thumbnail": "/assets/img/presence-editorial-cover-23d892572b.jpg"
+    "thumbnail": "/assets/img/articles/2023-09-20_yat-siu-ownership-economy-will-be-worth-trillions/thumbnail-ed66484962b2.webp",
+    "image": "/assets/img/articles/2023-09-20_yat-siu-ownership-economy-will-be-worth-trillions/illustration-ed66484962b2.webp",
+    "backdrop": "/assets/img/articles/2023-09-20_yat-siu-ownership-economy-will-be-worth-trillions/backdrop-ed66484962b2.webp",
+    "imageAlt": "A retro game controller against a pixelated sunset."
   },
   {
     "category": "companies",
@@ -1542,7 +1766,10 @@ window.PRESENCE_NEWS = [
     "readingTime": "12 min read",
     "url": "/articles/2022-10-05_why-applying-machine-learning-to-biology-is-hard-but-worth-it/",
     "promotable": true,
-    "image": "/assets/img/articles/2022-10-05_why-applying-machine-learning-to-biology-is-hard-but-worth-it/images/presence-machine-learning-biology-d56204e63f.jpg"
+    "image": "/assets/img/articles/2022-10-05_why-applying-machine-learning-to-biology-is-hard-but-worth-it/illustration-c9affd510002.webp",
+    "thumbnail": "/assets/img/articles/2022-10-05_why-applying-machine-learning-to-biology-is-hard-but-worth-it/thumbnail-c9affd510002.webp",
+    "backdrop": "/assets/img/articles/2022-10-05_why-applying-machine-learning-to-biology-is-hard-but-worth-it/backdrop-c9affd510002.webp",
+    "imageAlt": "A metallic double helix over a network of intersecting arcs."
   },
   {
     "category": "companies",
@@ -1554,7 +1781,10 @@ window.PRESENCE_NEWS = [
     "readingTime": "11 min read",
     "url": "/articles/2022-09-27_did-we-overeat-on-software/",
     "promotable": true,
-    "image": "/assets/img/articles/2022-09-27_did-we-overeat-on-software/images/presence-software-overload-660874c7cd.jpg"
+    "image": "/assets/img/articles/2022-09-27_did-we-overeat-on-software/illustration-327dd6495c67.webp",
+    "thumbnail": "/assets/img/articles/2022-09-27_did-we-overeat-on-software/thumbnail-327dd6495c67.webp",
+    "backdrop": "/assets/img/articles/2022-09-27_did-we-overeat-on-software/backdrop-327dd6495c67.webp",
+    "imageAlt": "A tunnel of rotating square frames in front of a dark circular field."
   },
   {
     "category": "companies",
@@ -1566,7 +1796,10 @@ window.PRESENCE_NEWS = [
     "readingTime": "6 min read",
     "url": "/articles/2022-09-13_cities-broken-api/",
     "promotable": true,
-    "image": "/assets/img/articles/2022-09-13_cities-broken-api/images/presence-cities-api-e2180fa517.jpg"
+    "image": "/assets/img/articles/2022-09-13_cities-broken-api/illustration-fbb5c15ab8af.webp",
+    "thumbnail": "/assets/img/articles/2022-09-13_cities-broken-api/thumbnail-fbb5c15ab8af.webp",
+    "backdrop": "/assets/img/articles/2022-09-13_cities-broken-api/backdrop-fbb5c15ab8af.webp",
+    "imageAlt": "A group of high-rise buildings above a range of hills."
   },
   {
     "category": "companies",
@@ -1579,7 +1812,10 @@ window.PRESENCE_NEWS = [
     "url": "/articles/2026-09-09_user-research-as-you-grow/",
     "promotable": true,
     "republishedDate": "2026-09-09",
-    "image": "/assets/img/articles/2022-09-01_user-research-as-you-grow/images/presence-user-research-a2ad7aad55.jpg"
+    "image": "/assets/img/articles/2026-09-09_user-research-as-you-grow/illustration-5887ea657814.webp",
+    "thumbnail": "/assets/img/articles/2026-09-09_user-research-as-you-grow/thumbnail-5887ea657814.webp",
+    "backdrop": "/assets/img/articles/2026-09-09_user-research-as-you-grow/backdrop-5887ea657814.webp",
+    "imageAlt": "A magnifying glass against a bright disk."
   },
   {
     "category": "companies",
@@ -1591,7 +1827,10 @@ window.PRESENCE_NEWS = [
     "readingTime": "18 min read",
     "url": "/articles/2022-08-31_grow-or-die-supergoals/",
     "promotable": true,
-    "thumbnail": "/assets/img/articles/2022-08-31_grow-or-die-supergoals/images/01_ea4a887c.webp"
+    "thumbnail": "/assets/img/articles/2022-08-31_grow-or-die-supergoals/thumbnail-2b5404822801.webp",
+    "image": "/assets/img/articles/2022-08-31_grow-or-die-supergoals/illustration-2b5404822801.webp",
+    "backdrop": "/assets/img/articles/2022-08-31_grow-or-die-supergoals/backdrop-2b5404822801.webp",
+    "imageAlt": "An arrow at the center of a target over a network of intersecting arcs."
   },
   {
     "category": "technology",
@@ -1603,7 +1842,10 @@ window.PRESENCE_NEWS = [
     "readingTime": "12 min read",
     "url": "/articles/2022-08-30_what-synthetic-embryos-can-do/",
     "promotable": true,
-    "thumbnail": "/assets/img/articles/2022-08-30_what-synthetic-embryos-can-do/images/01_06017054.webp"
+    "thumbnail": "/assets/img/articles/2022-08-30_what-synthetic-embryos-can-do/thumbnail-c733bb867a46.webp",
+    "image": "/assets/img/articles/2022-08-30_what-synthetic-embryos-can-do/illustration-c733bb867a46.webp",
+    "backdrop": "/assets/img/articles/2022-08-30_what-synthetic-embryos-can-do/backdrop-c733bb867a46.webp",
+    "imageAlt": "A cluster of spheres around a central core against a sweeping beam of light."
   },
   {
     "category": "companies",
@@ -1615,7 +1857,10 @@ window.PRESENCE_NEWS = [
     "readingTime": "15 min read",
     "url": "/articles/2022-08-29_jason-fried-basecamp-hey-interview/",
     "promotable": true,
-    "thumbnail": "/assets/img/articles/2022-08-29_jason-fried-basecamp-hey-interview/images/01_24a211f5.webp"
+    "thumbnail": "/assets/img/articles/2022-08-29_jason-fried-basecamp-hey-interview/thumbnail-8d1c7288fbb1.webp",
+    "image": "/assets/img/articles/2022-08-29_jason-fried-basecamp-hey-interview/illustration-8d1c7288fbb1.webp",
+    "backdrop": "/assets/img/articles/2022-08-29_jason-fried-basecamp-hey-interview/backdrop-8d1c7288fbb1.webp",
+    "imageAlt": "A circle of reflective game pieces in front of a dark circular field."
   },
   {
     "category": "crypto",
@@ -1627,7 +1872,10 @@ window.PRESENCE_NEWS = [
     "readingTime": "14 min read",
     "url": "/articles/2022-08-26_thinking-through-cc0-and-ip-for-nfts/",
     "promotable": true,
-    "thumbnail": "/assets/img/articles/2022-08-26_thinking-through-cc0-and-ip-for-nfts/images/01_4855cb1c.webp"
+    "thumbnail": "/assets/img/articles/2022-08-26_thinking-through-cc0-and-ip-for-nfts/thumbnail-2836c06314a8.webp",
+    "image": "/assets/img/articles/2022-08-26_thinking-through-cc0-and-ip-for-nfts/illustration-2836c06314a8.webp",
+    "backdrop": "/assets/img/articles/2022-08-26_thinking-through-cc0-and-ip-for-nfts/backdrop-2836c06314a8.webp",
+    "imageAlt": "A cut gemstone against a bright disk."
   },
   {
     "category": "companies",
@@ -1639,7 +1887,10 @@ window.PRESENCE_NEWS = [
     "readingTime": "5 min read",
     "url": "/articles/2022-08-23_remote-startups-hire-top-talent/",
     "promotable": true,
-    "thumbnail": "/assets/img/articles/2022-08-23_remote-startups-hire-top-talent/images/01_705ab851.webp"
+    "thumbnail": "/assets/img/articles/2022-08-23_remote-startups-hire-top-talent/thumbnail-17120c5b20a1.webp",
+    "image": "/assets/img/articles/2022-08-23_remote-startups-hire-top-talent/illustration-17120c5b20a1.webp",
+    "backdrop": "/assets/img/articles/2022-08-23_remote-startups-hire-top-talent/backdrop-17120c5b20a1.webp",
+    "imageAlt": "A sphere at the top of a floating staircase above a range of hills."
   },
   {
     "category": "technology",
@@ -1651,7 +1902,10 @@ window.PRESENCE_NEWS = [
     "readingTime": "11 min read",
     "url": "/articles/2022-08-18_how-to-build-gpt-3-for-science/",
     "promotable": true,
-    "thumbnail": "/assets/img/articles/2022-08-18_how-to-build-gpt-3-for-science/images/01_a82d1700.webp"
+    "thumbnail": "/assets/img/articles/2022-08-18_how-to-build-gpt-3-for-science/thumbnail-0445c0aa41c7.webp",
+    "image": "/assets/img/articles/2022-08-18_how-to-build-gpt-3-for-science/illustration-0445c0aa41c7.webp",
+    "backdrop": "/assets/img/articles/2022-08-18_how-to-build-gpt-3-for-science/backdrop-0445c0aa41c7.webp",
+    "imageAlt": "An atom with crossing orbital rings among connected points of light."
   },
   {
     "category": "technology",
@@ -1663,7 +1917,10 @@ window.PRESENCE_NEWS = [
     "readingTime": "6 min read",
     "url": "/articles/2022-08-17_cycle-of-tech-panics-build-for-tomorrow/",
     "promotable": true,
-    "thumbnail": "/assets/img/articles/2022-08-17_cycle-of-tech-panics-build-for-tomorrow/images/presence-technology-panics-9c0e74306e.jpg"
+    "thumbnail": "/assets/img/articles/2022-08-17_cycle-of-tech-panics-build-for-tomorrow/thumbnail-8709515b488b.webp",
+    "image": "/assets/img/articles/2022-08-17_cycle-of-tech-panics-build-for-tomorrow/illustration-8709515b488b.webp",
+    "backdrop": "/assets/img/articles/2022-08-17_cycle-of-tech-panics-build-for-tomorrow/backdrop-8709515b488b.webp",
+    "imageAlt": "A planet surrounded by smaller worlds above a range of hills."
   },
   {
     "category": "crypto",
@@ -1675,7 +1932,10 @@ window.PRESENCE_NEWS = [
     "readingTime": "13 min read",
     "url": "/articles/2022-08-12_unbundling-digital-identity-unlocks-new-ways-to-play-and-build/",
     "promotable": true,
-    "thumbnail": "/assets/img/articles/2022-08-12_unbundling-digital-identity-unlocks-new-ways-to-play-and-build/images/01_30281e93.webp"
+    "thumbnail": "/assets/img/articles/2022-08-12_unbundling-digital-identity-unlocks-new-ways-to-play-and-build/thumbnail-d91b108fbc76.webp",
+    "image": "/assets/img/articles/2022-08-12_unbundling-digital-identity-unlocks-new-ways-to-play-and-build/illustration-d91b108fbc76.webp",
+    "backdrop": "/assets/img/articles/2022-08-12_unbundling-digital-identity-unlocks-new-ways-to-play-and-build/backdrop-d91b108fbc76.webp",
+    "imageAlt": "A floating identity card inside a series of luminous orbits."
   },
   {
     "category": "technology",
@@ -1687,7 +1947,10 @@ window.PRESENCE_NEWS = [
     "readingTime": "13 min read",
     "url": "/articles/2022-08-11_headless-commerce-change-how-we-buy/",
     "promotable": true,
-    "thumbnail": "/assets/img/articles/2022-08-11_headless-commerce-change-how-we-buy/images/01_97e0e50b.webp"
+    "thumbnail": "/assets/img/articles/2022-08-11_headless-commerce-change-how-we-buy/thumbnail-e871ad4c9249.webp",
+    "image": "/assets/img/articles/2022-08-11_headless-commerce-change-how-we-buy/illustration-e871ad4c9249.webp",
+    "backdrop": "/assets/img/articles/2022-08-11_headless-commerce-change-how-we-buy/backdrop-e871ad4c9249.webp",
+    "imageAlt": "A contactless payment card in front of a dark circular field."
   },
   {
     "category": "technology",
@@ -1699,7 +1962,10 @@ window.PRESENCE_NEWS = [
     "readingTime": "9 min read",
     "url": "/articles/2022-08-09_developers-side-projects/",
     "promotable": true,
-    "thumbnail": "/assets/img/articles/2022-08-09_developers-side-projects/images/presence-developer-side-projects-22de3db015.jpg"
+    "thumbnail": "/assets/img/articles/2022-08-09_developers-side-projects/thumbnail-718f284b2118.webp",
+    "image": "/assets/img/articles/2022-08-09_developers-side-projects/illustration-718f284b2118.webp",
+    "backdrop": "/assets/img/articles/2022-08-09_developers-side-projects/backdrop-718f284b2118.webp",
+    "imageAlt": "A floating cube made of smaller blocks over a network of intersecting arcs."
   },
   {
     "category": "technology",
@@ -1711,7 +1977,10 @@ window.PRESENCE_NEWS = [
     "readingTime": "18 min read",
     "url": "/articles/2022-08-04_applications-ai-models-of-the-brain-aka-neuroai/",
     "promotable": true,
-    "thumbnail": "/assets/img/articles/2022-08-04_applications-ai-models-of-the-brain-aka-neuroai/images/01_307bbe93.webp"
+    "thumbnail": "/assets/img/articles/2022-08-04_applications-ai-models-of-the-brain-aka-neuroai/thumbnail-38da85736229.webp",
+    "image": "/assets/img/articles/2022-08-04_applications-ai-models-of-the-brain-aka-neuroai/illustration-38da85736229.webp",
+    "backdrop": "/assets/img/articles/2022-08-04_applications-ai-models-of-the-brain-aka-neuroai/backdrop-38da85736229.webp",
+    "imageAlt": "An illuminated brain inside a wireframe head."
   },
   {
     "category": "technology",
@@ -1723,7 +1992,10 @@ window.PRESENCE_NEWS = [
     "readingTime": "9 min read",
     "url": "/articles/2022-08-03_will-gpt-3-ai-change-seo/",
     "promotable": true,
-    "thumbnail": "/assets/img/articles/2022-08-03_will-gpt-3-ai-change-seo/images/01_f1a116ba.webp"
+    "thumbnail": "/assets/img/articles/2022-08-03_will-gpt-3-ai-change-seo/thumbnail-751aea8aaf0c.webp",
+    "image": "/assets/img/articles/2022-08-03_will-gpt-3-ai-change-seo/illustration-751aea8aaf0c.webp",
+    "backdrop": "/assets/img/articles/2022-08-03_will-gpt-3-ai-change-seo/backdrop-751aea8aaf0c.webp",
+    "imageAlt": "A magnifying glass in front of a dark circular field."
   },
   {
     "category": "technology",
@@ -1735,7 +2007,10 @@ window.PRESENCE_NEWS = [
     "readingTime": "15 min read",
     "url": "/articles/2022-08-02_planetscale-cloud-prem-engineering-management/",
     "promotable": true,
-    "thumbnail": "/assets/img/articles/2022-08-02_planetscale-cloud-prem-engineering-management/images/presence-planetscale-cloud-5c8eede93a.jpg"
+    "thumbnail": "/assets/img/articles/2022-08-02_planetscale-cloud-prem-engineering-management/thumbnail-13c59969fda3.webp",
+    "image": "/assets/img/articles/2022-08-02_planetscale-cloud-prem-engineering-management/illustration-13c59969fda3.webp",
+    "backdrop": "/assets/img/articles/2022-08-02_planetscale-cloud-prem-engineering-management/backdrop-13c59969fda3.webp",
+    "imageAlt": "A stack of metallic data disks above a city skyline."
   },
   {
     "category": "crypto",
@@ -1747,7 +2022,10 @@ window.PRESENCE_NEWS = [
     "readingTime": "13 min read",
     "url": "/articles/2022-07-27_how-the-merge-will-impact-future-ethereum-upgrades/",
     "promotable": true,
-    "thumbnail": "/assets/img/articles/2022-07-27_how-the-merge-will-impact-future-ethereum-upgrades/images/01_a0a77108.webp"
+    "thumbnail": "/assets/img/articles/2022-07-27_how-the-merge-will-impact-future-ethereum-upgrades/thumbnail-3bd7da0a8eff.webp",
+    "image": "/assets/img/articles/2022-07-27_how-the-merge-will-impact-future-ethereum-upgrades/illustration-3bd7da0a8eff.webp",
+    "backdrop": "/assets/img/articles/2022-07-27_how-the-merge-will-impact-future-ethereum-upgrades/backdrop-3bd7da0a8eff.webp",
+    "imageAlt": "A faceted Ethereum diamond over a network of intersecting arcs."
   },
   {
     "category": "crypto",
@@ -1759,7 +2037,10 @@ window.PRESENCE_NEWS = [
     "readingTime": "15 min read",
     "url": "/articles/2022-07-27_what-the-merge-means-for-ethereum-with-danny-ryan/",
     "promotable": true,
-    "thumbnail": "/assets/img/articles/2022-07-27_what-the-merge-means-for-ethereum-with-danny-ryan/images/01_063913dd.webp"
+    "thumbnail": "/assets/img/articles/2022-07-27_what-the-merge-means-for-ethereum-with-danny-ryan/thumbnail-7afcf97a1a30.webp",
+    "image": "/assets/img/articles/2022-07-27_what-the-merge-means-for-ethereum-with-danny-ryan/illustration-7afcf97a1a30.webp",
+    "backdrop": "/assets/img/articles/2022-07-27_what-the-merge-means-for-ethereum-with-danny-ryan/backdrop-7afcf97a1a30.webp",
+    "imageAlt": "A faceted Ethereum diamond above a range of hills."
   },
   {
     "category": "companies",
@@ -1771,7 +2052,10 @@ window.PRESENCE_NEWS = [
     "readingTime": "13 min read",
     "url": "/articles/2022-07-26_kubernetes-networking-and-finding-the-vmware-of-cloud-native/",
     "promotable": true,
-    "thumbnail": "/assets/img/articles/2022-07-26_kubernetes-networking-and-finding-the-vmware-of-cloud-native/images/01_3fc96aa2.webp"
+    "thumbnail": "/assets/img/articles/2022-07-26_kubernetes-networking-and-finding-the-vmware-of-cloud-native/thumbnail-b02a5c50f2f1.webp",
+    "image": "/assets/img/articles/2022-07-26_kubernetes-networking-and-finding-the-vmware-of-cloud-native/illustration-b02a5c50f2f1.webp",
+    "backdrop": "/assets/img/articles/2022-07-26_kubernetes-networking-and-finding-the-vmware-of-cloud-native/backdrop-b02a5c50f2f1.webp",
+    "imageAlt": "A lattice of connected spheres among connected points of light."
   },
   {
     "category": "technology",
@@ -1783,7 +2067,10 @@ window.PRESENCE_NEWS = [
     "readingTime": "17 min read",
     "url": "/articles/2022-07-21_the-rise-of-domain-experts-in-deep-learning/",
     "promotable": true,
-    "thumbnail": "/assets/img/articles/2022-07-21_the-rise-of-domain-experts-in-deep-learning/images/01_f06ba7ea.webp"
+    "thumbnail": "/assets/img/articles/2022-07-21_the-rise-of-domain-experts-in-deep-learning/thumbnail-98fc0b0a7f52.webp",
+    "image": "/assets/img/articles/2022-07-21_the-rise-of-domain-experts-in-deep-learning/illustration-98fc0b0a7f52.webp",
+    "backdrop": "/assets/img/articles/2022-07-21_the-rise-of-domain-experts-in-deep-learning/backdrop-98fc0b0a7f52.webp",
+    "imageAlt": "A tunnel of rotating square frames against a sweeping beam of light."
   },
   {
     "category": "companies",
@@ -1795,7 +2082,10 @@ window.PRESENCE_NEWS = [
     "readingTime": "9 min read",
     "url": "/articles/2022-07-18_when-where-how-to-expand-marketplace-businesses/",
     "promotable": true,
-    "thumbnail": "/assets/img/articles/2022-07-18_when-where-how-to-expand-marketplace-businesses/images/01_9ccfa26c.webp"
+    "thumbnail": "/assets/img/articles/2022-07-18_when-where-how-to-expand-marketplace-businesses/thumbnail-725733432279.webp",
+    "image": "/assets/img/articles/2022-07-18_when-where-how-to-expand-marketplace-businesses/illustration-725733432279.webp",
+    "backdrop": "/assets/img/articles/2022-07-18_when-where-how-to-expand-marketplace-businesses/backdrop-725733432279.webp",
+    "imageAlt": "A compass with a two-tone needle against a layered mountain landscape."
   },
   {
     "category": "crypto",
@@ -1807,7 +2097,10 @@ window.PRESENCE_NEWS = [
     "readingTime": "10 min read",
     "url": "/articles/2022-07-15_info-diet-a16z-crypto-elena-burger/",
     "promotable": true,
-    "thumbnail": "/assets/img/articles/2022-07-15_info-diet-a16z-crypto-elena-burger/images/01_392f5f0c.webp"
+    "thumbnail": "/assets/img/articles/2022-07-15_info-diet-a16z-crypto-elena-burger/thumbnail-1ce396289007.webp",
+    "image": "/assets/img/articles/2022-07-15_info-diet-a16z-crypto-elena-burger/illustration-1ce396289007.webp",
+    "backdrop": "/assets/img/articles/2022-07-15_info-diet-a16z-crypto-elena-burger/backdrop-1ce396289007.webp",
+    "imageAlt": "A stack of clothbound books against a bright disk."
   },
   {
     "category": "companies",
@@ -1819,7 +2112,10 @@ window.PRESENCE_NEWS = [
     "readingTime": "11 min read",
     "url": "/articles/2022-07-12_sales-enablement-the-underrated-cog-of-enterprise-commercial-engines/",
     "promotable": true,
-    "thumbnail": "/assets/img/articles/2022-04-18_managing-your-mental-health-while-running-a-startup/images/presence-mental-health-sales-enablement-dc7e9feb70.jpg"
+    "thumbnail": "/assets/img/articles/2022-07-12_sales-enablement-the-underrated-cog-of-enterprise-commercial-engines/thumbnail-25216227e630.webp",
+    "image": "/assets/img/articles/2022-07-12_sales-enablement-the-underrated-cog-of-enterprise-commercial-engines/illustration-25216227e630.webp",
+    "backdrop": "/assets/img/articles/2022-07-12_sales-enablement-the-underrated-cog-of-enterprise-commercial-engines/backdrop-25216227e630.webp",
+    "imageAlt": "An arrow at the center of a target over a stylized market chart."
   },
   {
     "category": "crypto",
@@ -1831,7 +2127,10 @@ window.PRESENCE_NEWS = [
     "readingTime": "2 min read",
     "url": "/articles/2022-06-30_first-half-2022-web3-decentralized-science-desci/",
     "promotable": true,
-    "thumbnail": "/assets/img/articles/2022-06-30_first-half-2022-web3-decentralized-science-desci/images/presence-web3-science-8e195ae9b8.jpg"
+    "thumbnail": "/assets/img/articles/2022-06-30_first-half-2022-web3-decentralized-science-desci/thumbnail-dccfe9296a63.webp",
+    "image": "/assets/img/articles/2022-06-30_first-half-2022-web3-decentralized-science-desci/illustration-dccfe9296a63.webp",
+    "backdrop": "/assets/img/articles/2022-06-30_first-half-2022-web3-decentralized-science-desci/backdrop-dccfe9296a63.webp",
+    "imageAlt": "A cluster of spheres around a central core among connected points of light."
   },
   {
     "category": "crypto",
@@ -1843,7 +2142,10 @@ window.PRESENCE_NEWS = [
     "readingTime": "4 min read",
     "url": "/articles/2022-06-29_crypto-web3-so-far-in-2022/",
     "promotable": true,
-    "thumbnail": "/assets/img/articles/2021-11-20_dao-canon/images/presence-web3-community-5632ab8882.jpg"
+    "thumbnail": "/assets/img/articles/2022-06-29_crypto-web3-so-far-in-2022/thumbnail-394569b6da73.webp",
+    "image": "/assets/img/articles/2022-06-29_crypto-web3-so-far-in-2022/illustration-394569b6da73.webp",
+    "backdrop": "/assets/img/articles/2022-06-29_crypto-web3-so-far-in-2022/backdrop-394569b6da73.webp",
+    "imageAlt": "A floating cube made of smaller blocks against a bright disk."
   },
   {
     "category": "technology",
@@ -1855,7 +2157,10 @@ window.PRESENCE_NEWS = [
     "readingTime": "3 min read",
     "url": "/articles/2022-06-27_the-year-in-ai-so-far-massive-models-and-how-to-use-them/",
     "promotable": true,
-    "thumbnail": "/assets/img/articles/2022-06-27_the-year-in-ai-so-far-massive-models-and-how-to-use-them/images/01_1f02fd7f.webp"
+    "thumbnail": "/assets/img/articles/2022-06-27_the-year-in-ai-so-far-massive-models-and-how-to-use-them/thumbnail-d3fd107e67cc.webp",
+    "image": "/assets/img/articles/2022-06-27_the-year-in-ai-so-far-massive-models-and-how-to-use-them/illustration-d3fd107e67cc.webp",
+    "backdrop": "/assets/img/articles/2022-06-27_the-year-in-ai-so-far-massive-models-and-how-to-use-them/backdrop-d3fd107e67cc.webp",
+    "imageAlt": "A lattice of connected spheres against a sweeping beam of light."
   },
   {
     "category": "technology",
@@ -1867,7 +2172,10 @@ window.PRESENCE_NEWS = [
     "readingTime": "14 min read",
     "url": "/articles/2022-06-24_forget-open-source-algorithms-focus-on-experiments-instead/",
     "promotable": true,
-    "thumbnail": "/assets/img/articles/2022-06-24_forget-open-source-algorithms-focus-on-experiments-instead/images/01_cb8fe2f4.webp"
+    "thumbnail": "/assets/img/articles/2022-06-24_forget-open-source-algorithms-focus-on-experiments-instead/thumbnail-a6feaf31edf5.webp",
+    "image": "/assets/img/articles/2022-06-24_forget-open-source-algorithms-focus-on-experiments-instead/illustration-a6feaf31edf5.webp",
+    "backdrop": "/assets/img/articles/2022-06-24_forget-open-source-algorithms-focus-on-experiments-instead/backdrop-a6feaf31edf5.webp",
+    "imageAlt": "An arrow at the center of a target amid waves of fine lines."
   },
   {
     "category": "technology",
@@ -1879,7 +2187,10 @@ window.PRESENCE_NEWS = [
     "readingTime": "14 min read",
     "url": "/articles/2022-06-22_koller-insitro-drug-discovery-ai-alphafold/",
     "promotable": true,
-    "thumbnail": "/assets/img/articles/2022-06-22_koller-insitro-drug-discovery-ai-alphafold/images/01_53636a67.webp"
+    "thumbnail": "/assets/img/articles/2022-06-22_koller-insitro-drug-discovery-ai-alphafold/thumbnail-13679ffc5767.webp",
+    "image": "/assets/img/articles/2022-06-22_koller-insitro-drug-discovery-ai-alphafold/illustration-13679ffc5767.webp",
+    "backdrop": "/assets/img/articles/2022-06-22_koller-insitro-drug-discovery-ai-alphafold/backdrop-13679ffc5767.webp",
+    "imageAlt": "A metallic double helix inside a series of luminous orbits."
   },
   {
     "category": "crypto",
@@ -1891,7 +2202,10 @@ window.PRESENCE_NEWS = [
     "readingTime": "7 min read",
     "url": "/articles/2022-06-16_a-practical-guide-to-nft-memberships-for-creators/",
     "promotable": true,
-    "thumbnail": "/assets/img/articles/2022-06-16_a-practical-guide-to-nft-memberships-for-creators/images/presence-nft-memberships-83f76f05d4.jpg"
+    "thumbnail": "/assets/img/articles/2022-06-16_a-practical-guide-to-nft-memberships-for-creators/thumbnail-2369aa74ce41.webp",
+    "image": "/assets/img/articles/2022-06-16_a-practical-guide-to-nft-memberships-for-creators/illustration-2369aa74ce41.webp",
+    "backdrop": "/assets/img/articles/2022-06-16_a-practical-guide-to-nft-memberships-for-creators/backdrop-2369aa74ce41.webp",
+    "imageAlt": "A floating identity card against a bright disk."
   },
   {
     "category": "companies",
@@ -1903,7 +2217,10 @@ window.PRESENCE_NEWS = [
     "readingTime": "13 min read",
     "url": "/articles/2022-06-10_synbio-algae-carbon-neutral-biomanufacturing/",
     "promotable": true,
-    "thumbnail": "/assets/img/articles/2022-06-10_synbio-algae-carbon-neutral-biomanufacturing/images/01_84dc37ea.webp"
+    "thumbnail": "/assets/img/articles/2022-06-10_synbio-algae-carbon-neutral-biomanufacturing/thumbnail-bbd33cb65fa5.webp",
+    "image": "/assets/img/articles/2022-06-10_synbio-algae-carbon-neutral-biomanufacturing/illustration-bbd33cb65fa5.webp",
+    "backdrop": "/assets/img/articles/2022-06-10_synbio-algae-carbon-neutral-biomanufacturing/backdrop-bbd33cb65fa5.webp",
+    "imageAlt": "A cluster of spheres around a central core above a range of hills."
   },
   {
     "category": "technology",
@@ -1915,7 +2232,10 @@ window.PRESENCE_NEWS = [
     "readingTime": "14 min read",
     "url": "/articles/2022-06-09_securing-the-software-supply-chain/",
     "promotable": true,
-    "thumbnail": "/assets/img/articles/2022-06-09_securing-the-software-supply-chain/images/presence-software-supply-chain-05373d2cd4.jpg"
+    "thumbnail": "/assets/img/articles/2022-06-09_securing-the-software-supply-chain/thumbnail-53280b786580.webp",
+    "image": "/assets/img/articles/2022-06-09_securing-the-software-supply-chain/illustration-53280b786580.webp",
+    "backdrop": "/assets/img/articles/2022-06-09_securing-the-software-supply-chain/backdrop-53280b786580.webp",
+    "imageAlt": "A steel padlock over a network of intersecting arcs."
   },
   {
     "category": "companies",
@@ -1927,7 +2247,10 @@ window.PRESENCE_NEWS = [
     "readingTime": "6 min read",
     "url": "/articles/2022-06-03_info-diet-peanut-ceo-michelle-kennedy/",
     "promotable": true,
-    "thumbnail": "/assets/img/articles/2022-06-03_info-diet-peanut-ceo-michelle-kennedy/images/01_b8c35755.webp"
+    "thumbnail": "/assets/img/articles/2022-06-03_info-diet-peanut-ceo-michelle-kennedy/thumbnail-82cc8a05d753.webp",
+    "image": "/assets/img/articles/2022-06-03_info-diet-peanut-ceo-michelle-kennedy/illustration-82cc8a05d753.webp",
+    "backdrop": "/assets/img/articles/2022-06-03_info-diet-peanut-ceo-michelle-kennedy/backdrop-82cc8a05d753.webp",
+    "imageAlt": "A stack of clothbound books in front of a dark circular field."
   },
   {
     "category": "companies",
@@ -1939,7 +2262,10 @@ window.PRESENCE_NEWS = [
     "readingTime": "13 min read",
     "url": "/articles/2022-06-03_the-iron-man-model-startups-military/",
     "promotable": true,
-    "thumbnail": "/assets/img/articles/2022-06-03_the-iron-man-model-startups-military/images/01_46c4f436.webp"
+    "thumbnail": "/assets/img/articles/2022-06-03_the-iron-man-model-startups-military/thumbnail-91d06810e18c.webp",
+    "image": "/assets/img/articles/2022-06-03_the-iron-man-model-startups-military/illustration-91d06810e18c.webp",
+    "backdrop": "/assets/img/articles/2022-06-03_the-iron-man-model-startups-military/backdrop-91d06810e18c.webp",
+    "imageAlt": "A classical columned facade against a layered mountain landscape."
   },
   {
     "category": "technology",
@@ -1951,7 +2277,10 @@ window.PRESENCE_NEWS = [
     "readingTime": "9 min read",
     "url": "/articles/2022-05-27_7-techniques-for-building-reliable-ai-models/",
     "promotable": true,
-    "thumbnail": "/assets/img/articles/2022-05-27_7-techniques-for-building-reliable-ai-models/images/01_83562eaa.webp"
+    "thumbnail": "/assets/img/articles/2022-05-27_7-techniques-for-building-reliable-ai-models/thumbnail-fbd39ea88fca.webp",
+    "image": "/assets/img/articles/2022-05-27_7-techniques-for-building-reliable-ai-models/illustration-fbd39ea88fca.webp",
+    "backdrop": "/assets/img/articles/2022-05-27_7-techniques-for-building-reliable-ai-models/backdrop-fbd39ea88fca.webp",
+    "imageAlt": "A lattice of connected spheres amid waves of fine lines."
   },
   {
     "category": "companies",
@@ -1963,7 +2292,10 @@ window.PRESENCE_NEWS = [
     "readingTime": "13 min read",
     "url": "/articles/2022-05-20_practices-company-culture-design/",
     "promotable": true,
-    "thumbnail": "/assets/img/articles/2022-05-20_practices-company-culture-design/images/01_55619082.webp"
+    "thumbnail": "/assets/img/articles/2022-05-20_practices-company-culture-design/thumbnail-2338fc47a2f0.webp",
+    "image": "/assets/img/articles/2022-05-20_practices-company-culture-design/illustration-2338fc47a2f0.webp",
+    "backdrop": "/assets/img/articles/2022-05-20_practices-company-culture-design/backdrop-2338fc47a2f0.webp",
+    "imageAlt": "A circle of reflective game pieces above a range of hills."
   },
   {
     "category": "technology",
@@ -1975,7 +2307,10 @@ window.PRESENCE_NEWS = [
     "readingTime": "11 min read",
     "url": "/articles/2022-05-19_negative-engineering-and-the-art-of-failing-successfully/",
     "promotable": true,
-    "thumbnail": "/assets/img/articles/2022-05-19_negative-engineering-and-the-art-of-failing-successfully/images/presence-negative-engineering-bf7565ad7b.png"
+    "thumbnail": "/assets/img/articles/2022-05-19_negative-engineering-and-the-art-of-failing-successfully/thumbnail-1500ec436246.webp",
+    "image": "/assets/img/articles/2022-05-19_negative-engineering-and-the-art-of-failing-successfully/illustration-1500ec436246.webp",
+    "backdrop": "/assets/img/articles/2022-05-19_negative-engineering-and-the-art-of-failing-successfully/backdrop-1500ec436246.webp",
+    "imageAlt": "Three interlocking metal links over a network of intersecting arcs."
   },
   {
     "category": "companies",
@@ -1988,7 +2323,10 @@ window.PRESENCE_NEWS = [
     "url": "/articles/2026-04-12_college-ambassador-program-how-to-for-startups/",
     "promotable": true,
     "republishedDate": "2026-04-12",
-    "thumbnail": "/assets/img/articles/2022-05-18_college-ambassador-program-how-to-for-startups/images/01_90f6da99.webp"
+    "thumbnail": "/assets/img/articles/2026-04-12_college-ambassador-program-how-to-for-startups/thumbnail-4b38ddb717c7.webp",
+    "image": "/assets/img/articles/2026-04-12_college-ambassador-program-how-to-for-startups/illustration-4b38ddb717c7.webp",
+    "backdrop": "/assets/img/articles/2026-04-12_college-ambassador-program-how-to-for-startups/backdrop-4b38ddb717c7.webp",
+    "imageAlt": "A stack of clothbound books above a city skyline."
   },
   {
     "category": "companies",
@@ -2000,7 +2338,10 @@ window.PRESENCE_NEWS = [
     "readingTime": "16 min read",
     "url": "/articles/2022-05-16_hoppers-big-bet-all-travelers-worry-but-not-about-the-same-thing/",
     "promotable": true,
-    "thumbnail": "/assets/img/articles/2022-05-16_hoppers-big-bet-all-travelers-worry-but-not-about-the-same-thing/images/presence-hopper-travel-da46d363e6.jpg"
+    "thumbnail": "/assets/img/articles/2022-05-16_hoppers-big-bet-all-travelers-worry-but-not-about-the-same-thing/thumbnail-aa38b54bf420.webp",
+    "image": "/assets/img/articles/2022-05-16_hoppers-big-bet-all-travelers-worry-but-not-about-the-same-thing/illustration-aa38b54bf420.webp",
+    "backdrop": "/assets/img/articles/2022-05-16_hoppers-big-bet-all-travelers-worry-but-not-about-the-same-thing/backdrop-aa38b54bf420.webp",
+    "imageAlt": "A planet surrounded by smaller worlds amid waves of fine lines."
   },
   {
     "category": "companies",
@@ -2012,7 +2353,10 @@ window.PRESENCE_NEWS = [
     "readingTime": "6 min read",
     "url": "/articles/2022-05-12_info-diet-tandem-ceo-rajiv-ayyangar/",
     "promotable": true,
-    "thumbnail": "/assets/img/articles/2022-05-12_info-diet-tandem-ceo-rajiv-ayyangar/images/01_0bd1a2f0.webp"
+    "thumbnail": "/assets/img/articles/2022-05-12_info-diet-tandem-ceo-rajiv-ayyangar/thumbnail-b1663c3bbc8d.webp",
+    "image": "/assets/img/articles/2022-05-12_info-diet-tandem-ceo-rajiv-ayyangar/illustration-b1663c3bbc8d.webp",
+    "backdrop": "/assets/img/articles/2022-05-12_info-diet-tandem-ceo-rajiv-ayyangar/backdrop-b1663c3bbc8d.webp",
+    "imageAlt": "A grooved vinyl record above a range of hills."
   },
   {
     "category": "companies",
@@ -2024,7 +2368,10 @@ window.PRESENCE_NEWS = [
     "readingTime": "8 min read",
     "url": "/articles/2022-05-11_how-to-make-talent-scouts-work-for-you/",
     "promotable": true,
-    "thumbnail": "/assets/img/articles/2022-05-11_how-to-make-talent-scouts-work-for-you/images/presence-talent-scouts-153f47f114.jpg"
+    "thumbnail": "/assets/img/articles/2022-05-11_how-to-make-talent-scouts-work-for-you/thumbnail-b6d4ab0cbc50.webp",
+    "image": "/assets/img/articles/2022-05-11_how-to-make-talent-scouts-work-for-you/illustration-b6d4ab0cbc50.webp",
+    "backdrop": "/assets/img/articles/2022-05-11_how-to-make-talent-scouts-work-for-you/backdrop-b6d4ab0cbc50.webp",
+    "imageAlt": "A magnifying glass against a sweeping beam of light."
   },
   {
     "category": "companies",
@@ -2036,7 +2383,10 @@ window.PRESENCE_NEWS = [
     "readingTime": "15 min read",
     "url": "/articles/2022-05-10_mongodb-cto-cloud-providers-southeast-asia/",
     "promotable": true,
-    "thumbnail": "/assets/img/articles/2022-05-10_mongodb-cto-cloud-providers-southeast-asia/images/presence-mongodb-cloud-providers-60096ef39a.jpg"
+    "thumbnail": "/assets/img/articles/2022-05-10_mongodb-cto-cloud-providers-southeast-asia/thumbnail-d0d6bd5d224d.webp",
+    "image": "/assets/img/articles/2022-05-10_mongodb-cto-cloud-providers-southeast-asia/illustration-d0d6bd5d224d.webp",
+    "backdrop": "/assets/img/articles/2022-05-10_mongodb-cto-cloud-providers-southeast-asia/backdrop-d0d6bd5d224d.webp",
+    "imageAlt": "A stack of metallic data disks inside a series of luminous orbits."
   },
   {
     "category": "crypto",
@@ -2048,7 +2398,10 @@ window.PRESENCE_NEWS = [
     "readingTime": "10 min read",
     "url": "/articles/2022-05-06_7-essential-ingredients-of-a-metaverse/",
     "promotable": true,
-    "thumbnail": "/assets/img/articles/2022-05-06_7-essential-ingredients-of-a-metaverse/images/01_ddf196d1.webp"
+    "thumbnail": "/assets/img/articles/2022-05-06_7-essential-ingredients-of-a-metaverse/thumbnail-ccf53e19ae07.webp",
+    "image": "/assets/img/articles/2022-05-06_7-essential-ingredients-of-a-metaverse/illustration-ccf53e19ae07.webp",
+    "backdrop": "/assets/img/articles/2022-05-06_7-essential-ingredients-of-a-metaverse/backdrop-ccf53e19ae07.webp",
+    "imageAlt": "A floating cube made of smaller blocks in front of a dark circular field."
   },
   {
     "category": "companies",
@@ -2060,7 +2413,10 @@ window.PRESENCE_NEWS = [
     "readingTime": "7 min read",
     "url": "/articles/2022-05-03_to-start-building-a-community-master-these-two-concepts/",
     "promotable": true,
-    "thumbnail": "/assets/img/articles/2022-05-03_to-start-building-a-community-master-these-two-concepts/images/01_a805c07e.webp"
+    "thumbnail": "/assets/img/articles/2022-05-03_to-start-building-a-community-master-these-two-concepts/thumbnail-a9bb4f0bd516.webp",
+    "image": "/assets/img/articles/2022-05-03_to-start-building-a-community-master-these-two-concepts/illustration-a9bb4f0bd516.webp",
+    "backdrop": "/assets/img/articles/2022-05-03_to-start-building-a-community-master-these-two-concepts/backdrop-a9bb4f0bd516.webp",
+    "imageAlt": "A circle of reflective game pieces among connected points of light."
   },
   {
     "category": "technology",
@@ -2072,7 +2428,10 @@ window.PRESENCE_NEWS = [
     "readingTime": "11 min read",
     "url": "/articles/2022-05-02_the-future-of-search-is-boutique/",
     "promotable": true,
-    "thumbnail": "/assets/img/articles/2022-05-02_the-future-of-search-is-boutique/images/01_b35e262d.webp"
+    "thumbnail": "/assets/img/articles/2022-05-02_the-future-of-search-is-boutique/thumbnail-29c3e59f2e23.webp",
+    "image": "/assets/img/articles/2022-05-02_the-future-of-search-is-boutique/illustration-29c3e59f2e23.webp",
+    "backdrop": "/assets/img/articles/2022-05-02_the-future-of-search-is-boutique/backdrop-29c3e59f2e23.webp",
+    "imageAlt": "A magnifying glass inside a series of luminous orbits."
   },
   {
     "category": "companies",
@@ -2084,7 +2443,10 @@ window.PRESENCE_NEWS = [
     "readingTime": "6 min read",
     "url": "/articles/2022-04-29_info-diet-sean-kim/",
     "promotable": true,
-    "thumbnail": "/assets/img/articles/2022-04-29_info-diet-sean-kim/images/01_02b85793.webp"
+    "thumbnail": "/assets/img/articles/2022-04-29_info-diet-sean-kim/thumbnail-a32a536e0f1c.webp",
+    "image": "/assets/img/articles/2022-04-29_info-diet-sean-kim/illustration-a32a536e0f1c.webp",
+    "backdrop": "/assets/img/articles/2022-04-29_info-diet-sean-kim/backdrop-a32a536e0f1c.webp",
+    "imageAlt": "A three-dimensional sound wave against a sweeping beam of light."
   },
   {
     "category": "companies",
@@ -2096,7 +2458,10 @@ window.PRESENCE_NEWS = [
     "readingTime": "14 min read",
     "url": "/articles/2022-04-22_data-science-and-economics-art-of-ideas/",
     "promotable": true,
-    "thumbnail": "/assets/img/articles/2022-04-22_data-science-and-economics-art-of-ideas/images/01_49e1aff5.webp"
+    "thumbnail": "/assets/img/articles/2022-04-22_data-science-and-economics-art-of-ideas/thumbnail-0134a11ac4d7.webp",
+    "image": "/assets/img/articles/2022-04-22_data-science-and-economics-art-of-ideas/illustration-0134a11ac4d7.webp",
+    "backdrop": "/assets/img/articles/2022-04-22_data-science-and-economics-art-of-ideas/backdrop-0134a11ac4d7.webp",
+    "imageAlt": "A row of rising metallic bars against a bright disk."
   },
   {
     "category": "crypto",
@@ -2108,7 +2473,10 @@ window.PRESENCE_NEWS = [
     "readingTime": "10 min read",
     "url": "/articles/2022-04-21_a-guide-to-decentralized-biotech/",
     "promotable": true,
-    "thumbnail": "/assets/img/articles/2022-04-21_a-guide-to-decentralized-biotech/images/01_652abfb8.webp"
+    "thumbnail": "/assets/img/articles/2022-04-21_a-guide-to-decentralized-biotech/thumbnail-3e292c73a78e.webp",
+    "image": "/assets/img/articles/2022-04-21_a-guide-to-decentralized-biotech/illustration-3e292c73a78e.webp",
+    "backdrop": "/assets/img/articles/2022-04-21_a-guide-to-decentralized-biotech/backdrop-3e292c73a78e.webp",
+    "imageAlt": "A metallic double helix among connected points of light."
   },
   {
     "category": "companies",
@@ -2120,7 +2488,10 @@ window.PRESENCE_NEWS = [
     "readingTime": "9 min read",
     "url": "/articles/2022-04-18_managing-your-mental-health-while-running-a-startup/",
     "promotable": true,
-    "thumbnail": "/assets/img/articles/2022-04-18_managing-your-mental-health-while-running-a-startup/images/presence-mental-health-sales-enablement-dc7e9feb70.jpg"
+    "thumbnail": "/assets/img/articles/2022-04-18_managing-your-mental-health-while-running-a-startup/thumbnail-6eb048226625.webp",
+    "image": "/assets/img/articles/2022-04-18_managing-your-mental-health-while-running-a-startup/illustration-6eb048226625.webp",
+    "backdrop": "/assets/img/articles/2022-04-18_managing-your-mental-health-while-running-a-startup/backdrop-6eb048226625.webp",
+    "imageAlt": "A planet surrounded by smaller worlds inside a series of luminous orbits."
   },
   {
     "category": "companies",
@@ -2132,7 +2503,10 @@ window.PRESENCE_NEWS = [
     "readingTime": "20 min read",
     "url": "/articles/2022-04-14_marketplace-100/",
     "promotable": true,
-    "thumbnail": "/assets/img/articles/2022-04-14_marketplace-100/images/presence-marketplace100-cover-5dc4e052ab.jpg"
+    "thumbnail": "/assets/img/articles/2022-04-14_marketplace-100/thumbnail-ad00863e09da.webp",
+    "image": "/assets/img/articles/2022-04-14_marketplace-100/illustration-ad00863e09da.webp",
+    "backdrop": "/assets/img/articles/2022-04-14_marketplace-100/backdrop-ad00863e09da.webp",
+    "imageAlt": "A row of rising metallic bars above a city skyline."
   },
   {
     "category": "companies",
@@ -2144,7 +2518,10 @@ window.PRESENCE_NEWS = [
     "readingTime": "12 min read",
     "url": "/articles/2022-04-12_drive-business-growth-by-fostering-community-gtc/",
     "promotable": true,
-    "thumbnail": "/assets/img/articles/2022-04-12_drive-business-growth-by-fostering-community-gtc/images/01_31655627.webp"
+    "thumbnail": "/assets/img/articles/2022-04-12_drive-business-growth-by-fostering-community-gtc/thumbnail-b21fa6f2f8de.webp",
+    "image": "/assets/img/articles/2022-04-12_drive-business-growth-by-fostering-community-gtc/illustration-b21fa6f2f8de.webp",
+    "backdrop": "/assets/img/articles/2022-04-12_drive-business-growth-by-fostering-community-gtc/backdrop-b21fa6f2f8de.webp",
+    "imageAlt": "A circle of reflective game pieces amid waves of fine lines."
   },
   {
     "category": "crypto",
@@ -2156,7 +2533,10 @@ window.PRESENCE_NEWS = [
     "readingTime": "31 min read",
     "url": "/articles/2022-04-07_web3-decentralization-models-framework-principles-how-to/",
     "promotable": true,
-    "thumbnail": "/assets/img/articles/2022-04-07_web3-decentralization-models-framework-principles-how-to/images/01_175800c9.webp"
+    "thumbnail": "/assets/img/articles/2022-04-07_web3-decentralization-models-framework-principles-how-to/thumbnail-6bfa61752f81.webp",
+    "image": "/assets/img/articles/2022-04-07_web3-decentralization-models-framework-principles-how-to/illustration-6bfa61752f81.webp",
+    "backdrop": "/assets/img/articles/2022-04-07_web3-decentralization-models-framework-principles-how-to/backdrop-6bfa61752f81.webp",
+    "imageAlt": "A lattice of connected spheres over a network of intersecting arcs."
   },
   {
     "category": "crypto",
@@ -2168,7 +2548,10 @@ window.PRESENCE_NEWS = [
     "readingTime": "6 min read",
     "url": "/articles/2022-04-04_can-community-composability-help-web2-users-make-the-jump-to-web3/",
     "promotable": true,
-    "thumbnail": "/assets/img/articles/2021-11-20_dao-canon/images/presence-web3-community-5632ab8882.jpg"
+    "thumbnail": "/assets/img/articles/2022-04-04_can-community-composability-help-web2-users-make-the-jump-to-web3/thumbnail-a15deb9fbe26.webp",
+    "image": "/assets/img/articles/2022-04-04_can-community-composability-help-web2-users-make-the-jump-to-web3/illustration-a15deb9fbe26.webp",
+    "backdrop": "/assets/img/articles/2022-04-04_can-community-composability-help-web2-users-make-the-jump-to-web3/backdrop-a15deb9fbe26.webp",
+    "imageAlt": "Three interlocking metal links inside a series of luminous orbits."
   },
   {
     "category": "companies",
@@ -2180,7 +2563,10 @@ window.PRESENCE_NEWS = [
     "readingTime": "10 min read",
     "url": "/articles/2022-03-23_data50/",
     "promotable": true,
-    "thumbnail": "/assets/img/articles/2022-03-23_data50/images/presence-data50-cover-1c952eee9b.jpg"
+    "thumbnail": "/assets/img/articles/2022-03-23_data50/thumbnail-1c266dc5bfdd.webp",
+    "image": "/assets/img/articles/2022-03-23_data50/illustration-1c266dc5bfdd.webp",
+    "backdrop": "/assets/img/articles/2022-03-23_data50/backdrop-1c266dc5bfdd.webp",
+    "imageAlt": "A stack of metallic data disks over a stylized market chart."
   },
   {
     "category": "companies",
@@ -2192,7 +2578,10 @@ window.PRESENCE_NEWS = [
     "readingTime": "15 min read",
     "url": "/articles/2022-03-18_data-rights-stifle-innovation-in-the-dod/",
     "promotable": true,
-    "thumbnail": "/assets/img/articles/2022-03-18_data-rights-stifle-innovation-in-the-dod/images/presence-data-rights-73eea737f0.jpg"
+    "thumbnail": "/assets/img/articles/2022-03-18_data-rights-stifle-innovation-in-the-dod/thumbnail-50561b9d7a1b.webp",
+    "image": "/assets/img/articles/2022-03-18_data-rights-stifle-innovation-in-the-dod/illustration-50561b9d7a1b.webp",
+    "backdrop": "/assets/img/articles/2022-03-18_data-rights-stifle-innovation-in-the-dod/backdrop-50561b9d7a1b.webp",
+    "imageAlt": "A stack of certificates with a metallic seal among connected points of light."
   },
   {
     "category": "companies",
@@ -2204,7 +2593,10 @@ window.PRESENCE_NEWS = [
     "readingTime": "9 min read",
     "url": "/articles/2022-03-17_the-key-to-enterprise-sales/",
     "promotable": true,
-    "thumbnail": "/assets/img/articles/2022-03-17_the-key-to-enterprise-sales/images/01_f2a61c5f.webp"
+    "thumbnail": "/assets/img/articles/2022-03-17_the-key-to-enterprise-sales/thumbnail-c543c75d37d3.webp",
+    "image": "/assets/img/articles/2022-03-17_the-key-to-enterprise-sales/illustration-c543c75d37d3.webp",
+    "backdrop": "/assets/img/articles/2022-03-17_the-key-to-enterprise-sales/backdrop-c543c75d37d3.webp",
+    "imageAlt": "A group of high-rise buildings against a bright disk."
   },
   {
     "category": "companies",
@@ -2216,7 +2608,10 @@ window.PRESENCE_NEWS = [
     "readingTime": "9 min read",
     "url": "/articles/2022-03-11_what-modern-fertility-founder-afton-vechery-reads/",
     "promotable": true,
-    "thumbnail": "/assets/img/articles/2022-03-11_what-modern-fertility-founder-afton-vechery-reads/images/01_2fe84241.webp"
+    "thumbnail": "/assets/img/articles/2022-03-11_what-modern-fertility-founder-afton-vechery-reads/thumbnail-d71a5fcde124.webp",
+    "image": "/assets/img/articles/2022-03-11_what-modern-fertility-founder-afton-vechery-reads/illustration-d71a5fcde124.webp",
+    "backdrop": "/assets/img/articles/2022-03-11_what-modern-fertility-founder-afton-vechery-reads/backdrop-d71a5fcde124.webp",
+    "imageAlt": "A stack of clothbound books against a layered mountain landscape."
   },
   {
     "category": "technology",
@@ -2228,7 +2623,10 @@ window.PRESENCE_NEWS = [
     "readingTime": "9 min read",
     "url": "/articles/2022-03-08_alphafold-gpt-3-and-how-to-augment-intelligence-with-ai-pt-2/",
     "promotable": true,
-    "thumbnail": "/assets/img/articles/2022-03-08_alphafold-gpt-3-and-how-to-augment-intelligence-with-ai-pt-2/images/01_a99216b5.webp"
+    "thumbnail": "/assets/img/articles/2022-03-08_alphafold-gpt-3-and-how-to-augment-intelligence-with-ai-pt-2/thumbnail-382d26a18fb7.webp",
+    "image": "/assets/img/articles/2022-03-08_alphafold-gpt-3-and-how-to-augment-intelligence-with-ai-pt-2/illustration-382d26a18fb7.webp",
+    "backdrop": "/assets/img/articles/2022-03-08_alphafold-gpt-3-and-how-to-augment-intelligence-with-ai-pt-2/backdrop-382d26a18fb7.webp",
+    "imageAlt": "A tunnel of rotating square frames among connected points of light."
   },
   {
     "category": "technology",
@@ -2240,7 +2638,10 @@ window.PRESENCE_NEWS = [
     "readingTime": "12 min read",
     "url": "/articles/2022-03-07_alphafold-gpt-3-and-how-to-augment-intelligence-with-ai/",
     "promotable": true,
-    "thumbnail": "/assets/img/articles/2022-03-07_alphafold-gpt-3-and-how-to-augment-intelligence-with-ai/images/01_a99216b5.webp"
+    "thumbnail": "/assets/img/articles/2022-03-07_alphafold-gpt-3-and-how-to-augment-intelligence-with-ai/thumbnail-89e30fc915a7.webp",
+    "image": "/assets/img/articles/2022-03-07_alphafold-gpt-3-and-how-to-augment-intelligence-with-ai/illustration-89e30fc915a7.webp",
+    "backdrop": "/assets/img/articles/2022-03-07_alphafold-gpt-3-and-how-to-augment-intelligence-with-ai/backdrop-89e30fc915a7.webp",
+    "imageAlt": "A metallic double helix amid waves of fine lines."
   },
   {
     "category": "companies",
@@ -2252,7 +2653,10 @@ window.PRESENCE_NEWS = [
     "readingTime": "16 min read",
     "url": "/articles/2022-03-02_a-decade-of-deep-learning-ai-startup/",
     "promotable": true,
-    "thumbnail": "/assets/img/articles/2022-03-02_a-decade-of-deep-learning-ai-startup/images/01_c5c0cd5a.webp"
+    "thumbnail": "/assets/img/articles/2022-03-02_a-decade-of-deep-learning-ai-startup/thumbnail-8ef1eeef0d8d.webp",
+    "image": "/assets/img/articles/2022-03-02_a-decade-of-deep-learning-ai-startup/illustration-8ef1eeef0d8d.webp",
+    "backdrop": "/assets/img/articles/2022-03-02_a-decade-of-deep-learning-ai-startup/backdrop-8ef1eeef0d8d.webp",
+    "imageAlt": "A graphics processor and its circuitry above a city skyline."
   },
   {
     "category": "technology",
@@ -2264,7 +2668,10 @@ window.PRESENCE_NEWS = [
     "readingTime": "2 min read",
     "url": "/articles/2022-02-23_announcing-search-new-host-the-a16z-podcast/",
     "promotable": true,
-    "thumbnail": "/assets/img/articles/2022-02-23_announcing-search-new-host-the-a16z-podcast/images/01_b9d507b7.webp"
+    "thumbnail": "/assets/img/articles/2022-02-23_announcing-search-new-host-the-a16z-podcast/thumbnail-4491a193a8bc.webp",
+    "image": "/assets/img/articles/2022-02-23_announcing-search-new-host-the-a16z-podcast/illustration-4491a193a8bc.webp",
+    "backdrop": "/assets/img/articles/2022-02-23_announcing-search-new-host-the-a16z-podcast/backdrop-4491a193a8bc.webp",
+    "imageAlt": "A three-dimensional sound wave in front of a dark circular field."
   },
   {
     "category": "crypto",
@@ -2276,7 +2683,10 @@ window.PRESENCE_NEWS = [
     "readingTime": "11 min read",
     "url": "/articles/2022-02-18_missing-link-web2-web3-custody-wallets/",
     "promotable": true,
-    "thumbnail": "/assets/img/articles/2022-02-18_missing-link-web2-web3-custody-wallets/images/01_b3f55aaf.webp"
+    "thumbnail": "/assets/img/articles/2022-02-18_missing-link-web2-web3-custody-wallets/thumbnail-8b6a3e048d20.webp",
+    "image": "/assets/img/articles/2022-02-18_missing-link-web2-web3-custody-wallets/illustration-8b6a3e048d20.webp",
+    "backdrop": "/assets/img/articles/2022-02-18_missing-link-web2-web3-custody-wallets/backdrop-8b6a3e048d20.webp",
+    "imageAlt": "The combination dial of a steel vault against a sweeping beam of light."
   },
   {
     "category": "technology",
@@ -2288,7 +2698,10 @@ window.PRESENCE_NEWS = [
     "readingTime": "12 min read",
     "url": "/articles/2022-02-17_sql-needs-software-libraries/",
     "promotable": true,
-    "thumbnail": "/assets/img/articles/2022-02-17_sql-needs-software-libraries/images/01_ee6343a9.webp"
+    "thumbnail": "/assets/img/articles/2022-02-17_sql-needs-software-libraries/thumbnail-c1ed23c91766.webp",
+    "image": "/assets/img/articles/2022-02-17_sql-needs-software-libraries/illustration-c1ed23c91766.webp",
+    "backdrop": "/assets/img/articles/2022-02-17_sql-needs-software-libraries/backdrop-c1ed23c91766.webp",
+    "imageAlt": "A stack of metallic data disks over a network of intersecting arcs."
   },
   {
     "category": "technology",
@@ -2300,7 +2713,10 @@ window.PRESENCE_NEWS = [
     "readingTime": "13 min read",
     "url": "/articles/2022-02-16_software-development-building-for-99-developers/",
     "promotable": true,
-    "thumbnail": "/assets/img/articles/2022-02-16_software-development-building-for-99-developers/images/01_346456aa.webp"
+    "thumbnail": "/assets/img/articles/2022-02-16_software-development-building-for-99-developers/thumbnail-35db375416e9.webp",
+    "image": "/assets/img/articles/2022-02-16_software-development-building-for-99-developers/illustration-35db375416e9.webp",
+    "backdrop": "/assets/img/articles/2022-02-16_software-development-building-for-99-developers/backdrop-35db375416e9.webp",
+    "imageAlt": "A floating cube made of smaller blocks inside a series of luminous orbits."
   },
   {
     "category": "companies",
@@ -2312,7 +2728,10 @@ window.PRESENCE_NEWS = [
     "readingTime": "5 min read",
     "url": "/articles/2022-02-14_what-replit-ceo-amjad-massad-reads/",
     "promotable": true,
-    "thumbnail": "/assets/img/articles/2022-02-14_what-replit-ceo-amjad-massad-reads/images/01_83012ecb.webp"
+    "thumbnail": "/assets/img/articles/2022-02-14_what-replit-ceo-amjad-massad-reads/thumbnail-5fd9bbf7bf30.webp",
+    "image": "/assets/img/articles/2022-02-14_what-replit-ceo-amjad-massad-reads/illustration-5fd9bbf7bf30.webp",
+    "backdrop": "/assets/img/articles/2022-02-14_what-replit-ceo-amjad-massad-reads/backdrop-5fd9bbf7bf30.webp",
+    "imageAlt": "A stack of clothbound books among connected points of light."
   },
   {
     "category": "companies",
@@ -2324,7 +2743,10 @@ window.PRESENCE_NEWS = [
     "readingTime": "10 min read",
     "url": "/articles/2022-02-11_ai-ml-foundation-models-for-the-rest-of-us/",
     "promotable": true,
-    "thumbnail": "/assets/img/articles/2022-02-11_ai-ml-foundation-models-for-the-rest-of-us/images/01_e3a8bd41.webp"
+    "thumbnail": "/assets/img/articles/2022-02-11_ai-ml-foundation-models-for-the-rest-of-us/thumbnail-3e6533a45d29.webp",
+    "image": "/assets/img/articles/2022-02-11_ai-ml-foundation-models-for-the-rest-of-us/illustration-3e6533a45d29.webp",
+    "backdrop": "/assets/img/articles/2022-02-11_ai-ml-foundation-models-for-the-rest-of-us/backdrop-3e6533a45d29.webp",
+    "imageAlt": "A lattice of connected spheres against a dark field of candlesticks."
   },
   {
     "category": "crypto",
@@ -2336,7 +2758,10 @@ window.PRESENCE_NEWS = [
     "readingTime": "10 min read",
     "url": "/articles/2022-02-09_what-is-decentralized-science-aka-desci/",
     "promotable": true,
-    "thumbnail": "/assets/img/articles/2022-02-09_what-is-decentralized-science-aka-desci/images/01_24fc1506.webp"
+    "thumbnail": "/assets/img/articles/2022-02-09_what-is-decentralized-science-aka-desci/thumbnail-a92ecf61e5b9.webp",
+    "image": "/assets/img/articles/2022-02-09_what-is-decentralized-science-aka-desci/illustration-a92ecf61e5b9.webp",
+    "backdrop": "/assets/img/articles/2022-02-09_what-is-decentralized-science-aka-desci/backdrop-a92ecf61e5b9.webp",
+    "imageAlt": "An atom with crossing orbital rings in front of a dark circular field."
   },
   {
     "category": "crypto",
@@ -2348,7 +2773,10 @@ window.PRESENCE_NEWS = [
     "readingTime": "26 min read",
     "url": "/articles/2022-02-04_go-to-market-in-web3/",
     "promotable": true,
-    "thumbnail": "/assets/img/articles/2022-02-04_go-to-market-in-web3/images/01_054d4ea4.webp"
+    "thumbnail": "/assets/img/articles/2022-02-04_go-to-market-in-web3/thumbnail-689495df682b.webp",
+    "image": "/assets/img/articles/2022-02-04_go-to-market-in-web3/illustration-689495df682b.webp",
+    "backdrop": "/assets/img/articles/2022-02-04_go-to-market-in-web3/backdrop-689495df682b.webp",
+    "imageAlt": "A sphere at the top of a floating staircase inside a series of luminous orbits."
   },
   {
     "category": "technology",
@@ -2360,7 +2788,10 @@ window.PRESENCE_NEWS = [
     "readingTime": "16 min read",
     "url": "/articles/2022-01-28_excel-in-tech-without-learning-to-code/",
     "promotable": true,
-    "thumbnail": "/assets/img/articles/2022-01-28_excel-in-tech-without-learning-to-code/images/01_d8be9208.webp"
+    "thumbnail": "/assets/img/articles/2022-01-28_excel-in-tech-without-learning-to-code/thumbnail-a8a37f875865.webp",
+    "image": "/assets/img/articles/2022-01-28_excel-in-tech-without-learning-to-code/illustration-a8a37f875865.webp",
+    "backdrop": "/assets/img/articles/2022-01-28_excel-in-tech-without-learning-to-code/backdrop-a8a37f875865.webp",
+    "imageAlt": "A compass with a two-tone needle above a city skyline."
   },
   {
     "category": "crypto",
@@ -2372,7 +2803,10 @@ window.PRESENCE_NEWS = [
     "readingTime": "14 min read",
     "url": "/articles/2022-01-13_defi-gives-financial-privacy-will-regulation-take-it-away/",
     "promotable": true,
-    "thumbnail": "/assets/img/articles/2022-01-13_defi-gives-financial-privacy-will-regulation-take-it-away/images/01_20500885.webp"
+    "thumbnail": "/assets/img/articles/2022-01-13_defi-gives-financial-privacy-will-regulation-take-it-away/thumbnail-2f145b345deb.webp",
+    "image": "/assets/img/articles/2022-01-13_defi-gives-financial-privacy-will-regulation-take-it-away/illustration-2f145b345deb.webp",
+    "backdrop": "/assets/img/articles/2022-01-13_defi-gives-financial-privacy-will-regulation-take-it-away/backdrop-2f145b345deb.webp",
+    "imageAlt": "A steel padlock against a layered mountain landscape."
   },
   {
     "category": "technology",
@@ -2384,7 +2818,10 @@ window.PRESENCE_NEWS = [
     "readingTime": "10 min read",
     "url": "/articles/2022-01-11_automated-design-apps-design-systems/",
     "promotable": true,
-    "thumbnail": "/assets/img/articles/2022-01-11_automated-design-apps-design-systems/images/01_7a2fce57.webp"
+    "thumbnail": "/assets/img/articles/2022-01-11_automated-design-apps-design-systems/thumbnail-36a20397a731.webp",
+    "image": "/assets/img/articles/2022-01-11_automated-design-apps-design-systems/illustration-36a20397a731.webp",
+    "backdrop": "/assets/img/articles/2022-01-11_automated-design-apps-design-systems/backdrop-36a20397a731.webp",
+    "imageAlt": "A tunnel of rotating square frames over a network of intersecting arcs."
   },
   {
     "category": "crypto",
@@ -2396,7 +2833,10 @@ window.PRESENCE_NEWS = [
     "readingTime": "18 min read",
     "url": "/articles/2021-12-17_the-future-of-work-daos-crypto-networks/",
     "promotable": true,
-    "thumbnail": "/assets/img/articles/2021-12-17_the-future-of-work-daos-crypto-networks/images/01_4c6ec68a.webp"
+    "thumbnail": "/assets/img/articles/2021-12-17_the-future-of-work-daos-crypto-networks/thumbnail-4e918e2c7d31.webp",
+    "image": "/assets/img/articles/2021-12-17_the-future-of-work-daos-crypto-networks/illustration-4e918e2c7d31.webp",
+    "backdrop": "/assets/img/articles/2021-12-17_the-future-of-work-daos-crypto-networks/backdrop-4e918e2c7d31.webp",
+    "imageAlt": "Stacks of gold and silver coins among connected points of light."
   },
   {
     "category": "crypto",
@@ -2408,7 +2848,10 @@ window.PRESENCE_NEWS = [
     "readingTime": "3 min read",
     "url": "/articles/2021-12-09_the-web3-playbook-using-token-incentives-to-bootstrap-new-networks/",
     "promotable": true,
-    "thumbnail": "/assets/img/articles/2021-12-09_the-web3-playbook-using-token-incentives-to-bootstrap-new-networks/images/01_00fa94ae.webp"
+    "thumbnail": "/assets/img/articles/2021-12-09_the-web3-playbook-using-token-incentives-to-bootstrap-new-networks/thumbnail-fecb571777bb.webp",
+    "image": "/assets/img/articles/2021-12-09_the-web3-playbook-using-token-incentives-to-bootstrap-new-networks/illustration-fecb571777bb.webp",
+    "backdrop": "/assets/img/articles/2021-12-09_the-web3-playbook-using-token-incentives-to-bootstrap-new-networks/backdrop-fecb571777bb.webp",
+    "imageAlt": "A lattice of connected spheres above a range of hills."
   },
   {
     "category": "companies",
@@ -2420,7 +2863,10 @@ window.PRESENCE_NEWS = [
     "readingTime": "17 min read",
     "url": "/articles/2021-12-08_equity-compensation-in-tech/",
     "promotable": true,
-    "thumbnail": "/assets/img/articles/2021-12-08_equity-compensation-in-tech/images/01_a91f82fa.webp"
+    "thumbnail": "/assets/img/articles/2021-12-08_equity-compensation-in-tech/thumbnail-c345a3e372d2.webp",
+    "image": "/assets/img/articles/2021-12-08_equity-compensation-in-tech/illustration-c345a3e372d2.webp",
+    "backdrop": "/assets/img/articles/2021-12-08_equity-compensation-in-tech/backdrop-c345a3e372d2.webp",
+    "imageAlt": "A row of rising metallic bars against a layered mountain landscape."
   },
   {
     "category": "crypto",
@@ -2432,7 +2878,10 @@ window.PRESENCE_NEWS = [
     "readingTime": "9 min read",
     "url": "/articles/2021-11-20_dao-canon/",
     "promotable": true,
-    "thumbnail": "/assets/img/articles/2021-11-20_dao-canon/images/presence-web3-community-5632ab8882.jpg"
+    "thumbnail": "/assets/img/articles/2021-11-20_dao-canon/thumbnail-dab81ea4e5d8.webp",
+    "image": "/assets/img/articles/2021-11-20_dao-canon/illustration-dab81ea4e5d8.webp",
+    "backdrop": "/assets/img/articles/2021-11-20_dao-canon/backdrop-dab81ea4e5d8.webp",
+    "imageAlt": "A stack of clothbound books inside a series of luminous orbits."
   },
   {
     "category": "crypto",
@@ -2444,7 +2893,10 @@ window.PRESENCE_NEWS = [
     "readingTime": "11 min read",
     "url": "/articles/2021-11-18_decentralized-identity-on-chain-reputation/",
     "promotable": true,
-    "thumbnail": "/assets/img/articles/2021-11-18_decentralized-identity-on-chain-reputation/images/01_820fcbcd.webp"
+    "thumbnail": "/assets/img/articles/2021-11-18_decentralized-identity-on-chain-reputation/thumbnail-46d02eb0518c.webp",
+    "image": "/assets/img/articles/2021-11-18_decentralized-identity-on-chain-reputation/illustration-46d02eb0518c.webp",
+    "backdrop": "/assets/img/articles/2021-11-18_decentralized-identity-on-chain-reputation/backdrop-46d02eb0518c.webp",
+    "imageAlt": "A floating identity card amid waves of fine lines."
   },
   {
     "category": "crypto",
@@ -2456,7 +2908,10 @@ window.PRESENCE_NEWS = [
     "readingTime": "17 min read",
     "url": "/articles/2021-11-16_blockchain-networks-and-the-human-factor-how-to-know-whether-theyre-accessible/",
     "promotable": true,
-    "thumbnail": "/assets/img/articles/2021-11-16_blockchain-networks-and-the-human-factor-how-to-know-whether-theyre-accessible/images/01_e09aa8fb.webp"
+    "thumbnail": "/assets/img/articles/2021-11-16_blockchain-networks-and-the-human-factor-how-to-know-whether-theyre-accessible/thumbnail-55cbb487cb9c.webp",
+    "image": "/assets/img/articles/2021-11-16_blockchain-networks-and-the-human-factor-how-to-know-whether-theyre-accessible/illustration-55cbb487cb9c.webp",
+    "backdrop": "/assets/img/articles/2021-11-16_blockchain-networks-and-the-human-factor-how-to-know-whether-theyre-accessible/backdrop-55cbb487cb9c.webp",
+    "imageAlt": "A magnifying glass over a network of intersecting arcs."
   },
   {
     "category": "technology",
@@ -2468,7 +2923,10 @@ window.PRESENCE_NEWS = [
     "readingTime": "9 min read",
     "url": "/articles/2021-11-10_creator-economy-levels/",
     "promotable": true,
-    "thumbnail": "/assets/img/articles/2021-11-10_creator-economy-levels/images/01_a5704363.webp"
+    "thumbnail": "/assets/img/articles/2021-11-10_creator-economy-levels/thumbnail-821c84d117f8.webp",
+    "image": "/assets/img/articles/2021-11-10_creator-economy-levels/illustration-821c84d117f8.webp",
+    "backdrop": "/assets/img/articles/2021-11-10_creator-economy-levels/backdrop-821c84d117f8.webp",
+    "imageAlt": "A sphere at the top of a floating staircase in front of a dark circular field."
   },
   {
     "category": "technology",
@@ -2480,7 +2938,10 @@ window.PRESENCE_NEWS = [
     "readingTime": "9 min read",
     "url": "/articles/2021-11-04_web-browser-for-kids/",
     "promotable": true,
-    "thumbnail": "/assets/img/articles/2021-11-04_web-browser-for-kids/images/01_b9f1df76.webp"
+    "thumbnail": "/assets/img/articles/2021-11-04_web-browser-for-kids/thumbnail-ab3f012904bb.webp",
+    "image": "/assets/img/articles/2021-11-04_web-browser-for-kids/illustration-ab3f012904bb.webp",
+    "backdrop": "/assets/img/articles/2021-11-04_web-browser-for-kids/backdrop-ab3f012904bb.webp",
+    "imageAlt": "A tunnel of rotating square frames above a range of hills."
   },
   {
     "category": "crypto",
@@ -2492,7 +2953,10 @@ window.PRESENCE_NEWS = [
     "readingTime": "20 min read",
     "url": "/articles/2021-11-03_building-and-running-a-dao-why-governance-matters/",
     "promotable": true,
-    "thumbnail": "/assets/img/articles/2021-11-03_building-and-running-a-dao-why-governance-matters/images/01_f8666a85.webp"
+    "thumbnail": "/assets/img/articles/2021-11-03_building-and-running-a-dao-why-governance-matters/thumbnail-9c1c36ea74bc.webp",
+    "image": "/assets/img/articles/2021-11-03_building-and-running-a-dao-why-governance-matters/illustration-9c1c36ea74bc.webp",
+    "backdrop": "/assets/img/articles/2021-11-03_building-and-running-a-dao-why-governance-matters/backdrop-9c1c36ea74bc.webp",
+    "imageAlt": "A classical columned facade among connected points of light."
   },
   {
     "category": "companies",
@@ -2504,7 +2968,10 @@ window.PRESENCE_NEWS = [
     "readingTime": "11 min read",
     "url": "/articles/2021-10-28_creator-platforms-neglect-the-sell/",
     "promotable": true,
-    "thumbnail": "/assets/img/articles/2021-10-28_creator-platforms-neglect-the-sell/images/01_1b741fae.webp"
+    "thumbnail": "/assets/img/articles/2021-10-28_creator-platforms-neglect-the-sell/thumbnail-66366e0cc26a.webp",
+    "image": "/assets/img/articles/2021-10-28_creator-platforms-neglect-the-sell/illustration-66366e0cc26a.webp",
+    "backdrop": "/assets/img/articles/2021-10-28_creator-platforms-neglect-the-sell/backdrop-66366e0cc26a.webp",
+    "imageAlt": "A grooved vinyl record against a bright disk."
   },
   {
     "category": "technology",
@@ -2516,7 +2983,10 @@ window.PRESENCE_NEWS = [
     "readingTime": "8 min read",
     "url": "/articles/2021-10-19_strategy-behind-china-tech/",
     "promotable": true,
-    "thumbnail": "/assets/img/articles/2021-10-19_strategy-behind-china-tech/images/01_1ddf2980.webp"
+    "thumbnail": "/assets/img/articles/2021-10-19_strategy-behind-china-tech/thumbnail-c0529d74d568.webp",
+    "image": "/assets/img/articles/2021-10-19_strategy-behind-china-tech/illustration-c0529d74d568.webp",
+    "backdrop": "/assets/img/articles/2021-10-19_strategy-behind-china-tech/backdrop-c0529d74d568.webp",
+    "imageAlt": "A group of high-rise buildings in front of a dark circular field."
   },
   {
     "category": "crypto",
@@ -2528,7 +2998,10 @@ window.PRESENCE_NEWS = [
     "readingTime": "3 min read",
     "url": "/articles/2021-10-13_tokens-are-a-new-digital-primitive/",
     "promotable": true,
-    "thumbnail": "/assets/img/articles/2021-10-13_tokens-are-a-new-digital-primitive/images/presence-chris-dixon-tokens-fa62229bb5.jpg"
+    "thumbnail": "/assets/img/articles/2021-10-13_tokens-are-a-new-digital-primitive/thumbnail-b8063f98a136.webp",
+    "image": "/assets/img/articles/2021-10-13_tokens-are-a-new-digital-primitive/illustration-b8063f98a136.webp",
+    "backdrop": "/assets/img/articles/2021-10-13_tokens-are-a-new-digital-primitive/backdrop-b8063f98a136.webp",
+    "imageAlt": "A cut gemstone among connected points of light."
   },
   {
     "category": "crypto",
@@ -2540,7 +3013,10 @@ window.PRESENCE_NEWS = [
     "readingTime": "9 min read",
     "url": "/articles/2021-10-12_the-world-needs-a-new-protocol-for-global-travel/",
     "promotable": true,
-    "thumbnail": "/assets/img/articles/2021-10-12_the-world-needs-a-new-protocol-for-global-travel/images/01_d35a2a61.webp"
+    "thumbnail": "/assets/img/articles/2021-10-12_the-world-needs-a-new-protocol-for-global-travel/thumbnail-9d3a433838c2.webp",
+    "image": "/assets/img/articles/2021-10-12_the-world-needs-a-new-protocol-for-global-travel/illustration-9d3a433838c2.webp",
+    "backdrop": "/assets/img/articles/2021-10-12_the-world-needs-a-new-protocol-for-global-travel/backdrop-9d3a433838c2.webp",
+    "imageAlt": "A planet surrounded by smaller worlds against a layered mountain landscape."
   },
   {
     "category": "technology",
@@ -2552,7 +3028,10 @@ window.PRESENCE_NEWS = [
     "readingTime": "10 min read",
     "url": "/articles/2021-10-08_software-style-over-branding/",
     "promotable": true,
-    "thumbnail": "/assets/img/articles/2021-10-08_software-style-over-branding/images/presence-software-style-79bcc6034d.jpg"
+    "thumbnail": "/assets/img/articles/2021-10-08_software-style-over-branding/thumbnail-65639bf130f4.webp",
+    "image": "/assets/img/articles/2021-10-08_software-style-over-branding/illustration-65639bf130f4.webp",
+    "backdrop": "/assets/img/articles/2021-10-08_software-style-over-branding/backdrop-65639bf130f4.webp",
+    "imageAlt": "A floating identity card over a network of intersecting arcs."
   },
   {
     "category": "crypto",
@@ -2564,7 +3043,10 @@ window.PRESENCE_NEWS = [
     "readingTime": "3 min read",
     "url": "/articles/2021-10-07_why-web3-matters/",
     "promotable": true,
-    "thumbnail": "/assets/img/articles/2021-10-07_why-web3-matters/images/01_850217d3.webp"
+    "thumbnail": "/assets/img/articles/2021-10-07_why-web3-matters/thumbnail-2427ddb5eb71.webp",
+    "image": "/assets/img/articles/2021-10-07_why-web3-matters/illustration-2427ddb5eb71.webp",
+    "backdrop": "/assets/img/articles/2021-10-07_why-web3-matters/backdrop-2427ddb5eb71.webp",
+    "imageAlt": "A lattice of connected spheres against a bright disk."
   },
   {
     "category": "companies",
@@ -2576,7 +3058,10 @@ window.PRESENCE_NEWS = [
     "readingTime": "22 min read",
     "url": "/articles/2021-10-05_music-copyright-ugc/",
     "promotable": true,
-    "thumbnail": "/assets/img/articles/2021-10-05_music-copyright-ugc/images/01_f7d3e735.webp"
+    "thumbnail": "/assets/img/articles/2021-10-05_music-copyright-ugc/thumbnail-78716c9e1e3d.webp",
+    "image": "/assets/img/articles/2021-10-05_music-copyright-ugc/illustration-78716c9e1e3d.webp",
+    "backdrop": "/assets/img/articles/2021-10-05_music-copyright-ugc/backdrop-78716c9e1e3d.webp",
+    "imageAlt": "A grooved vinyl record amid waves of fine lines."
   },
   {
     "category": "crypto",
@@ -2588,7 +3073,10 @@ window.PRESENCE_NEWS = [
     "readingTime": "15 min read",
     "url": "/articles/2021-09-30_reputation-based-systems/",
     "promotable": true,
-    "thumbnail": "/assets/img/articles/2021-09-30_reputation-based-systems/images/01_6a5efb7f.webp"
+    "thumbnail": "/assets/img/articles/2021-09-30_reputation-based-systems/thumbnail-aab1d23bab94.webp",
+    "image": "/assets/img/articles/2021-09-30_reputation-based-systems/illustration-aab1d23bab94.webp",
+    "backdrop": "/assets/img/articles/2021-09-30_reputation-based-systems/backdrop-aab1d23bab94.webp",
+    "imageAlt": "An arrow at the center of a target inside a series of luminous orbits."
   },
   {
     "category": "crypto",
@@ -2600,7 +3088,10 @@ window.PRESENCE_NEWS = [
     "readingTime": "10 min read",
     "url": "/articles/2021-09-27_stablecoins-stability-and-financial-inclusion/",
     "promotable": true,
-    "thumbnail": "/assets/img/presence-editorial-cover-23d892572b.jpg"
+    "thumbnail": "/assets/img/articles/2021-09-27_stablecoins-stability-and-financial-inclusion/thumbnail-8d2afb48b016.webp",
+    "image": "/assets/img/articles/2021-09-27_stablecoins-stability-and-financial-inclusion/illustration-8d2afb48b016.webp",
+    "backdrop": "/assets/img/articles/2021-09-27_stablecoins-stability-and-financial-inclusion/backdrop-8d2afb48b016.webp",
+    "imageAlt": "Stacks of gold and silver coins amid waves of fine lines."
   },
   {
     "category": "technology",
@@ -2612,7 +3103,10 @@ window.PRESENCE_NEWS = [
     "readingTime": "8 min read",
     "url": "/articles/2021-09-22_latin-america-creator-economy/",
     "promotable": true,
-    "thumbnail": "/assets/img/articles/2021-09-22_latin-america-creator-economy/images/01_f6a22bab.webp"
+    "thumbnail": "/assets/img/articles/2021-09-22_latin-america-creator-economy/thumbnail-dfd891f17b05.webp",
+    "image": "/assets/img/articles/2021-09-22_latin-america-creator-economy/illustration-dfd891f17b05.webp",
+    "backdrop": "/assets/img/articles/2021-09-22_latin-america-creator-economy/backdrop-dfd891f17b05.webp",
+    "imageAlt": "A three-dimensional sound wave above a city skyline."
   },
   {
     "category": "technology",
@@ -2624,7 +3118,10 @@ window.PRESENCE_NEWS = [
     "readingTime": "7 min read",
     "url": "/articles/2021-09-21_global-labs-pose-major-threat-heres-what-u-s-should-do/",
     "promotable": true,
-    "thumbnail": "/assets/img/articles/2021-09-21_global-labs-pose-major-threat-heres-what-u-s-should-do/images/01_dbc946e8.webp"
+    "thumbnail": "/assets/img/articles/2021-09-21_global-labs-pose-major-threat-heres-what-u-s-should-do/thumbnail-bbc7db4f55e7.webp",
+    "image": "/assets/img/articles/2021-09-21_global-labs-pose-major-threat-heres-what-u-s-should-do/illustration-bbc7db4f55e7.webp",
+    "backdrop": "/assets/img/articles/2021-09-21_global-labs-pose-major-threat-heres-what-u-s-should-do/backdrop-bbc7db4f55e7.webp",
+    "imageAlt": "A cluster of spheres around a central core over a network of intersecting arcs."
   },
   {
     "category": "technology",
@@ -2636,7 +3133,10 @@ window.PRESENCE_NEWS = [
     "readingTime": "7 min read",
     "url": "/articles/2021-09-15_economic-case-for-curbing-aging/",
     "promotable": true,
-    "thumbnail": "/assets/img/articles/2021-09-15_economic-case-for-curbing-aging/images/01_ad3b89d2.webp"
+    "thumbnail": "/assets/img/articles/2021-09-15_economic-case-for-curbing-aging/thumbnail-61da2ccf77fc.webp",
+    "image": "/assets/img/articles/2021-09-15_economic-case-for-curbing-aging/illustration-61da2ccf77fc.webp",
+    "backdrop": "/assets/img/articles/2021-09-15_economic-case-for-curbing-aging/backdrop-61da2ccf77fc.webp",
+    "imageAlt": "An atom with crossing orbital rings above a range of hills."
   },
   {
     "category": "crypto",
@@ -2648,7 +3148,10 @@ window.PRESENCE_NEWS = [
     "readingTime": "11 min read",
     "url": "/articles/2021-09-13_minimum-viable-participation-in-crypto-games-costs-accessibility/",
     "promotable": true,
-    "thumbnail": "/assets/img/articles/2021-09-13_minimum-viable-participation-in-crypto-games-costs-accessibility/images/01_a30eef8e.webp"
+    "thumbnail": "/assets/img/articles/2021-09-13_minimum-viable-participation-in-crypto-games-costs-accessibility/thumbnail-267e8d0af22a.webp",
+    "image": "/assets/img/articles/2021-09-13_minimum-viable-participation-in-crypto-games-costs-accessibility/illustration-267e8d0af22a.webp",
+    "backdrop": "/assets/img/articles/2021-09-13_minimum-viable-participation-in-crypto-games-costs-accessibility/backdrop-267e8d0af22a.webp",
+    "imageAlt": "A cut gemstone against a sweeping beam of light."
   },
   {
     "category": "technology",
@@ -2660,7 +3163,10 @@ window.PRESENCE_NEWS = [
     "readingTime": "10 min read",
     "url": "/articles/2021-09-08_virtual-therapy-distanced-intimacy/",
     "promotable": true,
-    "thumbnail": "/assets/img/articles/2021-09-08_virtual-therapy-distanced-intimacy/images/01_72111c48.webp"
+    "thumbnail": "/assets/img/articles/2021-09-08_virtual-therapy-distanced-intimacy/thumbnail-6a6ddf38be0c.webp",
+    "image": "/assets/img/articles/2021-09-08_virtual-therapy-distanced-intimacy/illustration-6a6ddf38be0c.webp",
+    "backdrop": "/assets/img/articles/2021-09-08_virtual-therapy-distanced-intimacy/backdrop-6a6ddf38be0c.webp",
+    "imageAlt": "A circle of reflective game pieces inside a series of luminous orbits."
   },
   {
     "category": "technology",
@@ -2672,7 +3178,10 @@ window.PRESENCE_NEWS = [
     "readingTime": "28 min read",
     "url": "/articles/2021-09-08_why-california-burns-the-facts-behind-the-flames/",
     "promotable": true,
-    "thumbnail": "/assets/img/articles/2021-09-08_why-california-burns-the-facts-behind-the-flames/images/01_d2a71786.webp"
+    "thumbnail": "/assets/img/articles/2021-09-08_why-california-burns-the-facts-behind-the-flames/thumbnail-d7a63f610b53.webp",
+    "image": "/assets/img/articles/2021-09-08_why-california-burns-the-facts-behind-the-flames/illustration-d7a63f610b53.webp",
+    "backdrop": "/assets/img/articles/2021-09-08_why-california-burns-the-facts-behind-the-flames/backdrop-d7a63f610b53.webp",
+    "imageAlt": "Smoke and embers rising among silhouetted California redwoods."
   },
   {
     "category": "technology",
@@ -2684,7 +3193,10 @@ window.PRESENCE_NEWS = [
     "readingTime": "19 min read",
     "url": "/articles/2021-09-08_the-case-for-developer-experience/",
     "promotable": true,
-    "thumbnail": "/assets/img/articles/2021-09-08_the-case-for-developer-experience/images/01_eddba2f3.webp"
+    "thumbnail": "/assets/img/articles/2021-09-08_the-case-for-developer-experience/thumbnail-f7a57463b3dc.webp",
+    "image": "/assets/img/articles/2021-09-08_the-case-for-developer-experience/illustration-f7a57463b3dc.webp",
+    "backdrop": "/assets/img/articles/2021-09-08_the-case-for-developer-experience/backdrop-f7a57463b3dc.webp",
+    "imageAlt": "A set of separated layers among connected points of light."
   },
   {
     "category": "technology",
@@ -2696,7 +3208,10 @@ window.PRESENCE_NEWS = [
     "readingTime": "13 min read",
     "url": "/articles/2021-09-08_esports-business-models/",
     "promotable": true,
-    "thumbnail": "/assets/img/articles/2021-09-08_esports-business-models/images/01_b9e818dc.webp"
+    "thumbnail": "/assets/img/articles/2021-09-08_esports-business-models/thumbnail-674fa54c68ae.webp",
+    "image": "/assets/img/articles/2021-09-08_esports-business-models/illustration-674fa54c68ae.webp",
+    "backdrop": "/assets/img/articles/2021-09-08_esports-business-models/backdrop-674fa54c68ae.webp",
+    "imageAlt": "A tunnel of rotating square frames against a bright disk."
   },
   {
     "category": "technology",
@@ -2708,7 +3223,10 @@ window.PRESENCE_NEWS = [
     "readingTime": "10 min read",
     "url": "/articles/2021-06-24_global-shipping-infrastructure-and-ever-given/",
     "promotable": true,
-    "thumbnail": "/assets/img/articles/2021-06-24_global-shipping-infrastructure-and-ever-given/images/presence-ryan-petersen-global-trade-2b1bd452ba.jpg"
+    "thumbnail": "/assets/img/articles/2021-06-24_global-shipping-infrastructure-and-ever-given/thumbnail-ed40df4c68aa.webp",
+    "image": "/assets/img/articles/2021-06-24_global-shipping-infrastructure-and-ever-given/illustration-ed40df4c68aa.webp",
+    "backdrop": "/assets/img/articles/2021-06-24_global-shipping-infrastructure-and-ever-given/backdrop-ed40df4c68aa.webp",
+    "imageAlt": "An aerial illustration of a container ship crossing a narrow canal between sand dunes."
   },
   {
     "category": "companies",
@@ -2720,7 +3238,10 @@ window.PRESENCE_NEWS = [
     "readingTime": "17 min read",
     "url": "/articles/2021-06-16_hybrid-anxiety-optimism-future-of-work/",
     "promotable": true,
-    "thumbnail": "/assets/img/articles/2021-06-16_hybrid-anxiety-optimism-future-of-work/images/02_eca0fa56.webp"
+    "thumbnail": "/assets/img/articles/2021-06-16_hybrid-anxiety-optimism-future-of-work/thumbnail-996292c77e0c.webp",
+    "image": "/assets/img/articles/2021-06-16_hybrid-anxiety-optimism-future-of-work/illustration-996292c77e0c.webp",
+    "backdrop": "/assets/img/articles/2021-06-16_hybrid-anxiety-optimism-future-of-work/backdrop-996292c77e0c.webp",
+    "imageAlt": "A group of high-rise buildings over a network of intersecting arcs."
   },
   {
     "category": "technology",
@@ -2732,7 +3253,10 @@ window.PRESENCE_NEWS = [
     "readingTime": "6 min read",
     "url": "/articles/2021-06-16_extinction-mining-ancient-innovation-future-solutions/",
     "promotable": true,
-    "thumbnail": "/assets/img/articles/2021-06-16_extinction-mining-ancient-innovation-future-solutions/images/01_d2a7fa4a.webp"
+    "thumbnail": "/assets/img/articles/2021-06-16_extinction-mining-ancient-innovation-future-solutions/thumbnail-a179cc41ef30.webp",
+    "image": "/assets/img/articles/2021-06-16_extinction-mining-ancient-innovation-future-solutions/illustration-a179cc41ef30.webp",
+    "backdrop": "/assets/img/articles/2021-06-16_extinction-mining-ancient-innovation-future-solutions/backdrop-a179cc41ef30.webp",
+    "imageAlt": "A metallic double helix above a range of hills."
   },
   {
     "category": "technology",
@@ -2744,7 +3268,10 @@ window.PRESENCE_NEWS = [
     "readingTime": "12 min read",
     "url": "/articles/2021-06-15_on-workplace-productivity/",
     "promotable": true,
-    "thumbnail": "/assets/img/articles/2021-06-15_on-workplace-productivity/images/01_12215207.webp"
+    "thumbnail": "/assets/img/articles/2021-06-15_on-workplace-productivity/thumbnail-e126bc5c7e08.webp",
+    "image": "/assets/img/articles/2021-06-15_on-workplace-productivity/illustration-e126bc5c7e08.webp",
+    "backdrop": "/assets/img/articles/2021-06-15_on-workplace-productivity/backdrop-e126bc5c7e08.webp",
+    "imageAlt": "An arrow at the center of a target among connected points of light."
   },
   {
     "category": "technology",
@@ -2756,7 +3283,10 @@ window.PRESENCE_NEWS = [
     "readingTime": "21 min read",
     "url": "/articles/2021-06-15_marshall-plan-to-solve-global-vaccine-shortfall/",
     "promotable": true,
-    "thumbnail": "/assets/img/articles/2021-06-15_marshall-plan-to-solve-global-vaccine-shortfall/images/02_66364f38.webp"
+    "thumbnail": "/assets/img/articles/2021-06-15_marshall-plan-to-solve-global-vaccine-shortfall/thumbnail-69beeb919990.webp",
+    "image": "/assets/img/articles/2021-06-15_marshall-plan-to-solve-global-vaccine-shortfall/illustration-69beeb919990.webp",
+    "backdrop": "/assets/img/articles/2021-06-15_marshall-plan-to-solve-global-vaccine-shortfall/backdrop-69beeb919990.webp",
+    "imageAlt": "A cluster of spheres around a central core against a bright disk."
   },
   {
     "category": "technology",
@@ -2768,7 +3298,10 @@ window.PRESENCE_NEWS = [
     "readingTime": "15 min read",
     "url": "/articles/2021-06-15_cohort-based-courses/",
     "promotable": true,
-    "thumbnail": "/assets/img/articles/2021-06-15_cohort-based-courses/images/01_649b8425.webp"
+    "thumbnail": "/assets/img/articles/2021-06-15_cohort-based-courses/thumbnail-b0bb03882a69.webp",
+    "image": "/assets/img/articles/2021-06-15_cohort-based-courses/illustration-b0bb03882a69.webp",
+    "backdrop": "/assets/img/articles/2021-06-15_cohort-based-courses/backdrop-b0bb03882a69.webp",
+    "imageAlt": "A stack of clothbound books amid waves of fine lines."
   },
   {
     "category": "crypto",
@@ -2780,7 +3313,10 @@ window.PRESENCE_NEWS = [
     "readingTime": "14 min read",
     "url": "/articles/2021-06-15_what-is-decentralized-finance/",
     "promotable": true,
-    "thumbnail": "/assets/img/articles/2021-06-15_what-is-decentralized-finance/images/01_22f446ac.webp"
+    "thumbnail": "/assets/img/articles/2021-06-15_what-is-decentralized-finance/thumbnail-c3c8a2a8df95.webp",
+    "image": "/assets/img/articles/2021-06-15_what-is-decentralized-finance/illustration-c3c8a2a8df95.webp",
+    "backdrop": "/assets/img/articles/2021-06-15_what-is-decentralized-finance/backdrop-c3c8a2a8df95.webp",
+    "imageAlt": "A floating cube made of smaller blocks over a stylized market chart."
   },
   {
     "category": "technology",
@@ -2792,7 +3328,10 @@ window.PRESENCE_NEWS = [
     "readingTime": "9 min read",
     "url": "/articles/2021-06-15_law-as-code/",
     "promotable": true,
-    "thumbnail": "/assets/img/articles/2021-06-15_law-as-code/images/presence-law-as-code-b90f016048.jpg"
+    "thumbnail": "/assets/img/articles/2021-06-15_law-as-code/thumbnail-6373dc265404.webp",
+    "image": "/assets/img/articles/2021-06-15_law-as-code/illustration-6373dc265404.webp",
+    "backdrop": "/assets/img/articles/2021-06-15_law-as-code/backdrop-6373dc265404.webp",
+    "imageAlt": "A classical columned facade inside a series of luminous orbits."
   },
   {
     "category": "companies",
@@ -2805,7 +3344,10 @@ window.PRESENCE_NEWS = [
     "url": "/articles/2026-09-09_north-star-metrics/",
     "promotable": true,
     "republishedDate": "2026-09-09",
-    "thumbnail": "/assets/img/articles/2021-06-15_north-star-metrics/images/01_391466f5.webp"
+    "thumbnail": "/assets/img/articles/2026-09-09_north-star-metrics/thumbnail-faa73f518585.webp",
+    "image": "/assets/img/articles/2026-09-09_north-star-metrics/illustration-faa73f518585.webp",
+    "backdrop": "/assets/img/articles/2026-09-09_north-star-metrics/backdrop-faa73f518585.webp",
+    "imageAlt": "A compass with a two-tone needle over a stylized market chart."
   },
   {
     "category": "crypto",
@@ -2817,7 +3359,10 @@ window.PRESENCE_NEWS = [
     "readingTime": "8 min read",
     "url": "/articles/2021-06-15_creator-tokens-and-community-tokens/",
     "promotable": true,
-    "thumbnail": "/assets/img/articles/2021-06-15_creator-tokens-and-community-tokens/images/01_8d18edfc.webp"
+    "thumbnail": "/assets/img/articles/2021-06-15_creator-tokens-and-community-tokens/thumbnail-5091eb92cd41.webp",
+    "image": "/assets/img/articles/2021-06-15_creator-tokens-and-community-tokens/illustration-5091eb92cd41.webp",
+    "backdrop": "/assets/img/articles/2021-06-15_creator-tokens-and-community-tokens/backdrop-5091eb92cd41.webp",
+    "imageAlt": "Stacks of gold and silver coins over a network of intersecting arcs."
   },
   {
     "category": "crypto",
@@ -2829,7 +3374,10 @@ window.PRESENCE_NEWS = [
     "readingTime": "16 min read",
     "url": "/articles/2021-06-15_crypto-and-community-owned-characters/",
     "promotable": true,
-    "thumbnail": "/assets/img/articles/2021-06-15_crypto-and-community-owned-characters/images/01_fc9fbb13.webp"
+    "thumbnail": "/assets/img/articles/2021-06-15_crypto-and-community-owned-characters/thumbnail-162821c5fa51.webp",
+    "image": "/assets/img/articles/2021-06-15_crypto-and-community-owned-characters/illustration-162821c5fa51.webp",
+    "backdrop": "/assets/img/articles/2021-06-15_crypto-and-community-owned-characters/backdrop-162821c5fa51.webp",
+    "imageAlt": "A planet surrounded by smaller worlds in front of a dark circular field."
   },
   {
     "category": "companies",
@@ -2841,7 +3389,10 @@ window.PRESENCE_NEWS = [
     "readingTime": "19 min read",
     "url": "/articles/2021-06-15_speculation-is-necessary-governments-can-help/",
     "promotable": true,
-    "thumbnail": "/assets/img/articles/2021-06-15_speculation-is-necessary-governments-can-help/images/02_092960a3.webp"
+    "thumbnail": "/assets/img/articles/2021-06-15_speculation-is-necessary-governments-can-help/thumbnail-af4665918a8c.webp",
+    "image": "/assets/img/articles/2021-06-15_speculation-is-necessary-governments-can-help/illustration-af4665918a8c.webp",
+    "backdrop": "/assets/img/articles/2021-06-15_speculation-is-necessary-governments-can-help/backdrop-af4665918a8c.webp",
+    "imageAlt": "A row of rising metallic bars over a network of intersecting arcs."
   },
   {
     "category": "technology",
@@ -2854,7 +3405,10 @@ window.PRESENCE_NEWS = [
     "url": "/articles/2026-09-09_product-thinking/",
     "promotable": true,
     "republishedDate": "2026-09-09",
-    "thumbnail": "/assets/img/presence-editorial-cover-23d892572b.jpg"
+    "thumbnail": "/assets/img/articles/2026-09-09_product-thinking/thumbnail-4ff2a9413e05.webp",
+    "image": "/assets/img/articles/2026-09-09_product-thinking/illustration-4ff2a9413e05.webp",
+    "backdrop": "/assets/img/articles/2026-09-09_product-thinking/backdrop-4ff2a9413e05.webp",
+    "imageAlt": "A compass with a two-tone needle against a bright disk."
   },
   {
     "category": "crypto",
@@ -2866,7 +3420,10 @@ window.PRESENCE_NEWS = [
     "readingTime": "17 min read",
     "url": "/articles/2021-06-15_a-taxonomy-of-tokens-distinctions-with-a-difference/",
     "promotable": true,
-    "thumbnail": "/assets/img/articles/2021-06-15_a-taxonomy-of-tokens-distinctions-with-a-difference/images/01_ca0e3d81.webp"
+    "thumbnail": "/assets/img/articles/2021-06-15_a-taxonomy-of-tokens-distinctions-with-a-difference/thumbnail-5b8a000aa204.webp",
+    "image": "/assets/img/articles/2021-06-15_a-taxonomy-of-tokens-distinctions-with-a-difference/illustration-5b8a000aa204.webp",
+    "backdrop": "/assets/img/articles/2021-06-15_a-taxonomy-of-tokens-distinctions-with-a-difference/backdrop-5b8a000aa204.webp",
+    "imageAlt": "Stacks of gold and silver coins inside a series of luminous orbits."
   },
   {
     "category": "companies",
@@ -2878,7 +3435,10 @@ window.PRESENCE_NEWS = [
     "readingTime": "15 min read",
     "url": "/articles/2021-06-15_community-e2-89-a0-marketing-why-we-need-go-to-community-not-just-go-to-market/",
     "promotable": true,
-    "thumbnail": "/assets/img/presence-editorial-cover-23d892572b.jpg"
+    "thumbnail": "/assets/img/articles/2021-06-15_community-e2-89-a0-marketing-why-we-need-go-to-community-not-just-go-to-market/thumbnail-64c66264e5b8.webp",
+    "image": "/assets/img/articles/2021-06-15_community-e2-89-a0-marketing-why-we-need-go-to-community-not-just-go-to-market/illustration-64c66264e5b8.webp",
+    "backdrop": "/assets/img/articles/2021-06-15_community-e2-89-a0-marketing-why-we-need-go-to-community-not-just-go-to-market/backdrop-64c66264e5b8.webp",
+    "imageAlt": "A circle of reflective game pieces against a layered mountain landscape."
   },
   {
     "category": "technology",
@@ -2890,7 +3450,10 @@ window.PRESENCE_NEWS = [
     "readingTime": "18 min read",
     "url": "/articles/2021-06-15_what-we-learned-doing-fast-grants/",
     "promotable": true,
-    "thumbnail": "/assets/img/articles/2021-06-15_what-we-learned-doing-fast-grants/images/01_1e44676e.webp"
+    "thumbnail": "/assets/img/articles/2021-06-15_what-we-learned-doing-fast-grants/thumbnail-c71993a162e8.webp",
+    "image": "/assets/img/articles/2021-06-15_what-we-learned-doing-fast-grants/illustration-c71993a162e8.webp",
+    "backdrop": "/assets/img/articles/2021-06-15_what-we-learned-doing-fast-grants/backdrop-c71993a162e8.webp",
+    "imageAlt": "An atom with crossing orbital rings over a network of intersecting arcs."
   },
   {
     "category": "technology",
@@ -2902,7 +3465,10 @@ window.PRESENCE_NEWS = [
     "readingTime": "10 min read",
     "url": "/articles/2021-06-15_the-world-game/",
     "promotable": true,
-    "thumbnail": "/assets/img/presence-editorial-cover-23d892572b.jpg"
+    "thumbnail": "/assets/img/articles/2021-06-15_the-world-game/thumbnail-a4ef5b1b7cf6.webp",
+    "image": "/assets/img/articles/2021-06-15_the-world-game/illustration-a4ef5b1b7cf6.webp",
+    "backdrop": "/assets/img/articles/2021-06-15_the-world-game/backdrop-a4ef5b1b7cf6.webp",
+    "imageAlt": "A planet surrounded by smaller worlds among connected points of light."
   },
   {
     "category": "technology",
@@ -2914,7 +3480,10 @@ window.PRESENCE_NEWS = [
     "readingTime": "11 min read",
     "url": "/articles/2021-06-15_fans-drive-hit-ips/",
     "promotable": true,
-    "thumbnail": "/assets/img/articles/2021-06-15_fans-drive-hit-ips/images/presence-game-controller-28c069454c.jpg"
+    "thumbnail": "/assets/img/articles/2021-06-15_fans-drive-hit-ips/thumbnail-77d5b926350b.webp",
+    "image": "/assets/img/articles/2021-06-15_fans-drive-hit-ips/illustration-77d5b926350b.webp",
+    "backdrop": "/assets/img/articles/2021-06-15_fans-drive-hit-ips/backdrop-77d5b926350b.webp",
+    "imageAlt": "A grooved vinyl record inside a series of luminous orbits."
   },
   {
     "category": "companies",
@@ -2926,7 +3495,10 @@ window.PRESENCE_NEWS = [
     "readingTime": "7 min read",
     "url": "/articles/2021-06-15_the-new-market-momentum-reading-the-technical-indicators/",
     "promotable": true,
-    "thumbnail": "/assets/img/articles/2021-06-15_the-new-market-momentum-reading-the-technical-indicators/images/02_0d794078.webp"
+    "thumbnail": "/assets/img/articles/2021-06-15_the-new-market-momentum-reading-the-technical-indicators/thumbnail-142dc0b25c41.webp",
+    "image": "/assets/img/articles/2021-06-15_the-new-market-momentum-reading-the-technical-indicators/illustration-142dc0b25c41.webp",
+    "backdrop": "/assets/img/articles/2021-06-15_the-new-market-momentum-reading-the-technical-indicators/backdrop-142dc0b25c41.webp",
+    "imageAlt": "A cluster of trading candlesticks amid waves of fine lines."
   },
   {
     "category": "crypto",
@@ -2938,7 +3510,10 @@ window.PRESENCE_NEWS = [
     "readingTime": "10 min read",
     "url": "/articles/2021-06-15_how-composability-unlocks-crypto-and-everything-else/",
     "promotable": true,
-    "thumbnail": "/assets/img/articles/2021-06-15_how-composability-unlocks-crypto-and-everything-else/images/01_3b498d15.webp"
+    "thumbnail": "/assets/img/articles/2021-06-15_how-composability-unlocks-crypto-and-everything-else/thumbnail-f77f766b21d5.webp",
+    "image": "/assets/img/articles/2021-06-15_how-composability-unlocks-crypto-and-everything-else/illustration-f77f766b21d5.webp",
+    "backdrop": "/assets/img/articles/2021-06-15_how-composability-unlocks-crypto-and-everything-else/backdrop-f77f766b21d5.webp",
+    "imageAlt": "A set of separated layers in front of a dark circular field."
   },
   {
     "category": "companies",
@@ -2950,7 +3525,10 @@ window.PRESENCE_NEWS = [
     "readingTime": "9 min read",
     "url": "/articles/2021-06-15_a-privacy-layer-for-the-web-can-change-everything/",
     "promotable": true,
-    "thumbnail": "/assets/img/presence-editorial-cover-23d892572b.jpg"
+    "thumbnail": "/assets/img/articles/2021-06-15_a-privacy-layer-for-the-web-can-change-everything/thumbnail-82cac0e1ed81.webp",
+    "image": "/assets/img/articles/2021-06-15_a-privacy-layer-for-the-web-can-change-everything/illustration-82cac0e1ed81.webp",
+    "backdrop": "/assets/img/articles/2021-06-15_a-privacy-layer-for-the-web-can-change-everything/backdrop-82cac0e1ed81.webp",
+    "imageAlt": "A steel padlock against a bright disk."
   },
   {
     "category": "technology",
@@ -2962,7 +3540,10 @@ window.PRESENCE_NEWS = [
     "readingTime": "10 min read",
     "url": "/articles/2021-06-15_well-behaved-bubbles-history-innovation/",
     "promotable": true,
-    "thumbnail": "/assets/img/articles/2021-06-15_well-behaved-bubbles-history-innovation/images/01_088e0075.webp"
+    "thumbnail": "/assets/img/articles/2021-06-15_well-behaved-bubbles-history-innovation/thumbnail-406ed36e775c.webp",
+    "image": "/assets/img/articles/2021-06-15_well-behaved-bubbles-history-innovation/illustration-406ed36e775c.webp",
+    "backdrop": "/assets/img/articles/2021-06-15_well-behaved-bubbles-history-innovation/backdrop-406ed36e775c.webp",
+    "imageAlt": "A cluster of spheres around a central core over a stylized market chart."
   },
   {
     "category": "technology",
@@ -2974,7 +3555,10 @@ window.PRESENCE_NEWS = [
     "readingTime": "12 min read",
     "url": "/articles/2021-06-15_publomics-replication-crisis/",
     "promotable": true,
-    "thumbnail": "/assets/img/presence-editorial-cover-23d892572b.jpg"
+    "thumbnail": "/assets/img/articles/2021-06-15_publomics-replication-crisis/thumbnail-324baa7eb540.webp",
+    "image": "/assets/img/articles/2021-06-15_publomics-replication-crisis/illustration-324baa7eb540.webp",
+    "backdrop": "/assets/img/articles/2021-06-15_publomics-replication-crisis/backdrop-324baa7eb540.webp",
+    "imageAlt": "A magnifying glass above a range of hills."
   },
   {
     "category": "technology",
@@ -2986,7 +3570,10 @@ window.PRESENCE_NEWS = [
     "readingTime": "7 min read",
     "url": "/articles/2021-06-15_the-silicon-in-silicon-valley-again/",
     "promotable": true,
-    "thumbnail": "/assets/img/presence-editorial-cover-23d892572b.jpg"
+    "thumbnail": "/assets/img/articles/2021-06-15_the-silicon-in-silicon-valley-again/thumbnail-c201db185795.webp",
+    "image": "/assets/img/articles/2021-06-15_the-silicon-in-silicon-valley-again/illustration-c201db185795.webp",
+    "backdrop": "/assets/img/articles/2021-06-15_the-silicon-in-silicon-valley-again/backdrop-c201db185795.webp",
+    "imageAlt": "A sphere at the top of a floating staircase against a bright disk."
   },
   {
     "category": "technology",
@@ -2998,7 +3585,10 @@ window.PRESENCE_NEWS = [
     "readingTime": "6 min read",
     "url": "/articles/2021-06-15_the-untapped-potential-of-subtraction/",
     "promotable": true,
-    "thumbnail": "/assets/img/presence-editorial-cover-23d892572b.jpg"
+    "thumbnail": "/assets/img/articles/2021-06-15_the-untapped-potential-of-subtraction/thumbnail-065745bb3b3a.webp",
+    "image": "/assets/img/articles/2021-06-15_the-untapped-potential-of-subtraction/illustration-065745bb3b3a.webp",
+    "backdrop": "/assets/img/articles/2021-06-15_the-untapped-potential-of-subtraction/backdrop-065745bb3b3a.webp",
+    "imageAlt": "A set of separated layers above a range of hills."
   },
   {
     "category": "technology",
@@ -3010,7 +3600,10 @@ window.PRESENCE_NEWS = [
     "readingTime": "9 min read",
     "url": "/articles/2021-06-15_the-creator-economy-for-gaming/",
     "promotable": true,
-    "thumbnail": "/assets/img/articles/2021-06-15_fans-drive-hit-ips/images/presence-game-controller-28c069454c.jpg"
+    "thumbnail": "/assets/img/articles/2021-06-15_the-creator-economy-for-gaming/thumbnail-59e3793664e0.webp",
+    "image": "/assets/img/articles/2021-06-15_the-creator-economy-for-gaming/illustration-59e3793664e0.webp",
+    "backdrop": "/assets/img/articles/2021-06-15_the-creator-economy-for-gaming/backdrop-59e3793664e0.webp",
+    "imageAlt": "A tunnel of rotating square frames amid waves of fine lines."
   },
   {
     "category": "crypto",
@@ -3022,7 +3615,10 @@ window.PRESENCE_NEWS = [
     "readingTime": "12 min read",
     "url": "/articles/2021-04-02_nft-canon/",
     "promotable": true,
-    "thumbnail": "/assets/img/presence-editorial-cover-23d892572b.jpg"
+    "thumbnail": "/assets/img/articles/2021-04-02_nft-canon/thumbnail-001ef2f47cd5.webp",
+    "image": "/assets/img/articles/2021-04-02_nft-canon/illustration-001ef2f47cd5.webp",
+    "backdrop": "/assets/img/articles/2021-04-02_nft-canon/backdrop-001ef2f47cd5.webp",
+    "imageAlt": "A cut gemstone over a network of intersecting arcs."
   },
   {
     "category": "crypto",
@@ -3034,7 +3630,10 @@ window.PRESENCE_NEWS = [
     "readingTime": "5 min read",
     "url": "/articles/2021-02-27_nfts-thousand-true-fans/",
     "promotable": true,
-    "thumbnail": "/assets/img/articles/2021-02-27_nfts-thousand-true-fans/images/01_b33054e8.webp"
+    "thumbnail": "/assets/img/articles/2021-02-27_nfts-thousand-true-fans/thumbnail-1896adf1da2c.webp",
+    "image": "/assets/img/articles/2021-02-27_nfts-thousand-true-fans/illustration-1896adf1da2c.webp",
+    "backdrop": "/assets/img/articles/2021-02-27_nfts-thousand-true-fans/backdrop-1896adf1da2c.webp",
+    "imageAlt": "A cut gemstone above a range of hills."
   },
   {
     "category": "crypto",
@@ -3046,7 +3645,10 @@ window.PRESENCE_NEWS = [
     "readingTime": "5 min read",
     "url": "/articles/2021-01-14_control-software-powers-internet/",
     "promotable": true,
-    "thumbnail": "/assets/img/presence-editorial-cover-23d892572b.jpg"
+    "thumbnail": "/assets/img/articles/2021-01-14_control-software-powers-internet/thumbnail-fe612889c652.webp",
+    "image": "/assets/img/articles/2021-01-14_control-software-powers-internet/illustration-fe612889c652.webp",
+    "backdrop": "/assets/img/articles/2021-01-14_control-software-powers-internet/backdrop-fe612889c652.webp",
+    "imageAlt": "Three interlocking metal links in front of a dark circular field."
   },
   {
     "category": "crypto",
@@ -3058,7 +3660,10 @@ window.PRESENCE_NEWS = [
     "readingTime": "22 min read",
     "url": "/articles/2020-12-28_state-crypto-builders-guide/",
     "promotable": true,
-    "thumbnail": "/assets/img/presence-editorial-cover-23d892572b.jpg"
+    "thumbnail": "/assets/img/articles/2020-12-28_state-crypto-builders-guide/thumbnail-17c19509b564.webp",
+    "image": "/assets/img/articles/2020-12-28_state-crypto-builders-guide/illustration-17c19509b564.webp",
+    "backdrop": "/assets/img/articles/2020-12-28_state-crypto-builders-guide/backdrop-17c19509b564.webp",
+    "imageAlt": "A stack of clothbound books against a sweeping beam of light."
   },
   {
     "category": "crypto",
@@ -3070,7 +3675,10 @@ window.PRESENCE_NEWS = [
     "readingTime": "5 min read",
     "url": "/articles/2020-04-08_crypto-business-model/",
     "promotable": true,
-    "thumbnail": "/assets/img/presence-editorial-cover-23d892572b.jpg"
+    "thumbnail": "/assets/img/articles/2020-04-08_crypto-business-model/thumbnail-e09db5f1ead1.webp",
+    "image": "/assets/img/articles/2020-04-08_crypto-business-model/illustration-e09db5f1ead1.webp",
+    "backdrop": "/assets/img/articles/2020-04-08_crypto-business-model/backdrop-e09db5f1ead1.webp",
+    "imageAlt": "A lattice of connected spheres over a stylized market chart."
   },
   {
     "category": "crypto",
@@ -3080,12 +3688,14 @@ window.PRESENCE_NEWS = [
     "author": "Vitalik Buterin",
     "date": "2020-01-03",
     "readingTime": "11 min read",
-    "image": "/assets/img/articles/2020-01-03_credible-neutrality-guiding-principle/vitalik-buterin.webp",
-    "imageAlt": "Vitalik Buterin speaking on stage",
+    "image": "/assets/img/articles/2026-09-09_credible-neutrality-guiding-principle/illustration-58a1da9e0958.webp",
+    "imageAlt": "An illustrated portrait of Vitalik Buterin beside a blue Ethereum crystal.",
     "url": "/articles/2026-09-09_credible-neutrality-guiding-principle/",
     "promotable": true,
     "featuredRank": 2,
-    "republishedDate": "2026-09-09"
+    "republishedDate": "2026-09-09",
+    "thumbnail": "/assets/img/articles/2026-09-09_credible-neutrality-guiding-principle/thumbnail-58a1da9e0958.webp",
+    "backdrop": "/assets/img/articles/2026-09-09_credible-neutrality-guiding-principle/backdrop-58a1da9e0958.webp"
   },
   {
     "category": "companies",
@@ -3097,6 +3707,9 @@ window.PRESENCE_NEWS = [
     "readingTime": "1 min read",
     "url": "/articles/2016-03-07_all-about-network-effects/",
     "promotable": true,
-    "thumbnail": "/assets/img/presence-editorial-cover-23d892572b.jpg"
+    "thumbnail": "/assets/img/articles/2016-03-07_all-about-network-effects/thumbnail-83cae2e63b3d.webp",
+    "image": "/assets/img/articles/2016-03-07_all-about-network-effects/illustration-83cae2e63b3d.webp",
+    "backdrop": "/assets/img/articles/2016-03-07_all-about-network-effects/backdrop-83cae2e63b3d.webp",
+    "imageAlt": "A lattice of connected spheres encircled by light trails."
   }
 ];
