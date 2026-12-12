@@ -3690,6 +3690,8 @@ window.PRESENCE_NEWS = [
     "readingTime": "11 min read",
     "image": "/assets/img/articles/2026-09-09_credible-neutrality-guiding-principle/illustration-58a1da9e0958.webp",
     "imageAlt": "An illustrated portrait of Vitalik Buterin beside a blue Ethereum crystal.",
+    "featuredImage": "/assets/img/articles/2020-01-03_credible-neutrality-guiding-principle/vitalik-buterin.webp",
+    "featuredImageAlt": "Vitalik Buterin speaking on stage against a purple network with the Ethereum symbol.",
     "url": "/articles/2026-09-09_credible-neutrality-guiding-principle/",
     "promotable": true,
     "featuredRank": 2,

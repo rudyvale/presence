@@ -604,6 +604,12 @@
   if (featuredRoot && latestRoot && editorialStories.length) {
     const pinnedFeatured = editorialStories
       .filter((story) => story.featuredRank !== null)
+      .map((story) => {
+        const image = safeStoryImage(story.featuredImage);
+        if (!image) return story;
+        const imageAlt = cleanText(story.featuredImageAlt, 300) || "";
+        return { ...story, image, imageAlt, thumbnail: image };
+      })
       .sort((left, right) => (
         left.featuredRank - right.featuredRank ||
         listingDate(right).localeCompare(listingDate(left)) ||
