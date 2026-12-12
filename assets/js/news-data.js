@@ -2,6 +2,20 @@ window.PRESENCE_NEWS = [
   {
     "category": "crypto",
     "type": "NEWS",
+    "title": "Tangem Executes First Quantum-Safe Ethereum Transfer Without Blockchain Upgrade",
+    "summary": "Swiss wallet maker Tangem successfully executed a quantum-protected transaction on Ethereum using a hybrid signature system that requires no protocol changes or hardware replacement.",
+    "author": "Presence Editorial",
+    "date": "2026-12-12",
+    "readingTime": "4 min read",
+    "url": "/articles/2026-12-12_tangem-executes-first-quantum-safe-ethereum-transfer-without-bloc-2c633f0587/",
+    "promotable": true,
+    "image": "/assets/img/articles/2026-12-12_tangem-executes-first-quantum-safe-ethereum-transfer-without-bloc-2c633f0587/illustration-f640695c.webp",
+    "imageAlt": "Original Presence illustration of connected digital asset networks.",
+    "imageCredit": "Illustration: Presence"
+  },
+  {
+    "category": "crypto",
+    "type": "NEWS",
     "title": "Figure Technology Solutions Launches First AAA-Rated On-Chain Bonds",
     "summary": "Figure Technology Solutions issued its first AAA-rated bonds on a blockchain via a $261 million securitization backed by home equity lines of credit.",
     "author": "Presence Editorial",
