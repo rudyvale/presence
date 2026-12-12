@@ -1,14 +1,24 @@
 (() => {
   "use strict";
 
-  const corners = new URLSearchParams(location.search).get("corners");
-  let squareCorners = corners === "square";
+  const params = new URLSearchParams(location.search);
+  const previewKey = "presence-square-preview";
+  const corners = params.get("corners");
+  let preview = params.get("layout") === "editorial" ? "editorial" : corners;
   try {
-    if (squareCorners) sessionStorage.setItem("presence-square-preview", "1");
-    else if (corners === "original") sessionStorage.removeItem("presence-square-preview");
-    else squareCorners = sessionStorage.getItem("presence-square-preview") === "1";
+    if (preview === "original") sessionStorage.removeItem(previewKey);
+    else if (preview === "square" || preview === "editorial") sessionStorage.setItem(previewKey, preview);
+    else preview = sessionStorage.getItem(previewKey);
   } catch {}
-  document.documentElement.classList.toggle("square-corners", squareCorners);
+  const editorial = preview === "editorial";
+  if (editorial || preview === "square" || preview === "1") {
+    document.documentElement.classList.add("square-corners");
+  }
+  if (editorial) {
+    document.documentElement.classList.add("editorial");
+    const cryptoTitle = document.querySelector('[data-category="crypto"] .newsroom-hero h1');
+    if (cryptoTitle) cryptoTitle.textContent = "Crypto & DeFi";
+  }
 
   if (window.location.pathname.endsWith("/index.html")) {
     window.history.replaceState(null, "", window.location.pathname.slice(0, -10) + window.location.search + window.location.hash);
@@ -448,7 +458,7 @@
 
   const safeStoryImage = (value) => (
     typeof value === "string" &&
-    /^\/assets\/img\/articles\/\d{4}-\d{2}-\d{2}_[a-z0-9]+(?:-[a-z0-9]+)*\/[a-z0-9]+(?:-[a-z0-9]+)*\.(?:avif|jpe?g|png|webp)$/.test(value)
+    /^\/assets\/img\/articles\/\d{4}-\d{2}-\d{2}_[a-z0-9]+(?:-[a-z0-9]+)*\/(?:images\/)?[a-z0-9]+(?:-[a-z0-9]+)*\.(?:avif|jpe?g|png|webp)$/.test(value)
       ? value
       : null
   );
@@ -530,12 +540,77 @@
     return meta;
   };
 
-  const publishedStories = [...stories].sort((left, right) => (
-    listingDate(right).localeCompare(listingDate(left)) || left.url.localeCompare(right.url)
-  ));
-  const editorialStories = publishedStories.filter((story) => story.promotable !== false);
   const featuredRoot = document.getElementById("featured-edits");
   const latestRoot = document.getElementById("latest-edits");
+  const latestOrder = new Map();
+  latestRoot?.querySelectorAll("h2 a").forEach((link, index) => {
+    latestOrder.set(link.getAttribute("href"), index);
+  });
+  const releaseOrder = (url) => latestOrder.get(url) ?? latestOrder.size;
+  const publishedStories = [...stories].sort((left, right) => (
+    listingDate(right).localeCompare(listingDate(left)) ||
+    releaseOrder(left.url) - releaseOrder(right.url) ||
+    left.url.localeCompare(right.url)
+  ));
+  const editorialStories = publishedStories.filter((story) => story.promotable !== false);
+
+  const storyImageLink = (story, className) => {
+    const link = document.createElement("a");
+    link.className = className;
+    link.href = story.url || story.localUrl;
+    link.tabIndex = -1;
+    link.setAttribute("aria-label", story.title);
+    const image = new Image(1280, 720);
+    image.alt = story.imageAlt || "";
+    if (className === "archive-thumb") image.loading = "lazy";
+    else image.fetchPriority = "high";
+    image.src = story.image;
+    link.append(image);
+    return link;
+  };
+
+  const frontNotes = document.getElementById("front-notes")?.content;
+  const makeFrontStory = (story, className) => {
+    const article = document.createElement("article");
+    article.className = className;
+    const note = frontNotes?.querySelector(`a[href="${story.url}"]`);
+    appendText(article, "p", "front-section", note?.dataset.topic || story.type);
+    const title = document.createElement("h2");
+    title.append(makeStoryLink(story));
+    article.append(title);
+    appendText(article, "p", "front-summary", note?.textContent || story.summary);
+    appendStoryMeta(article, story);
+    if (story.image) article.append(storyImageLink(story, "front-image"));
+    return article;
+  };
+
+  const showFrontPage = (pinned, others) => {
+    const layout = document.querySelector(".catalog-layout");
+    if (!layout) return;
+    const lead = pinned.find((story) => story.image);
+    const picks = pinned.filter((story) => story !== lead);
+    const spotlightUrl = frontNotes?.querySelector("[data-spotlight]")?.getAttribute("href");
+    const spotlight = others.find((story) => story.url === spotlightUrl);
+    const latest = layout.querySelector(".latest-column");
+    const index = layout.querySelector(".index-intro");
+    const follow = document.querySelector(".catalog-follow");
+    if (!lead || !latest || !index || !follow) return;
+
+    const front = document.createElement("div");
+    front.className = "front-page";
+    const side = document.createElement("section");
+    side.className = "front-picks";
+    side.setAttribute("aria-label", "Editor's picks");
+    if (spotlight) side.append(makeFrontStory(spotlight, "front-pick"));
+    const sideCount = spotlight ? 2 : 3;
+    for (const story of picks.slice(0, sideCount)) side.append(makeFrontStory(story, "front-pick"));
+    const more = document.createElement("div");
+    more.className = "front-more";
+    for (const story of picks.slice(sideCount, sideCount + 2)) more.append(makeFrontStory(story, "front-pick"));
+    front.append(makeFrontStory(lead, "front-lead"), latest, side, more);
+    document.querySelector(".index-routes").before(index);
+    layout.replaceWith(front, follow);
+  };
 
   if (featuredRoot && latestRoot && editorialStories.length) {
     const pinnedFeatured = editorialStories
@@ -597,6 +672,7 @@
 
     if (!featuredRoot.querySelector(".featured-row")) featuredRoot.replaceChildren(...featuredRows);
     if (!latestRoot.querySelector(".latest-row")) latestRoot.replaceChildren(...latestRows);
+    if (editorial) showFrontPage(pinnedFeatured, otherStories);
   }
 
   const newsTimes = latestRoot?.querySelectorAll(".latest-row__time[title]");
@@ -737,6 +813,8 @@
     const article = document.createElement("article");
     article.className = "archive-row";
 
+    if (editorial && item.image) article.append(storyImageLink(item, "archive-thumb"));
+
     const meta = document.createElement("p");
     meta.className = "archive-row__meta";
     appendText(meta, "span", "", categoryLabel(item.category));
@@ -840,6 +918,7 @@
     readingTime: story.readingTime,
     source: "PRESENCE",
     category: story.category,
+    image: story.image,
     localUrl: story.url
   }));
 
@@ -849,7 +928,9 @@
       if (!unique.has(item.key)) unique.set(item.key, item);
     });
     archiveState.items = [...unique.values()].sort((left, right) => (
-      listingDate(right).localeCompare(listingDate(left)) || left.title.localeCompare(right.title, "en")
+      listingDate(right).localeCompare(listingDate(left)) ||
+      releaseOrder(left.localUrl) - releaseOrder(right.localUrl) ||
+      left.title.localeCompare(right.title, "en")
     ));
     if (archiveCount) archiveCount.textContent = String(archiveState.items.length);
     archiveControls.hidden = archiveState.items.length === 0;
