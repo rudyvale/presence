@@ -2,6 +2,20 @@ window.PRESENCE_NEWS = [
   {
     "category": "crypto",
     "type": "NEWS",
+    "title": "Figure Technology Solutions Launches First AAA-Rated On-Chain Bonds",
+    "summary": "Figure Technology Solutions issued its first AAA-rated bonds on a blockchain via a $261 million securitization backed by home equity lines of credit.",
+    "author": "Presence Editorial",
+    "date": "2026-12-12",
+    "readingTime": "4 min read",
+    "url": "/articles/2026-12-12_figure-technology-solutions-launches-first-aaa-rated-on-chain-bon-5ba30515fd/",
+    "promotable": true,
+    "image": "/assets/img/articles/2026-12-12_figure-technology-solutions-launches-first-aaa-rated-on-chain-bon-5ba30515fd/illustration-9f4b9052.webp",
+    "imageAlt": "Original Presence illustration of connected digital asset networks.",
+    "imageCredit": "Illustration: Presence"
+  },
+  {
+    "category": "crypto",
+    "type": "NEWS",
     "title": "BNB Chain Resets Devnet-3 Ahead of New Layer-1 Rollout",
     "summary": "BNB Chain schedules a December 14 reset for its new layer-1 devnet, urging users to bridge testnet tokens before the operation.",
     "author": "Presence Editorial",
