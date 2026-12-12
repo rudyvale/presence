@@ -439,7 +439,7 @@
 
   const safeStoryImage = (value) => (
     typeof value === "string" &&
-    /^\/assets\/img\/articles\/\d{4}-\d{2}-\d{2}_[a-z0-9]+(?:-[a-z0-9]+)*\/(?:images\/)?[a-z0-9]+(?:-[a-z0-9]+)*\.(?:avif|jpe?g|png|webp)$/.test(value)
+    /^\/assets\/img\/articles\/\d{4}-\d{2}-\d{2}_[a-z0-9]+(?:-[a-z0-9]+)*\/(?:images\/)?[a-z0-9]+(?:[-_][a-z0-9]+)*\.(?:avif|jpe?g|png|webp)$/.test(value)
       ? value
       : null
   );
@@ -465,6 +465,9 @@
     const readingTime = safeReadingTime(story.readingTime);
     const url = safeStoryUrl(story.url);
     const image = safeStoryImage(story.image);
+    const thumbnail = story.thumbnail === "/assets/img/presence-editorial-cover-23d892572b.jpg"
+      ? story.thumbnail
+      : safeStoryImage(story.thumbnail) || image;
     const imageAlt = image ? cleanText(story.imageAlt, 300) : null;
     const featuredRank = Number.isSafeInteger(story.featuredRank) &&
       story.featuredRank >= 1 && story.featuredRank <= 100
@@ -486,6 +489,7 @@
       url,
       image,
       imageAlt,
+      thumbnail,
       featuredRank
     });
   };
@@ -786,6 +790,7 @@
     if (date) meta.append(date);
     appendText(meta, "span", "", categoryLabel(item.category));
     if (item.authors) appendText(meta, "span", "", item.authors);
+    if (item.image) row.append(storyImageLink(item, "archive-thumb"));
     row.append(heading, meta);
     return row;
   };
@@ -899,7 +904,7 @@
     readingTime: story.readingTime,
     source: "PRESENCE",
     category: story.category,
-    image: story.image,
+    image: story.thumbnail,
     localUrl: story.url
   }));
 

@@ -1490,7 +1490,8 @@ window.PRESENCE_NEWS = [
     "readingTime": "10 min read",
     "url": "/articles/2026-10-11_joe-lubin-decentralization-ai-web3/",
     "promotable": true,
-    "featuredRank": 1
+    "featuredRank": 1,
+    "thumbnail": "/assets/img/presence-editorial-cover-23d892572b.jpg"
   },
   {
     "category": "crypto",
@@ -1502,7 +1503,8 @@ window.PRESENCE_NEWS = [
     "readingTime": "7 min read",
     "url": "/articles/2026-08-19_changpeng-zhao-bitcoin-outlook-2027/",
     "promotable": true,
-    "featuredRank": 3
+    "featuredRank": 3,
+    "thumbnail": "/assets/img/presence-editorial-cover-23d892572b.jpg"
   },
   {
     "category": "crypto",
@@ -1514,7 +1516,8 @@ window.PRESENCE_NEWS = [
     "readingTime": "9 min read",
     "url": "/articles/2023-09-20_nansen-alex-svanevik-ai-asia-onchain-intelligence/",
     "promotable": true,
-    "featuredRank": 4
+    "featuredRank": 4,
+    "thumbnail": "/assets/img/presence-editorial-cover-23d892572b.jpg"
   },
   {
     "category": "crypto",
@@ -1526,7 +1529,8 @@ window.PRESENCE_NEWS = [
     "readingTime": "15 min read",
     "url": "/articles/2023-09-20_yat-siu-ownership-economy-will-be-worth-trillions/",
     "promotable": true,
-    "featuredRank": 5
+    "featuredRank": 5,
+    "thumbnail": "/assets/img/presence-editorial-cover-23d892572b.jpg"
   },
   {
     "category": "companies",
@@ -1586,7 +1590,8 @@ window.PRESENCE_NEWS = [
     "date": "2022-08-31",
     "readingTime": "18 min read",
     "url": "/articles/2022-08-31_grow-or-die-supergoals/",
-    "promotable": true
+    "promotable": true,
+    "thumbnail": "/assets/img/articles/2022-08-31_grow-or-die-supergoals/images/01_ea4a887c.webp"
   },
   {
     "category": "technology",
@@ -1597,7 +1602,8 @@ window.PRESENCE_NEWS = [
     "date": "2022-08-30",
     "readingTime": "12 min read",
     "url": "/articles/2022-08-30_what-synthetic-embryos-can-do/",
-    "promotable": true
+    "promotable": true,
+    "thumbnail": "/assets/img/articles/2022-08-30_what-synthetic-embryos-can-do/images/01_06017054.webp"
   },
   {
     "category": "companies",
@@ -1608,7 +1614,8 @@ window.PRESENCE_NEWS = [
     "date": "2022-08-29",
     "readingTime": "15 min read",
     "url": "/articles/2022-08-29_jason-fried-basecamp-hey-interview/",
-    "promotable": true
+    "promotable": true,
+    "thumbnail": "/assets/img/articles/2022-08-29_jason-fried-basecamp-hey-interview/images/01_24a211f5.webp"
   },
   {
     "category": "crypto",
@@ -1619,7 +1626,8 @@ window.PRESENCE_NEWS = [
     "date": "2022-08-26",
     "readingTime": "14 min read",
     "url": "/articles/2022-08-26_thinking-through-cc0-and-ip-for-nfts/",
-    "promotable": true
+    "promotable": true,
+    "thumbnail": "/assets/img/articles/2022-08-26_thinking-through-cc0-and-ip-for-nfts/images/01_4855cb1c.webp"
   },
   {
     "category": "companies",
@@ -1630,7 +1638,8 @@ window.PRESENCE_NEWS = [
     "date": "2022-08-23",
     "readingTime": "5 min read",
     "url": "/articles/2022-08-23_remote-startups-hire-top-talent/",
-    "promotable": true
+    "promotable": true,
+    "thumbnail": "/assets/img/articles/2022-08-23_remote-startups-hire-top-talent/images/01_705ab851.webp"
   },
   {
     "category": "technology",
@@ -1641,7 +1650,8 @@ window.PRESENCE_NEWS = [
     "date": "2022-08-18",
     "readingTime": "11 min read",
     "url": "/articles/2022-08-18_how-to-build-gpt-3-for-science/",
-    "promotable": true
+    "promotable": true,
+    "thumbnail": "/assets/img/articles/2022-08-18_how-to-build-gpt-3-for-science/images/01_a82d1700.webp"
   },
   {
     "category": "technology",
@@ -1652,7 +1662,8 @@ window.PRESENCE_NEWS = [
     "date": "2022-08-17",
     "readingTime": "6 min read",
     "url": "/articles/2022-08-17_cycle-of-tech-panics-build-for-tomorrow/",
-    "promotable": true
+    "promotable": true,
+    "thumbnail": "/assets/img/articles/2022-08-17_cycle-of-tech-panics-build-for-tomorrow/images/presence-technology-panics-9c0e74306e.jpg"
   },
   {
     "category": "crypto",
@@ -1663,7 +1674,8 @@ window.PRESENCE_NEWS = [
     "date": "2022-08-12",
     "readingTime": "13 min read",
     "url": "/articles/2022-08-12_unbundling-digital-identity-unlocks-new-ways-to-play-and-build/",
-    "promotable": true
+    "promotable": true,
+    "thumbnail": "/assets/img/articles/2022-08-12_unbundling-digital-identity-unlocks-new-ways-to-play-and-build/images/01_30281e93.webp"
   },
   {
     "category": "technology",
@@ -1674,7 +1686,8 @@ window.PRESENCE_NEWS = [
     "date": "2022-08-11",
     "readingTime": "13 min read",
     "url": "/articles/2022-08-11_headless-commerce-change-how-we-buy/",
-    "promotable": true
+    "promotable": true,
+    "thumbnail": "/assets/img/articles/2022-08-11_headless-commerce-change-how-we-buy/images/01_97e0e50b.webp"
   },
   {
     "category": "technology",
@@ -1685,7 +1698,8 @@ window.PRESENCE_NEWS = [
     "date": "2022-08-09",
     "readingTime": "9 min read",
     "url": "/articles/2022-08-09_developers-side-projects/",
-    "promotable": true
+    "promotable": true,
+    "thumbnail": "/assets/img/articles/2022-08-09_developers-side-projects/images/presence-developer-side-projects-22de3db015.jpg"
   },
   {
     "category": "technology",
@@ -1696,7 +1710,8 @@ window.PRESENCE_NEWS = [
     "date": "2022-08-04",
     "readingTime": "18 min read",
     "url": "/articles/2022-08-04_applications-ai-models-of-the-brain-aka-neuroai/",
-    "promotable": true
+    "promotable": true,
+    "thumbnail": "/assets/img/articles/2022-08-04_applications-ai-models-of-the-brain-aka-neuroai/images/01_307bbe93.webp"
   },
   {
     "category": "technology",
@@ -1707,7 +1722,8 @@ window.PRESENCE_NEWS = [
     "date": "2022-08-03",
     "readingTime": "9 min read",
     "url": "/articles/2022-08-03_will-gpt-3-ai-change-seo/",
-    "promotable": true
+    "promotable": true,
+    "thumbnail": "/assets/img/articles/2022-08-03_will-gpt-3-ai-change-seo/images/01_f1a116ba.webp"
   },
   {
     "category": "technology",
@@ -1718,7 +1734,8 @@ window.PRESENCE_NEWS = [
     "date": "2022-08-02",
     "readingTime": "15 min read",
     "url": "/articles/2022-08-02_planetscale-cloud-prem-engineering-management/",
-    "promotable": true
+    "promotable": true,
+    "thumbnail": "/assets/img/articles/2022-08-02_planetscale-cloud-prem-engineering-management/images/presence-planetscale-cloud-5c8eede93a.jpg"
   },
   {
     "category": "crypto",
@@ -1729,7 +1746,8 @@ window.PRESENCE_NEWS = [
     "date": "2022-07-27",
     "readingTime": "13 min read",
     "url": "/articles/2022-07-27_how-the-merge-will-impact-future-ethereum-upgrades/",
-    "promotable": true
+    "promotable": true,
+    "thumbnail": "/assets/img/articles/2022-07-27_how-the-merge-will-impact-future-ethereum-upgrades/images/01_a0a77108.webp"
   },
   {
     "category": "crypto",
@@ -1740,7 +1758,8 @@ window.PRESENCE_NEWS = [
     "date": "2022-07-27",
     "readingTime": "15 min read",
     "url": "/articles/2022-07-27_what-the-merge-means-for-ethereum-with-danny-ryan/",
-    "promotable": true
+    "promotable": true,
+    "thumbnail": "/assets/img/articles/2022-07-27_what-the-merge-means-for-ethereum-with-danny-ryan/images/01_063913dd.webp"
   },
   {
     "category": "companies",
@@ -1751,7 +1770,8 @@ window.PRESENCE_NEWS = [
     "date": "2022-07-26",
     "readingTime": "13 min read",
     "url": "/articles/2022-07-26_kubernetes-networking-and-finding-the-vmware-of-cloud-native/",
-    "promotable": true
+    "promotable": true,
+    "thumbnail": "/assets/img/articles/2022-07-26_kubernetes-networking-and-finding-the-vmware-of-cloud-native/images/01_3fc96aa2.webp"
   },
   {
     "category": "technology",
@@ -1762,7 +1782,8 @@ window.PRESENCE_NEWS = [
     "date": "2022-07-21",
     "readingTime": "17 min read",
     "url": "/articles/2022-07-21_the-rise-of-domain-experts-in-deep-learning/",
-    "promotable": true
+    "promotable": true,
+    "thumbnail": "/assets/img/articles/2022-07-21_the-rise-of-domain-experts-in-deep-learning/images/01_f06ba7ea.webp"
   },
   {
     "category": "companies",
@@ -1773,7 +1794,8 @@ window.PRESENCE_NEWS = [
     "date": "2022-07-18",
     "readingTime": "9 min read",
     "url": "/articles/2022-07-18_when-where-how-to-expand-marketplace-businesses/",
-    "promotable": true
+    "promotable": true,
+    "thumbnail": "/assets/img/articles/2022-07-18_when-where-how-to-expand-marketplace-businesses/images/01_9ccfa26c.webp"
   },
   {
     "category": "crypto",
@@ -1784,7 +1806,8 @@ window.PRESENCE_NEWS = [
     "date": "2022-07-15",
     "readingTime": "10 min read",
     "url": "/articles/2022-07-15_info-diet-a16z-crypto-elena-burger/",
-    "promotable": true
+    "promotable": true,
+    "thumbnail": "/assets/img/articles/2022-07-15_info-diet-a16z-crypto-elena-burger/images/01_392f5f0c.webp"
   },
   {
     "category": "companies",
@@ -1795,7 +1818,8 @@ window.PRESENCE_NEWS = [
     "date": "2022-07-12",
     "readingTime": "11 min read",
     "url": "/articles/2022-07-12_sales-enablement-the-underrated-cog-of-enterprise-commercial-engines/",
-    "promotable": true
+    "promotable": true,
+    "thumbnail": "/assets/img/articles/2022-04-18_managing-your-mental-health-while-running-a-startup/images/presence-mental-health-sales-enablement-dc7e9feb70.jpg"
   },
   {
     "category": "crypto",
@@ -1806,7 +1830,8 @@ window.PRESENCE_NEWS = [
     "date": "2022-06-30",
     "readingTime": "2 min read",
     "url": "/articles/2022-06-30_first-half-2022-web3-decentralized-science-desci/",
-    "promotable": true
+    "promotable": true,
+    "thumbnail": "/assets/img/articles/2022-06-30_first-half-2022-web3-decentralized-science-desci/images/presence-web3-science-8e195ae9b8.jpg"
   },
   {
     "category": "crypto",
@@ -1817,7 +1842,8 @@ window.PRESENCE_NEWS = [
     "date": "2022-06-29",
     "readingTime": "4 min read",
     "url": "/articles/2022-06-29_crypto-web3-so-far-in-2022/",
-    "promotable": true
+    "promotable": true,
+    "thumbnail": "/assets/img/articles/2021-11-20_dao-canon/images/presence-web3-community-5632ab8882.jpg"
   },
   {
     "category": "technology",
@@ -1828,7 +1854,8 @@ window.PRESENCE_NEWS = [
     "date": "2022-06-27",
     "readingTime": "3 min read",
     "url": "/articles/2022-06-27_the-year-in-ai-so-far-massive-models-and-how-to-use-them/",
-    "promotable": true
+    "promotable": true,
+    "thumbnail": "/assets/img/articles/2022-06-27_the-year-in-ai-so-far-massive-models-and-how-to-use-them/images/01_1f02fd7f.webp"
   },
   {
     "category": "technology",
@@ -1839,7 +1866,8 @@ window.PRESENCE_NEWS = [
     "date": "2022-06-24",
     "readingTime": "14 min read",
     "url": "/articles/2022-06-24_forget-open-source-algorithms-focus-on-experiments-instead/",
-    "promotable": true
+    "promotable": true,
+    "thumbnail": "/assets/img/articles/2022-06-24_forget-open-source-algorithms-focus-on-experiments-instead/images/01_cb8fe2f4.webp"
   },
   {
     "category": "technology",
@@ -1850,7 +1878,8 @@ window.PRESENCE_NEWS = [
     "date": "2022-06-22",
     "readingTime": "14 min read",
     "url": "/articles/2022-06-22_koller-insitro-drug-discovery-ai-alphafold/",
-    "promotable": true
+    "promotable": true,
+    "thumbnail": "/assets/img/articles/2022-06-22_koller-insitro-drug-discovery-ai-alphafold/images/01_53636a67.webp"
   },
   {
     "category": "crypto",
@@ -1861,7 +1890,8 @@ window.PRESENCE_NEWS = [
     "date": "2022-06-16",
     "readingTime": "7 min read",
     "url": "/articles/2022-06-16_a-practical-guide-to-nft-memberships-for-creators/",
-    "promotable": true
+    "promotable": true,
+    "thumbnail": "/assets/img/articles/2022-06-16_a-practical-guide-to-nft-memberships-for-creators/images/presence-nft-memberships-83f76f05d4.jpg"
   },
   {
     "category": "companies",
@@ -1872,7 +1902,8 @@ window.PRESENCE_NEWS = [
     "date": "2022-06-10",
     "readingTime": "13 min read",
     "url": "/articles/2022-06-10_synbio-algae-carbon-neutral-biomanufacturing/",
-    "promotable": true
+    "promotable": true,
+    "thumbnail": "/assets/img/articles/2022-06-10_synbio-algae-carbon-neutral-biomanufacturing/images/01_84dc37ea.webp"
   },
   {
     "category": "technology",
@@ -1883,7 +1914,8 @@ window.PRESENCE_NEWS = [
     "date": "2022-06-09",
     "readingTime": "14 min read",
     "url": "/articles/2022-06-09_securing-the-software-supply-chain/",
-    "promotable": true
+    "promotable": true,
+    "thumbnail": "/assets/img/articles/2022-06-09_securing-the-software-supply-chain/images/presence-software-supply-chain-05373d2cd4.jpg"
   },
   {
     "category": "companies",
@@ -1894,7 +1926,8 @@ window.PRESENCE_NEWS = [
     "date": "2022-06-03",
     "readingTime": "6 min read",
     "url": "/articles/2022-06-03_info-diet-peanut-ceo-michelle-kennedy/",
-    "promotable": true
+    "promotable": true,
+    "thumbnail": "/assets/img/articles/2022-06-03_info-diet-peanut-ceo-michelle-kennedy/images/01_b8c35755.webp"
   },
   {
     "category": "companies",
@@ -1905,7 +1938,8 @@ window.PRESENCE_NEWS = [
     "date": "2022-06-03",
     "readingTime": "13 min read",
     "url": "/articles/2022-06-03_the-iron-man-model-startups-military/",
-    "promotable": true
+    "promotable": true,
+    "thumbnail": "/assets/img/articles/2022-06-03_the-iron-man-model-startups-military/images/01_46c4f436.webp"
   },
   {
     "category": "technology",
@@ -1916,7 +1950,8 @@ window.PRESENCE_NEWS = [
     "date": "2022-05-27",
     "readingTime": "9 min read",
     "url": "/articles/2022-05-27_7-techniques-for-building-reliable-ai-models/",
-    "promotable": true
+    "promotable": true,
+    "thumbnail": "/assets/img/articles/2022-05-27_7-techniques-for-building-reliable-ai-models/images/01_83562eaa.webp"
   },
   {
     "category": "companies",
@@ -1927,7 +1962,8 @@ window.PRESENCE_NEWS = [
     "date": "2022-05-20",
     "readingTime": "13 min read",
     "url": "/articles/2022-05-20_practices-company-culture-design/",
-    "promotable": true
+    "promotable": true,
+    "thumbnail": "/assets/img/articles/2022-05-20_practices-company-culture-design/images/01_55619082.webp"
   },
   {
     "category": "technology",
@@ -1938,7 +1974,8 @@ window.PRESENCE_NEWS = [
     "date": "2022-05-19",
     "readingTime": "11 min read",
     "url": "/articles/2022-05-19_negative-engineering-and-the-art-of-failing-successfully/",
-    "promotable": true
+    "promotable": true,
+    "thumbnail": "/assets/img/articles/2022-05-19_negative-engineering-and-the-art-of-failing-successfully/images/presence-negative-engineering-bf7565ad7b.png"
   },
   {
     "category": "companies",
@@ -1950,7 +1987,8 @@ window.PRESENCE_NEWS = [
     "readingTime": "19 min read",
     "url": "/articles/2026-04-12_college-ambassador-program-how-to-for-startups/",
     "promotable": true,
-    "republishedDate": "2026-04-12"
+    "republishedDate": "2026-04-12",
+    "thumbnail": "/assets/img/articles/2022-05-18_college-ambassador-program-how-to-for-startups/images/01_90f6da99.webp"
   },
   {
     "category": "companies",
@@ -1961,7 +1999,8 @@ window.PRESENCE_NEWS = [
     "date": "2022-05-16",
     "readingTime": "16 min read",
     "url": "/articles/2022-05-16_hoppers-big-bet-all-travelers-worry-but-not-about-the-same-thing/",
-    "promotable": true
+    "promotable": true,
+    "thumbnail": "/assets/img/articles/2022-05-16_hoppers-big-bet-all-travelers-worry-but-not-about-the-same-thing/images/presence-hopper-travel-da46d363e6.jpg"
   },
   {
     "category": "companies",
@@ -1972,7 +2011,8 @@ window.PRESENCE_NEWS = [
     "date": "2022-05-12",
     "readingTime": "6 min read",
     "url": "/articles/2022-05-12_info-diet-tandem-ceo-rajiv-ayyangar/",
-    "promotable": true
+    "promotable": true,
+    "thumbnail": "/assets/img/articles/2022-05-12_info-diet-tandem-ceo-rajiv-ayyangar/images/01_0bd1a2f0.webp"
   },
   {
     "category": "companies",
@@ -1983,7 +2023,8 @@ window.PRESENCE_NEWS = [
     "date": "2022-05-11",
     "readingTime": "8 min read",
     "url": "/articles/2022-05-11_how-to-make-talent-scouts-work-for-you/",
-    "promotable": true
+    "promotable": true,
+    "thumbnail": "/assets/img/articles/2022-05-11_how-to-make-talent-scouts-work-for-you/images/presence-talent-scouts-153f47f114.jpg"
   },
   {
     "category": "companies",
@@ -1994,7 +2035,8 @@ window.PRESENCE_NEWS = [
     "date": "2022-05-10",
     "readingTime": "15 min read",
     "url": "/articles/2022-05-10_mongodb-cto-cloud-providers-southeast-asia/",
-    "promotable": true
+    "promotable": true,
+    "thumbnail": "/assets/img/articles/2022-05-10_mongodb-cto-cloud-providers-southeast-asia/images/presence-mongodb-cloud-providers-60096ef39a.jpg"
   },
   {
     "category": "crypto",
@@ -2005,7 +2047,8 @@ window.PRESENCE_NEWS = [
     "date": "2022-05-06",
     "readingTime": "10 min read",
     "url": "/articles/2022-05-06_7-essential-ingredients-of-a-metaverse/",
-    "promotable": true
+    "promotable": true,
+    "thumbnail": "/assets/img/articles/2022-05-06_7-essential-ingredients-of-a-metaverse/images/01_ddf196d1.webp"
   },
   {
     "category": "companies",
@@ -2016,7 +2059,8 @@ window.PRESENCE_NEWS = [
     "date": "2022-05-03",
     "readingTime": "7 min read",
     "url": "/articles/2022-05-03_to-start-building-a-community-master-these-two-concepts/",
-    "promotable": true
+    "promotable": true,
+    "thumbnail": "/assets/img/articles/2022-05-03_to-start-building-a-community-master-these-two-concepts/images/01_a805c07e.webp"
   },
   {
     "category": "technology",
@@ -2027,7 +2071,8 @@ window.PRESENCE_NEWS = [
     "date": "2022-05-02",
     "readingTime": "11 min read",
     "url": "/articles/2022-05-02_the-future-of-search-is-boutique/",
-    "promotable": true
+    "promotable": true,
+    "thumbnail": "/assets/img/articles/2022-05-02_the-future-of-search-is-boutique/images/01_b35e262d.webp"
   },
   {
     "category": "companies",
@@ -2038,7 +2083,8 @@ window.PRESENCE_NEWS = [
     "date": "2022-04-29",
     "readingTime": "6 min read",
     "url": "/articles/2022-04-29_info-diet-sean-kim/",
-    "promotable": true
+    "promotable": true,
+    "thumbnail": "/assets/img/articles/2022-04-29_info-diet-sean-kim/images/01_02b85793.webp"
   },
   {
     "category": "companies",
@@ -2049,7 +2095,8 @@ window.PRESENCE_NEWS = [
     "date": "2022-04-22",
     "readingTime": "14 min read",
     "url": "/articles/2022-04-22_data-science-and-economics-art-of-ideas/",
-    "promotable": true
+    "promotable": true,
+    "thumbnail": "/assets/img/articles/2022-04-22_data-science-and-economics-art-of-ideas/images/01_49e1aff5.webp"
   },
   {
     "category": "crypto",
@@ -2060,7 +2107,8 @@ window.PRESENCE_NEWS = [
     "date": "2022-04-21",
     "readingTime": "10 min read",
     "url": "/articles/2022-04-21_a-guide-to-decentralized-biotech/",
-    "promotable": true
+    "promotable": true,
+    "thumbnail": "/assets/img/articles/2022-04-21_a-guide-to-decentralized-biotech/images/01_652abfb8.webp"
   },
   {
     "category": "companies",
@@ -2071,7 +2119,8 @@ window.PRESENCE_NEWS = [
     "date": "2022-04-18",
     "readingTime": "9 min read",
     "url": "/articles/2022-04-18_managing-your-mental-health-while-running-a-startup/",
-    "promotable": true
+    "promotable": true,
+    "thumbnail": "/assets/img/articles/2022-04-18_managing-your-mental-health-while-running-a-startup/images/presence-mental-health-sales-enablement-dc7e9feb70.jpg"
   },
   {
     "category": "companies",
@@ -2082,7 +2131,8 @@ window.PRESENCE_NEWS = [
     "date": "2022-04-14",
     "readingTime": "20 min read",
     "url": "/articles/2022-04-14_marketplace-100/",
-    "promotable": true
+    "promotable": true,
+    "thumbnail": "/assets/img/articles/2022-04-14_marketplace-100/images/presence-marketplace100-cover-5dc4e052ab.jpg"
   },
   {
     "category": "companies",
@@ -2093,7 +2143,8 @@ window.PRESENCE_NEWS = [
     "date": "2022-04-12",
     "readingTime": "12 min read",
     "url": "/articles/2022-04-12_drive-business-growth-by-fostering-community-gtc/",
-    "promotable": true
+    "promotable": true,
+    "thumbnail": "/assets/img/articles/2022-04-12_drive-business-growth-by-fostering-community-gtc/images/01_31655627.webp"
   },
   {
     "category": "crypto",
@@ -2104,7 +2155,8 @@ window.PRESENCE_NEWS = [
     "date": "2022-04-07",
     "readingTime": "31 min read",
     "url": "/articles/2022-04-07_web3-decentralization-models-framework-principles-how-to/",
-    "promotable": true
+    "promotable": true,
+    "thumbnail": "/assets/img/articles/2022-04-07_web3-decentralization-models-framework-principles-how-to/images/01_175800c9.webp"
   },
   {
     "category": "crypto",
@@ -2115,7 +2167,8 @@ window.PRESENCE_NEWS = [
     "date": "2022-04-04",
     "readingTime": "6 min read",
     "url": "/articles/2022-04-04_can-community-composability-help-web2-users-make-the-jump-to-web3/",
-    "promotable": true
+    "promotable": true,
+    "thumbnail": "/assets/img/articles/2021-11-20_dao-canon/images/presence-web3-community-5632ab8882.jpg"
   },
   {
     "category": "companies",
@@ -2126,7 +2179,8 @@ window.PRESENCE_NEWS = [
     "date": "2022-03-23",
     "readingTime": "10 min read",
     "url": "/articles/2022-03-23_data50/",
-    "promotable": true
+    "promotable": true,
+    "thumbnail": "/assets/img/articles/2022-03-23_data50/images/presence-data50-cover-1c952eee9b.jpg"
   },
   {
     "category": "companies",
@@ -2137,7 +2191,8 @@ window.PRESENCE_NEWS = [
     "date": "2022-03-18",
     "readingTime": "15 min read",
     "url": "/articles/2022-03-18_data-rights-stifle-innovation-in-the-dod/",
-    "promotable": true
+    "promotable": true,
+    "thumbnail": "/assets/img/articles/2022-03-18_data-rights-stifle-innovation-in-the-dod/images/presence-data-rights-73eea737f0.jpg"
   },
   {
     "category": "companies",
@@ -2148,7 +2203,8 @@ window.PRESENCE_NEWS = [
     "date": "2022-03-17",
     "readingTime": "9 min read",
     "url": "/articles/2022-03-17_the-key-to-enterprise-sales/",
-    "promotable": true
+    "promotable": true,
+    "thumbnail": "/assets/img/articles/2022-03-17_the-key-to-enterprise-sales/images/01_f2a61c5f.webp"
   },
   {
     "category": "companies",
@@ -2159,7 +2215,8 @@ window.PRESENCE_NEWS = [
     "date": "2022-03-11",
     "readingTime": "9 min read",
     "url": "/articles/2022-03-11_what-modern-fertility-founder-afton-vechery-reads/",
-    "promotable": true
+    "promotable": true,
+    "thumbnail": "/assets/img/articles/2022-03-11_what-modern-fertility-founder-afton-vechery-reads/images/01_2fe84241.webp"
   },
   {
     "category": "technology",
@@ -2170,7 +2227,8 @@ window.PRESENCE_NEWS = [
     "date": "2022-03-08",
     "readingTime": "9 min read",
     "url": "/articles/2022-03-08_alphafold-gpt-3-and-how-to-augment-intelligence-with-ai-pt-2/",
-    "promotable": true
+    "promotable": true,
+    "thumbnail": "/assets/img/articles/2022-03-08_alphafold-gpt-3-and-how-to-augment-intelligence-with-ai-pt-2/images/01_a99216b5.webp"
   },
   {
     "category": "technology",
@@ -2181,7 +2239,8 @@ window.PRESENCE_NEWS = [
     "date": "2022-03-07",
     "readingTime": "12 min read",
     "url": "/articles/2022-03-07_alphafold-gpt-3-and-how-to-augment-intelligence-with-ai/",
-    "promotable": true
+    "promotable": true,
+    "thumbnail": "/assets/img/articles/2022-03-07_alphafold-gpt-3-and-how-to-augment-intelligence-with-ai/images/01_a99216b5.webp"
   },
   {
     "category": "companies",
@@ -2192,7 +2251,8 @@ window.PRESENCE_NEWS = [
     "date": "2022-03-02",
     "readingTime": "16 min read",
     "url": "/articles/2022-03-02_a-decade-of-deep-learning-ai-startup/",
-    "promotable": true
+    "promotable": true,
+    "thumbnail": "/assets/img/articles/2022-03-02_a-decade-of-deep-learning-ai-startup/images/01_c5c0cd5a.webp"
   },
   {
     "category": "technology",
@@ -2203,7 +2263,8 @@ window.PRESENCE_NEWS = [
     "date": "2022-02-23",
     "readingTime": "2 min read",
     "url": "/articles/2022-02-23_announcing-search-new-host-the-a16z-podcast/",
-    "promotable": true
+    "promotable": true,
+    "thumbnail": "/assets/img/articles/2022-02-23_announcing-search-new-host-the-a16z-podcast/images/01_b9d507b7.webp"
   },
   {
     "category": "crypto",
@@ -2214,7 +2275,8 @@ window.PRESENCE_NEWS = [
     "date": "2022-02-18",
     "readingTime": "11 min read",
     "url": "/articles/2022-02-18_missing-link-web2-web3-custody-wallets/",
-    "promotable": true
+    "promotable": true,
+    "thumbnail": "/assets/img/articles/2022-02-18_missing-link-web2-web3-custody-wallets/images/01_b3f55aaf.webp"
   },
   {
     "category": "technology",
@@ -2225,7 +2287,8 @@ window.PRESENCE_NEWS = [
     "date": "2022-02-17",
     "readingTime": "12 min read",
     "url": "/articles/2022-02-17_sql-needs-software-libraries/",
-    "promotable": true
+    "promotable": true,
+    "thumbnail": "/assets/img/articles/2022-02-17_sql-needs-software-libraries/images/01_ee6343a9.webp"
   },
   {
     "category": "technology",
@@ -2236,7 +2299,8 @@ window.PRESENCE_NEWS = [
     "date": "2022-02-16",
     "readingTime": "13 min read",
     "url": "/articles/2022-02-16_software-development-building-for-99-developers/",
-    "promotable": true
+    "promotable": true,
+    "thumbnail": "/assets/img/articles/2022-02-16_software-development-building-for-99-developers/images/01_346456aa.webp"
   },
   {
     "category": "companies",
@@ -2247,7 +2311,8 @@ window.PRESENCE_NEWS = [
     "date": "2022-02-14",
     "readingTime": "5 min read",
     "url": "/articles/2022-02-14_what-replit-ceo-amjad-massad-reads/",
-    "promotable": true
+    "promotable": true,
+    "thumbnail": "/assets/img/articles/2022-02-14_what-replit-ceo-amjad-massad-reads/images/01_83012ecb.webp"
   },
   {
     "category": "companies",
@@ -2258,7 +2323,8 @@ window.PRESENCE_NEWS = [
     "date": "2022-02-11",
     "readingTime": "10 min read",
     "url": "/articles/2022-02-11_ai-ml-foundation-models-for-the-rest-of-us/",
-    "promotable": true
+    "promotable": true,
+    "thumbnail": "/assets/img/articles/2022-02-11_ai-ml-foundation-models-for-the-rest-of-us/images/01_e3a8bd41.webp"
   },
   {
     "category": "crypto",
@@ -2269,7 +2335,8 @@ window.PRESENCE_NEWS = [
     "date": "2022-02-09",
     "readingTime": "10 min read",
     "url": "/articles/2022-02-09_what-is-decentralized-science-aka-desci/",
-    "promotable": true
+    "promotable": true,
+    "thumbnail": "/assets/img/articles/2022-02-09_what-is-decentralized-science-aka-desci/images/01_24fc1506.webp"
   },
   {
     "category": "crypto",
@@ -2280,7 +2347,8 @@ window.PRESENCE_NEWS = [
     "date": "2022-02-04",
     "readingTime": "26 min read",
     "url": "/articles/2022-02-04_go-to-market-in-web3/",
-    "promotable": true
+    "promotable": true,
+    "thumbnail": "/assets/img/articles/2022-02-04_go-to-market-in-web3/images/01_054d4ea4.webp"
   },
   {
     "category": "technology",
@@ -2291,7 +2359,8 @@ window.PRESENCE_NEWS = [
     "date": "2022-01-28",
     "readingTime": "16 min read",
     "url": "/articles/2022-01-28_excel-in-tech-without-learning-to-code/",
-    "promotable": true
+    "promotable": true,
+    "thumbnail": "/assets/img/articles/2022-01-28_excel-in-tech-without-learning-to-code/images/01_d8be9208.webp"
   },
   {
     "category": "crypto",
@@ -2302,7 +2371,8 @@ window.PRESENCE_NEWS = [
     "date": "2022-01-13",
     "readingTime": "14 min read",
     "url": "/articles/2022-01-13_defi-gives-financial-privacy-will-regulation-take-it-away/",
-    "promotable": true
+    "promotable": true,
+    "thumbnail": "/assets/img/articles/2022-01-13_defi-gives-financial-privacy-will-regulation-take-it-away/images/01_20500885.webp"
   },
   {
     "category": "technology",
@@ -2313,7 +2383,8 @@ window.PRESENCE_NEWS = [
     "date": "2022-01-11",
     "readingTime": "10 min read",
     "url": "/articles/2022-01-11_automated-design-apps-design-systems/",
-    "promotable": true
+    "promotable": true,
+    "thumbnail": "/assets/img/articles/2022-01-11_automated-design-apps-design-systems/images/01_7a2fce57.webp"
   },
   {
     "category": "crypto",
@@ -2324,7 +2395,8 @@ window.PRESENCE_NEWS = [
     "date": "2021-12-17",
     "readingTime": "18 min read",
     "url": "/articles/2021-12-17_the-future-of-work-daos-crypto-networks/",
-    "promotable": true
+    "promotable": true,
+    "thumbnail": "/assets/img/articles/2021-12-17_the-future-of-work-daos-crypto-networks/images/01_4c6ec68a.webp"
   },
   {
     "category": "crypto",
@@ -2335,7 +2407,8 @@ window.PRESENCE_NEWS = [
     "date": "2021-12-09",
     "readingTime": "3 min read",
     "url": "/articles/2021-12-09_the-web3-playbook-using-token-incentives-to-bootstrap-new-networks/",
-    "promotable": true
+    "promotable": true,
+    "thumbnail": "/assets/img/articles/2021-12-09_the-web3-playbook-using-token-incentives-to-bootstrap-new-networks/images/01_00fa94ae.webp"
   },
   {
     "category": "companies",
@@ -2346,7 +2419,8 @@ window.PRESENCE_NEWS = [
     "date": "2021-12-08",
     "readingTime": "17 min read",
     "url": "/articles/2021-12-08_equity-compensation-in-tech/",
-    "promotable": true
+    "promotable": true,
+    "thumbnail": "/assets/img/articles/2021-12-08_equity-compensation-in-tech/images/01_a91f82fa.webp"
   },
   {
     "category": "crypto",
@@ -2357,7 +2431,8 @@ window.PRESENCE_NEWS = [
     "date": "2021-11-20",
     "readingTime": "9 min read",
     "url": "/articles/2021-11-20_dao-canon/",
-    "promotable": true
+    "promotable": true,
+    "thumbnail": "/assets/img/articles/2021-11-20_dao-canon/images/presence-web3-community-5632ab8882.jpg"
   },
   {
     "category": "crypto",
@@ -2368,7 +2443,8 @@ window.PRESENCE_NEWS = [
     "date": "2021-11-18",
     "readingTime": "11 min read",
     "url": "/articles/2021-11-18_decentralized-identity-on-chain-reputation/",
-    "promotable": true
+    "promotable": true,
+    "thumbnail": "/assets/img/articles/2021-11-18_decentralized-identity-on-chain-reputation/images/01_820fcbcd.webp"
   },
   {
     "category": "crypto",
@@ -2379,7 +2455,8 @@ window.PRESENCE_NEWS = [
     "date": "2021-11-16",
     "readingTime": "17 min read",
     "url": "/articles/2021-11-16_blockchain-networks-and-the-human-factor-how-to-know-whether-theyre-accessible/",
-    "promotable": true
+    "promotable": true,
+    "thumbnail": "/assets/img/articles/2021-11-16_blockchain-networks-and-the-human-factor-how-to-know-whether-theyre-accessible/images/01_e09aa8fb.webp"
   },
   {
     "category": "technology",
@@ -2390,7 +2467,8 @@ window.PRESENCE_NEWS = [
     "date": "2021-11-10",
     "readingTime": "9 min read",
     "url": "/articles/2021-11-10_creator-economy-levels/",
-    "promotable": true
+    "promotable": true,
+    "thumbnail": "/assets/img/articles/2021-11-10_creator-economy-levels/images/01_a5704363.webp"
   },
   {
     "category": "technology",
@@ -2401,7 +2479,8 @@ window.PRESENCE_NEWS = [
     "date": "2021-11-04",
     "readingTime": "9 min read",
     "url": "/articles/2021-11-04_web-browser-for-kids/",
-    "promotable": true
+    "promotable": true,
+    "thumbnail": "/assets/img/articles/2021-11-04_web-browser-for-kids/images/01_b9f1df76.webp"
   },
   {
     "category": "crypto",
@@ -2412,7 +2491,8 @@ window.PRESENCE_NEWS = [
     "date": "2021-11-03",
     "readingTime": "20 min read",
     "url": "/articles/2021-11-03_building-and-running-a-dao-why-governance-matters/",
-    "promotable": true
+    "promotable": true,
+    "thumbnail": "/assets/img/articles/2021-11-03_building-and-running-a-dao-why-governance-matters/images/01_f8666a85.webp"
   },
   {
     "category": "companies",
@@ -2423,7 +2503,8 @@ window.PRESENCE_NEWS = [
     "date": "2021-10-28",
     "readingTime": "11 min read",
     "url": "/articles/2021-10-28_creator-platforms-neglect-the-sell/",
-    "promotable": true
+    "promotable": true,
+    "thumbnail": "/assets/img/articles/2021-10-28_creator-platforms-neglect-the-sell/images/01_1b741fae.webp"
   },
   {
     "category": "technology",
@@ -2434,7 +2515,8 @@ window.PRESENCE_NEWS = [
     "date": "2021-10-19",
     "readingTime": "8 min read",
     "url": "/articles/2021-10-19_strategy-behind-china-tech/",
-    "promotable": true
+    "promotable": true,
+    "thumbnail": "/assets/img/articles/2021-10-19_strategy-behind-china-tech/images/01_1ddf2980.webp"
   },
   {
     "category": "crypto",
@@ -2445,7 +2527,8 @@ window.PRESENCE_NEWS = [
     "date": "2021-10-13",
     "readingTime": "3 min read",
     "url": "/articles/2021-10-13_tokens-are-a-new-digital-primitive/",
-    "promotable": true
+    "promotable": true,
+    "thumbnail": "/assets/img/articles/2021-10-13_tokens-are-a-new-digital-primitive/images/presence-chris-dixon-tokens-fa62229bb5.jpg"
   },
   {
     "category": "crypto",
@@ -2456,7 +2539,8 @@ window.PRESENCE_NEWS = [
     "date": "2021-10-12",
     "readingTime": "9 min read",
     "url": "/articles/2021-10-12_the-world-needs-a-new-protocol-for-global-travel/",
-    "promotable": true
+    "promotable": true,
+    "thumbnail": "/assets/img/articles/2021-10-12_the-world-needs-a-new-protocol-for-global-travel/images/01_d35a2a61.webp"
   },
   {
     "category": "technology",
@@ -2467,7 +2551,8 @@ window.PRESENCE_NEWS = [
     "date": "2021-10-08",
     "readingTime": "10 min read",
     "url": "/articles/2021-10-08_software-style-over-branding/",
-    "promotable": true
+    "promotable": true,
+    "thumbnail": "/assets/img/articles/2021-10-08_software-style-over-branding/images/presence-software-style-79bcc6034d.jpg"
   },
   {
     "category": "crypto",
@@ -2478,7 +2563,8 @@ window.PRESENCE_NEWS = [
     "date": "2021-10-07",
     "readingTime": "3 min read",
     "url": "/articles/2021-10-07_why-web3-matters/",
-    "promotable": true
+    "promotable": true,
+    "thumbnail": "/assets/img/articles/2021-10-07_why-web3-matters/images/01_850217d3.webp"
   },
   {
     "category": "companies",
@@ -2489,7 +2575,8 @@ window.PRESENCE_NEWS = [
     "date": "2021-10-05",
     "readingTime": "22 min read",
     "url": "/articles/2021-10-05_music-copyright-ugc/",
-    "promotable": true
+    "promotable": true,
+    "thumbnail": "/assets/img/articles/2021-10-05_music-copyright-ugc/images/01_f7d3e735.webp"
   },
   {
     "category": "crypto",
@@ -2500,7 +2587,8 @@ window.PRESENCE_NEWS = [
     "date": "2021-09-30",
     "readingTime": "15 min read",
     "url": "/articles/2021-09-30_reputation-based-systems/",
-    "promotable": true
+    "promotable": true,
+    "thumbnail": "/assets/img/articles/2021-09-30_reputation-based-systems/images/01_6a5efb7f.webp"
   },
   {
     "category": "crypto",
@@ -2511,7 +2599,8 @@ window.PRESENCE_NEWS = [
     "date": "2021-09-27",
     "readingTime": "10 min read",
     "url": "/articles/2021-09-27_stablecoins-stability-and-financial-inclusion/",
-    "promotable": true
+    "promotable": true,
+    "thumbnail": "/assets/img/presence-editorial-cover-23d892572b.jpg"
   },
   {
     "category": "technology",
@@ -2522,7 +2611,8 @@ window.PRESENCE_NEWS = [
     "date": "2021-09-22",
     "readingTime": "8 min read",
     "url": "/articles/2021-09-22_latin-america-creator-economy/",
-    "promotable": true
+    "promotable": true,
+    "thumbnail": "/assets/img/articles/2021-09-22_latin-america-creator-economy/images/01_f6a22bab.webp"
   },
   {
     "category": "technology",
@@ -2533,7 +2623,8 @@ window.PRESENCE_NEWS = [
     "date": "2021-09-21",
     "readingTime": "7 min read",
     "url": "/articles/2021-09-21_global-labs-pose-major-threat-heres-what-u-s-should-do/",
-    "promotable": true
+    "promotable": true,
+    "thumbnail": "/assets/img/articles/2021-09-21_global-labs-pose-major-threat-heres-what-u-s-should-do/images/01_dbc946e8.webp"
   },
   {
     "category": "technology",
@@ -2544,7 +2635,8 @@ window.PRESENCE_NEWS = [
     "date": "2021-09-15",
     "readingTime": "7 min read",
     "url": "/articles/2021-09-15_economic-case-for-curbing-aging/",
-    "promotable": true
+    "promotable": true,
+    "thumbnail": "/assets/img/articles/2021-09-15_economic-case-for-curbing-aging/images/01_ad3b89d2.webp"
   },
   {
     "category": "crypto",
@@ -2555,7 +2647,8 @@ window.PRESENCE_NEWS = [
     "date": "2021-09-13",
     "readingTime": "11 min read",
     "url": "/articles/2021-09-13_minimum-viable-participation-in-crypto-games-costs-accessibility/",
-    "promotable": true
+    "promotable": true,
+    "thumbnail": "/assets/img/articles/2021-09-13_minimum-viable-participation-in-crypto-games-costs-accessibility/images/01_a30eef8e.webp"
   },
   {
     "category": "technology",
@@ -2566,7 +2659,8 @@ window.PRESENCE_NEWS = [
     "date": "2021-09-08",
     "readingTime": "10 min read",
     "url": "/articles/2021-09-08_virtual-therapy-distanced-intimacy/",
-    "promotable": true
+    "promotable": true,
+    "thumbnail": "/assets/img/articles/2021-09-08_virtual-therapy-distanced-intimacy/images/01_72111c48.webp"
   },
   {
     "category": "technology",
@@ -2577,7 +2671,8 @@ window.PRESENCE_NEWS = [
     "date": "2021-09-08",
     "readingTime": "28 min read",
     "url": "/articles/2021-09-08_why-california-burns-the-facts-behind-the-flames/",
-    "promotable": true
+    "promotable": true,
+    "thumbnail": "/assets/img/articles/2021-09-08_why-california-burns-the-facts-behind-the-flames/images/01_d2a71786.webp"
   },
   {
     "category": "technology",
@@ -2588,7 +2683,8 @@ window.PRESENCE_NEWS = [
     "date": "2021-09-08",
     "readingTime": "19 min read",
     "url": "/articles/2021-09-08_the-case-for-developer-experience/",
-    "promotable": true
+    "promotable": true,
+    "thumbnail": "/assets/img/articles/2021-09-08_the-case-for-developer-experience/images/01_eddba2f3.webp"
   },
   {
     "category": "technology",
@@ -2599,7 +2695,8 @@ window.PRESENCE_NEWS = [
     "date": "2021-09-08",
     "readingTime": "13 min read",
     "url": "/articles/2021-09-08_esports-business-models/",
-    "promotable": true
+    "promotable": true,
+    "thumbnail": "/assets/img/articles/2021-09-08_esports-business-models/images/01_b9e818dc.webp"
   },
   {
     "category": "technology",
@@ -2610,7 +2707,8 @@ window.PRESENCE_NEWS = [
     "date": "2021-06-24",
     "readingTime": "10 min read",
     "url": "/articles/2021-06-24_global-shipping-infrastructure-and-ever-given/",
-    "promotable": true
+    "promotable": true,
+    "thumbnail": "/assets/img/articles/2021-06-24_global-shipping-infrastructure-and-ever-given/images/presence-ryan-petersen-global-trade-2b1bd452ba.jpg"
   },
   {
     "category": "companies",
@@ -2621,7 +2719,8 @@ window.PRESENCE_NEWS = [
     "date": "2021-06-16",
     "readingTime": "17 min read",
     "url": "/articles/2021-06-16_hybrid-anxiety-optimism-future-of-work/",
-    "promotable": true
+    "promotable": true,
+    "thumbnail": "/assets/img/articles/2021-06-16_hybrid-anxiety-optimism-future-of-work/images/02_eca0fa56.webp"
   },
   {
     "category": "technology",
@@ -2632,7 +2731,8 @@ window.PRESENCE_NEWS = [
     "date": "2021-06-16",
     "readingTime": "6 min read",
     "url": "/articles/2021-06-16_extinction-mining-ancient-innovation-future-solutions/",
-    "promotable": true
+    "promotable": true,
+    "thumbnail": "/assets/img/articles/2021-06-16_extinction-mining-ancient-innovation-future-solutions/images/01_d2a7fa4a.webp"
   },
   {
     "category": "technology",
@@ -2643,7 +2743,8 @@ window.PRESENCE_NEWS = [
     "date": "2021-06-15",
     "readingTime": "12 min read",
     "url": "/articles/2021-06-15_on-workplace-productivity/",
-    "promotable": true
+    "promotable": true,
+    "thumbnail": "/assets/img/articles/2021-06-15_on-workplace-productivity/images/01_12215207.webp"
   },
   {
     "category": "technology",
@@ -2654,7 +2755,8 @@ window.PRESENCE_NEWS = [
     "date": "2021-06-15",
     "readingTime": "21 min read",
     "url": "/articles/2021-06-15_marshall-plan-to-solve-global-vaccine-shortfall/",
-    "promotable": true
+    "promotable": true,
+    "thumbnail": "/assets/img/articles/2021-06-15_marshall-plan-to-solve-global-vaccine-shortfall/images/02_66364f38.webp"
   },
   {
     "category": "technology",
@@ -2665,7 +2767,8 @@ window.PRESENCE_NEWS = [
     "date": "2021-06-15",
     "readingTime": "15 min read",
     "url": "/articles/2021-06-15_cohort-based-courses/",
-    "promotable": true
+    "promotable": true,
+    "thumbnail": "/assets/img/articles/2021-06-15_cohort-based-courses/images/01_649b8425.webp"
   },
   {
     "category": "crypto",
@@ -2676,7 +2779,8 @@ window.PRESENCE_NEWS = [
     "date": "2021-06-15",
     "readingTime": "14 min read",
     "url": "/articles/2021-06-15_what-is-decentralized-finance/",
-    "promotable": true
+    "promotable": true,
+    "thumbnail": "/assets/img/articles/2021-06-15_what-is-decentralized-finance/images/01_22f446ac.webp"
   },
   {
     "category": "technology",
@@ -2687,7 +2791,8 @@ window.PRESENCE_NEWS = [
     "date": "2021-06-15",
     "readingTime": "9 min read",
     "url": "/articles/2021-06-15_law-as-code/",
-    "promotable": true
+    "promotable": true,
+    "thumbnail": "/assets/img/articles/2021-06-15_law-as-code/images/presence-law-as-code-b90f016048.jpg"
   },
   {
     "category": "companies",
@@ -2699,7 +2804,8 @@ window.PRESENCE_NEWS = [
     "readingTime": "14 min read",
     "url": "/articles/2026-09-09_north-star-metrics/",
     "promotable": true,
-    "republishedDate": "2026-09-09"
+    "republishedDate": "2026-09-09",
+    "thumbnail": "/assets/img/articles/2021-06-15_north-star-metrics/images/01_391466f5.webp"
   },
   {
     "category": "crypto",
@@ -2710,7 +2816,8 @@ window.PRESENCE_NEWS = [
     "date": "2021-06-15",
     "readingTime": "8 min read",
     "url": "/articles/2021-06-15_creator-tokens-and-community-tokens/",
-    "promotable": true
+    "promotable": true,
+    "thumbnail": "/assets/img/articles/2021-06-15_creator-tokens-and-community-tokens/images/01_8d18edfc.webp"
   },
   {
     "category": "crypto",
@@ -2721,7 +2828,8 @@ window.PRESENCE_NEWS = [
     "date": "2021-06-15",
     "readingTime": "16 min read",
     "url": "/articles/2021-06-15_crypto-and-community-owned-characters/",
-    "promotable": true
+    "promotable": true,
+    "thumbnail": "/assets/img/articles/2021-06-15_crypto-and-community-owned-characters/images/01_fc9fbb13.webp"
   },
   {
     "category": "companies",
@@ -2732,7 +2840,8 @@ window.PRESENCE_NEWS = [
     "date": "2021-06-15",
     "readingTime": "19 min read",
     "url": "/articles/2021-06-15_speculation-is-necessary-governments-can-help/",
-    "promotable": true
+    "promotable": true,
+    "thumbnail": "/assets/img/articles/2021-06-15_speculation-is-necessary-governments-can-help/images/02_092960a3.webp"
   },
   {
     "category": "technology",
@@ -2744,7 +2853,8 @@ window.PRESENCE_NEWS = [
     "readingTime": "10 min read",
     "url": "/articles/2026-09-09_product-thinking/",
     "promotable": true,
-    "republishedDate": "2026-09-09"
+    "republishedDate": "2026-09-09",
+    "thumbnail": "/assets/img/presence-editorial-cover-23d892572b.jpg"
   },
   {
     "category": "crypto",
@@ -2755,7 +2865,8 @@ window.PRESENCE_NEWS = [
     "date": "2021-06-15",
     "readingTime": "17 min read",
     "url": "/articles/2021-06-15_a-taxonomy-of-tokens-distinctions-with-a-difference/",
-    "promotable": true
+    "promotable": true,
+    "thumbnail": "/assets/img/articles/2021-06-15_a-taxonomy-of-tokens-distinctions-with-a-difference/images/01_ca0e3d81.webp"
   },
   {
     "category": "companies",
@@ -2766,7 +2877,8 @@ window.PRESENCE_NEWS = [
     "date": "2021-06-15",
     "readingTime": "15 min read",
     "url": "/articles/2021-06-15_community-e2-89-a0-marketing-why-we-need-go-to-community-not-just-go-to-market/",
-    "promotable": true
+    "promotable": true,
+    "thumbnail": "/assets/img/presence-editorial-cover-23d892572b.jpg"
   },
   {
     "category": "technology",
@@ -2777,7 +2889,8 @@ window.PRESENCE_NEWS = [
     "date": "2021-06-15",
     "readingTime": "18 min read",
     "url": "/articles/2021-06-15_what-we-learned-doing-fast-grants/",
-    "promotable": true
+    "promotable": true,
+    "thumbnail": "/assets/img/articles/2021-06-15_what-we-learned-doing-fast-grants/images/01_1e44676e.webp"
   },
   {
     "category": "technology",
@@ -2788,7 +2901,8 @@ window.PRESENCE_NEWS = [
     "date": "2021-06-15",
     "readingTime": "10 min read",
     "url": "/articles/2021-06-15_the-world-game/",
-    "promotable": true
+    "promotable": true,
+    "thumbnail": "/assets/img/presence-editorial-cover-23d892572b.jpg"
   },
   {
     "category": "technology",
@@ -2799,7 +2913,8 @@ window.PRESENCE_NEWS = [
     "date": "2021-06-15",
     "readingTime": "11 min read",
     "url": "/articles/2021-06-15_fans-drive-hit-ips/",
-    "promotable": true
+    "promotable": true,
+    "thumbnail": "/assets/img/articles/2021-06-15_fans-drive-hit-ips/images/presence-game-controller-28c069454c.jpg"
   },
   {
     "category": "companies",
@@ -2810,7 +2925,8 @@ window.PRESENCE_NEWS = [
     "date": "2021-06-15",
     "readingTime": "7 min read",
     "url": "/articles/2021-06-15_the-new-market-momentum-reading-the-technical-indicators/",
-    "promotable": true
+    "promotable": true,
+    "thumbnail": "/assets/img/articles/2021-06-15_the-new-market-momentum-reading-the-technical-indicators/images/02_0d794078.webp"
   },
   {
     "category": "crypto",
@@ -2821,7 +2937,8 @@ window.PRESENCE_NEWS = [
     "date": "2021-06-15",
     "readingTime": "10 min read",
     "url": "/articles/2021-06-15_how-composability-unlocks-crypto-and-everything-else/",
-    "promotable": true
+    "promotable": true,
+    "thumbnail": "/assets/img/articles/2021-06-15_how-composability-unlocks-crypto-and-everything-else/images/01_3b498d15.webp"
   },
   {
     "category": "companies",
@@ -2832,7 +2949,8 @@ window.PRESENCE_NEWS = [
     "date": "2021-06-15",
     "readingTime": "9 min read",
     "url": "/articles/2021-06-15_a-privacy-layer-for-the-web-can-change-everything/",
-    "promotable": true
+    "promotable": true,
+    "thumbnail": "/assets/img/presence-editorial-cover-23d892572b.jpg"
   },
   {
     "category": "technology",
@@ -2843,7 +2961,8 @@ window.PRESENCE_NEWS = [
     "date": "2021-06-15",
     "readingTime": "10 min read",
     "url": "/articles/2021-06-15_well-behaved-bubbles-history-innovation/",
-    "promotable": true
+    "promotable": true,
+    "thumbnail": "/assets/img/articles/2021-06-15_well-behaved-bubbles-history-innovation/images/01_088e0075.webp"
   },
   {
     "category": "technology",
@@ -2854,7 +2973,8 @@ window.PRESENCE_NEWS = [
     "date": "2021-06-15",
     "readingTime": "12 min read",
     "url": "/articles/2021-06-15_publomics-replication-crisis/",
-    "promotable": true
+    "promotable": true,
+    "thumbnail": "/assets/img/presence-editorial-cover-23d892572b.jpg"
   },
   {
     "category": "technology",
@@ -2865,7 +2985,8 @@ window.PRESENCE_NEWS = [
     "date": "2021-06-15",
     "readingTime": "7 min read",
     "url": "/articles/2021-06-15_the-silicon-in-silicon-valley-again/",
-    "promotable": true
+    "promotable": true,
+    "thumbnail": "/assets/img/presence-editorial-cover-23d892572b.jpg"
   },
   {
     "category": "technology",
@@ -2876,7 +2997,8 @@ window.PRESENCE_NEWS = [
     "date": "2021-06-15",
     "readingTime": "6 min read",
     "url": "/articles/2021-06-15_the-untapped-potential-of-subtraction/",
-    "promotable": true
+    "promotable": true,
+    "thumbnail": "/assets/img/presence-editorial-cover-23d892572b.jpg"
   },
   {
     "category": "technology",
@@ -2887,7 +3009,8 @@ window.PRESENCE_NEWS = [
     "date": "2021-06-15",
     "readingTime": "9 min read",
     "url": "/articles/2021-06-15_the-creator-economy-for-gaming/",
-    "promotable": true
+    "promotable": true,
+    "thumbnail": "/assets/img/articles/2021-06-15_fans-drive-hit-ips/images/presence-game-controller-28c069454c.jpg"
   },
   {
     "category": "crypto",
@@ -2898,7 +3021,8 @@ window.PRESENCE_NEWS = [
     "date": "2021-04-02",
     "readingTime": "12 min read",
     "url": "/articles/2021-04-02_nft-canon/",
-    "promotable": true
+    "promotable": true,
+    "thumbnail": "/assets/img/presence-editorial-cover-23d892572b.jpg"
   },
   {
     "category": "crypto",
@@ -2909,7 +3033,8 @@ window.PRESENCE_NEWS = [
     "date": "2021-02-27",
     "readingTime": "5 min read",
     "url": "/articles/2021-02-27_nfts-thousand-true-fans/",
-    "promotable": true
+    "promotable": true,
+    "thumbnail": "/assets/img/articles/2021-02-27_nfts-thousand-true-fans/images/01_b33054e8.webp"
   },
   {
     "category": "crypto",
@@ -2920,7 +3045,8 @@ window.PRESENCE_NEWS = [
     "date": "2021-01-14",
     "readingTime": "5 min read",
     "url": "/articles/2021-01-14_control-software-powers-internet/",
-    "promotable": true
+    "promotable": true,
+    "thumbnail": "/assets/img/presence-editorial-cover-23d892572b.jpg"
   },
   {
     "category": "crypto",
@@ -2931,7 +3057,8 @@ window.PRESENCE_NEWS = [
     "date": "2020-12-28",
     "readingTime": "22 min read",
     "url": "/articles/2020-12-28_state-crypto-builders-guide/",
-    "promotable": true
+    "promotable": true,
+    "thumbnail": "/assets/img/presence-editorial-cover-23d892572b.jpg"
   },
   {
     "category": "crypto",
@@ -2942,7 +3069,8 @@ window.PRESENCE_NEWS = [
     "date": "2020-04-08",
     "readingTime": "5 min read",
     "url": "/articles/2020-04-08_crypto-business-model/",
-    "promotable": true
+    "promotable": true,
+    "thumbnail": "/assets/img/presence-editorial-cover-23d892572b.jpg"
   },
   {
     "category": "crypto",
@@ -2968,6 +3096,7 @@ window.PRESENCE_NEWS = [
     "date": "2016-03-07",
     "readingTime": "1 min read",
     "url": "/articles/2016-03-07_all-about-network-effects/",
-    "promotable": true
+    "promotable": true,
+    "thumbnail": "/assets/img/presence-editorial-cover-23d892572b.jpg"
   }
 ];

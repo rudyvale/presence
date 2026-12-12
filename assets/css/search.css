@@ -144,3 +144,20 @@
     row-gap: 24px;
   }
 }
+
+.search-hit:has(.archive-thumb) {
+  display: grid;
+  grid-template-columns: min(28%, 138px) minmax(0, 1fr);
+  column-gap: clamp(12px, 1.4vw, 22px);
+  align-content: center;
+}
+
+.search-hit .archive-thumb {
+  grid-row: 1 / span 2;
+}
+
+@media (max-width: 860px) {
+  .search-grid:not([hidden]) {
+    grid-template-columns: 1fr;
+  }
+}
