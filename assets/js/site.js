@@ -1,25 +1,6 @@
 (() => {
   "use strict";
 
-  const params = new URLSearchParams(location.search);
-  const previewKey = "presence-square-preview";
-  const corners = params.get("corners");
-  let preview = params.get("layout") === "editorial" ? "editorial" : corners;
-  try {
-    if (preview === "original") sessionStorage.removeItem(previewKey);
-    else if (preview === "square" || preview === "editorial") sessionStorage.setItem(previewKey, preview);
-    else preview = sessionStorage.getItem(previewKey);
-  } catch {}
-  const editorial = preview === "editorial";
-  if (editorial || preview === "square" || preview === "1") {
-    document.documentElement.classList.add("square-corners");
-  }
-  if (editorial) {
-    document.documentElement.classList.add("editorial");
-    const cryptoTitle = document.querySelector('[data-category="crypto"] .newsroom-hero h1');
-    if (cryptoTitle) cryptoTitle.textContent = "Crypto & DeFi";
-  }
-
   if (window.location.pathname.endsWith("/index.html")) {
     window.history.replaceState(null, "", window.location.pathname.slice(0, -10) + window.location.search + window.location.hash);
   }
@@ -672,7 +653,7 @@
 
     if (!featuredRoot.querySelector(".featured-row")) featuredRoot.replaceChildren(...featuredRows);
     if (!latestRoot.querySelector(".latest-row")) latestRoot.replaceChildren(...latestRows);
-    if (editorial) showFrontPage(pinnedFeatured, otherStories);
+    showFrontPage(pinnedFeatured, otherStories);
   }
 
   const newsTimes = latestRoot?.querySelectorAll(".latest-row__time[title]");
@@ -813,7 +794,7 @@
     const article = document.createElement("article");
     article.className = "archive-row";
 
-    if (editorial && item.image) article.append(storyImageLink(item, "archive-thumb"));
+    if (item.image) article.append(storyImageLink(item, "archive-thumb"));
 
     const meta = document.createElement("p");
     meta.className = "archive-row__meta";

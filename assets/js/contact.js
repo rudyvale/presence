@@ -14,6 +14,10 @@
   if (requestedReason && reasonSelect instanceof HTMLSelectElement && !reasonSelect.value) {
     const option = Array.from(reasonSelect.options).find((item) => item.value.toLowerCase() === requestedReason);
     if (option) option.selected = true;
+    if (option?.value === "Premium") {
+      form.elements.namedItem("subject").value ||= "Presence Premium";
+      form.elements.namedItem("message").value ||= "When will Presence Premium launch and how much will membership cost?";
+    }
   }
   let submissionVersion = 0;
 
