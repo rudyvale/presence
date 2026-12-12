@@ -1,6 +1,15 @@
 (() => {
   "use strict";
 
+  const corners = new URLSearchParams(location.search).get("corners");
+  let squareCorners = corners === "square";
+  try {
+    if (squareCorners) sessionStorage.setItem("presence-square-preview", "1");
+    else if (corners === "original") sessionStorage.removeItem("presence-square-preview");
+    else squareCorners = sessionStorage.getItem("presence-square-preview") === "1";
+  } catch {}
+  document.documentElement.classList.toggle("square-corners", squareCorners);
+
   if (window.location.pathname.endsWith("/index.html")) {
     window.history.replaceState(null, "", window.location.pathname.slice(0, -10) + window.location.search + window.location.hash);
   }

@@ -31,6 +31,24 @@
   padding: 0;
 }
 
+html.square-corners :not(.search-symbol),
+html.square-corners ::before,
+html.square-corners ::after {
+  border-radius: 0 !important;
+}
+
+html.square-corners progress::-webkit-progress-bar {
+  border-radius: 0;
+}
+
+html.square-corners progress::-webkit-progress-value {
+  border-radius: 0;
+}
+
+html.square-corners progress::-moz-progress-bar {
+  border-radius: 0;
+}
+
 html {
   scroll-behavior: smooth;
 }
