@@ -549,8 +549,18 @@
     image.alt = story.imageAlt || "";
     if (className === "archive-thumb") image.loading = "lazy";
     else image.fetchPriority = "high";
+    const motion = className === "front-image" && safeStoryImage(story.motionThumbnail);
+    if (motion) {
+      const picture = document.createElement("picture");
+      const source = document.createElement("source");
+      source.media = "(prefers-reduced-motion: no-preference)";
+      source.srcset = motion;
+      picture.append(source, image);
+      link.append(picture);
+    } else {
+      link.append(image);
+    }
     image.src = story.image;
-    link.append(image);
     return link;
   };
 
