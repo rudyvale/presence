@@ -124,12 +124,29 @@
     <div class="wrap">
       <div class="news-search">
         <label for="news-search">Search headlines and authors</label>
-        <input type="search" id="news-search" data-news-search autocomplete="off" placeholder="Search 106 news stories">
+        <input type="search" id="news-search" data-news-search autocomplete="off" placeholder="Search 107 news stories">
         <span data-news-results aria-live="polite"></span>
       </div>
 
       <div class="news-grid" id="news-grid">
         <template data-presence-slot="NEWS-CARDS:START"></template>
+        <article class="news-card news-card--crypto news-card--with-image">
+          <a class="news-card__media" href="/articles/2026-12-13_bitcoin-dips-below-47k-as-fed-hikes-rates-and-sec-proposes-custod-d2de33966a/" aria-label="Read Bitcoin Dips Below $47K as Fed Hikes Rates and SEC Proposes Custody Rules">
+            <img src="/assets/img/articles/2026-12-13_bitcoin-dips-below-47k-as-fed-hikes-rates-and-sec-proposes-custod-d2de33966a/thumbnail-fec5f01e.webp" alt="A gold Bitcoin medallion inside a series of luminous orbits." width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2026-12-13">December 13, 2026</time>
+          </div>
+          <h2><a href="/articles/2026-12-13_bitcoin-dips-below-47k-as-fed-hikes-rates-and-sec-proposes-custod-d2de33966a/">Bitcoin Dips Below $47K as Fed Hikes Rates and SEC Proposes Custody Rules</a></h2>
+          <p class="news-card__summary">Bitcoin fell below $47,000 after a Federal Reserve rate hike, while US spot ETFs saw net inflows and the SEC proposed new crypto custody regulations.</p>
+          <div class="news-card__foot">
+            <span>Presence Editorial</span>
+            <span>4 min read</span>
+          </div>
+        </article>
+
         <article class="news-card news-card--crypto news-card--with-image">
           <a class="news-card__media" href="/articles/2026-12-12_tangem-executes-first-quantum-safe-ethereum-transfer-without-bloc-2c633f0587/" aria-label="Read Tangem Executes First Quantum-Safe Ethereum Transfer Without Blockchain Upgrade">
             <img src="/assets/img/articles/2026-12-12_tangem-executes-first-quantum-safe-ethereum-transfer-without-bloc-2c633f0587/thumbnail-3af1c15e846c.webp" alt="A faceted Ethereum diamond encircled by light trails." width="1280" height="720" decoding="async" loading="lazy">
@@ -2019,7 +2036,7 @@
 </footer>
 
 <script src="/assets/js/site.js?v=d477c3135b23ea3c"></script>
-<script src="/assets/js/news-data.js?v=77b064501a194b47"></script>
+<script src="/assets/js/news-data.js?v=9ac79ea1cc1245b8"></script>
 <script src="/assets/js/news.js?v=ba8531858bccaec2"></script>
 </body>
 </html>

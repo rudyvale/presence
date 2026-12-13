@@ -2,6 +2,22 @@ window.PRESENCE_NEWS = [
   {
     "category": "crypto",
     "type": "NEWS",
+    "title": "Bitcoin Dips Below $47K as Fed Hikes Rates and SEC Proposes Custody Rules",
+    "summary": "Bitcoin fell below $47,000 after a Federal Reserve rate hike, while US spot ETFs saw net inflows and the SEC proposed new crypto custody regulations.",
+    "author": "Presence Editorial",
+    "date": "2026-12-13",
+    "readingTime": "4 min read",
+    "url": "/articles/2026-12-13_bitcoin-dips-below-47k-as-fed-hikes-rates-and-sec-proposes-custod-d2de33966a/",
+    "promotable": true,
+    "image": "/assets/img/articles/2026-12-13_bitcoin-dips-below-47k-as-fed-hikes-rates-and-sec-proposes-custod-d2de33966a/illustration-fec5f01e.webp",
+    "imageAlt": "A gold Bitcoin medallion inside a series of luminous orbits.",
+    "thumbnail": "/assets/img/articles/2026-12-13_bitcoin-dips-below-47k-as-fed-hikes-rates-and-sec-proposes-custod-d2de33966a/thumbnail-fec5f01e.webp",
+    "backdrop": "/assets/img/articles/2026-12-13_bitcoin-dips-below-47k-as-fed-hikes-rates-and-sec-proposes-custod-d2de33966a/backdrop-fec5f01e.webp",
+    "imageCredit": "Illustration: Presence"
+  },
+  {
+    "category": "crypto",
+    "type": "NEWS",
     "title": "Tangem Executes First Quantum-Safe Ethereum Transfer Without Blockchain Upgrade",
     "summary": "Swiss wallet maker Tangem successfully executed a quantum-protected transaction on Ethereum using a hybrid signature system that requires no protocol changes or hardware replacement.",
     "author": "Presence Editorial",
