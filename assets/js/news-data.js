@@ -2,6 +2,22 @@ window.PRESENCE_NEWS = [
   {
     "category": "crypto",
     "type": "NEWS",
+    "title": "Yu Xian Criticizes Ledger Over Shen Yu's Recovery of $37.2 Million in Assets",
+    "summary": "SlowMist founder Yu Xian criticizes Ledger for failing to organize an emergency rescue after Shen Yu's project secured $37.2 million in vulnerable crypto assets.",
+    "author": "Presence Editorial",
+    "date": "2026-12-13",
+    "readingTime": "4 min read",
+    "url": "/articles/2026-12-13_yu-xian-criticizes-ledger-over-shen-yu-s-recovery-of-37-2-million-bbc6ba1146/",
+    "promotable": true,
+    "image": "/assets/img/articles/2026-12-13_yu-xian-criticizes-ledger-over-shen-yu-s-recovery-of-37-2-million-bbc6ba1146/illustration-123b7833.webp",
+    "imageAlt": "A floating cube made of smaller blocks in front of a dark circular field.",
+    "thumbnail": "/assets/img/articles/2026-12-13_yu-xian-criticizes-ledger-over-shen-yu-s-recovery-of-37-2-million-bbc6ba1146/thumbnail-123b7833.webp",
+    "backdrop": "/assets/img/articles/2026-12-13_yu-xian-criticizes-ledger-over-shen-yu-s-recovery-of-37-2-million-bbc6ba1146/backdrop-123b7833.webp",
+    "imageCredit": "Illustration: Presence"
+  },
+  {
+    "category": "crypto",
+    "type": "NEWS",
     "title": "Bitcoin Dips Below $47K as Fed Hikes Rates and SEC Proposes Custody Rules",
     "summary": "Bitcoin fell below $47,000 after a Federal Reserve rate hike, while US spot ETFs saw net inflows and the SEC proposed new crypto custody regulations.",
     "author": "Presence Editorial",
