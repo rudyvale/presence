@@ -9,8 +9,8 @@
 <meta name="description" content="Search news, interviews and articles from Presence.">
 <link rel="icon" href="/assets/img/presence-icon.png" type="image/png">
 <link rel="stylesheet" href="/assets/css/fonts.css?v=ab6db16dd132ea99">
-<link rel="stylesheet" href="/assets/css/site.css?v=1ae61b7d7ea774fb">
-<link rel="stylesheet" href="/assets/css/search.css?v=26e52cb8ba8dabbf">
+<link rel="stylesheet" href="/assets/css/site.css?v=fa85d38b91d183f8">
+<link rel="stylesheet" href="/assets/css/search.css?v=97cd7d26fb1d4027">
 <template data-presence-slot="SEO:START"></template>
 <link rel="canonical" href="https://presence.news/search/">
 <link rel="alternate" type="application/rss+xml" title="PRESENCE RSS" href="https://presence.news/feed.xml">
@@ -111,17 +111,23 @@
 <main id="main">
   <h1 class="visually-hidden">Search Presence</h1>
   <div class="search-bar">
-    <div class="search-bar__inner">
+    <div class="search-bar__inner catalog-wrap">
+      <a class="search-back" href="/" aria-label="Back to home" title="Back to home">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M20 12H4m8-8-8 8 8 8"/></svg>
+      </a>
       <div class="search-bar__field" role="search" aria-label="Presence archive" data-archive-controls hidden>
-        <span class="search-symbol" aria-hidden="true"></span>
         <label class="visually-hidden" for="archive-search">Search Presence</label>
-        <input id="archive-search" type="search" placeholder="Search" maxlength="300" autocomplete="off" enterkeyhint="search">
+        <input id="archive-search" type="search" placeholder="Search Presence" maxlength="300" autocomplete="off" enterkeyhint="search">
+        <button type="button" class="search-clear" aria-label="Clear search" hidden>Clear</button>
       </div>
-      <a class="search-close" href="/" aria-label="Close search and return to Presence" title="Close search">×</a>
     </div>
   </div>
-  <div class="search-results">
+  <div class="search-results catalog-wrap">
     <noscript><p>Enable JavaScript to search, or browse the latest stories below.</p></noscript>
+    <nav class="archive-pages" aria-label="Matching site pages" hidden>
+      <span>Pages</span><div data-search-pages></div>
+    </nav>
+    <p class="archive-status" data-archive-status aria-live="polite" hidden></p>
     <div class="search-suggestions" data-search-suggestions>
       <section aria-labelledby="latest-news">
         <h2 id="latest-news">Latest news</h2>
@@ -144,10 +150,6 @@
         </ul>
       </section>
     </div>
-    <nav class="archive-pages" aria-label="Matching site pages" hidden>
-      <span>Pages</span><div data-search-pages></div>
-    </nav>
-    <p class="archive-status" data-archive-status aria-live="polite" hidden></p>
     <div class="search-grid" data-archive-grid hidden></div>
     <button class="archive-more" type="button" data-archive-more hidden>Show more</button>
     <a class="search-browse" href="/#search">Browse the full archive</a>
@@ -217,6 +219,6 @@
   </div>
 </footer>
 <script src="/assets/js/news-data.js?v=2914ca4553318a76" defer></script>
-<script src="/assets/js/site.js?v=9e4d3486f4185ab6" defer></script>
+<script src="/assets/js/site.js?v=2e599b6ae4a6607c" defer></script>
 </body>
 </html>
