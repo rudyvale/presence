@@ -7,6 +7,9 @@
 
   const toggle = document.querySelector(".nav__toggle");
   const menu = document.getElementById("nav-menu");
+  document.querySelectorAll(".nav__links a, .nav__cta a").forEach((link) => {
+    if (link.pathname === location.pathname) link.setAttribute("aria-current", "page");
+  });
   if (toggle && menu) {
     const closeMenu = () => {
       const wasOpen = menu.classList.contains("is-open");
@@ -43,9 +46,13 @@
       if (event.key === "Escape" && closeMenu()) toggle.focus();
     });
 
-    document.addEventListener("click", (event) => {
-      if (!menu.contains(event.target) && !toggle.contains(event.target)) closeMenu();
-    });
+    const closeOutsideMenu = (event) => {
+      if (menu.classList.contains("is-open") && !menu.contains(event.target) && !toggle.contains(event.target)) {
+        closeMenu();
+      }
+    };
+    document.addEventListener("click", closeOutsideMenu);
+    document.addEventListener("focusin", closeOutsideMenu);
 
     window.addEventListener("resize", () => {
       if (window.innerWidth > 900) closeMenu();
@@ -54,6 +61,24 @@
 
   const year = document.querySelector("[data-year]");
   if (year) year.textContent = String(new Date().getFullYear());
+
+  const editions = document.querySelector(".newsletter-editions");
+  if (editions) {
+    const openLinkedIssue = () => {
+      const issue = document.getElementById(location.hash.slice(1));
+      if (issue?.classList.contains("newsletter-issue")) issue.open = true;
+    };
+    openLinkedIssue();
+    window.addEventListener("hashchange", openLinkedIssue);
+    editions.addEventListener("click", (event) => {
+      const issue = event.target.closest("summary")?.parentElement;
+      if (!issue?.classList.contains("newsletter-issue")) return;
+      const url = new URL(location.href);
+      if (issue.open && url.hash !== "#" + issue.id) return;
+      url.hash = issue.open ? "" : issue.id;
+      history.replaceState(history.state, "", url);
+    });
+  }
 
   const inviteTemplate = document.querySelector("template[data-newsletter-invite]");
   const readingRoute = /^\/(?:articles\/[^/]+\/|(?:news|crypto|technology|companies)\/)?$/;
@@ -881,6 +906,63 @@
     });
   }
 
+  const searchTerms = (value) => normalize(value).split(" ").filter(Boolean);
+  // Match short abbreviations as words. For example, "AI" also occurs inside "blockchain".
+  const abbreviations = new Map([
+    ["ai", ["artificial intelligence", "a i"]],
+    ["btc", ["bitcoin", "bitcoins"]],
+    ["eth", ["ethereum", "ether"]],
+    ["sol", ["solana"]],
+    ["nft", ["nfts", "non fungible token", "non fungible tokens"]],
+    ["defi", ["decentralized finance"]],
+    ["dao", ["daos", "decentralized autonomous organization"]],
+    ["llm", ["llms", "large language model", "large language models"]],
+    ["us", ["u s", "united states"]],
+    ["uk", ["u k", "united kingdom"]],
+    ["eu", ["european union"]],
+    ["sec", ["securities and exchange commission"]]
+  ]);
+  const matchesTerm = (text, term) => {
+    const aliases = abbreviations.get(term);
+    if (!aliases) return text.includes(term);
+    const words = " " + text + " ";
+    return words.includes(" " + term + " ") || aliases.some((alias) => words.includes(" " + alias + " "));
+  };
+  const matchesTerms = (item, terms) => terms.every((term) => matchesTerm(item.searchText, term));
+
+  // Only offer one edit, and only if the resulting query has a real match.
+  const oneEditAway = (a, b) => {
+    if (Math.abs(a.length - b.length) > 1 || a === b) return false;
+    let i = 0;
+    while (a[i] === b[i]) i++;
+    if (a.length > b.length) return a.slice(i + 1) === b.slice(i);
+    if (a.length < b.length) return a.slice(i) === b.slice(i + 1);
+    return a.slice(i + 1) === b.slice(i + 1) ||
+      (a[i] === b[i + 1] && a[i + 1] === b[i] && a.slice(i + 2) === b.slice(i + 2));
+  };
+
+  const suggestedQuery = (terms, items, category = "all") => {
+    if (!terms.length || terms.length > 8) return "";
+    const candidates = new Map();
+    for (const item of items) {
+      if (category !== "all" && item.category !== category) continue;
+      const missing = terms.filter((term) => !matchesTerm(item.searchText, term));
+      if (missing.length !== 1 || missing[0].length < 4) continue;
+      const words = normalize([item.title, item.authors, item.category].join(" ")).split(" ");
+      for (const word of new Set(words)) {
+        if (word.length < 4 || !oneEditAway(missing[0], word)) continue;
+        const query = terms.map((term) => term === missing[0] ? word : term).join(" ");
+        candidates.set(query, (candidates.get(query) || 0) + 1);
+      }
+    }
+    return [...candidates].sort((a, b) => b[1] - a[1])[0]?.[0] || "";
+  };
+
+  // The static section pages load news.js after this shared script.
+  if (document.querySelector("[data-listing]")) {
+    window.PresenceSearch = Object.freeze({ normalize, searchTerms, matchesTerms, suggestedQuery });
+  }
+
   const archiveRoot = document.querySelector("[data-archive-grid]");
   if (!archiveRoot) return;
 
@@ -991,7 +1073,7 @@
     return archiveState.items.filter((item) => {
       const matchesCategory = category === "all" || item.category === category;
       if (archiveState.author) return matchesCategory && byAuthor(item.authors, archiveState.author);
-      return matchesCategory && terms.every((term) => item.searchText.includes(term));
+      return matchesCategory && matchesTerms(item, terms);
     });
   };
 
@@ -1001,7 +1083,7 @@
     if (!pageResults) return;
     const matches = terms.length && !archiveState.author ? [...siteLinks].filter((link) => {
       const label = normalize(link.textContent);
-      return terms.every((term) => label.includes(term));
+      return terms.every((term) => matchesTerm(label, term));
     }) : [];
     pageResults.replaceChildren();
     matches.forEach((link) => {
@@ -1010,36 +1092,8 @@
     pageResults.parentElement.hidden = matches.length === 0;
   };
 
-  // Only offer one edit, and only if the resulting query has a real match.
-  const oneEditAway = (a, b) => {
-    if (Math.abs(a.length - b.length) > 1 || a === b) return false;
-    let i = 0;
-    while (a[i] === b[i]) i++;
-    if (a.length > b.length) return a.slice(i + 1) === b.slice(i);
-    if (a.length < b.length) return a.slice(i) === b.slice(i + 1);
-    return a.slice(i + 1) === b.slice(i + 1) ||
-      (a[i] === b[i + 1] && a[i + 1] === b[i] && a.slice(i + 2) === b.slice(i + 2));
-  };
-
-  const suggestedQuery = (terms) => {
-    if (archiveState.author || terms.length > 8) return "";
-    const candidates = new Map();
-    for (const item of archiveState.items) {
-      if (archiveState.category !== "all" && item.category !== archiveState.category) continue;
-      const missing = terms.filter((term) => !item.searchText.includes(term));
-      if (missing.length !== 1 || missing[0].length < 4) continue;
-      const words = normalize([item.title, item.authors, item.category].join(" ")).split(" ");
-      for (const word of new Set(words)) {
-        if (word.length < 4 || !oneEditAway(missing[0], word)) continue;
-        const query = terms.map((term) => term === missing[0] ? word : term).join(" ");
-        candidates.set(query, (candidates.get(query) || 0) + 1);
-      }
-    }
-    return [...candidates].sort((a, b) => b[1] - a[1])[0]?.[0] || "";
-  };
-
   const renderArchive = ({ append = false, focusNew = false } = {}) => {
-    const terms = normalize(archiveSearch?.value).split(/\s+/).filter(Boolean);
+    const terms = searchTerms(archiveSearch.value);
     if (clearSearch) clearSearch.hidden = !archiveSearch.value;
     renderMatchingPages(terms);
     archiveStatus.hidden = false;
@@ -1071,7 +1125,7 @@
       archiveStatus.hidden = true;
       return;
     }
-    const correction = suggestedQuery(terms);
+    const correction = archiveState.author ? "" : suggestedQuery(terms, archiveState.items, archiveState.category);
     archiveStatus.textContent = "No articles found. ";
     if (correction) {
       archiveStatus.append("Did you mean ");

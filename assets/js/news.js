@@ -24,33 +24,85 @@
   const results = document.querySelector("[data-news-results]");
   if (!listing || !grid || !empty || !(search instanceof HTMLInputElement)) return;
 
-  const cards = Array.from(grid.querySelectorAll(".news-card"), (element) => ({
-    element,
-    category: element.querySelector(".news-card__category").textContent.trim().toLowerCase(),
-    fields: [
-      element.querySelector("h2").textContent,
-      element.querySelector(".news-card__summary").textContent,
-      element.querySelector(".news-card__foot > span:not(:last-child)")?.textContent || ""
-    ]
-  }));
+  const { normalize, searchTerms, matchesTerms, suggestedQuery } = window.PresenceSearch;
+  const cards = Array.from(grid.querySelectorAll(".news-card"), (element) => {
+    const category = normalize(element.querySelector(".news-card__category").textContent);
+    const title = element.querySelector("h2").textContent;
+    const authors = element.querySelector(".news-card__foot > span:not(:last-child)")?.textContent || "";
+    const summary = element.querySelector(".news-card__summary").textContent;
+    const type = element.querySelector(".news-card__type")?.textContent || "";
+    return { element, category, title, authors, searchText: normalize([title, summary, authors, category, type].join(" ")) };
+  });
+  const filters = listing.querySelectorAll(".news-filter");
+  const filterNotice = document.createElement("p");
+  filterNotice.className = "news-filter-notice";
+  filterNotice.hidden = true;
+  grid.before(filterNotice);
+  search.maxLength = 300;
 
-  const normalizeSearch = (value) => value.trim().toLocaleLowerCase("en");
+  const setQuery = (text) => {
+    search.value = text;
+    search.dispatchEvent(new Event("input", { bubbles: true }));
+    search.focus();
+  };
+
+  const renderEmpty = (terms, items, query) => {
+    empty.replaceChildren();
+    const message = document.createElement("span");
+    message.textContent = query ? "No matches in this section." : "No stories in this section yet.";
+    empty.append(message);
+    if (!query) return;
+
+    const correction = suggestedQuery(terms, items);
+    if (correction) {
+      const suggestion = document.createElement("button");
+      suggestion.className = "archive-correction";
+      suggestion.type = "button";
+      suggestion.textContent = correction;
+      suggestion.addEventListener("click", () => setQuery(correction));
+      message.append(" Did you mean ", suggestion, "?");
+    }
+
+    const actions = document.createElement("span");
+    actions.className = "news-empty__actions";
+    const archive = document.createElement("a");
+    archive.href = "/search/?" + new URLSearchParams({ q: query });
+    archive.textContent = "Search all of Presence";
+    const reset = document.createElement("button");
+    reset.type = "button";
+    reset.textContent = "Clear search";
+    reset.addEventListener("click", () => setQuery(""));
+    actions.append(archive, reset);
+    empty.append(actions);
+  };
 
   const render = (requestedCategory) => {
     const category = !newsPage && categories.has(articleCategory)
       ? articleCategory
       : categories.has(requestedCategory) ? requestedCategory : "all";
     const categoryStories = category === "all" ? cards : cards.filter((card) => card.category === category);
-    const query = normalizeSearch(search.value);
-    const visibleStories = query
-      ? categoryStories.filter((card) => card.fields.some((value) => normalizeSearch(value).includes(query)))
-      : categoryStories;
+    const query = search.value.trim();
+    const terms = searchTerms(query);
+    const visibleStories = categoryStories.filter((card) => matchesTerms(card, terms));
 
+    filters.forEach((link) => {
+      const url = new URL(link.href);
+      if (query) url.searchParams.set("q", query);
+      else url.searchParams.delete("q");
+      link.setAttribute("href", url.pathname + url.search);
+    });
+    filterNotice.hidden = !newsPage || category === "all";
+    if (!filterNotice.hidden) {
+      const clear = document.createElement("a");
+      clear.textContent = "Show all news";
+      clear.href = query ? "/news/?" + new URLSearchParams({ q: query }) : "/news/";
+      filterNotice.replaceChildren(category[0].toUpperCase() + category.slice(1) + " news", clear);
+    }
+
+    grid.classList.toggle("is-filtered", terms.length > 0);
     grid.replaceChildren(...visibleStories.map((card) => card.element));
     empty.hidden = visibleStories.length > 0;
-    empty.textContent = query
-      ? "No stories match this search."
-      : newsPage ? "No news in this section yet." : "No articles in this section yet.";
+    if (!visibleStories.length) renderEmpty(terms, categoryStories, query);
     if (results) {
       const count = visibleStories.length;
       results.textContent = query ? `${count} ${count === 1 ? "result" : "results"}` : "";
@@ -60,7 +112,7 @@
   const categoryFromLocation = () => new URLSearchParams(window.location.search).get("category") || "all";
   const restoreLocation = () => {
     if (redirectLegacyCategory()) return;
-    search.value = new URLSearchParams(window.location.search).get("q") || "";
+    search.value = (new URLSearchParams(window.location.search).get("q") || "").slice(0, search.maxLength);
     render(categoryFromLocation());
   };
 
