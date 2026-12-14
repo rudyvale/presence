@@ -635,9 +635,16 @@
     // A linked section can move when the inline recommendation and fonts arrive.
     const target = headings.find((heading) => heading.id && "#" + heading.id === location.hash);
     const recommendation = addArticleRecommendation(articleBody);
-    if (target) {
+    if (target && performance.getEntriesByType("navigation")[0]?.type !== "back_forward") {
       Promise.all([recommendation, document.fonts.ready]).then(() => {
-        if (target.matches(":target")) target.scrollIntoView({ behavior: "instant" });
+        requestAnimationFrame(() => {
+          if (!target.matches(":target")) return;
+          // Don't pull a reader back if they already moved away while loading.
+          const top = target.getBoundingClientRect().top;
+          if (window.scrollY === 0 || (top > -300 && top < window.innerHeight)) {
+            target.scrollIntoView({ behavior: "instant" });
+          }
+        });
       });
     }
   }

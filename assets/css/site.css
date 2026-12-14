@@ -59,6 +59,17 @@ html {
   scroll-margin-top: calc(var(--nav-height) + var(--progress-height) + var(--chrome-gap) + env(safe-area-inset-top));
 }
 
+/* Don't let a long smooth scroll race the final layout of a linked section. */
+html:has(.article__body h2:target) {
+  scroll-behavior: auto;
+}
+
+.article__body h2.motion-target:target {
+  opacity: 1;
+  translate: none;
+  transition: none;
+}
+
 body {
   font-family: var(--font-body);
   background: var(--bg);
