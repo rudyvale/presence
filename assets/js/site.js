@@ -797,7 +797,6 @@
   if (!archiveRoot) return;
 
   const suggestions = document.querySelector("[data-search-suggestions]");
-  const archiveCount = document.querySelector("[data-archive-count]");
   const archiveStatus = document.querySelector("[data-archive-status]");
   const archiveControls = document.querySelector("[data-archive-controls]");
   const archiveMore = document.querySelector("[data-archive-more]");
@@ -993,7 +992,6 @@
       releaseOrder(left.localUrl) - releaseOrder(right.localUrl) ||
       left.title.localeCompare(right.title, "en")
     ));
-    if (archiveCount) archiveCount.textContent = String(archiveState.items.length);
     archiveControls.hidden = archiveState.items.length === 0;
     restoreArchiveLocation();
     renderArchive();

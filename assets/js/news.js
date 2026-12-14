@@ -52,7 +52,8 @@
       ? "No stories match this search."
       : newsPage ? "No news in this section yet." : "No articles in this section yet.";
     if (results) {
-      results.textContent = `${visibleStories.length} ${visibleStories.length === 1 ? "story" : "stories"}`;
+      const count = visibleStories.length;
+      results.textContent = query ? `${count} ${count === 1 ? "result" : "results"}` : "";
     }
   };
 
