@@ -9,7 +9,7 @@
 <meta name="description" content="News and reporting on the companies, protocols and markets shaping crypto and technology.">
 <link rel="icon" href="/assets/img/presence-icon.png" type="image/png">
 <link rel="stylesheet" href="/assets/css/fonts.css?v=ab6db16dd132ea99">
-<link rel="stylesheet" href="/assets/css/site.css?v=173318e870f9af54">
+<link rel="stylesheet" href="/assets/css/site.css?v=165d0d607f2cc67a">
 <template data-presence-slot="SEO:START"></template>
 <link rel="canonical" href="https://presence.news/news/">
 <link rel="alternate" type="application/rss+xml" title="PRESENCE RSS" href="https://presence.news/feed.xml">
@@ -110,23 +110,20 @@
 </header>
 
 <main id="main" data-listing="news">
-  <section class="page-hero newsroom-hero">
-    <div class="wrap newsroom-hero__inner">
-      <div>
-        <span class="eyebrow">Presence newsroom</span>
-        <h1>The latest in crypto and technology.</h1>
-        <p>Daily reporting on markets, regulation and the companies building crypto products.</p>
-      </div>
-    </div>
-  </section>
-
   <section class="section newsroom" aria-label="News stories">
     <div class="wrap">
-      <div class="news-search">
-        <label for="news-search">Search headlines and authors</label>
-        <input type="search" id="news-search" data-news-search autocomplete="off" placeholder="Search 110 news stories">
-        <span data-news-results aria-live="polite"></span>
-      </div>
+      <header class="digest-header">
+        <div>
+          <h1>News</h1>
+          <p>Crypto markets, policy and technology</p>
+        </div>
+        <a class="browse-topics" href="/topics/">Browse topics</a>
+        <div class="news-search">
+          <label for="news-search">Search headlines, topics and authors</label>
+          <input type="search" id="news-search" data-news-search autocomplete="off" placeholder="Search 110 news stories">
+          <span data-news-results aria-live="polite"></span>
+        </div>
+      </header>
 
       <div class="news-grid" id="news-grid">
         <template data-presence-slot="NEWS-CARDS:START"></template>
@@ -143,7 +140,7 @@
           <p class="news-card__summary">Coinbase suspends Mog Coin trading on January 11, 2027, following a standards review that leaves holders able to withdraw funds but unable to trade.</p>
           <div class="news-card__foot">
             <span>Presence Editorial</span>
-            <span>4 min read</span>
+            <a class="digest-topic" href="/topics/exchanges/">Exchanges</a><span>4 min read</span>
           </div>
         </article>
 
@@ -160,7 +157,7 @@
           <p class="news-card__summary">Binance enables fee-free QR payments with a 10% discount for verified international tourists at millions of Indonesian merchants.</p>
           <div class="news-card__foot">
             <span>Presence Editorial</span>
-            <span>4 min read</span>
+            <a class="digest-topic" href="/topics/payments/">Payments</a><span>4 min read</span>
           </div>
         </article>
 
@@ -177,7 +174,7 @@
           <p class="news-card__summary">SlowMist founder Yu Xian criticizes Ledger for failing to organize an emergency rescue after Shen Yu&#x27;s project secured $37.2 million in vulnerable crypto assets.</p>
           <div class="news-card__foot">
             <span>Presence Editorial</span>
-            <span>4 min read</span>
+            <a class="digest-topic" href="/topics/security/">Security</a><span>4 min read</span>
           </div>
         </article>
 
@@ -194,7 +191,7 @@
           <p class="news-card__summary">Bitcoin fell below $47,000 after a Federal Reserve rate hike, while US spot ETFs saw net inflows and the SEC proposed new crypto custody regulations.</p>
           <div class="news-card__foot">
             <span>Presence Editorial</span>
-            <span>4 min read</span>
+            <a class="digest-topic" href="/topics/bitcoin/">Bitcoin</a><span>4 min read</span>
           </div>
         </article>
 
@@ -211,7 +208,7 @@
           <p class="news-card__summary">Swiss wallet maker Tangem successfully executed a quantum-protected transaction on Ethereum using a hybrid signature system that requires no protocol changes or hardware replacement.</p>
           <div class="news-card__foot">
             <span>Presence Editorial</span>
-            <span>4 min read</span>
+            <a class="digest-topic" href="/topics/ethereum/">Ethereum</a><span>4 min read</span>
           </div>
         </article>
 
@@ -228,7 +225,7 @@
           <p class="news-card__summary">Figure Technology Solutions issued its first AAA-rated bonds on a blockchain via a $261 million securitization backed by home equity lines of credit.</p>
           <div class="news-card__foot">
             <span>Presence Editorial</span>
-            <span>4 min read</span>
+            <a class="digest-topic" href="/topics/tokenization/">Tokenization</a><span>4 min read</span>
           </div>
         </article>
 
@@ -245,7 +242,7 @@
           <p class="news-card__summary">BNB Chain schedules a December 14 reset for its new layer-1 devnet, urging users to bridge testnet tokens before the operation.</p>
           <div class="news-card__foot">
             <span>Presence Editorial</span>
-            <span>4 min read</span>
+            <a class="digest-topic" href="/topics/bnb-chain/">BNB Chain</a><span>4 min read</span>
           </div>
         </article>
 
@@ -262,7 +259,7 @@
           <p class="news-card__summary">Japanese firm Remixpoint approved buying up to ¥500 million in Bitcoin using surplus cash while committing 1,200 BTC to an 180-day lending deal.</p>
           <div class="news-card__foot">
             <span>Presence Editorial</span>
-            <span>4 min read</span>
+            <a class="digest-topic" href="/topics/bitcoin/">Bitcoin</a><span>4 min read</span>
           </div>
         </article>
 
@@ -279,7 +276,7 @@
           <p class="news-card__summary">South Korea&#x27;s National Security Office has launched a new cybersecurity strategy prioritizing crypto theft prevention, AI defense systems, and quantum computing readiness.</p>
           <div class="news-card__foot">
             <span>Presence Editorial</span>
-            <span>4 min read</span>
+            <a class="digest-topic" href="/topics/security/">Security</a><span>4 min read</span>
           </div>
         </article>
 
@@ -296,7 +293,7 @@
           <p class="news-card__summary">Sui has enabled quantum-resistant ML-DSA-65 signatures on mainnet, allowing users to rotate signing keys via address aliases while retaining their funds and recovery phrases.</p>
           <div class="news-card__foot">
             <span>Presence Editorial</span>
-            <span>4 min read</span>
+            <a class="digest-topic" href="/topics/networks/">Networks</a><span>4 min read</span>
           </div>
         </article>
 
@@ -313,7 +310,7 @@
           <p class="news-card__summary">Tether announced an undisclosed strategic investment in Ethena Labs to deploy USDT and USAT across decentralized finance, aiming to expand stablecoin adoption.</p>
           <div class="news-card__foot">
             <span>Presence Editorial</span>
-            <span>4 min read</span>
+            <a class="digest-topic" href="/topics/stablecoins/">Stablecoins</a><span>4 min read</span>
           </div>
         </article>
 
@@ -330,7 +327,7 @@
           <p class="news-card__summary">Argentine trader Javier Caruso seeks a refund of 15,284.8809 USDT from LBank after his Bitcoin futures position was liquidated on July 10 due to payment errors he attributes to an undisclosed address-length limit.</p>
           <div class="news-card__foot">
             <span>Presence Editorial</span>
-            <span>4 min read</span>
+            <a class="digest-topic" href="/topics/payments/">Payments</a><span>4 min read</span>
           </div>
         </article>
 
@@ -347,7 +344,7 @@
           <p class="news-card__summary">Japanese firm Remixpoint allows partial Bitcoin sales while rejecting warrant fundraising, citing recent share weakness and a focus on financial stability.</p>
           <div class="news-card__foot">
             <span>Presence Editorial</span>
-            <span>4 min read</span>
+            <a class="digest-topic" href="/topics/bitcoin/">Bitcoin</a><span>4 min read</span>
           </div>
         </article>
 
@@ -364,7 +361,7 @@
           <p class="news-card__summary">SlowMist uncovered a phishing campaign using DocSend to distribute counterfeit wallet apps that steal recovery phrases via Telegram.</p>
           <div class="news-card__foot">
             <span>Presence Editorial</span>
-            <span>4 min read</span>
+            <a class="digest-topic" href="/topics/security/">Security</a><span>4 min read</span>
           </div>
         </article>
 
@@ -381,7 +378,7 @@
           <p class="news-card__summary">Bitmine Immersion Technologies increased its Ethereum holdings by 8,623 tokens last week, nearing a 5% supply target while navigating post-quantum cryptography concerns and market downturns.</p>
           <div class="news-card__foot">
             <span>Presence Editorial</span>
-            <span>4 min read</span>
+            <a class="digest-topic" href="/topics/ethereum/">Ethereum</a><span>4 min read</span>
           </div>
         </article>
 
@@ -398,7 +395,7 @@
           <p class="news-card__summary">US spot Bitcoin ETFs excluding Grayscale hold $35 billion in unrealized losses as withdrawals continue despite a history of net inflows.</p>
           <div class="news-card__foot">
             <span>Presence Editorial</span>
-            <span>5 min read</span>
+            <a class="digest-topic" href="/topics/security/">Security</a><span>5 min read</span>
           </div>
         </article>
 
@@ -415,7 +412,7 @@
           <p class="news-card__summary">Arch Lending&#x27;s new index ranks Wyoming first for Bitcoin cash-outs due to favorable tax rates, while California trails last because of high capital gains taxes and strict kiosk limits.</p>
           <div class="news-card__foot">
             <span>Presence Editorial</span>
-            <span>4 min read</span>
+            <a class="digest-topic" href="/topics/bitcoin/">Bitcoin</a><span>4 min read</span>
           </div>
         </article>
 
@@ -432,7 +429,7 @@
           <p class="news-card__summary">Executives warn that perceived quantum computing threats are driving Bitcoin&#x27;s decline while traditional banking systems face potentially greater long-term security risks.</p>
           <div class="news-card__foot">
             <span>Presence Editorial</span>
-            <span>4 min read</span>
+            <a class="digest-topic" href="/topics/markets/">Markets</a><span>4 min read</span>
           </div>
         </article>
 
@@ -449,7 +446,7 @@
           <p class="news-card__summary">Billionaire Mark Cuban reduced his cryptocurrency holdings significantly, citing the industry&#x27;s failure to deliver meaningful consumer applications.</p>
           <div class="news-card__foot">
             <span>Presence Editorial</span>
-            <span>4 min read</span>
+            <a class="digest-topic" href="/topics/markets/">Markets</a><span>4 min read</span>
           </div>
         </article>
 
@@ -466,7 +463,7 @@
           <p class="news-card__summary">Decentralized finance platform Maverick Protocol reportedly suffered a security exploit involving approximately $180,000 in losses across Ethereum and BNB Smart Chain.</p>
           <div class="news-card__foot">
             <span>Presence Editorial</span>
-            <span>4 min read</span>
+            <a class="digest-topic" href="/topics/security/">Security</a><span>4 min read</span>
           </div>
         </article>
 
@@ -483,7 +480,7 @@
           <p class="news-card__summary">Polygon Labs has launched its Open Money Stack on Coinbase&#x27;s Base network, enabling businesses to settle cross-border payments in USDC or local currency within a single integration.</p>
           <div class="news-card__foot">
             <span>Presence Editorial</span>
-            <span>4 min read</span>
+            <a class="digest-topic" href="/topics/payments/">Payments</a><span>4 min read</span>
           </div>
         </article>
 
@@ -500,7 +497,7 @@
           <p class="news-card__summary">OpenAI restricts internal AI research into cryptography to prevent potential breakthroughs that could compromise Bitcoin and Ethereum security.</p>
           <div class="news-card__foot">
             <span>Presence Editorial</span>
-            <span>4 min read</span>
+            <a class="digest-topic" href="/topics/openai/">OpenAI</a><span>4 min read</span>
           </div>
         </article>
 
@@ -517,7 +514,7 @@
           <p class="news-card__summary">ApeChain suspended operations after an attacker exploited a yield vulnerability to steal roughly $9.87 million in APE tokens, freezing only 130 million while the rest were moved to Ethereum.</p>
           <div class="news-card__foot">
             <span>Presence Editorial</span>
-            <span>4 min read</span>
+            <a class="digest-topic" href="/topics/security/">Security</a><span>4 min read</span>
           </div>
         </article>
 
@@ -534,7 +531,7 @@
           <p class="news-card__summary">Hong Kong introduced a bill to license four additional crypto service types, bringing dealers and custodians under a new regulatory regime with no immediate start date set.</p>
           <div class="news-card__foot">
             <span>Presence Editorial</span>
-            <span>4 min read</span>
+            <a class="digest-topic" href="/topics/policy/">Policy</a><span>4 min read</span>
           </div>
         </article>
 
@@ -551,7 +548,7 @@
           <p class="news-card__summary">Binance will list Monad on Dec. 2 with a waived fee, an 850 million MON marketing fund, and seed tag risk requirements for traders.</p>
           <div class="news-card__foot">
             <span>Presence Editorial</span>
-            <span>4 min read</span>
+            <a class="digest-topic" href="/topics/exchanges/">Exchanges</a><span>4 min read</span>
           </div>
         </article>
 
@@ -568,7 +565,7 @@
           <p class="news-card__summary">President Putin estimates 3.7 trillion rubles in Russian crypto investments while new tax rules and trading restrictions take effect.</p>
           <div class="news-card__foot">
             <span>Presence Editorial</span>
-            <span>4 min read</span>
+            <a class="digest-topic" href="/topics/policy/">Policy</a><span>4 min read</span>
           </div>
         </article>
 
@@ -585,7 +582,7 @@
           <p class="news-card__summary">Russia&#x27;s Sberbank completed its first pilot Bitcoin and Ethereum trades via the Moscow Exchange as it rolls out a regulated digital asset market.</p>
           <div class="news-card__foot">
             <span>Presence Editorial</span>
-            <span>4 min read</span>
+            <a class="digest-topic" href="/topics/policy/">Policy</a><span>4 min read</span>
           </div>
         </article>
 
@@ -602,7 +599,7 @@
           <p class="news-card__summary">Bitcoin traders target a close above $62,200 for stability following $5.78 billion in U.S. spot Bitcoin ETF outflows through late November.</p>
           <div class="news-card__foot">
             <span>Presence Editorial</span>
-            <span>4 min read</span>
+            <a class="digest-topic" href="/topics/bitcoin/">Bitcoin</a><span>4 min read</span>
           </div>
         </article>
 
@@ -619,7 +616,7 @@
           <p class="news-card__summary">Hyperliquid&#x27;s price jumped over 7% as investors anticipate its inclusion in Franklin Templeton&#x27;s index ETF, supported by significant token buybacks.</p>
           <div class="news-card__foot">
             <span>Presence Editorial</span>
-            <span>4 min read</span>
+            <a class="digest-topic" href="/topics/defi/">DeFi</a><span>4 min read</span>
           </div>
         </article>
 
@@ -636,7 +633,7 @@
           <p class="news-card__summary">Atoshi halted trading after an attacker drained roughly 201 million ATOS tokens via a compromised bridge key linked to a developer opening a phishing link.</p>
           <div class="news-card__foot">
             <span>Presence Editorial</span>
-            <span>4 min read</span>
+            <a class="digest-topic" href="/topics/security/">Security</a><span>4 min read</span>
           </div>
         </article>
 
@@ -653,7 +650,7 @@
           <p class="news-card__summary">Tether acquired $10 million in Bitdeer shares, raising its holding to 41.45 million as the mining firm reported record revenue but widened losses.</p>
           <div class="news-card__foot">
             <span>Presence Editorial</span>
-            <span>5 min read</span>
+            <a class="digest-topic" href="/topics/tether/">Tether</a><span>5 min read</span>
           </div>
         </article>
 
@@ -670,7 +667,7 @@
           <p class="news-card__summary">ESMA plans to replace its interim MiCA crypto register with a searchable, automated online platform by mid-2027.</p>
           <div class="news-card__foot">
             <span>Presence Editorial</span>
-            <span>4 min read</span>
+            <a class="digest-topic" href="/topics/policy/">Policy</a><span>4 min read</span>
           </div>
         </article>
 
@@ -687,7 +684,7 @@
           <p class="news-card__summary">U.S. spot Bitcoin ETFs saw $5.39B in November withdrawals, driven by crypto borrowers selling assets to repay loans and avoid liquidations.</p>
           <div class="news-card__foot">
             <span>Presence Editorial</span>
-            <span>4 min read</span>
+            <a class="digest-topic" href="/topics/bitcoin/">Bitcoin</a><span>4 min read</span>
           </div>
         </article>
 
@@ -704,7 +701,7 @@
           <p class="news-card__summary">Bitcoin&#x27;s short-term price rise faces risks as the stablecoin market cap shrinks 12% in 30 days, reducing available capital to absorb selling pressure.</p>
           <div class="news-card__foot">
             <span>Presence Editorial</span>
-            <span>4 min read</span>
+            <a class="digest-topic" href="/topics/bitcoin/">Bitcoin</a><span>4 min read</span>
           </div>
         </article>
 
@@ -721,7 +718,7 @@
           <p class="news-card__summary">Binance is hiring equity specialists to build tokenized financial products that could support future on-chain initial public offerings.</p>
           <div class="news-card__foot">
             <span>Presence Editorial</span>
-            <span>4 min read</span>
+            <a class="digest-topic" href="/topics/binance/">Binance</a><span>4 min read</span>
           </div>
         </article>
 
@@ -738,7 +735,7 @@
           <p class="news-card__summary">Binance has lifted its withdrawal suspension after a phased recovery, covering affected assets with company funds while some networks remain under maintenance.</p>
           <div class="news-card__foot">
             <span>Presence Editorial</span>
-            <span>4 min read</span>
+            <a class="digest-topic" href="/topics/security/">Security</a><span>4 min read</span>
           </div>
         </article>
 
@@ -755,7 +752,7 @@
           <p class="news-card__summary">The 0G Foundation pledges a review of its disclosure practices after South Korean exchange Upbit designated its token an investment caution asset and suspended deposits due to concerns over material information transparency.</p>
           <div class="news-card__foot">
             <span>Presence Editorial</span>
-            <span>4 min read</span>
+            <a class="digest-topic" href="/topics/exchanges/">Exchanges</a><span>4 min read</span>
           </div>
         </article>
 
@@ -772,7 +769,7 @@
           <p class="news-card__summary">Blockchain analysts report over $600,000 stolen from a Trezor Safe 7 and Exodus wallet on an iPhone, with funds traced to Bybit-associated addresses.</p>
           <div class="news-card__foot">
             <span>Presence Editorial</span>
-            <span>4 min read</span>
+            <a class="digest-topic" href="/topics/security/">Security</a><span>4 min read</span>
           </div>
         </article>
 
@@ -789,7 +786,7 @@
           <p class="news-card__summary">Clapp Finance launches a Visa card allowing users to spend USDT and USDC balances directly at merchants without prior conversion.</p>
           <div class="news-card__foot">
             <span>Presence Editorial</span>
-            <span>4 min read</span>
+            <a class="digest-topic" href="/topics/payments/">Payments</a><span>4 min read</span>
           </div>
         </article>
 
@@ -806,7 +803,7 @@
           <p class="news-card__summary">The European Central Bank invites financial groups to test tokenized deposits and securities under its Appia initiative, with applications due Dec. 11.</p>
           <div class="news-card__foot">
             <span>Presence Editorial</span>
-            <span>4 min read</span>
+            <a class="digest-topic" href="/topics/tokenization/">Tokenization</a><span>4 min read</span>
           </div>
         </article>
 
@@ -823,7 +820,7 @@
           <p class="news-card__summary">Security firm Confiant identified a malicious ad operation called MoldyRoost that exploited vulnerable iPhones in over 47 countries to steal cryptocurrency wallet recovery phrases and personal data without requiring user interaction.</p>
           <div class="news-card__foot">
             <span>Presence Editorial</span>
-            <span>4 min read</span>
+            <a class="digest-topic" href="/topics/security/">Security</a><span>4 min read</span>
           </div>
         </article>
 
@@ -840,7 +837,7 @@
           <p class="news-card__summary">NFT sales rose 3.88% to $33 million in seven days through Nov. 21, with Ethereum leading blockchains and a Bitcoin collectible fetching the week&#x27;s highest price.</p>
           <div class="news-card__foot">
             <span>Presence Editorial</span>
-            <span>5 min read</span>
+            <a class="digest-topic" href="/topics/ethereum/">Ethereum</a><span>5 min read</span>
           </div>
         </article>
 
@@ -857,7 +854,7 @@
           <p class="news-card__summary">Hong Kong&#x27;s new crypto bill introduces prison terms and fines for falsely claiming license applications or unauthorized use of regulated titles.</p>
           <div class="news-card__foot">
             <span>Presence Editorial</span>
-            <span>4 min read</span>
+            <a class="digest-topic" href="/topics/policy/">Policy</a><span>4 min read</span>
           </div>
         </article>
 
@@ -874,7 +871,7 @@
           <p class="news-card__summary">Solana dropped 6.1% to $68.68 on Nov. 20, erasing recent gains despite a brief surge in U.S. spot ETF inflows earlier that week.</p>
           <div class="news-card__foot">
             <span>Presence Editorial</span>
-            <span>4 min read</span>
+            <a class="digest-topic" href="/topics/solana/">Solana</a><span>4 min read</span>
           </div>
         </article>
 
@@ -891,7 +888,7 @@
           <p class="news-card__summary">Deribit resumed trading on Nov. 20 after a scheduled security patch caused an outage affecting crypto perpetuals, equity-linked contracts, and transfers.</p>
           <div class="news-card__foot">
             <span>Presence Editorial</span>
-            <span>4 min read</span>
+            <a class="digest-topic" href="/topics/exchanges/">Exchanges</a><span>4 min read</span>
           </div>
         </article>
 
@@ -908,7 +905,7 @@
           <p class="news-card__summary">Tokenized equities on Solana reached $1.22 billion in circulating value by November 2026, nearly doubling October levels as firms like Ondo and Securitize expand offerings.</p>
           <div class="news-card__foot">
             <span>Presence Editorial</span>
-            <span>4 min read</span>
+            <a class="digest-topic" href="/topics/solana/">Solana</a><span>4 min read</span>
           </div>
         </article>
 
@@ -925,7 +922,7 @@
           <p class="news-card__summary">Russia&#x27;s central bank registered 30 crypto operators for retail trading while the EU prepares new sanctions targeting Russian banks and digital assets.</p>
           <div class="news-card__foot">
             <span>Presence Editorial</span>
-            <span>4 min read</span>
+            <a class="digest-topic" href="/topics/policy/">Policy</a><span>4 min read</span>
           </div>
         </article>
 
@@ -942,7 +939,7 @@
           <p class="news-card__summary">Global stablecoin supply dropped approximately $16 billion in thirty days as falling crypto prices and higher interest rates drove traders to redeem tokens for cash.</p>
           <div class="news-card__foot">
             <span>Presence Editorial</span>
-            <span>4 min read</span>
+            <a class="digest-topic" href="/topics/bitcoin/">Bitcoin</a><span>4 min read</span>
           </div>
         </article>
 
@@ -959,7 +956,7 @@
           <p class="news-card__summary">Coinbase launched a ChatGPT plugin on Nov. 17 allowing US customers to trade stocks, crypto, and derivatives via conversation while requiring explicit approval for every order.</p>
           <div class="news-card__foot">
             <span>Presence Editorial</span>
-            <span>5 min read</span>
+            <a class="digest-topic" href="/topics/coinbase/">Coinbase</a><span>5 min read</span>
           </div>
         </article>
 
@@ -976,7 +973,7 @@
           <p class="news-card__summary">Monero&#x27;s upcoming FCMP++ upgrade has successfully cleared a zkSecurity audit, finding no high or medium severity vulnerabilities in its Generalized Bulletproofs implementation.</p>
           <div class="news-card__foot">
             <span>Presence Editorial</span>
-            <span>4 min read</span>
+            <a class="digest-topic" href="/topics/monero/">Monero</a><span>4 min read</span>
           </div>
         </article>
 
@@ -993,7 +990,7 @@
           <p class="news-card__summary">Italy&#x27;s Intesa Sanpaolo increased its crypto ETF portfolio to $108.56 million in Q3 2026 by adding XRP and Solana while significantly reducing Bitcoin and Ethereum positions.</p>
           <div class="news-card__foot">
             <span>Presence Editorial</span>
-            <span>4 min read</span>
+            <a class="digest-topic" href="/topics/bitcoin/">Bitcoin</a><span>4 min read</span>
           </div>
         </article>
 
@@ -1010,7 +1007,7 @@
           <p class="news-card__summary">Nasdaq-listed Solmate Infrastructure plans an asset-light AI GPU service in the UAE accepting US dollars and stablecoins, while rebranding from Brera Holdings.</p>
           <div class="news-card__foot">
             <span>Presence Editorial</span>
-            <span>4 min read</span>
+            <a class="digest-topic" href="/topics/solana/">Solana</a><span>4 min read</span>
           </div>
         </article>
 
@@ -1027,7 +1024,7 @@
           <p class="news-card__summary">California voters approved Proposition 42, a constitutional amendment prohibiting new state taxes on personal asset ownership including crypto, while rejecting a separate billionaire wealth tax.</p>
           <div class="news-card__foot">
             <span>Presence Editorial</span>
-            <span>4 min read</span>
+            <a class="digest-topic" href="/topics/policy/">Policy</a><span>4 min read</span>
           </div>
         </article>
 
@@ -1044,7 +1041,7 @@
           <p class="news-card__summary">An Ethereum draft by Marchhill proposes a system where sponsors pay for batch proofs while individual transactions retain separate payments and signatures.</p>
           <div class="news-card__foot">
             <span>Presence Editorial</span>
-            <span>4 min read</span>
+            <a class="digest-topic" href="/topics/payments/">Payments</a><span>4 min read</span>
           </div>
         </article>
 
@@ -1061,7 +1058,7 @@
           <p class="news-card__summary">House Oversight Chair James Comer urges Congress to restrict or ban government officials from prediction markets following a review of 1,700 documents and recent insider trading cases.</p>
           <div class="news-card__foot">
             <span>Presence Editorial</span>
-            <span>4 min read</span>
+            <a class="digest-topic" href="/topics/prediction-markets/">Prediction markets</a><span>4 min read</span>
           </div>
         </article>
 
@@ -1078,7 +1075,7 @@
           <p class="news-card__summary">US crypto ETFs tracking Bitcoin, Ethereum, Solana, Hyperliquid and Zcash recorded a combined $1.53 billion in net outflows during the trading week of Nov. 9–13.</p>
           <div class="news-card__foot">
             <span>Presence Editorial</span>
-            <span>4 min read</span>
+            <a class="digest-topic" href="/topics/bitcoin/">Bitcoin</a><span>4 min read</span>
           </div>
         </article>
 
@@ -1095,7 +1092,7 @@
           <p class="news-card__summary">FortiGuard Labs reports attackers exploiting weak passwords on Microsoft SQL Servers to deploy Monero miners and Gh0st RAT malware.</p>
           <div class="news-card__foot">
             <span>Presence Editorial</span>
-            <span>4 min read</span>
+            <a class="digest-topic" href="/topics/monero/">Monero</a><span>4 min read</span>
           </div>
         </article>
 
@@ -1112,7 +1109,7 @@
           <p class="news-card__summary">Federal Reserve President Susan Collins warns that higher interest rates may be necessary to control inflation, even as they make housing less affordable and weigh on crypto markets.</p>
           <div class="news-card__foot">
             <span>Presence Editorial</span>
-            <span>4 min read</span>
+            <a class="digest-topic" href="/topics/markets/">Markets</a><span>4 min read</span>
           </div>
         </article>
 
@@ -1129,7 +1126,7 @@
           <p class="news-card__summary">Jane Street boosted its Fidelity Bitcoin ETF stake to $509M while cutting BlackRock IBIT shares by nearly 19% in Q3 2026.</p>
           <div class="news-card__foot">
             <span>Presence Editorial</span>
-            <span>4 min read</span>
+            <a class="digest-topic" href="/topics/bitcoin/">Bitcoin</a><span>4 min read</span>
           </div>
         </article>
 
@@ -1146,7 +1143,7 @@
           <p class="news-card__summary">Securitize and Ethena launched a liquidity facility allowing eligible BlackRock BUIDL holders to swap tokens for stablecoins around the clock with up to $100 million in total capacity.</p>
           <div class="news-card__foot">
             <span>Presence Editorial</span>
-            <span>4 min read</span>
+            <a class="digest-topic" href="/topics/blackrock/">BlackRock</a><span>4 min read</span>
           </div>
         </article>
 
@@ -1163,7 +1160,7 @@
           <p class="news-card__summary">Israel Discount Bank will let eligible adults trade Bitcoin and Ether via its app starting Nov. 26, waiving fees for six months while integrating tax handling.</p>
           <div class="news-card__foot">
             <span>Presence Editorial</span>
-            <span>4 min read</span>
+            <a class="digest-topic" href="/topics/markets/">Markets</a><span>4 min read</span>
           </div>
         </article>
 
@@ -1180,7 +1177,7 @@
           <p class="news-card__summary">Binance co-CEO Yi He pledged legal protection for female employees facing fabricated sexual rumors, citing a broader industry pattern of gender-based attacks.</p>
           <div class="news-card__foot">
             <span>Presence Editorial</span>
-            <span>4 min read</span>
+            <a class="digest-topic" href="/topics/binance/">Binance</a><span>4 min read</span>
           </div>
         </article>
 
@@ -1197,7 +1194,7 @@
           <p class="news-card__summary">Poland&#x27;s lower house passed a bill freezing crypto assets for sanctioned entities by 240-202 votes, sending it to the Senate.</p>
           <div class="news-card__foot">
             <span>Presence Editorial</span>
-            <span>4 min read</span>
+            <a class="digest-topic" href="/topics/policy/">Policy</a><span>4 min read</span>
           </div>
         </article>
 
@@ -1214,7 +1211,7 @@
           <p class="news-card__summary">Recent exploits and insolvencies reveal that crypto fintech brands often lack control over shared banking infrastructure, leaving customer funds vulnerable despite strong consumer-facing brands.</p>
           <div class="news-card__foot">
             <span>Presence Editorial</span>
-            <span>4 min read</span>
+            <a class="digest-topic" href="/topics/payments/">Payments</a><span>4 min read</span>
           </div>
         </article>
 
@@ -1231,7 +1228,7 @@
           <p class="news-card__summary">North Korea-linked launderers used throwaway memecoins to move $430,000 from the $6.4 billion Binance hack while over $2.85 billion remains frozen.</p>
           <div class="news-card__foot">
             <span>Presence Editorial</span>
-            <span>4 min read</span>
+            <a class="digest-topic" href="/topics/security/">Security</a><span>4 min read</span>
           </div>
         </article>
 
@@ -1248,7 +1245,7 @@
           <p class="news-card__summary">TRON surpassed 413 million total accounts on November 8, averaging 4.52 million daily active addresses and $24.86 billion in USDT transfers while DeFi TVL fell to $4.96 billion.</p>
           <div class="news-card__foot">
             <span>Presence Editorial</span>
-            <span>4 min read</span>
+            <a class="digest-topic" href="/topics/defi/">DeFi</a><span>4 min read</span>
           </div>
         </article>
 
@@ -1265,7 +1262,7 @@
           <p class="news-card__summary">Binance rejects allegations of a 335 million record breach by ShinyHunters, citing technical inconsistencies and suggesting the data likely stems from infostealer malware.</p>
           <div class="news-card__foot">
             <span>Presence Editorial</span>
-            <span>4 min read</span>
+            <a class="digest-topic" href="/topics/security/">Security</a><span>4 min read</span>
           </div>
         </article>
 
@@ -1282,7 +1279,7 @@
           <p class="news-card__summary">Bitcoin trades near $76,000 on Nov. 7 despite weak momentum and significant U.S. spot ETF withdrawals totaling over $1.28 billion this week.</p>
           <div class="news-card__foot">
             <span>Presence Editorial</span>
-            <span>4 min read</span>
+            <a class="digest-topic" href="/topics/bitcoin/">Bitcoin</a><span>4 min read</span>
           </div>
         </article>
 
@@ -1299,7 +1296,7 @@
           <p class="news-card__summary">Kalshi reported over $2.5 billion in midterm trading volume with a 98.2% winner-prediction accuracy rate as Democrats won most resolved races.</p>
           <div class="news-card__foot">
             <span>Presence Editorial</span>
-            <span>4 min read</span>
+            <a class="digest-topic" href="/topics/prediction-markets/">Prediction markets</a><span>4 min read</span>
           </div>
         </article>
 
@@ -1316,7 +1313,7 @@
           <p class="news-card__summary">At least seven employees left crypto data firm Blockworks in October and November as the company shifted focus toward AI product development.</p>
           <div class="news-card__foot">
             <span>Presence Editorial</span>
-            <span>4 min read</span>
+            <a class="digest-topic" href="/topics/ai/">AI</a><span>4 min read</span>
           </div>
         </article>
 
@@ -1333,7 +1330,7 @@
           <p class="news-card__summary">Global NFT sales dropped 19.61% to $32.05 million over seven days, with Courtyard leading collections and Ethereum outperforming other chains.</p>
           <div class="news-card__foot">
             <span>Presence Editorial</span>
-            <span>4 min read</span>
+            <a class="digest-topic" href="/topics/nfts/">NFTs</a><span>4 min read</span>
           </div>
         </article>
 
@@ -1350,7 +1347,7 @@
           <p class="news-card__summary">U.S. crypto ETFs saw $530M outflows on Nov. 5, with AMINA Bank&#x27;s Andreja Cobeljic citing a shift toward hedging and institutional rotation as potential recovery signals.</p>
           <div class="news-card__foot">
             <span>Presence Editorial</span>
-            <span>4 min read</span>
+            <a class="digest-topic" href="/topics/markets/">Markets</a><span>4 min read</span>
           </div>
         </article>
 
@@ -1367,7 +1364,7 @@
           <p class="news-card__summary">Binance has requested a seven-week governance process on Arbitrum to release 8,426 ETH and 74.56 million ARB frozen following a hot-wallet exploit.</p>
           <div class="news-card__foot">
             <span>Presence Editorial</span>
-            <span>4 min read</span>
+            <a class="digest-topic" href="/topics/security/">Security</a><span>4 min read</span>
           </div>
         </article>
 
@@ -1384,7 +1381,7 @@
           <p class="news-card__summary">Bitcoin fell below $80,000 after US jobless claims hit a 57-year low, raising doubts about further Federal Reserve interest rate cuts.</p>
           <div class="news-card__foot">
             <span>Presence Editorial</span>
-            <span>4 min read</span>
+            <a class="digest-topic" href="/topics/bitcoin/">Bitcoin</a><span>4 min read</span>
           </div>
         </article>
 
@@ -1401,7 +1398,7 @@
           <p class="news-card__summary">Coinbase states its systems remain unaffected by the $6.34B Binance hack, citing that over 99% of customer assets are secured in cold storage.</p>
           <div class="news-card__foot">
             <span>Presence Editorial</span>
-            <span>4 min read</span>
+            <a class="digest-topic" href="/topics/security/">Security</a><span>4 min read</span>
           </div>
         </article>
 
@@ -1418,7 +1415,7 @@
           <p class="news-card__summary">Democrats&#x27; midterm victory leaves the stalled CLARITY Act facing a new Congress while federal regulators advance separate crypto rules.</p>
           <div class="news-card__foot">
             <span>Presence Editorial</span>
-            <span>4 min read</span>
+            <a class="digest-topic" href="/topics/policy/">Policy</a><span>4 min read</span>
           </div>
         </article>
 
@@ -1435,7 +1432,7 @@
           <p class="news-card__summary">The CFTC has approved the first perpetual futures contracts for individual stocks on eligible US exchanges, marking a new chapter in regulated American equity derivatives.</p>
           <div class="news-card__foot">
             <span>Presence Editorial</span>
-            <span>4 min read</span>
+            <a class="digest-topic" href="/topics/policy/">Policy</a><span>4 min read</span>
           </div>
         </article>
 
@@ -1452,7 +1449,7 @@
           <p class="news-card__summary">The Zcash Foundation released seven security fixes in Zebra 7.0.0 ahead of the NU7 mainnet upgrade scheduled for November 5.</p>
           <div class="news-card__foot">
             <span>Presence Editorial</span>
-            <span>4 min read</span>
+            <a class="digest-topic" href="/topics/security/">Security</a><span>4 min read</span>
           </div>
         </article>
 
@@ -1469,7 +1466,7 @@
           <p class="news-card__summary">The XRP Ledger plans a November 4 fix for a bug allowing unauthorized token minting via delegated PaymentBurn permissions, pending validator support.</p>
           <div class="news-card__foot">
             <span>Presence Editorial</span>
-            <span>4 min read</span>
+            <a class="digest-topic" href="/topics/security/">Security</a><span>4 min read</span>
           </div>
         </article>
 
@@ -1486,7 +1483,7 @@
           <p class="news-card__summary">BlackRock&#x27;s ETHA fund recorded massive monthly withdrawals of over 580K ETH, accounting for the vast majority of net outflows across tracked Ethereum ETFs.</p>
           <div class="news-card__foot">
             <span>Presence Editorial</span>
-            <span>4 min read</span>
+            <a class="digest-topic" href="/topics/ethereum/">Ethereum</a><span>4 min read</span>
           </div>
         </article>
 
@@ -1503,7 +1500,7 @@
           <p class="news-card__summary">Cardano&#x27;s latest proposals introduce quantum-resistant signatures, regulated stablecoin compliance frameworks, and governance metadata clarifications.</p>
           <div class="news-card__foot">
             <span>Presence Editorial</span>
-            <span>4 min read</span>
+            <a class="digest-topic" href="/topics/security/">Security</a><span>4 min read</span>
           </div>
         </article>
 
@@ -1520,7 +1517,7 @@
           <p class="news-card__summary">Pi Network released four updates including AI packaging and identity checks before its upcoming Ecosystem Summit.</p>
           <div class="news-card__foot">
             <span>Presence Editorial</span>
-            <span>4 min read</span>
+            <a class="digest-topic" href="/topics/networks/">Networks</a><span>4 min read</span>
           </div>
         </article>
 
@@ -1537,7 +1534,7 @@
           <p class="news-card__summary">U.S. spot Bitcoin ETFs recorded $440.8 million in net inflows through Oct. 29, led by BlackRock&#x27;s IBIT, despite market volatility following a major Binance hack.</p>
           <div class="news-card__foot">
             <span>Presence Editorial</span>
-            <span>5 min read</span>
+            <a class="digest-topic" href="/topics/security/">Security</a><span>5 min read</span>
           </div>
         </article>
 
@@ -1554,7 +1551,7 @@
           <p class="news-card__summary">Bitcoin fell toward $77,000 on Friday as U.S. tech stocks and gold declined, marking a potential second consecutive October loss for the cryptocurrency.</p>
           <div class="news-card__foot">
             <span>Presence Editorial</span>
-            <span>4 min read</span>
+            <a class="digest-topic" href="/topics/bitcoin/">Bitcoin</a><span>4 min read</span>
           </div>
         </article>
 
@@ -1571,7 +1568,7 @@
           <p class="news-card__summary">U.S. spot Bitcoin ETFs recorded $643.2 million in net outflows on Oct. 30, their largest daily withdrawal since June.</p>
           <div class="news-card__foot">
             <span>Presence Editorial</span>
-            <span>4 min read</span>
+            <a class="digest-topic" href="/topics/bitcoin/">Bitcoin</a><span>4 min read</span>
           </div>
         </article>
 
@@ -1588,7 +1585,7 @@
           <p class="news-card__summary">Tether reported $1.5B third-quarter profit while rebuilding excess reserves to nearly $8B, driven by Treasury yields and stable token issuance.</p>
           <div class="news-card__foot">
             <span>Presence Editorial</span>
-            <span>4 min read</span>
+            <a class="digest-topic" href="/topics/tether/">Tether</a><span>4 min read</span>
           </div>
         </article>
 
@@ -1605,7 +1602,7 @@
           <p class="news-card__summary">CertiK partners with Arbitrum and Robinhood Crypto to offer security tools and mentorship to early-stage Web3 startups via the Arbitrum Mentorship Program.</p>
           <div class="news-card__foot">
             <span>Presence Editorial</span>
-            <span>2 min read</span>
+            <a class="digest-topic" href="/topics/arbitrum/">Arbitrum</a><span>2 min read</span>
           </div>
         </article>
 
@@ -1622,7 +1619,7 @@
           <p class="news-card__summary">Crypto platform Frontrun publicly proposed buying the financially strained Blast blockchain for an initial $50,000, though no final price or technical plan was disclosed.</p>
           <div class="news-card__foot">
             <span>Presence Editorial</span>
-            <span>4 min read</span>
+            <a class="digest-topic" href="/topics/networks/">Networks</a><span>4 min read</span>
           </div>
         </article>
 
@@ -1639,7 +1636,7 @@
           <p class="news-card__summary">Blockchain data provider Allium confirmed an October 25 security breach affecting major financial clients, leading to API revocations, service interruptions, and ongoing data verification efforts.</p>
           <div class="news-card__foot">
             <span>Presence Editorial</span>
-            <span>4 min read</span>
+            <a class="digest-topic" href="/topics/security/">Security</a><span>4 min read</span>
           </div>
         </article>
 
@@ -1656,7 +1653,7 @@
           <p class="news-card__summary">Bitcoin faces a potential second losing October as weak U.S. spot demand offsets ETF inflows ahead of the Federal Reserve decision.</p>
           <div class="news-card__foot">
             <span>Presence Editorial</span>
-            <span>5 min read</span>
+            <a class="digest-topic" href="/topics/bitcoin/">Bitcoin</a><span>5 min read</span>
           </div>
         </article>
 
@@ -1673,7 +1670,7 @@
           <p class="news-card__summary">Securitize announced plans to integrate the Stellar network as its 17th blockchain option for issuing regulated financial products, though no specific launch date or assets were confirmed.</p>
           <div class="news-card__foot">
             <span>Presence Editorial</span>
-            <span>5 min read</span>
+            <a class="digest-topic" href="/topics/networks/">Networks</a><span>5 min read</span>
           </div>
         </article>
 
@@ -1690,7 +1687,7 @@
           <p class="news-card__summary">Hong Kong-based RedotPay is considering a confidential U.S. IPO filing by year-end, with potential valuation talks reaching up to $5 billion, amid ongoing legal disputes.</p>
           <div class="news-card__foot">
             <span>Presence Editorial</span>
-            <span>4 min read</span>
+            <a class="digest-topic" href="/topics/markets/">Markets</a><span>4 min read</span>
           </div>
         </article>
 
@@ -1707,7 +1704,7 @@
           <p class="news-card__summary">The U.S. crypto industry spent roughly $176 million across over 100 races ahead of the November midterms to secure long-term digital asset legislation.</p>
           <div class="news-card__foot">
             <span>Presence Editorial</span>
-            <span>5 min read</span>
+            <a class="digest-topic" href="/topics/policy/">Policy</a><span>5 min read</span>
           </div>
         </article>
 
@@ -1724,7 +1721,7 @@
           <p class="news-card__summary">Cyber extortion group WhiteArmor has demanded $15 million in Bitcoin from crypto gambling platform Gamdom, claiming to have accessed over 15.4 million user accounts.</p>
           <div class="news-card__foot">
             <span>Presence Editorial</span>
-            <span>4 min read</span>
+            <a class="digest-topic" href="/topics/security/">Security</a><span>4 min read</span>
           </div>
         </article>
 
@@ -1741,7 +1738,7 @@
           <p class="news-card__summary">Fhenix launched its CoFHE coprocessor on Ethereum and Arbitrum mainnets, enabling smart contracts to process encrypted data for confidential finance.</p>
           <div class="news-card__foot">
             <span>Presence Editorial</span>
-            <span>4 min read</span>
+            <a class="digest-topic" href="/topics/ethereum/">Ethereum</a><span>4 min read</span>
           </div>
         </article>
 
@@ -1758,7 +1755,7 @@
           <p class="news-card__summary">Strategy paused Bitcoin acquisitions while repurchasing nearly $205 million in preferred stock, leaving its USD Cash balance significantly reduced.</p>
           <div class="news-card__foot">
             <span>Presence Editorial</span>
-            <span>4 min read</span>
+            <a class="digest-topic" href="/topics/bitcoin/">Bitcoin</a><span>4 min read</span>
           </div>
         </article>
 
@@ -1775,7 +1772,7 @@
           <p class="news-card__summary">Tether announced that 15 mining firms have committed to its open-source MDK framework, targeting a stable release by late 2026.</p>
           <div class="news-card__foot">
             <span>Presence Editorial</span>
-            <span>5 min read</span>
+            <a class="digest-topic" href="/topics/bitcoin/">Bitcoin</a><span>5 min read</span>
           </div>
         </article>
 
@@ -1792,7 +1789,7 @@
           <p class="news-card__summary">Stand With Crypto recorded 10,092 complaints from 9,803 people over 90 days regarding cryptocurrency payment restrictions at UK banks.</p>
           <div class="news-card__foot">
             <span>Presence Editorial</span>
-            <span>4 min read</span>
+            <a class="digest-topic" href="/topics/payments/">Payments</a><span>4 min read</span>
           </div>
         </article>
 
@@ -1809,7 +1806,7 @@
           <p class="news-card__summary">The CFTC is monitoring prediction markets for manipulation ahead of the 2026 U.S. midterms, per reporting on Chairman Michael Selig&#x27;s interview; Dune research separately shows $250 million in combined open interest as of Oct. 18.</p>
           <div class="news-card__foot">
             <span>Presence Editorial</span>
-            <span>5 min read</span>
+            <a class="digest-topic" href="/topics/prediction-markets/">Prediction markets</a><span>5 min read</span>
           </div>
         </article>
 
@@ -1826,7 +1823,7 @@
           <p class="news-card__summary">Multicoin identifies HYPE as its largest hedge-fund holding while retaining its crypto focus. Earlier forecasts and wallet transfers leave the position&#x27;s size undisclosed.</p>
           <div class="news-card__foot">
             <span>Presence Editorial</span>
-            <span>4 min read</span>
+            <a class="digest-topic" href="/topics/markets/">Markets</a><span>4 min read</span>
           </div>
         </article>
 
@@ -1843,7 +1840,7 @@
           <p class="news-card__summary">Ripple and the XRP Ledger Foundation welcomed a new XRP account on X. The brief social introduction did not announce a product launch, token distribution or change to ledger rules.</p>
           <div class="news-card__foot">
             <span>Presence Editorial</span>
-            <span>3 min read</span>
+            <a class="digest-topic" href="/topics/xrp/">XRP</a><span>3 min read</span>
           </div>
         </article>
 
@@ -1860,7 +1857,7 @@
           <p class="news-card__summary">Dogecoin&#x27;s price fell below $0.081, despite whale purchases of 600 million DOGE, as analysts identify potential recovery signals.</p>
           <div class="news-card__foot">
             <span>Presence Editorial</span>
-            <span>2 min read</span>
+            <a class="digest-topic" href="/topics/markets/">Markets</a><span>2 min read</span>
           </div>
         </article>
 
@@ -1877,7 +1874,7 @@
           <p class="news-card__summary">Tesla-linked perpetual futures on Hyperliquid fell to $357 after climbing toward $380 following Elon Musk’s demonstration of a thruster-equipped Roadster.</p>
           <div class="news-card__foot">
             <span>Presence Editorial</span>
-            <span>2 min read</span>
+            <a class="digest-topic" href="/topics/defi/">DeFi</a><span>2 min read</span>
           </div>
         </article>
 
@@ -1894,7 +1891,7 @@
           <p class="news-card__summary">Chainalysis tracked over 138 million x402 payments on Base. Recipients span different services, while wallet activity alone cannot establish autonomous-agent spending.</p>
           <div class="news-card__foot">
             <span>Presence Editorial</span>
-            <span>2 min read</span>
+            <a class="digest-topic" href="/topics/payments/">Payments</a><span>2 min read</span>
           </div>
         </article>
 
@@ -1911,7 +1908,7 @@
           <p class="news-card__summary">Curve reported $70.9 million in active loans and 68% quarterly growth. The separate sector comparison uses the end of 2025 as its baseline; further markets remain proposed.</p>
           <div class="news-card__foot">
             <span>Presence Editorial</span>
-            <span>2 min read</span>
+            <a class="digest-topic" href="/topics/defi/">DeFi</a><span>2 min read</span>
           </div>
         </article>
 
@@ -1928,7 +1925,7 @@
           <p class="news-card__summary">Analysts contrasted $140.9 billion in crypto open interest with renewed Bitcoin ETF inflows, mixed wallet activity and conditional inflation and rate scenarios.</p>
           <div class="news-card__foot">
             <span>Presence Editorial</span>
-            <span>5 min read</span>
+            <a class="digest-topic" href="/topics/bitcoin/">Bitcoin</a><span>5 min read</span>
           </div>
         </article>
 
@@ -1945,7 +1942,7 @@
           <p class="news-card__summary">Perpetuals outlined a conditional U.S. stock-token offering with shareholder rights, a 30-day venue notice period and exchange-halt requirements.</p>
           <div class="news-card__foot">
             <span>Presence Editorial</span>
-            <span>2 min read</span>
+            <a class="digest-topic" href="/topics/tokenization/">Tokenization</a><span>2 min read</span>
           </div>
         </article>
 
@@ -1962,7 +1959,7 @@
           <p class="news-card__summary">Ripple adds Meritz Securities to its South Korean institutional partners, while XRP’s role in the custody and tokenization plans remains unconfirmed.</p>
           <div class="news-card__foot">
             <span>Presence Editorial</span>
-            <span>8 min read</span>
+            <a class="digest-topic" href="/topics/xrp/">XRP</a><span>8 min read</span>
           </div>
         </article>
 
@@ -1979,7 +1976,7 @@
           <p class="news-card__summary">Orca and Loopscale combine as Formation, bringing Solana trading, credit and investment vault infrastructure under one organization.</p>
           <div class="news-card__foot">
             <span>Presence Editorial</span>
-            <span>11 min read</span>
+            <a class="digest-topic" href="/topics/markets/">Markets</a><span>11 min read</span>
           </div>
         </article>
 
@@ -1996,13 +1993,13 @@
           <p class="news-card__summary">Abstract and Blast are winding down, exposing the economic pressures facing independent Ethereum Layer 2 networks.</p>
           <div class="news-card__foot">
             <span>Presence Editorial</span>
-            <span>11 min read</span>
+            <a class="digest-topic" href="/topics/ethereum/">Ethereum</a><span>11 min read</span>
           </div>
         </article>
         <template data-presence-slot="NEWS-CARDS:END"></template>
       </div>
       <p class="news-empty" id="news-empty" hidden>No news in this section yet.</p>
-      <noscript><p class="news-empty">All stories are shown below. Enable JavaScript to filter the archive.</p></noscript>
+      <noscript><p class="news-empty">All stories are shown above. Enable JavaScript to filter the archive.</p></noscript>
     </div>
   </section>
 </main>
@@ -2086,8 +2083,7 @@
   </template>
 </footer>
 
-<script src="/assets/js/site.js?v=74f04c03c04b0651"></script>
-<script src="/assets/js/news-data.js?v=2914ca4553318a76"></script>
-<script src="/assets/js/news.js?v=08787fa5e2970428"></script>
+<script src="/assets/js/site.js?v=ea4f2d992175f4a9"></script>
+<script src="/assets/js/news.js?v=91f21e85b0850752"></script>
 </body>
 </html>

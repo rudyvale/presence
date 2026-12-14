@@ -554,7 +554,10 @@
       story.promotable !== false && story.thumbnail && !excluded.has(story.url)
     );
     if (!choices.length) return;
-    const story = choices[Math.floor(Math.random() * choices.length)];
+    const preferred = document.querySelector(".article-sidebar")?.dataset.recommend;
+    const story = choices.find((item) => item.url === preferred)
+      || choices.find((item) => item.category === current?.category && item.type === current.type)
+      || choices.find((item) => item.category === current?.category) || choices[0];
     const link = document.createElement("a");
     link.className = "article-recommendation";
     link.href = story.url;
@@ -583,6 +586,269 @@
     svg.append(line);
     return svg;
   };
+
+  // Only article paths and positions live on this device. Titles and links
+  // always come from the validated catalog, never from browser storage.
+  const savedKey = "presence-saved-v1";
+  const progressKey = "presence-positions-v1";
+  const getList = (key) => {
+    try {
+      const data = JSON.parse(localStorage.getItem(key));
+      return Array.isArray(data) ? data : [];
+    } catch {
+      return [];
+    }
+  };
+  const bookmarks = () => new Set(getList(savedKey).filter(safeStoryUrl));
+  const positions = () => getList(progressKey).filter((entry) =>
+    safeStoryUrl(entry?.url) && Number.isInteger(entry.percent) && entry.percent > 0 && entry.percent < 100 &&
+    Number.isInteger(entry.block) && entry.block >= 0 && entry.offset >= 0 && entry.offset <= 1 &&
+    Number.isFinite(entry.offset)
+  );
+  const storeList = (key, values) => {
+    try {
+      if (values.length) localStorage.setItem(key, JSON.stringify(values));
+      else localStorage.removeItem(key);
+      return true;
+    } catch {
+      return false;
+    }
+  };
+
+  const bookmarkPath = "M5 4a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v17l-7-5-7 5z";
+  const navSearch = document.querySelector(".nav-search-link");
+  if (navSearch) {
+    const savedLink = document.createElement("a");
+    savedLink.href = "/saved/";
+    savedLink.className = "nav-saved";
+    savedLink.title = "Saved stories and reading progress";
+    savedLink.setAttribute("aria-label", "Saved");
+    savedLink.append(articleIcon(bookmarkPath));
+    appendText(savedLink, "span", "", "Saved");
+    if (location.pathname === savedLink.pathname) savedLink.setAttribute("aria-current", "page");
+    navSearch.after(savedLink);
+  }
+
+  let messageTimer;
+  const announce = (message) => {
+    let notice = document.querySelector(".reader-notice");
+    if (!notice) {
+      notice = appendText(document.body, "div", "reader-notice", "");
+      notice.setAttribute("role", "status");
+    }
+    notice.textContent = message;
+    clearTimeout(messageTimer);
+    messageTimer = setTimeout(() => { notice.textContent = ""; }, 3000);
+  };
+  const updateMark = (button, selected) => {
+    button.setAttribute("aria-pressed", String(selected));
+    button.title = selected ? "Remove from saved" : "Save for later";
+    const text = button.querySelector("span");
+    if (text) text.textContent = selected ? "Saved" : "Save";
+  };
+  let saved = bookmarks();
+  const syncSaved = () => {
+    saved = bookmarks();
+    document.querySelectorAll("[data-mark]").forEach((button) => updateMark(button, saved.has(button.dataset.mark)));
+    document.querySelector(".nav-saved")?.classList.toggle("has-saved", saved.size > 0);
+  };
+
+  const makeBookmark = (url, title, withLabel = false) => {
+    const button = document.createElement("button");
+    button.type = "button";
+    button.className = "bookmark";
+    button.dataset.mark = url;
+    button.setAttribute("aria-label", "Save " + title);
+    button.append(articleIcon(bookmarkPath));
+    if (withLabel) appendText(button, "span", "", "");
+    updateMark(button, saved.has(url));
+    button.addEventListener("click", () => {
+      const next = bookmarks();
+      const removing = next.delete(url);
+      if (!removing) next.add(url);
+      if (!storeList(savedKey, [...next])) {
+        announce("Can’t update bookmarks. Allow site storage in your browser.");
+        return;
+      }
+      syncSaved();
+      announce(removing ? "Removed from saved" : "Saved in this browser");
+      if (library) renderLibrary(button);
+    });
+    return button;
+  };
+
+  // Keep the reading anchor relative to a paragraph so it also works after
+  // changing font size or switching orientation. Never move a reader on entry
+  // unless they followed a Continue reading link.
+  const trackReading = (body, ready) => {
+    const url = safeStoryUrl(location.pathname);
+    if (!url || !articleMeta) return;
+    const blocks = [...body.children];
+    const previous = positions().find((entry) => entry.url === url);
+    let timer;
+    let dirty = false;
+    const inset = () => Math.ceil(document.querySelector(".reading-progress").getBoundingClientRect().bottom + 14);
+    const capture = () => {
+      clearTimeout(timer);
+      if (!dirty) return;
+      dirty = false;
+      const top = inset();
+      const bounds = body.getBoundingClientRect();
+      if (bounds.top > top) return;
+      const rest = positions().filter((entry) => entry.url !== url);
+      if (bounds.bottom <= innerHeight + 1) {
+        storeList(progressKey, rest);
+        return;
+      }
+      const block = blocks.findIndex((el) => el.getBoundingClientRect().bottom > top);
+      if (block === -1) return;
+      const rect = blocks[block].getBoundingClientRect();
+      const offset = Math.max(0, (top - rect.top) / rect.height);
+      const percent = Math.max(1, Math.floor(100 * scrollY / (scrollY + bounds.bottom - innerHeight)));
+      storeList(progressKey, [{ url, block, offset, percent }, ...rest].slice(0, 20));
+    };
+    const restore = async () => {
+      await ready;
+      const anchor = blocks[previous.block];
+      if (!anchor) return;
+      const rect = anchor.getBoundingClientRect();
+      window.scrollBy({top: rect.top + previous.offset * rect.height - inset(), behavior: "instant"});
+      anchor.tabIndex = -1;
+      anchor.focus({ preventScroll: true });
+    };
+    if (previous && blocks[previous.block]) {
+      const resume = appendText(articleMeta, "button", "resume-reading", "Continue reading · " + previous.percent + "%");
+      resume.type = "button";
+      resume.addEventListener("click", restore);
+      if (location.hash === "#resume" && performance.getEntriesByType("navigation")[0]?.type !== "back_forward") {
+        restore();
+        history.replaceState(history.state, "", location.pathname + location.search);
+      }
+    }
+    window.addEventListener("scroll", () => {
+      dirty = true;
+      clearTimeout(timer);
+      timer = setTimeout(capture, 250);
+    }, {passive: true});
+    window.addEventListener("pagehide", capture);
+    document.addEventListener("visibilitychange", () => {
+      if (document.hidden) capture();
+    });
+  };
+
+  const library = document.querySelector("[data-library]");
+  const librarySearch = library?.querySelector("input");
+  let activeList = library && !saved.size && positions().length ? "continue-reading" : "bookmarks";
+  const renderLibrary = (trigger) => {
+    if (!library) return;
+    const catalog = new Map(stories.map((story) => [story.url, story]));
+    const actions = [...library.querySelectorAll("section:not([hidden]) button")];
+    const focusIndex = actions.indexOf(trigger);
+    const ongoing = library.querySelector("#continue-reading");
+    const list = library.querySelector("#bookmarks .library-rows");
+    const reading = ongoing.querySelector(".library-rows");
+    const empty = library.querySelector(".library-empty");
+    list.replaceChildren();
+    reading.replaceChildren();
+    const addRow = (container, story, position) => {
+      const row = document.createElement("article");
+      row.className = "library-row";
+      const copy = document.createElement("div");
+      const heading = document.createElement("h3");
+      const link = makeStoryLink(story);
+      if (position) link.hash = "resume";
+      heading.append(link);
+      copy.append(heading);
+      const meta = appendStoryMeta(copy, story);
+      if (position) meta.prepend(position.percent + "% read · ");
+      if (story.thumbnail) {
+        const image = storyImageLink({ ...story, image: story.thumbnail }, "archive-thumb");
+        image.href = link.href;
+        row.append(image);
+      }
+      row.append(copy);
+      if (position) {
+        const dismiss = appendText(row, "button", "bookmark", "");
+        dismiss.type = "button";
+        dismiss.append(articleIcon("M6 6l12 12M6 18 18 6"));
+        dismiss.title = "Forget reading position";
+        dismiss.setAttribute("aria-label", "Forget reading position for " + story.title);
+        dismiss.addEventListener("click", () => {
+          if (storeList(progressKey, positions().filter((entry) => entry.url !== story.url))) {
+            renderLibrary(dismiss);
+            announce("Reading position removed");
+          } else announce("Couldn’t remove reading position");
+        });
+      } else {
+        row.append(makeBookmark(story.url, story.title));
+      }
+      container.append(row);
+    };
+    const terms = searchTerms(librarySearch.value);
+    const matches = (url) => {
+      const item = catalog.get(url);
+      if (!item) return false;
+      const searchText = normalize([item.title, item.summary, item.author, item.category, item.type].join(" "));
+      return matchesTerms({searchText}, terms);
+    };
+    const recent = positions().filter((entry) => matches(entry.url));
+    const selected = [...saved].reverse().filter(matches);
+    const inProgress = activeList === "continue-reading";
+    ongoing.hidden = !inProgress;
+    list.parentElement.hidden = inProgress;
+    library.querySelectorAll(".library-switch button").forEach((tab) => {
+      const name = tab.getAttribute("aria-controls");
+      tab.setAttribute("aria-pressed", String(name === activeList));
+      tab.querySelector("span").textContent = name === "bookmarks" ? selected.length : recent.length;
+    });
+    if (inProgress) {
+      recent.forEach((entry) => addRow(reading, catalog.get(entry.url), entry));
+    } else {
+      selected.forEach((url) => addRow(list, catalog.get(url)));
+    }
+    empty.hidden = Boolean(list.childElementCount || reading.childElementCount);
+    if (!empty.hidden) {
+      if (terms.length) {
+        empty.textContent = "No matches in this list. ";
+        const clear = appendText(empty, "button", "archive-correction", "Clear search");
+        clear.type = "button";
+        clear.addEventListener("click", () => {
+          librarySearch.value = "";
+          renderLibrary();
+          librarySearch.focus();
+        });
+      } else {
+        empty.textContent = inProgress ? "Unfinished stories will appear here as you read. "
+          : "Use the bookmark icon on any story to save it here. ";
+        appendText(empty, "a", "", "Browse news").href = "/news/";
+      }
+    }
+    if (focusIndex >= 0) {
+      const remaining = library.querySelectorAll("section:not([hidden]) button");
+      (remaining[Math.min(focusIndex, remaining.length - 1)] || library.querySelector('[aria-pressed="true"]')).focus();
+    }
+  };
+  librarySearch?.addEventListener("input", () => renderLibrary());
+  library?.querySelectorAll(".library-switch button").forEach((tab) => {
+    tab.addEventListener("click", () => {
+      activeList = tab.getAttribute("aria-controls");
+      renderLibrary();
+    });
+  });
+
+  syncSaved();
+  window.addEventListener("storage", (event) => {
+    if (!event.key || event.key === savedKey || event.key === progressKey) {
+      syncSaved();
+      renderLibrary();
+    }
+  });
+  window.addEventListener("pageshow", (event) => {
+    if (event.persisted) {
+      syncSaved();
+      renderLibrary();
+    }
+  });
 
   const addContents = (tools, headings) => {
     const contents = document.createElement("details");
@@ -654,12 +920,14 @@
     tools.className = "article-tools";
     const headings = [...articleBody.querySelectorAll(":scope > h2")];
     if (headings.length >= 2) addContents(tools, headings);
+    tools.append(makeBookmark(location.pathname, readingArticle.querySelector("h1").textContent, true));
     addCopyLink(tools);
     articleBody.before(tools);
 
     // A linked section can move when the inline recommendation and fonts arrive.
     const target = headings.find((heading) => heading.id && "#" + heading.id === location.hash);
     const recommendation = addArticleRecommendation(articleBody);
+    trackReading(articleBody, Promise.all([recommendation, document.fonts.ready]));
     if (target && performance.getEntriesByType("navigation")[0]?.type !== "back_forward") {
       Promise.all([recommendation, document.fonts.ready]).then(() => {
         requestAnimationFrame(() => {
@@ -960,8 +1228,11 @@
 
   // The static section pages load news.js after this shared script.
   if (document.querySelector("[data-listing]")) {
+    window.PresenceReader = Object.freeze({ makeBookmark, syncSaved });
     window.PresenceSearch = Object.freeze({ normalize, searchTerms, matchesTerms, suggestedQuery });
   }
+
+  renderLibrary();
 
   const archiveRoot = document.querySelector("[data-archive-grid]");
   if (!archiveRoot) return;
@@ -1030,7 +1301,7 @@
     appendText(meta, "span", "", item.readingTime);
     if (item.authors) appendText(meta, "span", "", item.authors);
     if (item.image) row.append(storyImageLink(item, "archive-thumb"));
-    row.append(heading, meta);
+    row.append(heading, meta, makeBookmark(item.localUrl, item.title));
     return row;
   };
 
@@ -1064,7 +1335,7 @@
     sourceLink.setAttribute("aria-label", `Open ${item.title} on PRESENCE`);
     foot.append(sourceLink);
 
-    article.append(meta, heading, foot);
+    article.append(meta, heading, foot, makeBookmark(item.localUrl, item.title));
     return article;
   };
 
