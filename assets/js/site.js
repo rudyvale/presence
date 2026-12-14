@@ -465,6 +465,8 @@
     const readingTime = safeReadingTime(story.readingTime);
     const url = safeStoryUrl(story.url);
     const image = safeStoryImage(story.image);
+    const preview = safeStoryImage(story.preview);
+    const previewAlt = preview && cleanText(story.previewAlt, 300);
     const thumbnail = story.thumbnail === "/assets/img/presence-editorial-cover-23d892572b.jpg"
       ? story.thumbnail
       : safeStoryImage(story.thumbnail) || image;
@@ -487,9 +489,9 @@
       republishedDate,
       readingTime,
       url,
-      image,
-      imageAlt,
-      thumbnail,
+      image: preview || image,
+      imageAlt: previewAlt || imageAlt,
+      thumbnail: preview || thumbnail,
       featuredRank
     });
   };
@@ -565,17 +567,21 @@
   };
 
   const frontNotes = document.getElementById("front-notes")?.content;
-  const makeFrontStory = (story, className) => {
+  const makeFrontStory = (story, className, withArt = false) => {
     const article = document.createElement("article");
     article.className = className;
     const note = frontNotes?.querySelector(`a[href="${story.url}"]`);
-    appendText(article, "p", "front-section", note?.dataset.topic || story.type);
+    const copy = document.createElement("div");
+    copy.className = "front-copy";
+    appendText(copy, "p", "front-section", note?.dataset.topic || story.type);
     const title = document.createElement("h2");
     title.append(makeStoryLink(story));
-    article.append(title);
-    appendText(article, "p", "front-summary", note?.textContent || story.summary);
-    appendStoryMeta(article, story);
-    if (story.image) {
+    copy.append(title);
+    const summary = note?.textContent || story.summary;
+    if (summary) appendText(copy, "p", "front-summary", summary);
+    appendStoryMeta(copy, story);
+    article.append(copy);
+    if (withArt && story.image) {
       const media = className === "front-lead" ? story : { ...story, image: story.thumbnail };
       article.append(storyImageLink(media, "front-image"));
     }
@@ -592,23 +598,25 @@
     const spotlight = others.find((story) => story.url === spotlightUrl);
     const latest = layout.querySelector(".latest-column");
     const index = layout.querySelector(".index-intro");
-    const follow = document.querySelector(".catalog-follow");
-    if (!lead || !latest || !index || !follow) return;
+    if (!lead || !latest || !index) return;
 
     const front = document.createElement("div");
     front.className = "front-page";
     const side = document.createElement("section");
     side.className = "front-picks";
     side.setAttribute("aria-label", "Editor's picks");
-    if (spotlight) side.append(makeFrontStory(spotlight, "front-pick"));
     const sideCount = spotlight ? 2 : 3;
-    for (const story of picks.slice(0, sideCount)) side.append(makeFrontStory(story, "front-pick"));
+    const highlights = picks.slice(0, sideCount);
+    if (spotlight) highlights.unshift(spotlight);
+    highlights.forEach((story, position) => {
+      side.append(makeFrontStory(story, "front-pick", position !== 1));
+    });
     const more = document.createElement("div");
     more.className = "front-more";
     for (const story of picks.slice(sideCount, sideCount + 2)) more.append(makeFrontStory(story, "front-pick"));
-    front.append(makeFrontStory(lead, "front-lead"), latest, side, more);
+    front.append(makeFrontStory(lead, "front-lead", true), latest, side, more);
     document.querySelector(".index-routes").before(index);
-    layout.replaceWith(front, follow);
+    layout.replaceWith(front);
   };
 
   if (featuredRoot && latestRoot && editorialStories.length) {
@@ -925,6 +933,7 @@
     source: "PRESENCE",
     category: story.category,
     image: story.thumbnail,
+    imageAlt: story.imageAlt,
     localUrl: story.url
   }));
 
