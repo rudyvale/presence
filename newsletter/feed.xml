@@ -6,7 +6,17 @@
     <description>A daily digest of news, interviews and essays published by Presence.</description>
     <language>en</language>
     <atom:link rel="self" type="application/rss+xml" href="https://presence.news/newsletter/feed.xml" />
-    <lastBuildDate>Sun, 13 Dec 2026 21:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 21:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Presence Newsletter · Monday, December 14, 2026</title>
+      <link>https://presence.news/newsletter/#issue-2026-12-14</link>
+      <guid isPermaLink="true">https://presence.news/newsletter/#issue-2026-12-14</guid>
+      <pubDate>Mon, 14 Dec 2026 21:00:00 GMT</pubDate>
+      <description>&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://presence.news/articles/2026-12-14_coinbase-delists-mog-coin-amid-listing-standards-review-8698f26061/"&gt;Coinbase Delists Mog Coin Amid Listing Standards Review&lt;/a&gt;&lt;p&gt;Coinbase suspends Mog Coin trading on January 11, 2027, following a standards review that leaves holders able to withdraw funds but unable to trade.&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://presence.news/articles/2026-12-14_binance-pay-launches-qr-code-payments-for-tourists-in-indonesia-5d8462d6ef/"&gt;Binance Pay Launches QR Code Payments for Tourists in Indonesia&lt;/a&gt;&lt;p&gt;Binance enables fee-free QR payments with a 10% discount for verified international tourists at millions of Indonesian merchants.&lt;/p&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
+    </item>
     <item>
       <title>Presence Newsletter · Sunday, December 13, 2026</title>
       <link>https://presence.news/newsletter/#issue-2026-12-13</link>
@@ -135,16 +145,6 @@
       <description>&lt;ul&gt;
 &lt;li&gt;&lt;a href="https://presence.news/articles/2026-12-01_sberbank-launches-regulated-crypto-pilot-in-russia-173f9c6b97/"&gt;Sberbank Launches Regulated Crypto Pilot in Russia&lt;/a&gt;&lt;p&gt;Russia&amp;#x27;s Sberbank completed its first pilot Bitcoin and Ethereum trades via the Moscow Exchange as it rolls out a regulated digital asset market.&lt;/p&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href="https://presence.news/articles/2026-12-01_bitcoin-traders-seek-stability-above-62-200-amid-record-etf-outfl-3aeca330c3/"&gt;Bitcoin Traders Seek Stability Above $62,200 Amid Record ETF Outflows&lt;/a&gt;&lt;p&gt;Bitcoin traders target a close above $62,200 for stability following $5.78 billion in U.S. spot Bitcoin ETF outflows through late November.&lt;/p&gt;&lt;/li&gt;
-&lt;/ul&gt;</description>
-    </item>
-    <item>
-      <title>Presence Newsletter · Monday, November 30, 2026</title>
-      <link>https://presence.news/newsletter/#issue-2026-11-30</link>
-      <guid isPermaLink="true">https://presence.news/newsletter/#issue-2026-11-30</guid>
-      <pubDate>Mon, 30 Nov 2026 21:00:00 GMT</pubDate>
-      <description>&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://presence.news/articles/2026-11-30_hyperliquid-rally-etf-inclusion-and-buybacks-drive-price-surge-17660dabcb/"&gt;Hyperliquid Rally: ETF Inclusion and Buybacks Drive Price Surge&lt;/a&gt;&lt;p&gt;Hyperliquid&amp;#x27;s price jumped over 7% as investors anticipate its inclusion in Franklin Templeton&amp;#x27;s index ETF, supported by significant token buybacks.&lt;/p&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://presence.news/articles/2026-11-30_atoshi-bridge-drained-of-201m-tokens-following-developer-phishing-18675c267b/"&gt;Atoshi Bridge Drained of 201M Tokens Following Developer Phishing&lt;/a&gt;&lt;p&gt;Atoshi halted trading after an attacker drained roughly 201 million ATOS tokens via a compromised bridge key linked to a developer opening a phishing link.&lt;/p&gt;&lt;/li&gt;
 &lt;/ul&gt;</description>
     </item>
   </channel>
