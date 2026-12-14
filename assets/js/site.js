@@ -496,9 +496,10 @@
     });
   };
 
-  const stories = Array.isArray(window.PRESENCE_NEWS)
+  const readStories = () => Array.isArray(window.PRESENCE_NEWS)
     ? window.PRESENCE_NEWS.map(safeStory).filter(Boolean)
     : [];
+  const stories = readStories();
 
   const appendText = (parent, tag, className, value) => {
     const element = document.createElement(tag);
@@ -514,6 +515,51 @@
     link.textContent = story.title;
     return link;
   };
+
+  const addArticleRecommendation = async (body) => {
+    // Prefer a section or interview break. Keep inline figures and their captions together.
+    const paragraphs = body.querySelectorAll(":scope > p:not(.article__image, .article__image + p)");
+    const section = body.querySelector(":scope > p:nth-of-type(2) ~ h2");
+    const question = body.querySelector(":scope > p:nth-of-type(2) ~ p > strong:only-child");
+    const target = section || question?.parentElement || paragraphs[Math.max(2, Math.floor(paragraphs.length / 3))];
+    if (!target) return;
+
+    // Standalone articles don't preload the archive. Keep reading independent of its availability.
+    if (!Array.isArray(window.PRESENCE_NEWS)) {
+      try {
+        await import("/assets/js/news-data.js");
+      } catch {
+        return;
+      }
+    }
+    const excluded = new Set([window.location.pathname]);
+    document.querySelectorAll("main a[href]").forEach((link) => excluded.add(link.pathname));
+    const choices = (stories.length ? stories : readStories()).filter((story) =>
+      story.promotable !== false && story.thumbnail && !excluded.has(story.url)
+    );
+    if (!choices.length) return;
+    const story = choices[Math.floor(Math.random() * choices.length)];
+    const link = document.createElement("a");
+    link.className = "article-recommendation";
+    link.href = story.url;
+    link.setAttribute("aria-label", story.title);
+    const copy = document.createElement("span");
+    copy.className = "article-recommendation__copy";
+    appendText(copy, "span", "article-recommendation__title", story.title);
+    appendText(copy, "span", "article-recommendation__summary", story.summary);
+    appendText(copy, "span", "article-recommendation__source", "presence.news");
+    const image = new Image(320, 180);
+    image.alt = "";
+    image.loading = "lazy";
+    image.decoding = "async";
+    image.addEventListener("error", () => link.remove(), { once: true });
+    image.src = story.thumbnail;
+    link.append(copy, image);
+    target.before(link);
+  };
+
+  const articleBody = readingArticle?.querySelector(".article__body");
+  if (articleBody) addArticleRecommendation(articleBody);
 
   const appendStoryMeta = (parent, story) => {
     const meta = document.createElement("p");
