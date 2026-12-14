@@ -1558,34 +1558,36 @@ textarea:focus-visible {
 }
 
 .footer {
-  padding: 44px 0 max(18px, env(safe-area-inset-bottom));
+  padding: 40px 0 max(18px, env(safe-area-inset-bottom));
   background: linear-gradient(180deg, var(--footer-edge, #05040a), #0e0c18 48px, #05040a);
   border-top: 1px solid var(--line);
-  font-size: 0.875rem;
+  font-size: 0.9375rem;
 }
 
 .footer__inner {
   display: grid;
-  grid-template-columns: minmax(0, 1.9fr) repeat(3, minmax(0, 0.8fr));
-  column-gap: clamp(16px, 3vw, 48px);
-  row-gap: 24px;
+  grid-template-columns: minmax(0, 2fr) minmax(max-content, 1fr) minmax(max-content, 1.15fr) max-content;
+  gap: 24px clamp(16px, 3vw, 48px);
   margin-bottom: 32px;
 }
 
-.footer__brand .brand__word {
-  font-size: 0.875rem;
+.footer__brand .brand {
+  display: flex;
+  width: fit-content;
+  color: var(--text);
 }
 
 .footer__brand p {
-  color: #bdb5cb;
+  color: #cbc9d2;
   margin-top: 12px;
   max-width: 45ch;
   line-height: 1.5;
+  text-wrap: pretty;
 }
 
 .footer__brand .footer__disclosure {
-  color: #aaa2b9;
-  font-size: 0.8125rem;
+  color: var(--muted);
+  font-size: 0.875rem;
 }
 
 .footer ul {
@@ -1594,20 +1596,34 @@ textarea:focus-visible {
   gap: 8px;
 }
 
-.footer a {
-  color: #d2cada;
+.footer__inner nav:last-child {
+  text-align: end;
 }
 
-.footer a:hover {
+.footer__inner nav a,
+.footer__updates a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 28px;
+  font-weight: 500;
+  line-height: 1.35;
+  vertical-align: middle;
+}
+
+.footer a {
+  color: #dedce4;
+}
+
+.footer a:is(:hover, :focus-visible) {
   color: var(--cyan);
 }
 
 .footer__legal {
   display: flex;
   align-items: center;
-  gap: 12px 10px;
+  gap: 12px 16px;
   flex-wrap: wrap;
-  color: #aaa2b9;
+  color: var(--muted);
   font-size: 0.8125rem;
   padding-top: 16px;
   border-top: 1px solid var(--line);
@@ -1620,7 +1636,7 @@ textarea:focus-visible {
   margin-inline-start: auto;
   justify-content: flex-end;
   text-align: end;
-  font-size: 0.75rem;
+  font-size: 0.875rem;
 }
 
 .footer__social ul {
@@ -1629,22 +1645,22 @@ textarea:focus-visible {
 }
 
 .footer__social a {
-  display: inline-flex;
+  display: flex;
   width: 44px;
   height: 44px;
   align-items: center;
   justify-content: flex-end;
+  vertical-align: middle;
   color: white;
 }
 
 .footer__social a > img,
 .footer__social a > svg {
   box-sizing: content-box;
-  width: 16px;
-  height: 16px;
-  padding: 7px;
+  width: 18px;
+  height: 18px;
+  padding: 8px;
   border: 1px solid var(--line);
-  border-radius: 5px;
 }
 
 .footer__social a:hover > *,
@@ -1654,11 +1670,23 @@ textarea:focus-visible {
 
 @media (max-width: 760px) {
   .footer__inner {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-columns: repeat(3, auto);
+    justify-content: space-between;
   }
 
   .footer__brand {
     grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 760px), (pointer: coarse) {
+  .footer__inner ul {
+    gap: 0;
+  }
+
+  .footer__inner nav a,
+  .footer__updates a {
+    min-height: 44px;
   }
 }
 
@@ -1771,8 +1799,7 @@ textarea:focus-visible {
 .article-disclaimer,
 .authors,
 .author + .author,
-.disclaimer,
-.footer__legal {
+.disclaimer {
   border-image: var(--soft-rule) 1;
 }
 
@@ -1988,16 +2015,27 @@ textarea:focus-visible {
   }
 
   .footer {
-    padding-top: 32px;
+    padding-top: 24px;
+    font-size: 0.875rem;
   }
 
   .footer__inner {
-    gap: 20px 12px;
-    margin-bottom: 24px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px 12px;
+    margin-bottom: 14px;
   }
 
-  .footer__inner ul {
-    gap: 4px;
+  .footer__inner nav:first-of-type {
+    grid-column: 1 / -1;
+    border-block: 1px solid var(--line);
+    padding-block: 4px;
+    margin-top: 8px;
+  }
+
+  .footer__inner nav:first-of-type ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
   }
 
   .footer__legal {
@@ -2013,7 +2051,9 @@ textarea:focus-visible {
 
   .footer__updates {
     margin-inline-start: 0;
-    justify-self: end;
+    justify-self: start;
+    text-align: start;
+    justify-content: flex-start;
   }
 
   .reading-progress {
