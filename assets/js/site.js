@@ -258,8 +258,9 @@
     }
   }
 
-  if (readingArticle) {
-    const readingProgress = document.createElement("div");
+  let updateSections;
+  const readingProgress = readingArticle && document.createElement("div");
+  if (readingProgress) {
     readingProgress.className = "reading-progress";
 
     const readingProgressBar = document.createElement("progress");
@@ -296,6 +297,7 @@
 
     const updateReadingProgress = () => {
       readingProgressFrame = null;
+      updateSections?.();
       const value = calculateReadingProgress();
       if (value === previousReadingProgress) return;
       previousReadingProgress = value;
@@ -439,12 +441,26 @@
     const catalog = stories.length ? stories : readStories();
     const current = catalog.find((story) => story.url === window.location.pathname);
     if (current) {
+      const archives = new Map();
       readingArticle.querySelectorAll('.author__links a[href^="/search/?author="]').forEach((link) => {
         const name = normalize(new URL(link.href).searchParams.get("author"));
-        if (catalog.some((story) => story !== current && byAuthor(story.author, name))) return;
+        if (catalog.some((story) => story !== current && byAuthor(story.author, name))) {
+          archives.set(name, link.href);
+          return;
+        }
         link.href = `/${current.category}/`;
         link.textContent = `More in ${categoryLabel(current.category)}`;
         link.removeAttribute("aria-label");
+      });
+      const byline = articleMeta?.querySelector(".article__byline");
+      if (!byline || !archives.size) return;
+      const names = byline.textContent.split(" & ");
+      byline.replaceChildren();
+      names.forEach((name, index) => {
+        if (index) byline.append(" & ");
+        const href = archives.get(normalize(name));
+        if (href) appendText(byline, "a", "", name).href = href;
+        else byline.append(name);
       });
     }
   };
@@ -489,6 +505,10 @@
     svg.append(line);
     return svg;
   };
+
+  document.querySelector(".nav-account-link")?.prepend(articleIcon(
+    "M16 8a4 4 0 1 1-8 0 4 4 0 1 1 8 0M4.5 21a7.5 6 0 0 1 15 0"
+  ));
 
   // Only article paths and positions live on this device. Titles and links
   // always come from the validated catalog, never from browser storage.
@@ -561,6 +581,12 @@
         return;
       }
       syncSaved();
+      if (!removing && window.matchMedia("(prefers-reduced-motion: no-preference)").matches) {
+        button.querySelector("svg")?.animate?.(
+          [{ transform: "scale(.8)" }, { transform: "scale(1.17)" }, { transform: "scale(1)" }],
+          { duration: 330, easing: "ease-out" }
+        );
+      }
       announce(removing ? "Removed from saved" : "Saved in this browser");
       if (library) renderLibrary(button);
     });
@@ -808,9 +834,14 @@
 
   const addContents = (tools, headings) => {
     const contents = document.createElement("details");
-    const summary = appendText(contents, "summary", "", "In this article");
+    const summary = appendText(contents, "summary", "", "");
+    const label = appendText(summary, "span", "", "In this article");
     summary.prepend(articleIcon("M3 6h1m4 0h13M3 12h1m4 0h13M3 18h1m4 0h13"));
     const list = document.createElement("ol");
+    if (headings.some((heading) => /^\d{1,2}[.):]\s/.test(heading.textContent.trim()))) {
+      list.className = "numbered-headings";
+      list.setAttribute("role", "list");
+    }
     headings.forEach((heading) => {
       const label = heading.textContent.trim();
       if (!heading.id) {
@@ -838,6 +869,164 @@
     });
     contents.append(list);
     tools.append(contents);
+    return { contents, summary, label, list };
+  };
+
+  const addSectionPicker = (tools, headings) => {
+    const { contents, summary, label, list } = addContents(readingProgress, headings);
+    contents.className = "reading-sections";
+    contents.hidden = true;
+    const links = [...list.querySelectorAll("a")];
+    const top = appendText(contents, "a", "reading-sections__top", "Back to top");
+    contents.insertBefore(top, list);
+    top.href = "#main";
+    top.addEventListener("click", () => { contents.open = false; });
+
+    const dismiss = (event) => {
+      if (contents.open && !contents.contains(event.target)) contents.open = false;
+    };
+    document.addEventListener("click", dismiss);
+    document.addEventListener("focusin", dismiss);
+    contents.addEventListener("toggle", () => {
+      if (!contents.open) return;
+      const active = list.querySelector('[aria-current="location"]');
+      list.scrollTop = active ? active.offsetTop - (list.clientHeight - active.offsetHeight) / 2 : 0;
+    });
+
+    let current = -2;
+    updateSections = () => {
+      const edge = readingProgress.getBoundingClientRect().bottom;
+      const pastTools = tools.getBoundingClientRect().bottom <= edge;
+      if (!pastTools) {
+        if (!contents.hidden) {
+          contents.open = false;
+          contents.hidden = true;
+        }
+        return;
+      }
+      if (contents.hidden) contents.hidden = false;
+      const index = headings.findLastIndex((heading) => heading.getBoundingClientRect().top <= edge + 24);
+      if (current === index) return;
+      links[current]?.removeAttribute("aria-current");
+      current = index;
+      links[current]?.setAttribute("aria-current", "location");
+      label.textContent = current < 0 ? "In this article" : links[current].textContent;
+      summary.setAttribute("aria-label", current < 0 ? "In this article" : "In this article, current section: " + label.textContent);
+    };
+  };
+
+  const enableImageViewer = () => {
+    if (!window.HTMLDialogElement?.prototype.showModal) return;
+    const pictures = readingArticle.querySelectorAll(".article__hero-media > :is(img, picture), .article__image > img:only-child");
+    if (!pictures.length) return;
+    const viewer = document.createElement("dialog");
+    viewer.className = "figure-viewer";
+    viewer.setAttribute("aria-label", "Image viewer");
+    const toolbar = appendText(viewer, "div", "figure-viewer__tools", "");
+    const zoom = appendText(toolbar, "button", "", "Zoom in");
+    const close = appendText(toolbar, "button", "", "Close");
+    close.append(articleIcon("M5 5l14 14M19 5 5 19"));
+    const canvas = appendText(viewer, "div", "figure-viewer__canvas", "");
+    canvas.tabIndex = 0;
+    canvas.setAttribute("role", "region");
+    canvas.setAttribute("aria-label", "Image");
+    const full = new Image();
+    full.draggable = false;
+    canvas.append(full);
+
+    const reset = () => {
+      full.removeAttribute("width");
+      viewer.classList.remove("is-enlarged");
+      zoom.textContent = "Zoom in";
+    };
+    const toggleZoom = (event) => {
+      if (viewer.classList.contains("is-enlarged")) {
+        reset();
+        return;
+      }
+      const rect = full.getBoundingClientRect();
+      if (!rect.width || !rect.height) return;
+      const x = event.target === full ? (event.clientX - rect.x) / rect.width : 0.5;
+      const y = event.target === full ? (event.clientY - rect.y) / rect.height : 0.5;
+      full.width = Math.round(Math.max(rect.width * 2, Math.min(full.naturalWidth, rect.width * 3)));
+      viewer.classList.add("is-enlarged");
+      zoom.textContent = "Fit image";
+      canvas.scrollLeft = full.clientWidth * x - canvas.clientWidth / 2;
+      canvas.scrollTop = full.clientHeight * y - canvas.clientHeight / 2;
+      canvas.focus({ preventScroll: true });
+    };
+    // Let touchscreens pan natively. Mouse users can drag in either direction.
+    let drag;
+    full.addEventListener("pointerdown", (event) => {
+      drag = null;
+      if (event.pointerType !== "mouse" || event.button || !viewer.classList.contains("is-enlarged")) return;
+      drag = { x: event.clientX, y: event.clientY, left: canvas.scrollLeft, top: canvas.scrollTop };
+      full.setPointerCapture(event.pointerId);
+    });
+    full.addEventListener("pointermove", (event) => {
+      if (!drag || !full.hasPointerCapture(event.pointerId)) return;
+      const dx = drag.x - event.clientX;
+      const dy = drag.y - event.clientY;
+      if (!drag.moved && Math.hypot(dx, dy) < 4) return;
+      drag.moved = true;
+      canvas.scrollTo(drag.left + dx, drag.top + dy);
+    });
+    full.addEventListener("click", (event) => {
+      if (!drag?.moved) toggleZoom(event);
+    });
+    zoom.addEventListener("click", toggleZoom);
+    close.addEventListener("click", () => viewer.close());
+    viewer.addEventListener("click", (event) => {
+      if (event.target === canvas || event.target === viewer) viewer.close();
+    });
+    viewer.addEventListener("close", () => {
+      if (viewer.open) return;
+      reset();
+      full.removeAttribute("src");
+    });
+    pictures.forEach((media) => {
+      const image = media.matches("img") ? media : media.querySelector("img");
+      if (!image) return;
+      const button = document.createElement("button");
+      button.type = "button";
+      button.className = "figure-expand";
+      button.setAttribute("aria-haspopup", "dialog");
+      button.setAttribute("aria-label", image.alt ? "Enlarge image: " + image.alt : "Enlarge image");
+      media.before(button);
+      button.append(media, articleIcon("M4 10V4h6M14 4h6v6M20 14v6h-6M10 20H4v-6"));
+      button.addEventListener("click", () => {
+        if (!viewer.isConnected) document.body.append(viewer);
+        full.alt = image.alt;
+        // The animated preview may be a 512px thumbnail. Use the original for zoom.
+        full.src = image.src;
+        viewer.showModal();
+      });
+    });
+  };
+
+  const formatArticleHeader = () => {
+    const category = readingArticle.querySelector(".article__cat");
+    const names = category?.textContent.trim().split(" / ");
+    if (names?.every((name) => /^(News|Crypto|Technology|Companies)$/.test(name))) {
+      category.replaceChildren();
+      names.forEach((name, index) => {
+        if (index) category.append(" / ");
+        appendText(category, "a", "", name).href = "/" + name.toLowerCase() + "/";
+      });
+    }
+    const time = articleMeta?.querySelector("time");
+    if (!time) return;
+    const author = time.previousSibling?.textContent.replace(/\s*·\s*$/, "").trim();
+    const length = time.nextSibling?.textContent.replace(/^\s*·\s*/, "").trim();
+    if (!length) return;
+    const info = document.createElement("span");
+    info.className = "article__info";
+    info.append(time);
+    const duration = appendText(info, "span", "article__duration", length);
+    duration.prepend(articleIcon("M12 3a9 9 0 1 1 0 18 9 9 0 1 1 0-18M12 7v5l3 2"));
+    articleMeta.replaceChildren();
+    if (author) appendText(articleMeta, "span", "article__byline", author);
+    articleMeta.append(info);
   };
 
   const addCopyLink = (tools) => {
@@ -875,7 +1064,12 @@
     const tools = readingArticle.querySelector(".article-tools") || document.createElement("div");
     tools.className = "article-tools";
     const headings = [...articleBody.querySelectorAll(":scope > h2")];
-    if (headings.length >= 2) addContents(tools, headings);
+    formatArticleHeader();
+    enableImageViewer();
+    if (headings.length >= 2) {
+      addContents(tools, headings);
+      addSectionPicker(tools, headings);
+    }
     tools.append(makeBookmark(location.pathname, readingArticle.querySelector("h1").textContent, true));
     addCopyLink(tools);
     if (!tools.isConnected) articleBody.before(tools);
