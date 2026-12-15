@@ -2,8 +2,6 @@
 
 # Presence
 
-**Crypto, with context.**
-
 Presence is an independent publication about crypto and the people, companies and ideas moving through it.
 
 **[Read Presence →](https://presence.news/)**
