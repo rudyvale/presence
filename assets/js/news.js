@@ -63,10 +63,14 @@
         const when = document.createElement("time");
         when.dateTime = date;
         const day = new Date(date);
-        const label = document.createElement("span");
-        label.textContent = dayFormat.format(day);
-        when.append(label, dateFormat.format(day));
-        group.setAttribute("aria-label", dateFormat.format(day));
+        const stamp = document.createElement("span");
+        stamp.className = "digest-date";
+        stamp.textContent = dateFormat.format(day);
+        const weekday = document.createElement("span");
+        weekday.className = "digest-weekday";
+        weekday.textContent = dayFormat.format(day);
+        when.append(stamp, weekday);
+        group.setAttribute("aria-label", stamp.textContent);
         rows = document.createElement("div");
         group.append(when, rows);
         groups.push(group);

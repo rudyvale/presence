@@ -4927,7 +4927,7 @@ body:has(> .article-layout) {
 :root .news-card__media,
 :root .archive-thumb {
   grid-row: 1 / span 4;
-  align-self: center;
+  align-self: start;
   aspect-ratio: 16 / 9;
   width: 100%;
   height: auto;
@@ -5271,6 +5271,11 @@ button.bookmark { color: var(--muted); align-self: start; }
 }
 .digest-header input { padding-inline: 10px; font-size: 1rem; }
 .digest-header input::placeholder { color: var(--muted); }
+/* Shared top edge for the date, artwork, headline and bookmark, even as copy wraps. */
+.digest, .library {
+  --story-inset: 20px;
+  --story-size: clamp(1.31rem, 2.1vw, 1.82rem);
+}
 :root .news-grid.digest { display: block; }
 .digest-day {
   display: grid;
@@ -5279,14 +5284,15 @@ button.bookmark { color: var(--muted); align-self: start; }
   border-top: 1px solid #47444e;
 }
 .digest-day > time {
-  padding-top: 25px;
+  padding-top: var(--story-inset);
   display: flex;
   flex-direction: column;
   gap: 8px;
-  font: 550 clamp(1.45rem, 2.2vw, 1.95rem)/1.1 var(--heading);
+  font: 550 var(--story-size)/1.1 var(--heading);
+  font-variation-settings: "opsz" 46;
   letter-spacing: -.025em;
 }
-.digest-day time span, .digest-topic, .topic-directory h2 {
+.digest-weekday, .digest-topic, .topic-directory h2 {
   font: 650 .69rem/1.4 var(--font-body);
   color: var(--cyan);
   text-transform: uppercase;
@@ -5296,8 +5302,9 @@ button.bookmark { color: var(--muted); align-self: start; }
   display: grid;
   grid-template-columns: clamp(130px, 15vw, 206px) minmax(0, 1fr) 44px;
   gap: 24px;
-  align-items: center;
-  padding-block: 20px;
+  align-items: start;
+  align-content: start;
+  padding-block: var(--story-inset);
   overflow: visible;
 }
 :root .digest .digest-day .news-card:first-child { border-top: 0; }
@@ -5306,7 +5313,7 @@ button.bookmark { color: var(--muted); align-self: start; }
 .digest-copy, .library-row > div { grid-column: 2; min-width: 0; overflow-wrap: anywhere; }
 .digest .news-card__meta { display: none; }
 :root .digest .digest-day .news-card h2, .library-row h3 {
-  font-size: clamp(1.31rem, 2.1vw, 1.82rem);
+  font-size: var(--story-size);
   line-height: 1.1;
   letter-spacing: -.025em;
   text-wrap: pretty;
@@ -5324,7 +5331,15 @@ button.bookmark { color: var(--muted); align-self: start; }
   padding-top: 8px;
 }
 .digest-topic:hover, .browse-topics:hover, .library-empty a:hover { text-decoration: underline; text-underline-offset: 3px; }
-.digest .bookmark, .library-row .bookmark { margin-top: -10px; }
+/* Newsreader capitals extend slightly above the font's nominal cap height. */
+@supports (text-box: trim-start cap alphabetic) {
+  .digest-date, .digest-copy h2, .library-row h3 {
+    text-box: trim-start cap alphabetic;
+    padding-block-start: .055em;
+  }
+}
+/* Align the visible mark while keeping the full 44px hit area. */
+.digest .bookmark, .library-row .bookmark { margin-top: -14px; }
 .library { min-height: 68svh; padding-bottom: 60px; }
 .library section { border-top: 1px solid #47444e; padding: 22px 0; }
 .library-empty { padding-block: 20px; }
@@ -5333,8 +5348,8 @@ button.bookmark { color: var(--muted); align-self: start; }
   display: grid;
   grid-template-columns: clamp(130px, 14vw, 180px) minmax(0, 1fr) 44px;
   gap: 22px;
-  align-items: center;
-  padding: 20px 0;
+  align-items: start;
+  padding: var(--story-inset) 0;
 }
 .library-row + .library-row { border-top: 1px solid var(--line); }
 .library-row .story-author { margin-top: 8px; }
@@ -5369,26 +5384,25 @@ button.bookmark { color: var(--muted); align-self: start; }
   .digest-header p { margin-top: 2px; font-size: .81rem; }
   .digest-header .browse-topics { font-size: .8rem; align-self: start; }
   :root .digest-header .news-search { grid-column: 1 / -1; margin-top: 16px; }
+  .digest, .library { --story-inset: 16px; --story-size: clamp(1.125rem, 4.7vw, 1.38rem); }
   .digest-day { display: block; }
   .digest-day > time {
     flex-direction: row;
     justify-content: space-between;
     align-items: baseline;
-    padding-top: 16px;
     font-size: 1.32rem;
   }
-  .digest-day time span { font-size: .63rem; }
+  .digest-weekday { order: -1; font-size: .63rem; }
+  .digest-date { text-box: normal; padding-block-start: 0; }
   :root .news-grid.digest .digest-day .news-card, .library-row {
-    grid-template-columns: 25% minmax(0, 1fr) 32px;
-    align-items: start;
-    gap: 10px;
-    padding-block: 16px;
+    grid-template-columns: 25% minmax(0, 1fr) 44px;
+    gap: 0;
   }
   :root .digest-day .news-card__media, :root .library-row .archive-thumb { aspect-ratio: 4/3; align-self: start; }
-  :root .digest .digest-day .news-card h2, .library-row h3 { font-size: clamp(1.125rem, 4.7vw, 1.38rem); line-height: 1.13; }
+  :root .digest .digest-day .news-card h2, .library-row h3 { line-height: 1.13; }
   :root .digest .news-card__summary { display: none; }
   :root .digest .news-card__foot { font-size: .7rem; gap: 4px 7px; }
-  .digest .bookmark, .library-row .bookmark { margin: -11px -6px 0; }
+  .digest-copy, .library-row > div { margin-left: 10px; }
   .digest-topic { font-size: .61rem; letter-spacing: .06em; }
   .topic-directory { grid-template-columns: 1fr; gap: 0; }
   .library-row .story-author { font-size: .75rem; }
