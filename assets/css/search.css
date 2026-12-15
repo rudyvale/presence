@@ -151,7 +151,23 @@
   display: grid;
   grid-template-columns: min(28%, 138px) minmax(0, 1fr);
   column-gap: clamp(12px, 1.4vw, 22px);
-  align-content: center;
+  align-content: start;
+  padding-block: 18px;
+}
+
+/* Pair the headline and metadata rows across both results in a row. */
+@supports (grid-template-rows: subgrid) {
+  .search-hit:has(.archive-thumb) {
+    grid-row: span 2;
+    grid-template-rows: subgrid;
+  }
+}
+
+@supports (text-box: trim-start cap alphabetic) {
+  .search-hit h3 {
+    text-box: trim-start cap alphabetic;
+    padding-block-start: .055em;
+  }
 }
 
 .search-hit .archive-thumb {

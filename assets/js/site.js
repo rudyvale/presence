@@ -384,7 +384,9 @@
       image: preview || image,
       imageAlt: previewAlt || imageAlt,
       thumbnail: preview || thumbnail,
-      featuredRank
+      featuredRank,
+      searchTopics: cleanText(story.searchTopics, 500) || "",
+      publishedAt: Number.isSafeInteger(story.publishedAt) ? story.publishedAt : Date.parse(republishedDate || date) / 1000
     });
   };
 
@@ -617,9 +619,50 @@
     });
   };
 
+  // Render each keystroke immediately, but coalesce rapid history writes.
+  // WebKit can otherwise reject further updates and interrupt filtering.
+  const saveSearchState = (() => {
+    let pending;
+    let timer;
+    let lastWrite = -Infinity;
+    const flush = () => {
+      clearTimeout(timer);
+      if (!pending) return;
+      const { state, url } = pending;
+      pending = null;
+      lastWrite = performance.now();
+      try {
+        history.replaceState(state, "", url);
+      } catch (error) {
+        if (error.name !== "SecurityError") throw error;
+      }
+    };
+    window.addEventListener("pagehide", flush);
+    window.addEventListener("popstate", () => { pending = null; });
+    return (state, url) => {
+      pending = { state, url };
+      clearTimeout(timer);
+      const delay = 160 - (performance.now() - lastWrite);
+      if (delay <= 0) flush();
+      else timer = setTimeout(flush, delay);
+    };
+  })();
+
   const library = document.querySelector("[data-library]");
   const librarySearch = library?.querySelector("input");
-  let activeList = library && !saved.size && positions().length ? "continue-reading" : "bookmarks";
+  const previousList = library && history.state?.readingList;
+  let activeList = previousList?.tab === "bookmarks" || previousList?.tab === "continue-reading"
+    ? previousList.tab
+    : library && !saved.size && positions().length ? "continue-reading" : "bookmarks";
+  if (librarySearch && typeof previousList?.query === "string") {
+    librarySearch.value = previousList.query.slice(0, librarySearch.maxLength);
+  }
+  // Keep the filter with this history entry, out of the URL and other tabs.
+  const updateLibraryView = () => {
+    const readingList = { tab: activeList, query: librarySearch.value };
+    saveSearchState({ ...history.state, readingList }, location.href);
+    renderLibrary();
+  };
   const renderLibrary = (trigger) => {
     if (!library) return;
     const catalog = new Map(stories.map((story) => [story.url, story]));
@@ -669,8 +712,7 @@
     const matches = (url) => {
       const item = catalog.get(url);
       if (!item) return false;
-      const searchText = normalize([item.title, item.summary, item.author, item.category, item.type].join(" "));
-      return matchesTerms({searchText}, terms);
+      return matchesTerms({ searchText: storySearchText(item) }, terms);
     };
     const recent = positions().filter((entry) => matches(entry.url));
     const selected = [...saved].reverse().filter(matches);
@@ -695,7 +737,7 @@
         clear.type = "button";
         clear.addEventListener("click", () => {
           librarySearch.value = "";
-          renderLibrary();
+          updateLibraryView();
           librarySearch.focus();
         });
       } else {
@@ -709,11 +751,11 @@
       (remaining[Math.min(focusIndex, remaining.length - 1)] || library.querySelector('[aria-pressed="true"]')).focus();
     }
   };
-  librarySearch?.addEventListener("input", () => renderLibrary());
+  librarySearch?.addEventListener("input", updateLibraryView);
   library?.querySelectorAll(".library-switch button").forEach((tab) => {
     tab.addEventListener("click", () => {
       activeList = tab.getAttribute("aria-controls");
-      renderLibrary();
+      updateLibraryView();
     });
   });
 
@@ -837,15 +879,9 @@
   };
 
   const latestRoot = document.getElementById("latest-edits");
-  const latestOrder = new Map();
-  latestRoot?.querySelectorAll("h2 a").forEach((link, index) => {
-    latestOrder.set(link.getAttribute("href"), index);
-  });
-  const releaseOrder = (url) => latestOrder.get(url) ?? latestOrder.size;
   const publishedStories = [...stories].sort((left, right) => (
-    listingDate(right).localeCompare(listingDate(left)) ||
-    releaseOrder(left.url) - releaseOrder(right.url) ||
-    left.url.localeCompare(right.url)
+    right.publishedAt - left.publishedAt ||
+    (left.url < right.url ? -1 : left.url > right.url ? 1 : 0)
   ));
   const editorialStories = publishedStories.filter((story) => story.promotable !== false);
 
@@ -922,10 +958,9 @@
     });
   }
 
-  const searchTerms = (value) => normalize(value).split(" ").filter(Boolean);
   // Match short abbreviations as words. For example, "AI" also occurs inside "blockchain".
   const abbreviations = new Map([
-    ["ai", ["artificial intelligence", "a i"]],
+    ["ai", ["artificial intelligence"]],
     ["btc", ["bitcoin", "bitcoins"]],
     ["eth", ["ethereum", "ether"]],
     ["sol", ["solana"]],
@@ -933,16 +968,28 @@
     ["defi", ["decentralized finance"]],
     ["dao", ["daos", "decentralized autonomous organization"]],
     ["llm", ["llms", "large language model", "large language models"]],
-    ["us", ["u s", "united states"]],
-    ["uk", ["u k", "united kingdom"]],
+    ["us", ["united states"]],
+    ["uk", ["united kingdom"]],
     ["eu", ["european union"]],
     ["sec", ["securities and exchange commission"]]
   ]);
+  const storySearchText = (item) => normalize(
+    [item.title, item.author, item.summary, item.category, item.type, item.searchTopics].join(" ")
+  );
+  // A dotted initialism is one search term, not several one-letter substrings.
+  const searchTerms = (value) => {
+    const query = value.replace(/\b(?:[a-z]\.)+[a-z]\b\.?/gi, (match) => {
+      const term = match.replaceAll(".", "").toLowerCase();
+      return abbreviations.has(term) ? term : match;
+    });
+    return normalize(query).split(" ").filter(Boolean);
+  };
   const matchesTerm = (text, term) => {
     const aliases = abbreviations.get(term);
     if (!aliases) return text.includes(term);
     const words = " " + text + " ";
-    return words.includes(" " + term + " ") || aliases.some((alias) => words.includes(" " + alias + " "));
+    return words.includes(" " + term + " ") || words.includes(" " + term.split("").join(" ") + " ") ||
+      aliases.some((alias) => words.includes(" " + alias + " "));
   };
   const matchesTerms = (item, terms) => terms.every((term) => matchesTerm(item.searchText, term));
 
@@ -977,7 +1024,7 @@
   // The static section pages load news.js after this shared script.
   if (document.querySelector("[data-listing]")) {
     window.PresenceReader = Object.freeze({ makeBookmark, syncSaved });
-    window.PresenceSearch = Object.freeze({ normalize, searchTerms, matchesTerms, suggestedQuery });
+    window.PresenceSearch = Object.freeze({ normalize, searchTerms, matchesTerms, suggestedQuery, saveSearchState });
   }
 
   renderLibrary();
@@ -1033,7 +1080,7 @@
     if (archiveState.visible > 24) url.searchParams.set("count", String(archiveState.visible));
     else url.searchParams.delete("count");
     url.hash = suggestions ? "" : "search";
-    window.history.replaceState(null, "", url);
+    saveSearchState(null, url);
   };
 
   const makeSearchRow = (item) => {
@@ -1097,18 +1144,29 @@
   };
 
   const pageResults = document.querySelector("[data-search-pages]");
-  const siteLinks = document.querySelectorAll('#nav-menu a[href], .nav-account-link, .footer__updates a[href="/newsletter/"]');
+  const siteLinks = [];
+  if (pageResults) {
+    for (const link of document.querySelectorAll('#nav-menu a[href], .nav-account-link, .nav-saved, .footer__updates a[href="/newsletter/"]')) {
+      const label = link.textContent.trim();
+      const keywords = link.classList.contains("nav-saved") ? "bookmarks continue reading" : "";
+      siteLinks.push({ label, href: link.href, searchText: normalize(label + " " + keywords) });
+    }
+    siteLinks.push(
+      { label: "Topics", href: "/topics/", searchText: "topics" },
+      { label: "Advertise with us", href: "/contact/?reason=advertising#contact-form", searchText: "advertise advertising" },
+      { label: "RSS feed", href: "/feed.xml", searchText: "rss feed" },
+      { label: "Daily digest RSS", href: "/newsletter/feed.xml", searchText: "daily digest rss" }
+    );
+  }
   const renderMatchingPages = (terms) => {
     if (!pageResults) return;
-    const matches = terms.length && !archiveState.author ? [...siteLinks].filter((link) => {
-      const label = normalize(link.textContent);
-      return terms.every((term) => matchesTerm(label, term));
-    }) : [];
     pageResults.replaceChildren();
-    matches.forEach((link) => {
-      appendText(pageResults, "a", "", link.textContent).href = link.href;
-    });
-    pageResults.parentElement.hidden = matches.length === 0;
+    if (terms.length && !archiveState.author) {
+      for (const link of siteLinks) {
+        if (matchesTerms(link, terms)) appendText(pageResults, "a", "", link.label).href = link.href;
+      }
+    }
+    pageResults.parentElement.hidden = !pageResults.childElementCount;
   };
 
   const renderArchive = ({ append = false, focusNew = false } = {}) => {
@@ -1200,7 +1258,7 @@
 
   const localArchiveItems = publishedStories.map((story) => Object.freeze({
     key: `story:${story.url}`,
-    searchText: normalize([story.title, story.author, story.summary, story.category, story.type].join(" ")),
+    searchText: storySearchText(story),
     title: story.title,
     authors: story.author,
     date: story.date,
@@ -1218,11 +1276,7 @@
     localArchiveItems.forEach((item) => {
       if (!unique.has(item.key)) unique.set(item.key, item);
     });
-    archiveState.items = [...unique.values()].sort((left, right) => (
-      listingDate(right).localeCompare(listingDate(left)) ||
-      releaseOrder(left.localUrl) - releaseOrder(right.localUrl) ||
-      left.title.localeCompare(right.title, "en")
-    ));
+    archiveState.items = [...unique.values()];
     archiveControls.hidden = archiveState.items.length === 0;
     restoreArchiveLocation();
     renderArchive();

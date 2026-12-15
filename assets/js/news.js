@@ -24,7 +24,7 @@
   const results = document.querySelector("[data-news-results]");
   if (!listing || !grid || !empty || !(search instanceof HTMLInputElement)) return;
 
-  const { normalize, searchTerms, matchesTerms, suggestedQuery } = window.PresenceSearch;
+  const { normalize, searchTerms, matchesTerms, suggestedQuery, saveSearchState } = window.PresenceSearch;
   const digest = newsPage || listing.dataset.listing === "topic";
   const cards = Array.from(grid.querySelectorAll(".news-card"), (element) => {
     const category = normalize(element.querySelector(".news-card__category").textContent);
@@ -32,7 +32,7 @@
     const authors = element.querySelector(".news-card__foot > span:not(:last-child)")?.textContent || "";
     const summary = element.querySelector(".news-card__summary").textContent;
     const type = element.querySelector(".news-card__type")?.textContent || "";
-    const topic = element.querySelector(".digest-topic")?.textContent || "";
+    const topic = element.dataset.topics || element.querySelector(".digest-topic")?.textContent || "";
     const url = element.querySelector("h2 a").pathname;
     const mark = window.PresenceReader.makeBookmark(url, title);
     if (digest) element.append(mark);
@@ -127,7 +127,7 @@
     const url = new URL(window.location.href);
     if (search.value.trim()) url.searchParams.set("q", search.value.trim());
     else url.searchParams.delete("q");
-    window.history.replaceState(null, "", url);
+    saveSearchState(null, url);
     render(categoryFromLocation());
   });
   if (newsPage && window.location.hash === "#all") {

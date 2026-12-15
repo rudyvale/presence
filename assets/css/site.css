@@ -262,12 +262,6 @@ html .nav-search-link::after {
   font-weight: 600;
 }
 
-@media (min-width: 901px) and (max-width: 1024px) {
-  .nav__inner:has(.nav-account-link) .nav__links {
-    gap: 12px;
-  }
-}
-
 @media (max-width: 430px) {
   .nav__inner:has(.nav-account-link) .brand__word {
     display: none;
@@ -3497,7 +3491,7 @@ html .nav-search-link::after {
     min-height: 44px;
   }
 
-  .nav__links a:last-child {
+  .nav__links a:last-child:nth-child(odd) {
     grid-column: 1 / -1;
   }
 
@@ -4690,6 +4684,9 @@ button.bookmark { color: var(--muted); align-self: start; }
 @container masthead (width <= 1120px) or (width <= 70rem) {
   .nav-saved span { display: none; }
   .nav__inner:has(.nav-saved) .nav__cta { gap: 6px; }
+}
+@container masthead (width > max(900px, 56.25rem)) and (width <= max(1120px, 70rem)) {
+  .nav__inner:has(.nav-saved) .nav__links { gap: 18px; }
 }
 @container masthead (width > max(900px, 56.25rem)) and (width <= max(1050px, 65.625rem)) {
   .nav__inner:has(.nav-saved) { gap: 10px; }

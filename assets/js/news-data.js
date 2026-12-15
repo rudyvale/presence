@@ -14,7 +14,9 @@ window.PRESENCE_NEWS = [
     "thumbnail": "/assets/img/articles/2026-12-15_russia-shifts-crypto-tax-agent-role-to-exchanges-343ca50b51/thumbnail-636d57f0.webp",
     "backdrop": "/assets/img/articles/2026-12-15_russia-shifts-crypto-tax-agent-role-to-exchanges-343ca50b51/backdrop-636d57f0.webp",
     "preview": "/assets/img/articles/2026-12-15_russia-shifts-crypto-tax-agent-role-to-exchanges-343ca50b51/preview-b43a043114d3.webp",
-    "previewAlt": "Luminous doorways recede into the distance in front of a traveler."
+    "previewAlt": "Luminous doorways recede into the distance in front of a traveler.",
+    "publishedAt": 1797353767,
+    "searchTopics": "Exchanges Policy Stablecoins"
   },
   {
     "category": "crypto",
@@ -31,7 +33,9 @@ window.PRESENCE_NEWS = [
     "thumbnail": "/assets/img/articles/2026-12-15_ethereum-launches-hegot-devnet-to-test-quantum-resistant-security-e3b75f6606/thumbnail-72d01d32.webp",
     "backdrop": "/assets/img/articles/2026-12-15_ethereum-launches-hegot-devnet-to-test-quantum-resistant-security-e3b75f6606/backdrop-72d01d32.webp",
     "preview": "/assets/img/articles/2026-12-15_ethereum-launches-hegot-devnet-to-test-quantum-resistant-security-e3b75f6606/preview-ee4072b661da.webp",
-    "previewAlt": "A web of illuminated spheres connects distant points in the dark."
+    "previewAlt": "A web of illuminated spheres connects distant points in the dark.",
+    "publishedAt": 1797318112,
+    "searchTopics": "Ethereum Security Networks"
   },
   {
     "category": "crypto",
@@ -48,7 +52,9 @@ window.PRESENCE_NEWS = [
     "thumbnail": "/assets/img/articles/2026-12-14_coinbase-delists-mog-coin-amid-listing-standards-review-8698f26061/thumbnail-b2d73172.webp",
     "backdrop": "/assets/img/articles/2026-12-14_coinbase-delists-mog-coin-amid-listing-standards-review-8698f26061/backdrop-b2d73172.webp",
     "preview": "/assets/img/articles/2026-12-14_coinbase-delists-mog-coin-amid-listing-standards-review-8698f26061/preview-870ad928339d.webp",
-    "previewAlt": "An oversized eye watches a field of shifting parallel stripes."
+    "previewAlt": "An oversized eye watches a field of shifting parallel stripes.",
+    "publishedAt": 1797261438,
+    "searchTopics": "Coinbase Exchanges"
   },
   {
     "category": "crypto",
@@ -65,7 +71,9 @@ window.PRESENCE_NEWS = [
     "thumbnail": "/assets/img/articles/2026-12-14_binance-pay-launches-qr-code-payments-for-tourists-in-indonesia-5d8462d6ef/thumbnail-8783a47a.webp",
     "backdrop": "/assets/img/articles/2026-12-14_binance-pay-launches-qr-code-payments-for-tourists-in-indonesia-5d8462d6ef/backdrop-8783a47a.webp",
     "preview": "/assets/img/articles/2026-12-14_binance-pay-launches-qr-code-payments-for-tourists-in-indonesia-5d8462d6ef/preview-0c84f7616b1d.webp",
-    "previewAlt": "A glowing card is offered by a stylized hand."
+    "previewAlt": "A glowing card is offered by a stylized hand.",
+    "publishedAt": 1797252421,
+    "searchTopics": "Binance Payments"
   },
   {
     "category": "crypto",
@@ -82,7 +90,9 @@ window.PRESENCE_NEWS = [
     "thumbnail": "/assets/img/articles/2026-12-13_yu-xian-criticizes-ledger-over-shen-yu-s-recovery-of-37-2-million-bbc6ba1146/thumbnail-123b7833.webp",
     "backdrop": "/assets/img/articles/2026-12-13_yu-xian-criticizes-ledger-over-shen-yu-s-recovery-of-37-2-million-bbc6ba1146/backdrop-123b7833.webp",
     "preview": "/assets/img/articles/2026-12-13_yu-xian-criticizes-ledger-over-shen-yu-s-recovery-of-37-2-million-bbc6ba1146/preview-262497d832da.webp",
-    "previewAlt": "A pool of light falls across an open vault door."
+    "previewAlt": "A pool of light falls across an open vault door.",
+    "publishedAt": 1797178744,
+    "searchTopics": "Security"
   },
   {
     "category": "crypto",
@@ -99,7 +109,9 @@ window.PRESENCE_NEWS = [
     "thumbnail": "/assets/img/articles/2026-12-13_bitcoin-dips-below-47k-as-fed-hikes-rates-and-sec-proposes-custod-d2de33966a/thumbnail-fec5f01e.webp",
     "backdrop": "/assets/img/articles/2026-12-13_bitcoin-dips-below-47k-as-fed-hikes-rates-and-sec-proposes-custod-d2de33966a/backdrop-fec5f01e.webp",
     "preview": "/assets/img/articles/2026-12-13_bitcoin-dips-below-47k-as-fed-hikes-rates-and-sec-proposes-custod-d2de33966a/preview-c3aec454af32.webp",
-    "previewAlt": "A red sphere slips through a crack between two opposing cliffs."
+    "previewAlt": "A red sphere slips through a crack between two opposing cliffs.",
+    "publishedAt": 1797145231,
+    "searchTopics": "Bitcoin Policy"
   },
   {
     "category": "crypto",
@@ -116,7 +128,9 @@ window.PRESENCE_NEWS = [
     "thumbnail": "/assets/img/articles/2026-12-12_tangem-executes-first-quantum-safe-ethereum-transfer-without-bloc-2c633f0587/thumbnail-3af1c15e846c.webp",
     "backdrop": "/assets/img/articles/2026-12-12_tangem-executes-first-quantum-safe-ethereum-transfer-without-bloc-2c633f0587/backdrop-3af1c15e846c.webp",
     "preview": "/assets/img/articles/2026-12-12_tangem-executes-first-quantum-safe-ethereum-transfer-without-bloc-2c633f0587/preview-dd5e5e940049.webp",
-    "previewAlt": "A figure crosses a narrow bridge between two steep cliffs."
+    "previewAlt": "A figure crosses a narrow bridge between two steep cliffs.",
+    "publishedAt": 1797088551,
+    "searchTopics": "Ethereum Networks"
   },
   {
     "category": "crypto",
@@ -133,7 +147,9 @@ window.PRESENCE_NEWS = [
     "thumbnail": "/assets/img/articles/2026-12-12_figure-technology-solutions-launches-first-aaa-rated-on-chain-bon-5ba30515fd/thumbnail-fee829b1cca2.webp",
     "backdrop": "/assets/img/articles/2026-12-12_figure-technology-solutions-launches-first-aaa-rated-on-chain-bon-5ba30515fd/backdrop-fee829b1cca2.webp",
     "preview": "/assets/img/articles/2026-12-12_figure-technology-solutions-launches-first-aaa-rated-on-chain-bon-5ba30515fd/preview-4c237ea551da.webp",
-    "previewAlt": "Light falls between the pillars of a monumental building."
+    "previewAlt": "Light falls between the pillars of a monumental building.",
+    "publishedAt": 1797058907,
+    "searchTopics": "Tokenization"
   },
   {
     "category": "crypto",
@@ -150,7 +166,9 @@ window.PRESENCE_NEWS = [
     "thumbnail": "/assets/img/articles/2026-12-11_bnb-chain-resets-devnet-3-ahead-of-new-layer-1-rollout-35900583c1/thumbnail-5596cce9d606.webp",
     "backdrop": "/assets/img/articles/2026-12-11_bnb-chain-resets-devnet-3-ahead-of-new-layer-1-rollout-35900583c1/backdrop-5596cce9d606.webp",
     "preview": "/assets/img/articles/2026-12-11_bnb-chain-resets-devnet-3-ahead-of-new-layer-1-rollout-35900583c1/preview-70cbc10e2b9b.webp",
-    "previewAlt": "A luminous chip hovers above a patterned field."
+    "previewAlt": "A luminous chip hovers above a patterned field.",
+    "publishedAt": 1797001243,
+    "searchTopics": "BNB Chain Networks"
   },
   {
     "category": "crypto",
@@ -167,7 +185,9 @@ window.PRESENCE_NEWS = [
     "thumbnail": "/assets/img/articles/2026-12-11_remixpoint-authorizes-500-million-bitcoin-buy-amid-lending-strate-89750c6f2f/thumbnail-c7268ddb3670.webp",
     "backdrop": "/assets/img/articles/2026-12-11_remixpoint-authorizes-500-million-bitcoin-buy-amid-lending-strate-89750c6f2f/backdrop-c7268ddb3670.webp",
     "preview": "/assets/img/articles/2026-12-11_remixpoint-authorizes-500-million-bitcoin-buy-amid-lending-strate-89750c6f2f/preview-6249c040acf9.webp",
-    "previewAlt": "Colored spheres roll along parallel tracks, changing direction as they fall."
+    "previewAlt": "Colored spheres roll along parallel tracks, changing direction as they fall.",
+    "publishedAt": 1796972436,
+    "searchTopics": "Bitcoin Remixpoint"
   },
   {
     "category": "crypto",
@@ -184,7 +204,9 @@ window.PRESENCE_NEWS = [
     "thumbnail": "/assets/img/articles/2026-12-10_south-korea-unveils-ai-driven-cyber-strategy-to-combat-crypto-the-2c1b6ff211/thumbnail-09b9a0c7e241.webp",
     "backdrop": "/assets/img/articles/2026-12-10_south-korea-unveils-ai-driven-cyber-strategy-to-combat-crypto-the-2c1b6ff211/backdrop-09b9a0c7e241.webp",
     "preview": "/assets/img/articles/2026-12-10_south-korea-unveils-ai-driven-cyber-strategy-to-combat-crypto-the-2c1b6ff211/preview-c2ed262278ef.webp",
-    "previewAlt": "A lone figure shelters falling luminous droplets under an umbrella."
+    "previewAlt": "A lone figure shelters falling luminous droplets under an umbrella.",
+    "publishedAt": 1796914920,
+    "searchTopics": "Security AI"
   },
   {
     "category": "crypto",
@@ -201,7 +223,9 @@ window.PRESENCE_NEWS = [
     "thumbnail": "/assets/img/articles/2026-12-10_sui-mainnet-activates-quantum-resistant-signatures-without-fund-m-ace6ee2d42/thumbnail-13c8f455d710.webp",
     "backdrop": "/assets/img/articles/2026-12-10_sui-mainnet-activates-quantum-resistant-signatures-without-fund-m-ace6ee2d42/backdrop-13c8f455d710.webp",
     "preview": "/assets/img/articles/2026-12-10_sui-mainnet-activates-quantum-resistant-signatures-without-fund-m-ace6ee2d42/preview-6387313b26c8.webp",
-    "previewAlt": "Light pours through a giant keyhole in front of a small figure."
+    "previewAlt": "Light pours through a giant keyhole in front of a small figure.",
+    "publishedAt": 1796886094,
+    "searchTopics": "Networks"
   },
   {
     "category": "crypto",
@@ -218,7 +242,9 @@ window.PRESENCE_NEWS = [
     "thumbnail": "/assets/img/articles/2026-12-09_tether-to-invest-in-ethena-labs-for-stablecoin-expansion-7e4250748e/thumbnail-64a70505aeeb.webp",
     "backdrop": "/assets/img/articles/2026-12-09_tether-to-invest-in-ethena-labs-for-stablecoin-expansion-7e4250748e/backdrop-64a70505aeeb.webp",
     "preview": "/assets/img/articles/2026-12-09_tether-to-invest-in-ethena-labs-for-stablecoin-expansion-7e4250748e/preview-0fbb20594c01.webp",
-    "previewAlt": "A bright seed floats between two outstretched hands."
+    "previewAlt": "A bright seed floats between two outstretched hands.",
+    "publishedAt": 1796828425,
+    "searchTopics": "Tether Stablecoins DeFi Governance"
   },
   {
     "category": "crypto",
@@ -235,7 +261,9 @@ window.PRESENCE_NEWS = [
     "thumbnail": "/assets/img/articles/2026-12-09_argentine-trader-demands-refund-after-crypto-exchange-liquidates-60c425df7a/thumbnail-095262e40577.webp",
     "backdrop": "/assets/img/articles/2026-12-09_argentine-trader-demands-refund-after-crypto-exchange-liquidates-60c425df7a/backdrop-095262e40577.webp",
     "preview": "/assets/img/articles/2026-12-09_argentine-trader-demands-refund-after-crypto-exchange-liquidates-60c425df7a/preview-d89b74afd215.webp",
-    "previewAlt": "A figure balances on a tilted beam resting on a sphere."
+    "previewAlt": "A figure balances on a tilted beam resting on a sphere.",
+    "publishedAt": 1796799603,
+    "searchTopics": "Payments Exchanges Markets Bitcoin Tether Stablecoins"
   },
   {
     "category": "crypto",
@@ -252,7 +280,9 @@ window.PRESENCE_NEWS = [
     "thumbnail": "/assets/img/articles/2026-12-08_remixpoint-shifts-strategy-bitcoin-sales-opened-warrants-rejected-66e45c74ec/thumbnail-196394aebebd.webp",
     "backdrop": "/assets/img/articles/2026-12-08_remixpoint-shifts-strategy-bitcoin-sales-opened-warrants-rejected-66e45c74ec/backdrop-196394aebebd.webp",
     "preview": "/assets/img/articles/2026-12-08_remixpoint-shifts-strategy-bitcoin-sales-opened-warrants-rejected-66e45c74ec/preview-27cdd617597c.webp",
-    "previewAlt": "A small sailboat crosses rolling waves under a luminous sky."
+    "previewAlt": "A small sailboat crosses rolling waves under a luminous sky.",
+    "publishedAt": 1796744506,
+    "searchTopics": "Bitcoin Remixpoint"
   },
   {
     "category": "crypto",
@@ -269,7 +299,9 @@ window.PRESENCE_NEWS = [
     "thumbnail": "/assets/img/articles/2026-12-08_docsend-phishing-campaign-targets-ledger-and-trezor-users-c9814c7d61/thumbnail-56cbcf1948df.webp",
     "backdrop": "/assets/img/articles/2026-12-08_docsend-phishing-campaign-targets-ledger-and-trezor-users-c9814c7d61/backdrop-56cbcf1948df.webp",
     "preview": "/assets/img/articles/2026-12-08_docsend-phishing-campaign-targets-ledger-and-trezor-users-c9814c7d61/preview-a39433d08dc5.webp",
-    "previewAlt": "A wide-eyed figure studies a glowing phone."
+    "previewAlt": "A wide-eyed figure studies a glowing phone.",
+    "publishedAt": 1796713279,
+    "searchTopics": "Security"
   },
   {
     "category": "crypto",
@@ -286,7 +318,9 @@ window.PRESENCE_NEWS = [
     "thumbnail": "/assets/img/articles/2026-12-07_bitmine-approaches-5-ethereum-supply-target-amid-market-volatilit-dccc55056d/thumbnail-c4e8e41029f5.webp",
     "backdrop": "/assets/img/articles/2026-12-07_bitmine-approaches-5-ethereum-supply-target-amid-market-volatilit-dccc55056d/backdrop-c4e8e41029f5.webp",
     "preview": "/assets/img/articles/2026-12-07_bitmine-approaches-5-ethereum-supply-target-amid-market-volatilit-dccc55056d/preview-d348b5f3d6f5.webp",
-    "previewAlt": "A beam of light rises from a series of stepped towers."
+    "previewAlt": "A beam of light rises from a series of stepped towers.",
+    "publishedAt": 1796657165,
+    "searchTopics": "Ethereum Markets"
   },
   {
     "category": "crypto",
@@ -303,7 +337,9 @@ window.PRESENCE_NEWS = [
     "thumbnail": "/assets/img/articles/2026-12-07_wall-street-crypto-assets-face-massive-paper-losses-amid-security-74176e67cc/thumbnail-ecd60d676b05.webp",
     "backdrop": "/assets/img/articles/2026-12-07_wall-street-crypto-assets-face-massive-paper-losses-amid-security-74176e67cc/backdrop-ecd60d676b05.webp",
     "preview": "/assets/img/articles/2026-12-07_wall-street-crypto-assets-face-massive-paper-losses-amid-security-74176e67cc/preview-ef78698c801b.webp",
-    "previewAlt": "A crack divides a luminous sphere into two halves."
+    "previewAlt": "A crack divides a luminous sphere into two halves.",
+    "publishedAt": 1796626979,
+    "searchTopics": "Security Bitcoin"
   },
   {
     "category": "crypto",
@@ -320,7 +356,9 @@ window.PRESENCE_NEWS = [
     "thumbnail": "/assets/img/articles/2026-12-06_bitcoin-cash-out-rankings-wyoming-tops-index-as-california-lags-0e827a3478/thumbnail-b661b8c70e01.webp",
     "backdrop": "/assets/img/articles/2026-12-06_bitcoin-cash-out-rankings-wyoming-tops-index-as-california-lags-0e827a3478/backdrop-b661b8c70e01.webp",
     "preview": "/assets/img/articles/2026-12-06_bitcoin-cash-out-rankings-wyoming-tops-index-as-california-lags-0e827a3478/preview-673e35c4cfe8.webp",
-    "previewAlt": "A traveler stands at the opening between tall geometric walls."
+    "previewAlt": "A traveler stands at the opening between tall geometric walls.",
+    "publishedAt": 1796569281,
+    "searchTopics": "Bitcoin Policy"
   },
   {
     "category": "crypto",
@@ -337,7 +375,9 @@ window.PRESENCE_NEWS = [
     "thumbnail": "/assets/img/articles/2026-12-06_quantum-fears-shake-crypto-markets-more-than-banks-41eb8bf767/thumbnail-efad0b3e9492.webp",
     "backdrop": "/assets/img/articles/2026-12-06_quantum-fears-shake-crypto-markets-more-than-banks-41eb8bf767/backdrop-efad0b3e9492.webp",
     "preview": "/assets/img/articles/2026-12-06_quantum-fears-shake-crypto-markets-more-than-banks-41eb8bf767/preview-ef9886791c52.webp",
-    "previewAlt": "A bright crescent emerges above a small figure at dusk."
+    "previewAlt": "A bright crescent emerges above a small figure at dusk.",
+    "publishedAt": 1796540472,
+    "searchTopics": "Markets Bitcoin Security"
   },
   {
     "category": "crypto",
@@ -354,7 +394,9 @@ window.PRESENCE_NEWS = [
     "thumbnail": "/assets/img/articles/2026-12-05_mark-cuban-trims-crypto-stakes-amid-utility-critique-0cce69b0cf/thumbnail-6a2df889859b.webp",
     "backdrop": "/assets/img/articles/2026-12-05_mark-cuban-trims-crypto-stakes-amid-utility-critique-0cce69b0cf/backdrop-6a2df889859b.webp",
     "preview": "/assets/img/articles/2026-12-05_mark-cuban-trims-crypto-stakes-amid-utility-critique-0cce69b0cf/preview-6c322e6c3e82.webp",
-    "previewAlt": "An hourglass releases a thin stream of light."
+    "previewAlt": "An hourglass releases a thin stream of light.",
+    "publishedAt": 1796482998,
+    "searchTopics": "Markets"
   },
   {
     "category": "crypto",
@@ -371,7 +413,9 @@ window.PRESENCE_NEWS = [
     "thumbnail": "/assets/img/articles/2026-12-05_maverick-protocol-hit-by-suspected-180k-exploit-across-ethereum-a-7407e8a966/thumbnail-5761ae509933.webp",
     "backdrop": "/assets/img/articles/2026-12-05_maverick-protocol-hit-by-suspected-180k-exploit-across-ethereum-a-7407e8a966/backdrop-5761ae509933.webp",
     "preview": "/assets/img/articles/2026-12-05_maverick-protocol-hit-by-suspected-180k-exploit-across-ethereum-a-7407e8a966/preview-ec9026a37479.webp",
-    "previewAlt": "A floating mask hangs in front of a faceless silhouette."
+    "previewAlt": "A floating mask hangs in front of a faceless silhouette.",
+    "publishedAt": 1796454136,
+    "searchTopics": "Ethereum BNB Chain Security Networks DeFi Governance"
   },
   {
     "category": "crypto",
@@ -388,7 +432,9 @@ window.PRESENCE_NEWS = [
     "thumbnail": "/assets/img/articles/2026-12-04_polygon-labs-integrates-base-network-into-open-money-stack-for-cr-9237798a5e/thumbnail-eb6ed1fb2df5.webp",
     "backdrop": "/assets/img/articles/2026-12-04_polygon-labs-integrates-base-network-into-open-money-stack-for-cr-9237798a5e/backdrop-eb6ed1fb2df5.webp",
     "preview": "/assets/img/articles/2026-12-04_polygon-labs-integrates-base-network-into-open-money-stack-for-cr-9237798a5e/preview-eab42e42c16a.webp",
-    "previewAlt": "A web of illuminated spheres connects distant points in the dark."
+    "previewAlt": "A web of illuminated spheres connects distant points in the dark.",
+    "publishedAt": 1796396491,
+    "searchTopics": "Payments Networks Coinbase Stablecoins"
   },
   {
     "category": "crypto",
@@ -405,7 +451,9 @@ window.PRESENCE_NEWS = [
     "thumbnail": "/assets/img/articles/2026-12-04_openai-halts-crypto-research-amid-quantum-threat-fears-abc44633bc/thumbnail-630fa60bb13b.webp",
     "backdrop": "/assets/img/articles/2026-12-04_openai-halts-crypto-research-amid-quantum-threat-fears-abc44633bc/backdrop-630fa60bb13b.webp",
     "preview": "/assets/img/articles/2026-12-04_openai-halts-crypto-research-amid-quantum-threat-fears-abc44633bc/preview-52e2f9f66689.webp",
-    "previewAlt": "An oversized eye watches a field of shifting parallel stripes."
+    "previewAlt": "An oversized eye watches a field of shifting parallel stripes.",
+    "publishedAt": 1796367651,
+    "searchTopics": "OpenAI Bitcoin Ethereum Security AI"
   },
   {
     "category": "crypto",
@@ -422,7 +470,9 @@ window.PRESENCE_NEWS = [
     "thumbnail": "/assets/img/articles/2026-12-03_apechain-network-halted-following-massive-yield-mechanism-exploit-eb612d11a2/thumbnail-f8347d671986.webp",
     "backdrop": "/assets/img/articles/2026-12-03_apechain-network-halted-following-massive-yield-mechanism-exploit-eb612d11a2/backdrop-f8347d671986.webp",
     "preview": "/assets/img/articles/2026-12-03_apechain-network-halted-following-massive-yield-mechanism-exploit-eb612d11a2/preview-3b0eae0775a0.webp",
-    "previewAlt": "An illuminated sphere waits at a barrier between massive pillars."
+    "previewAlt": "An illuminated sphere waits at a barrier between massive pillars.",
+    "publishedAt": 1796310166,
+    "searchTopics": "Security Networks Ethereum"
   },
   {
     "category": "crypto",
@@ -439,7 +489,9 @@ window.PRESENCE_NEWS = [
     "thumbnail": "/assets/img/articles/2026-12-03_hong-kong-advances-licensing-bill-for-four-new-crypto-service-cat-e2f86041b5/thumbnail-fb8601bf5d49.webp",
     "backdrop": "/assets/img/articles/2026-12-03_hong-kong-advances-licensing-bill-for-four-new-crypto-service-cat-e2f86041b5/backdrop-fb8601bf5d49.webp",
     "preview": "/assets/img/articles/2026-12-03_hong-kong-advances-licensing-bill-for-four-new-crypto-service-cat-e2f86041b5/preview-bc8f0adf670d.webp",
-    "previewAlt": "Small figures stand on opposite sides of a giant voting box."
+    "previewAlt": "Small figures stand on opposite sides of a giant voting box.",
+    "publishedAt": 1796281363,
+    "searchTopics": "Policy"
   },
   {
     "category": "crypto",
@@ -456,7 +508,9 @@ window.PRESENCE_NEWS = [
     "thumbnail": "/assets/img/articles/2026-12-02_binance-lists-monad-with-marketing-fund-and-seed-tag-restrictions-da66596e29/thumbnail-2cf8347f86a9.webp",
     "backdrop": "/assets/img/articles/2026-12-02_binance-lists-monad-with-marketing-fund-and-seed-tag-restrictions-da66596e29/backdrop-2cf8347f86a9.webp",
     "preview": "/assets/img/articles/2026-12-02_binance-lists-monad-with-marketing-fund-and-seed-tag-restrictions-da66596e29/preview-5dc26217ee18.webp",
-    "previewAlt": "A green shoot unfurls between colorful hills."
+    "previewAlt": "A green shoot unfurls between colorful hills.",
+    "publishedAt": 1796223636,
+    "searchTopics": "Binance Exchanges"
   },
   {
     "category": "crypto",
@@ -473,7 +527,9 @@ window.PRESENCE_NEWS = [
     "thumbnail": "/assets/img/articles/2026-12-02_putin-targets-crypto-taxation-as-russian-market-expands-6910854743/thumbnail-c994037ac26e.webp",
     "backdrop": "/assets/img/articles/2026-12-02_putin-targets-crypto-taxation-as-russian-market-expands-6910854743/backdrop-c994037ac26e.webp",
     "preview": "/assets/img/articles/2026-12-02_putin-targets-crypto-taxation-as-russian-market-expands-6910854743/preview-18ecec674276.webp",
-    "previewAlt": "Light falls between the pillars of a monumental building."
+    "previewAlt": "Light falls between the pillars of a monumental building.",
+    "publishedAt": 1796194809,
+    "searchTopics": "Policy Markets"
   },
   {
     "category": "crypto",
@@ -490,7 +546,9 @@ window.PRESENCE_NEWS = [
     "thumbnail": "/assets/img/articles/2026-12-01_sberbank-launches-regulated-crypto-pilot-in-russia-173f9c6b97/thumbnail-b88b13513b2a.webp",
     "backdrop": "/assets/img/articles/2026-12-01_sberbank-launches-regulated-crypto-pilot-in-russia-173f9c6b97/backdrop-b88b13513b2a.webp",
     "preview": "/assets/img/articles/2026-12-01_sberbank-launches-regulated-crypto-pilot-in-russia-173f9c6b97/preview-14604467faf1.webp",
-    "previewAlt": "Luminous doorways recede into the distance in front of a traveler."
+    "previewAlt": "Luminous doorways recede into the distance in front of a traveler.",
+    "publishedAt": 1796137296,
+    "searchTopics": "Policy Bitcoin Ethereum Exchanges"
   },
   {
     "category": "crypto",
@@ -507,7 +565,9 @@ window.PRESENCE_NEWS = [
     "thumbnail": "/assets/img/articles/2026-12-01_bitcoin-traders-seek-stability-above-62-200-amid-record-etf-outfl-3aeca330c3/thumbnail-10888187bf89.webp",
     "backdrop": "/assets/img/articles/2026-12-01_bitcoin-traders-seek-stability-above-62-200-amid-record-etf-outfl-3aeca330c3/backdrop-10888187bf89.webp",
     "preview": "/assets/img/articles/2026-12-01_bitcoin-traders-seek-stability-above-62-200-amid-record-etf-outfl-3aeca330c3/preview-a34911d3ae94.webp",
-    "previewAlt": "A figure balances on a tilted beam resting on a sphere."
+    "previewAlt": "A figure balances on a tilted beam resting on a sphere.",
+    "publishedAt": 1796108485,
+    "searchTopics": "Bitcoin Markets"
   },
   {
     "category": "crypto",
@@ -524,7 +584,9 @@ window.PRESENCE_NEWS = [
     "thumbnail": "/assets/img/articles/2026-11-30_hyperliquid-rally-etf-inclusion-and-buybacks-drive-price-surge-17660dabcb/thumbnail-080529dfe0e5.webp",
     "backdrop": "/assets/img/articles/2026-11-30_hyperliquid-rally-etf-inclusion-and-buybacks-drive-price-surge-17660dabcb/backdrop-080529dfe0e5.webp",
     "preview": "/assets/img/articles/2026-11-30_hyperliquid-rally-etf-inclusion-and-buybacks-drive-price-surge-17660dabcb/preview-efb56bdfc9ad.webp",
-    "previewAlt": "A lone figure climbs a suspended staircase toward a bright sun."
+    "previewAlt": "A lone figure climbs a suspended staircase toward a bright sun.",
+    "publishedAt": 1796050829,
+    "searchTopics": "DeFi Markets"
   },
   {
     "category": "crypto",
@@ -541,7 +603,9 @@ window.PRESENCE_NEWS = [
     "thumbnail": "/assets/img/articles/2026-11-30_atoshi-bridge-drained-of-201m-tokens-following-developer-phishing-18675c267b/thumbnail-58737acbf35f.webp",
     "backdrop": "/assets/img/articles/2026-11-30_atoshi-bridge-drained-of-201m-tokens-following-developer-phishing-18675c267b/backdrop-58737acbf35f.webp",
     "preview": "/assets/img/articles/2026-11-30_atoshi-bridge-drained-of-201m-tokens-following-developer-phishing-18675c267b/preview-a1a73c43e196.webp",
-    "previewAlt": "A red sphere slips through a crack between two opposing cliffs."
+    "previewAlt": "A red sphere slips through a crack between two opposing cliffs.",
+    "publishedAt": 1796022175,
+    "searchTopics": "Security Software"
   },
   {
     "category": "crypto",
@@ -558,7 +622,9 @@ window.PRESENCE_NEWS = [
     "thumbnail": "/assets/img/articles/2026-11-29_tether-increases-bitdeer-stake-amid-revenue-surge-and-share-price-34bfcadfd8/thumbnail-9cba8c15bdf6.webp",
     "backdrop": "/assets/img/articles/2026-11-29_tether-increases-bitdeer-stake-amid-revenue-surge-and-share-price-34bfcadfd8/backdrop-9cba8c15bdf6.webp",
     "preview": "/assets/img/articles/2026-11-29_tether-increases-bitdeer-stake-amid-revenue-surge-and-share-price-34bfcadfd8/preview-6534fc559906.webp",
-    "previewAlt": "A ribbon of light links two distant towers."
+    "previewAlt": "A ribbon of light links two distant towers.",
+    "publishedAt": 1795964518,
+    "searchTopics": "Tether Markets"
   },
   {
     "category": "crypto",
@@ -575,7 +641,9 @@ window.PRESENCE_NEWS = [
     "thumbnail": "/assets/img/articles/2026-11-29_esma-to-launch-automated-crypto-register-by-mid-2027-ee591c45c4/thumbnail-e9ce9b8b1f1b.webp",
     "backdrop": "/assets/img/articles/2026-11-29_esma-to-launch-automated-crypto-register-by-mid-2027-ee591c45c4/backdrop-e9ce9b8b1f1b.webp",
     "preview": "/assets/img/articles/2026-11-29_esma-to-launch-automated-crypto-register-by-mid-2027-ee591c45c4/preview-d2c48e65ffd1.webp",
-    "previewAlt": "A reader walks across the pages of a vast open book."
+    "previewAlt": "A reader walks across the pages of a vast open book.",
+    "publishedAt": 1795935680,
+    "searchTopics": "Policy"
   },
   {
     "category": "crypto",
@@ -592,7 +660,9 @@ window.PRESENCE_NEWS = [
     "thumbnail": "/assets/img/articles/2026-11-28_bitcoin-etfs-hit-record-outflows-as-borrowers-slash-debt-6cad785c4f/thumbnail-9b3163d914a5.webp",
     "backdrop": "/assets/img/articles/2026-11-28_bitcoin-etfs-hit-record-outflows-as-borrowers-slash-debt-6cad785c4f/backdrop-9b3163d914a5.webp",
     "preview": "/assets/img/articles/2026-11-28_bitcoin-etfs-hit-record-outflows-as-borrowers-slash-debt-6cad785c4f/preview-504f49656f21.webp",
-    "previewAlt": "An hourglass releases a thin stream of light."
+    "previewAlt": "An hourglass releases a thin stream of light.",
+    "publishedAt": 1795878193,
+    "searchTopics": "Bitcoin Markets"
   },
   {
     "category": "crypto",
@@ -609,7 +679,9 @@ window.PRESENCE_NEWS = [
     "thumbnail": "/assets/img/articles/2026-11-28_bitcoin-recovery-threatened-by-stablecoin-liquidity-drop-3fb2186b31/thumbnail-c2fd2db9fb70.webp",
     "backdrop": "/assets/img/articles/2026-11-28_bitcoin-recovery-threatened-by-stablecoin-liquidity-drop-3fb2186b31/backdrop-c2fd2db9fb70.webp",
     "preview": "/assets/img/articles/2026-11-28_bitcoin-recovery-threatened-by-stablecoin-liquidity-drop-3fb2186b31/preview-2e7c799d984b.webp",
-    "previewAlt": "A small sailboat crosses rolling waves under a luminous sky."
+    "previewAlt": "A small sailboat crosses rolling waves under a luminous sky.",
+    "publishedAt": 1795849352,
+    "searchTopics": "Bitcoin Stablecoins"
   },
   {
     "category": "crypto",
@@ -626,7 +698,9 @@ window.PRESENCE_NEWS = [
     "thumbnail": "/assets/img/articles/2026-11-27_binance-recruits-capital-markets-experts-for-on-chain-ipo-expansi-1790b6a3e1/thumbnail-ee2cd2ee3fd3.webp",
     "backdrop": "/assets/img/articles/2026-11-27_binance-recruits-capital-markets-experts-for-on-chain-ipo-expansi-1790b6a3e1/backdrop-ee2cd2ee3fd3.webp",
     "preview": "/assets/img/articles/2026-11-27_binance-recruits-capital-markets-experts-for-on-chain-ipo-expansi-1790b6a3e1/preview-58e67dff6033.webp",
-    "previewAlt": "Three silhouettes in contrasting colors look in the same direction."
+    "previewAlt": "Three silhouettes in contrasting colors look in the same direction.",
+    "publishedAt": 1795815128,
+    "searchTopics": "Binance Markets Tokenization"
   },
   {
     "category": "crypto",
@@ -643,7 +717,9 @@ window.PRESENCE_NEWS = [
     "thumbnail": "/assets/img/articles/2026-11-27_binance-restarts-withdrawals-following-6-34-billion-hack-f8cd342589/thumbnail-5b2eb8b94adc.webp",
     "backdrop": "/assets/img/articles/2026-11-27_binance-restarts-withdrawals-following-6-34-billion-hack-f8cd342589/backdrop-5b2eb8b94adc.webp",
     "preview": "/assets/img/articles/2026-11-27_binance-restarts-withdrawals-following-6-34-billion-hack-f8cd342589/preview-93c2e505c31f.webp",
-    "previewAlt": "A pool of light falls across an open vault door."
+    "previewAlt": "A pool of light falls across an open vault door.",
+    "publishedAt": 1795808861,
+    "searchTopics": "Binance Security"
   },
   {
     "category": "crypto",
@@ -660,7 +736,9 @@ window.PRESENCE_NEWS = [
     "thumbnail": "/assets/img/articles/2026-11-24_0g-foundation-faces-disclosure-scrutiny-after-upbit-warning-9c8dbaaa22/thumbnail-1b628ea322a3.webp",
     "backdrop": "/assets/img/articles/2026-11-24_0g-foundation-faces-disclosure-scrutiny-after-upbit-warning-9c8dbaaa22/backdrop-1b628ea322a3.webp",
     "preview": "/assets/img/articles/2026-11-24_0g-foundation-faces-disclosure-scrutiny-after-upbit-warning-9c8dbaaa22/preview-32e1d91f1445.webp",
-    "previewAlt": "A large lens reveals a small figure on the horizon."
+    "previewAlt": "A large lens reveals a small figure on the horizon.",
+    "publishedAt": 1795532538,
+    "searchTopics": "Exchanges"
   },
   {
     "category": "crypto",
@@ -677,7 +755,9 @@ window.PRESENCE_NEWS = [
     "thumbnail": "/assets/img/articles/2026-11-24_crypto-wallets-drained-trezor-and-exodus-victims-report-600k-thef-7115e3dfad/thumbnail-d02700fc6b1c.webp",
     "backdrop": "/assets/img/articles/2026-11-24_crypto-wallets-drained-trezor-and-exodus-victims-report-600k-thef-7115e3dfad/backdrop-d02700fc6b1c.webp",
     "preview": "/assets/img/articles/2026-11-24_crypto-wallets-drained-trezor-and-exodus-victims-report-600k-thef-7115e3dfad/preview-a941812ce924.webp",
-    "previewAlt": "A dandelion scatters luminous seeds across the sky."
+    "previewAlt": "A dandelion scatters luminous seeds across the sky.",
+    "publishedAt": 1795503677,
+    "searchTopics": "Security"
   },
   {
     "category": "crypto",
@@ -694,7 +774,9 @@ window.PRESENCE_NEWS = [
     "thumbnail": "/assets/img/articles/2026-11-23_clapp-crypto-card-enables-direct-stablecoin-spending-b9a4be6545/thumbnail-c4e4c37a851f.webp",
     "backdrop": "/assets/img/articles/2026-11-23_clapp-crypto-card-enables-direct-stablecoin-spending-b9a4be6545/backdrop-c4e4c37a851f.webp",
     "preview": "/assets/img/articles/2026-11-23_clapp-crypto-card-enables-direct-stablecoin-spending-b9a4be6545/preview-bd7e94df333c.webp",
-    "previewAlt": "A glowing card is offered by a stylized hand."
+    "previewAlt": "A glowing card is offered by a stylized hand.",
+    "publishedAt": 1795447088,
+    "searchTopics": "Payments Stablecoins Tether"
   },
   {
     "category": "crypto",
@@ -711,7 +793,9 @@ window.PRESENCE_NEWS = [
     "thumbnail": "/assets/img/articles/2026-11-23_ecb-opens-appia-initiative-for-tokenized-deposit-and-securities-t-7b28fe0bbe/thumbnail-69ed732f6d8f.webp",
     "backdrop": "/assets/img/articles/2026-11-23_ecb-opens-appia-initiative-for-tokenized-deposit-and-securities-t-7b28fe0bbe/backdrop-69ed732f6d8f.webp",
     "preview": "/assets/img/articles/2026-11-23_ecb-opens-appia-initiative-for-tokenized-deposit-and-securities-t-7b28fe0bbe/preview-dac804248eeb.webp",
-    "previewAlt": "A figure crosses a narrow bridge between two steep cliffs."
+    "previewAlt": "A figure crosses a narrow bridge between two steep cliffs.",
+    "publishedAt": 1795417348,
+    "searchTopics": "Tokenization"
   },
   {
     "category": "crypto",
@@ -728,7 +812,9 @@ window.PRESENCE_NEWS = [
     "thumbnail": "/assets/img/articles/2026-11-22_moldyroost-campaign-exploits-iphones-to-steal-crypto-wallets-acro-748ce36ee4/thumbnail-1690d911f861.webp",
     "backdrop": "/assets/img/articles/2026-11-22_moldyroost-campaign-exploits-iphones-to-steal-crypto-wallets-acro-748ce36ee4/backdrop-1690d911f861.webp",
     "preview": "/assets/img/articles/2026-11-22_moldyroost-campaign-exploits-iphones-to-steal-crypto-wallets-acro-748ce36ee4/preview-3166cd376ff2.webp",
-    "previewAlt": "Light pours through a giant keyhole in front of a small figure."
+    "previewAlt": "Light pours through a giant keyhole in front of a small figure.",
+    "publishedAt": 1795364531,
+    "searchTopics": "Security"
   },
   {
     "category": "crypto",
@@ -745,7 +831,9 @@ window.PRESENCE_NEWS = [
     "thumbnail": "/assets/img/articles/2026-11-22_ethereum-surges-as-nft-market-hits-33m-weekly-high-c059ac5a33/thumbnail-857af917d778.webp",
     "backdrop": "/assets/img/articles/2026-11-22_ethereum-surges-as-nft-market-hits-33m-weekly-high-c059ac5a33/backdrop-857af917d778.webp",
     "preview": "/assets/img/articles/2026-11-22_ethereum-surges-as-nft-market-hits-33m-weekly-high-c059ac5a33/preview-24beedeb32ab.webp",
-    "previewAlt": "A dandelion scatters luminous seeds across the sky."
+    "previewAlt": "A dandelion scatters luminous seeds across the sky.",
+    "publishedAt": 1795330914,
+    "searchTopics": "Ethereum NFTs Markets Bitcoin"
   },
   {
     "category": "crypto",
@@ -762,7 +850,9 @@ window.PRESENCE_NEWS = [
     "thumbnail": "/assets/img/articles/2026-11-21_hong-kong-bill-penalizes-fake-crypto-license-claims-b4d20225c7/thumbnail-7f913376fbe9.webp",
     "backdrop": "/assets/img/articles/2026-11-21_hong-kong-bill-penalizes-fake-crypto-license-claims-b4d20225c7/backdrop-7f913376fbe9.webp",
     "preview": "/assets/img/articles/2026-11-21_hong-kong-bill-penalizes-fake-crypto-license-claims-b4d20225c7/preview-4c76df8ad809.webp",
-    "previewAlt": "A floating mask hangs in front of a faceless silhouette."
+    "previewAlt": "A floating mask hangs in front of a faceless silhouette.",
+    "publishedAt": 1795273251,
+    "searchTopics": "Policy"
   },
   {
     "category": "crypto",
@@ -779,7 +869,9 @@ window.PRESENCE_NEWS = [
     "thumbnail": "/assets/img/articles/2026-11-21_solana-retreats-amid-etf-inflow-reversal-8443798358/thumbnail-97fd95818e43.webp",
     "backdrop": "/assets/img/articles/2026-11-21_solana-retreats-amid-etf-inflow-reversal-8443798358/backdrop-97fd95818e43.webp",
     "preview": "/assets/img/articles/2026-11-21_solana-retreats-amid-etf-inflow-reversal-8443798358/preview-381ae49fe191.webp",
-    "previewAlt": "A silhouette and its reflection meet over the surface of the water."
+    "previewAlt": "A silhouette and its reflection meet over the surface of the water.",
+    "publishedAt": 1795244592,
+    "searchTopics": "Solana Markets"
   },
   {
     "category": "crypto",
@@ -796,7 +888,9 @@ window.PRESENCE_NEWS = [
     "thumbnail": "/assets/img/articles/2026-11-20_deribit-restarts-trading-following-scheduled-patch-and-market-dis-b4e4472b3a/thumbnail-a624f3ba40c7.webp",
     "backdrop": "/assets/img/articles/2026-11-20_deribit-restarts-trading-following-scheduled-patch-and-market-dis-b4e4472b3a/backdrop-a624f3ba40c7.webp",
     "preview": "/assets/img/articles/2026-11-20_deribit-restarts-trading-following-scheduled-patch-and-market-dis-b4e4472b3a/preview-a20f1b78b81c.webp",
-    "previewAlt": "A luminous chip hovers above a patterned field."
+    "previewAlt": "A luminous chip hovers above a patterned field.",
+    "publishedAt": 1795201007,
+    "searchTopics": "Exchanges Markets Security"
   },
   {
     "category": "crypto",
@@ -813,7 +907,9 @@ window.PRESENCE_NEWS = [
     "thumbnail": "/assets/img/articles/2026-11-20_solana-tokenized-equities-surge-past-1-billion-mark-amid-institut-8fdee36847/thumbnail-3d5172a1c5d0.webp",
     "backdrop": "/assets/img/articles/2026-11-20_solana-tokenized-equities-surge-past-1-billion-mark-amid-institut-8fdee36847/backdrop-3d5172a1c5d0.webp",
     "preview": "/assets/img/articles/2026-11-20_solana-tokenized-equities-surge-past-1-billion-mark-amid-institut-8fdee36847/preview-f8265e24dbcc.webp",
-    "previewAlt": "A beam of light rises from a series of stepped towers."
+    "previewAlt": "A beam of light rises from a series of stepped towers.",
+    "publishedAt": 1795158093,
+    "searchTopics": "Solana Tokenization Securitize"
   },
   {
     "category": "crypto",
@@ -830,7 +926,9 @@ window.PRESENCE_NEWS = [
     "thumbnail": "/assets/img/articles/2026-11-19_russia-authorizes-30-crypto-firms-as-eu-prepares-sanctions-b82bcfbe19/thumbnail-c20ad5d9f9d1.webp",
     "backdrop": "/assets/img/articles/2026-11-19_russia-authorizes-30-crypto-firms-as-eu-prepares-sanctions-b82bcfbe19/backdrop-c20ad5d9f9d1.webp",
     "preview": "/assets/img/articles/2026-11-19_russia-authorizes-30-crypto-firms-as-eu-prepares-sanctions-b82bcfbe19/preview-628c243f675b.webp",
-    "previewAlt": "An illuminated sphere waits at a barrier between massive pillars."
+    "previewAlt": "An illuminated sphere waits at a barrier between massive pillars.",
+    "publishedAt": 1795100579,
+    "searchTopics": "Policy"
   },
   {
     "category": "crypto",
@@ -847,7 +945,9 @@ window.PRESENCE_NEWS = [
     "thumbnail": "/assets/img/articles/2026-11-19_stablecoin-reserves-plummet-16-billion-amid-bitcoin-slump-c290609a62/thumbnail-3d975a029b47.webp",
     "backdrop": "/assets/img/articles/2026-11-19_stablecoin-reserves-plummet-16-billion-amid-bitcoin-slump-c290609a62/backdrop-3d975a029b47.webp",
     "preview": "/assets/img/articles/2026-11-19_stablecoin-reserves-plummet-16-billion-amid-bitcoin-slump-c290609a62/preview-9249c26405bc.webp",
-    "previewAlt": "A red sphere slips through a crack between two opposing cliffs."
+    "previewAlt": "A red sphere slips through a crack between two opposing cliffs.",
+    "publishedAt": 1795071742,
+    "searchTopics": "Bitcoin Stablecoins"
   },
   {
     "category": "crypto",
@@ -864,7 +964,9 @@ window.PRESENCE_NEWS = [
     "thumbnail": "/assets/img/articles/2026-11-18_coinbase-unveils-chatgpt-trading-plugin-with-mandatory-user-appro-a8f2fcd0b0/thumbnail-f7528bae89e1.webp",
     "backdrop": "/assets/img/articles/2026-11-18_coinbase-unveils-chatgpt-trading-plugin-with-mandatory-user-appro-a8f2fcd0b0/backdrop-f7528bae89e1.webp",
     "preview": "/assets/img/articles/2026-11-18_coinbase-unveils-chatgpt-trading-plugin-with-mandatory-user-appro-a8f2fcd0b0/preview-609fb5ca86bd.webp",
-    "previewAlt": "An illuminated constellation extends from a face in profile."
+    "previewAlt": "An illuminated constellation extends from a face in profile.",
+    "publishedAt": 1795014062,
+    "searchTopics": "Coinbase OpenAI AI Markets"
   },
   {
     "category": "crypto",
@@ -881,7 +983,9 @@ window.PRESENCE_NEWS = [
     "thumbnail": "/assets/img/articles/2026-11-18_monero-fcmp-upgrade-passes-zksecurity-audit-with-no-critical-flaw-436b36f7f2/thumbnail-e6c2d92330c4.webp",
     "backdrop": "/assets/img/articles/2026-11-18_monero-fcmp-upgrade-passes-zksecurity-audit-with-no-critical-flaw-436b36f7f2/backdrop-e6c2d92330c4.webp",
     "preview": "/assets/img/articles/2026-11-18_monero-fcmp-upgrade-passes-zksecurity-audit-with-no-critical-flaw-436b36f7f2/preview-8fd244c5392e.webp",
-    "previewAlt": "A pool of light falls across an open vault door."
+    "previewAlt": "A pool of light falls across an open vault door.",
+    "publishedAt": 1794985229,
+    "searchTopics": "Monero Networks Security"
   },
   {
     "category": "crypto",
@@ -898,7 +1002,9 @@ window.PRESENCE_NEWS = [
     "thumbnail": "/assets/img/articles/2026-11-17_intesa-sanpaolo-shifts-crypto-strategy-boosting-xrp-and-solana-wh-26fd855619/thumbnail-a1a40219f978.webp",
     "backdrop": "/assets/img/articles/2026-11-17_intesa-sanpaolo-shifts-crypto-strategy-boosting-xrp-and-solana-wh-26fd855619/backdrop-a1a40219f978.webp",
     "preview": "/assets/img/articles/2026-11-17_intesa-sanpaolo-shifts-crypto-strategy-boosting-xrp-and-solana-wh-26fd855619/preview-016658548682.webp",
-    "previewAlt": "Colored spheres roll along parallel tracks, changing direction as they fall."
+    "previewAlt": "Colored spheres roll along parallel tracks, changing direction as they fall.",
+    "publishedAt": 1794927777,
+    "searchTopics": "Bitcoin Solana XRP Ethereum"
   },
   {
     "category": "crypto",
@@ -915,7 +1021,9 @@ window.PRESENCE_NEWS = [
     "thumbnail": "/assets/img/articles/2026-11-17_solmate-unveils-ai-gpu-service-on-solana-amid-corporate-restructu-6a80316ceb/thumbnail-6fb81ddf334c.webp",
     "backdrop": "/assets/img/articles/2026-11-17_solmate-unveils-ai-gpu-service-on-solana-amid-corporate-restructu-6a80316ceb/backdrop-6fb81ddf334c.webp",
     "preview": "/assets/img/articles/2026-11-17_solmate-unveils-ai-gpu-service-on-solana-amid-corporate-restructu-6a80316ceb/preview-c72ef3154a10.webp",
-    "previewAlt": "A luminous chip hovers above a patterned field."
+    "previewAlt": "A luminous chip hovers above a patterned field.",
+    "publishedAt": 1794898922,
+    "searchTopics": "Solana AI Stablecoins"
   },
   {
     "category": "crypto",
@@ -932,7 +1040,9 @@ window.PRESENCE_NEWS = [
     "thumbnail": "/assets/img/articles/2026-11-16_california-voters-enact-constitutional-ban-on-new-wealth-taxes-9cb1af2781/thumbnail-ddc42d2bb892.webp",
     "backdrop": "/assets/img/articles/2026-11-16_california-voters-enact-constitutional-ban-on-new-wealth-taxes-9cb1af2781/backdrop-ddc42d2bb892.webp",
     "preview": "/assets/img/articles/2026-11-16_california-voters-enact-constitutional-ban-on-new-wealth-taxes-9cb1af2781/preview-c39e559733a7.webp",
-    "previewAlt": "Small figures stand on opposite sides of a giant voting box."
+    "previewAlt": "Small figures stand on opposite sides of a giant voting box.",
+    "publishedAt": 1794841268,
+    "searchTopics": "Policy"
   },
   {
     "category": "crypto",
@@ -949,7 +1059,9 @@ window.PRESENCE_NEWS = [
     "thumbnail": "/assets/img/articles/2026-11-16_ethereum-draft-introduces-shared-payment-model-for-batch-proofs-a506ff16c1/thumbnail-0ca1b0dff1fd.webp",
     "backdrop": "/assets/img/articles/2026-11-16_ethereum-draft-introduces-shared-payment-model-for-batch-proofs-a506ff16c1/backdrop-0ca1b0dff1fd.webp",
     "preview": "/assets/img/articles/2026-11-16_ethereum-draft-introduces-shared-payment-model-for-batch-proofs-a506ff16c1/preview-966eed4294df.webp",
-    "previewAlt": "Glowing transparent layers stack above a dark landscape."
+    "previewAlt": "Glowing transparent layers stack above a dark landscape.",
+    "publishedAt": 1794812419,
+    "searchTopics": "Ethereum Payments"
   },
   {
     "category": "crypto",
@@ -966,7 +1078,9 @@ window.PRESENCE_NEWS = [
     "thumbnail": "/assets/img/articles/2026-11-15_house-oversight-committee-pushes-for-ban-on-official-prediction-m-8f47cbb730/thumbnail-6dbbe3e1616c.webp",
     "backdrop": "/assets/img/articles/2026-11-15_house-oversight-committee-pushes-for-ban-on-official-prediction-m-8f47cbb730/backdrop-6dbbe3e1616c.webp",
     "preview": "/assets/img/articles/2026-11-15_house-oversight-committee-pushes-for-ban-on-official-prediction-m-8f47cbb730/preview-7e1910e73a48.webp",
-    "previewAlt": "Light falls between the pillars of a monumental building."
+    "previewAlt": "Light falls between the pillars of a monumental building.",
+    "publishedAt": 1794754925,
+    "searchTopics": "Prediction markets Markets Policy"
   },
   {
     "category": "crypto",
@@ -983,7 +1097,9 @@ window.PRESENCE_NEWS = [
     "thumbnail": "/assets/img/articles/2026-11-15_crypto-etfs-face-1-53-billion-weekly-exodus-as-bitcoin-drains-lea-196f4f49e8/thumbnail-0cff7ec8c061.webp",
     "backdrop": "/assets/img/articles/2026-11-15_crypto-etfs-face-1-53-billion-weekly-exodus-as-bitcoin-drains-lea-196f4f49e8/backdrop-0cff7ec8c061.webp",
     "preview": "/assets/img/articles/2026-11-15_crypto-etfs-face-1-53-billion-weekly-exodus-as-bitcoin-drains-lea-196f4f49e8/preview-4a6362874ad8.webp",
-    "previewAlt": "An hourglass releases a thin stream of light."
+    "previewAlt": "An hourglass releases a thin stream of light.",
+    "publishedAt": 1794726113,
+    "searchTopics": "Bitcoin Markets Ethereum Solana DeFi"
   },
   {
     "category": "crypto",
@@ -1000,7 +1116,9 @@ window.PRESENCE_NEWS = [
     "thumbnail": "/assets/img/articles/2026-11-14_monero-miners-target-exposed-sql-servers-via-weak-credentials-5feb92dcd8/thumbnail-ee1ee68142d5.webp",
     "backdrop": "/assets/img/articles/2026-11-14_monero-miners-target-exposed-sql-servers-via-weak-credentials-5feb92dcd8/backdrop-ee1ee68142d5.webp",
     "preview": "/assets/img/articles/2026-11-14_monero-miners-target-exposed-sql-servers-via-weak-credentials-5feb92dcd8/preview-a03094981fdb.webp",
-    "previewAlt": "Light pours through a giant keyhole in front of a small figure."
+    "previewAlt": "Light pours through a giant keyhole in front of a small figure.",
+    "publishedAt": 1794668432,
+    "searchTopics": "Monero"
   },
   {
     "category": "crypto",
@@ -1017,7 +1135,9 @@ window.PRESENCE_NEWS = [
     "thumbnail": "/assets/img/articles/2026-11-14_fed-s-collins-warns-rate-hikes-may-be-needed-despite-housing-stra-2a31be4cce/thumbnail-46416a387dcf.webp",
     "backdrop": "/assets/img/articles/2026-11-14_fed-s-collins-warns-rate-hikes-may-be-needed-despite-housing-stra-2a31be4cce/backdrop-46416a387dcf.webp",
     "preview": "/assets/img/articles/2026-11-14_fed-s-collins-warns-rate-hikes-may-be-needed-despite-housing-stra-2a31be4cce/preview-2b33d688612b.webp",
-    "previewAlt": "A figure balances on a tilted beam resting on a sphere."
+    "previewAlt": "A figure balances on a tilted beam resting on a sphere.",
+    "publishedAt": 1794639797,
+    "searchTopics": "Markets"
   },
   {
     "category": "crypto",
@@ -1034,7 +1154,9 @@ window.PRESENCE_NEWS = [
     "thumbnail": "/assets/img/articles/2026-11-13_jane-street-swaps-bitcoin-etfs-as-holdings-surge-9557fa6b6a/thumbnail-e0152d1cbf9b.webp",
     "backdrop": "/assets/img/articles/2026-11-13_jane-street-swaps-bitcoin-etfs-as-holdings-surge-9557fa6b6a/backdrop-e0152d1cbf9b.webp",
     "preview": "/assets/img/articles/2026-11-13_jane-street-swaps-bitcoin-etfs-as-holdings-surge-9557fa6b6a/preview-fbcff26aa934.webp",
-    "previewAlt": "Colored spheres roll along parallel tracks, changing direction as they fall."
+    "previewAlt": "Colored spheres roll along parallel tracks, changing direction as they fall.",
+    "publishedAt": 1794582139,
+    "searchTopics": "Bitcoin Markets BlackRock"
   },
   {
     "category": "crypto",
@@ -1051,7 +1173,9 @@ window.PRESENCE_NEWS = [
     "thumbnail": "/assets/img/articles/2026-11-13_securitize-and-ethena-launch-100m-liquidity-bridge-for-blackrock-a2df0819c8/thumbnail-09eb80d53949.webp",
     "backdrop": "/assets/img/articles/2026-11-13_securitize-and-ethena-launch-100m-liquidity-bridge-for-blackrock-a2df0819c8/backdrop-09eb80d53949.webp",
     "preview": "/assets/img/articles/2026-11-13_securitize-and-ethena-launch-100m-liquidity-bridge-for-blackrock-a2df0819c8/preview-7eba73a448d9.webp",
-    "previewAlt": "A figure crosses a narrow bridge between two steep cliffs."
+    "previewAlt": "A figure crosses a narrow bridge between two steep cliffs.",
+    "publishedAt": 1794553304,
+    "searchTopics": "BlackRock Securitize Stablecoins"
   },
   {
     "category": "crypto",
@@ -1068,7 +1192,9 @@ window.PRESENCE_NEWS = [
     "thumbnail": "/assets/img/articles/2026-11-12_israel-discount-bank-launches-crypto-trading-ahead-of-rivals-ca4c410a8c/thumbnail-4ea6275248d2.webp",
     "backdrop": "/assets/img/articles/2026-11-12_israel-discount-bank-launches-crypto-trading-ahead-of-rivals-ca4c410a8c/backdrop-4ea6275248d2.webp",
     "preview": "/assets/img/articles/2026-11-12_israel-discount-bank-launches-crypto-trading-ahead-of-rivals-ca4c410a8c/preview-119b0267ea72.webp",
-    "previewAlt": "Light falls between the pillars of a monumental building."
+    "previewAlt": "Light falls between the pillars of a monumental building.",
+    "publishedAt": 1794495649,
+    "searchTopics": "Markets Bitcoin Ethereum Policy"
   },
   {
     "category": "crypto",
@@ -1085,7 +1211,9 @@ window.PRESENCE_NEWS = [
     "thumbnail": "/assets/img/articles/2026-11-12_binance-executive-yi-he-promises-legal-shield-for-women-targeted-d7732bd5c5/thumbnail-e3a244f8f6cb.webp",
     "backdrop": "/assets/img/articles/2026-11-12_binance-executive-yi-he-promises-legal-shield-for-women-targeted-d7732bd5c5/backdrop-e3a244f8f6cb.webp",
     "preview": "/assets/img/articles/2026-11-12_binance-executive-yi-he-promises-legal-shield-for-women-targeted-d7732bd5c5/preview-fe1f331cde42.webp",
-    "previewAlt": "A lone figure shelters falling luminous droplets under an umbrella."
+    "previewAlt": "A lone figure shelters falling luminous droplets under an umbrella.",
+    "publishedAt": 1794466973,
+    "searchTopics": "Binance"
   },
   {
     "category": "crypto",
@@ -1102,7 +1230,9 @@ window.PRESENCE_NEWS = [
     "thumbnail": "/assets/img/articles/2026-11-11_poland-advances-crypto-freeze-legislation-in-lower-house-d37e5ed61e/thumbnail-e8910f541857.webp",
     "backdrop": "/assets/img/articles/2026-11-11_poland-advances-crypto-freeze-legislation-in-lower-house-d37e5ed61e/backdrop-e8910f541857.webp",
     "preview": "/assets/img/articles/2026-11-11_poland-advances-crypto-freeze-legislation-in-lower-house-d37e5ed61e/preview-df86d65ad10e.webp",
-    "previewAlt": "An illuminated sphere waits at a barrier between massive pillars."
+    "previewAlt": "An illuminated sphere waits at a barrier between massive pillars.",
+    "publishedAt": 1794409326,
+    "searchTopics": "Policy"
   },
   {
     "category": "crypto",
@@ -1119,7 +1249,9 @@ window.PRESENCE_NEWS = [
     "thumbnail": "/assets/img/articles/2026-11-11_crypto-debit-cards-leave-brands-exposed-to-upstream-failures-a6be3eee04/thumbnail-52030e8e20f3.webp",
     "backdrop": "/assets/img/articles/2026-11-11_crypto-debit-cards-leave-brands-exposed-to-upstream-failures-a6be3eee04/backdrop-52030e8e20f3.webp",
     "preview": "/assets/img/articles/2026-11-11_crypto-debit-cards-leave-brands-exposed-to-upstream-failures-a6be3eee04/preview-ef977371ad32.webp",
-    "previewAlt": "A glowing card is offered by a stylized hand."
+    "previewAlt": "A glowing card is offered by a stylized hand.",
+    "publishedAt": 1794380487,
+    "searchTopics": "Payments Security"
   },
   {
     "category": "crypto",
@@ -1136,7 +1268,9 @@ window.PRESENCE_NEWS = [
     "thumbnail": "/assets/img/articles/2026-11-10_memecoin-laundering-and-frozen-assets-in-the-binance-hack-2e751374e9/thumbnail-fa899c7c854d.webp",
     "backdrop": "/assets/img/articles/2026-11-10_memecoin-laundering-and-frozen-assets-in-the-binance-hack-2e751374e9/backdrop-fa899c7c854d.webp",
     "preview": "/assets/img/articles/2026-11-10_memecoin-laundering-and-frozen-assets-in-the-binance-hack-2e751374e9/preview-1f8ae4ee9ab1.webp",
-    "previewAlt": "A pool of light falls across an open vault door."
+    "previewAlt": "A pool of light falls across an open vault door.",
+    "publishedAt": 1794322823,
+    "searchTopics": "Binance Security"
   },
   {
     "category": "crypto",
@@ -1153,7 +1287,9 @@ window.PRESENCE_NEWS = [
     "thumbnail": "/assets/img/articles/2026-11-10_tron-hits-413-million-accounts-amid-mixed-defi-performance-58641e5f0d/thumbnail-fb876fb8a96c.webp",
     "backdrop": "/assets/img/articles/2026-11-10_tron-hits-413-million-accounts-amid-mixed-defi-performance-58641e5f0d/backdrop-fb876fb8a96c.webp",
     "preview": "/assets/img/articles/2026-11-10_tron-hits-413-million-accounts-amid-mixed-defi-performance-58641e5f0d/preview-d73eecfb69f7.webp",
-    "previewAlt": "A web of illuminated spheres connects distant points in the dark."
+    "previewAlt": "A web of illuminated spheres connects distant points in the dark.",
+    "publishedAt": 1794311036,
+    "searchTopics": "DeFi Tether Stablecoins"
   },
   {
     "category": "crypto",
@@ -1170,7 +1306,9 @@ window.PRESENCE_NEWS = [
     "thumbnail": "/assets/img/articles/2026-11-09_binance-dismisses-shinyhunters-data-breach-claims-as-likely-scam-4d8de9e3be/thumbnail-961aced11990.webp",
     "backdrop": "/assets/img/articles/2026-11-09_binance-dismisses-shinyhunters-data-breach-claims-as-likely-scam-4d8de9e3be/backdrop-961aced11990.webp",
     "preview": "/assets/img/articles/2026-11-09_binance-dismisses-shinyhunters-data-breach-claims-as-likely-scam-4d8de9e3be/preview-b8868b81fe69.webp",
-    "previewAlt": "An oversized eye watches a field of shifting parallel stripes."
+    "previewAlt": "An oversized eye watches a field of shifting parallel stripes.",
+    "publishedAt": 1794242479,
+    "searchTopics": "Binance Security"
   },
   {
     "category": "crypto",
@@ -1187,7 +1325,9 @@ window.PRESENCE_NEWS = [
     "thumbnail": "/assets/img/articles/2026-11-09_bitcoin-struggles-near-76k-as-etf-outflows-mount-037761e0e1/thumbnail-10b0972a9571.webp",
     "backdrop": "/assets/img/articles/2026-11-09_bitcoin-struggles-near-76k-as-etf-outflows-mount-037761e0e1/backdrop-10b0972a9571.webp",
     "preview": "/assets/img/articles/2026-11-09_bitcoin-struggles-near-76k-as-etf-outflows-mount-037761e0e1/preview-2af33f983daf.webp",
-    "previewAlt": "A small sailboat crosses rolling waves under a luminous sky."
+    "previewAlt": "A small sailboat crosses rolling waves under a luminous sky.",
+    "publishedAt": 1794207690,
+    "searchTopics": "Bitcoin Markets"
   },
   {
     "category": "crypto",
@@ -1204,7 +1344,9 @@ window.PRESENCE_NEWS = [
     "thumbnail": "/assets/img/articles/2026-11-08_kalshi-midterm-volume-surges-amid-high-prediction-accuracy-3470a90329/thumbnail-8d1c1465594a.webp",
     "backdrop": "/assets/img/articles/2026-11-08_kalshi-midterm-volume-surges-amid-high-prediction-accuracy-3470a90329/backdrop-8d1c1465594a.webp",
     "preview": "/assets/img/articles/2026-11-08_kalshi-midterm-volume-surges-amid-high-prediction-accuracy-3470a90329/preview-2235f8fef0ab.webp",
-    "previewAlt": "A large lens reveals a small figure on the horizon."
+    "previewAlt": "A large lens reveals a small figure on the horizon.",
+    "publishedAt": 1794150040,
+    "searchTopics": "Prediction markets Policy"
   },
   {
     "category": "crypto",
@@ -1221,7 +1363,9 @@ window.PRESENCE_NEWS = [
     "thumbnail": "/assets/img/articles/2026-11-08_blockworks-staff-exodus-coincides-with-strategic-pivot-to-ai-prod-72385361fc/thumbnail-de58e832aff2.webp",
     "backdrop": "/assets/img/articles/2026-11-08_blockworks-staff-exodus-coincides-with-strategic-pivot-to-ai-prod-72385361fc/backdrop-de58e832aff2.webp",
     "preview": "/assets/img/articles/2026-11-08_blockworks-staff-exodus-coincides-with-strategic-pivot-to-ai-prod-72385361fc/preview-80bbd5eb2bcf.webp",
-    "previewAlt": "Three silhouettes in contrasting colors look in the same direction."
+    "previewAlt": "Three silhouettes in contrasting colors look in the same direction.",
+    "publishedAt": 1794122112,
+    "searchTopics": "AI"
   },
   {
     "category": "crypto",
@@ -1238,7 +1382,9 @@ window.PRESENCE_NEWS = [
     "thumbnail": "/assets/img/articles/2026-11-07_nft-market-slips-as-courtyard-dominates-sales-despite-platform-sh-9141e1beda/thumbnail-b286b15ad5c6.webp",
     "backdrop": "/assets/img/articles/2026-11-07_nft-market-slips-as-courtyard-dominates-sales-despite-platform-sh-9141e1beda/backdrop-b286b15ad5c6.webp",
     "preview": "/assets/img/articles/2026-11-07_nft-market-slips-as-courtyard-dominates-sales-despite-platform-sh-9141e1beda/preview-a8e28f4c7fec.webp",
-    "previewAlt": "A collector carries a bag of colorful spheres down a slope."
+    "previewAlt": "A collector carries a bag of colorful spheres down a slope.",
+    "publishedAt": 1794063732,
+    "searchTopics": "NFTs Markets Ethereum"
   },
   {
     "category": "crypto",
@@ -1255,7 +1401,9 @@ window.PRESENCE_NEWS = [
     "thumbnail": "/assets/img/articles/2026-11-07_crypto-etfs-retreat-530m-amid-shift-to-hedging-strategies-61458e28af/thumbnail-ffd98e2fd70d.webp",
     "backdrop": "/assets/img/articles/2026-11-07_crypto-etfs-retreat-530m-amid-shift-to-hedging-strategies-61458e28af/backdrop-ffd98e2fd70d.webp",
     "preview": "/assets/img/articles/2026-11-07_crypto-etfs-retreat-530m-amid-shift-to-hedging-strategies-61458e28af/preview-9de998f49a30.webp",
-    "previewAlt": "A lone figure shelters falling luminous droplets under an umbrella."
+    "previewAlt": "A lone figure shelters falling luminous droplets under an umbrella.",
+    "publishedAt": 1794034899,
+    "searchTopics": "Markets"
   },
   {
     "category": "crypto",
@@ -1272,7 +1420,9 @@ window.PRESENCE_NEWS = [
     "thumbnail": "/assets/img/articles/2026-11-06_binance-initiates-lengthy-arbitrum-governance-vote-to-recover-sto-62f2c2e449/thumbnail-5c8bd09506c2.webp",
     "backdrop": "/assets/img/articles/2026-11-06_binance-initiates-lengthy-arbitrum-governance-vote-to-recover-sto-62f2c2e449/backdrop-5c8bd09506c2.webp",
     "preview": "/assets/img/articles/2026-11-06_binance-initiates-lengthy-arbitrum-governance-vote-to-recover-sto-62f2c2e449/preview-0cf63335162a.webp",
-    "previewAlt": "Small figures stand on opposite sides of a giant voting box."
+    "previewAlt": "Small figures stand on opposite sides of a giant voting box.",
+    "publishedAt": 1793977246,
+    "searchTopics": "Arbitrum Binance Security Governance Ethereum"
   },
   {
     "category": "crypto",
@@ -1289,7 +1439,9 @@ window.PRESENCE_NEWS = [
     "thumbnail": "/assets/img/articles/2026-11-06_bitcoin-dips-below-80k-as-robust-us-jobs-data-complicates-fed-rat-f30a2e82f9/thumbnail-aac6a631982f.webp",
     "backdrop": "/assets/img/articles/2026-11-06_bitcoin-dips-below-80k-as-robust-us-jobs-data-complicates-fed-rat-f30a2e82f9/backdrop-aac6a631982f.webp",
     "preview": "/assets/img/articles/2026-11-06_bitcoin-dips-below-80k-as-robust-us-jobs-data-complicates-fed-rat-f30a2e82f9/preview-150784f16101.webp",
-    "previewAlt": "A bright crescent emerges above a small figure at dusk."
+    "previewAlt": "A bright crescent emerges above a small figure at dusk.",
+    "publishedAt": 1793948407,
+    "searchTopics": "Bitcoin"
   },
   {
     "category": "crypto",
@@ -1306,7 +1458,9 @@ window.PRESENCE_NEWS = [
     "thumbnail": "/assets/img/articles/2026-11-05_coinbase-reassures-clients-amid-binance-hack-fallout-20019a7030/thumbnail-c395292ca358.webp",
     "backdrop": "/assets/img/articles/2026-11-05_coinbase-reassures-clients-amid-binance-hack-fallout-20019a7030/backdrop-c395292ca358.webp",
     "preview": "/assets/img/articles/2026-11-05_coinbase-reassures-clients-amid-binance-hack-fallout-20019a7030/preview-9f2d513aaeec.webp",
-    "previewAlt": "Radiating waves pass between figures on distant hilltops."
+    "previewAlt": "Radiating waves pass between figures on distant hilltops.",
+    "publishedAt": 1793890925,
+    "searchTopics": "Binance Coinbase Security"
   },
   {
     "category": "crypto",
@@ -1323,7 +1477,9 @@ window.PRESENCE_NEWS = [
     "thumbnail": "/assets/img/articles/2026-11-05_new-congress-faces-stalled-clarity-act-amid-parallel-regulatory-m-f8d4ed2be3/thumbnail-f364ac044801.webp",
     "backdrop": "/assets/img/articles/2026-11-05_new-congress-faces-stalled-clarity-act-amid-parallel-regulatory-m-f8d4ed2be3/backdrop-f364ac044801.webp",
     "preview": "/assets/img/articles/2026-11-05_new-congress-faces-stalled-clarity-act-amid-parallel-regulatory-m-f8d4ed2be3/preview-2c3ce6b27595.webp",
-    "previewAlt": "An illuminated sphere waits at a barrier between massive pillars."
+    "previewAlt": "An illuminated sphere waits at a barrier between massive pillars.",
+    "publishedAt": 1793862110,
+    "searchTopics": "Policy"
   },
   {
     "category": "crypto",
@@ -1340,7 +1496,9 @@ window.PRESENCE_NEWS = [
     "thumbnail": "/assets/img/articles/2026-11-04_cftc-clears-first-us-equity-perpetual-futures-amid-regulatory-deb-4016420364/thumbnail-60681a3b345e.webp",
     "backdrop": "/assets/img/articles/2026-11-04_cftc-clears-first-us-equity-perpetual-futures-amid-regulatory-deb-4016420364/backdrop-60681a3b345e.webp",
     "preview": "/assets/img/articles/2026-11-04_cftc-clears-first-us-equity-perpetual-futures-amid-regulatory-deb-4016420364/preview-13948884fdb8.webp",
-    "previewAlt": "Light falls between the pillars of a monumental building."
+    "previewAlt": "Light falls between the pillars of a monumental building.",
+    "publishedAt": 1793804431,
+    "searchTopics": "Policy Exchanges"
   },
   {
     "category": "crypto",
@@ -1357,7 +1515,9 @@ window.PRESENCE_NEWS = [
     "thumbnail": "/assets/img/articles/2026-11-04_zcash-foundation-unveils-seven-security-patches-for-nu7-upgrade-64c019b0fb/thumbnail-c97fe55eeac1.webp",
     "backdrop": "/assets/img/articles/2026-11-04_zcash-foundation-unveils-seven-security-patches-for-nu7-upgrade-64c019b0fb/backdrop-c97fe55eeac1.webp",
     "preview": "/assets/img/articles/2026-11-04_zcash-foundation-unveils-seven-security-patches-for-nu7-upgrade-64c019b0fb/preview-c5747e9aca03.webp",
-    "previewAlt": "A luminous chip hovers above a patterned field."
+    "previewAlt": "A luminous chip hovers above a patterned field.",
+    "publishedAt": 1793775795,
+    "searchTopics": "Security Networks"
   },
   {
     "category": "crypto",
@@ -1374,7 +1534,9 @@ window.PRESENCE_NEWS = [
     "thumbnail": "/assets/img/articles/2026-11-03_xrp-ledger-patches-token-minting-flaw-ahead-of-nov-4-deadline-e6d14928a2/thumbnail-a81279e7323d.webp",
     "backdrop": "/assets/img/articles/2026-11-03_xrp-ledger-patches-token-minting-flaw-ahead-of-nov-4-deadline-e6d14928a2/backdrop-a81279e7323d.webp",
     "preview": "/assets/img/articles/2026-11-03_xrp-ledger-patches-token-minting-flaw-ahead-of-nov-4-deadline-e6d14928a2/preview-102655b9d779.webp",
-    "previewAlt": "A crack divides a luminous sphere into two halves."
+    "previewAlt": "A crack divides a luminous sphere into two halves.",
+    "publishedAt": 1793721969,
+    "searchTopics": "XRP Security"
   },
   {
     "category": "crypto",
@@ -1391,7 +1553,9 @@ window.PRESENCE_NEWS = [
     "thumbnail": "/assets/img/articles/2026-11-03_blackrock-ethereum-fund-sees-major-outflows-as-competitors-strugg-e22dfca7db/thumbnail-571601a3dbce.webp",
     "backdrop": "/assets/img/articles/2026-11-03_blackrock-ethereum-fund-sees-major-outflows-as-competitors-strugg-e22dfca7db/backdrop-571601a3dbce.webp",
     "preview": "/assets/img/articles/2026-11-03_blackrock-ethereum-fund-sees-major-outflows-as-competitors-strugg-e22dfca7db/preview-b432d26c6179.webp",
-    "previewAlt": "Three figures in suits and a hand carrying a heavy bag."
+    "previewAlt": "Three figures in suits and a hand carrying a heavy bag.",
+    "publishedAt": 1793689221,
+    "searchTopics": "Ethereum BlackRock Markets"
   },
   {
     "category": "crypto",
@@ -1408,7 +1572,9 @@ window.PRESENCE_NEWS = [
     "thumbnail": "/assets/img/articles/2026-11-02_cardano-advances-quantum-security-and-stablecoin-standards-in-nov-5c1f9881b2/thumbnail-c6474c64cc33.webp",
     "backdrop": "/assets/img/articles/2026-11-02_cardano-advances-quantum-security-and-stablecoin-standards-in-nov-5c1f9881b2/backdrop-c6474c64cc33.webp",
     "preview": "/assets/img/articles/2026-11-02_cardano-advances-quantum-security-and-stablecoin-standards-in-nov-5c1f9881b2/preview-015960a52f41.webp",
-    "previewAlt": "Bright bodies orbit a sphere on intersecting paths."
+    "previewAlt": "Bright bodies orbit a sphere on intersecting paths.",
+    "publishedAt": 1793631740,
+    "searchTopics": "Security Stablecoins Policy Governance"
   },
   {
     "category": "crypto",
@@ -1425,7 +1591,9 @@ window.PRESENCE_NEWS = [
     "thumbnail": "/assets/img/articles/2026-11-02_pi-network-unveils-developer-tools-ahead-of-november-summit-7d37e8f411/thumbnail-5d9be8d7ee1d.webp",
     "backdrop": "/assets/img/articles/2026-11-02_pi-network-unveils-developer-tools-ahead-of-november-summit-7d37e8f411/backdrop-5d9be8d7ee1d.webp",
     "preview": "/assets/img/articles/2026-11-02_pi-network-unveils-developer-tools-ahead-of-november-summit-7d37e8f411/preview-82e8e1cbe3ed.webp",
-    "previewAlt": "Glowing transparent layers stack above a dark landscape."
+    "previewAlt": "Glowing transparent layers stack above a dark landscape.",
+    "publishedAt": 1793602899,
+    "searchTopics": "Networks Software AI"
   },
   {
     "category": "crypto",
@@ -1442,7 +1610,9 @@ window.PRESENCE_NEWS = [
     "thumbnail": "/assets/img/articles/2026-11-01_bitcoin-etfs-net-440-8m-amid-binance-hack-fallout-1e42daf8e2/thumbnail-62f8ad0dc194.webp",
     "backdrop": "/assets/img/articles/2026-11-01_bitcoin-etfs-net-440-8m-amid-binance-hack-fallout-1e42daf8e2/backdrop-62f8ad0dc194.webp",
     "preview": "/assets/img/articles/2026-11-01_bitcoin-etfs-net-440-8m-amid-binance-hack-fallout-1e42daf8e2/preview-9e32799a971a.webp",
-    "previewAlt": "A beam of light rises from a series of stepped towers."
+    "previewAlt": "A beam of light rises from a series of stepped towers.",
+    "publishedAt": 1793545253,
+    "searchTopics": "Bitcoin Binance Security Markets BlackRock"
   },
   {
     "category": "crypto",
@@ -1459,7 +1629,9 @@ window.PRESENCE_NEWS = [
     "thumbnail": "/assets/img/articles/2026-11-01_bitcoin-tumbles-toward-77k-as-nasdaq-drops-2-9-and-gold-slides-b28c7fe68b/thumbnail-95d390d70a82.webp",
     "backdrop": "/assets/img/articles/2026-11-01_bitcoin-tumbles-toward-77k-as-nasdaq-drops-2-9-and-gold-slides-b28c7fe68b/backdrop-95d390d70a82.webp",
     "preview": "/assets/img/articles/2026-11-01_bitcoin-tumbles-toward-77k-as-nasdaq-drops-2-9-and-gold-slides-b28c7fe68b/preview-c7ec0ef6a6bc.webp",
-    "previewAlt": "A red sphere slips through a crack between two opposing cliffs."
+    "previewAlt": "A red sphere slips through a crack between two opposing cliffs.",
+    "publishedAt": 1793516598,
+    "searchTopics": "Bitcoin"
   },
   {
     "category": "crypto",
@@ -1476,7 +1648,9 @@ window.PRESENCE_NEWS = [
     "thumbnail": "/assets/img/articles/2026-10-31_bitcoin-etfs-face-largest-daily-outflow-since-june-66eb3059ba/thumbnail-2ec1a5cbfbd5.webp",
     "backdrop": "/assets/img/articles/2026-10-31_bitcoin-etfs-face-largest-daily-outflow-since-june-66eb3059ba/backdrop-2ec1a5cbfbd5.webp",
     "preview": "/assets/img/articles/2026-10-31_bitcoin-etfs-face-largest-daily-outflow-since-june-66eb3059ba/preview-492aa6617e3d.webp",
-    "previewAlt": "Colored spheres roll along parallel tracks, changing direction as they fall."
+    "previewAlt": "Colored spheres roll along parallel tracks, changing direction as they fall.",
+    "publishedAt": 1793458954,
+    "searchTopics": "Bitcoin Markets"
   },
   {
     "category": "crypto",
@@ -1493,7 +1667,9 @@ window.PRESENCE_NEWS = [
     "thumbnail": "/assets/img/articles/2026-10-31_tether-q3-profit-surges-as-reserve-buffer-grows-nearly-twice-5f16c747c6/thumbnail-9565150d4dad.webp",
     "backdrop": "/assets/img/articles/2026-10-31_tether-q3-profit-surges-as-reserve-buffer-grows-nearly-twice-5f16c747c6/backdrop-9565150d4dad.webp",
     "preview": "/assets/img/articles/2026-10-31_tether-q3-profit-surges-as-reserve-buffer-grows-nearly-twice-5f16c747c6/preview-8c35310ae3d7.webp",
-    "previewAlt": "A green shoot unfurls between colorful hills."
+    "previewAlt": "A green shoot unfurls between colorful hills.",
+    "publishedAt": 1793430127,
+    "searchTopics": "Tether Markets"
   },
   {
     "category": "crypto",
@@ -1510,7 +1686,9 @@ window.PRESENCE_NEWS = [
     "thumbnail": "/assets/img/articles/2026-10-30_certik-joins-arbitrum-and-robinhood-crypto-to-secure-web3-startup-64ddda4c3c/thumbnail-58a066cb1fdf.webp",
     "backdrop": "/assets/img/articles/2026-10-30_certik-joins-arbitrum-and-robinhood-crypto-to-secure-web3-startup-64ddda4c3c/backdrop-58a066cb1fdf.webp",
     "preview": "/assets/img/articles/2026-10-30_certik-joins-arbitrum-and-robinhood-crypto-to-secure-web3-startup-64ddda4c3c/preview-ad85b9ba6981.webp",
-    "previewAlt": "A figure crosses a narrow bridge between two steep cliffs."
+    "previewAlt": "A figure crosses a narrow bridge between two steep cliffs.",
+    "publishedAt": 1793372465,
+    "searchTopics": "Arbitrum Startups Security"
   },
   {
     "category": "crypto",
@@ -1527,7 +1705,9 @@ window.PRESENCE_NEWS = [
     "thumbnail": "/assets/img/articles/2026-10-30_frontrun-offers-50k-to-acquire-struggling-blast-blockchain-949fd09d0f/thumbnail-640269905acd.webp",
     "backdrop": "/assets/img/articles/2026-10-30_frontrun-offers-50k-to-acquire-struggling-blast-blockchain-949fd09d0f/backdrop-640269905acd.webp",
     "preview": "/assets/img/articles/2026-10-30_frontrun-offers-50k-to-acquire-struggling-blast-blockchain-949fd09d0f/preview-a45489784308.webp",
-    "previewAlt": "A bright seed floats between two outstretched hands."
+    "previewAlt": "A bright seed floats between two outstretched hands.",
+    "publishedAt": 1793343644,
+    "searchTopics": "Networks"
   },
   {
     "category": "crypto",
@@ -1544,7 +1724,9 @@ window.PRESENCE_NEWS = [
     "thumbnail": "/assets/img/articles/2026-10-29_allium-security-breach-disrupts-services-for-major-financial-clie-75dbd2f393/thumbnail-6c9b50e421b9.webp",
     "backdrop": "/assets/img/articles/2026-10-29_allium-security-breach-disrupts-services-for-major-financial-clie-75dbd2f393/backdrop-6c9b50e421b9.webp",
     "preview": "/assets/img/articles/2026-10-29_allium-security-breach-disrupts-services-for-major-financial-clie-75dbd2f393/preview-d37ed94017a7.webp",
-    "previewAlt": "Light pours through a giant keyhole in front of a small figure."
+    "previewAlt": "Light pours through a giant keyhole in front of a small figure.",
+    "publishedAt": 1793286176,
+    "searchTopics": "Security"
   },
   {
     "category": "crypto",
@@ -1561,7 +1743,9 @@ window.PRESENCE_NEWS = [
     "thumbnail": "/assets/img/articles/2026-10-29_bitcoin-braces-for-potential-second-consecutive-downtober-amid-we-497b5e589a/thumbnail-f4c9001e98bb.webp",
     "backdrop": "/assets/img/articles/2026-10-29_bitcoin-braces-for-potential-second-consecutive-downtober-amid-we-497b5e589a/backdrop-f4c9001e98bb.webp",
     "preview": "/assets/img/articles/2026-10-29_bitcoin-braces-for-potential-second-consecutive-downtober-amid-we-497b5e589a/preview-b34d8ccdbdc5.webp",
-    "previewAlt": "A small sailboat crosses rolling waves under a luminous sky."
+    "previewAlt": "A small sailboat crosses rolling waves under a luminous sky.",
+    "publishedAt": 1793257229,
+    "searchTopics": "Bitcoin"
   },
   {
     "category": "crypto",
@@ -1578,7 +1762,9 @@ window.PRESENCE_NEWS = [
     "thumbnail": "/assets/img/articles/2026-10-28_securitize-adds-stellar-as-17th-blockchain-for-institutional-toke-973e900214/thumbnail-6ac86d91d668.webp",
     "backdrop": "/assets/img/articles/2026-10-28_securitize-adds-stellar-as-17th-blockchain-for-institutional-toke-973e900214/backdrop-6ac86d91d668.webp",
     "preview": "/assets/img/articles/2026-10-28_securitize-adds-stellar-as-17th-blockchain-for-institutional-toke-973e900214/preview-2c4c6f023c14.webp",
-    "previewAlt": "A web of illuminated spheres connects distant points in the dark."
+    "previewAlt": "A web of illuminated spheres connects distant points in the dark.",
+    "publishedAt": 1793199688,
+    "searchTopics": "Securitize Tokenization Networks Policy"
   },
   {
     "category": "crypto",
@@ -1595,7 +1781,9 @@ window.PRESENCE_NEWS = [
     "thumbnail": "/assets/img/articles/2026-10-28_redotpay-eyes-year-end-us-ipo-filing-with-5b-valuation-talks-65afd4c1c1/thumbnail-214d4b0c06e9.webp",
     "backdrop": "/assets/img/articles/2026-10-28_redotpay-eyes-year-end-us-ipo-filing-with-5b-valuation-talks-65afd4c1c1/backdrop-214d4b0c06e9.webp",
     "preview": "/assets/img/articles/2026-10-28_redotpay-eyes-year-end-us-ipo-filing-with-5b-valuation-talks-65afd4c1c1/preview-1314e2459a05.webp",
-    "previewAlt": "Luminous doorways recede into the distance in front of a traveler."
+    "previewAlt": "Luminous doorways recede into the distance in front of a traveler.",
+    "publishedAt": 1793170845,
+    "searchTopics": "Markets"
   },
   {
     "category": "crypto",
@@ -1612,7 +1800,9 @@ window.PRESENCE_NEWS = [
     "thumbnail": "/assets/img/articles/2026-10-27_cyber-extortion-group-demands-15m-bitcoin-from-gamdom-casino-f0cd9978de/thumbnail-aec5668d8458.webp",
     "backdrop": "/assets/img/articles/2026-10-27_cyber-extortion-group-demands-15m-bitcoin-from-gamdom-casino-f0cd9978de/backdrop-aec5668d8458.webp",
     "preview": "/assets/img/articles/2026-10-27_cyber-extortion-group-demands-15m-bitcoin-from-gamdom-casino-f0cd9978de/preview-1ab182fa8c0b.webp",
-    "previewAlt": "A floating mask hangs in front of a faceless silhouette."
+    "previewAlt": "A floating mask hangs in front of a faceless silhouette.",
+    "publishedAt": 1793059200,
+    "searchTopics": "Bitcoin Security"
   },
   {
     "category": "crypto",
@@ -1629,7 +1819,9 @@ window.PRESENCE_NEWS = [
     "thumbnail": "/assets/img/articles/2026-10-27_crypto-industry-unveils-176m-midterm-push-via-fairshake-515451c0df/thumbnail-31d54e76f30c.webp",
     "backdrop": "/assets/img/articles/2026-10-27_crypto-industry-unveils-176m-midterm-push-via-fairshake-515451c0df/backdrop-31d54e76f30c.webp",
     "preview": "/assets/img/articles/2026-10-27_crypto-industry-unveils-176m-midterm-push-via-fairshake-515451c0df/preview-032245f6c1cb.webp",
-    "previewAlt": "Small figures stand on opposite sides of a giant voting box."
+    "previewAlt": "Small figures stand on opposite sides of a giant voting box.",
+    "publishedAt": 1793059200,
+    "searchTopics": "Policy"
   },
   {
     "category": "crypto",
@@ -1646,7 +1838,9 @@ window.PRESENCE_NEWS = [
     "thumbnail": "/assets/img/articles/2026-10-26_fhenix-deploys-encrypted-computation-on-ethereum-and-arbitrum-9bdaafef7c/thumbnail-435507226bd3.webp",
     "backdrop": "/assets/img/articles/2026-10-26_fhenix-deploys-encrypted-computation-on-ethereum-and-arbitrum-9bdaafef7c/backdrop-435507226bd3.webp",
     "preview": "/assets/img/articles/2026-10-26_fhenix-deploys-encrypted-computation-on-ethereum-and-arbitrum-9bdaafef7c/preview-d21221776d1f.webp",
-    "previewAlt": "Cascades of glowing dots descend from a cloud."
+    "previewAlt": "Cascades of glowing dots descend from a cloud.",
+    "publishedAt": 1792972800,
+    "searchTopics": "Ethereum Arbitrum"
   },
   {
     "category": "crypto",
@@ -1663,7 +1857,9 @@ window.PRESENCE_NEWS = [
     "thumbnail": "/assets/img/articles/2026-10-26_strategy-halts-bitcoin-accumulation-as-strc-repurchases-continue-336a69adfc/thumbnail-da6ea6b7b12f.webp",
     "backdrop": "/assets/img/articles/2026-10-26_strategy-halts-bitcoin-accumulation-as-strc-repurchases-continue-336a69adfc/backdrop-da6ea6b7b12f.webp",
     "preview": "/assets/img/articles/2026-10-26_strategy-halts-bitcoin-accumulation-as-strc-repurchases-continue-336a69adfc/preview-f4fddeef8a24.webp",
-    "previewAlt": "A bright crescent emerges above a small figure at dusk."
+    "previewAlt": "A bright crescent emerges above a small figure at dusk.",
+    "publishedAt": 1792972800,
+    "searchTopics": "Bitcoin"
   },
   {
     "category": "crypto",
@@ -1680,7 +1876,9 @@ window.PRESENCE_NEWS = [
     "thumbnail": "/assets/img/articles/2026-10-25_uk-banks-face-complaints-on-crypto-payment-restrictions-amid-regu-699534cac7/thumbnail-16e4a5442d07.webp",
     "backdrop": "/assets/img/articles/2026-10-25_uk-banks-face-complaints-on-crypto-payment-restrictions-amid-regu-699534cac7/backdrop-16e4a5442d07.webp",
     "preview": "/assets/img/articles/2026-10-25_uk-banks-face-complaints-on-crypto-payment-restrictions-amid-regu-699534cac7/preview-a5e1382f0714.webp",
-    "previewAlt": "An illuminated sphere waits at a barrier between massive pillars."
+    "previewAlt": "An illuminated sphere waits at a barrier between massive pillars.",
+    "publishedAt": 1792886400,
+    "searchTopics": "Payments Policy"
   },
   {
     "category": "crypto",
@@ -1696,7 +1894,9 @@ window.PRESENCE_NEWS = [
     "imageAlt": "A figure on the shore watches a lighthouse beam sweep across the water at sunset.",
     "thumbnail": "/assets/img/articles/2026-10-24_cftc-monitors-prediction-markets-ahead-of-2026-midterms-56418a1a9a/thumbnail-d3ed210d2fd6.webp",
     "backdrop": "/assets/img/articles/2026-10-24_cftc-monitors-prediction-markets-ahead-of-2026-midterms-56418a1a9a/backdrop-d3ed210d2fd6.webp",
-    "motionThumbnail": "/assets/img/articles/2026-10-24_cftc-monitors-prediction-markets-ahead-of-2026-midterms-56418a1a9a/motion-thumb-d3ed210d2fd6.webp"
+    "motionThumbnail": "/assets/img/articles/2026-10-24_cftc-monitors-prediction-markets-ahead-of-2026-midterms-56418a1a9a/motion-thumb-d3ed210d2fd6.webp",
+    "publishedAt": 1792800000,
+    "searchTopics": "Prediction markets Policy Markets"
   },
   {
     "category": "crypto",
@@ -1713,7 +1913,9 @@ window.PRESENCE_NEWS = [
     "thumbnail": "/assets/img/articles/2026-10-25_tether-secures-15-partners-for-open-source-bitcoin-mining-automat-4b28a8b559/thumbnail-03bb16b814fd.webp",
     "backdrop": "/assets/img/articles/2026-10-25_tether-secures-15-partners-for-open-source-bitcoin-mining-automat-4b28a8b559/backdrop-03bb16b814fd.webp",
     "preview": "/assets/img/articles/2026-10-25_tether-secures-15-partners-for-open-source-bitcoin-mining-automat-4b28a8b559/preview-f7710a71abf0.webp",
-    "previewAlt": "A luminous chip hovers above a patterned field."
+    "previewAlt": "A luminous chip hovers above a patterned field.",
+    "publishedAt": 1792886400,
+    "searchTopics": "Bitcoin Tether"
   },
   {
     "category": "crypto",
@@ -1730,7 +1932,9 @@ window.PRESENCE_NEWS = [
     "thumbnail": "/assets/img/articles/2026-10-19_multicoin-capital-doubles-down-on-hype-amid-crypto-focus-88b2bc6a29/thumbnail-2dba620d9aa6.webp",
     "backdrop": "/assets/img/articles/2026-10-19_multicoin-capital-doubles-down-on-hype-amid-crypto-focus-88b2bc6a29/backdrop-2dba620d9aa6.webp",
     "preview": "/assets/img/articles/2026-10-19_multicoin-capital-doubles-down-on-hype-amid-crypto-focus-88b2bc6a29/preview-0e2d548f2bd5.webp",
-    "previewAlt": "A lone figure climbs a suspended staircase toward a bright sun."
+    "previewAlt": "A lone figure climbs a suspended staircase toward a bright sun.",
+    "publishedAt": 1792368000,
+    "searchTopics": "Markets"
   },
   {
     "category": "crypto",
@@ -1747,7 +1951,9 @@ window.PRESENCE_NEWS = [
     "thumbnail": "/assets/img/articles/2026-10-19_ripple-welcomes-new-xrp-account-on-x-with-a-nod-to-ledger-contrib-18e501f857/thumbnail-59881c8b4bae.webp",
     "backdrop": "/assets/img/articles/2026-10-19_ripple-welcomes-new-xrp-account-on-x-with-a-nod-to-ledger-contrib-18e501f857/backdrop-59881c8b4bae.webp",
     "preview": "/assets/img/articles/2026-10-19_ripple-welcomes-new-xrp-account-on-x-with-a-nod-to-ledger-contrib-18e501f857/preview-231099fb904b.webp",
-    "previewAlt": "A profile speaks through a cone of light."
+    "previewAlt": "A profile speaks through a cone of light.",
+    "publishedAt": 1792368000,
+    "searchTopics": "XRP Ripple"
   },
   {
     "category": "crypto",
@@ -1764,7 +1970,9 @@ window.PRESENCE_NEWS = [
     "thumbnail": "/assets/img/articles/2026-10-17_dogecoin-price-drops-below-analyst-s-support-level-despite-whale-2fd0aaa8f0/thumbnail-65438bbc11db.webp",
     "backdrop": "/assets/img/articles/2026-10-17_dogecoin-price-drops-below-analyst-s-support-level-despite-whale-2fd0aaa8f0/backdrop-65438bbc11db.webp",
     "preview": "/assets/img/articles/2026-10-17_dogecoin-price-drops-below-analyst-s-support-level-despite-whale-2fd0aaa8f0/preview-5be72c58e648.webp",
-    "previewAlt": "A red sphere slips through a crack between two opposing cliffs."
+    "previewAlt": "A red sphere slips through a crack between two opposing cliffs.",
+    "publishedAt": 1792195200,
+    "searchTopics": "Markets"
   },
   {
     "category": "crypto",
@@ -1781,7 +1989,9 @@ window.PRESENCE_NEWS = [
     "thumbnail": "/assets/img/articles/2026-10-16_tesla-crypto-futures-drop-after-roadster-presentation-d6e2d8f9d4/thumbnail-192c985c2e38.webp",
     "backdrop": "/assets/img/articles/2026-10-16_tesla-crypto-futures-drop-after-roadster-presentation-d6e2d8f9d4/backdrop-192c985c2e38.webp",
     "preview": "/assets/img/articles/2026-10-16_tesla-crypto-futures-drop-after-roadster-presentation-d6e2d8f9d4/preview-8d9c8f4c4835.webp",
-    "previewAlt": "A crack divides a luminous sphere into two halves."
+    "previewAlt": "A crack divides a luminous sphere into two halves.",
+    "publishedAt": 1792108800,
+    "searchTopics": "DeFi"
   },
   {
     "category": "crypto",
@@ -1798,7 +2008,9 @@ window.PRESENCE_NEWS = [
     "thumbnail": "/assets/img/articles/2026-10-15_curve-finance-sees-significant-loan-growth-amidst-sectoral-recove-8cc2734309/thumbnail-8b804603927d.webp",
     "backdrop": "/assets/img/articles/2026-10-15_curve-finance-sees-significant-loan-growth-amidst-sectoral-recove-8cc2734309/backdrop-8b804603927d.webp",
     "preview": "/assets/img/articles/2026-10-15_curve-finance-sees-significant-loan-growth-amidst-sectoral-recove-8cc2734309/preview-5c0c7a3be189.webp",
-    "previewAlt": "A beam of light rises from a series of stepped towers."
+    "previewAlt": "A beam of light rises from a series of stepped towers.",
+    "publishedAt": 1792022400,
+    "searchTopics": "DeFi"
   },
   {
     "category": "crypto",
@@ -1815,7 +2027,9 @@ window.PRESENCE_NEWS = [
     "thumbnail": "/assets/img/articles/2026-10-15_base-138-million-x402-payments-and-agent-attribution-a1375a43f0/thumbnail-e1ba86c938ab.webp",
     "backdrop": "/assets/img/articles/2026-10-15_base-138-million-x402-payments-and-agent-attribution-a1375a43f0/backdrop-e1ba86c938ab.webp",
     "preview": "/assets/img/articles/2026-10-15_base-138-million-x402-payments-and-agent-attribution-a1375a43f0/preview-ec01d87aea8a.webp",
-    "previewAlt": "Colored spheres roll along parallel tracks, changing direction as they fall."
+    "previewAlt": "Colored spheres roll along parallel tracks, changing direction as they fall.",
+    "publishedAt": 1792022400,
+    "searchTopics": "Payments"
   },
   {
     "category": "crypto",
@@ -1832,7 +2046,9 @@ window.PRESENCE_NEWS = [
     "thumbnail": "/assets/img/articles/2026-10-14_bitcoin-risks-another-leverage-shakeout-if-us-cpi-runs-hot-analys-5c48598ca4/thumbnail-03fe04b5bf32.webp",
     "backdrop": "/assets/img/articles/2026-10-14_bitcoin-risks-another-leverage-shakeout-if-us-cpi-runs-hot-analys-5c48598ca4/backdrop-03fe04b5bf32.webp",
     "preview": "/assets/img/articles/2026-10-14_bitcoin-risks-another-leverage-shakeout-if-us-cpi-runs-hot-analys-5c48598ca4/preview-8caf07958b98.webp",
-    "previewAlt": "A figure balances on a tilted beam resting on a sphere."
+    "previewAlt": "A figure balances on a tilted beam resting on a sphere.",
+    "publishedAt": 1791936000,
+    "searchTopics": "Bitcoin"
   },
   {
     "category": "crypto",
@@ -1849,7 +2065,9 @@ window.PRESENCE_NEWS = [
     "thumbnail": "/assets/img/articles/2026-10-14_perpetuals-plans-tokenized-us-stocks-under-sec-innovation-exempti-4b583546d4/thumbnail-d81d533af007.webp",
     "backdrop": "/assets/img/articles/2026-10-14_perpetuals-plans-tokenized-us-stocks-under-sec-innovation-exempti-4b583546d4/backdrop-d81d533af007.webp",
     "preview": "/assets/img/articles/2026-10-14_perpetuals-plans-tokenized-us-stocks-under-sec-innovation-exempti-4b583546d4/preview-efb2b161cc07.webp",
-    "previewAlt": "Luminous doorways recede into the distance in front of a traveler."
+    "previewAlt": "Luminous doorways recede into the distance in front of a traveler.",
+    "publishedAt": 1791936000,
+    "searchTopics": "Tokenization Policy Markets Exchanges"
   },
   {
     "category": "crypto",
@@ -1866,7 +2084,9 @@ window.PRESENCE_NEWS = [
     "thumbnail": "/assets/img/articles/2026-10-14_ripple-meritz-korea-xrp/thumbnail-c79afa7394f4.webp",
     "backdrop": "/assets/img/articles/2026-10-14_ripple-meritz-korea-xrp/backdrop-c79afa7394f4.webp",
     "preview": "/assets/img/articles/2026-10-14_ripple-meritz-korea-xrp/preview-2e6fb8190790.webp",
-    "previewAlt": "A bright seed floats between two outstretched hands."
+    "previewAlt": "A bright seed floats between two outstretched hands.",
+    "publishedAt": 1791936000,
+    "searchTopics": "XRP Ripple Tokenization"
   },
   {
     "category": "crypto",
@@ -1883,7 +2103,9 @@ window.PRESENCE_NEWS = [
     "thumbnail": "/assets/img/articles/2026-10-08_orca-loopscale-formation/thumbnail-7857ef962355.webp",
     "backdrop": "/assets/img/articles/2026-10-08_orca-loopscale-formation/backdrop-7857ef962355.webp",
     "preview": "/assets/img/articles/2026-10-08_orca-loopscale-formation/preview-a6745ac57b54.webp",
-    "previewAlt": "A figure crosses a narrow bridge between two steep cliffs."
+    "previewAlt": "A figure crosses a narrow bridge between two steep cliffs.",
+    "publishedAt": 1791417600,
+    "searchTopics": "Markets Solana"
   },
   {
     "category": "crypto",
@@ -1900,7 +2122,9 @@ window.PRESENCE_NEWS = [
     "thumbnail": "/assets/img/articles/2026-10-06_ethereum-layer-2-shakeout/thumbnail-82bc1b492083.webp",
     "backdrop": "/assets/img/articles/2026-10-06_ethereum-layer-2-shakeout/backdrop-82bc1b492083.webp",
     "preview": "/assets/img/articles/2026-10-06_ethereum-layer-2-shakeout/preview-3b9b1d22509b.webp",
-    "previewAlt": "Glowing transparent layers stack above a dark landscape."
+    "previewAlt": "Glowing transparent layers stack above a dark landscape.",
+    "publishedAt": 1791244800,
+    "searchTopics": "Ethereum Networks"
   },
   {
     "category": "crypto",
@@ -1918,7 +2142,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2026-10-11_joe-lubin-decentralization-ai-web3/backdrop-f5648572a4ed.webp",
     "imageAlt": "An illustrated portrait of Joe Lubin with an Ethereum diamond and a scattering of digital blocks.",
     "preview": "/assets/img/articles/2026-10-11_joe-lubin-decentralization-ai-web3/preview-28e4e102f354.webp",
-    "previewAlt": "Two profiles face one another across a constellation of connected lights."
+    "previewAlt": "Two profiles face one another across a constellation of connected lights.",
+    "publishedAt": 1791676800,
+    "searchTopics": "AI Governance Ethereum Policy"
   },
   {
     "category": "crypto",
@@ -1936,7 +2162,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2026-08-19_changpeng-zhao-bitcoin-outlook-2027/backdrop-8fd42eb34997.webp",
     "imageAlt": "An illustrated portrait of Changpeng Zhao beside a Bitcoin medallion over the financial district.",
     "preview": "/assets/img/articles/2026-08-19_changpeng-zhao-bitcoin-outlook-2027/preview-ac1fe4040f8f.webp",
-    "previewAlt": "A lone figure climbs a suspended staircase toward a bright sun."
+    "previewAlt": "A lone figure climbs a suspended staircase toward a bright sun.",
+    "publishedAt": 1787130000,
+    "searchTopics": "Bitcoin Binance Exchanges"
   },
   {
     "category": "crypto",
@@ -1954,7 +2182,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2023-09-20_nansen-alex-svanevik-ai-asia-onchain-intelligence/backdrop-2feb354a8562.webp",
     "imageAlt": "An eye with a digital iris above Singapore’s illuminated waterfront.",
     "preview": "/assets/img/articles/2023-09-20_nansen-alex-svanevik-ai-asia-onchain-intelligence/preview-a2a5a2264a85.webp",
-    "previewAlt": "A luminous eye watches a city skyline."
+    "previewAlt": "A luminous eye watches a city skyline.",
+    "publishedAt": 1695218400,
+    "searchTopics": "AI Exchanges"
   },
   {
     "category": "crypto",
@@ -1972,7 +2202,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2023-09-20_yat-siu-ownership-economy-will-be-worth-trillions/backdrop-ed66484962b2.webp",
     "imageAlt": "A retro game controller against a pixelated sunset.",
     "preview": "/assets/img/articles/2023-09-20_yat-siu-ownership-economy-will-be-worth-trillions/preview-773f57af557b.webp",
-    "previewAlt": "A one-eyed creature holds a card with a pixel heart."
+    "previewAlt": "A one-eyed creature holds a card with a pixel heart.",
+    "publishedAt": 1695218400,
+    "searchTopics": ""
   },
   {
     "category": "companies",
@@ -1989,7 +2221,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2022-10-05_why-applying-machine-learning-to-biology-is-hard-but-worth-it/backdrop-c9affd510002.webp",
     "imageAlt": "A metallic double helix over a network of intersecting arcs.",
     "preview": "/assets/img/articles/2022-10-05_why-applying-machine-learning-to-biology-is-hard-but-worth-it/preview-43ee7f46c457.webp",
-    "previewAlt": "Two undulating chains weave into a colorful double helix."
+    "previewAlt": "Two undulating chains weave into a colorful double helix.",
+    "publishedAt": 1664978413,
+    "searchTopics": "AI Science"
   },
   {
     "category": "companies",
@@ -2006,7 +2240,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2022-09-27_did-we-overeat-on-software/backdrop-327dd6495c67.webp",
     "imageAlt": "A tunnel of rotating square frames in front of a dark circular field.",
     "preview": "/assets/img/articles/2022-09-27_did-we-overeat-on-software/preview-f326739983de.webp",
-    "previewAlt": "Glowing transparent layers stack above a dark landscape."
+    "previewAlt": "Glowing transparent layers stack above a dark landscape.",
+    "publishedAt": 1664287205,
+    "searchTopics": "Software"
   },
   {
     "category": "companies",
@@ -2023,7 +2259,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2022-09-13_cities-broken-api/backdrop-fbb5c15ab8af.webp",
     "imageAlt": "A group of high-rise buildings above a range of hills.",
     "preview": "/assets/img/articles/2022-09-13_cities-broken-api/preview-4d044d236739.webp",
-    "previewAlt": "Light falls between the pillars of a monumental building."
+    "previewAlt": "Light falls between the pillars of a monumental building.",
+    "publishedAt": 1663081228,
+    "searchTopics": ""
   },
   {
     "category": "companies",
@@ -2041,7 +2279,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2026-09-09_user-research-as-you-grow/backdrop-5887ea657814.webp",
     "imageAlt": "A magnifying glass against a bright disk.",
     "preview": "/assets/img/articles/2026-09-09_user-research-as-you-grow/preview-aea29e29a655.webp",
-    "previewAlt": "Radiating waves pass between figures on distant hilltops."
+    "previewAlt": "Radiating waves pass between figures on distant hilltops.",
+    "publishedAt": 1788962409,
+    "searchTopics": ""
   },
   {
     "category": "companies",
@@ -2058,7 +2298,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2022-08-31_grow-or-die-supergoals/backdrop-2b5404822801.webp",
     "imageAlt": "An arrow at the center of a target over a network of intersecting arcs.",
     "preview": "/assets/img/articles/2022-08-31_grow-or-die-supergoals/preview-888331918de3.webp",
-    "previewAlt": "A large lens reveals a small figure on the horizon."
+    "previewAlt": "A large lens reveals a small figure on the horizon.",
+    "publishedAt": 1661970166,
+    "searchTopics": ""
   },
   {
     "category": "technology",
@@ -2075,7 +2317,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2022-08-30_what-synthetic-embryos-can-do/backdrop-c733bb867a46.webp",
     "imageAlt": "A cluster of spheres around a central core against a sweeping beam of light.",
     "preview": "/assets/img/articles/2022-08-30_what-synthetic-embryos-can-do/preview-00170942786e.webp",
-    "previewAlt": "A tiny figure walks among towering luminous stems."
+    "previewAlt": "A tiny figure walks among towering luminous stems.",
+    "publishedAt": 1661870432,
+    "searchTopics": "Science"
   },
   {
     "category": "companies",
@@ -2092,7 +2336,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2022-08-29_jason-fried-basecamp-hey-interview/backdrop-8d1c7288fbb1.webp",
     "imageAlt": "A circle of reflective game pieces in front of a dark circular field.",
     "preview": "/assets/img/articles/2022-08-29_jason-fried-basecamp-hey-interview/preview-e0ad1e20baca.webp",
-    "previewAlt": "Three silhouettes in contrasting colors look in the same direction."
+    "previewAlt": "Three silhouettes in contrasting colors look in the same direction.",
+    "publishedAt": 1661785253,
+    "searchTopics": ""
   },
   {
     "category": "crypto",
@@ -2109,7 +2355,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2022-08-26_thinking-through-cc0-and-ip-for-nfts/backdrop-ccbec862c05a.webp",
     "imageAlt": "An artist paints a red hillside beneath a setting sun.",
     "motionThumbnail": "/assets/img/articles/2022-08-26_thinking-through-cc0-and-ip-for-nfts/motion-thumb-ccbec862c05a.webp",
-    "featuredRank": 3
+    "featuredRank": 3,
+    "publishedAt": 1661526011,
+    "searchTopics": "NFTs"
   },
   {
     "category": "companies",
@@ -2126,7 +2374,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2022-08-23_remote-startups-hire-top-talent/backdrop-17120c5b20a1.webp",
     "imageAlt": "A sphere at the top of a floating staircase above a range of hills.",
     "preview": "/assets/img/articles/2022-08-23_remote-startups-hire-top-talent/preview-39c8b6bdff95.webp",
-    "previewAlt": "A lone figure climbs a suspended staircase toward a bright sun."
+    "previewAlt": "A lone figure climbs a suspended staircase toward a bright sun.",
+    "publishedAt": 1661263240,
+    "searchTopics": "Startups"
   },
   {
     "category": "technology",
@@ -2143,7 +2393,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2022-08-18_how-to-build-gpt-3-for-science/backdrop-0445c0aa41c7.webp",
     "imageAlt": "An atom with crossing orbital rings among connected points of light.",
     "preview": "/assets/img/articles/2022-08-18_how-to-build-gpt-3-for-science/preview-d81fab77e333.webp",
-    "previewAlt": "A glowing idea takes shape in a translucent light bulb."
+    "previewAlt": "A glowing idea takes shape in a translucent light bulb.",
+    "publishedAt": 1660834800,
+    "searchTopics": "OpenAI AI Science"
   },
   {
     "category": "technology",
@@ -2160,7 +2412,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2022-08-17_cycle-of-tech-panics-build-for-tomorrow/backdrop-8709515b488b.webp",
     "imageAlt": "A planet surrounded by smaller worlds above a range of hills.",
     "preview": "/assets/img/articles/2022-08-17_cycle-of-tech-panics-build-for-tomorrow/preview-05d937944b21.webp",
-    "previewAlt": "A lone figure shelters falling luminous droplets under an umbrella."
+    "previewAlt": "A lone figure shelters falling luminous droplets under an umbrella.",
+    "publishedAt": 1660744814,
+    "searchTopics": ""
   },
   {
     "category": "crypto",
@@ -2177,7 +2431,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2022-08-12_unbundling-digital-identity-unlocks-new-ways-to-play-and-build/backdrop-d91b108fbc76.webp",
     "imageAlt": "A floating identity card inside a series of luminous orbits.",
     "preview": "/assets/img/articles/2022-08-12_unbundling-digital-identity-unlocks-new-ways-to-play-and-build/preview-faec3bfba2c2.webp",
-    "previewAlt": "A floating blue shape with two glowing eyes against a red sky."
+    "previewAlt": "A floating blue shape with two glowing eyes against a red sky.",
+    "publishedAt": 1660316442,
+    "searchTopics": ""
   },
   {
     "category": "technology",
@@ -2194,7 +2450,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2022-08-11_headless-commerce-change-how-we-buy/backdrop-e871ad4c9249.webp",
     "imageAlt": "A contactless payment card in front of a dark circular field.",
     "preview": "/assets/img/articles/2022-08-11_headless-commerce-change-how-we-buy/preview-c2f29c2b8e8b.webp",
-    "previewAlt": "Luminous doorways recede into the distance in front of a traveler."
+    "previewAlt": "Luminous doorways recede into the distance in front of a traveler.",
+    "publishedAt": 1660226444,
+    "searchTopics": ""
   },
   {
     "category": "technology",
@@ -2211,7 +2469,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2022-08-09_developers-side-projects/backdrop-718f284b2118.webp",
     "imageAlt": "A floating cube made of smaller blocks over a network of intersecting arcs.",
     "preview": "/assets/img/articles/2022-08-09_developers-side-projects/preview-1ad224f3cab0.webp",
-    "previewAlt": "A silhouette and its reflection meet over the surface of the water."
+    "previewAlt": "A silhouette and its reflection meet over the surface of the water.",
+    "publishedAt": 1660053643,
+    "searchTopics": "Software"
   },
   {
     "category": "technology",
@@ -2228,7 +2488,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2022-08-04_applications-ai-models-of-the-brain-aka-neuroai/backdrop-38da85736229.webp",
     "imageAlt": "An illuminated brain inside a wireframe head.",
     "preview": "/assets/img/articles/2022-08-04_applications-ai-models-of-the-brain-aka-neuroai/preview-dc1023763abb.webp",
-    "previewAlt": "An illuminated constellation extends from a face in profile."
+    "previewAlt": "An illuminated constellation extends from a face in profile.",
+    "publishedAt": 1659625219,
+    "searchTopics": "AI Science"
   },
   {
     "category": "technology",
@@ -2245,7 +2507,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2022-08-03_will-gpt-3-ai-change-seo/backdrop-751aea8aaf0c.webp",
     "imageAlt": "A magnifying glass in front of a dark circular field.",
     "preview": "/assets/img/articles/2022-08-03_will-gpt-3-ai-change-seo/preview-4e605fab80d6.webp",
-    "previewAlt": "A profile speaks through a cone of light."
+    "previewAlt": "A profile speaks through a cone of light.",
+    "publishedAt": 1659538854,
+    "searchTopics": "AI OpenAI"
   },
   {
     "category": "technology",
@@ -2262,7 +2526,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2022-08-02_planetscale-cloud-prem-engineering-management/backdrop-13c59969fda3.webp",
     "imageAlt": "A stack of metallic data disks above a city skyline.",
     "preview": "/assets/img/articles/2022-08-02_planetscale-cloud-prem-engineering-management/preview-9f0c97326f79.webp",
-    "previewAlt": "Cascades of glowing dots descend from a cloud."
+    "previewAlt": "Cascades of glowing dots descend from a cloud.",
+    "publishedAt": 1659448801,
+    "searchTopics": "Software"
   },
   {
     "category": "crypto",
@@ -2279,7 +2545,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2022-07-27_how-the-merge-will-impact-future-ethereum-upgrades/backdrop-3bd7da0a8eff.webp",
     "imageAlt": "A faceted Ethereum diamond over a network of intersecting arcs.",
     "preview": "/assets/img/articles/2022-07-27_how-the-merge-will-impact-future-ethereum-upgrades/preview-4ba531031420.webp",
-    "previewAlt": "Bright bodies orbit a sphere on intersecting paths."
+    "previewAlt": "Bright bodies orbit a sphere on intersecting paths.",
+    "publishedAt": 1658935908,
+    "searchTopics": "Ethereum"
   },
   {
     "category": "crypto",
@@ -2296,7 +2564,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2022-07-27_what-the-merge-means-for-ethereum-with-danny-ryan/backdrop-7afcf97a1a30.webp",
     "imageAlt": "A faceted Ethereum diamond above a range of hills.",
     "preview": "/assets/img/articles/2022-07-27_what-the-merge-means-for-ethereum-with-danny-ryan/preview-beeb2f9c89ad.webp",
-    "previewAlt": "A green shoot unfurls between colorful hills."
+    "previewAlt": "A green shoot unfurls between colorful hills.",
+    "publishedAt": 1658935018,
+    "searchTopics": "Ethereum Security Software"
   },
   {
     "category": "companies",
@@ -2313,7 +2583,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2022-07-26_kubernetes-networking-and-finding-the-vmware-of-cloud-native/backdrop-b02a5c50f2f1.webp",
     "imageAlt": "A lattice of connected spheres among connected points of light.",
     "preview": "/assets/img/articles/2022-07-26_kubernetes-networking-and-finding-the-vmware-of-cloud-native/preview-49bc111e26f9.webp",
-    "previewAlt": "A ribbon of light links two distant towers."
+    "previewAlt": "A ribbon of light links two distant towers.",
+    "publishedAt": 1658844004,
+    "searchTopics": ""
   },
   {
     "category": "technology",
@@ -2330,7 +2602,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2022-07-21_the-rise-of-domain-experts-in-deep-learning/backdrop-98fc0b0a7f52.webp",
     "imageAlt": "A tunnel of rotating square frames against a sweeping beam of light.",
     "preview": "/assets/img/articles/2022-07-21_the-rise-of-domain-experts-in-deep-learning/preview-e1c2a124c75a.webp",
-    "previewAlt": "A luminous chip hovers above a patterned field."
+    "previewAlt": "A luminous chip hovers above a patterned field.",
+    "publishedAt": 1658412043,
+    "searchTopics": "AI"
   },
   {
     "category": "companies",
@@ -2347,7 +2621,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2022-07-18_when-where-how-to-expand-marketplace-businesses/backdrop-725733432279.webp",
     "imageAlt": "A compass with a two-tone needle against a layered mountain landscape.",
     "preview": "/assets/img/articles/2022-07-18_when-where-how-to-expand-marketplace-businesses/preview-5b6a63989e38.webp",
-    "previewAlt": "A traveler stands at the opening between tall geometric walls."
+    "previewAlt": "A traveler stands at the opening between tall geometric walls.",
+    "publishedAt": 1658156428,
+    "searchTopics": ""
   },
   {
     "category": "crypto",
@@ -2364,7 +2640,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2022-07-15_info-diet-a16z-crypto-elena-burger/backdrop-1ce396289007.webp",
     "imageAlt": "A stack of clothbound books against a bright disk.",
     "preview": "/assets/img/articles/2022-07-15_info-diet-a16z-crypto-elena-burger/preview-bd7e503d698c.webp",
-    "previewAlt": "A reader leans over the brightly lit pages of a book."
+    "previewAlt": "A reader leans over the brightly lit pages of a book.",
+    "publishedAt": 1657876124,
+    "searchTopics": "Creators"
   },
   {
     "category": "companies",
@@ -2381,7 +2659,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2022-07-12_sales-enablement-the-underrated-cog-of-enterprise-commercial-engines/backdrop-25216227e630.webp",
     "imageAlt": "An arrow at the center of a target over a stylized market chart.",
     "preview": "/assets/img/articles/2022-07-12_sales-enablement-the-underrated-cog-of-enterprise-commercial-engines/preview-f2824e11f94e.webp",
-    "previewAlt": "Three silhouettes in contrasting colors look in the same direction."
+    "previewAlt": "Three silhouettes in contrasting colors look in the same direction.",
+    "publishedAt": 1657634412,
+    "searchTopics": ""
   },
   {
     "category": "crypto",
@@ -2398,7 +2678,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2022-06-30_first-half-2022-web3-decentralized-science-desci/backdrop-dccfe9296a63.webp",
     "imageAlt": "A cluster of spheres around a central core among connected points of light.",
     "preview": "/assets/img/articles/2022-06-30_first-half-2022-web3-decentralized-science-desci/preview-5ab555a50968.webp",
-    "previewAlt": "Two undulating chains weave into a colorful double helix."
+    "previewAlt": "Two undulating chains weave into a colorful double helix.",
+    "publishedAt": 1656601255,
+    "searchTopics": "Science Governance"
   },
   {
     "category": "crypto",
@@ -2415,7 +2697,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2022-06-29_crypto-web3-so-far-in-2022/backdrop-394569b6da73.webp",
     "imageAlt": "A floating cube made of smaller blocks against a bright disk.",
     "preview": "/assets/img/articles/2022-06-29_crypto-web3-so-far-in-2022/preview-a359e75ede61.webp",
-    "previewAlt": "A glowing idea takes shape in a translucent light bulb."
+    "previewAlt": "A glowing idea takes shape in a translucent light bulb.",
+    "publishedAt": 1656514850,
+    "searchTopics": ""
   },
   {
     "category": "technology",
@@ -2432,7 +2716,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2022-06-27_the-year-in-ai-so-far-massive-models-and-how-to-use-them/backdrop-d3fd107e67cc.webp",
     "imageAlt": "A lattice of connected spheres against a sweeping beam of light.",
     "preview": "/assets/img/articles/2022-06-27_the-year-in-ai-so-far-massive-models-and-how-to-use-them/preview-82bc0cb00fa2.webp",
-    "previewAlt": "Glowing transparent layers stack above a dark landscape."
+    "previewAlt": "Glowing transparent layers stack above a dark landscape.",
+    "publishedAt": 1656338419,
+    "searchTopics": "AI"
   },
   {
     "category": "technology",
@@ -2449,7 +2735,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2022-06-24_forget-open-source-algorithms-focus-on-experiments-instead/backdrop-a6feaf31edf5.webp",
     "imageAlt": "An arrow at the center of a target amid waves of fine lines.",
     "preview": "/assets/img/articles/2022-06-24_forget-open-source-algorithms-focus-on-experiments-instead/preview-fad16db65120.webp",
-    "previewAlt": "A large lens reveals a small figure on the horizon."
+    "previewAlt": "A large lens reveals a small figure on the horizon.",
+    "publishedAt": 1656087468,
+    "searchTopics": ""
   },
   {
     "category": "technology",
@@ -2466,7 +2754,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2022-06-22_koller-insitro-drug-discovery-ai-alphafold/backdrop-13679ffc5767.webp",
     "imageAlt": "A metallic double helix inside a series of luminous orbits.",
     "preview": "/assets/img/articles/2022-06-22_koller-insitro-drug-discovery-ai-alphafold/preview-9cd13572f17f.webp",
-    "previewAlt": "Bright bodies orbit a sphere on intersecting paths."
+    "previewAlt": "Bright bodies orbit a sphere on intersecting paths.",
+    "publishedAt": 1655931034,
+    "searchTopics": "AI Science"
   },
   {
     "category": "crypto",
@@ -2483,7 +2773,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2022-06-16_a-practical-guide-to-nft-memberships-for-creators/backdrop-2369aa74ce41.webp",
     "imageAlt": "A floating identity card against a bright disk.",
     "preview": "/assets/img/articles/2022-06-16_a-practical-guide-to-nft-memberships-for-creators/preview-59349fb3fad2.webp",
-    "previewAlt": "Luminous doorways recede into the distance in front of a traveler."
+    "previewAlt": "Luminous doorways recede into the distance in front of a traveler.",
+    "publishedAt": 1655391193,
+    "searchTopics": "NFTs"
   },
   {
     "category": "companies",
@@ -2500,7 +2792,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2022-06-10_synbio-algae-carbon-neutral-biomanufacturing/backdrop-bbd33cb65fa5.webp",
     "imageAlt": "A cluster of spheres around a central core above a range of hills.",
     "preview": "/assets/img/articles/2022-06-10_synbio-algae-carbon-neutral-biomanufacturing/preview-bbd760ceedf9.webp",
-    "previewAlt": "A tiny figure walks among towering luminous stems."
+    "previewAlt": "A tiny figure walks among towering luminous stems.",
+    "publishedAt": 1654887172,
+    "searchTopics": ""
   },
   {
     "category": "technology",
@@ -2517,7 +2811,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2022-06-09_securing-the-software-supply-chain/backdrop-53280b786580.webp",
     "imageAlt": "A steel padlock over a network of intersecting arcs.",
     "preview": "/assets/img/articles/2022-06-09_securing-the-software-supply-chain/preview-c04b3780a039.webp",
-    "previewAlt": "Light pours through a giant keyhole in front of a small figure."
+    "previewAlt": "Light pours through a giant keyhole in front of a small figure.",
+    "publishedAt": 1654792227,
+    "searchTopics": "Software Security"
   },
   {
     "category": "companies",
@@ -2534,7 +2830,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2022-06-03_info-diet-peanut-ceo-michelle-kennedy/backdrop-82cc8a05d753.webp",
     "imageAlt": "A stack of clothbound books in front of a dark circular field.",
     "preview": "/assets/img/articles/2022-06-03_info-diet-peanut-ceo-michelle-kennedy/preview-d32ca19d939a.webp",
-    "previewAlt": "A reader walks across the pages of a vast open book."
+    "previewAlt": "A reader walks across the pages of a vast open book.",
+    "publishedAt": 1654267979,
+    "searchTopics": ""
   },
   {
     "category": "companies",
@@ -2551,7 +2849,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2022-06-03_the-iron-man-model-startups-military/backdrop-91d06810e18c.webp",
     "imageAlt": "A classical columned facade against a layered mountain landscape.",
     "preview": "/assets/img/articles/2022-06-03_the-iron-man-model-startups-military/preview-27df761b4e53.webp",
-    "previewAlt": "A figure crosses a narrow bridge between two steep cliffs."
+    "previewAlt": "A figure crosses a narrow bridge between two steep cliffs.",
+    "publishedAt": 1654264859,
+    "searchTopics": "Startups"
   },
   {
     "category": "technology",
@@ -2568,7 +2868,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2022-05-27_7-techniques-for-building-reliable-ai-models/backdrop-fbd39ea88fca.webp",
     "imageAlt": "A lattice of connected spheres amid waves of fine lines.",
     "preview": "/assets/img/articles/2022-05-27_7-techniques-for-building-reliable-ai-models/preview-79457dae2eb9.webp",
-    "previewAlt": "A lone figure shelters falling luminous droplets under an umbrella."
+    "previewAlt": "A lone figure shelters falling luminous droplets under an umbrella.",
+    "publishedAt": 1653660044,
+    "searchTopics": "AI"
   },
   {
     "category": "companies",
@@ -2585,7 +2887,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2022-05-20_practices-company-culture-design/backdrop-2338fc47a2f0.webp",
     "imageAlt": "A circle of reflective game pieces above a range of hills.",
     "preview": "/assets/img/articles/2022-05-20_practices-company-culture-design/preview-87245a1986cf.webp",
-    "previewAlt": "A silhouette and its reflection meet over the surface of the water."
+    "previewAlt": "A silhouette and its reflection meet over the surface of the water.",
+    "publishedAt": 1653058825,
+    "searchTopics": ""
   },
   {
     "category": "technology",
@@ -2602,7 +2906,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2022-05-19_negative-engineering-and-the-art-of-failing-successfully/backdrop-1500ec436246.webp",
     "imageAlt": "Three interlocking metal links over a network of intersecting arcs.",
     "preview": "/assets/img/articles/2022-05-19_negative-engineering-and-the-art-of-failing-successfully/preview-5f963666297a.webp",
-    "previewAlt": "An illuminated sphere waits at a barrier between massive pillars."
+    "previewAlt": "An illuminated sphere waits at a barrier between massive pillars.",
+    "publishedAt": 1652968847,
+    "searchTopics": "Software"
   },
   {
     "category": "companies",
@@ -2620,7 +2926,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2026-04-12_college-ambassador-program-how-to-for-startups/backdrop-4b38ddb717c7.webp",
     "imageAlt": "A stack of clothbound books above a city skyline.",
     "preview": "/assets/img/articles/2026-04-12_college-ambassador-program-how-to-for-startups/preview-e43f23811cf7.webp",
-    "previewAlt": "Radiating waves pass between figures on distant hilltops."
+    "previewAlt": "Radiating waves pass between figures on distant hilltops.",
+    "publishedAt": 1776006049,
+    "searchTopics": "Startups Governance"
   },
   {
     "category": "companies",
@@ -2637,7 +2945,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2022-05-16_hoppers-big-bet-all-travelers-worry-but-not-about-the-same-thing/backdrop-aa38b54bf420.webp",
     "imageAlt": "A planet surrounded by smaller worlds amid waves of fine lines.",
     "preview": "/assets/img/articles/2022-05-16_hoppers-big-bet-all-travelers-worry-but-not-about-the-same-thing/preview-febdde063c79.webp",
-    "previewAlt": "A small sailboat crosses rolling waves under a luminous sky."
+    "previewAlt": "A small sailboat crosses rolling waves under a luminous sky.",
+    "publishedAt": 1652715214,
+    "searchTopics": ""
   },
   {
     "category": "companies",
@@ -2654,7 +2964,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2022-05-12_info-diet-tandem-ceo-rajiv-ayyangar/backdrop-b1663c3bbc8d.webp",
     "imageAlt": "A grooved vinyl record above a range of hills.",
     "preview": "/assets/img/articles/2022-05-12_info-diet-tandem-ceo-rajiv-ayyangar/preview-e3aef244485e.webp",
-    "previewAlt": "A large lens reveals a small figure on the horizon."
+    "previewAlt": "A large lens reveals a small figure on the horizon.",
+    "publishedAt": 1652382235,
+    "searchTopics": ""
   },
   {
     "category": "companies",
@@ -2671,7 +2983,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2022-05-11_how-to-make-talent-scouts-work-for-you/backdrop-b6d4ab0cbc50.webp",
     "imageAlt": "A magnifying glass against a sweeping beam of light.",
     "preview": "/assets/img/articles/2022-05-11_how-to-make-talent-scouts-work-for-you/preview-98ed4444a00e.webp",
-    "previewAlt": "An oversized eye watches a field of shifting parallel stripes."
+    "previewAlt": "An oversized eye watches a field of shifting parallel stripes.",
+    "publishedAt": 1652277644,
+    "searchTopics": ""
   },
   {
     "category": "companies",
@@ -2688,7 +3002,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2022-05-10_mongodb-cto-cloud-providers-southeast-asia/backdrop-d0d6bd5d224d.webp",
     "imageAlt": "A stack of metallic data disks inside a series of luminous orbits.",
     "preview": "/assets/img/articles/2022-05-10_mongodb-cto-cloud-providers-southeast-asia/preview-9a403ee6c3db.webp",
-    "previewAlt": "Cascades of glowing dots descend from a cloud."
+    "previewAlt": "Cascades of glowing dots descend from a cloud.",
+    "publishedAt": 1652191255,
+    "searchTopics": "Software"
   },
   {
     "category": "crypto",
@@ -2705,7 +3021,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2022-05-06_7-essential-ingredients-of-a-metaverse/backdrop-ccf53e19ae07.webp",
     "imageAlt": "A floating cube made of smaller blocks in front of a dark circular field.",
     "preview": "/assets/img/articles/2022-05-06_7-essential-ingredients-of-a-metaverse/preview-05ded249459f.webp",
-    "previewAlt": "Luminous doorways recede into the distance in front of a traveler."
+    "previewAlt": "Luminous doorways recede into the distance in front of a traveler.",
+    "publishedAt": 1651833075,
+    "searchTopics": ""
   },
   {
     "category": "companies",
@@ -2722,7 +3040,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2022-05-03_to-start-building-a-community-master-these-two-concepts/backdrop-a9bb4f0bd516.webp",
     "imageAlt": "A circle of reflective game pieces among connected points of light.",
     "preview": "/assets/img/articles/2022-05-03_to-start-building-a-community-master-these-two-concepts/preview-51d023e9c30f.webp",
-    "previewAlt": "A web of illuminated spheres connects distant points in the dark."
+    "previewAlt": "A web of illuminated spheres connects distant points in the dark.",
+    "publishedAt": 1651594319,
+    "searchTopics": ""
   },
   {
     "category": "technology",
@@ -2739,7 +3059,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2022-05-02_the-future-of-search-is-boutique/backdrop-29c3e59f2e23.webp",
     "imageAlt": "A magnifying glass inside a series of luminous orbits.",
     "preview": "/assets/img/articles/2022-05-02_the-future-of-search-is-boutique/preview-3cc66c7af795.webp",
-    "previewAlt": "A reader walks across the pages of a vast open book."
+    "previewAlt": "A reader walks across the pages of a vast open book.",
+    "publishedAt": 1651500029,
+    "searchTopics": ""
   },
   {
     "category": "companies",
@@ -2756,7 +3078,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2022-04-29_info-diet-sean-kim/backdrop-a32a536e0f1c.webp",
     "imageAlt": "A three-dimensional sound wave against a sweeping beam of light.",
     "preview": "/assets/img/articles/2022-04-29_info-diet-sean-kim/preview-10dc25e40094.webp",
-    "previewAlt": "A reader leans over the brightly lit pages of a book."
+    "previewAlt": "A reader leans over the brightly lit pages of a book.",
+    "publishedAt": 1651244402,
+    "searchTopics": ""
   },
   {
     "category": "companies",
@@ -2773,7 +3097,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2022-04-22_data-science-and-economics-art-of-ideas/backdrop-0134a11ac4d7.webp",
     "imageAlt": "A row of rising metallic bars against a bright disk.",
     "preview": "/assets/img/articles/2022-04-22_data-science-and-economics-art-of-ideas/preview-67533e514e14.webp",
-    "previewAlt": "A beam of light rises from a series of stepped towers."
+    "previewAlt": "A beam of light rises from a series of stepped towers.",
+    "publishedAt": 1650636048,
+    "searchTopics": "Science"
   },
   {
     "category": "crypto",
@@ -2790,7 +3116,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2022-04-21_a-guide-to-decentralized-biotech/backdrop-3e292c73a78e.webp",
     "imageAlt": "A metallic double helix among connected points of light.",
     "preview": "/assets/img/articles/2022-04-21_a-guide-to-decentralized-biotech/preview-9c6b6b9e1cc3.webp",
-    "previewAlt": "Two undulating chains weave into a colorful double helix."
+    "previewAlt": "Two undulating chains weave into a colorful double helix.",
+    "publishedAt": 1650500211,
+    "searchTopics": "Governance Science"
   },
   {
     "category": "companies",
@@ -2807,7 +3135,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2022-04-18_managing-your-mental-health-while-running-a-startup/backdrop-6eb048226625.webp",
     "imageAlt": "A planet surrounded by smaller worlds inside a series of luminous orbits.",
     "preview": "/assets/img/articles/2022-04-18_managing-your-mental-health-while-running-a-startup/preview-923e46fcc5c8.webp",
-    "previewAlt": "A lone figure shelters falling luminous droplets under an umbrella."
+    "previewAlt": "A lone figure shelters falling luminous droplets under an umbrella.",
+    "publishedAt": 1650290409,
+    "searchTopics": "Startups Science"
   },
   {
     "category": "companies",
@@ -2824,7 +3154,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2022-04-14_marketplace-100/backdrop-ad00863e09da.webp",
     "imageAlt": "A row of rising metallic bars above a city skyline.",
     "preview": "/assets/img/articles/2022-04-14_marketplace-100/preview-3f061144cfee.webp",
-    "previewAlt": "A traveler stands at the opening between tall geometric walls."
+    "previewAlt": "A traveler stands at the opening between tall geometric walls.",
+    "publishedAt": 1649916036,
+    "searchTopics": ""
   },
   {
     "category": "companies",
@@ -2841,7 +3173,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2022-04-12_drive-business-growth-by-fostering-community-gtc/backdrop-b21fa6f2f8de.webp",
     "imageAlt": "A circle of reflective game pieces amid waves of fine lines.",
     "preview": "/assets/img/articles/2022-04-12_drive-business-growth-by-fostering-community-gtc/preview-a92327dc97c9.webp",
-    "previewAlt": "Three silhouettes in contrasting colors look in the same direction."
+    "previewAlt": "Three silhouettes in contrasting colors look in the same direction.",
+    "publishedAt": 1649772000,
+    "searchTopics": ""
   },
   {
     "category": "crypto",
@@ -2858,7 +3192,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2022-04-07_web3-decentralization-models-framework-principles-how-to/backdrop-6bfa61752f81.webp",
     "imageAlt": "A lattice of connected spheres over a network of intersecting arcs.",
     "preview": "/assets/img/articles/2022-04-07_web3-decentralization-models-framework-principles-how-to/preview-92b7e51324f9.webp",
-    "previewAlt": "Glowing transparent layers stack above a dark landscape."
+    "previewAlt": "Glowing transparent layers stack above a dark landscape.",
+    "publishedAt": 1649322953,
+    "searchTopics": "Governance Software"
   },
   {
     "category": "crypto",
@@ -2875,7 +3211,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2022-04-04_can-community-composability-help-web2-users-make-the-jump-to-web3/backdrop-a15deb9fbe26.webp",
     "imageAlt": "Three interlocking metal links inside a series of luminous orbits.",
     "preview": "/assets/img/articles/2022-04-04_can-community-composability-help-web2-users-make-the-jump-to-web3/preview-85a9ad38eaad.webp",
-    "previewAlt": "A figure crosses a narrow bridge between two steep cliffs."
+    "previewAlt": "A figure crosses a narrow bridge between two steep cliffs.",
+    "publishedAt": 1649091728,
+    "searchTopics": ""
   },
   {
     "category": "companies",
@@ -2892,7 +3230,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2022-03-23_data50/backdrop-1c266dc5bfdd.webp",
     "imageAlt": "A stack of metallic data disks over a stylized market chart.",
     "preview": "/assets/img/articles/2022-03-23_data50/preview-e07b938b067b.webp",
-    "previewAlt": "A web of illuminated spheres connects distant points in the dark."
+    "previewAlt": "A web of illuminated spheres connects distant points in the dark.",
+    "publishedAt": 1648015243,
+    "searchTopics": "Startups"
   },
   {
     "category": "companies",
@@ -2909,7 +3249,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2022-03-18_data-rights-stifle-innovation-in-the-dod/backdrop-50561b9d7a1b.webp",
     "imageAlt": "A stack of certificates with a metallic seal among connected points of light.",
     "preview": "/assets/img/articles/2022-03-18_data-rights-stifle-innovation-in-the-dod/preview-d66a8c61d770.webp",
-    "previewAlt": "Light pours through a giant keyhole in front of a small figure."
+    "previewAlt": "Light pours through a giant keyhole in front of a small figure.",
+    "publishedAt": 1647612031,
+    "searchTopics": "Policy Software"
   },
   {
     "category": "companies",
@@ -2926,7 +3268,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2022-03-17_the-key-to-enterprise-sales/backdrop-c543c75d37d3.webp",
     "imageAlt": "A group of high-rise buildings against a bright disk.",
     "preview": "/assets/img/articles/2022-03-17_the-key-to-enterprise-sales/preview-c31809949feb.webp",
-    "previewAlt": "Light falls between the pillars of a monumental building."
+    "previewAlt": "Light falls between the pillars of a monumental building.",
+    "publishedAt": 1647525608,
+    "searchTopics": ""
   },
   {
     "category": "companies",
@@ -2943,7 +3287,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2022-03-11_what-modern-fertility-founder-afton-vechery-reads/backdrop-d71a5fcde124.webp",
     "imageAlt": "A stack of clothbound books against a layered mountain landscape.",
     "preview": "/assets/img/articles/2022-03-11_what-modern-fertility-founder-afton-vechery-reads/preview-0b9c6725db24.webp",
-    "previewAlt": "A reader leans over the brightly lit pages of a book."
+    "previewAlt": "A reader leans over the brightly lit pages of a book.",
+    "publishedAt": 1647023460,
+    "searchTopics": "Science"
   },
   {
     "category": "technology",
@@ -2960,7 +3306,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2022-03-08_alphafold-gpt-3-and-how-to-augment-intelligence-with-ai-pt-2/backdrop-382d26a18fb7.webp",
     "imageAlt": "A tunnel of rotating square frames among connected points of light.",
     "preview": "/assets/img/articles/2022-03-08_alphafold-gpt-3-and-how-to-augment-intelligence-with-ai-pt-2/preview-256959cc64d6.webp",
-    "previewAlt": "A luminous chip hovers above a patterned field."
+    "previewAlt": "A luminous chip hovers above a patterned field.",
+    "publishedAt": 1646755207,
+    "searchTopics": "OpenAI AI"
   },
   {
     "category": "technology",
@@ -2977,7 +3325,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2022-03-07_alphafold-gpt-3-and-how-to-augment-intelligence-with-ai/backdrop-89e30fc915a7.webp",
     "imageAlt": "A metallic double helix amid waves of fine lines.",
     "preview": "/assets/img/articles/2022-03-07_alphafold-gpt-3-and-how-to-augment-intelligence-with-ai/preview-290e30e75618.webp",
-    "previewAlt": "An illuminated constellation extends from a face in profile."
+    "previewAlt": "An illuminated constellation extends from a face in profile.",
+    "publishedAt": 1646671542,
+    "searchTopics": "OpenAI AI"
   },
   {
     "category": "companies",
@@ -2994,7 +3344,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2022-03-02_a-decade-of-deep-learning-ai-startup/backdrop-8ef1eeef0d8d.webp",
     "imageAlt": "A graphics processor and its circuitry above a city skyline.",
     "preview": "/assets/img/articles/2022-03-02_a-decade-of-deep-learning-ai-startup/preview-69bcba373f14.webp",
-    "previewAlt": "A lone figure climbs a suspended staircase toward a bright sun."
+    "previewAlt": "A lone figure climbs a suspended staircase toward a bright sun.",
+    "publishedAt": 1646236803,
+    "searchTopics": "AI Startups"
   },
   {
     "category": "technology",
@@ -3011,7 +3363,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2022-02-23_announcing-search-new-host-the-a16z-podcast/backdrop-4491a193a8bc.webp",
     "imageAlt": "A three-dimensional sound wave in front of a dark circular field.",
     "preview": "/assets/img/articles/2022-02-23_announcing-search-new-host-the-a16z-podcast/preview-89557b83c70e.webp",
-    "previewAlt": "A profile speaks through a cone of light."
+    "previewAlt": "A profile speaks through a cone of light.",
+    "publishedAt": 1645641445,
+    "searchTopics": ""
   },
   {
     "category": "crypto",
@@ -3028,7 +3382,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2022-02-18_missing-link-web2-web3-custody-wallets/backdrop-8b6a3e048d20.webp",
     "imageAlt": "The combination dial of a steel vault against a sweeping beam of light.",
     "preview": "/assets/img/articles/2022-02-18_missing-link-web2-web3-custody-wallets/preview-9e37c7a2d1cc.webp",
-    "previewAlt": "A pool of light falls across an open vault door."
+    "previewAlt": "A pool of light falls across an open vault door.",
+    "publishedAt": 1645173079,
+    "searchTopics": ""
   },
   {
     "category": "technology",
@@ -3045,7 +3401,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2022-02-17_sql-needs-software-libraries/backdrop-c1ed23c91766.webp",
     "imageAlt": "A stack of metallic data disks over a network of intersecting arcs.",
     "preview": "/assets/img/articles/2022-02-17_sql-needs-software-libraries/preview-dc259c8a36fa.webp",
-    "previewAlt": "Glowing transparent layers stack above a dark landscape."
+    "previewAlt": "Glowing transparent layers stack above a dark landscape.",
+    "publishedAt": 1645113607,
+    "searchTopics": "Software"
   },
   {
     "category": "technology",
@@ -3062,7 +3420,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2022-02-16_software-development-building-for-99-developers/backdrop-35db375416e9.webp",
     "imageAlt": "A floating cube made of smaller blocks inside a series of luminous orbits.",
     "preview": "/assets/img/articles/2022-02-16_software-development-building-for-99-developers/preview-a1068bf3e546.webp",
-    "previewAlt": "Colored spheres roll along parallel tracks, changing direction as they fall."
+    "previewAlt": "Colored spheres roll along parallel tracks, changing direction as they fall.",
+    "publishedAt": 1645027210,
+    "searchTopics": "Software"
   },
   {
     "category": "companies",
@@ -3079,7 +3439,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2022-02-14_what-replit-ceo-amjad-massad-reads/backdrop-5fd9bbf7bf30.webp",
     "imageAlt": "A stack of clothbound books among connected points of light.",
     "preview": "/assets/img/articles/2022-02-14_what-replit-ceo-amjad-massad-reads/preview-b085fce2d2cd.webp",
-    "previewAlt": "A reader leans over the brightly lit pages of a book."
+    "previewAlt": "A reader leans over the brightly lit pages of a book.",
+    "publishedAt": 1644870076,
+    "searchTopics": ""
   },
   {
     "category": "companies",
@@ -3096,7 +3458,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2022-02-11_ai-ml-foundation-models-for-the-rest-of-us/backdrop-3e6533a45d29.webp",
     "imageAlt": "A lattice of connected spheres against a dark field of candlesticks.",
     "preview": "/assets/img/articles/2022-02-11_ai-ml-foundation-models-for-the-rest-of-us/preview-1b20e3e59068.webp",
-    "previewAlt": "Cascades of glowing dots descend from a cloud."
+    "previewAlt": "Cascades of glowing dots descend from a cloud.",
+    "publishedAt": 1644591654,
+    "searchTopics": "AI Startups"
   },
   {
     "category": "crypto",
@@ -3113,7 +3477,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2022-02-09_what-is-decentralized-science-aka-desci/backdrop-a92ecf61e5b9.webp",
     "imageAlt": "An atom with crossing orbital rings in front of a dark circular field.",
     "preview": "/assets/img/articles/2022-02-09_what-is-decentralized-science-aka-desci/preview-5fc3abd44db4.webp",
-    "previewAlt": "Bright bodies orbit a sphere on intersecting paths."
+    "previewAlt": "Bright bodies orbit a sphere on intersecting paths.",
+    "publishedAt": 1644400146,
+    "searchTopics": "Science"
   },
   {
     "category": "crypto",
@@ -3130,7 +3496,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2022-02-04_go-to-market-in-web3/backdrop-689495df682b.webp",
     "imageAlt": "A sphere at the top of a floating staircase inside a series of luminous orbits.",
     "preview": "/assets/img/articles/2022-02-04_go-to-market-in-web3/preview-f61bb0f85bfb.webp",
-    "previewAlt": "A dandelion scatters luminous seeds across the sky."
+    "previewAlt": "A dandelion scatters luminous seeds across the sky.",
+    "publishedAt": 1643976433,
+    "searchTopics": "Governance"
   },
   {
     "category": "technology",
@@ -3147,7 +3515,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2022-01-28_excel-in-tech-without-learning-to-code/backdrop-a8a37f875865.webp",
     "imageAlt": "A compass with a two-tone needle above a city skyline.",
     "preview": "/assets/img/articles/2022-01-28_excel-in-tech-without-learning-to-code/preview-d268c0a56da0.webp",
-    "previewAlt": "A lone figure climbs a suspended staircase toward a bright sun."
+    "previewAlt": "A lone figure climbs a suspended staircase toward a bright sun.",
+    "publishedAt": 1643385604,
+    "searchTopics": ""
   },
   {
     "category": "crypto",
@@ -3164,7 +3534,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2022-01-13_defi-gives-financial-privacy-will-regulation-take-it-away/backdrop-2f145b345deb.webp",
     "imageAlt": "A steel padlock against a layered mountain landscape.",
     "preview": "/assets/img/articles/2022-01-13_defi-gives-financial-privacy-will-regulation-take-it-away/preview-63bad0eb7547.webp",
-    "previewAlt": "A floating mask hangs in front of a faceless silhouette."
+    "previewAlt": "A floating mask hangs in front of a faceless silhouette.",
+    "publishedAt": 1642097596,
+    "searchTopics": "Policy DeFi"
   },
   {
     "category": "technology",
@@ -3181,7 +3553,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2022-01-11_automated-design-apps-design-systems/backdrop-36a20397a731.webp",
     "imageAlt": "A tunnel of rotating square frames over a network of intersecting arcs.",
     "preview": "/assets/img/articles/2022-01-11_automated-design-apps-design-systems/preview-c510b8b11b9c.webp",
-    "previewAlt": "A glowing idea takes shape in a translucent light bulb."
+    "previewAlt": "A glowing idea takes shape in a translucent light bulb.",
+    "publishedAt": 1641913220,
+    "searchTopics": "Software"
   },
   {
     "category": "crypto",
@@ -3198,7 +3572,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2021-12-17_the-future-of-work-daos-crypto-networks/backdrop-4e918e2c7d31.webp",
     "imageAlt": "Stacks of gold and silver coins among connected points of light.",
     "preview": "/assets/img/articles/2021-12-17_the-future-of-work-daos-crypto-networks/preview-11d0667f372d.webp",
-    "previewAlt": "A bright seed floats between two outstretched hands."
+    "previewAlt": "A bright seed floats between two outstretched hands.",
+    "publishedAt": 1639760251,
+    "searchTopics": "Governance Networks"
   },
   {
     "category": "crypto",
@@ -3215,7 +3591,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2021-12-09_the-web3-playbook-using-token-incentives-to-bootstrap-new-networks/backdrop-fecb571777bb.webp",
     "imageAlt": "A lattice of connected spheres above a range of hills.",
     "preview": "/assets/img/articles/2021-12-09_the-web3-playbook-using-token-incentives-to-bootstrap-new-networks/preview-9830be73ef4a.webp",
-    "previewAlt": "A green shoot unfurls between colorful hills."
+    "previewAlt": "A green shoot unfurls between colorful hills.",
+    "publishedAt": 1639091091,
+    "searchTopics": "Governance Networks"
   },
   {
     "category": "companies",
@@ -3232,7 +3610,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2021-12-08_equity-compensation-in-tech/backdrop-c345a3e372d2.webp",
     "imageAlt": "A row of rising metallic bars against a layered mountain landscape.",
     "preview": "/assets/img/articles/2021-12-08_equity-compensation-in-tech/preview-03d77f1439c6.webp",
-    "previewAlt": "A figure balances on a tilted beam resting on a sphere."
+    "previewAlt": "A figure balances on a tilted beam resting on a sphere.",
+    "publishedAt": 1638975636,
+    "searchTopics": "Markets"
   },
   {
     "category": "crypto",
@@ -3249,7 +3629,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2021-11-20_dao-canon/backdrop-dab81ea4e5d8.webp",
     "imageAlt": "A stack of clothbound books inside a series of luminous orbits.",
     "preview": "/assets/img/articles/2021-11-20_dao-canon/preview-7f0a780cf50e.webp",
-    "previewAlt": "A reader walks across the pages of a vast open book."
+    "previewAlt": "A reader walks across the pages of a vast open book.",
+    "publishedAt": 1637378766,
+    "searchTopics": "Governance NFTs"
   },
   {
     "category": "crypto",
@@ -3266,7 +3648,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2021-11-18_decentralized-identity-on-chain-reputation/backdrop-46d02eb0518c.webp",
     "imageAlt": "A floating identity card amid waves of fine lines.",
     "preview": "/assets/img/articles/2021-11-18_decentralized-identity-on-chain-reputation/preview-d1800af5ca11.webp",
-    "previewAlt": "A silhouette and its reflection meet over the surface of the water."
+    "previewAlt": "A silhouette and its reflection meet over the surface of the water.",
+    "publishedAt": 1637247622,
+    "searchTopics": "Governance"
   },
   {
     "category": "crypto",
@@ -3283,7 +3667,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2021-11-16_blockchain-networks-and-the-human-factor-how-to-know-whether-theyre-accessible/backdrop-55cbb487cb9c.webp",
     "imageAlt": "A magnifying glass over a network of intersecting arcs.",
     "preview": "/assets/img/articles/2021-11-16_blockchain-networks-and-the-human-factor-how-to-know-whether-theyre-accessible/preview-c44b2a58d63d.webp",
-    "previewAlt": "A ribbon of light links two distant towers."
+    "previewAlt": "A ribbon of light links two distant towers.",
+    "publishedAt": 1637105428,
+    "searchTopics": "Networks"
   },
   {
     "category": "technology",
@@ -3300,7 +3686,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2021-11-10_creator-economy-levels/backdrop-821c84d117f8.webp",
     "imageAlt": "A sphere at the top of a floating staircase in front of a dark circular field.",
     "preview": "/assets/img/articles/2021-11-10_creator-economy-levels/preview-20bb56c55215.webp",
-    "previewAlt": "A beam of light rises from a series of stepped towers."
+    "previewAlt": "A beam of light rises from a series of stepped towers.",
+    "publishedAt": 1636556443,
+    "searchTopics": "Creators"
   },
   {
     "category": "technology",
@@ -3317,7 +3705,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2021-11-04_web-browser-for-kids/backdrop-ab3f012904bb.webp",
     "imageAlt": "A tunnel of rotating square frames above a range of hills.",
     "preview": "/assets/img/articles/2021-11-04_web-browser-for-kids/preview-b45ded2d2569.webp",
-    "previewAlt": "Luminous doorways recede into the distance in front of a traveler."
+    "previewAlt": "Luminous doorways recede into the distance in front of a traveler.",
+    "publishedAt": 1636038039,
+    "searchTopics": ""
   },
   {
     "category": "crypto",
@@ -3334,7 +3724,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2021-11-03_building-and-running-a-dao-why-governance-matters/backdrop-9c1c36ea74bc.webp",
     "imageAlt": "A classical columned facade among connected points of light.",
     "preview": "/assets/img/articles/2021-11-03_building-and-running-a-dao-why-governance-matters/preview-b92de3ca5b4d.webp",
-    "previewAlt": "Small figures stand on opposite sides of a giant voting box."
+    "previewAlt": "Small figures stand on opposite sides of a giant voting box.",
+    "publishedAt": 1635948039,
+    "searchTopics": "Governance DeFi NFTs"
   },
   {
     "category": "companies",
@@ -3351,7 +3743,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2021-10-28_creator-platforms-neglect-the-sell/backdrop-66366e0cc26a.webp",
     "imageAlt": "A grooved vinyl record against a bright disk.",
     "preview": "/assets/img/articles/2021-10-28_creator-platforms-neglect-the-sell/preview-14179669205d.webp",
-    "previewAlt": "A glowing card is offered by a stylized hand."
+    "previewAlt": "A glowing card is offered by a stylized hand.",
+    "publishedAt": 1635433242,
+    "searchTopics": "Creators Payments"
   },
   {
     "category": "technology",
@@ -3368,7 +3762,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2021-10-19_strategy-behind-china-tech/backdrop-c0529d74d568.webp",
     "imageAlt": "A group of high-rise buildings in front of a dark circular field.",
     "preview": "/assets/img/articles/2021-10-19_strategy-behind-china-tech/preview-2b5ec8e9a6e5.webp",
-    "previewAlt": "A lone figure climbs a suspended staircase toward a bright sun."
+    "previewAlt": "A lone figure climbs a suspended staircase toward a bright sun.",
+    "publishedAt": 1634655619,
+    "searchTopics": ""
   },
   {
     "category": "crypto",
@@ -3385,7 +3781,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2021-10-13_tokens-are-a-new-digital-primitive/backdrop-b8063f98a136.webp",
     "imageAlt": "A cut gemstone among connected points of light.",
     "preview": "/assets/img/articles/2021-10-13_tokens-are-a-new-digital-primitive/preview-47c21fcb62a0.webp",
-    "previewAlt": "Bright bodies orbit a sphere on intersecting paths."
+    "previewAlt": "Bright bodies orbit a sphere on intersecting paths.",
+    "publishedAt": 1634137255,
+    "searchTopics": ""
   },
   {
     "category": "crypto",
@@ -3402,7 +3800,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2021-10-12_the-world-needs-a-new-protocol-for-global-travel/backdrop-9d3a433838c2.webp",
     "imageAlt": "A planet surrounded by smaller worlds against a layered mountain landscape.",
     "preview": "/assets/img/articles/2021-10-12_the-world-needs-a-new-protocol-for-global-travel/preview-807c2743db73.webp",
-    "previewAlt": "A small sailboat crosses rolling waves under a luminous sky."
+    "previewAlt": "A small sailboat crosses rolling waves under a luminous sky.",
+    "publishedAt": 1634054834,
+    "searchTopics": ""
   },
   {
     "category": "technology",
@@ -3419,7 +3819,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2021-10-08_software-style-over-branding/backdrop-65639bf130f4.webp",
     "imageAlt": "A floating identity card over a network of intersecting arcs.",
     "preview": "/assets/img/articles/2021-10-08_software-style-over-branding/preview-cc6961ef1c7c.webp",
-    "previewAlt": "A silhouette and its reflection meet over the surface of the water."
+    "previewAlt": "A silhouette and its reflection meet over the surface of the water.",
+    "publishedAt": 1633707037,
+    "searchTopics": "Software"
   },
   {
     "category": "crypto",
@@ -3436,7 +3838,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2021-10-07_why-web3-matters/backdrop-2427ddb5eb71.webp",
     "imageAlt": "A lattice of connected spheres against a bright disk.",
     "preview": "/assets/img/articles/2021-10-07_why-web3-matters/preview-5f06dd0b3fc8.webp",
-    "previewAlt": "A web of illuminated spheres connects distant points in the dark."
+    "previewAlt": "A web of illuminated spheres connects distant points in the dark.",
+    "publishedAt": 1633611646,
+    "searchTopics": "Networks Governance"
   },
   {
     "category": "companies",
@@ -3453,7 +3857,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2021-10-05_music-copyright-ugc/backdrop-78716c9e1e3d.webp",
     "imageAlt": "A grooved vinyl record amid waves of fine lines.",
     "preview": "/assets/img/articles/2021-10-05_music-copyright-ugc/preview-e67072a2d936.webp",
-    "previewAlt": "Radiating waves pass between figures on distant hilltops."
+    "previewAlt": "Radiating waves pass between figures on distant hilltops.",
+    "publishedAt": 1633451416,
+    "searchTopics": "Creators"
   },
   {
     "category": "crypto",
@@ -3470,7 +3876,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2021-09-30_reputation-based-systems/backdrop-aab1d23bab94.webp",
     "imageAlt": "An arrow at the center of a target inside a series of luminous orbits.",
     "preview": "/assets/img/articles/2021-09-30_reputation-based-systems/preview-628bd34a2615.webp",
-    "previewAlt": "A large lens reveals a small figure on the horizon."
+    "previewAlt": "A large lens reveals a small figure on the horizon.",
+    "publishedAt": 1633014022,
+    "searchTopics": ""
   },
   {
     "category": "crypto",
@@ -3487,7 +3895,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2021-09-27_stablecoins-stability-and-financial-inclusion/backdrop-8d2afb48b016.webp",
     "imageAlt": "Stacks of gold and silver coins amid waves of fine lines.",
     "preview": "/assets/img/articles/2021-09-27_stablecoins-stability-and-financial-inclusion/preview-37aca70b9c92.webp",
-    "previewAlt": "A figure crosses a narrow bridge between two steep cliffs."
+    "previewAlt": "A figure crosses a narrow bridge between two steep cliffs.",
+    "publishedAt": 1632733237,
+    "searchTopics": "Stablecoins"
   },
   {
     "category": "technology",
@@ -3504,7 +3914,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2021-09-22_latin-america-creator-economy/backdrop-dfd891f17b05.webp",
     "imageAlt": "A three-dimensional sound wave above a city skyline.",
     "preview": "/assets/img/articles/2021-09-22_latin-america-creator-economy/preview-80284b4ee3c8.webp",
-    "previewAlt": "A red sphere slips through a crack between two opposing cliffs."
+    "previewAlt": "A red sphere slips through a crack between two opposing cliffs.",
+    "publishedAt": 1632322807,
+    "searchTopics": "Creators"
   },
   {
     "category": "technology",
@@ -3521,7 +3933,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2021-09-21_global-labs-pose-major-threat-heres-what-u-s-should-do/backdrop-bbc7db4f55e7.webp",
     "imageAlt": "A cluster of spheres around a central core over a network of intersecting arcs.",
     "preview": "/assets/img/articles/2021-09-21_global-labs-pose-major-threat-heres-what-u-s-should-do/preview-a077806ac080.webp",
-    "previewAlt": "Two undulating chains weave into a colorful double helix."
+    "previewAlt": "Two undulating chains weave into a colorful double helix.",
+    "publishedAt": 1632239330,
+    "searchTopics": "Science"
   },
   {
     "category": "technology",
@@ -3538,7 +3952,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2021-09-15_economic-case-for-curbing-aging/backdrop-61da2ccf77fc.webp",
     "imageAlt": "An atom with crossing orbital rings above a range of hills.",
     "preview": "/assets/img/articles/2021-09-15_economic-case-for-curbing-aging/preview-73cdf6c1b54a.webp",
-    "previewAlt": "A green shoot unfurls between colorful hills."
+    "previewAlt": "A green shoot unfurls between colorful hills.",
+    "publishedAt": 1631718030,
+    "searchTopics": "Science"
   },
   {
     "category": "crypto",
@@ -3555,7 +3971,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2021-09-13_minimum-viable-participation-in-crypto-games-costs-accessibility/backdrop-267e8d0af22a.webp",
     "imageAlt": "A cut gemstone against a sweeping beam of light.",
     "preview": "/assets/img/articles/2021-09-13_minimum-viable-participation-in-crypto-games-costs-accessibility/preview-4f8f792bd9cc.webp",
-    "previewAlt": "A profile speaks through a cone of light."
+    "previewAlt": "A profile speaks through a cone of light.",
+    "publishedAt": 1631567736,
+    "searchTopics": "Creators"
   },
   {
     "category": "technology",
@@ -3572,7 +3990,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2021-09-08_virtual-therapy-distanced-intimacy/backdrop-6a6ddf38be0c.webp",
     "imageAlt": "A circle of reflective game pieces inside a series of luminous orbits.",
     "preview": "/assets/img/articles/2021-09-08_virtual-therapy-distanced-intimacy/preview-2610be74ddc0.webp",
-    "previewAlt": "Radiating waves pass between figures on distant hilltops."
+    "previewAlt": "Radiating waves pass between figures on distant hilltops.",
+    "publishedAt": 1631087986,
+    "searchTopics": ""
   },
   {
     "category": "technology",
@@ -3589,7 +4009,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2021-09-08_why-california-burns-the-facts-behind-the-flames/backdrop-d7a63f610b53.webp",
     "imageAlt": "Smoke and embers rising among silhouetted California redwoods.",
     "preview": "/assets/img/articles/2021-09-08_why-california-burns-the-facts-behind-the-flames/preview-85d6b3da0e2b.webp",
-    "previewAlt": "A crack divides a luminous sphere into two halves."
+    "previewAlt": "A crack divides a luminous sphere into two halves.",
+    "publishedAt": 1631087910,
+    "searchTopics": "Science"
   },
   {
     "category": "technology",
@@ -3606,7 +4028,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2021-09-08_the-case-for-developer-experience/backdrop-f7a57463b3dc.webp",
     "imageAlt": "A set of separated layers among connected points of light.",
     "preview": "/assets/img/articles/2021-09-08_the-case-for-developer-experience/preview-26de6091efe1.webp",
-    "previewAlt": "Glowing transparent layers stack above a dark landscape."
+    "previewAlt": "Glowing transparent layers stack above a dark landscape.",
+    "publishedAt": 1631087874,
+    "searchTopics": "Software"
   },
   {
     "category": "technology",
@@ -3623,7 +4047,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2021-09-08_esports-business-models/backdrop-674fa54c68ae.webp",
     "imageAlt": "A tunnel of rotating square frames against a bright disk.",
     "preview": "/assets/img/articles/2021-09-08_esports-business-models/preview-b119d0a7947e.webp",
-    "previewAlt": "Three silhouettes in contrasting colors look in the same direction."
+    "previewAlt": "Three silhouettes in contrasting colors look in the same direction.",
+    "publishedAt": 1631087812,
+    "searchTopics": ""
   },
   {
     "category": "technology",
@@ -3640,7 +4066,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2021-06-24_global-shipping-infrastructure-and-ever-given/backdrop-ed40df4c68aa.webp",
     "imageAlt": "An aerial illustration of a container ship crossing a narrow canal between sand dunes.",
     "preview": "/assets/img/articles/2021-06-24_global-shipping-infrastructure-and-ever-given/preview-6c62994e6d15.webp",
-    "previewAlt": "A small sailboat crosses rolling waves under a luminous sky."
+    "previewAlt": "A small sailboat crosses rolling waves under a luminous sky.",
+    "publishedAt": 1624492809,
+    "searchTopics": ""
   },
   {
     "category": "companies",
@@ -3657,7 +4085,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2021-06-16_hybrid-anxiety-optimism-future-of-work/backdrop-996292c77e0c.webp",
     "imageAlt": "A group of high-rise buildings over a network of intersecting arcs.",
     "preview": "/assets/img/articles/2021-06-16_hybrid-anxiety-optimism-future-of-work/preview-a0062d3e926f.webp",
-    "previewAlt": "A traveler stands at the opening between tall geometric walls."
+    "previewAlt": "A traveler stands at the opening between tall geometric walls.",
+    "publishedAt": 1623826865,
+    "searchTopics": ""
   },
   {
     "category": "technology",
@@ -3674,7 +4104,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2021-06-16_extinction-mining-ancient-innovation-future-solutions/backdrop-a179cc41ef30.webp",
     "imageAlt": "A metallic double helix above a range of hills.",
     "preview": "/assets/img/articles/2021-06-16_extinction-mining-ancient-innovation-future-solutions/preview-00d851a6174c.webp",
-    "previewAlt": "A tiny figure walks among towering luminous stems."
+    "previewAlt": "A tiny figure walks among towering luminous stems.",
+    "publishedAt": 1623801619,
+    "searchTopics": ""
   },
   {
     "category": "technology",
@@ -3691,7 +4123,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2021-06-15_on-workplace-productivity/backdrop-e126bc5c7e08.webp",
     "imageAlt": "An arrow at the center of a target among connected points of light.",
     "preview": "/assets/img/articles/2021-06-15_on-workplace-productivity/preview-df2215c08a9b.webp",
-    "previewAlt": "A large lens reveals a small figure on the horizon."
+    "previewAlt": "A large lens reveals a small figure on the horizon.",
+    "publishedAt": 1623715652,
+    "searchTopics": ""
   },
   {
     "category": "technology",
@@ -3708,7 +4142,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2021-06-15_marshall-plan-to-solve-global-vaccine-shortfall/backdrop-69beeb919990.webp",
     "imageAlt": "A cluster of spheres around a central core against a bright disk.",
     "preview": "/assets/img/articles/2021-06-15_marshall-plan-to-solve-global-vaccine-shortfall/preview-7201abcf4705.webp",
-    "previewAlt": "A bright seed floats between two outstretched hands."
+    "previewAlt": "A bright seed floats between two outstretched hands.",
+    "publishedAt": 1623715611,
+    "searchTopics": "Science"
   },
   {
     "category": "technology",
@@ -3725,7 +4161,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2021-06-15_cohort-based-courses/backdrop-b0bb03882a69.webp",
     "imageAlt": "A stack of clothbound books amid waves of fine lines.",
     "preview": "/assets/img/articles/2021-06-15_cohort-based-courses/preview-eecab9827287.webp",
-    "previewAlt": "A reader walks across the pages of a vast open book."
+    "previewAlt": "A reader walks across the pages of a vast open book.",
+    "publishedAt": 1623715522,
+    "searchTopics": ""
   },
   {
     "category": "crypto",
@@ -3742,7 +4180,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2021-06-15_what-is-decentralized-finance/backdrop-c3c8a2a8df95.webp",
     "imageAlt": "A floating cube made of smaller blocks over a stylized market chart.",
     "preview": "/assets/img/articles/2021-06-15_what-is-decentralized-finance/preview-29e2ec3a6051.webp",
-    "previewAlt": "Glowing transparent layers stack above a dark landscape."
+    "previewAlt": "Glowing transparent layers stack above a dark landscape.",
+    "publishedAt": 1623715453,
+    "searchTopics": "DeFi Governance"
   },
   {
     "category": "technology",
@@ -3759,7 +4199,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2021-06-15_law-as-code/backdrop-6373dc265404.webp",
     "imageAlt": "A classical columned facade inside a series of luminous orbits.",
     "preview": "/assets/img/articles/2021-06-15_law-as-code/preview-d51551accf1d.webp",
-    "previewAlt": "Light falls between the pillars of a monumental building."
+    "previewAlt": "Light falls between the pillars of a monumental building.",
+    "publishedAt": 1623715438,
+    "searchTopics": "Software"
   },
   {
     "category": "companies",
@@ -3777,7 +4219,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2026-09-09_north-star-metrics/backdrop-faa73f518585.webp",
     "imageAlt": "A compass with a two-tone needle over a stylized market chart.",
     "preview": "/assets/img/articles/2026-09-09_north-star-metrics/preview-0d4d2c290371.webp",
-    "previewAlt": "An oversized eye watches a field of shifting parallel stripes."
+    "previewAlt": "An oversized eye watches a field of shifting parallel stripes.",
+    "publishedAt": 1788912127,
+    "searchTopics": ""
   },
   {
     "category": "crypto",
@@ -3794,7 +4238,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2021-06-15_creator-tokens-and-community-tokens/backdrop-5091eb92cd41.webp",
     "imageAlt": "Stacks of gold and silver coins over a network of intersecting arcs.",
     "preview": "/assets/img/articles/2021-06-15_creator-tokens-and-community-tokens/preview-a05674621f64.webp",
-    "previewAlt": "A dandelion scatters luminous seeds across the sky."
+    "previewAlt": "A dandelion scatters luminous seeds across the sky.",
+    "publishedAt": 1623715313,
+    "searchTopics": "Creators"
   },
   {
     "category": "crypto",
@@ -3811,7 +4257,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2021-06-15_crypto-and-community-owned-characters/backdrop-162821c5fa51.webp",
     "imageAlt": "A planet surrounded by smaller worlds in front of a dark circular field.",
     "preview": "/assets/img/articles/2021-06-15_crypto-and-community-owned-characters/preview-5c685221ec78.webp",
-    "previewAlt": "A floating mask hangs in front of a faceless silhouette."
+    "previewAlt": "A floating mask hangs in front of a faceless silhouette.",
+    "publishedAt": 1623715311,
+    "searchTopics": "Creators"
   },
   {
     "category": "companies",
@@ -3828,7 +4276,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2021-06-15_speculation-is-necessary-governments-can-help/backdrop-af4665918a8c.webp",
     "imageAlt": "A row of rising metallic bars over a network of intersecting arcs.",
     "preview": "/assets/img/articles/2021-06-15_speculation-is-necessary-governments-can-help/preview-20f6d70fb0d4.webp",
-    "previewAlt": "A beam of light rises from a series of stepped towers."
+    "previewAlt": "A beam of light rises from a series of stepped towers.",
+    "publishedAt": 1623715311,
+    "searchTopics": "Markets"
   },
   {
     "category": "technology",
@@ -3846,7 +4296,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2026-09-09_product-thinking/backdrop-4ff2a9413e05.webp",
     "imageAlt": "A compass with a two-tone needle against a bright disk.",
     "preview": "/assets/img/articles/2026-09-09_product-thinking/preview-34a2e1ca60b2.webp",
-    "previewAlt": "A glowing idea takes shape in a translucent light bulb."
+    "previewAlt": "A glowing idea takes shape in a translucent light bulb.",
+    "publishedAt": 1788912107,
+    "searchTopics": ""
   },
   {
     "category": "crypto",
@@ -3863,7 +4315,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2021-06-15_a-taxonomy-of-tokens-distinctions-with-a-difference/backdrop-5b8a000aa204.webp",
     "imageAlt": "Stacks of gold and silver coins inside a series of luminous orbits.",
     "preview": "/assets/img/articles/2021-06-15_a-taxonomy-of-tokens-distinctions-with-a-difference/preview-e2bd82b7cc2a.webp",
-    "previewAlt": "Colored spheres roll along parallel tracks, changing direction as they fall."
+    "previewAlt": "Colored spheres roll along parallel tracks, changing direction as they fall.",
+    "publishedAt": 1623715305,
+    "searchTopics": ""
   },
   {
     "category": "companies",
@@ -3880,7 +4334,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2021-06-15_community-e2-89-a0-marketing-why-we-need-go-to-community-not-just-go-to-market/backdrop-64c66264e5b8.webp",
     "imageAlt": "A circle of reflective game pieces against a layered mountain landscape.",
     "preview": "/assets/img/articles/2021-06-15_community-e2-89-a0-marketing-why-we-need-go-to-community-not-just-go-to-market/preview-292eb99a6a69.webp",
-    "previewAlt": "Radiating waves pass between figures on distant hilltops."
+    "previewAlt": "Radiating waves pass between figures on distant hilltops.",
+    "publishedAt": 1623715304,
+    "searchTopics": ""
   },
   {
     "category": "technology",
@@ -3897,7 +4353,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2021-06-15_what-we-learned-doing-fast-grants/backdrop-c71993a162e8.webp",
     "imageAlt": "An atom with crossing orbital rings over a network of intersecting arcs.",
     "preview": "/assets/img/articles/2021-06-15_what-we-learned-doing-fast-grants/preview-2e2baaad6949.webp",
-    "previewAlt": "Two undulating chains weave into a colorful double helix."
+    "previewAlt": "Two undulating chains weave into a colorful double helix.",
+    "publishedAt": 1623715303,
+    "searchTopics": "Science"
   },
   {
     "category": "technology",
@@ -3914,7 +4372,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2021-06-15_the-world-game/backdrop-a4ef5b1b7cf6.webp",
     "imageAlt": "A planet surrounded by smaller worlds among connected points of light.",
     "preview": "/assets/img/articles/2021-06-15_the-world-game/preview-7cc1b2d0c977.webp",
-    "previewAlt": "A figure balances on a tilted beam resting on a sphere."
+    "previewAlt": "A figure balances on a tilted beam resting on a sphere.",
+    "publishedAt": 1623715288,
+    "searchTopics": ""
   },
   {
     "category": "technology",
@@ -3931,7 +4391,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2021-06-15_fans-drive-hit-ips/backdrop-77d5b926350b.webp",
     "imageAlt": "A grooved vinyl record inside a series of luminous orbits.",
     "preview": "/assets/img/articles/2021-06-15_fans-drive-hit-ips/preview-d945980b8d23.webp",
-    "previewAlt": "Three silhouettes in contrasting colors look in the same direction."
+    "previewAlt": "Three silhouettes in contrasting colors look in the same direction.",
+    "publishedAt": 1623715287,
+    "searchTopics": "Creators"
   },
   {
     "category": "companies",
@@ -3948,7 +4410,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2021-06-15_the-new-market-momentum-reading-the-technical-indicators/backdrop-142dc0b25c41.webp",
     "imageAlt": "A cluster of trading candlesticks amid waves of fine lines.",
     "preview": "/assets/img/articles/2021-06-15_the-new-market-momentum-reading-the-technical-indicators/preview-cb68beb9b8af.webp",
-    "previewAlt": "A small sailboat crosses rolling waves under a luminous sky."
+    "previewAlt": "A small sailboat crosses rolling waves under a luminous sky.",
+    "publishedAt": 1623715282,
+    "searchTopics": "Markets"
   },
   {
     "category": "crypto",
@@ -3965,7 +4429,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2021-06-15_how-composability-unlocks-crypto-and-everything-else/backdrop-f77f766b21d5.webp",
     "imageAlt": "A set of separated layers in front of a dark circular field.",
     "preview": "/assets/img/articles/2021-06-15_how-composability-unlocks-crypto-and-everything-else/preview-6ca476862315.webp",
-    "previewAlt": "Glowing transparent layers stack above a dark landscape."
+    "previewAlt": "Glowing transparent layers stack above a dark landscape.",
+    "publishedAt": 1623715275,
+    "searchTopics": "Software Bitcoin Ethereum"
   },
   {
     "category": "companies",
@@ -3982,7 +4448,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2021-06-15_a-privacy-layer-for-the-web-can-change-everything/backdrop-82cac0e1ed81.webp",
     "imageAlt": "A steel padlock against a bright disk.",
     "preview": "/assets/img/articles/2021-06-15_a-privacy-layer-for-the-web-can-change-everything/preview-98f857e46f51.webp",
-    "previewAlt": "Light pours through a giant keyhole in front of a small figure."
+    "previewAlt": "Light pours through a giant keyhole in front of a small figure.",
+    "publishedAt": 1623715272,
+    "searchTopics": "Exchanges"
   },
   {
     "category": "technology",
@@ -3999,7 +4467,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2021-06-15_well-behaved-bubbles-history-innovation/backdrop-406ed36e775c.webp",
     "imageAlt": "A cluster of spheres around a central core over a stylized market chart.",
     "preview": "/assets/img/articles/2021-06-15_well-behaved-bubbles-history-innovation/preview-899d4ec32103.webp",
-    "previewAlt": "Bright bodies orbit a sphere on intersecting paths."
+    "previewAlt": "Bright bodies orbit a sphere on intersecting paths.",
+    "publishedAt": 1623715271,
+    "searchTopics": ""
   },
   {
     "category": "technology",
@@ -4016,7 +4486,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2021-06-15_publomics-replication-crisis/backdrop-324baa7eb540.webp",
     "imageAlt": "A magnifying glass above a range of hills.",
     "preview": "/assets/img/articles/2021-06-15_publomics-replication-crisis/preview-622481c57f94.webp",
-    "previewAlt": "A reader walks across the pages of a vast open book."
+    "previewAlt": "A reader walks across the pages of a vast open book.",
+    "publishedAt": 1623715270,
+    "searchTopics": "Science"
   },
   {
     "category": "technology",
@@ -4033,7 +4505,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2021-06-15_the-silicon-in-silicon-valley-again/backdrop-c201db185795.webp",
     "imageAlt": "A sphere at the top of a floating staircase against a bright disk.",
     "preview": "/assets/img/articles/2021-06-15_the-silicon-in-silicon-valley-again/preview-e7ef10888d94.webp",
-    "previewAlt": "A figure crosses a narrow bridge between two steep cliffs."
+    "previewAlt": "A figure crosses a narrow bridge between two steep cliffs.",
+    "publishedAt": 1623715266,
+    "searchTopics": ""
   },
   {
     "category": "technology",
@@ -4050,7 +4524,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2021-06-15_the-untapped-potential-of-subtraction/backdrop-065745bb3b3a.webp",
     "imageAlt": "A set of separated layers above a range of hills.",
     "preview": "/assets/img/articles/2021-06-15_the-untapped-potential-of-subtraction/preview-23422de74ff5.webp",
-    "previewAlt": "An hourglass releases a thin stream of light."
+    "previewAlt": "An hourglass releases a thin stream of light.",
+    "publishedAt": 1623715264,
+    "searchTopics": ""
   },
   {
     "category": "technology",
@@ -4067,7 +4543,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2021-06-15_the-creator-economy-for-gaming/backdrop-59e3793664e0.webp",
     "imageAlt": "A tunnel of rotating square frames amid waves of fine lines.",
     "preview": "/assets/img/articles/2021-06-15_the-creator-economy-for-gaming/preview-bcd799a167d0.webp",
-    "previewAlt": "A joystick reaches up from a game console into a glowing sky."
+    "previewAlt": "A joystick reaches up from a game console into a glowing sky.",
+    "publishedAt": 1623715261,
+    "searchTopics": "Creators"
   },
   {
     "category": "crypto",
@@ -4084,7 +4562,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2021-04-02_nft-canon/backdrop-001ef2f47cd5.webp",
     "imageAlt": "A cut gemstone over a network of intersecting arcs.",
     "preview": "/assets/img/articles/2021-04-02_nft-canon/preview-1d24a3aa4fcd.webp",
-    "previewAlt": "A reader walks across the pages of a vast open book."
+    "previewAlt": "A reader walks across the pages of a vast open book.",
+    "publishedAt": 1617339644,
+    "searchTopics": "NFTs Software"
   },
   {
     "category": "crypto",
@@ -4101,7 +4581,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2021-02-27_nfts-thousand-true-fans/backdrop-1896adf1da2c.webp",
     "imageAlt": "A cut gemstone above a range of hills.",
     "preview": "/assets/img/articles/2021-02-27_nfts-thousand-true-fans/preview-7726b777c54c.webp",
-    "previewAlt": "A tiny figure walks among towering luminous stems."
+    "previewAlt": "A tiny figure walks among towering luminous stems.",
+    "publishedAt": 1614422196,
+    "searchTopics": "NFTs Creators"
   },
   {
     "category": "crypto",
@@ -4118,7 +4600,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2021-01-14_control-software-powers-internet/backdrop-fe612889c652.webp",
     "imageAlt": "Three interlocking metal links in front of a dark circular field.",
     "preview": "/assets/img/articles/2021-01-14_control-software-powers-internet/preview-54468ffd578d.webp",
-    "previewAlt": "An illuminated sphere waits at a barrier between massive pillars."
+    "previewAlt": "An illuminated sphere waits at a barrier between massive pillars.",
+    "publishedAt": 1610600456,
+    "searchTopics": "Networks Software"
   },
   {
     "category": "crypto",
@@ -4135,7 +4619,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2020-12-28_state-crypto-builders-guide/backdrop-17c19509b564.webp",
     "imageAlt": "A stack of clothbound books against a sweeping beam of light.",
     "preview": "/assets/img/articles/2020-12-28_state-crypto-builders-guide/preview-3830e973d270.webp",
-    "previewAlt": "A lone figure climbs a suspended staircase toward a bright sun."
+    "previewAlt": "A lone figure climbs a suspended staircase toward a bright sun.",
+    "publishedAt": 1609146054,
+    "searchTopics": "Startups Exchanges Governance Software"
   },
   {
     "category": "crypto",
@@ -4152,7 +4638,9 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2020-04-08_crypto-business-model/backdrop-e09db5f1ead1.webp",
     "imageAlt": "A lattice of connected spheres over a stylized market chart.",
     "preview": "/assets/img/articles/2020-04-08_crypto-business-model/preview-18fae88a06c6.webp",
-    "previewAlt": "A web of illuminated spheres connects distant points in the dark."
+    "previewAlt": "A web of illuminated spheres connects distant points in the dark.",
+    "publishedAt": 1586338782,
+    "searchTopics": "Networks Software"
   },
   {
     "category": "crypto",
@@ -4169,7 +4657,9 @@ window.PRESENCE_NEWS = [
     "featuredRank": 2,
     "republishedDate": "2026-09-09",
     "preview": "/assets/img/articles/2026-09-09_credible-neutrality-guiding-principle/preview-20cd80a69f2f.webp",
-    "previewAlt": "Two faces share a beam of light that balances a sun between them."
+    "previewAlt": "Two faces share a beam of light that balances a sun between them.",
+    "publishedAt": 1788912000,
+    "searchTopics": "Governance Ethereum"
   },
   {
     "category": "companies",
@@ -4186,6 +4676,8 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2016-03-07_all-about-network-effects/backdrop-83cae2e63b3d.webp",
     "imageAlt": "A lattice of connected spheres encircled by light trails.",
     "preview": "/assets/img/articles/2016-03-07_all-about-network-effects/preview-d35723269c3b.webp",
-    "previewAlt": "A web of illuminated spheres connects distant points in the dark."
+    "previewAlt": "A web of illuminated spheres connects distant points in the dark.",
+    "publishedAt": 1457370004,
+    "searchTopics": "Networks"
   }
 ];
