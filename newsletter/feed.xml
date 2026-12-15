@@ -6,7 +6,17 @@
     <description>A daily digest of news, interviews and essays published by Presence.</description>
     <language>en</language>
     <atom:link rel="self" type="application/rss+xml" href="https://presence.news/newsletter/feed.xml" />
-    <lastBuildDate>Mon, 14 Dec 2026 21:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 21:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Presence Newsletter · Tuesday, December 15, 2026</title>
+      <link>https://presence.news/newsletter/#issue-2026-12-15</link>
+      <guid isPermaLink="true">https://presence.news/newsletter/#issue-2026-12-15</guid>
+      <pubDate>Tue, 15 Dec 2026 21:00:00 GMT</pubDate>
+      <description>&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://presence.news/articles/2026-12-15_russia-shifts-crypto-tax-agent-role-to-exchanges-343ca50b51/"&gt;Russia Shifts Crypto Tax Agent Role to Exchanges&lt;/a&gt;&lt;p&gt;Russia&amp;#x27;s Finance Ministry proposes making crypto exchanges tax agents for investors while exempting stablecoins from VAT pending a Dec. 17 review.&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://presence.news/articles/2026-12-15_ethereum-launches-hegot-devnet-to-test-quantum-resistant-security-e3b75f6606/"&gt;Ethereum Launches Hegotá Devnet to Test Quantum-Resistant Security&lt;/a&gt;&lt;p&gt;Ethereum launches Hegotá devnet-0 to test post-quantum security, with a proposed mainnet upgrade in early 2027.&lt;/p&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
+    </item>
     <item>
       <title>Presence Newsletter · Monday, December 14, 2026</title>
       <link>https://presence.news/newsletter/#issue-2026-12-14</link>
@@ -135,16 +145,6 @@
       <description>&lt;ul&gt;
 &lt;li&gt;&lt;a href="https://presence.news/articles/2026-12-02_binance-lists-monad-with-marketing-fund-and-seed-tag-restrictions-da66596e29/"&gt;Binance Lists Monad with Marketing Fund and Seed Tag Restrictions&lt;/a&gt;&lt;p&gt;Binance will list Monad on Dec. 2 with a waived fee, an 850 million MON marketing fund, and seed tag risk requirements for traders.&lt;/p&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href="https://presence.news/articles/2026-12-02_putin-targets-crypto-taxation-as-russian-market-expands-6910854743/"&gt;Putin Targets Crypto Taxation as Russian Market Expands&lt;/a&gt;&lt;p&gt;President Putin estimates 3.7 trillion rubles in Russian crypto investments while new tax rules and trading restrictions take effect.&lt;/p&gt;&lt;/li&gt;
-&lt;/ul&gt;</description>
-    </item>
-    <item>
-      <title>Presence Newsletter · Tuesday, December 1, 2026</title>
-      <link>https://presence.news/newsletter/#issue-2026-12-01</link>
-      <guid isPermaLink="true">https://presence.news/newsletter/#issue-2026-12-01</guid>
-      <pubDate>Tue, 01 Dec 2026 21:00:00 GMT</pubDate>
-      <description>&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://presence.news/articles/2026-12-01_sberbank-launches-regulated-crypto-pilot-in-russia-173f9c6b97/"&gt;Sberbank Launches Regulated Crypto Pilot in Russia&lt;/a&gt;&lt;p&gt;Russia&amp;#x27;s Sberbank completed its first pilot Bitcoin and Ethereum trades via the Moscow Exchange as it rolls out a regulated digital asset market.&lt;/p&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://presence.news/articles/2026-12-01_bitcoin-traders-seek-stability-above-62-200-amid-record-etf-outfl-3aeca330c3/"&gt;Bitcoin Traders Seek Stability Above $62,200 Amid Record ETF Outflows&lt;/a&gt;&lt;p&gt;Bitcoin traders target a close above $62,200 for stability following $5.78 billion in U.S. spot Bitcoin ETF outflows through late November.&lt;/p&gt;&lt;/li&gt;
 &lt;/ul&gt;</description>
     </item>
   </channel>
