@@ -247,7 +247,8 @@
     ".newsroom-hero__inner > *",
     ".section__head > *",
     ".news-filter",
-    ".news-card",
+    // A date spans multiple rows in a daily feed. Keep those rows stationary.
+    '[data-listing="articles"] .news-card',
     ".page-hero__inner > *",
     ".about-grid > article",
     ".article__cat",
