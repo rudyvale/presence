@@ -8,9 +8,11 @@
 <title>XRP — PRESENCE</title>
 <meta name="description" content="Explore Presence reporting, interviews and analysis on XRP.">
 <link rel="icon" href="/assets/img/presence-icon.png" type="image/png">
-<link rel="stylesheet" href="/assets/css/fonts.css?v=ab6db16dd132ea99">
-<link rel="stylesheet" href="/assets/css/site.css?v=ef7228537b64eea7">
+<link rel="stylesheet" href="/assets/css/fonts.css?v=9d78bb5fd5cd28b2">
+<link rel="stylesheet" href="/assets/css/site.css?v=422c7a97252fddfc">
 <template data-presence-slot="SEO:START"></template>
+<link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="canonical" href="https://presence.news/topics/xrp/">
 <link rel="alternate" type="application/rss+xml" title="PRESENCE RSS" href="https://presence.news/feed.xml">
 <meta name="robots" content="max-image-preview:large">
@@ -101,6 +103,7 @@
     </nav>
     <div class="nav__cta">
       <a class="nav-search-link" href="/search/">Search</a>
+      <a class="nav-saved" href="/saved/" title="Saved stories and reading progress" aria-label="Saved"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v17l-7-5-7 5z"></path></svg><span>Saved</span></a>
       <a class="nav-account-link" href="/account/" aria-label="Create an account or sign in">Account</a>
       <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Menu">
         <span></span><span></span>
@@ -125,9 +128,12 @@
         </div>
       </header>
 
-      <div class="news-grid" id="news-grid">
-                <article class="news-card news-card--crypto news-card--with-image">
-          <a class="news-card__media" href="/articles/2026-11-17_intesa-sanpaolo-shifts-crypto-strategy-boosting-xrp-and-solana-wh-26fd855619/" aria-label="Read Intesa Sanpaolo Shifts Crypto Strategy: Boosting XRP and Solana While Trimming Bitcoin">
+      <div class="news-grid digest" id="news-grid">
+                <section class="digest-day" aria-label="Nov 17, 2026">
+          <time class="digest-stamp" datetime="2026-11-17"><span class="digest-date">Nov 17, 2026</span><span class="digest-weekday">Tuesday</span></time>
+          <div>
+        <article class="news-card news-card--crypto news-card--with-image">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-11-17_intesa-sanpaolo-shifts-crypto-strategy-boosting-xrp-and-solana-wh-26fd855619/" aria-label="Read Intesa Sanpaolo Shifts Crypto Strategy: Boosting XRP and Solana While Trimming Bitcoin">
             <img src="/assets/img/articles/2026-11-17_intesa-sanpaolo-shifts-crypto-strategy-boosting-xrp-and-solana-wh-26fd855619/preview-016658548682.webp" alt="Colored spheres roll along parallel tracks, changing direction as they fall." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -135,16 +141,22 @@
             <span class="news-card__type">NEWS</span>
             <time class="news-card__date" datetime="2026-11-17">November 17, 2026</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2026-11-17_intesa-sanpaolo-shifts-crypto-strategy-boosting-xrp-and-solana-wh-26fd855619/">Intesa Sanpaolo Shifts Crypto Strategy: Boosting XRP and Solana While Trimming Bitcoin</a></h2>
           <p class="news-card__summary">Italy&#x27;s Intesa Sanpaolo increased its crypto ETF portfolio to $108.56 million in Q3 2026 by adding XRP and Solana while significantly reducing Bitcoin and Ethereum positions.</p>
           <div class="news-card__foot">
-            <span>Presence Editorial</span>
+            <span hidden>Presence Editorial</span>
             <a class="digest-topic" href="/topics/bitcoin/">Bitcoin</a><span>4 min read</span>
           </div>
+          </div>
         </article>
-
+          </div>
+        </section>
+        <section class="digest-day" aria-label="Nov 3, 2026">
+          <time class="digest-stamp" datetime="2026-11-03"><span class="digest-date">Nov 3, 2026</span><span class="digest-weekday">Tuesday</span></time>
+          <div>
         <article class="news-card news-card--crypto news-card--with-image">
-          <a class="news-card__media" href="/articles/2026-11-03_xrp-ledger-patches-token-minting-flaw-ahead-of-nov-4-deadline-e6d14928a2/" aria-label="Read XRP Ledger Patches Token Minting Flaw Ahead of Nov. 4 Deadline">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-11-03_xrp-ledger-patches-token-minting-flaw-ahead-of-nov-4-deadline-e6d14928a2/" aria-label="Read XRP Ledger Patches Token Minting Flaw Ahead of Nov. 4 Deadline">
             <img src="/assets/img/articles/2026-11-03_xrp-ledger-patches-token-minting-flaw-ahead-of-nov-4-deadline-e6d14928a2/preview-102655b9d779.webp" alt="A crack divides a luminous sphere into two halves." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -152,16 +164,22 @@
             <span class="news-card__type">NEWS</span>
             <time class="news-card__date" datetime="2026-11-03">November 3, 2026</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2026-11-03_xrp-ledger-patches-token-minting-flaw-ahead-of-nov-4-deadline-e6d14928a2/">XRP Ledger Patches Token Minting Flaw Ahead of Nov. 4 Deadline</a></h2>
           <p class="news-card__summary">The XRP Ledger plans a November 4 fix for a bug allowing unauthorized token minting via delegated PaymentBurn permissions, pending validator support.</p>
           <div class="news-card__foot">
-            <span>Presence Editorial</span>
+            <span hidden>Presence Editorial</span>
             <a class="digest-topic" href="/topics/security/">Security</a><span>4 min read</span>
           </div>
+          </div>
         </article>
-
+          </div>
+        </section>
+        <section class="digest-day" aria-label="Oct 19, 2026">
+          <time class="digest-stamp" datetime="2026-10-19"><span class="digest-date">Oct 19, 2026</span><span class="digest-weekday">Monday</span></time>
+          <div>
         <article class="news-card news-card--crypto news-card--with-image">
-          <a class="news-card__media" href="/articles/2026-10-19_ripple-welcomes-new-xrp-account-on-x-with-a-nod-to-ledger-contrib-18e501f857/" aria-label="Read Ripple Welcomes New XRP Account on X With a Nod to Ledger Contributors">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-10-19_ripple-welcomes-new-xrp-account-on-x-with-a-nod-to-ledger-contrib-18e501f857/" aria-label="Read Ripple Welcomes New XRP Account on X With a Nod to Ledger Contributors">
             <img src="/assets/img/articles/2026-10-19_ripple-welcomes-new-xrp-account-on-x-with-a-nod-to-ledger-contrib-18e501f857/preview-231099fb904b.webp" alt="A profile speaks through a cone of light." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -169,16 +187,22 @@
             <span class="news-card__type">NEWS</span>
             <time class="news-card__date" datetime="2026-10-19">October 19, 2026</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2026-10-19_ripple-welcomes-new-xrp-account-on-x-with-a-nod-to-ledger-contrib-18e501f857/">Ripple Welcomes New XRP Account on X With a Nod to Ledger Contributors</a></h2>
           <p class="news-card__summary">Ripple and the XRP Ledger Foundation welcomed a new XRP account on X. The brief social introduction did not announce a product launch, token distribution or change to ledger rules.</p>
           <div class="news-card__foot">
-            <span>Presence Editorial</span>
+            <span hidden>Presence Editorial</span>
             <a class="digest-topic" href="/topics/ripple/">Ripple</a><span>3 min read</span>
           </div>
+          </div>
         </article>
-
+          </div>
+        </section>
+        <section class="digest-day" aria-label="Oct 14, 2026">
+          <time class="digest-stamp" datetime="2026-10-14"><span class="digest-date">Oct 14, 2026</span><span class="digest-weekday">Wednesday</span></time>
+          <div>
         <article class="news-card news-card--crypto news-card--with-image">
-          <a class="news-card__media" href="/articles/2026-10-14_ripple-meritz-korea-xrp/" aria-label="Read Ripple Adds Fourth South Korean Institutional Partner, but XRP’s Role Remains Unclear">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-10-14_ripple-meritz-korea-xrp/" aria-label="Read Ripple Adds Fourth South Korean Institutional Partner, but XRP’s Role Remains Unclear">
             <img src="/assets/img/articles/2026-10-14_ripple-meritz-korea-xrp/preview-2e6fb8190790.webp" alt="A bright seed floats between two outstretched hands." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -186,13 +210,17 @@
             <span class="news-card__type">NEWS</span>
             <time class="news-card__date" datetime="2026-10-14">October 14, 2026</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2026-10-14_ripple-meritz-korea-xrp/">Ripple Adds Fourth South Korean Institutional Partner, but XRP’s Role Remains Unclear</a></h2>
           <p class="news-card__summary">Ripple adds Meritz Securities to its South Korean institutional partners, while XRP’s role in the custody and tokenization plans remains unconfirmed.</p>
           <div class="news-card__foot">
-            <span>Presence Editorial</span>
+            <span hidden>Presence Editorial</span>
             <a class="digest-topic" href="/topics/ripple/">Ripple</a><span>8 min read</span>
           </div>
+          </div>
         </article>
+          </div>
+        </section>
       </div>
       <p class="news-empty" id="news-empty" hidden>No news in this section yet.</p>
       <noscript><p class="news-empty">All stories are shown above. Enable JavaScript to filter the archive.</p></noscript>
@@ -264,7 +292,7 @@
   </div>
 </footer>
 
-<script src="/assets/js/site.js?v=85ed92a2494815ae"></script>
-<script src="/assets/js/news.js?v=3128f188d7d4c29d"></script>
+<script src="/assets/js/site.js?v=1660926ecd8a5020"></script>
+<script src="/assets/js/news.js?v=53b1a39deb07c73e"></script>
 </body>
 </html>

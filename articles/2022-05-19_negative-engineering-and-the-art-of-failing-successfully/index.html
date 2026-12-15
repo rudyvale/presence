@@ -14,9 +14,11 @@
 <meta name="twitter:title" content="The Engineering Work That Keeps Small Failures Small">
 <meta name="twitter:description" content="Negative engineering is the time-consuming and sometimes frustrating work that engineers do to ensure small bugs don&#x27;t take down systems.">
 <link rel="icon" href="/assets/img/presence-icon.png" type="image/png">
-<link rel="stylesheet" href="/assets/css/fonts.css?v=ab6db16dd132ea99">
-<link rel="stylesheet" href="/assets/css/site.css?v=ef7228537b64eea7">
+<link rel="stylesheet" href="/assets/css/fonts.css?v=9d78bb5fd5cd28b2">
+<link rel="stylesheet" href="/assets/css/site.css?v=422c7a97252fddfc">
 <template data-presence-slot="SEO:START"></template>
+<link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="canonical" href="https://presence.news/articles/2022-05-19_negative-engineering-and-the-art-of-failing-successfully/">
 <link rel="alternate" type="application/rss+xml" title="PRESENCE RSS" href="https://presence.news/feed.xml">
 <meta name="robots" content="max-image-preview:large">
@@ -30,6 +32,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://presence.news/assets/img/presence-banner-82e5cd328f.png">
 <meta name="twitter:image:alt" content="Presence — crypto, technology, and the people behind it.">
+<link rel="preload" href="/assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <meta name="twitter:site" content="@PresenceWeb3">
 <script type="application/ld+json">
 {
@@ -93,6 +96,7 @@
     </nav>
     <div class="nav__cta">
       <a class="nav-search-link" href="/search/">Search</a>
+      <a class="nav-saved" href="/saved/" title="Saved stories and reading progress" aria-label="Saved"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v17l-7-5-7 5z"></path></svg><span>Saved</span></a>
       <a class="nav-account-link" href="/account/" aria-label="Create an account or sign in">Account</a>
       <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Menu">
         <span></span><span></span>
@@ -112,6 +116,7 @@
       <img src="/assets/img/articles/2022-05-19_negative-engineering-and-the-art-of-failing-successfully/illustration-1500ec436246.webp" alt="Three interlocking metal links over a network of intersecting arcs." width="1280" height="720" decoding="async" fetchpriority="high">
     </figure>
 
+    <div class="article-tools"></div>
     <div class="article__body">
       <p>It was the second game of a double-header, and the Washington Nationals had a problem. Not on the field, naturally: the soon-to-be World Series champions were playing splendidly. But while they sat through a rain delay, something went wrong behind the curtain. A task scheduler deep in the team’s analytics infrastructure ceased operating.</p>
       <p class="article__lede">That scheduler was responsible for gathering and combining game-time data for the Nationals’ analytics group. Like many tools of its type, it was built on cron, the decades-old workhorse for running jobs at regular intervals. Cron is especially effective when work must begin on a particular day, hour, or minute. It is especially ineffective — or fails entirely — when work needs to begin at the same moment as, say, a rain-delayed baseball game. Even though the data team worked hard to add custom logic to the basic scheduler, the odd circumstances of the double-header baffled it … and it simply stopped queuing new work.</p>
@@ -184,7 +189,7 @@
 
   </article>
 
-  <aside class="sidebar article-sidebar" aria-label="Sponsored and related coverage" data-recommend="/articles/2022-08-02_planetscale-cloud-prem-engineering-management/">
+  <aside class="sidebar article-sidebar" aria-label="Sponsored and related coverage" data-recommend="/articles/2022-08-02_planetscale-cloud-prem-engineering-management/" data-recommend-title="Sam Lambert on Cloud-Prem Databases and Engineering Leadership" data-recommend-summary="Sam Lambert is CEO of PlanetScale, a MySQL-compatiable serverless database provider. Prior to joining PlanetScale (then as chief product officer), he was VP of engineering at GitHub. In this interview, Lambert…" data-recommend-image="/assets/img/articles/2022-08-02_planetscale-cloud-prem-engineering-management/preview-9f0c97326f79.webp">
     <a class="article-sponsor" href="https://vizor.cash/" rel="sponsored noopener noreferrer" target="_blank">
       <img src="/assets/img/vizor-zcash-landscape-a15c1b40.webp" alt="Your balance is nobody’s business. Store and spend Zcash with Vizor Wallet." width="1400" height="800" loading="lazy" decoding="async">
       <span>Sponsored · Vizor</span>
@@ -279,6 +284,6 @@
   </template>
 </footer>
 
-<script src="/assets/js/site.js?v=85ed92a2494815ae"></script>
+<script src="/assets/js/site.js?v=1660926ecd8a5020"></script>
 </body>
 </html>

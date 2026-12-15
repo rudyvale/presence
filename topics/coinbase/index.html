@@ -8,9 +8,11 @@
 <title>Coinbase — PRESENCE</title>
 <meta name="description" content="Explore Presence reporting, interviews and analysis on Coinbase.">
 <link rel="icon" href="/assets/img/presence-icon.png" type="image/png">
-<link rel="stylesheet" href="/assets/css/fonts.css?v=ab6db16dd132ea99">
-<link rel="stylesheet" href="/assets/css/site.css?v=ef7228537b64eea7">
+<link rel="stylesheet" href="/assets/css/fonts.css?v=9d78bb5fd5cd28b2">
+<link rel="stylesheet" href="/assets/css/site.css?v=422c7a97252fddfc">
 <template data-presence-slot="SEO:START"></template>
+<link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="canonical" href="https://presence.news/topics/coinbase/">
 <link rel="alternate" type="application/rss+xml" title="PRESENCE RSS" href="https://presence.news/feed.xml">
 <meta name="robots" content="max-image-preview:large">
@@ -101,6 +103,7 @@
     </nav>
     <div class="nav__cta">
       <a class="nav-search-link" href="/search/">Search</a>
+      <a class="nav-saved" href="/saved/" title="Saved stories and reading progress" aria-label="Saved"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v17l-7-5-7 5z"></path></svg><span>Saved</span></a>
       <a class="nav-account-link" href="/account/" aria-label="Create an account or sign in">Account</a>
       <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Menu">
         <span></span><span></span>
@@ -125,9 +128,12 @@
         </div>
       </header>
 
-      <div class="news-grid" id="news-grid">
-                <article class="news-card news-card--crypto news-card--with-image">
-          <a class="news-card__media" href="/articles/2026-12-14_coinbase-delists-mog-coin-amid-listing-standards-review-8698f26061/" aria-label="Read Coinbase Delists Mog Coin Amid Listing Standards Review">
+      <div class="news-grid digest" id="news-grid">
+                <section class="digest-day" aria-label="Dec 14, 2026">
+          <time class="digest-stamp" datetime="2026-12-14"><span class="digest-date">Dec 14, 2026</span><span class="digest-weekday">Monday</span></time>
+          <div>
+        <article class="news-card news-card--crypto news-card--with-image">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-12-14_coinbase-delists-mog-coin-amid-listing-standards-review-8698f26061/" aria-label="Read Coinbase Delists Mog Coin Amid Listing Standards Review">
             <img src="/assets/img/articles/2026-12-14_coinbase-delists-mog-coin-amid-listing-standards-review-8698f26061/preview-870ad928339d.webp" alt="An oversized eye watches a field of shifting parallel stripes." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -135,16 +141,22 @@
             <span class="news-card__type">NEWS</span>
             <time class="news-card__date" datetime="2026-12-14">December 14, 2026</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2026-12-14_coinbase-delists-mog-coin-amid-listing-standards-review-8698f26061/">Coinbase Delists Mog Coin Amid Listing Standards Review</a></h2>
           <p class="news-card__summary">Coinbase suspends Mog Coin trading on January 11, 2027, following a standards review that leaves holders able to withdraw funds but unable to trade.</p>
           <div class="news-card__foot">
-            <span>Presence Editorial</span>
+            <span hidden>Presence Editorial</span>
             <a class="digest-topic" href="/topics/exchanges/">Exchanges</a><span>4 min read</span>
           </div>
+          </div>
         </article>
-
+          </div>
+        </section>
+        <section class="digest-day" aria-label="Dec 4, 2026">
+          <time class="digest-stamp" datetime="2026-12-04"><span class="digest-date">Dec 4, 2026</span><span class="digest-weekday">Friday</span></time>
+          <div>
         <article class="news-card news-card--crypto news-card--with-image">
-          <a class="news-card__media" href="/articles/2026-12-04_polygon-labs-integrates-base-network-into-open-money-stack-for-cr-9237798a5e/" aria-label="Read Polygon Labs Integrates Base Network into Open Money Stack for Cross-Border Settlements">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-12-04_polygon-labs-integrates-base-network-into-open-money-stack-for-cr-9237798a5e/" aria-label="Read Polygon Labs Integrates Base Network into Open Money Stack for Cross-Border Settlements">
             <img src="/assets/img/articles/2026-12-04_polygon-labs-integrates-base-network-into-open-money-stack-for-cr-9237798a5e/preview-eab42e42c16a.webp" alt="A web of illuminated spheres connects distant points in the dark." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -152,16 +164,22 @@
             <span class="news-card__type">NEWS</span>
             <time class="news-card__date" datetime="2026-12-04">December 4, 2026</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2026-12-04_polygon-labs-integrates-base-network-into-open-money-stack-for-cr-9237798a5e/">Polygon Labs Integrates Base Network into Open Money Stack for Cross-Border Settlements</a></h2>
           <p class="news-card__summary">Polygon Labs has launched its Open Money Stack on Coinbase&#x27;s Base network, enabling businesses to settle cross-border payments in USDC or local currency within a single integration.</p>
           <div class="news-card__foot">
-            <span>Presence Editorial</span>
+            <span hidden>Presence Editorial</span>
             <a class="digest-topic" href="/topics/payments/">Payments</a><span>4 min read</span>
           </div>
+          </div>
         </article>
-
+          </div>
+        </section>
+        <section class="digest-day" aria-label="Nov 18, 2026">
+          <time class="digest-stamp" datetime="2026-11-18"><span class="digest-date">Nov 18, 2026</span><span class="digest-weekday">Wednesday</span></time>
+          <div>
         <article class="news-card news-card--crypto news-card--with-image">
-          <a class="news-card__media" href="/articles/2026-11-18_coinbase-unveils-chatgpt-trading-plugin-with-mandatory-user-appro-a8f2fcd0b0/" aria-label="Read Coinbase Unveils ChatGPT Trading Plugin with Mandatory User Approval">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-11-18_coinbase-unveils-chatgpt-trading-plugin-with-mandatory-user-appro-a8f2fcd0b0/" aria-label="Read Coinbase Unveils ChatGPT Trading Plugin with Mandatory User Approval">
             <img src="/assets/img/articles/2026-11-18_coinbase-unveils-chatgpt-trading-plugin-with-mandatory-user-appro-a8f2fcd0b0/preview-609fb5ca86bd.webp" alt="An illuminated constellation extends from a face in profile." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -169,16 +187,22 @@
             <span class="news-card__type">NEWS</span>
             <time class="news-card__date" datetime="2026-11-18">November 18, 2026</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2026-11-18_coinbase-unveils-chatgpt-trading-plugin-with-mandatory-user-appro-a8f2fcd0b0/">Coinbase Unveils ChatGPT Trading Plugin with Mandatory User Approval</a></h2>
           <p class="news-card__summary">Coinbase launched a ChatGPT plugin on Nov. 17 allowing US customers to trade stocks, crypto, and derivatives via conversation while requiring explicit approval for every order.</p>
           <div class="news-card__foot">
-            <span>Presence Editorial</span>
+            <span hidden>Presence Editorial</span>
             <a class="digest-topic" href="/topics/openai/">OpenAI</a><span>5 min read</span>
           </div>
+          </div>
         </article>
-
+          </div>
+        </section>
+        <section class="digest-day" aria-label="Nov 5, 2026">
+          <time class="digest-stamp" datetime="2026-11-05"><span class="digest-date">Nov 5, 2026</span><span class="digest-weekday">Thursday</span></time>
+          <div>
         <article class="news-card news-card--crypto news-card--with-image">
-          <a class="news-card__media" href="/articles/2026-11-05_coinbase-reassures-clients-amid-binance-hack-fallout-20019a7030/" aria-label="Read Coinbase Reassures Clients Amid Binance Hack Fallout">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-11-05_coinbase-reassures-clients-amid-binance-hack-fallout-20019a7030/" aria-label="Read Coinbase Reassures Clients Amid Binance Hack Fallout">
             <img src="/assets/img/articles/2026-11-05_coinbase-reassures-clients-amid-binance-hack-fallout-20019a7030/preview-9f2d513aaeec.webp" alt="Radiating waves pass between figures on distant hilltops." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -186,13 +210,17 @@
             <span class="news-card__type">NEWS</span>
             <time class="news-card__date" datetime="2026-11-05">November 5, 2026</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2026-11-05_coinbase-reassures-clients-amid-binance-hack-fallout-20019a7030/">Coinbase Reassures Clients Amid Binance Hack Fallout</a></h2>
           <p class="news-card__summary">Coinbase states its systems remain unaffected by the $6.34B Binance hack, citing that over 99% of customer assets are secured in cold storage.</p>
           <div class="news-card__foot">
-            <span>Presence Editorial</span>
+            <span hidden>Presence Editorial</span>
             <a class="digest-topic" href="/topics/security/">Security</a><span>4 min read</span>
           </div>
+          </div>
         </article>
+          </div>
+        </section>
       </div>
       <p class="news-empty" id="news-empty" hidden>No news in this section yet.</p>
       <noscript><p class="news-empty">All stories are shown above. Enable JavaScript to filter the archive.</p></noscript>
@@ -264,7 +292,7 @@
   </div>
 </footer>
 
-<script src="/assets/js/site.js?v=85ed92a2494815ae"></script>
-<script src="/assets/js/news.js?v=3128f188d7d4c29d"></script>
+<script src="/assets/js/site.js?v=1660926ecd8a5020"></script>
+<script src="/assets/js/news.js?v=53b1a39deb07c73e"></script>
 </body>
 </html>

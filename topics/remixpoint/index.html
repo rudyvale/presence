@@ -8,9 +8,11 @@
 <title>Remixpoint — PRESENCE</title>
 <meta name="description" content="Explore Presence reporting, interviews and analysis on Remixpoint.">
 <link rel="icon" href="/assets/img/presence-icon.png" type="image/png">
-<link rel="stylesheet" href="/assets/css/fonts.css?v=ab6db16dd132ea99">
-<link rel="stylesheet" href="/assets/css/site.css?v=ef7228537b64eea7">
+<link rel="stylesheet" href="/assets/css/fonts.css?v=9d78bb5fd5cd28b2">
+<link rel="stylesheet" href="/assets/css/site.css?v=422c7a97252fddfc">
 <template data-presence-slot="SEO:START"></template>
+<link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="canonical" href="https://presence.news/topics/remixpoint/">
 <link rel="alternate" type="application/rss+xml" title="PRESENCE RSS" href="https://presence.news/feed.xml">
 <meta name="robots" content="max-image-preview:large">
@@ -101,6 +103,7 @@
     </nav>
     <div class="nav__cta">
       <a class="nav-search-link" href="/search/">Search</a>
+      <a class="nav-saved" href="/saved/" title="Saved stories and reading progress" aria-label="Saved"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v17l-7-5-7 5z"></path></svg><span>Saved</span></a>
       <a class="nav-account-link" href="/account/" aria-label="Create an account or sign in">Account</a>
       <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Menu">
         <span></span><span></span>
@@ -125,9 +128,12 @@
         </div>
       </header>
 
-      <div class="news-grid" id="news-grid">
-                <article class="news-card news-card--crypto news-card--with-image">
-          <a class="news-card__media" href="/articles/2026-12-11_remixpoint-authorizes-500-million-bitcoin-buy-amid-lending-strate-89750c6f2f/" aria-label="Read Remixpoint Authorizes ¥500 Million Bitcoin Buy Amid Lending Strategy">
+      <div class="news-grid digest" id="news-grid">
+                <section class="digest-day" aria-label="Dec 11, 2026">
+          <time class="digest-stamp" datetime="2026-12-11"><span class="digest-date">Dec 11, 2026</span><span class="digest-weekday">Friday</span></time>
+          <div>
+        <article class="news-card news-card--crypto news-card--with-image">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-12-11_remixpoint-authorizes-500-million-bitcoin-buy-amid-lending-strate-89750c6f2f/" aria-label="Read Remixpoint Authorizes ¥500 Million Bitcoin Buy Amid Lending Strategy">
             <img src="/assets/img/articles/2026-12-11_remixpoint-authorizes-500-million-bitcoin-buy-amid-lending-strate-89750c6f2f/preview-6249c040acf9.webp" alt="Colored spheres roll along parallel tracks, changing direction as they fall." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -135,16 +141,22 @@
             <span class="news-card__type">NEWS</span>
             <time class="news-card__date" datetime="2026-12-11">December 11, 2026</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2026-12-11_remixpoint-authorizes-500-million-bitcoin-buy-amid-lending-strate-89750c6f2f/">Remixpoint Authorizes ¥500 Million Bitcoin Buy Amid Lending Strategy</a></h2>
           <p class="news-card__summary">Japanese firm Remixpoint approved buying up to ¥500 million in Bitcoin using surplus cash while committing 1,200 BTC to an 180-day lending deal.</p>
           <div class="news-card__foot">
-            <span>Presence Editorial</span>
+            <span hidden>Presence Editorial</span>
             <a class="digest-topic" href="/topics/bitcoin/">Bitcoin</a><span>4 min read</span>
           </div>
+          </div>
         </article>
-
+          </div>
+        </section>
+        <section class="digest-day" aria-label="Dec 8, 2026">
+          <time class="digest-stamp" datetime="2026-12-08"><span class="digest-date">Dec 8, 2026</span><span class="digest-weekday">Tuesday</span></time>
+          <div>
         <article class="news-card news-card--crypto news-card--with-image">
-          <a class="news-card__media" href="/articles/2026-12-08_remixpoint-shifts-strategy-bitcoin-sales-opened-warrants-rejected-66e45c74ec/" aria-label="Read Remixpoint Shifts Strategy: Bitcoin Sales Opened, Warrants Rejected">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-12-08_remixpoint-shifts-strategy-bitcoin-sales-opened-warrants-rejected-66e45c74ec/" aria-label="Read Remixpoint Shifts Strategy: Bitcoin Sales Opened, Warrants Rejected">
             <img src="/assets/img/articles/2026-12-08_remixpoint-shifts-strategy-bitcoin-sales-opened-warrants-rejected-66e45c74ec/preview-27cdd617597c.webp" alt="A small sailboat crosses rolling waves under a luminous sky." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -152,13 +164,17 @@
             <span class="news-card__type">NEWS</span>
             <time class="news-card__date" datetime="2026-12-08">December 8, 2026</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2026-12-08_remixpoint-shifts-strategy-bitcoin-sales-opened-warrants-rejected-66e45c74ec/">Remixpoint Shifts Strategy: Bitcoin Sales Opened, Warrants Rejected</a></h2>
           <p class="news-card__summary">Japanese firm Remixpoint allows partial Bitcoin sales while rejecting warrant fundraising, citing recent share weakness and a focus on financial stability.</p>
           <div class="news-card__foot">
-            <span>Presence Editorial</span>
+            <span hidden>Presence Editorial</span>
             <a class="digest-topic" href="/topics/bitcoin/">Bitcoin</a><span>4 min read</span>
           </div>
+          </div>
         </article>
+          </div>
+        </section>
       </div>
       <p class="news-empty" id="news-empty" hidden>No news in this section yet.</p>
       <noscript><p class="news-empty">All stories are shown above. Enable JavaScript to filter the archive.</p></noscript>
@@ -230,7 +246,7 @@
   </div>
 </footer>
 
-<script src="/assets/js/site.js?v=85ed92a2494815ae"></script>
-<script src="/assets/js/news.js?v=3128f188d7d4c29d"></script>
+<script src="/assets/js/site.js?v=1660926ecd8a5020"></script>
+<script src="/assets/js/news.js?v=53b1a39deb07c73e"></script>
 </body>
 </html>

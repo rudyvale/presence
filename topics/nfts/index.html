@@ -8,9 +8,11 @@
 <title>NFTs — PRESENCE</title>
 <meta name="description" content="Explore Presence reporting, interviews and analysis on NFTs.">
 <link rel="icon" href="/assets/img/presence-icon.png" type="image/png">
-<link rel="stylesheet" href="/assets/css/fonts.css?v=ab6db16dd132ea99">
-<link rel="stylesheet" href="/assets/css/site.css?v=ef7228537b64eea7">
+<link rel="stylesheet" href="/assets/css/fonts.css?v=9d78bb5fd5cd28b2">
+<link rel="stylesheet" href="/assets/css/site.css?v=422c7a97252fddfc">
 <template data-presence-slot="SEO:START"></template>
+<link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="canonical" href="https://presence.news/topics/nfts/">
 <link rel="alternate" type="application/rss+xml" title="PRESENCE RSS" href="https://presence.news/feed.xml">
 <meta name="robots" content="max-image-preview:large">
@@ -101,6 +103,7 @@
     </nav>
     <div class="nav__cta">
       <a class="nav-search-link" href="/search/">Search</a>
+      <a class="nav-saved" href="/saved/" title="Saved stories and reading progress" aria-label="Saved"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v17l-7-5-7 5z"></path></svg><span>Saved</span></a>
       <a class="nav-account-link" href="/account/" aria-label="Create an account or sign in">Account</a>
       <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Menu">
         <span></span><span></span>
@@ -125,9 +128,12 @@
         </div>
       </header>
 
-      <div class="news-grid" id="news-grid">
-                <article class="news-card news-card--crypto news-card--with-image">
-          <a class="news-card__media" href="/articles/2026-11-22_ethereum-surges-as-nft-market-hits-33m-weekly-high-c059ac5a33/" aria-label="Read Ethereum Surges as NFT Market Hits $33M Weekly High">
+      <div class="news-grid digest" id="news-grid">
+                <section class="digest-day" aria-label="Nov 22, 2026">
+          <time class="digest-stamp" datetime="2026-11-22"><span class="digest-date">Nov 22, 2026</span><span class="digest-weekday">Sunday</span></time>
+          <div>
+        <article class="news-card news-card--crypto news-card--with-image">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-11-22_ethereum-surges-as-nft-market-hits-33m-weekly-high-c059ac5a33/" aria-label="Read Ethereum Surges as NFT Market Hits $33M Weekly High">
             <img src="/assets/img/articles/2026-11-22_ethereum-surges-as-nft-market-hits-33m-weekly-high-c059ac5a33/preview-24beedeb32ab.webp" alt="A dandelion scatters luminous seeds across the sky." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -135,16 +141,22 @@
             <span class="news-card__type">NEWS</span>
             <time class="news-card__date" datetime="2026-11-22">November 22, 2026</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2026-11-22_ethereum-surges-as-nft-market-hits-33m-weekly-high-c059ac5a33/">Ethereum Surges as NFT Market Hits $33M Weekly High</a></h2>
           <p class="news-card__summary">NFT sales rose 3.88% to $33 million in seven days through Nov. 21, with Ethereum leading blockchains and a Bitcoin collectible fetching the week&#x27;s highest price.</p>
           <div class="news-card__foot">
-            <span>Presence Editorial</span>
+            <span hidden>Presence Editorial</span>
             <a class="digest-topic" href="/topics/ethereum/">Ethereum</a><span>5 min read</span>
           </div>
+          </div>
         </article>
-
+          </div>
+        </section>
+        <section class="digest-day" aria-label="Nov 7, 2026">
+          <time class="digest-stamp" datetime="2026-11-07"><span class="digest-date">Nov 7, 2026</span><span class="digest-weekday">Saturday</span></time>
+          <div>
         <article class="news-card news-card--crypto news-card--with-image">
-          <a class="news-card__media" href="/articles/2026-11-07_nft-market-slips-as-courtyard-dominates-sales-despite-platform-sh-9141e1beda/" aria-label="Read NFT Market Slips as Courtyard Dominates Sales Despite Platform Shifts">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-11-07_nft-market-slips-as-courtyard-dominates-sales-despite-platform-sh-9141e1beda/" aria-label="Read NFT Market Slips as Courtyard Dominates Sales Despite Platform Shifts">
             <img src="/assets/img/articles/2026-11-07_nft-market-slips-as-courtyard-dominates-sales-despite-platform-sh-9141e1beda/preview-a8e28f4c7fec.webp" alt="A collector carries a bag of colorful spheres down a slope." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -152,16 +164,22 @@
             <span class="news-card__type">NEWS</span>
             <time class="news-card__date" datetime="2026-11-07">November 7, 2026</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2026-11-07_nft-market-slips-as-courtyard-dominates-sales-despite-platform-sh-9141e1beda/">NFT Market Slips as Courtyard Dominates Sales Despite Platform Shifts</a></h2>
           <p class="news-card__summary">Global NFT sales dropped 19.61% to $32.05 million over seven days, with Courtyard leading collections and Ethereum outperforming other chains.</p>
           <div class="news-card__foot">
-            <span>Presence Editorial</span>
+            <span hidden>Presence Editorial</span>
             <a class="digest-topic" href="/topics/markets/">Markets</a><span>4 min read</span>
           </div>
+          </div>
         </article>
-
+          </div>
+        </section>
+        <section class="digest-day" aria-label="Aug 26, 2022">
+          <time class="digest-stamp" datetime="2022-08-26"><span class="digest-date">Aug 26, 2022</span><span class="digest-weekday">Friday</span></time>
+          <div>
         <article class="news-card news-card--crypto news-card--with-image">
-          <a class="news-card__media" href="/articles/2022-08-26_thinking-through-cc0-and-ip-for-nfts/" aria-label="Read CC0 or Commercial Rights: The Choice Facing NFT Communities">
+          <a class="news-card__media" tabindex="-1" href="/articles/2022-08-26_thinking-through-cc0-and-ip-for-nfts/" aria-label="Read CC0 or Commercial Rights: The Choice Facing NFT Communities">
             <img src="/assets/img/articles/2022-08-26_thinking-through-cc0-and-ip-for-nfts/thumbnail-ccbec862c05a.webp" alt="An artist paints a red hillside beneath a setting sun." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -169,16 +187,22 @@
             <span class="news-card__type">ARTICLE</span>
             <time class="news-card__date" datetime="2022-08-26">August 26, 2022</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2022-08-26_thinking-through-cc0-and-ip-for-nfts/">CC0 or Commercial Rights: The Choice Facing NFT Communities</a></h2>
           <p class="news-card__summary">A Slack chat to talk about CC0, commercial rights for NFTs, and the future of intellectual property in web3.</p>
           <div class="news-card__foot">
             <span>Chase Chapman &amp; Nuzayra Haque-Shah &amp; Austin Hurwitz</span>
             <span>14 min read</span>
           </div>
+          </div>
         </article>
-
+          </div>
+        </section>
+        <section class="digest-day" aria-label="Jun 16, 2022">
+          <time class="digest-stamp" datetime="2022-06-16"><span class="digest-date">Jun 16, 2022</span><span class="digest-weekday">Thursday</span></time>
+          <div>
         <article class="news-card news-card--crypto news-card--with-image">
-          <a class="news-card__media" href="/articles/2022-06-16_a-practical-guide-to-nft-memberships-for-creators/" aria-label="Read Building a Membership Business With NFTs">
+          <a class="news-card__media" tabindex="-1" href="/articles/2022-06-16_a-practical-guide-to-nft-memberships-for-creators/" aria-label="Read Building a Membership Business With NFTs">
             <img src="/assets/img/articles/2022-06-16_a-practical-guide-to-nft-memberships-for-creators/preview-59349fb3fad2.webp" alt="Luminous doorways recede into the distance in front of a traveler." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -186,16 +210,22 @@
             <span class="news-card__type">ARTICLE</span>
             <time class="news-card__date" datetime="2022-06-16">June 16, 2022</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2022-06-16_a-practical-guide-to-nft-memberships-for-creators/">Building a Membership Business With NFTs</a></h2>
           <p class="news-card__summary">Benefits and challenges of NFTs as a monetization channel, how creators are using them in practice, and more.</p>
           <div class="news-card__foot">
             <span>Peter Yang</span>
             <span>7 min read</span>
           </div>
+          </div>
         </article>
-
+          </div>
+        </section>
+        <section class="digest-day" aria-label="Nov 20, 2021">
+          <time class="digest-stamp" datetime="2021-11-20"><span class="digest-date">Nov 20, 2021</span><span class="digest-weekday">Saturday</span></time>
+          <div>
         <article class="news-card news-card--crypto news-card--with-image">
-          <a class="news-card__media" href="/articles/2021-11-20_dao-canon/" aria-label="Read A Reading Guide to DAOs, Their Governance, and Their Uses">
+          <a class="news-card__media" tabindex="-1" href="/articles/2021-11-20_dao-canon/" aria-label="Read A Reading Guide to DAOs, Their Governance, and Their Uses">
             <img src="/assets/img/articles/2021-11-20_dao-canon/preview-7f0a780cf50e.webp" alt="A reader walks across the pages of a vast open book." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -203,16 +233,22 @@
             <span class="news-card__type">ARTICLE</span>
             <time class="news-card__date" datetime="2021-11-20">November 20, 2021</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2021-11-20_dao-canon/">A Reading Guide to DAOs, Their Governance, and Their Uses</a></h2>
           <p class="news-card__summary">What is (and isn’t) a DAO? Why do DAOs matter? How do DAOs fit into web3, crypto, the creator economy, future of work, and many other areas? Inspired by our NFT Canon earlier this year (and original Crypto Canon)…</p>
           <div class="news-card__foot">
             <span>Zoran Basich</span>
             <a class="digest-topic" href="/topics/governance/">Governance</a><span>9 min read</span>
           </div>
+          </div>
         </article>
-
+          </div>
+        </section>
+        <section class="digest-day" aria-label="Nov 3, 2021">
+          <time class="digest-stamp" datetime="2021-11-03"><span class="digest-date">Nov 3, 2021</span><span class="digest-weekday">Wednesday</span></time>
+          <div>
         <article class="news-card news-card--crypto news-card--with-image">
-          <a class="news-card__media" href="/articles/2021-11-03_building-and-running-a-dao-why-governance-matters/" aria-label="Read The Governance Choices That Shape a DAO">
+          <a class="news-card__media" tabindex="-1" href="/articles/2021-11-03_building-and-running-a-dao-why-governance-matters/" aria-label="Read The Governance Choices That Shape a DAO">
             <img src="/assets/img/articles/2021-11-03_building-and-running-a-dao-why-governance-matters/preview-b92de3ca5b4d.webp" alt="Small figures stand on opposite sides of a giant voting box." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -220,16 +256,22 @@
             <span class="news-card__type">ARTICLE</span>
             <time class="news-card__date" datetime="2021-11-03">November 3, 2021</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2021-11-03_building-and-running-a-dao-why-governance-matters/">The Governance Choices That Shape a DAO</a></h2>
           <p class="news-card__summary">As DeFi and NFT communities grow enormously in size, how to govern decentralized protocols takes on added importance. Now and over the next few years, one of the most immediate challenges facing these communities is…</p>
           <div class="news-card__foot">
             <span>Zoran Basich</span>
             <a class="digest-topic" href="/topics/governance/">Governance</a><span>20 min read</span>
           </div>
+          </div>
         </article>
-
+          </div>
+        </section>
+        <section class="digest-day" aria-label="Apr 2, 2021">
+          <time class="digest-stamp" datetime="2021-04-02"><span class="digest-date">Apr 2, 2021</span><span class="digest-weekday">Friday</span></time>
+          <div>
         <article class="news-card news-card--crypto news-card--with-image">
-          <a class="news-card__media" href="/articles/2021-04-02_nft-canon/" aria-label="Read A Curated Guide to Understanding and Building With NFTs">
+          <a class="news-card__media" tabindex="-1" href="/articles/2021-04-02_nft-canon/" aria-label="Read A Curated Guide to Understanding and Building With NFTs">
             <img src="/assets/img/articles/2021-04-02_nft-canon/preview-1d24a3aa4fcd.webp" alt="A reader walks across the pages of a vast open book." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -237,16 +279,22 @@
             <span class="news-card__type">ARTICLE</span>
             <time class="news-card__date" datetime="2021-04-02">April 2, 2021</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2021-04-02_nft-canon/">A Curated Guide to Understanding and Building With NFTs</a></h2>
           <p class="news-card__summary">The NFT Canon is a go-to resource for artists and creators, developers, corporations and institutions, communities and other organizations seeking to understand or do more with non-fungible tokens. It’s a curated…</p>
           <div class="news-card__foot">
             <span>Sonal Chokshi</span>
             <a class="digest-topic" href="/topics/software/">Software</a><span>12 min read</span>
           </div>
+          </div>
         </article>
-
+          </div>
+        </section>
+        <section class="digest-day" aria-label="Feb 27, 2021">
+          <time class="digest-stamp" datetime="2021-02-27"><span class="digest-date">Feb 27, 2021</span><span class="digest-weekday">Saturday</span></time>
+          <div>
         <article class="news-card news-card--crypto news-card--with-image">
-          <a class="news-card__media" href="/articles/2021-02-27_nfts-thousand-true-fans/" aria-label="Read How NFTs Could Help Creators Build Around Their Closest Fans">
+          <a class="news-card__media" tabindex="-1" href="/articles/2021-02-27_nfts-thousand-true-fans/" aria-label="Read How NFTs Could Help Creators Build Around Their Closest Fans">
             <img src="/assets/img/articles/2021-02-27_nfts-thousand-true-fans/preview-7726b777c54c.webp" alt="A tiny figure walks among towering luminous stems." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -254,13 +302,17 @@
             <span class="news-card__type">ARTICLE</span>
             <time class="news-card__date" datetime="2021-02-27">February 27, 2021</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2021-02-27_nfts-thousand-true-fans/">How NFTs Could Help Creators Build Around Their Closest Fans</a></h2>
           <p class="news-card__summary">In his classic 2008 essay “1000 True Fans,” Kevin Kelly predicted that the internet would transform the economics of creative activities: To be a successful creator you don’t need millions. You don’t need millions of…</p>
           <div class="news-card__foot">
             <span>Chris Dixon</span>
             <a class="digest-topic" href="/topics/creators/">Creators</a><span>5 min read</span>
           </div>
+          </div>
         </article>
+          </div>
+        </section>
       </div>
       <p class="news-empty" id="news-empty" hidden>No news in this section yet.</p>
       <noscript><p class="news-empty">All stories are shown above. Enable JavaScript to filter the archive.</p></noscript>
@@ -332,7 +384,7 @@
   </div>
 </footer>
 
-<script src="/assets/js/site.js?v=85ed92a2494815ae"></script>
-<script src="/assets/js/news.js?v=3128f188d7d4c29d"></script>
+<script src="/assets/js/site.js?v=1660926ecd8a5020"></script>
+<script src="/assets/js/news.js?v=53b1a39deb07c73e"></script>
 </body>
 </html>

@@ -8,9 +8,11 @@
 <title>Solana — PRESENCE</title>
 <meta name="description" content="Explore Presence reporting, interviews and analysis on Solana.">
 <link rel="icon" href="/assets/img/presence-icon.png" type="image/png">
-<link rel="stylesheet" href="/assets/css/fonts.css?v=ab6db16dd132ea99">
-<link rel="stylesheet" href="/assets/css/site.css?v=ef7228537b64eea7">
+<link rel="stylesheet" href="/assets/css/fonts.css?v=9d78bb5fd5cd28b2">
+<link rel="stylesheet" href="/assets/css/site.css?v=422c7a97252fddfc">
 <template data-presence-slot="SEO:START"></template>
+<link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="canonical" href="https://presence.news/topics/solana/">
 <link rel="alternate" type="application/rss+xml" title="PRESENCE RSS" href="https://presence.news/feed.xml">
 <meta name="robots" content="max-image-preview:large">
@@ -101,6 +103,7 @@
     </nav>
     <div class="nav__cta">
       <a class="nav-search-link" href="/search/">Search</a>
+      <a class="nav-saved" href="/saved/" title="Saved stories and reading progress" aria-label="Saved"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v17l-7-5-7 5z"></path></svg><span>Saved</span></a>
       <a class="nav-account-link" href="/account/" aria-label="Create an account or sign in">Account</a>
       <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Menu">
         <span></span><span></span>
@@ -125,9 +128,12 @@
         </div>
       </header>
 
-      <div class="news-grid" id="news-grid">
-                <article class="news-card news-card--crypto news-card--with-image">
-          <a class="news-card__media" href="/articles/2026-11-21_solana-retreats-amid-etf-inflow-reversal-8443798358/" aria-label="Read Solana Retreats Amid ETF Inflow Reversal">
+      <div class="news-grid digest" id="news-grid">
+                <section class="digest-day" aria-label="Nov 21, 2026">
+          <time class="digest-stamp" datetime="2026-11-21"><span class="digest-date">Nov 21, 2026</span><span class="digest-weekday">Saturday</span></time>
+          <div>
+        <article class="news-card news-card--crypto news-card--with-image">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-11-21_solana-retreats-amid-etf-inflow-reversal-8443798358/" aria-label="Read Solana Retreats Amid ETF Inflow Reversal">
             <img src="/assets/img/articles/2026-11-21_solana-retreats-amid-etf-inflow-reversal-8443798358/preview-381ae49fe191.webp" alt="A silhouette and its reflection meet over the surface of the water." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -135,16 +141,22 @@
             <span class="news-card__type">NEWS</span>
             <time class="news-card__date" datetime="2026-11-21">November 21, 2026</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2026-11-21_solana-retreats-amid-etf-inflow-reversal-8443798358/">Solana Retreats Amid ETF Inflow Reversal</a></h2>
           <p class="news-card__summary">Solana dropped 6.1% to $68.68 on Nov. 20, erasing recent gains despite a brief surge in U.S. spot ETF inflows earlier that week.</p>
           <div class="news-card__foot">
-            <span>Presence Editorial</span>
+            <span hidden>Presence Editorial</span>
             <a class="digest-topic" href="/topics/markets/">Markets</a><span>4 min read</span>
           </div>
+          </div>
         </article>
-
+          </div>
+        </section>
+        <section class="digest-day" aria-label="Nov 20, 2026">
+          <time class="digest-stamp" datetime="2026-11-20"><span class="digest-date">Nov 20, 2026</span><span class="digest-weekday">Friday</span></time>
+          <div>
         <article class="news-card news-card--crypto news-card--with-image">
-          <a class="news-card__media" href="/articles/2026-11-20_solana-tokenized-equities-surge-past-1-billion-mark-amid-institut-8fdee36847/" aria-label="Read Solana Tokenized Equities Surge Past $1 Billion Mark Amid Institutional Expansion">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-11-20_solana-tokenized-equities-surge-past-1-billion-mark-amid-institut-8fdee36847/" aria-label="Read Solana Tokenized Equities Surge Past $1 Billion Mark Amid Institutional Expansion">
             <img src="/assets/img/articles/2026-11-20_solana-tokenized-equities-surge-past-1-billion-mark-amid-institut-8fdee36847/preview-f8265e24dbcc.webp" alt="A beam of light rises from a series of stepped towers." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -152,16 +164,22 @@
             <span class="news-card__type">NEWS</span>
             <time class="news-card__date" datetime="2026-11-20">November 20, 2026</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2026-11-20_solana-tokenized-equities-surge-past-1-billion-mark-amid-institut-8fdee36847/">Solana Tokenized Equities Surge Past $1 Billion Mark Amid Institutional Expansion</a></h2>
           <p class="news-card__summary">Tokenized equities on Solana reached $1.22 billion in circulating value by November 2026, nearly doubling October levels as firms like Ondo and Securitize expand offerings.</p>
           <div class="news-card__foot">
-            <span>Presence Editorial</span>
+            <span hidden>Presence Editorial</span>
             <a class="digest-topic" href="/topics/tokenization/">Tokenization</a><span>4 min read</span>
           </div>
+          </div>
         </article>
-
+          </div>
+        </section>
+        <section class="digest-day" aria-label="Nov 17, 2026">
+          <time class="digest-stamp" datetime="2026-11-17"><span class="digest-date">Nov 17, 2026</span><span class="digest-weekday">Tuesday</span></time>
+          <div>
         <article class="news-card news-card--crypto news-card--with-image">
-          <a class="news-card__media" href="/articles/2026-11-17_intesa-sanpaolo-shifts-crypto-strategy-boosting-xrp-and-solana-wh-26fd855619/" aria-label="Read Intesa Sanpaolo Shifts Crypto Strategy: Boosting XRP and Solana While Trimming Bitcoin">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-11-17_intesa-sanpaolo-shifts-crypto-strategy-boosting-xrp-and-solana-wh-26fd855619/" aria-label="Read Intesa Sanpaolo Shifts Crypto Strategy: Boosting XRP and Solana While Trimming Bitcoin">
             <img src="/assets/img/articles/2026-11-17_intesa-sanpaolo-shifts-crypto-strategy-boosting-xrp-and-solana-wh-26fd855619/preview-016658548682.webp" alt="Colored spheres roll along parallel tracks, changing direction as they fall." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -169,16 +187,17 @@
             <span class="news-card__type">NEWS</span>
             <time class="news-card__date" datetime="2026-11-17">November 17, 2026</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2026-11-17_intesa-sanpaolo-shifts-crypto-strategy-boosting-xrp-and-solana-wh-26fd855619/">Intesa Sanpaolo Shifts Crypto Strategy: Boosting XRP and Solana While Trimming Bitcoin</a></h2>
           <p class="news-card__summary">Italy&#x27;s Intesa Sanpaolo increased its crypto ETF portfolio to $108.56 million in Q3 2026 by adding XRP and Solana while significantly reducing Bitcoin and Ethereum positions.</p>
           <div class="news-card__foot">
-            <span>Presence Editorial</span>
+            <span hidden>Presence Editorial</span>
             <a class="digest-topic" href="/topics/bitcoin/">Bitcoin</a><span>4 min read</span>
           </div>
+          </div>
         </article>
-
         <article class="news-card news-card--crypto news-card--with-image">
-          <a class="news-card__media" href="/articles/2026-11-17_solmate-unveils-ai-gpu-service-on-solana-amid-corporate-restructu-6a80316ceb/" aria-label="Read Solmate Unveils AI GPU Service on Solana Amid Corporate Restructuring">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-11-17_solmate-unveils-ai-gpu-service-on-solana-amid-corporate-restructu-6a80316ceb/" aria-label="Read Solmate Unveils AI GPU Service on Solana Amid Corporate Restructuring">
             <img src="/assets/img/articles/2026-11-17_solmate-unveils-ai-gpu-service-on-solana-amid-corporate-restructu-6a80316ceb/preview-c72ef3154a10.webp" alt="A luminous chip hovers above a patterned field." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -186,16 +205,22 @@
             <span class="news-card__type">NEWS</span>
             <time class="news-card__date" datetime="2026-11-17">November 17, 2026</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2026-11-17_solmate-unveils-ai-gpu-service-on-solana-amid-corporate-restructu-6a80316ceb/">Solmate Unveils AI GPU Service on Solana Amid Corporate Restructuring</a></h2>
           <p class="news-card__summary">Nasdaq-listed Solmate Infrastructure plans an asset-light AI GPU service in the UAE accepting US dollars and stablecoins, while rebranding from Brera Holdings.</p>
           <div class="news-card__foot">
-            <span>Presence Editorial</span>
+            <span hidden>Presence Editorial</span>
             <a class="digest-topic" href="/topics/ai/">AI</a><span>4 min read</span>
           </div>
+          </div>
         </article>
-
+          </div>
+        </section>
+        <section class="digest-day" aria-label="Nov 15, 2026">
+          <time class="digest-stamp" datetime="2026-11-15"><span class="digest-date">Nov 15, 2026</span><span class="digest-weekday">Sunday</span></time>
+          <div>
         <article class="news-card news-card--crypto news-card--with-image">
-          <a class="news-card__media" href="/articles/2026-11-15_crypto-etfs-face-1-53-billion-weekly-exodus-as-bitcoin-drains-lea-196f4f49e8/" aria-label="Read Crypto ETFs Face $1.53 Billion Weekly Exodus as Bitcoin Drains Lead">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-11-15_crypto-etfs-face-1-53-billion-weekly-exodus-as-bitcoin-drains-lea-196f4f49e8/" aria-label="Read Crypto ETFs Face $1.53 Billion Weekly Exodus as Bitcoin Drains Lead">
             <img src="/assets/img/articles/2026-11-15_crypto-etfs-face-1-53-billion-weekly-exodus-as-bitcoin-drains-lea-196f4f49e8/preview-4a6362874ad8.webp" alt="An hourglass releases a thin stream of light." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -203,16 +228,22 @@
             <span class="news-card__type">NEWS</span>
             <time class="news-card__date" datetime="2026-11-15">November 15, 2026</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2026-11-15_crypto-etfs-face-1-53-billion-weekly-exodus-as-bitcoin-drains-lea-196f4f49e8/">Crypto ETFs Face $1.53 Billion Weekly Exodus as Bitcoin Drains Lead</a></h2>
           <p class="news-card__summary">US crypto ETFs tracking Bitcoin, Ethereum, Solana, Hyperliquid and Zcash recorded a combined $1.53 billion in net outflows during the trading week of Nov. 9–13.</p>
           <div class="news-card__foot">
-            <span>Presence Editorial</span>
+            <span hidden>Presence Editorial</span>
             <a class="digest-topic" href="/topics/bitcoin/">Bitcoin</a><span>4 min read</span>
           </div>
+          </div>
         </article>
-
+          </div>
+        </section>
+        <section class="digest-day" aria-label="Oct 8, 2026">
+          <time class="digest-stamp" datetime="2026-10-08"><span class="digest-date">Oct 8, 2026</span><span class="digest-weekday">Thursday</span></time>
+          <div>
         <article class="news-card news-card--crypto news-card--with-image">
-          <a class="news-card__media" href="/articles/2026-10-08_orca-loopscale-formation/" aria-label="Read Orca and Loopscale Merge Into Formation, Betting on a New Model for Onchain Capital Markets">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-10-08_orca-loopscale-formation/" aria-label="Read Orca and Loopscale Merge Into Formation, Betting on a New Model for Onchain Capital Markets">
             <img src="/assets/img/articles/2026-10-08_orca-loopscale-formation/preview-a6745ac57b54.webp" alt="A figure crosses a narrow bridge between two steep cliffs." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -220,13 +251,17 @@
             <span class="news-card__type">NEWS</span>
             <time class="news-card__date" datetime="2026-10-08">October 8, 2026</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2026-10-08_orca-loopscale-formation/">Orca and Loopscale Merge Into Formation, Betting on a New Model for Onchain Capital Markets</a></h2>
           <p class="news-card__summary">Orca and Loopscale combine as Formation, bringing Solana trading, credit and investment vault infrastructure under one organization.</p>
           <div class="news-card__foot">
-            <span>Presence Editorial</span>
+            <span hidden>Presence Editorial</span>
             <a class="digest-topic" href="/topics/markets/">Markets</a><span>11 min read</span>
           </div>
+          </div>
         </article>
+          </div>
+        </section>
       </div>
       <p class="news-empty" id="news-empty" hidden>No news in this section yet.</p>
       <noscript><p class="news-empty">All stories are shown above. Enable JavaScript to filter the archive.</p></noscript>
@@ -298,7 +333,7 @@
   </div>
 </footer>
 
-<script src="/assets/js/site.js?v=85ed92a2494815ae"></script>
-<script src="/assets/js/news.js?v=3128f188d7d4c29d"></script>
+<script src="/assets/js/site.js?v=1660926ecd8a5020"></script>
+<script src="/assets/js/news.js?v=53b1a39deb07c73e"></script>
 </body>
 </html>

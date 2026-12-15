@@ -14,9 +14,11 @@
 <meta name="twitter:title" content="Ethereum After the Merge: Scaling, Statelessness, and the Road Ahead">
 <meta name="twitter:description" content="Danny Ryan details the path forward for scalability, explains the possibility of stateless Ethereum, and shares lessons learned from testing.">
 <link rel="icon" href="/assets/img/presence-icon.png" type="image/png">
-<link rel="stylesheet" href="/assets/css/fonts.css?v=ab6db16dd132ea99">
-<link rel="stylesheet" href="/assets/css/site.css?v=ef7228537b64eea7">
+<link rel="stylesheet" href="/assets/css/fonts.css?v=9d78bb5fd5cd28b2">
+<link rel="stylesheet" href="/assets/css/site.css?v=422c7a97252fddfc">
 <template data-presence-slot="SEO:START"></template>
+<link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="canonical" href="https://presence.news/articles/2022-07-27_how-the-merge-will-impact-future-ethereum-upgrades/">
 <link rel="alternate" type="application/rss+xml" title="PRESENCE RSS" href="https://presence.news/feed.xml">
 <meta name="robots" content="max-image-preview:large">
@@ -30,6 +32,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://presence.news/assets/img/presence-banner-82e5cd328f.png">
 <meta name="twitter:image:alt" content="Presence — crypto, technology, and the people behind it.">
+<link rel="preload" href="/assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <meta name="twitter:site" content="@PresenceWeb3">
 <script type="application/ld+json">
 {
@@ -93,6 +96,7 @@
     </nav>
     <div class="nav__cta">
       <a class="nav-search-link" href="/search/">Search</a>
+      <a class="nav-saved" href="/saved/" title="Saved stories and reading progress" aria-label="Saved"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v17l-7-5-7 5z"></path></svg><span>Saved</span></a>
       <a class="nav-account-link" href="/account/" aria-label="Create an account or sign in">Account</a>
       <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Menu">
         <span></span><span></span>
@@ -112,6 +116,7 @@
       <img src="/assets/img/articles/2022-07-27_how-the-merge-will-impact-future-ethereum-upgrades/illustration-3bd7da0a8eff.webp" alt="A faceted Ethereum diamond over a network of intersecting arcs." width="1280" height="720" decoding="async" fetchpriority="high">
     </figure>
 
+    <div class="article-tools"></div>
     <div class="article__body">
       <p class="article__lede">Ethereum’s largest upgrade ever — the switch to a proof-of-stake consensus mechanism — is nearly here. Yet while the Merge is meant to improve security and sustainability, it does not bring sharding, the long-awaited way to scale the network.</p>
       <p class="article__lede">In Part I of our discussion with Ethereum Foundation (EF) researcher Danny Ryan, who has helped coordinate the upgrade process, we talked about what the Merge is intended to deliver in security and stability.</p>
@@ -193,7 +198,7 @@
 
   </article>
 
-  <aside class="sidebar article-sidebar" aria-label="Sponsored and related coverage" data-recommend="/articles/2022-07-27_what-the-merge-means-for-ethereum-with-danny-ryan/">
+  <aside class="sidebar article-sidebar" aria-label="Sponsored and related coverage" data-recommend="/articles/2022-07-27_what-the-merge-means-for-ethereum-with-danny-ryan/" data-recommend-title="Danny Ryan on Ethereum’s Transition to Proof of Stake" data-recommend-summary="The Ethereum Foundation&#x27;s Danny Ryan discusses how the Merge will increase security and explains how proof of stake impacts developers." data-recommend-image="/assets/img/articles/2022-07-27_what-the-merge-means-for-ethereum-with-danny-ryan/preview-beeb2f9c89ad.webp">
     <a class="article-sponsor" href="https://vizor.cash/" rel="sponsored noopener noreferrer" target="_blank">
       <img src="/assets/img/vizor-zcash-landscape-a15c1b40.webp" alt="Your balance is nobody’s business. Store and spend Zcash with Vizor Wallet." width="1400" height="800" loading="lazy" decoding="async">
       <span>Sponsored · Vizor</span>
@@ -288,6 +293,6 @@
   </template>
 </footer>
 
-<script src="/assets/js/site.js?v=85ed92a2494815ae"></script>
+<script src="/assets/js/site.js?v=1660926ecd8a5020"></script>
 </body>
 </html>

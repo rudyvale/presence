@@ -14,9 +14,11 @@
 <meta name="twitter:title" content="Designing Reputation Systems That Reward Useful Contributions">
 <meta name="twitter:description" content="Reputation systems present an opportunity for platforms to recognize—and thus incentivize—participants’ high-quality contributions, including content creation, moderation, community building, and gameplay. This is…">
 <link rel="icon" href="/assets/img/presence-icon.png" type="image/png">
-<link rel="stylesheet" href="/assets/css/fonts.css?v=ab6db16dd132ea99">
-<link rel="stylesheet" href="/assets/css/site.css?v=ef7228537b64eea7">
+<link rel="stylesheet" href="/assets/css/fonts.css?v=9d78bb5fd5cd28b2">
+<link rel="stylesheet" href="/assets/css/site.css?v=422c7a97252fddfc">
 <template data-presence-slot="SEO:START"></template>
+<link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="canonical" href="https://presence.news/articles/2021-09-30_reputation-based-systems/">
 <link rel="alternate" type="application/rss+xml" title="PRESENCE RSS" href="https://presence.news/feed.xml">
 <meta name="robots" content="max-image-preview:large">
@@ -30,6 +32,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://presence.news/assets/img/presence-banner-82e5cd328f.png">
 <meta name="twitter:image:alt" content="Presence — crypto, technology, and the people behind it.">
+<link rel="preload" href="/assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <meta name="twitter:site" content="@PresenceWeb3">
 <script type="application/ld+json">
 {
@@ -89,6 +92,7 @@
     </nav>
     <div class="nav__cta">
       <a class="nav-search-link" href="/search/">Search</a>
+      <a class="nav-saved" href="/saved/" title="Saved stories and reading progress" aria-label="Saved"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v17l-7-5-7 5z"></path></svg><span>Saved</span></a>
       <a class="nav-account-link" href="/account/" aria-label="Create an account or sign in">Account</a>
       <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Menu">
         <span></span><span></span>
@@ -108,6 +112,7 @@
       <img src="/assets/img/articles/2021-09-30_reputation-based-systems/illustration-aab1d23bab94.webp" alt="An arrow at the center of a target inside a series of luminous orbits." width="1280" height="720" decoding="async" fetchpriority="high">
     </figure>
 
+    <div class="article-tools"></div>
     <div class="article__body">
       <p>Reputation systems give platforms a way to identify—and therefore reward—participants’ high-quality contributions, including content creation, moderation, community building, and gameplay. This matters greatly for the growth and long-term viability of any web3 project. But building reputation systems means making difficult choices about reputation supply, distribution, credibility, and more. So although many are investigating this area—from DAOs such as FWB to play-to-earn games like Axie Infinity and new social platforms such as BitClout—builders still have not settled on the best design for these reputation systems.</p>
       <p>Using our understanding of economic theory and game design, we contend that reputation systems should be built around a pair of tokens—one for reputation signaling and the other for liquidity—which could act as concrete markers of meaningful contributions.</p>
@@ -203,7 +208,7 @@
 
   </article>
 
-  <aside class="sidebar article-sidebar" aria-label="Sponsored and related coverage" data-recommend="/articles/2021-10-12_the-world-needs-a-new-protocol-for-global-travel/">
+  <aside class="sidebar article-sidebar" aria-label="Sponsored and related coverage" data-recommend="/articles/2021-10-12_the-world-needs-a-new-protocol-for-global-travel/" data-recommend-title="Rethinking the Rules That Govern Global Travel" data-recommend-summary="Parag Khanna makes the case for a global travel protocol that uses digital identity and blockchain to reduce the barriers to movement." data-recommend-image="/assets/img/articles/2021-10-12_the-world-needs-a-new-protocol-for-global-travel/preview-807c2743db73.webp">
     <a class="article-sponsor" href="https://vizor.cash/" rel="sponsored noopener noreferrer" target="_blank">
       <img src="/assets/img/vizor-zcash-landscape-a15c1b40.webp" alt="Your balance is nobody’s business. Store and spend Zcash with Vizor Wallet." width="1400" height="800" loading="lazy" decoding="async">
       <span>Sponsored · Vizor</span>
@@ -298,6 +303,6 @@
   </template>
 </footer>
 
-<script src="/assets/js/site.js?v=85ed92a2494815ae"></script>
+<script src="/assets/js/site.js?v=1660926ecd8a5020"></script>
 </body>
 </html>

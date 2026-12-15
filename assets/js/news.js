@@ -32,54 +32,16 @@
     const authors = element.querySelector(".news-card__foot > span:not(:last-child)")?.textContent || "";
     const summary = element.querySelector(".news-card__summary").textContent;
     const type = element.querySelector(".news-card__type")?.textContent || "";
-    const date = element.querySelector("time").dateTime;
     const topic = element.querySelector(".digest-topic")?.textContent || "";
     const url = element.querySelector("h2 a").pathname;
     const mark = window.PresenceReader.makeBookmark(url, title);
-    const media = element.querySelector(".news-card__media");
-    if (media) media.tabIndex = -1;
-    if (digest) {
-      const copy = document.createElement("div");
-      copy.className = "digest-copy";
-      const foot = element.querySelector(".news-card__foot");
-      if (type === "NEWS" && authors === "Presence Editorial") foot.firstElementChild.remove();
-      copy.append(element.querySelector("h2"), element.querySelector(".news-card__summary"), foot);
-      element.append(copy, mark);
-    } else {
-      element.prepend(mark);
-    }
-    return { element, date, category, title, authors, searchText: normalize([title, summary, authors, category, type, topic].join(" ")) };
+    if (digest) element.append(mark);
+    else element.prepend(mark);
+    return { element, category, title, authors, searchText: normalize([title, summary, authors, category, type, topic].join(" ")) };
   });
-  const dayFormat = new Intl.DateTimeFormat("en-US", { weekday: "long", timeZone: "UTC" });
-  const dateFormat = new Intl.DateTimeFormat("en-US", { month: "short", day: "numeric", year: "numeric", timeZone: "UTC" });
 
-  const dayGroups = (items) => {
-    const groups = [];
-    let prior, rows;
-    for (const {element, date} of items) {
-      if (date !== prior) {
-        const group = document.createElement("section");
-        group.className = "digest-day";
-        const when = document.createElement("time");
-        when.dateTime = date;
-        const day = new Date(date);
-        const stamp = document.createElement("span");
-        stamp.className = "digest-date";
-        stamp.textContent = dateFormat.format(day);
-        const weekday = document.createElement("span");
-        weekday.className = "digest-weekday";
-        weekday.textContent = dayFormat.format(day);
-        when.append(stamp, weekday);
-        group.setAttribute("aria-label", stamp.textContent);
-        rows = document.createElement("div");
-        group.append(when, rows);
-        groups.push(group);
-        prior = date;
-      }
-      rows.append(element);
-    }
-    return groups;
-  };
+  // Preserve the server-rendered rows and their image boxes while filtering.
+  const groups = Array.from(grid.querySelectorAll(".digest-day"));
   const filters = listing.querySelectorAll(".news-filter");
   const filterNotice = document.createElement("p");
   filterNotice.className = "news-filter-notice";
@@ -147,8 +109,9 @@
     }
 
     grid.classList.toggle("is-filtered", terms.length > 0);
-    grid.classList.toggle("digest", digest);
-    grid.replaceChildren(...(digest ? dayGroups(visibleStories) : visibleStories.map((card) => card.element)));
+    const visible = new Set(visibleStories);
+    for (const card of cards) card.element.hidden = !visible.has(card);
+    for (const group of groups) group.hidden = !group.querySelector(".news-card:not([hidden])");
     window.PresenceReader.syncSaved();
     empty.hidden = visibleStories.length > 0;
     if (!visibleStories.length) renderEmpty(terms, categoryStories, query);

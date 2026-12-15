@@ -8,9 +8,11 @@
 <title>Tether — PRESENCE</title>
 <meta name="description" content="Explore Presence reporting, interviews and analysis on Tether.">
 <link rel="icon" href="/assets/img/presence-icon.png" type="image/png">
-<link rel="stylesheet" href="/assets/css/fonts.css?v=ab6db16dd132ea99">
-<link rel="stylesheet" href="/assets/css/site.css?v=ef7228537b64eea7">
+<link rel="stylesheet" href="/assets/css/fonts.css?v=9d78bb5fd5cd28b2">
+<link rel="stylesheet" href="/assets/css/site.css?v=422c7a97252fddfc">
 <template data-presence-slot="SEO:START"></template>
+<link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="canonical" href="https://presence.news/topics/tether/">
 <link rel="alternate" type="application/rss+xml" title="PRESENCE RSS" href="https://presence.news/feed.xml">
 <meta name="robots" content="max-image-preview:large">
@@ -101,6 +103,7 @@
     </nav>
     <div class="nav__cta">
       <a class="nav-search-link" href="/search/">Search</a>
+      <a class="nav-saved" href="/saved/" title="Saved stories and reading progress" aria-label="Saved"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v17l-7-5-7 5z"></path></svg><span>Saved</span></a>
       <a class="nav-account-link" href="/account/" aria-label="Create an account or sign in">Account</a>
       <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Menu">
         <span></span><span></span>
@@ -125,9 +128,12 @@
         </div>
       </header>
 
-      <div class="news-grid" id="news-grid">
-                <article class="news-card news-card--crypto news-card--with-image">
-          <a class="news-card__media" href="/articles/2026-12-09_tether-to-invest-in-ethena-labs-for-stablecoin-expansion-7e4250748e/" aria-label="Read Tether to Invest in Ethena Labs for Stablecoin Expansion">
+      <div class="news-grid digest" id="news-grid">
+                <section class="digest-day" aria-label="Dec 9, 2026">
+          <time class="digest-stamp" datetime="2026-12-09"><span class="digest-date">Dec 9, 2026</span><span class="digest-weekday">Wednesday</span></time>
+          <div>
+        <article class="news-card news-card--crypto news-card--with-image">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-12-09_tether-to-invest-in-ethena-labs-for-stablecoin-expansion-7e4250748e/" aria-label="Read Tether to Invest in Ethena Labs for Stablecoin Expansion">
             <img src="/assets/img/articles/2026-12-09_tether-to-invest-in-ethena-labs-for-stablecoin-expansion-7e4250748e/preview-0fbb20594c01.webp" alt="A bright seed floats between two outstretched hands." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -135,16 +141,17 @@
             <span class="news-card__type">NEWS</span>
             <time class="news-card__date" datetime="2026-12-09">December 9, 2026</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2026-12-09_tether-to-invest-in-ethena-labs-for-stablecoin-expansion-7e4250748e/">Tether to Invest in Ethena Labs for Stablecoin Expansion</a></h2>
           <p class="news-card__summary">Tether announced an undisclosed strategic investment in Ethena Labs to deploy USDT and USAT across decentralized finance, aiming to expand stablecoin adoption.</p>
           <div class="news-card__foot">
-            <span>Presence Editorial</span>
+            <span hidden>Presence Editorial</span>
             <a class="digest-topic" href="/topics/stablecoins/">Stablecoins</a><span>4 min read</span>
           </div>
+          </div>
         </article>
-
         <article class="news-card news-card--crypto news-card--with-image">
-          <a class="news-card__media" href="/articles/2026-12-09_argentine-trader-demands-refund-after-crypto-exchange-liquidates-60c425df7a/" aria-label="Read Argentine Trader Demands Refund After Crypto Exchange Liquidates Position Due to Payment Error">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-12-09_argentine-trader-demands-refund-after-crypto-exchange-liquidates-60c425df7a/" aria-label="Read Argentine Trader Demands Refund After Crypto Exchange Liquidates Position Due to Payment Error">
             <img src="/assets/img/articles/2026-12-09_argentine-trader-demands-refund-after-crypto-exchange-liquidates-60c425df7a/preview-d89b74afd215.webp" alt="A figure balances on a tilted beam resting on a sphere." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -152,16 +159,22 @@
             <span class="news-card__type">NEWS</span>
             <time class="news-card__date" datetime="2026-12-09">December 9, 2026</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2026-12-09_argentine-trader-demands-refund-after-crypto-exchange-liquidates-60c425df7a/">Argentine Trader Demands Refund After Crypto Exchange Liquidates Position Due to Payment Error</a></h2>
           <p class="news-card__summary">Argentine trader Javier Caruso seeks a refund of 15,284.8809 USDT from LBank after his Bitcoin futures position was liquidated on July 10 due to payment errors he attributes to an undisclosed address-length limit.</p>
           <div class="news-card__foot">
-            <span>Presence Editorial</span>
+            <span hidden>Presence Editorial</span>
             <a class="digest-topic" href="/topics/payments/">Payments</a><span>4 min read</span>
           </div>
+          </div>
         </article>
-
+          </div>
+        </section>
+        <section class="digest-day" aria-label="Nov 29, 2026">
+          <time class="digest-stamp" datetime="2026-11-29"><span class="digest-date">Nov 29, 2026</span><span class="digest-weekday">Sunday</span></time>
+          <div>
         <article class="news-card news-card--crypto news-card--with-image">
-          <a class="news-card__media" href="/articles/2026-11-29_tether-increases-bitdeer-stake-amid-revenue-surge-and-share-price-34bfcadfd8/" aria-label="Read Tether Increases Bitdeer Stake Amid Revenue Surge and Share Price Dip">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-11-29_tether-increases-bitdeer-stake-amid-revenue-surge-and-share-price-34bfcadfd8/" aria-label="Read Tether Increases Bitdeer Stake Amid Revenue Surge and Share Price Dip">
             <img src="/assets/img/articles/2026-11-29_tether-increases-bitdeer-stake-amid-revenue-surge-and-share-price-34bfcadfd8/preview-6534fc559906.webp" alt="A ribbon of light links two distant towers." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -169,16 +182,22 @@
             <span class="news-card__type">NEWS</span>
             <time class="news-card__date" datetime="2026-11-29">November 29, 2026</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2026-11-29_tether-increases-bitdeer-stake-amid-revenue-surge-and-share-price-34bfcadfd8/">Tether Increases Bitdeer Stake Amid Revenue Surge and Share Price Dip</a></h2>
           <p class="news-card__summary">Tether acquired $10 million in Bitdeer shares, raising its holding to 41.45 million as the mining firm reported record revenue but widened losses.</p>
           <div class="news-card__foot">
-            <span>Presence Editorial</span>
+            <span hidden>Presence Editorial</span>
             <a class="digest-topic" href="/topics/markets/">Markets</a><span>5 min read</span>
           </div>
+          </div>
         </article>
-
+          </div>
+        </section>
+        <section class="digest-day" aria-label="Nov 23, 2026">
+          <time class="digest-stamp" datetime="2026-11-23"><span class="digest-date">Nov 23, 2026</span><span class="digest-weekday">Monday</span></time>
+          <div>
         <article class="news-card news-card--crypto news-card--with-image">
-          <a class="news-card__media" href="/articles/2026-11-23_clapp-crypto-card-enables-direct-stablecoin-spending-b9a4be6545/" aria-label="Read Clapp Crypto Card Enables Direct Stablecoin Spending">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-11-23_clapp-crypto-card-enables-direct-stablecoin-spending-b9a4be6545/" aria-label="Read Clapp Crypto Card Enables Direct Stablecoin Spending">
             <img src="/assets/img/articles/2026-11-23_clapp-crypto-card-enables-direct-stablecoin-spending-b9a4be6545/preview-bd7e94df333c.webp" alt="A glowing card is offered by a stylized hand." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -186,16 +205,22 @@
             <span class="news-card__type">NEWS</span>
             <time class="news-card__date" datetime="2026-11-23">November 23, 2026</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2026-11-23_clapp-crypto-card-enables-direct-stablecoin-spending-b9a4be6545/">Clapp Crypto Card Enables Direct Stablecoin Spending</a></h2>
           <p class="news-card__summary">Clapp Finance launches a Visa card allowing users to spend USDT and USDC balances directly at merchants without prior conversion.</p>
           <div class="news-card__foot">
-            <span>Presence Editorial</span>
+            <span hidden>Presence Editorial</span>
             <a class="digest-topic" href="/topics/payments/">Payments</a><span>4 min read</span>
           </div>
+          </div>
         </article>
-
+          </div>
+        </section>
+        <section class="digest-day" aria-label="Nov 10, 2026">
+          <time class="digest-stamp" datetime="2026-11-10"><span class="digest-date">Nov 10, 2026</span><span class="digest-weekday">Tuesday</span></time>
+          <div>
         <article class="news-card news-card--crypto news-card--with-image">
-          <a class="news-card__media" href="/articles/2026-11-10_tron-hits-413-million-accounts-amid-mixed-defi-performance-58641e5f0d/" aria-label="Read TRON Hits 413 Million Accounts Amid Mixed DeFi Performance">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-11-10_tron-hits-413-million-accounts-amid-mixed-defi-performance-58641e5f0d/" aria-label="Read TRON Hits 413 Million Accounts Amid Mixed DeFi Performance">
             <img src="/assets/img/articles/2026-11-10_tron-hits-413-million-accounts-amid-mixed-defi-performance-58641e5f0d/preview-d73eecfb69f7.webp" alt="A web of illuminated spheres connects distant points in the dark." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -203,16 +228,22 @@
             <span class="news-card__type">NEWS</span>
             <time class="news-card__date" datetime="2026-11-10">November 10, 2026</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2026-11-10_tron-hits-413-million-accounts-amid-mixed-defi-performance-58641e5f0d/">TRON Hits 413 Million Accounts Amid Mixed DeFi Performance</a></h2>
           <p class="news-card__summary">TRON surpassed 413 million total accounts on November 8, averaging 4.52 million daily active addresses and $24.86 billion in USDT transfers while DeFi TVL fell to $4.96 billion.</p>
           <div class="news-card__foot">
-            <span>Presence Editorial</span>
+            <span hidden>Presence Editorial</span>
             <a class="digest-topic" href="/topics/defi/">DeFi</a><span>4 min read</span>
           </div>
+          </div>
         </article>
-
+          </div>
+        </section>
+        <section class="digest-day" aria-label="Oct 31, 2026">
+          <time class="digest-stamp" datetime="2026-10-31"><span class="digest-date">Oct 31, 2026</span><span class="digest-weekday">Saturday</span></time>
+          <div>
         <article class="news-card news-card--crypto news-card--with-image">
-          <a class="news-card__media" href="/articles/2026-10-31_tether-q3-profit-surges-as-reserve-buffer-grows-nearly-twice-5f16c747c6/" aria-label="Read Tether Q3 Profit Surges as Reserve Buffer Grows Nearly Twice">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-10-31_tether-q3-profit-surges-as-reserve-buffer-grows-nearly-twice-5f16c747c6/" aria-label="Read Tether Q3 Profit Surges as Reserve Buffer Grows Nearly Twice">
             <img src="/assets/img/articles/2026-10-31_tether-q3-profit-surges-as-reserve-buffer-grows-nearly-twice-5f16c747c6/preview-8c35310ae3d7.webp" alt="A green shoot unfurls between colorful hills." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -220,16 +251,22 @@
             <span class="news-card__type">NEWS</span>
             <time class="news-card__date" datetime="2026-10-31">October 31, 2026</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2026-10-31_tether-q3-profit-surges-as-reserve-buffer-grows-nearly-twice-5f16c747c6/">Tether Q3 Profit Surges as Reserve Buffer Grows Nearly Twice</a></h2>
           <p class="news-card__summary">Tether reported $1.5B third-quarter profit while rebuilding excess reserves to nearly $8B, driven by Treasury yields and stable token issuance.</p>
           <div class="news-card__foot">
-            <span>Presence Editorial</span>
+            <span hidden>Presence Editorial</span>
             <a class="digest-topic" href="/topics/markets/">Markets</a><span>4 min read</span>
           </div>
+          </div>
         </article>
-
+          </div>
+        </section>
+        <section class="digest-day" aria-label="Oct 25, 2026">
+          <time class="digest-stamp" datetime="2026-10-25"><span class="digest-date">Oct 25, 2026</span><span class="digest-weekday">Sunday</span></time>
+          <div>
         <article class="news-card news-card--crypto news-card--with-image">
-          <a class="news-card__media" href="/articles/2026-10-25_tether-secures-15-partners-for-open-source-bitcoin-mining-automat-4b28a8b559/" aria-label="Read Tether Secures 15 Partners for Open-Source Bitcoin Mining Automation">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-10-25_tether-secures-15-partners-for-open-source-bitcoin-mining-automat-4b28a8b559/" aria-label="Read Tether Secures 15 Partners for Open-Source Bitcoin Mining Automation">
             <img src="/assets/img/articles/2026-10-25_tether-secures-15-partners-for-open-source-bitcoin-mining-automat-4b28a8b559/preview-f7710a71abf0.webp" alt="A luminous chip hovers above a patterned field." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -237,13 +274,17 @@
             <span class="news-card__type">NEWS</span>
             <time class="news-card__date" datetime="2026-10-25">October 25, 2026</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2026-10-25_tether-secures-15-partners-for-open-source-bitcoin-mining-automat-4b28a8b559/">Tether Secures 15 Partners for Open-Source Bitcoin Mining Automation</a></h2>
           <p class="news-card__summary">Tether announced that 15 mining firms have committed to its open-source MDK framework, targeting a stable release by late 2026.</p>
           <div class="news-card__foot">
-            <span>Presence Editorial</span>
+            <span hidden>Presence Editorial</span>
             <a class="digest-topic" href="/topics/bitcoin/">Bitcoin</a><span>5 min read</span>
           </div>
+          </div>
         </article>
+          </div>
+        </section>
       </div>
       <p class="news-empty" id="news-empty" hidden>No news in this section yet.</p>
       <noscript><p class="news-empty">All stories are shown above. Enable JavaScript to filter the archive.</p></noscript>
@@ -315,7 +356,7 @@
   </div>
 </footer>
 
-<script src="/assets/js/site.js?v=85ed92a2494815ae"></script>
-<script src="/assets/js/news.js?v=3128f188d7d4c29d"></script>
+<script src="/assets/js/site.js?v=1660926ecd8a5020"></script>
+<script src="/assets/js/news.js?v=53b1a39deb07c73e"></script>
 </body>
 </html>

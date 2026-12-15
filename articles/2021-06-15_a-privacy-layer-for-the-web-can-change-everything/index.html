@@ -14,9 +14,11 @@
 <meta name="twitter:title" content="Rebuilding the Web Around Personal Data Privacy">
 <meta name="twitter:description" content="Our private lives have become a public commodity. Today, the business model of the web is to provide free services in exchange for personal data. Web services then sell this data. The user is not given a choice and…">
 <link rel="icon" href="/assets/img/presence-icon.png" type="image/png">
-<link rel="stylesheet" href="/assets/css/fonts.css?v=ab6db16dd132ea99">
-<link rel="stylesheet" href="/assets/css/site.css?v=ef7228537b64eea7">
+<link rel="stylesheet" href="/assets/css/fonts.css?v=9d78bb5fd5cd28b2">
+<link rel="stylesheet" href="/assets/css/site.css?v=422c7a97252fddfc">
 <template data-presence-slot="SEO:START"></template>
+<link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="canonical" href="https://presence.news/articles/2021-06-15_a-privacy-layer-for-the-web-can-change-everything/">
 <link rel="alternate" type="application/rss+xml" title="PRESENCE RSS" href="https://presence.news/feed.xml">
 <meta name="robots" content="max-image-preview:large">
@@ -30,6 +32,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://presence.news/assets/img/presence-banner-82e5cd328f.png">
 <meta name="twitter:image:alt" content="Presence — crypto, technology, and the people behind it.">
+<link rel="preload" href="/assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <meta name="twitter:site" content="@PresenceWeb3">
 <script type="application/ld+json">
 {
@@ -93,6 +96,7 @@
     </nav>
     <div class="nav__cta">
       <a class="nav-search-link" href="/search/">Search</a>
+      <a class="nav-saved" href="/saved/" title="Saved stories and reading progress" aria-label="Saved"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v17l-7-5-7 5z"></path></svg><span>Saved</span></a>
       <a class="nav-account-link" href="/account/" aria-label="Create an account or sign in">Account</a>
       <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Menu">
         <span></span><span></span>
@@ -112,6 +116,7 @@
       <img src="/assets/img/articles/2021-06-15_a-privacy-layer-for-the-web-can-change-everything/illustration-82cac0e1ed81.webp" alt="A steel padlock against a bright disk." width="1280" height="720" decoding="async" fetchpriority="high">
     </figure>
 
+    <div class="article-tools"></div>
     <div class="article__body">
       <p>Our private lives have turned into a public asset. Today, the web’s business model is to offer free services in return for personal data. Web services then monetize that data. Users are not really offered a choice; instead, they are pushed to surrender their data in exchange for the services they want, and often in exchange for nothing, at the expense of personal privacy. As web services become more personalized, this model increasingly pits those services against their users.</p>
       <p>The obvious reaction is to look to regulation to solve the problem. In recent years, fresh rules such as the European Union’s General Data Protection Regulation (GDPR) and the California Consumer Privacy Act (CCPA) have been introduced, requiring web services to give users the option not to be tracked and to have their data deleted. These requirements, however, have created perverse incentives for web services. Users are shown consent banners that are at best confusing and at worst misleading. Each web service follows its own convention; some prompts default to opt-in tracking, while others default to opt-out. Over time, users stop paying attention to these banners and choose the default, handing their data to web services.</p>
@@ -181,7 +186,7 @@
 
   </article>
 
-  <aside class="sidebar article-sidebar" aria-label="Sponsored and related coverage" data-recommend="/articles/2020-12-28_state-crypto-builders-guide/">
+  <aside class="sidebar article-sidebar" aria-label="Sponsored and related coverage" data-recommend="/articles/2020-12-28_state-crypto-builders-guide/" data-recommend-title="Lessons for Crypto Builders From the 2020 Startup School" data-recommend-summary="Crypto has gone through an eventful year. Decentralized exchanges and platforms that allow users to trade, loan, or borrow cryptocurrency have soared in volume. Developers are taking advantage of the flexible…" data-recommend-image="/assets/img/articles/2020-12-28_state-crypto-builders-guide/preview-3830e973d270.webp">
     <a class="article-sponsor" href="https://vizor.cash/" rel="sponsored noopener noreferrer" target="_blank">
       <img src="/assets/img/vizor-zcash-landscape-a15c1b40.webp" alt="Your balance is nobody’s business. Store and spend Zcash with Vizor Wallet." width="1400" height="800" loading="lazy" decoding="async">
       <span>Sponsored · Vizor</span>
@@ -276,6 +281,6 @@
   </template>
 </footer>
 
-<script src="/assets/js/site.js?v=85ed92a2494815ae"></script>
+<script src="/assets/js/site.js?v=1660926ecd8a5020"></script>
 </body>
 </html>

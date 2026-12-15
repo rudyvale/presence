@@ -14,9 +14,11 @@
 <meta property="og:title" content="PRESENCE — Technology and what comes next">
 <meta property="og:description" content="Focused coverage of technology, crypto, science, and the companies shaping what comes next.">
 
-<link rel="stylesheet" href="/assets/css/fonts.css?v=ab6db16dd132ea99">
-<link rel="stylesheet" href="/assets/css/site.css?v=ef7228537b64eea7">
+<link rel="stylesheet" href="/assets/css/fonts.css?v=9d78bb5fd5cd28b2">
+<link rel="stylesheet" href="/assets/css/site.css?v=422c7a97252fddfc">
 <template data-presence-slot="SEO:START"></template>
+<link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="canonical" href="https://presence.news/">
 <link rel="alternate" type="application/rss+xml" title="PRESENCE RSS" href="https://presence.news/feed.xml">
 <meta name="robots" content="max-image-preview:large">
@@ -30,6 +32,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://presence.news/assets/img/presence-banner-82e5cd328f.png">
 <meta name="twitter:image:alt" content="Presence — crypto, technology, and the people behind it.">
+<link rel="preload" href="/assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <meta name="twitter:title" content="PRESENCE — Technology and what comes next">
 <meta name="twitter:description" content="Focused coverage of technology, crypto, science, and the companies shaping what comes next.">
 <meta name="twitter:site" content="@PresenceWeb3">
@@ -103,6 +106,7 @@
     </nav>
     <div class="nav__cta">
       <a class="nav-search-link" href="/search/">Search</a>
+      <a class="nav-saved" href="/saved/" title="Saved stories and reading progress" aria-label="Saved"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v17l-7-5-7 5z"></path></svg><span>Saved</span></a>
       <a class="nav-account-link" href="/account/" aria-label="Create an account or sign in">Account</a>
       <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Menu">
         <span></span><span></span>
@@ -131,58 +135,18 @@
         <a data-topic="Onchain data" href="/articles/2023-09-20_nansen-alex-svanevik-ai-asia-onchain-intelligence/">How Nansen tracked exchange flows after FTX and brought AI into its research tools.</a>
         <a data-topic="Gaming" href="/articles/2023-09-20_yat-siu-ownership-economy-will-be-worth-trillions/">Why the co-founder of Animoca Brands thinks gamers will lead the shift to digital ownership.</a>
       </template>
-      <div class="catalog-layout">
-        <section class="featured-column" aria-labelledby="featured-title">
-          <div class="catalog-heading">
-            <p class="catalog-kicker" id="featured-title">Featured stories</p>
+      <div class="front-page">
+        <template data-presence-slot="FRONT-LEAD:START"></template>
+        <article class="front-lead">
+          <div class="front-copy">
+            <p class="front-section">Ethereum</p>
+            <h2><a href="/articles/2026-09-09_credible-neutrality-guiding-principle/">Vitalik Buterin on Building Systems People Can Trust as Fair</a></h2>
+            <p class="front-summary">Who gets new coins, and whose posts show up in your feed? Ethereum’s co-founder lays out four rules for making those decisions fair and verifiable.</p>
+            <p class="story-author">Vitalik Buterin · <time datetime="2026-09-09">September 9, 2026</time> · 11 min read</p>
           </div>
-
-          <div class="featured-list" id="featured-edits">
-            <template data-presence-slot="FEATURED-CARDS:START"></template>
-            <article class="featured-row featured-row--with-image">
-              <div class="featured-row__main">
-                <h2><a href="/articles/2026-10-11_joe-lubin-decentralization-ai-web3/">Joe Lubin on decentralization, AI and the next phase of Web3</a></h2>
-                <p class="story-author">Joe Lubin · <time datetime="2026-10-11">October 11, 2026</time> · 10 min read</p>
-                <p class="featured-row__summary">Ethereum co-founder and Consensys CEO Joe Lubin on decentralization, regulation, and why blockchain and artificial intelligence need each other.</p>
-              </div>
-              <a class="featured-row__media" href="/articles/2026-10-11_joe-lubin-decentralization-ai-web3/" aria-label="Read Joe Lubin on decentralization, AI and the next phase of Web3">
-                <img src="/assets/img/articles/2026-10-11_joe-lubin-decentralization-ai-web3/preview-28e4e102f354.webp" alt="Two profiles face one another across a constellation of connected lights." width="1280" height="720" decoding="async" fetchpriority="high">
-              </a>
-            </article>
-            <article class="featured-row featured-row--with-image">
-              <div class="featured-row__main">
-                <h2><a href="/articles/2026-09-09_credible-neutrality-guiding-principle/">Vitalik Buterin on Building Systems People Can Trust as Fair</a></h2>
-                <p class="story-author">Vitalik Buterin · <time datetime="2026-09-09">September 9, 2026</time> · 11 min read</p>
-                <p class="featured-row__summary">Vitalik Buterin argues that mechanisms governing high-stakes outcomes must be credibly neutral, then sets out practical rules for making them fair, legible, and effective.</p>
-              </div>
-              <a class="featured-row__media" href="/articles/2026-09-09_credible-neutrality-guiding-principle/" aria-label="Read Vitalik Buterin on Building Systems People Can Trust as Fair">
-                <img src="/assets/img/articles/2026-09-09_credible-neutrality-guiding-principle/preview-20cd80a69f2f.webp" alt="Two faces share a beam of light that balances a sun between them." width="1280" height="720" decoding="async" fetchpriority="high">
-              </a>
-            </article>
-            <article class="featured-row featured-row--with-image">
-              <div class="featured-row__main">
-                <h2><a href="/articles/2022-08-26_thinking-through-cc0-and-ip-for-nfts/">CC0 or Commercial Rights: The Choice Facing NFT Communities</a></h2>
-                <p class="story-author">Chase Chapman &amp; Nuzayra Haque-Shah &amp; Austin Hurwitz · <time datetime="2022-08-26">August 26, 2022</time> · 14 min read</p>
-                <p class="featured-row__summary">A Slack chat to talk about CC0, commercial rights for NFTs, and the future of intellectual property in web3.</p>
-              </div>
-              <a class="featured-row__media" href="/articles/2022-08-26_thinking-through-cc0-and-ip-for-nfts/" aria-label="Read CC0 or Commercial Rights: The Choice Facing NFT Communities">
-                <img src="/assets/img/articles/2022-08-26_thinking-through-cc0-and-ip-for-nfts/thumbnail-ccbec862c05a.webp" alt="An artist paints a red hillside beneath a setting sun." width="1280" height="720" decoding="async" fetchpriority="high">
-              </a>
-            </article>
-            <article class="featured-row featured-row--with-image">
-              <div class="featured-row__main">
-                <h2><a href="/articles/2026-08-19_changpeng-zhao-bitcoin-outlook-2027/">CZ on Bitcoin’s Correction, 2027 Outlook and Corporate Adoption</a></h2>
-                <p class="story-author">Changpeng Zhao · <time datetime="2026-08-19">August 19, 2026</time> · 7 min read</p>
-                <p class="featured-row__summary">Binance co-founder Changpeng Zhao explains why bitcoin corrections are normal, what institutional adoption could mean for 2027, and how exchanges scale through record volumes.</p>
-              </div>
-              <a class="featured-row__media" href="/articles/2026-08-19_changpeng-zhao-bitcoin-outlook-2027/" aria-label="Read CZ on Bitcoin’s Correction, 2027 Outlook and Corporate Adoption">
-                <img src="/assets/img/articles/2026-08-19_changpeng-zhao-bitcoin-outlook-2027/preview-ac1fe4040f8f.webp" alt="A lone figure climbs a suspended staircase toward a bright sun." width="1280" height="720" decoding="async" fetchpriority="high">
-              </a>
-            </article>
-            <template data-presence-slot="FEATURED-CARDS:END"></template>
-          </div>
-        </section>
-
+          <a class="front-image" href="/articles/2026-09-09_credible-neutrality-guiding-principle/" tabindex="-1" aria-label="Vitalik Buterin on Building Systems People Can Trust as Fair"><img src="/assets/img/articles/2026-09-09_credible-neutrality-guiding-principle/preview-20cd80a69f2f.webp" alt="Two faces share a beam of light that balances a sun between them." width="1280" height="720" decoding="async" fetchpriority="high"></a>
+        </article>
+        <template data-presence-slot="FRONT-LEAD:END"></template>
         <aside class="latest-column" aria-labelledby="latest-title">
           <div class="catalog-heading">
             <p class="catalog-kicker" id="latest-title">News</p>
@@ -193,23 +157,23 @@
             <template data-presence-slot="LATEST-CARDS:START"></template>
             <article class="latest-row">
               <h2><a href="/articles/2026-12-15_ethereum-launches-hegot-devnet-to-test-quantum-resistant-security-e3b75f6606/">Ethereum Launches Hegotá Devnet to Test Quantum-Resistant Security</a></h2>
-              <p class="story-author">Presence Editorial · <time class="latest-row__time" datetime="2026-12-15T07:01:52+00:00" title="December 15, 2026 at 07:01 UTC">December 15, 2026 at 07:01 UTC</time> · 4 min read</p>
+              <p class="story-author">Presence Editorial · <time class="latest-row__time" datetime="2026-12-15T07:01:52+00:00" title="December 15, 2026 at 07:01 UTC">Dec 15</time> · 4 min read</p>
             </article>
             <article class="latest-row">
               <h2><a href="/articles/2026-12-14_coinbase-delists-mog-coin-amid-listing-standards-review-8698f26061/">Coinbase Delists Mog Coin Amid Listing Standards Review</a></h2>
-              <p class="story-author">Presence Editorial · <time class="latest-row__time" datetime="2026-12-14T15:17:18+00:00" title="December 14, 2026 at 15:17 UTC">December 14, 2026 at 15:17 UTC</time> · 4 min read</p>
+              <p class="story-author">Presence Editorial · <time class="latest-row__time" datetime="2026-12-14T15:17:18+00:00" title="December 14, 2026 at 15:17 UTC">Dec 14</time> · 4 min read</p>
             </article>
             <article class="latest-row">
               <h2><a href="/articles/2026-12-14_binance-pay-launches-qr-code-payments-for-tourists-in-indonesia-5d8462d6ef/">Binance Pay Launches QR Code Payments for Tourists in Indonesia</a></h2>
-              <p class="story-author">Presence Editorial · <time class="latest-row__time" datetime="2026-12-14T12:47:01+00:00" title="December 14, 2026 at 12:47 UTC">December 14, 2026 at 12:47 UTC</time> · 4 min read</p>
+              <p class="story-author">Presence Editorial · <time class="latest-row__time" datetime="2026-12-14T12:47:01+00:00" title="December 14, 2026 at 12:47 UTC">Dec 14</time> · 4 min read</p>
             </article>
             <article class="latest-row">
               <h2><a href="/articles/2026-12-13_yu-xian-criticizes-ledger-over-shen-yu-s-recovery-of-37-2-million-bbc6ba1146/">Yu Xian Criticizes Ledger Over Shen Yu&#x27;s Recovery of $37.2 Million in Assets</a></h2>
-              <p class="story-author">Presence Editorial · <time class="latest-row__time" datetime="2026-12-13T16:19:04+00:00" title="December 13, 2026 at 16:19 UTC">December 13, 2026 at 16:19 UTC</time> · 4 min read</p>
+              <p class="story-author">Presence Editorial · <time class="latest-row__time" datetime="2026-12-13T16:19:04+00:00" title="December 13, 2026 at 16:19 UTC">Dec 13</time> · 4 min read</p>
             </article>
             <article class="latest-row">
               <h2><a href="/articles/2026-12-13_bitcoin-dips-below-47k-as-fed-hikes-rates-and-sec-proposes-custod-d2de33966a/">Bitcoin Dips Below $47K as Fed Hikes Rates and SEC Proposes Custody Rules</a></h2>
-              <p class="story-author">Presence Editorial · <time class="latest-row__time" datetime="2026-12-13T07:00:31+00:00" title="December 13, 2026 at 07:00 UTC">December 13, 2026 at 07:00 UTC</time> · 4 min read</p>
+              <p class="story-author">Presence Editorial · <time class="latest-row__time" datetime="2026-12-13T07:00:31+00:00" title="December 13, 2026 at 07:00 UTC">Dec 13</time> · 4 min read</p>
             </article>
             <template data-presence-slot="LATEST-CARDS:END"></template>
           </div>
@@ -223,12 +187,54 @@
             </a>
           </div>
         </aside>
-        <div class="index-intro">
-          <div>
-            <p class="index-kicker">The Presence Index</p>
-            <h2 id="presence-index-title">Technology, markets and institutions.</h2>
+        <template data-presence-slot="FEATURED-CARDS:START"></template>
+        <section class="front-picks" aria-label="Editor's picks">
+        <article class="front-pick">
+          <div class="front-copy">
+            <p class="front-section">Prediction markets</p>
+            <h2><a href="/articles/2026-10-24_cftc-monitors-prediction-markets-ahead-of-2026-midterms-56418a1a9a/">CFTC Monitors Prediction Markets Ahead of 2026 Midterms</a></h2>
+            <p class="front-summary">Open bets on the midterms totaled $250 million across Kalshi and Polymarket on October 18, according to Dune.</p>
+            <p class="story-author">Presence Editorial · <time datetime="2026-10-24">October 24, 2026</time> · 5 min read</p>
           </div>
+          <a class="front-image" href="/articles/2026-10-24_cftc-monitors-prediction-markets-ahead-of-2026-midterms-56418a1a9a/" tabindex="-1" aria-label="CFTC Monitors Prediction Markets Ahead of 2026 Midterms"><picture><source media="(prefers-reduced-motion: no-preference)" srcset="/assets/img/articles/2026-10-24_cftc-monitors-prediction-markets-ahead-of-2026-midterms-56418a1a9a/motion-thumb-d3ed210d2fd6.webp"><img src="/assets/img/articles/2026-10-24_cftc-monitors-prediction-markets-ahead-of-2026-midterms-56418a1a9a/thumbnail-d3ed210d2fd6.webp" alt="A figure on the shore watches a lighthouse beam sweep across the water at sunset." width="1280" height="720" decoding="async" fetchpriority="high"></picture></a>
+        </article>
+        <article class="front-pick">
+          <div class="front-copy">
+            <p class="front-section">Interview</p>
+            <h2><a href="/articles/2026-10-11_joe-lubin-decentralization-ai-web3/">Joe Lubin on decentralization, AI and the next phase of Web3</a></h2>
+            <p class="front-summary">Will crypto’s next billion users be people or machines?</p>
+            <p class="story-author">Joe Lubin · <time datetime="2026-10-11">October 11, 2026</time> · 10 min read</p>
+          </div>
+        </article>
+        <article class="front-pick">
+          <div class="front-copy">
+            <p class="front-section">NFTs</p>
+            <h2><a href="/articles/2022-08-26_thinking-through-cc0-and-ip-for-nfts/">CC0 or Commercial Rights: The Choice Facing NFT Communities</a></h2>
+            <p class="front-summary">Can you sell T-shirts printed with NFT art? It depends on the license that came with the token.</p>
+            <p class="story-author">Chase Chapman &amp; Nuzayra Haque-Shah &amp; Austin Hurwitz · <time datetime="2022-08-26">August 26, 2022</time> · 14 min read</p>
+          </div>
+          <a class="front-image" href="/articles/2022-08-26_thinking-through-cc0-and-ip-for-nfts/" tabindex="-1" aria-label="CC0 or Commercial Rights: The Choice Facing NFT Communities"><picture><source media="(prefers-reduced-motion: no-preference)" srcset="/assets/img/articles/2022-08-26_thinking-through-cc0-and-ip-for-nfts/motion-thumb-ccbec862c05a.webp"><img src="/assets/img/articles/2022-08-26_thinking-through-cc0-and-ip-for-nfts/thumbnail-ccbec862c05a.webp" alt="An artist paints a red hillside beneath a setting sun." width="1280" height="720" decoding="async" fetchpriority="high"></picture></a>
+        </article>
+        </section>
+        <div class="front-more">
+        <article class="front-pick">
+          <div class="front-copy">
+            <p class="front-section">Bitcoin</p>
+            <h2><a href="/articles/2026-08-19_changpeng-zhao-bitcoin-outlook-2027/">CZ on Bitcoin’s Correction, 2027 Outlook and Corporate Adoption</a></h2>
+            <p class="front-summary">Binance’s co-founder explains why sharp pullbacks are common and what happens when institutions buy in.</p>
+            <p class="story-author">Changpeng Zhao · <time datetime="2026-08-19">August 19, 2026</time> · 7 min read</p>
+          </div>
+        </article>
+        <article class="front-pick">
+          <div class="front-copy">
+            <p class="front-section">Onchain data</p>
+            <h2><a href="/articles/2023-09-20_nansen-alex-svanevik-ai-asia-onchain-intelligence/">AI, Asia and Onchain Intelligence: An Interview With Nansen’s Alex Svanevik</a></h2>
+            <p class="front-summary">How Nansen tracked exchange flows after FTX and brought AI into its research tools.</p>
+            <p class="story-author">Alex Svanevik · <time datetime="2023-09-20">September 20, 2023</time> · 9 min read</p>
+          </div>
+        </article>
         </div>
+        <template data-presence-slot="FEATURED-CARDS:END"></template>
       </div>
     </div>
     <div class="edition-band">
@@ -251,6 +257,12 @@
 
   <section class="presence-index" aria-labelledby="presence-index-title">
     <div class="catalog-wrap">
+        <div class="index-intro">
+          <div>
+            <p class="index-kicker">The Presence Index</p>
+            <h2 id="presence-index-title">Technology, markets and institutions.</h2>
+          </div>
+        </div>
       <div class="index-routes" aria-label="Explore PRESENCE coverage">
         <a class="index-route index-route--technology" href="/technology/">
           <span class="index-route__number">01</span>
@@ -395,6 +407,6 @@
 </footer>
 
 <script src="/assets/js/news-data.js?v=1b2418e727577aa4"></script>
-<script src="/assets/js/site.js?v=85ed92a2494815ae"></script>
+<script src="/assets/js/site.js?v=1660926ecd8a5020"></script>
 </body>
 </html>

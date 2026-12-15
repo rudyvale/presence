@@ -8,9 +8,11 @@
 <title>Companies — PRESENCE</title>
 <meta name="description" content="Essays, interviews and analysis on founders, company building and the decisions behind growing businesses.">
 <link rel="icon" href="/assets/img/presence-icon.png" type="image/png">
-<link rel="stylesheet" href="/assets/css/fonts.css?v=ab6db16dd132ea99">
-<link rel="stylesheet" href="/assets/css/site.css?v=ef7228537b64eea7">
+<link rel="stylesheet" href="/assets/css/fonts.css?v=9d78bb5fd5cd28b2">
+<link rel="stylesheet" href="/assets/css/site.css?v=422c7a97252fddfc">
 <template data-presence-slot="SEO:START"></template>
+<link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="canonical" href="https://presence.news/companies/">
 <link rel="alternate" type="application/rss+xml" title="PRESENCE RSS" href="https://presence.news/feed.xml">
 <meta name="robots" content="max-image-preview:large">
@@ -101,6 +103,7 @@
     </nav>
     <div class="nav__cta">
       <a class="nav-search-link" href="/search/">Search</a>
+      <a class="nav-saved" href="/saved/" title="Saved stories and reading progress" aria-label="Saved"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v17l-7-5-7 5z"></path></svg><span>Saved</span></a>
       <a class="nav-account-link" href="/account/" aria-label="Create an account or sign in">Account</a>
       <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Menu">
         <span></span><span></span>
@@ -144,7 +147,7 @@
       <div class="news-grid" id="news-grid">
         <template data-presence-slot="NEWS-CARDS:START"></template>
         <article class="news-card news-card--companies news-card--with-image">
-          <a class="news-card__media" href="/articles/2026-09-09_north-star-metrics/" aria-label="Read Finding the Metric That Guides Your Business">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-09-09_north-star-metrics/" aria-label="Read Finding the Metric That Guides Your Business">
             <img src="/assets/img/articles/2026-09-09_north-star-metrics/preview-0d4d2c290371.webp" alt="An oversized eye watches a field of shifting parallel stripes." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -161,7 +164,7 @@
         </article>
 
         <article class="news-card news-card--companies news-card--with-image">
-          <a class="news-card__media" href="/articles/2026-09-09_user-research-as-you-grow/" aria-label="Read How Growing Companies Can Stay Close to Their Users">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-09-09_user-research-as-you-grow/" aria-label="Read How Growing Companies Can Stay Close to Their Users">
             <img src="/assets/img/articles/2026-09-09_user-research-as-you-grow/preview-aea29e29a655.webp" alt="Radiating waves pass between figures on distant hilltops." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -178,7 +181,7 @@
         </article>
 
         <article class="news-card news-card--companies news-card--with-image">
-          <a class="news-card__media" href="/articles/2026-04-12_college-ambassador-program-how-to-for-startups/" aria-label="Read Building a College Ambassador Program for Your Startup">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-04-12_college-ambassador-program-how-to-for-startups/" aria-label="Read Building a College Ambassador Program for Your Startup">
             <img src="/assets/img/articles/2026-04-12_college-ambassador-program-how-to-for-startups/preview-e43f23811cf7.webp" alt="Radiating waves pass between figures on distant hilltops." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -195,7 +198,7 @@
         </article>
 
         <article class="news-card news-card--companies news-card--with-image">
-          <a class="news-card__media" href="/articles/2022-10-05_why-applying-machine-learning-to-biology-is-hard-but-worth-it/" aria-label="Read What It Takes to Make Machine Learning Work in Biology">
+          <a class="news-card__media" tabindex="-1" href="/articles/2022-10-05_why-applying-machine-learning-to-biology-is-hard-but-worth-it/" aria-label="Read What It Takes to Make Machine Learning Work in Biology">
             <img src="/assets/img/articles/2022-10-05_why-applying-machine-learning-to-biology-is-hard-but-worth-it/preview-43ee7f46c457.webp" alt="Two undulating chains weave into a colorful double helix." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -212,7 +215,7 @@
         </article>
 
         <article class="news-card news-card--companies news-card--with-image">
-          <a class="news-card__media" href="/articles/2022-09-27_did-we-overeat-on-software/" aria-label="Read When More Software Stops Helping a Company">
+          <a class="news-card__media" tabindex="-1" href="/articles/2022-09-27_did-we-overeat-on-software/" aria-label="Read When More Software Stops Helping a Company">
             <img src="/assets/img/articles/2022-09-27_did-we-overeat-on-software/preview-f326739983de.webp" alt="Glowing transparent layers stack above a dark landscape." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -229,7 +232,7 @@
         </article>
 
         <article class="news-card news-card--companies news-card--with-image">
-          <a class="news-card__media" href="/articles/2022-09-13_cities-broken-api/" aria-label="Read Treating Cities Like Platforms: The Case for Better Land-Use Rules">
+          <a class="news-card__media" tabindex="-1" href="/articles/2022-09-13_cities-broken-api/" aria-label="Read Treating Cities Like Platforms: The Case for Better Land-Use Rules">
             <img src="/assets/img/articles/2022-09-13_cities-broken-api/preview-4d044d236739.webp" alt="Light falls between the pillars of a monumental building." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -246,7 +249,7 @@
         </article>
 
         <article class="news-card news-card--companies news-card--with-image">
-          <a class="news-card__media" href="/articles/2022-08-31_grow-or-die-supergoals/" aria-label="Read Using One Urgent Goal to Turn a Company Around">
+          <a class="news-card__media" tabindex="-1" href="/articles/2022-08-31_grow-or-die-supergoals/" aria-label="Read Using One Urgent Goal to Turn a Company Around">
             <img src="/assets/img/articles/2022-08-31_grow-or-die-supergoals/preview-888331918de3.webp" alt="A large lens reveals a small figure on the horizon." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -263,7 +266,7 @@
         </article>
 
         <article class="news-card news-card--companies news-card--with-image">
-          <a class="news-card__media" href="/articles/2022-08-29_jason-fried-basecamp-hey-interview/" aria-label="Read Jason Fried on Small Teams, Short Cycles, and Building to Last">
+          <a class="news-card__media" tabindex="-1" href="/articles/2022-08-29_jason-fried-basecamp-hey-interview/" aria-label="Read Jason Fried on Small Teams, Short Cycles, and Building to Last">
             <img src="/assets/img/articles/2022-08-29_jason-fried-basecamp-hey-interview/preview-e0ad1e20baca.webp" alt="Three silhouettes in contrasting colors look in the same direction." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -280,7 +283,7 @@
         </article>
 
         <article class="news-card news-card--companies news-card--with-image">
-          <a class="news-card__media" href="/articles/2022-08-23_remote-startups-hire-top-talent/" aria-label="Read Why Flexible Startups Have an Edge in Hiring">
+          <a class="news-card__media" tabindex="-1" href="/articles/2022-08-23_remote-startups-hire-top-talent/" aria-label="Read Why Flexible Startups Have an Edge in Hiring">
             <img src="/assets/img/articles/2022-08-23_remote-startups-hire-top-talent/preview-39c8b6bdff95.webp" alt="A lone figure climbs a suspended staircase toward a bright sun." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -297,7 +300,7 @@
         </article>
 
         <article class="news-card news-card--companies news-card--with-image">
-          <a class="news-card__media" href="/articles/2022-07-26_kubernetes-networking-and-finding-the-vmware-of-cloud-native/" aria-label="Read Thomas Graf on Cilium and Networking for Kubernetes">
+          <a class="news-card__media" tabindex="-1" href="/articles/2022-07-26_kubernetes-networking-and-finding-the-vmware-of-cloud-native/" aria-label="Read Thomas Graf on Cilium and Networking for Kubernetes">
             <img src="/assets/img/articles/2022-07-26_kubernetes-networking-and-finding-the-vmware-of-cloud-native/preview-49bc111e26f9.webp" alt="A ribbon of light links two distant towers." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -314,7 +317,7 @@
         </article>
 
         <article class="news-card news-card--companies news-card--with-image">
-          <a class="news-card__media" href="/articles/2022-07-18_when-where-how-to-expand-marketplace-businesses/" aria-label="Read How Marketplace Operators Decide When and Where to Expand">
+          <a class="news-card__media" tabindex="-1" href="/articles/2022-07-18_when-where-how-to-expand-marketplace-businesses/" aria-label="Read How Marketplace Operators Decide When and Where to Expand">
             <img src="/assets/img/articles/2022-07-18_when-where-how-to-expand-marketplace-businesses/preview-5b6a63989e38.webp" alt="A traveler stands at the opening between tall geometric walls." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -331,7 +334,7 @@
         </article>
 
         <article class="news-card news-card--companies news-card--with-image">
-          <a class="news-card__media" href="/articles/2022-07-12_sales-enablement-the-underrated-cog-of-enterprise-commercial-engines/" aria-label="Read The People, Processes, and Tools Behind Effective Sales Teams">
+          <a class="news-card__media" tabindex="-1" href="/articles/2022-07-12_sales-enablement-the-underrated-cog-of-enterprise-commercial-engines/" aria-label="Read The People, Processes, and Tools Behind Effective Sales Teams">
             <img src="/assets/img/articles/2022-07-12_sales-enablement-the-underrated-cog-of-enterprise-commercial-engines/preview-f2824e11f94e.webp" alt="Three silhouettes in contrasting colors look in the same direction." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -348,7 +351,7 @@
         </article>
 
         <article class="news-card news-card--companies news-card--with-image">
-          <a class="news-card__media" href="/articles/2022-06-10_synbio-algae-carbon-neutral-biomanufacturing/" aria-label="Read Microalgae and the Search for Cleaner Manufacturing">
+          <a class="news-card__media" tabindex="-1" href="/articles/2022-06-10_synbio-algae-carbon-neutral-biomanufacturing/" aria-label="Read Microalgae and the Search for Cleaner Manufacturing">
             <img src="/assets/img/articles/2022-06-10_synbio-algae-carbon-neutral-biomanufacturing/preview-bbd760ceedf9.webp" alt="A tiny figure walks among towering luminous stems." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -365,7 +368,7 @@
         </article>
 
         <article class="news-card news-card--companies news-card--with-image">
-          <a class="news-card__media" href="/articles/2022-06-03_info-diet-peanut-ceo-michelle-kennedy/" aria-label="Read What Michelle Kennedy Reads to Build and Unwind">
+          <a class="news-card__media" tabindex="-1" href="/articles/2022-06-03_info-diet-peanut-ceo-michelle-kennedy/" aria-label="Read What Michelle Kennedy Reads to Build and Unwind">
             <img src="/assets/img/articles/2022-06-03_info-diet-peanut-ceo-michelle-kennedy/preview-d32ca19d939a.webp" alt="A reader walks across the pages of a vast open book." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -382,7 +385,7 @@
         </article>
 
         <article class="news-card news-card--companies news-card--with-image">
-          <a class="news-card__media" href="/articles/2022-06-03_the-iron-man-model-startups-military/" aria-label="Read How Defense Startups Can Build a Working Relationship With the Pentagon">
+          <a class="news-card__media" tabindex="-1" href="/articles/2022-06-03_the-iron-man-model-startups-military/" aria-label="Read How Defense Startups Can Build a Working Relationship With the Pentagon">
             <img src="/assets/img/articles/2022-06-03_the-iron-man-model-startups-military/preview-27df761b4e53.webp" alt="A figure crosses a narrow bridge between two steep cliffs." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -399,7 +402,7 @@
         </article>
 
         <article class="news-card news-card--companies news-card--with-image">
-          <a class="news-card__media" href="/articles/2022-05-20_practices-company-culture-design/" aria-label="Read Changing Company Culture Through Everyday Practices">
+          <a class="news-card__media" tabindex="-1" href="/articles/2022-05-20_practices-company-culture-design/" aria-label="Read Changing Company Culture Through Everyday Practices">
             <img src="/assets/img/articles/2022-05-20_practices-company-culture-design/preview-87245a1986cf.webp" alt="A silhouette and its reflection meet over the surface of the water." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -416,7 +419,7 @@
         </article>
 
         <article class="news-card news-card--companies news-card--with-image">
-          <a class="news-card__media" href="/articles/2022-05-16_hoppers-big-bet-all-travelers-worry-but-not-about-the-same-thing/" aria-label="Read Fred Lalonde on Hopper’s Expansion Beyond Travel Booking">
+          <a class="news-card__media" tabindex="-1" href="/articles/2022-05-16_hoppers-big-bet-all-travelers-worry-but-not-about-the-same-thing/" aria-label="Read Fred Lalonde on Hopper’s Expansion Beyond Travel Booking">
             <img src="/assets/img/articles/2022-05-16_hoppers-big-bet-all-travelers-worry-but-not-about-the-same-thing/preview-febdde063c79.webp" alt="A small sailboat crosses rolling waves under a luminous sky." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -433,7 +436,7 @@
         </article>
 
         <article class="news-card news-card--companies news-card--with-image">
-          <a class="news-card__media" href="/articles/2022-05-12_info-diet-tandem-ceo-rajiv-ayyangar/" aria-label="Read A Look at Rajiv Ayyangar’s Daily Information Habits">
+          <a class="news-card__media" tabindex="-1" href="/articles/2022-05-12_info-diet-tandem-ceo-rajiv-ayyangar/" aria-label="Read A Look at Rajiv Ayyangar’s Daily Information Habits">
             <img src="/assets/img/articles/2022-05-12_info-diet-tandem-ceo-rajiv-ayyangar/preview-e3aef244485e.webp" alt="A large lens reveals a small figure on the horizon." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -450,7 +453,7 @@
         </article>
 
         <article class="news-card news-card--companies news-card--with-image">
-          <a class="news-card__media" href="/articles/2022-05-11_how-to-make-talent-scouts-work-for-you/" aria-label="Read Using Talent Scouts to Find People Others Overlook">
+          <a class="news-card__media" tabindex="-1" href="/articles/2022-05-11_how-to-make-talent-scouts-work-for-you/" aria-label="Read Using Talent Scouts to Find People Others Overlook">
             <img src="/assets/img/articles/2022-05-11_how-to-make-talent-scouts-work-for-you/preview-98ed4444a00e.webp" alt="An oversized eye watches a field of shifting parallel stripes." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -467,7 +470,7 @@
         </article>
 
         <article class="news-card news-card--companies news-card--with-image">
-          <a class="news-card__media" href="/articles/2022-05-10_mongodb-cto-cloud-providers-southeast-asia/" aria-label="Read Mark Porter on Databases, Cloud Partnerships, and On-Prem Demand">
+          <a class="news-card__media" tabindex="-1" href="/articles/2022-05-10_mongodb-cto-cloud-providers-southeast-asia/" aria-label="Read Mark Porter on Databases, Cloud Partnerships, and On-Prem Demand">
             <img src="/assets/img/articles/2022-05-10_mongodb-cto-cloud-providers-southeast-asia/preview-9a403ee6c3db.webp" alt="Cascades of glowing dots descend from a cloud." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -484,7 +487,7 @@
         </article>
 
         <article class="news-card news-card--companies news-card--with-image">
-          <a class="news-card__media" href="/articles/2022-05-03_to-start-building-a-community-master-these-two-concepts/" aria-label="Read Two Foundations for Turning a Product’s Audience Into a Community">
+          <a class="news-card__media" tabindex="-1" href="/articles/2022-05-03_to-start-building-a-community-master-these-two-concepts/" aria-label="Read Two Foundations for Turning a Product’s Audience Into a Community">
             <img src="/assets/img/articles/2022-05-03_to-start-building-a-community-master-these-two-concepts/preview-51d023e9c30f.webp" alt="A web of illuminated spheres connects distant points in the dark." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -501,7 +504,7 @@
         </article>
 
         <article class="news-card news-card--companies news-card--with-image">
-          <a class="news-card__media" href="/articles/2022-04-29_info-diet-sean-kim/" aria-label="Read Inside Sean Kim’s Reading, Listening, and Viewing Routine">
+          <a class="news-card__media" tabindex="-1" href="/articles/2022-04-29_info-diet-sean-kim/" aria-label="Read Inside Sean Kim’s Reading, Listening, and Viewing Routine">
             <img src="/assets/img/articles/2022-04-29_info-diet-sean-kim/preview-10dc25e40094.webp" alt="A reader leans over the brightly lit pages of a book." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -518,7 +521,7 @@
         </article>
 
         <article class="news-card news-card--companies news-card--with-image">
-          <a class="news-card__media" href="/articles/2022-04-22_data-science-and-economics-art-of-ideas/" aria-label="Read John List on Testing Whether an Idea Can Scale">
+          <a class="news-card__media" tabindex="-1" href="/articles/2022-04-22_data-science-and-economics-art-of-ideas/" aria-label="Read John List on Testing Whether an Idea Can Scale">
             <img src="/assets/img/articles/2022-04-22_data-science-and-economics-art-of-ideas/preview-67533e514e14.webp" alt="A beam of light rises from a series of stepped towers." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -535,7 +538,7 @@
         </article>
 
         <article class="news-card news-card--companies news-card--with-image">
-          <a class="news-card__media" href="/articles/2022-04-18_managing-your-mental-health-while-running-a-startup/" aria-label="Read Protecting Your Mental Health as a Startup Founder">
+          <a class="news-card__media" tabindex="-1" href="/articles/2022-04-18_managing-your-mental-health-while-running-a-startup/" aria-label="Read Protecting Your Mental Health as a Startup Founder">
             <img src="/assets/img/articles/2022-04-18_managing-your-mental-health-while-running-a-startup/preview-923e46fcc5c8.webp" alt="A lone figure shelters falling luminous droplets under an umbrella." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -552,7 +555,7 @@
         </article>
 
         <article class="news-card news-card--companies news-card--with-image">
-          <a class="news-card__media" href="/articles/2022-04-14_marketplace-100/" aria-label="Read Inside the 2022 Marketplace 100 Rankings">
+          <a class="news-card__media" tabindex="-1" href="/articles/2022-04-14_marketplace-100/" aria-label="Read Inside the 2022 Marketplace 100 Rankings">
             <img src="/assets/img/articles/2022-04-14_marketplace-100/preview-3f061144cfee.webp" alt="A traveler stands at the opening between tall geometric walls." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -569,7 +572,7 @@
         </article>
 
         <article class="news-card news-card--companies news-card--with-image">
-          <a class="news-card__media" href="/articles/2022-04-12_drive-business-growth-by-fostering-community-gtc/" aria-label="Read Creating Customer Value Through Community Building">
+          <a class="news-card__media" tabindex="-1" href="/articles/2022-04-12_drive-business-growth-by-fostering-community-gtc/" aria-label="Read Creating Customer Value Through Community Building">
             <img src="/assets/img/articles/2022-04-12_drive-business-growth-by-fostering-community-gtc/preview-a92327dc97c9.webp" alt="Three silhouettes in contrasting colors look in the same direction." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -586,7 +589,7 @@
         </article>
 
         <article class="news-card news-card--companies news-card--with-image">
-          <a class="news-card__media" href="/articles/2022-03-23_data50/" aria-label="Read Data50: Mapping the Leading Data Startups of 2022">
+          <a class="news-card__media" tabindex="-1" href="/articles/2022-03-23_data50/" aria-label="Read Data50: Mapping the Leading Data Startups of 2022">
             <img src="/assets/img/articles/2022-03-23_data50/preview-e07b938b067b.webp" alt="A web of illuminated spheres connects distant points in the dark." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -603,7 +606,7 @@
         </article>
 
         <article class="news-card news-card--companies news-card--with-image">
-          <a class="news-card__media" href="/articles/2022-03-18_data-rights-stifle-innovation-in-the-dod/" aria-label="Read Reworking Defense Data Rights to Make Room for Innovation">
+          <a class="news-card__media" tabindex="-1" href="/articles/2022-03-18_data-rights-stifle-innovation-in-the-dod/" aria-label="Read Reworking Defense Data Rights to Make Room for Innovation">
             <img src="/assets/img/articles/2022-03-18_data-rights-stifle-innovation-in-the-dod/preview-d66a8c61d770.webp" alt="Light pours through a giant keyhole in front of a small figure." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -620,7 +623,7 @@
         </article>
 
         <article class="news-card news-card--companies news-card--with-image">
-          <a class="news-card__media" href="/articles/2022-03-17_the-key-to-enterprise-sales/" aria-label="Read Selling to Enterprises Starts With Understanding How They Operate">
+          <a class="news-card__media" tabindex="-1" href="/articles/2022-03-17_the-key-to-enterprise-sales/" aria-label="Read Selling to Enterprises Starts With Understanding How They Operate">
             <img src="/assets/img/articles/2022-03-17_the-key-to-enterprise-sales/preview-c31809949feb.webp" alt="Light falls between the pillars of a monumental building." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -637,7 +640,7 @@
         </article>
 
         <article class="news-card news-card--companies news-card--with-image">
-          <a class="news-card__media" href="/articles/2022-03-11_what-modern-fertility-founder-afton-vechery-reads/" aria-label="Read What Afton Vechery Reads, Follows, and Listens To">
+          <a class="news-card__media" tabindex="-1" href="/articles/2022-03-11_what-modern-fertility-founder-afton-vechery-reads/" aria-label="Read What Afton Vechery Reads, Follows, and Listens To">
             <img src="/assets/img/articles/2022-03-11_what-modern-fertility-founder-afton-vechery-reads/preview-0b9c6725db24.webp" alt="A reader leans over the brightly lit pages of a book." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -654,7 +657,7 @@
         </article>
 
         <article class="news-card news-card--companies news-card--with-image">
-          <a class="news-card__media" href="/articles/2022-03-02_a-decade-of-deep-learning-ai-startup/" aria-label="Read Richard Socher on Ten Years of Change in AI Startups">
+          <a class="news-card__media" tabindex="-1" href="/articles/2022-03-02_a-decade-of-deep-learning-ai-startup/" aria-label="Read Richard Socher on Ten Years of Change in AI Startups">
             <img src="/assets/img/articles/2022-03-02_a-decade-of-deep-learning-ai-startup/preview-69bcba373f14.webp" alt="A lone figure climbs a suspended staircase toward a bright sun." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -671,7 +674,7 @@
         </article>
 
         <article class="news-card news-card--companies news-card--with-image">
-          <a class="news-card__media" href="/articles/2022-02-14_what-replit-ceo-amjad-massad-reads/" aria-label="Read Amjad Masad’s Reading Routine at Replit">
+          <a class="news-card__media" tabindex="-1" href="/articles/2022-02-14_what-replit-ceo-amjad-massad-reads/" aria-label="Read Amjad Masad’s Reading Routine at Replit">
             <img src="/assets/img/articles/2022-02-14_what-replit-ceo-amjad-massad-reads/preview-b085fce2d2cd.webp" alt="A reader leans over the brightly lit pages of a book." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -688,7 +691,7 @@
         </article>
 
         <article class="news-card news-card--companies news-card--with-image">
-          <a class="news-card__media" href="/articles/2022-02-11_ai-ml-foundation-models-for-the-rest-of-us/" aria-label="Read A Startup’s Options for Working With Large AI Models">
+          <a class="news-card__media" tabindex="-1" href="/articles/2022-02-11_ai-ml-foundation-models-for-the-rest-of-us/" aria-label="Read A Startup’s Options for Working With Large AI Models">
             <img src="/assets/img/articles/2022-02-11_ai-ml-foundation-models-for-the-rest-of-us/preview-1b20e3e59068.webp" alt="Cascades of glowing dots descend from a cloud." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -705,7 +708,7 @@
         </article>
 
         <article class="news-card news-card--companies news-card--with-image">
-          <a class="news-card__media" href="/articles/2021-12-08_equity-compensation-in-tech/" aria-label="Read Treating Employee Equity as an Investment, Not a Windfall">
+          <a class="news-card__media" tabindex="-1" href="/articles/2021-12-08_equity-compensation-in-tech/" aria-label="Read Treating Employee Equity as an Investment, Not a Windfall">
             <img src="/assets/img/articles/2021-12-08_equity-compensation-in-tech/preview-03d77f1439c6.webp" alt="A figure balances on a tilted beam resting on a sphere." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -722,7 +725,7 @@
         </article>
 
         <article class="news-card news-card--companies news-card--with-image">
-          <a class="news-card__media" href="/articles/2021-10-28_creator-platforms-neglect-the-sell/" aria-label="Read Creator Platforms Need to Help Make the Sale">
+          <a class="news-card__media" tabindex="-1" href="/articles/2021-10-28_creator-platforms-neglect-the-sell/" aria-label="Read Creator Platforms Need to Help Make the Sale">
             <img src="/assets/img/articles/2021-10-28_creator-platforms-neglect-the-sell/preview-14179669205d.webp" alt="A glowing card is offered by a stylized hand." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -739,7 +742,7 @@
         </article>
 
         <article class="news-card news-card--companies news-card--with-image">
-          <a class="news-card__media" href="/articles/2021-10-05_music-copyright-ugc/" aria-label="Read What Music Can Learn From Gaming’s Creator Ecosystem">
+          <a class="news-card__media" tabindex="-1" href="/articles/2021-10-05_music-copyright-ugc/" aria-label="Read What Music Can Learn From Gaming’s Creator Ecosystem">
             <img src="/assets/img/articles/2021-10-05_music-copyright-ugc/preview-e67072a2d936.webp" alt="Radiating waves pass between figures on distant hilltops." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -756,7 +759,7 @@
         </article>
 
         <article class="news-card news-card--companies news-card--with-image">
-          <a class="news-card__media" href="/articles/2021-06-16_hybrid-anxiety-optimism-future-of-work/" aria-label="Read The Difficult Choices Behind Making Hybrid Work Succeed">
+          <a class="news-card__media" tabindex="-1" href="/articles/2021-06-16_hybrid-anxiety-optimism-future-of-work/" aria-label="Read The Difficult Choices Behind Making Hybrid Work Succeed">
             <img src="/assets/img/articles/2021-06-16_hybrid-anxiety-optimism-future-of-work/preview-a0062d3e926f.webp" alt="A traveler stands at the opening between tall geometric walls." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -773,7 +776,7 @@
         </article>
 
         <article class="news-card news-card--companies news-card--with-image">
-          <a class="news-card__media" href="/articles/2021-06-15_a-privacy-layer-for-the-web-can-change-everything/" aria-label="Read Rebuilding the Web Around Personal Data Privacy">
+          <a class="news-card__media" tabindex="-1" href="/articles/2021-06-15_a-privacy-layer-for-the-web-can-change-everything/" aria-label="Read Rebuilding the Web Around Personal Data Privacy">
             <img src="/assets/img/articles/2021-06-15_a-privacy-layer-for-the-web-can-change-everything/preview-98f857e46f51.webp" alt="Light pours through a giant keyhole in front of a small figure." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -790,7 +793,7 @@
         </article>
 
         <article class="news-card news-card--companies news-card--with-image">
-          <a class="news-card__media" href="/articles/2021-06-15_community-e2-89-a0-marketing-why-we-need-go-to-community-not-just-go-to-market/" aria-label="Read Why Building a Community Requires More Than Marketing">
+          <a class="news-card__media" tabindex="-1" href="/articles/2021-06-15_community-e2-89-a0-marketing-why-we-need-go-to-community-not-just-go-to-market/" aria-label="Read Why Building a Community Requires More Than Marketing">
             <img src="/assets/img/articles/2021-06-15_community-e2-89-a0-marketing-why-we-need-go-to-community-not-just-go-to-market/preview-292eb99a6a69.webp" alt="Radiating waves pass between figures on distant hilltops." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -807,7 +810,7 @@
         </article>
 
         <article class="news-card news-card--companies news-card--with-image">
-          <a class="news-card__media" href="/articles/2021-06-15_speculation-is-necessary-governments-can-help/" aria-label="Read Channeling Speculation Toward Productive Investment">
+          <a class="news-card__media" tabindex="-1" href="/articles/2021-06-15_speculation-is-necessary-governments-can-help/" aria-label="Read Channeling Speculation Toward Productive Investment">
             <img src="/assets/img/articles/2021-06-15_speculation-is-necessary-governments-can-help/preview-20f6d70fb0d4.webp" alt="A beam of light rises from a series of stepped towers." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -824,7 +827,7 @@
         </article>
 
         <article class="news-card news-card--companies news-card--with-image">
-          <a class="news-card__media" href="/articles/2021-06-15_the-new-market-momentum-reading-the-technical-indicators/" aria-label="Read Using Technical Indicators to Read Shifts in Market Momentum">
+          <a class="news-card__media" tabindex="-1" href="/articles/2021-06-15_the-new-market-momentum-reading-the-technical-indicators/" aria-label="Read Using Technical Indicators to Read Shifts in Market Momentum">
             <img src="/assets/img/articles/2021-06-15_the-new-market-momentum-reading-the-technical-indicators/preview-cb68beb9b8af.webp" alt="A small sailboat crosses rolling waves under a luminous sky." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -841,7 +844,7 @@
         </article>
 
         <article class="news-card news-card--companies news-card--with-image">
-          <a class="news-card__media" href="/articles/2016-03-07_all-about-network-effects/" aria-label="Read Understanding Network Effects, Platforms, and Marketplaces">
+          <a class="news-card__media" tabindex="-1" href="/articles/2016-03-07_all-about-network-effects/" aria-label="Read Understanding Network Effects, Platforms, and Marketplaces">
             <img src="/assets/img/articles/2016-03-07_all-about-network-effects/preview-d35723269c3b.webp" alt="A web of illuminated spheres connects distant points in the dark." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -943,7 +946,7 @@
   </template>
 </footer>
 
-<script src="/assets/js/site.js?v=85ed92a2494815ae"></script>
-<script src="/assets/js/news.js?v=3128f188d7d4c29d"></script>
+<script src="/assets/js/site.js?v=1660926ecd8a5020"></script>
+<script src="/assets/js/news.js?v=53b1a39deb07c73e"></script>
 </body>
 </html>

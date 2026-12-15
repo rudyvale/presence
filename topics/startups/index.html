@@ -8,9 +8,11 @@
 <title>Startups — PRESENCE</title>
 <meta name="description" content="Explore Presence reporting, interviews and analysis on Startups.">
 <link rel="icon" href="/assets/img/presence-icon.png" type="image/png">
-<link rel="stylesheet" href="/assets/css/fonts.css?v=ab6db16dd132ea99">
-<link rel="stylesheet" href="/assets/css/site.css?v=ef7228537b64eea7">
+<link rel="stylesheet" href="/assets/css/fonts.css?v=9d78bb5fd5cd28b2">
+<link rel="stylesheet" href="/assets/css/site.css?v=422c7a97252fddfc">
 <template data-presence-slot="SEO:START"></template>
+<link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="canonical" href="https://presence.news/topics/startups/">
 <link rel="alternate" type="application/rss+xml" title="PRESENCE RSS" href="https://presence.news/feed.xml">
 <meta name="robots" content="max-image-preview:large">
@@ -101,6 +103,7 @@
     </nav>
     <div class="nav__cta">
       <a class="nav-search-link" href="/search/">Search</a>
+      <a class="nav-saved" href="/saved/" title="Saved stories and reading progress" aria-label="Saved"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v17l-7-5-7 5z"></path></svg><span>Saved</span></a>
       <a class="nav-account-link" href="/account/" aria-label="Create an account or sign in">Account</a>
       <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Menu">
         <span></span><span></span>
@@ -125,9 +128,12 @@
         </div>
       </header>
 
-      <div class="news-grid" id="news-grid">
-                <article class="news-card news-card--crypto news-card--with-image">
-          <a class="news-card__media" href="/articles/2026-10-30_certik-joins-arbitrum-and-robinhood-crypto-to-secure-web3-startup-64ddda4c3c/" aria-label="Read CertiK Joins Arbitrum and Robinhood Crypto to Secure Web3 Startups">
+      <div class="news-grid digest" id="news-grid">
+                <section class="digest-day" aria-label="Oct 30, 2026">
+          <time class="digest-stamp" datetime="2026-10-30"><span class="digest-date">Oct 30, 2026</span><span class="digest-weekday">Friday</span></time>
+          <div>
+        <article class="news-card news-card--crypto news-card--with-image">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-10-30_certik-joins-arbitrum-and-robinhood-crypto-to-secure-web3-startup-64ddda4c3c/" aria-label="Read CertiK Joins Arbitrum and Robinhood Crypto to Secure Web3 Startups">
             <img src="/assets/img/articles/2026-10-30_certik-joins-arbitrum-and-robinhood-crypto-to-secure-web3-startup-64ddda4c3c/preview-ad85b9ba6981.webp" alt="A figure crosses a narrow bridge between two steep cliffs." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -135,16 +141,22 @@
             <span class="news-card__type">NEWS</span>
             <time class="news-card__date" datetime="2026-10-30">October 30, 2026</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2026-10-30_certik-joins-arbitrum-and-robinhood-crypto-to-secure-web3-startup-64ddda4c3c/">CertiK Joins Arbitrum and Robinhood Crypto to Secure Web3 Startups</a></h2>
           <p class="news-card__summary">CertiK partners with Arbitrum and Robinhood Crypto to offer security tools and mentorship to early-stage Web3 startups via the Arbitrum Mentorship Program.</p>
           <div class="news-card__foot">
-            <span>Presence Editorial</span>
+            <span hidden>Presence Editorial</span>
             <a class="digest-topic" href="/topics/arbitrum/">Arbitrum</a><span>2 min read</span>
           </div>
+          </div>
         </article>
-
+          </div>
+        </section>
+        <section class="digest-day" aria-label="Apr 12, 2026">
+          <time class="digest-stamp" datetime="2026-04-12"><span class="digest-date">Apr 12, 2026</span><span class="digest-weekday">Sunday</span></time>
+          <div>
         <article class="news-card news-card--companies news-card--with-image">
-          <a class="news-card__media" href="/articles/2026-04-12_college-ambassador-program-how-to-for-startups/" aria-label="Read Building a College Ambassador Program for Your Startup">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-04-12_college-ambassador-program-how-to-for-startups/" aria-label="Read Building a College Ambassador Program for Your Startup">
             <img src="/assets/img/articles/2026-04-12_college-ambassador-program-how-to-for-startups/preview-e43f23811cf7.webp" alt="Radiating waves pass between figures on distant hilltops." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -152,16 +164,22 @@
             <span class="news-card__type">ARTICLE</span>
             <time class="news-card__date" datetime="2026-04-12">April 12, 2026</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2026-04-12_college-ambassador-program-how-to-for-startups/">Building a College Ambassador Program for Your Startup</a></h2>
           <p class="news-card__summary">This 101 guide on college ambassador programs for consumer startup covers the what, why, and when, how to get started, incentive structures, metrics, and more.</p>
           <div class="news-card__foot">
             <span>Jacob Westphal</span>
             <a class="digest-topic" href="/topics/governance/">Governance</a><span>19 min read</span>
           </div>
+          </div>
         </article>
-
+          </div>
+        </section>
+        <section class="digest-day" aria-label="Aug 23, 2022">
+          <time class="digest-stamp" datetime="2022-08-23"><span class="digest-date">Aug 23, 2022</span><span class="digest-weekday">Tuesday</span></time>
+          <div>
         <article class="news-card news-card--companies news-card--with-image">
-          <a class="news-card__media" href="/articles/2022-08-23_remote-startups-hire-top-talent/" aria-label="Read Why Flexible Startups Have an Edge in Hiring">
+          <a class="news-card__media" tabindex="-1" href="/articles/2022-08-23_remote-startups-hire-top-talent/" aria-label="Read Why Flexible Startups Have an Edge in Hiring">
             <img src="/assets/img/articles/2022-08-23_remote-startups-hire-top-talent/preview-39c8b6bdff95.webp" alt="A lone figure climbs a suspended staircase toward a bright sun." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -169,16 +187,22 @@
             <span class="news-card__type">ARTICLE</span>
             <time class="news-card__date" datetime="2022-08-23">August 23, 2022</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2022-08-23_remote-startups-hire-top-talent/">Why Flexible Startups Have an Edge in Hiring</a></h2>
           <p class="news-card__summary">Forty percent of workers are considering quitting. Management that opts for empty arguments to force people back in-office will bleed talent to their competition.</p>
           <div class="news-card__foot">
             <span>Chris Herd</span>
             <span>5 min read</span>
           </div>
+          </div>
         </article>
-
+          </div>
+        </section>
+        <section class="digest-day" aria-label="Jun 3, 2022">
+          <time class="digest-stamp" datetime="2022-06-03"><span class="digest-date">Jun 3, 2022</span><span class="digest-weekday">Friday</span></time>
+          <div>
         <article class="news-card news-card--companies news-card--with-image">
-          <a class="news-card__media" href="/articles/2022-06-03_the-iron-man-model-startups-military/" aria-label="Read How Defense Startups Can Build a Working Relationship With the Pentagon">
+          <a class="news-card__media" tabindex="-1" href="/articles/2022-06-03_the-iron-man-model-startups-military/" aria-label="Read How Defense Startups Can Build a Working Relationship With the Pentagon">
             <img src="/assets/img/articles/2022-06-03_the-iron-man-model-startups-military/preview-27df761b4e53.webp" alt="A figure crosses a narrow bridge between two steep cliffs." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -186,16 +210,22 @@
             <span class="news-card__type">ARTICLE</span>
             <time class="news-card__date" datetime="2022-06-03">June 3, 2022</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2022-06-03_the-iron-man-model-startups-military/">How Defense Startups Can Build a Working Relationship With the Pentagon</a></h2>
           <p class="news-card__summary">In order to create Iron Man-like innovations, defense tech startups must optimally engage the Pentagon instead of treating it as just another customer.</p>
           <div class="news-card__foot">
             <span>Jeff Decker</span>
             <span>13 min read</span>
           </div>
+          </div>
         </article>
-
+          </div>
+        </section>
+        <section class="digest-day" aria-label="Apr 18, 2022">
+          <time class="digest-stamp" datetime="2022-04-18"><span class="digest-date">Apr 18, 2022</span><span class="digest-weekday">Monday</span></time>
+          <div>
         <article class="news-card news-card--companies news-card--with-image">
-          <a class="news-card__media" href="/articles/2022-04-18_managing-your-mental-health-while-running-a-startup/" aria-label="Read Protecting Your Mental Health as a Startup Founder">
+          <a class="news-card__media" tabindex="-1" href="/articles/2022-04-18_managing-your-mental-health-while-running-a-startup/" aria-label="Read Protecting Your Mental Health as a Startup Founder">
             <img src="/assets/img/articles/2022-04-18_managing-your-mental-health-while-running-a-startup/preview-923e46fcc5c8.webp" alt="A lone figure shelters falling luminous droplets under an umbrella." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -203,16 +233,22 @@
             <span class="news-card__type">ARTICLE</span>
             <time class="news-card__date" datetime="2022-04-18">April 18, 2022</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2022-04-18_managing-your-mental-health-while-running-a-startup/">Protecting Your Mental Health as a Startup Founder</a></h2>
           <p class="news-card__summary">Okta co-founder Frederic Kerrest explains why all startup founders need to stay mentally, emotionally, and physically fit.</p>
           <div class="news-card__foot">
             <span>Frederic Kerrest</span>
             <a class="digest-topic" href="/topics/science/">Science</a><span>9 min read</span>
           </div>
+          </div>
         </article>
-
+          </div>
+        </section>
+        <section class="digest-day" aria-label="Mar 23, 2022">
+          <time class="digest-stamp" datetime="2022-03-23"><span class="digest-date">Mar 23, 2022</span><span class="digest-weekday">Wednesday</span></time>
+          <div>
         <article class="news-card news-card--companies news-card--with-image">
-          <a class="news-card__media" href="/articles/2022-03-23_data50/" aria-label="Read Data50: Mapping the Leading Data Startups of 2022">
+          <a class="news-card__media" tabindex="-1" href="/articles/2022-03-23_data50/" aria-label="Read Data50: Mapping the Leading Data Startups of 2022">
             <img src="/assets/img/articles/2022-03-23_data50/preview-e07b938b067b.webp" alt="A web of illuminated spheres connects distant points in the dark." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -220,16 +256,22 @@
             <span class="news-card__type">ARTICLE</span>
             <time class="news-card__date" datetime="2022-03-23">March 23, 2022</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2022-03-23_data50/">Data50: Mapping the Leading Data Startups of 2022</a></h2>
           <p class="news-card__summary">Over a decade after the idea of “big data” was first born, data continues to be one of the most important and furiously growing innovation drivers across both large enterprises and new startups. From providing pulse…</p>
           <div class="news-card__foot">
             <span>Jennifer Li &amp; Sarah Wang &amp; Jamie Sullivan</span>
             <span>10 min read</span>
           </div>
+          </div>
         </article>
-
+          </div>
+        </section>
+        <section class="digest-day" aria-label="Mar 2, 2022">
+          <time class="digest-stamp" datetime="2022-03-02"><span class="digest-date">Mar 2, 2022</span><span class="digest-weekday">Wednesday</span></time>
+          <div>
         <article class="news-card news-card--companies news-card--with-image">
-          <a class="news-card__media" href="/articles/2022-03-02_a-decade-of-deep-learning-ai-startup/" aria-label="Read Richard Socher on Ten Years of Change in AI Startups">
+          <a class="news-card__media" tabindex="-1" href="/articles/2022-03-02_a-decade-of-deep-learning-ai-startup/" aria-label="Read Richard Socher on Ten Years of Change in AI Startups">
             <img src="/assets/img/articles/2022-03-02_a-decade-of-deep-learning-ai-startup/preview-69bcba373f14.webp" alt="A lone figure climbs a suspended staircase toward a bright sun." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -237,16 +279,22 @@
             <span class="news-card__type">ARTICLE</span>
             <time class="news-card__date" datetime="2022-03-02">March 2, 2022</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2022-03-02_a-decade-of-deep-learning-ai-startup/">Richard Socher on Ten Years of Change in AI Startups</a></h2>
           <p class="news-card__summary">Richard Socher discusses advances in NLP, and how the experience for AI startups has changed since the early days of deep learning.</p>
           <div class="news-card__foot">
             <span>Richard Socher</span>
             <a class="digest-topic" href="/topics/ai/">AI</a><span>16 min read</span>
           </div>
+          </div>
         </article>
-
+          </div>
+        </section>
+        <section class="digest-day" aria-label="Feb 11, 2022">
+          <time class="digest-stamp" datetime="2022-02-11"><span class="digest-date">Feb 11, 2022</span><span class="digest-weekday">Friday</span></time>
+          <div>
         <article class="news-card news-card--companies news-card--with-image">
-          <a class="news-card__media" href="/articles/2022-02-11_ai-ml-foundation-models-for-the-rest-of-us/" aria-label="Read A Startup’s Options for Working With Large AI Models">
+          <a class="news-card__media" tabindex="-1" href="/articles/2022-02-11_ai-ml-foundation-models-for-the-rest-of-us/" aria-label="Read A Startup’s Options for Working With Large AI Models">
             <img src="/assets/img/articles/2022-02-11_ai-ml-foundation-models-for-the-rest-of-us/preview-1b20e3e59068.webp" alt="Cascades of glowing dots descend from a cloud." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -254,16 +302,22 @@
             <span class="news-card__type">ARTICLE</span>
             <time class="news-card__date" datetime="2022-02-11">February 11, 2022</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2022-02-11_ai-ml-foundation-models-for-the-rest-of-us/">A Startup’s Options for Working With Large AI Models</a></h2>
           <p class="news-card__summary">Foundation models and cloud APIs bring opportunities, risks, and limitations for startups that want to innovate in AI and machine learning.</p>
           <div class="news-card__foot">
             <span>Elliot Turner</span>
             <a class="digest-topic" href="/topics/ai/">AI</a><span>10 min read</span>
           </div>
+          </div>
         </article>
-
+          </div>
+        </section>
+        <section class="digest-day" aria-label="Dec 28, 2020">
+          <time class="digest-stamp" datetime="2020-12-28"><span class="digest-date">Dec 28, 2020</span><span class="digest-weekday">Monday</span></time>
+          <div>
         <article class="news-card news-card--crypto news-card--with-image">
-          <a class="news-card__media" href="/articles/2020-12-28_state-crypto-builders-guide/" aria-label="Read Lessons for Crypto Builders From the 2020 Startup School">
+          <a class="news-card__media" tabindex="-1" href="/articles/2020-12-28_state-crypto-builders-guide/" aria-label="Read Lessons for Crypto Builders From the 2020 Startup School">
             <img src="/assets/img/articles/2020-12-28_state-crypto-builders-guide/preview-3830e973d270.webp" alt="A lone figure climbs a suspended staircase toward a bright sun." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -271,13 +325,17 @@
             <span class="news-card__type">ARTICLE</span>
             <time class="news-card__date" datetime="2020-12-28">December 28, 2020</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2020-12-28_state-crypto-builders-guide/">Lessons for Crypto Builders From the 2020 Startup School</a></h2>
           <p class="news-card__summary">Crypto has gone through an eventful year. Decentralized exchanges and platforms that allow users to trade, loan, or borrow cryptocurrency have soared in volume. Developers are taking advantage of the flexible…</p>
           <div class="news-card__foot">
             <span>Presence Editorial</span>
             <a class="digest-topic" href="/topics/exchanges/">Exchanges</a><span>22 min read</span>
           </div>
+          </div>
         </article>
+          </div>
+        </section>
       </div>
       <p class="news-empty" id="news-empty" hidden>No news in this section yet.</p>
       <noscript><p class="news-empty">All stories are shown above. Enable JavaScript to filter the archive.</p></noscript>
@@ -349,7 +407,7 @@
   </div>
 </footer>
 
-<script src="/assets/js/site.js?v=85ed92a2494815ae"></script>
-<script src="/assets/js/news.js?v=3128f188d7d4c29d"></script>
+<script src="/assets/js/site.js?v=1660926ecd8a5020"></script>
+<script src="/assets/js/news.js?v=53b1a39deb07c73e"></script>
 </body>
 </html>

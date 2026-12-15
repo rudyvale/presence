@@ -55,7 +55,7 @@
     document.addEventListener("focusin", closeOutsideMenu);
 
     window.addEventListener("resize", () => {
-      if (window.innerWidth > 900) closeMenu();
+      if (menu.classList.contains("is-open") && !toggle.offsetWidth) closeMenu();
     });
   }
 
@@ -232,111 +232,6 @@
   const listingDate = (story) => story.republishedDate || story.date;
 
   const makeStoryTime = (story) => makePublicationTime(listingDate(story));
-
-  const motionSelector = [
-    ".editorial-catalog .catalog-heading",
-    ".featured-row",
-    ".latest-column",
-    ".latest-row",
-    ".index-intro > *",
-    ".index-route",
-    ".index-principles > *",
-    ".archive-header > *",
-    ".archive-controls",
-    ".archive-row",
-    ".newsroom-hero__inner > *",
-    ".section__head > *",
-    ".news-filter",
-    // A date spans multiple rows in a daily feed. Keep those rows stationary.
-    '[data-listing="articles"] .news-card',
-    ".page-hero__inner > *",
-    ".about-grid > article",
-    ".article__cat",
-    ".article__title",
-    ".article__meta",
-    ".article__hero-media",
-    ".article__image",
-    ".article__body h2",
-    ".article__body blockquote",
-    ".article__callout",
-    ".article__matrix",
-    ".author",
-    ".sidebar"
-  ].join(",");
-
-  const motionRoot = document.documentElement;
-  if (
-    motionRoot?.classList &&
-    typeof document.querySelectorAll === "function"
-  ) {
-    let reduceMotion = false;
-    if (typeof window.matchMedia === "function") {
-      try {
-        reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-      } catch (_error) {
-        reduceMotion = false;
-      }
-    }
-    let motionObserver = null;
-
-    if (!reduceMotion && typeof window.IntersectionObserver === "function") {
-      try {
-        motionObserver = new window.IntersectionObserver((entries) => {
-          entries.forEach((entry) => {
-            if (!entry.isIntersecting && entry.intersectionRatio <= 0) return;
-            entry.target.classList.add("is-visible");
-            motionObserver?.unobserve(entry.target);
-          });
-        }, {
-          threshold: 0.1,
-          rootMargin: "0px 0px -8% 0px"
-        });
-      } catch (_error) {
-        motionObserver = null;
-      }
-    }
-
-    const registerMotionTargets = () => {
-      let delay = 0;
-      document.querySelectorAll(motionSelector).forEach((element) => {
-        if (!element.classList || element.classList.contains("motion-target")) return;
-        if (element.closest?.(".article--news .article__body, .article--news .authors")) return;
-        element.classList.add("motion-target", `motion-delay-${delay % 6}`);
-        delay += 1;
-        if (!motionObserver) {
-          element.classList.add("is-visible");
-          return;
-        }
-        try {
-          motionObserver.observe(element);
-        } catch (_error) {
-          element.classList.add("is-visible");
-        }
-      });
-    };
-
-    motionRoot.classList.add("motion-ready");
-    registerMotionTargets();
-
-    if (typeof window.MutationObserver === "function") {
-      let motionFrame = null;
-      try {
-        new window.MutationObserver(() => {
-          if (motionFrame !== null) return;
-          if (typeof window.requestAnimationFrame !== "function") {
-            registerMotionTargets();
-            return;
-          }
-          motionFrame = window.requestAnimationFrame(() => {
-            motionFrame = null;
-            registerMotionTargets();
-          });
-        }).observe(document.body, { childList: true, subtree: true });
-      } catch (_error) {
-        registerMotionTargets();
-      }
-    }
-  }
 
   const readingArticle = document.querySelector("main.article-layout > article");
   const articleBody = readingArticle?.querySelector(".article__body");
@@ -522,12 +417,8 @@
     return link;
   };
 
-  const addArticleRecommendation = async (body) => {
-    // Prefer a section or interview break. Keep inline figures and their captions together.
-    const paragraphs = body.querySelectorAll(":scope > p:not(.article__image, .article__image + p)");
-    const section = body.querySelector(":scope > p:nth-of-type(2) ~ h2");
-    const question = body.querySelector(":scope > p:nth-of-type(2) ~ p > strong:only-child");
-    const target = section || question?.parentElement || paragraphs[Math.max(2, Math.floor(paragraphs.length / 3))];
+  const updateAuthorLinks = async () => {
+    if (!readingArticle.querySelector('.author__links a[href^="/search/?author="]')) return;
     // Standalone articles don't preload the archive. Keep reading independent of its availability.
     if (!Array.isArray(window.PRESENCE_NEWS)) {
       try {
@@ -547,33 +438,35 @@
         link.removeAttribute("aria-label");
       });
     }
+  };
 
+  const addArticleRecommendation = (body) => {
+    // Prefer a section or interview break. Keep inline figures and their captions together.
+    const paragraphs = body.querySelectorAll(":scope > p:not(.article__image, .article__image + p)");
+    const section = body.querySelector(":scope > p:nth-of-type(2) ~ h2");
+    const question = body.querySelector(":scope > p:nth-of-type(2) ~ p > strong:only-child");
+    const target = section || question?.parentElement || paragraphs[Math.max(2, Math.floor(paragraphs.length / 3))];
     if (!target) return;
-    const excluded = new Set([window.location.pathname]);
-    document.querySelectorAll("main a[href]").forEach((link) => excluded.add(link.pathname));
-    const choices = catalog.filter((story) =>
-      story.promotable !== false && story.thumbnail && !excluded.has(story.url)
-    );
-    if (!choices.length) return;
-    const preferred = document.querySelector(".article-sidebar")?.dataset.recommend;
-    const story = choices.find((item) => item.url === preferred)
-      || choices.find((item) => item.category === current?.category && item.type === current.type)
-      || choices.find((item) => item.category === current?.category) || choices[0];
+    const data = document.querySelector(".article-sidebar")?.dataset;
+    const url = safeStoryUrl(data?.recommend);
+    const thumbnail = safeStoryImage(data?.recommendImage);
+    if (!url || !thumbnail || url === location.pathname || !data.recommendTitle) return;
+    if ([...body.querySelectorAll("a[href]")].some((link) => link.pathname === url)) return;
     const link = document.createElement("a");
     link.className = "article-recommendation";
-    link.href = story.url;
-    link.setAttribute("aria-label", story.title);
+    link.href = url;
+    link.setAttribute("aria-label", data.recommendTitle);
     const copy = document.createElement("span");
     copy.className = "article-recommendation__copy";
-    appendText(copy, "span", "article-recommendation__title", story.title);
-    appendText(copy, "span", "article-recommendation__summary", story.summary);
+    appendText(copy, "span", "article-recommendation__title", data.recommendTitle);
+    appendText(copy, "span", "article-recommendation__summary", data.recommendSummary);
     appendText(copy, "span", "article-recommendation__source", "presence.news");
     const image = new Image(320, 180);
     image.alt = "";
     image.loading = "lazy";
     image.decoding = "async";
-    image.addEventListener("error", () => link.remove(), { once: true });
-    image.src = story.thumbnail;
+    image.addEventListener("error", () => image.remove(), { once: true });
+    image.src = thumbnail;
     link.append(copy, image);
     target.before(link);
   };
@@ -617,19 +510,6 @@
   };
 
   const bookmarkPath = "M5 4a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v17l-7-5-7 5z";
-  const navSearch = document.querySelector(".nav-search-link");
-  if (navSearch) {
-    const savedLink = document.createElement("a");
-    savedLink.href = "/saved/";
-    savedLink.className = "nav-saved";
-    savedLink.title = "Saved stories and reading progress";
-    savedLink.setAttribute("aria-label", "Saved");
-    savedLink.append(articleIcon(bookmarkPath));
-    appendText(savedLink, "span", "", "Saved");
-    if (location.pathname === savedLink.pathname) savedLink.setAttribute("aria-current", "page");
-    navSearch.after(savedLink);
-  }
-
   let messageTimer;
   const announce = (message) => {
     let notice = document.querySelector(".reader-notice");
@@ -684,7 +564,7 @@
   const trackReading = (body, ready) => {
     const url = safeStoryUrl(location.pathname);
     if (!url || !articleMeta) return;
-    const blocks = [...body.children];
+    const blocks = [...body.children].filter((el) => !el.classList.contains("article-recommendation"));
     const previous = positions().find((entry) => entry.url === url);
     let timer;
     let dirty = false;
@@ -917,20 +797,21 @@
   };
 
   if (articleBody) {
-    const tools = document.createElement("div");
+    const tools = readingArticle.querySelector(".article-tools") || document.createElement("div");
     tools.className = "article-tools";
     const headings = [...articleBody.querySelectorAll(":scope > h2")];
     if (headings.length >= 2) addContents(tools, headings);
     tools.append(makeBookmark(location.pathname, readingArticle.querySelector("h1").textContent, true));
     addCopyLink(tools);
-    articleBody.before(tools);
+    if (!tools.isConnected) articleBody.before(tools);
 
-    // A linked section can move when the inline recommendation and fonts arrive.
+    // Insert the card before resolving deep links and saved reading positions.
     const target = headings.find((heading) => heading.id && "#" + heading.id === location.hash);
-    const recommendation = addArticleRecommendation(articleBody);
-    trackReading(articleBody, Promise.all([recommendation, document.fonts.ready]));
+    addArticleRecommendation(articleBody);
+    updateAuthorLinks();
+    trackReading(articleBody, document.fonts.ready);
     if (target && performance.getEntriesByType("navigation")[0]?.type !== "back_forward") {
-      Promise.all([recommendation, document.fonts.ready]).then(() => {
+      document.fonts.ready.then(() => {
         requestAnimationFrame(() => {
           if (!target.matches(":target")) return;
           // Don't pull a reader back if they already moved away while loading.
@@ -955,7 +836,6 @@
     return meta;
   };
 
-  const featuredRoot = document.getElementById("featured-edits");
   const latestRoot = document.getElementById("latest-edits");
   const latestOrder = new Map();
   latestRoot?.querySelectorAll("h2 a").forEach((link, index) => {
@@ -977,144 +857,11 @@
     link.setAttribute("aria-label", story.title);
     const image = new Image(1280, 720);
     image.alt = story.imageAlt || "";
-    if (className === "archive-thumb") image.loading = "lazy";
-    else image.fetchPriority = "high";
-    const motion = className === "front-image" && safeStoryImage(story.motionThumbnail);
-    if (motion) {
-      const picture = document.createElement("picture");
-      const source = document.createElement("source");
-      source.media = "(prefers-reduced-motion: no-preference)";
-      source.srcset = motion;
-      picture.append(source, image);
-      link.append(picture);
-    } else {
-      link.append(image);
-    }
+    image.loading = "lazy";
+    link.append(image);
     image.src = story.image;
     return link;
   };
-
-  const frontNotes = document.getElementById("front-notes")?.content;
-  const makeFrontStory = (story, className, withArt = false) => {
-    const article = document.createElement("article");
-    article.className = className;
-    const note = frontNotes?.querySelector(`a[href="${story.url}"]`);
-    const copy = document.createElement("div");
-    copy.className = "front-copy";
-    appendText(copy, "p", "front-section", note?.dataset.topic || story.type);
-    const title = document.createElement("h2");
-    title.append(makeStoryLink(story));
-    copy.append(title);
-    const summary = note?.textContent || story.summary;
-    if (summary) appendText(copy, "p", "front-summary", summary);
-    appendStoryMeta(copy, story);
-    article.append(copy);
-    if (withArt && story.image) {
-      const media = className === "front-lead" ? story : { ...story, image: story.thumbnail };
-      article.append(storyImageLink(media, "front-image"));
-    }
-    return article;
-  };
-
-  const showFrontPage = (pinned, others) => {
-    const layout = document.querySelector(".catalog-layout");
-    if (!layout) return;
-    const leadUrl = frontNotes?.querySelector("[data-lead]")?.getAttribute("href");
-    const lead = pinned.find((story) => story.url === leadUrl && story.image) || pinned.find((story) => story.image);
-    const picks = pinned.filter((story) => story !== lead);
-    const spotlightUrl = frontNotes?.querySelector("[data-spotlight]")?.getAttribute("href");
-    const spotlight = others.find((story) => story.url === spotlightUrl);
-    const latest = layout.querySelector(".latest-column");
-    const index = layout.querySelector(".index-intro");
-    if (!lead || !latest || !index) return;
-
-    const front = document.createElement("div");
-    front.className = "front-page";
-    const side = document.createElement("section");
-    side.className = "front-picks";
-    side.setAttribute("aria-label", "Editor's picks");
-    const sideCount = spotlight ? 2 : 3;
-    const highlights = picks.slice(0, sideCount);
-    if (spotlight) highlights.unshift(spotlight);
-    highlights.forEach((story, position) => {
-      side.append(makeFrontStory(story, "front-pick", position !== 1));
-    });
-    const more = document.createElement("div");
-    more.className = "front-more";
-    for (const story of picks.slice(sideCount, sideCount + 2)) more.append(makeFrontStory(story, "front-pick"));
-    front.append(makeFrontStory(lead, "front-lead", true), latest, side, more);
-    document.querySelector(".index-routes").before(index);
-    layout.replaceWith(front);
-  };
-
-  if (featuredRoot && latestRoot && editorialStories.length) {
-    const pinnedFeatured = editorialStories
-      .filter((story) => story.featuredRank !== null)
-      .map((story) => {
-        const image = safeStoryImage(story.featuredImage);
-        if (!image) return story;
-        const imageAlt = cleanText(story.featuredImageAlt, 300) || "";
-        return { ...story, image, imageAlt, thumbnail: image };
-      })
-      .sort((left, right) => (
-        left.featuredRank - right.featuredRank ||
-        listingDate(right).localeCompare(listingDate(left)) ||
-        left.url.localeCompare(right.url)
-      ));
-    const otherStories = editorialStories.filter((story) => story.featuredRank === null);
-    const featured = [...pinnedFeatured, ...otherStories].slice(0, 4);
-    const latestStories = editorialStories.filter((story) => story.type === "NEWS").slice(0, 5);
-
-    const featuredRows = featured.map((story) => {
-      const article = document.createElement("article");
-      article.className = "featured-row";
-      if (story.image) article.classList.add("featured-row--with-image");
-
-      const main = document.createElement("div");
-      main.className = "featured-row__main";
-      const heading = document.createElement("h2");
-      heading.append(makeStoryLink(story));
-      main.append(heading);
-      appendStoryMeta(main, story);
-
-      if (story.image) {
-        appendText(main, "p", "featured-row__summary", story.summary);
-
-        const media = document.createElement("a");
-        media.className = "featured-row__media";
-        media.href = story.url;
-        media.setAttribute("aria-label", `Read ${story.title}`);
-
-        const image = document.createElement("img");
-        image.src = story.thumbnail;
-        image.alt = story.imageAlt || "";
-        image.width = 1280;
-        image.height = 720;
-        image.decoding = "async";
-        image.fetchPriority = "high";
-        media.append(image);
-        article.append(main, media);
-      } else {
-        article.append(main);
-        appendText(article, "p", "featured-row__summary", story.summary);
-      }
-      return article;
-    });
-
-    const latestRows = latestStories.map((story) => {
-      const article = document.createElement("article");
-      article.className = "latest-row";
-      const heading = document.createElement("h2");
-      heading.append(makeStoryLink(story));
-      article.append(heading);
-      appendStoryMeta(article, story);
-      return article;
-    });
-
-    if (!featuredRoot.querySelector(".featured-row")) featuredRoot.replaceChildren(...featuredRows);
-    if (!latestRoot.querySelector(".latest-row")) latestRoot.replaceChildren(...latestRows);
-    showFrontPage(pinnedFeatured, otherStories);
-  }
 
   const newsTimes = latestRoot?.querySelectorAll(".latest-row__time[title]");
   if (newsTimes?.length) {

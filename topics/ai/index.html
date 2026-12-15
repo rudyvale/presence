@@ -8,9 +8,11 @@
 <title>AI — PRESENCE</title>
 <meta name="description" content="Explore Presence reporting, interviews and analysis on AI.">
 <link rel="icon" href="/assets/img/presence-icon.png" type="image/png">
-<link rel="stylesheet" href="/assets/css/fonts.css?v=ab6db16dd132ea99">
-<link rel="stylesheet" href="/assets/css/site.css?v=ef7228537b64eea7">
+<link rel="stylesheet" href="/assets/css/fonts.css?v=9d78bb5fd5cd28b2">
+<link rel="stylesheet" href="/assets/css/site.css?v=422c7a97252fddfc">
 <template data-presence-slot="SEO:START"></template>
+<link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="canonical" href="https://presence.news/topics/ai/">
 <link rel="alternate" type="application/rss+xml" title="PRESENCE RSS" href="https://presence.news/feed.xml">
 <meta name="robots" content="max-image-preview:large">
@@ -101,6 +103,7 @@
     </nav>
     <div class="nav__cta">
       <a class="nav-search-link" href="/search/">Search</a>
+      <a class="nav-saved" href="/saved/" title="Saved stories and reading progress" aria-label="Saved"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v17l-7-5-7 5z"></path></svg><span>Saved</span></a>
       <a class="nav-account-link" href="/account/" aria-label="Create an account or sign in">Account</a>
       <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Menu">
         <span></span><span></span>
@@ -125,9 +128,12 @@
         </div>
       </header>
 
-      <div class="news-grid" id="news-grid">
-                <article class="news-card news-card--crypto news-card--with-image">
-          <a class="news-card__media" href="/articles/2026-12-10_south-korea-unveils-ai-driven-cyber-strategy-to-combat-crypto-the-2c1b6ff211/" aria-label="Read South Korea Unveils AI-Driven Cyber Strategy to Combat Crypto Theft">
+      <div class="news-grid digest" id="news-grid">
+                <section class="digest-day" aria-label="Dec 10, 2026">
+          <time class="digest-stamp" datetime="2026-12-10"><span class="digest-date">Dec 10, 2026</span><span class="digest-weekday">Thursday</span></time>
+          <div>
+        <article class="news-card news-card--crypto news-card--with-image">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-12-10_south-korea-unveils-ai-driven-cyber-strategy-to-combat-crypto-the-2c1b6ff211/" aria-label="Read South Korea Unveils AI-Driven Cyber Strategy to Combat Crypto Theft">
             <img src="/assets/img/articles/2026-12-10_south-korea-unveils-ai-driven-cyber-strategy-to-combat-crypto-the-2c1b6ff211/preview-c2ed262278ef.webp" alt="A lone figure shelters falling luminous droplets under an umbrella." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -135,16 +141,22 @@
             <span class="news-card__type">NEWS</span>
             <time class="news-card__date" datetime="2026-12-10">December 10, 2026</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2026-12-10_south-korea-unveils-ai-driven-cyber-strategy-to-combat-crypto-the-2c1b6ff211/">South Korea Unveils AI-Driven Cyber Strategy to Combat Crypto Theft</a></h2>
           <p class="news-card__summary">South Korea&#x27;s National Security Office has launched a new cybersecurity strategy prioritizing crypto theft prevention, AI defense systems, and quantum computing readiness.</p>
           <div class="news-card__foot">
-            <span>Presence Editorial</span>
+            <span hidden>Presence Editorial</span>
             <a class="digest-topic" href="/topics/security/">Security</a><span>4 min read</span>
           </div>
+          </div>
         </article>
-
+          </div>
+        </section>
+        <section class="digest-day" aria-label="Dec 4, 2026">
+          <time class="digest-stamp" datetime="2026-12-04"><span class="digest-date">Dec 4, 2026</span><span class="digest-weekday">Friday</span></time>
+          <div>
         <article class="news-card news-card--crypto news-card--with-image">
-          <a class="news-card__media" href="/articles/2026-12-04_openai-halts-crypto-research-amid-quantum-threat-fears-abc44633bc/" aria-label="Read OpenAI Halts Crypto Research Amid Quantum Threat Fears">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-12-04_openai-halts-crypto-research-amid-quantum-threat-fears-abc44633bc/" aria-label="Read OpenAI Halts Crypto Research Amid Quantum Threat Fears">
             <img src="/assets/img/articles/2026-12-04_openai-halts-crypto-research-amid-quantum-threat-fears-abc44633bc/preview-52e2f9f66689.webp" alt="An oversized eye watches a field of shifting parallel stripes." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -152,16 +164,22 @@
             <span class="news-card__type">NEWS</span>
             <time class="news-card__date" datetime="2026-12-04">December 4, 2026</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2026-12-04_openai-halts-crypto-research-amid-quantum-threat-fears-abc44633bc/">OpenAI Halts Crypto Research Amid Quantum Threat Fears</a></h2>
           <p class="news-card__summary">OpenAI restricts internal AI research into cryptography to prevent potential breakthroughs that could compromise Bitcoin and Ethereum security.</p>
           <div class="news-card__foot">
-            <span>Presence Editorial</span>
+            <span hidden>Presence Editorial</span>
             <a class="digest-topic" href="/topics/openai/">OpenAI</a><span>4 min read</span>
           </div>
+          </div>
         </article>
-
+          </div>
+        </section>
+        <section class="digest-day" aria-label="Nov 18, 2026">
+          <time class="digest-stamp" datetime="2026-11-18"><span class="digest-date">Nov 18, 2026</span><span class="digest-weekday">Wednesday</span></time>
+          <div>
         <article class="news-card news-card--crypto news-card--with-image">
-          <a class="news-card__media" href="/articles/2026-11-18_coinbase-unveils-chatgpt-trading-plugin-with-mandatory-user-appro-a8f2fcd0b0/" aria-label="Read Coinbase Unveils ChatGPT Trading Plugin with Mandatory User Approval">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-11-18_coinbase-unveils-chatgpt-trading-plugin-with-mandatory-user-appro-a8f2fcd0b0/" aria-label="Read Coinbase Unveils ChatGPT Trading Plugin with Mandatory User Approval">
             <img src="/assets/img/articles/2026-11-18_coinbase-unveils-chatgpt-trading-plugin-with-mandatory-user-appro-a8f2fcd0b0/preview-609fb5ca86bd.webp" alt="An illuminated constellation extends from a face in profile." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -169,16 +187,22 @@
             <span class="news-card__type">NEWS</span>
             <time class="news-card__date" datetime="2026-11-18">November 18, 2026</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2026-11-18_coinbase-unveils-chatgpt-trading-plugin-with-mandatory-user-appro-a8f2fcd0b0/">Coinbase Unveils ChatGPT Trading Plugin with Mandatory User Approval</a></h2>
           <p class="news-card__summary">Coinbase launched a ChatGPT plugin on Nov. 17 allowing US customers to trade stocks, crypto, and derivatives via conversation while requiring explicit approval for every order.</p>
           <div class="news-card__foot">
-            <span>Presence Editorial</span>
+            <span hidden>Presence Editorial</span>
             <a class="digest-topic" href="/topics/coinbase/">Coinbase</a><span>5 min read</span>
           </div>
+          </div>
         </article>
-
+          </div>
+        </section>
+        <section class="digest-day" aria-label="Nov 17, 2026">
+          <time class="digest-stamp" datetime="2026-11-17"><span class="digest-date">Nov 17, 2026</span><span class="digest-weekday">Tuesday</span></time>
+          <div>
         <article class="news-card news-card--crypto news-card--with-image">
-          <a class="news-card__media" href="/articles/2026-11-17_solmate-unveils-ai-gpu-service-on-solana-amid-corporate-restructu-6a80316ceb/" aria-label="Read Solmate Unveils AI GPU Service on Solana Amid Corporate Restructuring">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-11-17_solmate-unveils-ai-gpu-service-on-solana-amid-corporate-restructu-6a80316ceb/" aria-label="Read Solmate Unveils AI GPU Service on Solana Amid Corporate Restructuring">
             <img src="/assets/img/articles/2026-11-17_solmate-unveils-ai-gpu-service-on-solana-amid-corporate-restructu-6a80316ceb/preview-c72ef3154a10.webp" alt="A luminous chip hovers above a patterned field." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -186,16 +210,22 @@
             <span class="news-card__type">NEWS</span>
             <time class="news-card__date" datetime="2026-11-17">November 17, 2026</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2026-11-17_solmate-unveils-ai-gpu-service-on-solana-amid-corporate-restructu-6a80316ceb/">Solmate Unveils AI GPU Service on Solana Amid Corporate Restructuring</a></h2>
           <p class="news-card__summary">Nasdaq-listed Solmate Infrastructure plans an asset-light AI GPU service in the UAE accepting US dollars and stablecoins, while rebranding from Brera Holdings.</p>
           <div class="news-card__foot">
-            <span>Presence Editorial</span>
+            <span hidden>Presence Editorial</span>
             <a class="digest-topic" href="/topics/solana/">Solana</a><span>4 min read</span>
           </div>
+          </div>
         </article>
-
+          </div>
+        </section>
+        <section class="digest-day" aria-label="Nov 8, 2026">
+          <time class="digest-stamp" datetime="2026-11-08"><span class="digest-date">Nov 8, 2026</span><span class="digest-weekday">Sunday</span></time>
+          <div>
         <article class="news-card news-card--crypto news-card--with-image">
-          <a class="news-card__media" href="/articles/2026-11-08_blockworks-staff-exodus-coincides-with-strategic-pivot-to-ai-prod-72385361fc/" aria-label="Read Blockworks Staff Exodus Coincides with Strategic Pivot to AI Products">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-11-08_blockworks-staff-exodus-coincides-with-strategic-pivot-to-ai-prod-72385361fc/" aria-label="Read Blockworks Staff Exodus Coincides with Strategic Pivot to AI Products">
             <img src="/assets/img/articles/2026-11-08_blockworks-staff-exodus-coincides-with-strategic-pivot-to-ai-prod-72385361fc/preview-80bbd5eb2bcf.webp" alt="Three silhouettes in contrasting colors look in the same direction." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -203,16 +233,22 @@
             <span class="news-card__type">NEWS</span>
             <time class="news-card__date" datetime="2026-11-08">November 8, 2026</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2026-11-08_blockworks-staff-exodus-coincides-with-strategic-pivot-to-ai-prod-72385361fc/">Blockworks Staff Exodus Coincides with Strategic Pivot to AI Products</a></h2>
           <p class="news-card__summary">At least seven employees left crypto data firm Blockworks in October and November as the company shifted focus toward AI product development.</p>
           <div class="news-card__foot">
-            <span>Presence Editorial</span>
+            <span hidden>Presence Editorial</span>
             <span>4 min read</span>
           </div>
+          </div>
         </article>
-
+          </div>
+        </section>
+        <section class="digest-day" aria-label="Nov 2, 2026">
+          <time class="digest-stamp" datetime="2026-11-02"><span class="digest-date">Nov 2, 2026</span><span class="digest-weekday">Monday</span></time>
+          <div>
         <article class="news-card news-card--crypto news-card--with-image">
-          <a class="news-card__media" href="/articles/2026-11-02_pi-network-unveils-developer-tools-ahead-of-november-summit-7d37e8f411/" aria-label="Read Pi Network Unveils Developer Tools Ahead of November Summit">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-11-02_pi-network-unveils-developer-tools-ahead-of-november-summit-7d37e8f411/" aria-label="Read Pi Network Unveils Developer Tools Ahead of November Summit">
             <img src="/assets/img/articles/2026-11-02_pi-network-unveils-developer-tools-ahead-of-november-summit-7d37e8f411/preview-82e8e1cbe3ed.webp" alt="Glowing transparent layers stack above a dark landscape." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -220,16 +256,22 @@
             <span class="news-card__type">NEWS</span>
             <time class="news-card__date" datetime="2026-11-02">November 2, 2026</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2026-11-02_pi-network-unveils-developer-tools-ahead-of-november-summit-7d37e8f411/">Pi Network Unveils Developer Tools Ahead of November Summit</a></h2>
           <p class="news-card__summary">Pi Network released four updates including AI packaging and identity checks before its upcoming Ecosystem Summit.</p>
           <div class="news-card__foot">
-            <span>Presence Editorial</span>
+            <span hidden>Presence Editorial</span>
             <a class="digest-topic" href="/topics/networks/">Networks</a><span>4 min read</span>
           </div>
+          </div>
         </article>
-
+          </div>
+        </section>
+        <section class="digest-day" aria-label="Oct 11, 2026">
+          <time class="digest-stamp" datetime="2026-10-11"><span class="digest-date">Oct 11, 2026</span><span class="digest-weekday">Sunday</span></time>
+          <div>
         <article class="news-card news-card--crypto news-card--with-image">
-          <a class="news-card__media" href="/articles/2026-10-11_joe-lubin-decentralization-ai-web3/" aria-label="Read Joe Lubin on decentralization, AI and the next phase of Web3">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-10-11_joe-lubin-decentralization-ai-web3/" aria-label="Read Joe Lubin on decentralization, AI and the next phase of Web3">
             <img src="/assets/img/articles/2026-10-11_joe-lubin-decentralization-ai-web3/preview-28e4e102f354.webp" alt="Two profiles face one another across a constellation of connected lights." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -237,16 +279,22 @@
             <span class="news-card__type">INTERVIEW</span>
             <time class="news-card__date" datetime="2026-10-11">October 11, 2026</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2026-10-11_joe-lubin-decentralization-ai-web3/">Joe Lubin on decentralization, AI and the next phase of Web3</a></h2>
           <p class="news-card__summary">Ethereum co-founder and Consensys CEO Joe Lubin on decentralization, regulation, and why blockchain and artificial intelligence need each other.</p>
           <div class="news-card__foot">
             <span>Joe Lubin</span>
             <a class="digest-topic" href="/topics/governance/">Governance</a><span>10 min read</span>
           </div>
+          </div>
         </article>
-
+          </div>
+        </section>
+        <section class="digest-day" aria-label="Sep 20, 2023">
+          <time class="digest-stamp" datetime="2023-09-20"><span class="digest-date">Sep 20, 2023</span><span class="digest-weekday">Wednesday</span></time>
+          <div>
         <article class="news-card news-card--crypto news-card--with-image">
-          <a class="news-card__media" href="/articles/2023-09-20_nansen-alex-svanevik-ai-asia-onchain-intelligence/" aria-label="Read AI, Asia and Onchain Intelligence: An Interview With Nansen’s Alex Svanevik">
+          <a class="news-card__media" tabindex="-1" href="/articles/2023-09-20_nansen-alex-svanevik-ai-asia-onchain-intelligence/" aria-label="Read AI, Asia and Onchain Intelligence: An Interview With Nansen’s Alex Svanevik">
             <img src="/assets/img/articles/2023-09-20_nansen-alex-svanevik-ai-asia-onchain-intelligence/preview-a2a5a2264a85.webp" alt="A luminous eye watches a city skyline." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -254,16 +302,22 @@
             <span class="news-card__type">ARTICLE</span>
             <time class="news-card__date" datetime="2023-09-20">September 20, 2023</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2023-09-20_nansen-alex-svanevik-ai-asia-onchain-intelligence/">AI, Asia and Onchain Intelligence: An Interview With Nansen’s Alex Svanevik</a></h2>
           <p class="news-card__summary">Nansen CEO Alex Svanevik on building through the bear market, moving AI to the front of the product, exchange transparency after FTX, and why Asia matters for the next stage of crypto.</p>
           <div class="news-card__foot">
             <span>Alex Svanevik</span>
             <a class="digest-topic" href="/topics/exchanges/">Exchanges</a><span>9 min read</span>
           </div>
+          </div>
         </article>
-
+          </div>
+        </section>
+        <section class="digest-day" aria-label="Oct 5, 2022">
+          <time class="digest-stamp" datetime="2022-10-05"><span class="digest-date">Oct 5, 2022</span><span class="digest-weekday">Wednesday</span></time>
+          <div>
         <article class="news-card news-card--companies news-card--with-image">
-          <a class="news-card__media" href="/articles/2022-10-05_why-applying-machine-learning-to-biology-is-hard-but-worth-it/" aria-label="Read What It Takes to Make Machine Learning Work in Biology">
+          <a class="news-card__media" tabindex="-1" href="/articles/2022-10-05_why-applying-machine-learning-to-biology-is-hard-but-worth-it/" aria-label="Read What It Takes to Make Machine Learning Work in Biology">
             <img src="/assets/img/articles/2022-10-05_why-applying-machine-learning-to-biology-is-hard-but-worth-it/preview-43ee7f46c457.webp" alt="Two undulating chains weave into a colorful double helix." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -271,16 +325,22 @@
             <span class="news-card__type">ARTICLE</span>
             <time class="news-card__date" datetime="2022-10-05">October 5, 2022</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2022-10-05_why-applying-machine-learning-to-biology-is-hard-but-worth-it/">What It Takes to Make Machine Learning Work in Biology</a></h2>
           <p class="news-card__summary">Computational genomics pioneer Jimmy Lin explains what many machine learning-focused biotech companies and get wrong about hiring, data, and communication.</p>
           <div class="news-card__foot">
             <span>Jimmy Lin</span>
             <a class="digest-topic" href="/topics/science/">Science</a><span>12 min read</span>
           </div>
+          </div>
         </article>
-
+          </div>
+        </section>
+        <section class="digest-day" aria-label="Aug 18, 2022">
+          <time class="digest-stamp" datetime="2022-08-18"><span class="digest-date">Aug 18, 2022</span><span class="digest-weekday">Thursday</span></time>
+          <div>
         <article class="news-card news-card--technology news-card--with-image">
-          <a class="news-card__media" href="/articles/2022-08-18_how-to-build-gpt-3-for-science/" aria-label="Read What a GPT-3 for Scientific Research Would Require">
+          <a class="news-card__media" tabindex="-1" href="/articles/2022-08-18_how-to-build-gpt-3-for-science/" aria-label="Read What a GPT-3 for Scientific Research Would Require">
             <img src="/assets/img/articles/2022-08-18_how-to-build-gpt-3-for-science/preview-d81fab77e333.webp" alt="A glowing idea takes shape in a translucent light bulb." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -288,16 +348,22 @@
             <span class="news-card__type">ARTICLE</span>
             <time class="news-card__date" datetime="2022-08-18">August 18, 2022</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2022-08-18_how-to-build-gpt-3-for-science/">What a GPT-3 for Scientific Research Would Require</a></h2>
           <p class="news-card__summary">A GPT-3-like AI model for science would accelerate innovation and improve reproducibility. Creating it will require us to unlock research.</p>
           <div class="news-card__foot">
             <span>Josh Nicholson</span>
             <a class="digest-topic" href="/topics/openai/">OpenAI</a><span>11 min read</span>
           </div>
+          </div>
         </article>
-
+          </div>
+        </section>
+        <section class="digest-day" aria-label="Aug 4, 2022">
+          <time class="digest-stamp" datetime="2022-08-04"><span class="digest-date">Aug 4, 2022</span><span class="digest-weekday">Thursday</span></time>
+          <div>
         <article class="news-card news-card--technology news-card--with-image">
-          <a class="news-card__media" href="/articles/2022-08-04_applications-ai-models-of-the-brain-aka-neuroai/" aria-label="Read Modeling the Brain to Predict What People See and Hear">
+          <a class="news-card__media" tabindex="-1" href="/articles/2022-08-04_applications-ai-models-of-the-brain-aka-neuroai/" aria-label="Read Modeling the Brain to Predict What People See and Hear">
             <img src="/assets/img/articles/2022-08-04_applications-ai-models-of-the-brain-aka-neuroai/preview-dc1023763abb.webp" alt="An illuminated constellation extends from a face in profile." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -305,16 +371,22 @@
             <span class="news-card__type">ARTICLE</span>
             <time class="news-card__date" datetime="2022-08-04">August 4, 2022</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2022-08-04_applications-ai-models-of-the-brain-aka-neuroai/">Modeling the Brain to Predict What People See and Hear</a></h2>
           <p class="news-card__summary">AI-created models of the brain will enhance art, advertising, and health by predicting how our minds will respond to images and sounds.</p>
           <div class="news-card__foot">
             <span>Patrick Mineault</span>
             <a class="digest-topic" href="/topics/science/">Science</a><span>18 min read</span>
           </div>
+          </div>
         </article>
-
+          </div>
+        </section>
+        <section class="digest-day" aria-label="Aug 3, 2022">
+          <time class="digest-stamp" datetime="2022-08-03"><span class="digest-date">Aug 3, 2022</span><span class="digest-weekday">Wednesday</span></time>
+          <div>
         <article class="news-card news-card--technology news-card--with-image">
-          <a class="news-card__media" href="/articles/2022-08-03_will-gpt-3-ai-change-seo/" aria-label="Read AI-Generated Copy and the Changing Work of SEO">
+          <a class="news-card__media" tabindex="-1" href="/articles/2022-08-03_will-gpt-3-ai-change-seo/" aria-label="Read AI-Generated Copy and the Changing Work of SEO">
             <img src="/assets/img/articles/2022-08-03_will-gpt-3-ai-change-seo/preview-4e605fab80d6.webp" alt="A profile speaks through a cone of light." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -322,16 +394,22 @@
             <span class="news-card__type">ARTICLE</span>
             <time class="news-card__date" datetime="2022-08-03">August 3, 2022</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2022-08-03_will-gpt-3-ai-change-seo/">AI-Generated Copy and the Changing Work of SEO</a></h2>
           <p class="news-card__summary">GPT-3 is a neural network machine learning model used to generate text. Chris Tweten explores how AI copywriters compare to humans and their potential to change SEO.</p>
           <div class="news-card__foot">
             <span>Chris Tweten</span>
             <a class="digest-topic" href="/topics/openai/">OpenAI</a><span>9 min read</span>
           </div>
+          </div>
         </article>
-
+          </div>
+        </section>
+        <section class="digest-day" aria-label="Jul 21, 2022">
+          <time class="digest-stamp" datetime="2022-07-21"><span class="digest-date">Jul 21, 2022</span><span class="digest-weekday">Thursday</span></time>
+          <div>
         <article class="news-card news-card--technology news-card--with-image">
-          <a class="news-card__media" href="/articles/2022-07-21_the-rise-of-domain-experts-in-deep-learning/" aria-label="Read How Deep Learning Became Accessible to Domain Specialists">
+          <a class="news-card__media" tabindex="-1" href="/articles/2022-07-21_the-rise-of-domain-experts-in-deep-learning/" aria-label="Read How Deep Learning Became Accessible to Domain Specialists">
             <img src="/assets/img/articles/2022-07-21_the-rise-of-domain-experts-in-deep-learning/preview-e1c2a124c75a.webp" alt="A luminous chip hovers above a patterned field." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -339,16 +417,22 @@
             <span class="news-card__type">ARTICLE</span>
             <time class="news-card__date" datetime="2022-07-21">July 21, 2022</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2022-07-21_the-rise-of-domain-experts-in-deep-learning/">How Deep Learning Became Accessible to Domain Specialists</a></h2>
           <p class="news-card__summary">Jeremy Howard of fast.ai discusses the impacts of deep learning and AI now being accessible to people without PhDs in those spaces.</p>
           <div class="news-card__foot">
             <span>Jeremy Howard</span>
             <span>17 min read</span>
           </div>
+          </div>
         </article>
-
+          </div>
+        </section>
+        <section class="digest-day" aria-label="Jun 27, 2022">
+          <time class="digest-stamp" datetime="2022-06-27"><span class="digest-date">Jun 27, 2022</span><span class="digest-weekday">Monday</span></time>
+          <div>
         <article class="news-card news-card--technology news-card--with-image">
-          <a class="news-card__media" href="/articles/2022-06-27_the-year-in-ai-so-far-massive-models-and-how-to-use-them/" aria-label="Read AI in Early 2022: Bigger Models and Practical Applications">
+          <a class="news-card__media" tabindex="-1" href="/articles/2022-06-27_the-year-in-ai-so-far-massive-models-and-how-to-use-them/" aria-label="Read AI in Early 2022: Bigger Models and Practical Applications">
             <img src="/assets/img/articles/2022-06-27_the-year-in-ai-so-far-massive-models-and-how-to-use-them/preview-82bc0cb00fa2.webp" alt="Glowing transparent layers stack above a dark landscape." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -356,16 +440,22 @@
             <span class="news-card__type">ARTICLE</span>
             <time class="news-card__date" datetime="2022-06-27">June 27, 2022</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2022-06-27_the-year-in-ai-so-far-massive-models-and-how-to-use-them/">AI in Early 2022: Bigger Models and Practical Applications</a></h2>
           <p class="news-card__summary">A recap of artificial intelligence and machine learning coverage so far in 2022, as well as the biggest advances in AI/ML research.</p>
           <div class="news-card__foot">
             <span>Presence Editorial</span>
             <span>3 min read</span>
           </div>
+          </div>
         </article>
-
+          </div>
+        </section>
+        <section class="digest-day" aria-label="Jun 22, 2022">
+          <time class="digest-stamp" datetime="2022-06-22"><span class="digest-date">Jun 22, 2022</span><span class="digest-weekday">Wednesday</span></time>
+          <div>
         <article class="news-card news-card--technology news-card--with-image">
-          <a class="news-card__media" href="/articles/2022-06-22_koller-insitro-drug-discovery-ai-alphafold/" aria-label="Read Daphne Koller on the Ingredients for Another AlphaFold Breakthrough">
+          <a class="news-card__media" tabindex="-1" href="/articles/2022-06-22_koller-insitro-drug-discovery-ai-alphafold/" aria-label="Read Daphne Koller on the Ingredients for Another AlphaFold Breakthrough">
             <img src="/assets/img/articles/2022-06-22_koller-insitro-drug-discovery-ai-alphafold/preview-9cd13572f17f.webp" alt="Bright bodies orbit a sphere on intersecting paths." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -373,16 +463,22 @@
             <span class="news-card__type">ARTICLE</span>
             <time class="news-card__date" datetime="2022-06-22">June 22, 2022</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2022-06-22_koller-insitro-drug-discovery-ai-alphafold/">Daphne Koller on the Ingredients for Another AlphaFold Breakthrough</a></h2>
           <p class="news-card__summary">AI expert Daphne Koller of insitro identifies what we&#x27;ll need for future AlphaFold-level successes and explains why some fail the academia-to-biotech transition.</p>
           <div class="news-card__foot">
             <span>Daphne Koller</span>
             <a class="digest-topic" href="/topics/science/">Science</a><span>14 min read</span>
           </div>
+          </div>
         </article>
-
+          </div>
+        </section>
+        <section class="digest-day" aria-label="May 27, 2022">
+          <time class="digest-stamp" datetime="2022-05-27"><span class="digest-date">May 27, 2022</span><span class="digest-weekday">Friday</span></time>
+          <div>
         <article class="news-card news-card--technology news-card--with-image">
-          <a class="news-card__media" href="/articles/2022-05-27_7-techniques-for-building-reliable-ai-models/" aria-label="Read Seven Ways to Make AI Models Hold Up in Production">
+          <a class="news-card__media" tabindex="-1" href="/articles/2022-05-27_7-techniques-for-building-reliable-ai-models/" aria-label="Read Seven Ways to Make AI Models Hold Up in Production">
             <img src="/assets/img/articles/2022-05-27_7-techniques-for-building-reliable-ai-models/preview-79457dae2eb9.webp" alt="A lone figure shelters falling luminous droplets under an umbrella." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -390,16 +486,22 @@
             <span class="news-card__type">ARTICLE</span>
             <time class="news-card__date" datetime="2022-05-27">May 27, 2022</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2022-05-27_7-techniques-for-building-reliable-ai-models/">Seven Ways to Make AI Models Hold Up in Production</a></h2>
           <p class="news-card__summary">As enterprises grow their AI footprints, they must pay attention to data quality and real-world conditions to ensure what works in the lab works in production.</p>
           <div class="news-card__foot">
             <span>Beena Ammanath</span>
             <span>9 min read</span>
           </div>
+          </div>
         </article>
-
+          </div>
+        </section>
+        <section class="digest-day" aria-label="Mar 8, 2022">
+          <time class="digest-stamp" datetime="2022-03-08"><span class="digest-date">Mar 8, 2022</span><span class="digest-weekday">Tuesday</span></time>
+          <div>
         <article class="news-card news-card--technology news-card--with-image">
-          <a class="news-card__media" href="/articles/2022-03-08_alphafold-gpt-3-and-how-to-augment-intelligence-with-ai-pt-2/" aria-label="Read Putting GPT-3 Into Human Workflows: Part Two">
+          <a class="news-card__media" tabindex="-1" href="/articles/2022-03-08_alphafold-gpt-3-and-how-to-augment-intelligence-with-ai-pt-2/" aria-label="Read Putting GPT-3 Into Human Workflows: Part Two">
             <img src="/assets/img/articles/2022-03-08_alphafold-gpt-3-and-how-to-augment-intelligence-with-ai-pt-2/preview-256959cc64d6.webp" alt="A luminous chip hovers above a patterned field." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -407,16 +509,22 @@
             <span class="news-card__type">ARTICLE</span>
             <time class="news-card__date" datetime="2022-03-08">March 8, 2022</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2022-03-08_alphafold-gpt-3-and-how-to-augment-intelligence-with-ai-pt-2/">Putting GPT-3 Into Human Workflows: Part Two</a></h2>
           <p class="news-card__summary">To truly augment human intelligence, we need to design new workflows for machine learning models such as GPT-3 and AI code-generation models.</p>
           <div class="news-card__foot">
             <span>Niko Grupen</span>
             <a class="digest-topic" href="/topics/openai/">OpenAI</a><span>9 min read</span>
           </div>
+          </div>
         </article>
-
+          </div>
+        </section>
+        <section class="digest-day" aria-label="Mar 7, 2022">
+          <time class="digest-stamp" datetime="2022-03-07"><span class="digest-date">Mar 7, 2022</span><span class="digest-weekday">Monday</span></time>
+          <div>
         <article class="news-card news-card--technology news-card--with-image">
-          <a class="news-card__media" href="/articles/2022-03-07_alphafold-gpt-3-and-how-to-augment-intelligence-with-ai/" aria-label="Read How AlphaFold and GPT-3 Can Extend Human Capabilities: Part One">
+          <a class="news-card__media" tabindex="-1" href="/articles/2022-03-07_alphafold-gpt-3-and-how-to-augment-intelligence-with-ai/" aria-label="Read How AlphaFold and GPT-3 Can Extend Human Capabilities: Part One">
             <img src="/assets/img/articles/2022-03-07_alphafold-gpt-3-and-how-to-augment-intelligence-with-ai/preview-290e30e75618.webp" alt="An illuminated constellation extends from a face in profile." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -424,16 +532,22 @@
             <span class="news-card__type">ARTICLE</span>
             <time class="news-card__date" datetime="2022-03-07">March 7, 2022</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2022-03-07_alphafold-gpt-3-and-how-to-augment-intelligence-with-ai/">How AlphaFold and GPT-3 Can Extend Human Capabilities: Part One</a></h2>
           <p class="news-card__summary">Thanks to a set of new AI models, we can reimagine common workflows, processes, and user experiences to augment human intelligence.</p>
           <div class="news-card__foot">
             <span>Niko Grupen</span>
             <a class="digest-topic" href="/topics/openai/">OpenAI</a><span>12 min read</span>
           </div>
+          </div>
         </article>
-
+          </div>
+        </section>
+        <section class="digest-day" aria-label="Mar 2, 2022">
+          <time class="digest-stamp" datetime="2022-03-02"><span class="digest-date">Mar 2, 2022</span><span class="digest-weekday">Wednesday</span></time>
+          <div>
         <article class="news-card news-card--companies news-card--with-image">
-          <a class="news-card__media" href="/articles/2022-03-02_a-decade-of-deep-learning-ai-startup/" aria-label="Read Richard Socher on Ten Years of Change in AI Startups">
+          <a class="news-card__media" tabindex="-1" href="/articles/2022-03-02_a-decade-of-deep-learning-ai-startup/" aria-label="Read Richard Socher on Ten Years of Change in AI Startups">
             <img src="/assets/img/articles/2022-03-02_a-decade-of-deep-learning-ai-startup/preview-69bcba373f14.webp" alt="A lone figure climbs a suspended staircase toward a bright sun." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -441,16 +555,22 @@
             <span class="news-card__type">ARTICLE</span>
             <time class="news-card__date" datetime="2022-03-02">March 2, 2022</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2022-03-02_a-decade-of-deep-learning-ai-startup/">Richard Socher on Ten Years of Change in AI Startups</a></h2>
           <p class="news-card__summary">Richard Socher discusses advances in NLP, and how the experience for AI startups has changed since the early days of deep learning.</p>
           <div class="news-card__foot">
             <span>Richard Socher</span>
             <a class="digest-topic" href="/topics/startups/">Startups</a><span>16 min read</span>
           </div>
+          </div>
         </article>
-
+          </div>
+        </section>
+        <section class="digest-day" aria-label="Feb 11, 2022">
+          <time class="digest-stamp" datetime="2022-02-11"><span class="digest-date">Feb 11, 2022</span><span class="digest-weekday">Friday</span></time>
+          <div>
         <article class="news-card news-card--companies news-card--with-image">
-          <a class="news-card__media" href="/articles/2022-02-11_ai-ml-foundation-models-for-the-rest-of-us/" aria-label="Read A Startup’s Options for Working With Large AI Models">
+          <a class="news-card__media" tabindex="-1" href="/articles/2022-02-11_ai-ml-foundation-models-for-the-rest-of-us/" aria-label="Read A Startup’s Options for Working With Large AI Models">
             <img src="/assets/img/articles/2022-02-11_ai-ml-foundation-models-for-the-rest-of-us/preview-1b20e3e59068.webp" alt="Cascades of glowing dots descend from a cloud." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -458,13 +578,17 @@
             <span class="news-card__type">ARTICLE</span>
             <time class="news-card__date" datetime="2022-02-11">February 11, 2022</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2022-02-11_ai-ml-foundation-models-for-the-rest-of-us/">A Startup’s Options for Working With Large AI Models</a></h2>
           <p class="news-card__summary">Foundation models and cloud APIs bring opportunities, risks, and limitations for startups that want to innovate in AI and machine learning.</p>
           <div class="news-card__foot">
             <span>Elliot Turner</span>
             <a class="digest-topic" href="/topics/startups/">Startups</a><span>10 min read</span>
           </div>
+          </div>
         </article>
+          </div>
+        </section>
       </div>
       <p class="news-empty" id="news-empty" hidden>No news in this section yet.</p>
       <noscript><p class="news-empty">All stories are shown above. Enable JavaScript to filter the archive.</p></noscript>
@@ -536,7 +660,7 @@
   </div>
 </footer>
 
-<script src="/assets/js/site.js?v=85ed92a2494815ae"></script>
-<script src="/assets/js/news.js?v=3128f188d7d4c29d"></script>
+<script src="/assets/js/site.js?v=1660926ecd8a5020"></script>
+<script src="/assets/js/news.js?v=53b1a39deb07c73e"></script>
 </body>
 </html>

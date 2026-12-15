@@ -8,9 +8,11 @@
 <title>Markets — PRESENCE</title>
 <meta name="description" content="Explore Presence reporting, interviews and analysis on Markets.">
 <link rel="icon" href="/assets/img/presence-icon.png" type="image/png">
-<link rel="stylesheet" href="/assets/css/fonts.css?v=ab6db16dd132ea99">
-<link rel="stylesheet" href="/assets/css/site.css?v=ef7228537b64eea7">
+<link rel="stylesheet" href="/assets/css/fonts.css?v=9d78bb5fd5cd28b2">
+<link rel="stylesheet" href="/assets/css/site.css?v=422c7a97252fddfc">
 <template data-presence-slot="SEO:START"></template>
+<link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="canonical" href="https://presence.news/topics/markets/">
 <link rel="alternate" type="application/rss+xml" title="PRESENCE RSS" href="https://presence.news/feed.xml">
 <meta name="robots" content="max-image-preview:large">
@@ -101,6 +103,7 @@
     </nav>
     <div class="nav__cta">
       <a class="nav-search-link" href="/search/">Search</a>
+      <a class="nav-saved" href="/saved/" title="Saved stories and reading progress" aria-label="Saved"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v17l-7-5-7 5z"></path></svg><span>Saved</span></a>
       <a class="nav-account-link" href="/account/" aria-label="Create an account or sign in">Account</a>
       <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Menu">
         <span></span><span></span>
@@ -125,9 +128,12 @@
         </div>
       </header>
 
-      <div class="news-grid" id="news-grid">
-                <article class="news-card news-card--crypto news-card--with-image">
-          <a class="news-card__media" href="/articles/2026-12-09_argentine-trader-demands-refund-after-crypto-exchange-liquidates-60c425df7a/" aria-label="Read Argentine Trader Demands Refund After Crypto Exchange Liquidates Position Due to Payment Error">
+      <div class="news-grid digest" id="news-grid">
+                <section class="digest-day" aria-label="Dec 9, 2026">
+          <time class="digest-stamp" datetime="2026-12-09"><span class="digest-date">Dec 9, 2026</span><span class="digest-weekday">Wednesday</span></time>
+          <div>
+        <article class="news-card news-card--crypto news-card--with-image">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-12-09_argentine-trader-demands-refund-after-crypto-exchange-liquidates-60c425df7a/" aria-label="Read Argentine Trader Demands Refund After Crypto Exchange Liquidates Position Due to Payment Error">
             <img src="/assets/img/articles/2026-12-09_argentine-trader-demands-refund-after-crypto-exchange-liquidates-60c425df7a/preview-d89b74afd215.webp" alt="A figure balances on a tilted beam resting on a sphere." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -135,16 +141,22 @@
             <span class="news-card__type">NEWS</span>
             <time class="news-card__date" datetime="2026-12-09">December 9, 2026</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2026-12-09_argentine-trader-demands-refund-after-crypto-exchange-liquidates-60c425df7a/">Argentine Trader Demands Refund After Crypto Exchange Liquidates Position Due to Payment Error</a></h2>
           <p class="news-card__summary">Argentine trader Javier Caruso seeks a refund of 15,284.8809 USDT from LBank after his Bitcoin futures position was liquidated on July 10 due to payment errors he attributes to an undisclosed address-length limit.</p>
           <div class="news-card__foot">
-            <span>Presence Editorial</span>
+            <span hidden>Presence Editorial</span>
             <a class="digest-topic" href="/topics/payments/">Payments</a><span>4 min read</span>
           </div>
+          </div>
         </article>
-
+          </div>
+        </section>
+        <section class="digest-day" aria-label="Dec 7, 2026">
+          <time class="digest-stamp" datetime="2026-12-07"><span class="digest-date">Dec 7, 2026</span><span class="digest-weekday">Monday</span></time>
+          <div>
         <article class="news-card news-card--crypto news-card--with-image">
-          <a class="news-card__media" href="/articles/2026-12-07_bitmine-approaches-5-ethereum-supply-target-amid-market-volatilit-dccc55056d/" aria-label="Read Bitmine Approaches 5% Ethereum Supply Target Amid Market Volatility">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-12-07_bitmine-approaches-5-ethereum-supply-target-amid-market-volatilit-dccc55056d/" aria-label="Read Bitmine Approaches 5% Ethereum Supply Target Amid Market Volatility">
             <img src="/assets/img/articles/2026-12-07_bitmine-approaches-5-ethereum-supply-target-amid-market-volatilit-dccc55056d/preview-d348b5f3d6f5.webp" alt="A beam of light rises from a series of stepped towers." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -152,16 +164,22 @@
             <span class="news-card__type">NEWS</span>
             <time class="news-card__date" datetime="2026-12-07">December 7, 2026</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2026-12-07_bitmine-approaches-5-ethereum-supply-target-amid-market-volatilit-dccc55056d/">Bitmine Approaches 5% Ethereum Supply Target Amid Market Volatility</a></h2>
           <p class="news-card__summary">Bitmine Immersion Technologies increased its Ethereum holdings by 8,623 tokens last week, nearing a 5% supply target while navigating post-quantum cryptography concerns and market downturns.</p>
           <div class="news-card__foot">
-            <span>Presence Editorial</span>
+            <span hidden>Presence Editorial</span>
             <a class="digest-topic" href="/topics/ethereum/">Ethereum</a><span>4 min read</span>
           </div>
+          </div>
         </article>
-
+          </div>
+        </section>
+        <section class="digest-day" aria-label="Dec 6, 2026">
+          <time class="digest-stamp" datetime="2026-12-06"><span class="digest-date">Dec 6, 2026</span><span class="digest-weekday">Sunday</span></time>
+          <div>
         <article class="news-card news-card--crypto news-card--with-image">
-          <a class="news-card__media" href="/articles/2026-12-06_quantum-fears-shake-crypto-markets-more-than-banks-41eb8bf767/" aria-label="Read Quantum Fears Shake Crypto Markets More Than Banks">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-12-06_quantum-fears-shake-crypto-markets-more-than-banks-41eb8bf767/" aria-label="Read Quantum Fears Shake Crypto Markets More Than Banks">
             <img src="/assets/img/articles/2026-12-06_quantum-fears-shake-crypto-markets-more-than-banks-41eb8bf767/preview-ef9886791c52.webp" alt="A bright crescent emerges above a small figure at dusk." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -169,16 +187,22 @@
             <span class="news-card__type">NEWS</span>
             <time class="news-card__date" datetime="2026-12-06">December 6, 2026</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2026-12-06_quantum-fears-shake-crypto-markets-more-than-banks-41eb8bf767/">Quantum Fears Shake Crypto Markets More Than Banks</a></h2>
           <p class="news-card__summary">Executives warn that perceived quantum computing threats are driving Bitcoin&#x27;s decline while traditional banking systems face potentially greater long-term security risks.</p>
           <div class="news-card__foot">
-            <span>Presence Editorial</span>
+            <span hidden>Presence Editorial</span>
             <a class="digest-topic" href="/topics/bitcoin/">Bitcoin</a><span>4 min read</span>
           </div>
+          </div>
         </article>
-
+          </div>
+        </section>
+        <section class="digest-day" aria-label="Dec 5, 2026">
+          <time class="digest-stamp" datetime="2026-12-05"><span class="digest-date">Dec 5, 2026</span><span class="digest-weekday">Saturday</span></time>
+          <div>
         <article class="news-card news-card--crypto news-card--with-image">
-          <a class="news-card__media" href="/articles/2026-12-05_mark-cuban-trims-crypto-stakes-amid-utility-critique-0cce69b0cf/" aria-label="Read Mark Cuban Trims Crypto Stakes Amid Utility Critique">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-12-05_mark-cuban-trims-crypto-stakes-amid-utility-critique-0cce69b0cf/" aria-label="Read Mark Cuban Trims Crypto Stakes Amid Utility Critique">
             <img src="/assets/img/articles/2026-12-05_mark-cuban-trims-crypto-stakes-amid-utility-critique-0cce69b0cf/preview-6c322e6c3e82.webp" alt="An hourglass releases a thin stream of light." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -186,16 +210,22 @@
             <span class="news-card__type">NEWS</span>
             <time class="news-card__date" datetime="2026-12-05">December 5, 2026</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2026-12-05_mark-cuban-trims-crypto-stakes-amid-utility-critique-0cce69b0cf/">Mark Cuban Trims Crypto Stakes Amid Utility Critique</a></h2>
           <p class="news-card__summary">Billionaire Mark Cuban reduced his cryptocurrency holdings significantly, citing the industry&#x27;s failure to deliver meaningful consumer applications.</p>
           <div class="news-card__foot">
-            <span>Presence Editorial</span>
+            <span hidden>Presence Editorial</span>
             <span>4 min read</span>
           </div>
+          </div>
         </article>
-
+          </div>
+        </section>
+        <section class="digest-day" aria-label="Dec 2, 2026">
+          <time class="digest-stamp" datetime="2026-12-02"><span class="digest-date">Dec 2, 2026</span><span class="digest-weekday">Wednesday</span></time>
+          <div>
         <article class="news-card news-card--crypto news-card--with-image">
-          <a class="news-card__media" href="/articles/2026-12-02_putin-targets-crypto-taxation-as-russian-market-expands-6910854743/" aria-label="Read Putin Targets Crypto Taxation as Russian Market Expands">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-12-02_putin-targets-crypto-taxation-as-russian-market-expands-6910854743/" aria-label="Read Putin Targets Crypto Taxation as Russian Market Expands">
             <img src="/assets/img/articles/2026-12-02_putin-targets-crypto-taxation-as-russian-market-expands-6910854743/preview-18ecec674276.webp" alt="Light falls between the pillars of a monumental building." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -203,16 +233,22 @@
             <span class="news-card__type">NEWS</span>
             <time class="news-card__date" datetime="2026-12-02">December 2, 2026</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2026-12-02_putin-targets-crypto-taxation-as-russian-market-expands-6910854743/">Putin Targets Crypto Taxation as Russian Market Expands</a></h2>
           <p class="news-card__summary">President Putin estimates 3.7 trillion rubles in Russian crypto investments while new tax rules and trading restrictions take effect.</p>
           <div class="news-card__foot">
-            <span>Presence Editorial</span>
+            <span hidden>Presence Editorial</span>
             <a class="digest-topic" href="/topics/policy/">Policy</a><span>4 min read</span>
           </div>
+          </div>
         </article>
-
+          </div>
+        </section>
+        <section class="digest-day" aria-label="Dec 1, 2026">
+          <time class="digest-stamp" datetime="2026-12-01"><span class="digest-date">Dec 1, 2026</span><span class="digest-weekday">Tuesday</span></time>
+          <div>
         <article class="news-card news-card--crypto news-card--with-image">
-          <a class="news-card__media" href="/articles/2026-12-01_bitcoin-traders-seek-stability-above-62-200-amid-record-etf-outfl-3aeca330c3/" aria-label="Read Bitcoin Traders Seek Stability Above $62,200 Amid Record ETF Outflows">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-12-01_bitcoin-traders-seek-stability-above-62-200-amid-record-etf-outfl-3aeca330c3/" aria-label="Read Bitcoin Traders Seek Stability Above $62,200 Amid Record ETF Outflows">
             <img src="/assets/img/articles/2026-12-01_bitcoin-traders-seek-stability-above-62-200-amid-record-etf-outfl-3aeca330c3/preview-a34911d3ae94.webp" alt="A figure balances on a tilted beam resting on a sphere." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -220,16 +256,22 @@
             <span class="news-card__type">NEWS</span>
             <time class="news-card__date" datetime="2026-12-01">December 1, 2026</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2026-12-01_bitcoin-traders-seek-stability-above-62-200-amid-record-etf-outfl-3aeca330c3/">Bitcoin Traders Seek Stability Above $62,200 Amid Record ETF Outflows</a></h2>
           <p class="news-card__summary">Bitcoin traders target a close above $62,200 for stability following $5.78 billion in U.S. spot Bitcoin ETF outflows through late November.</p>
           <div class="news-card__foot">
-            <span>Presence Editorial</span>
+            <span hidden>Presence Editorial</span>
             <a class="digest-topic" href="/topics/bitcoin/">Bitcoin</a><span>4 min read</span>
           </div>
+          </div>
         </article>
-
+          </div>
+        </section>
+        <section class="digest-day" aria-label="Nov 30, 2026">
+          <time class="digest-stamp" datetime="2026-11-30"><span class="digest-date">Nov 30, 2026</span><span class="digest-weekday">Monday</span></time>
+          <div>
         <article class="news-card news-card--crypto news-card--with-image">
-          <a class="news-card__media" href="/articles/2026-11-30_hyperliquid-rally-etf-inclusion-and-buybacks-drive-price-surge-17660dabcb/" aria-label="Read Hyperliquid Rally: ETF Inclusion and Buybacks Drive Price Surge">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-11-30_hyperliquid-rally-etf-inclusion-and-buybacks-drive-price-surge-17660dabcb/" aria-label="Read Hyperliquid Rally: ETF Inclusion and Buybacks Drive Price Surge">
             <img src="/assets/img/articles/2026-11-30_hyperliquid-rally-etf-inclusion-and-buybacks-drive-price-surge-17660dabcb/preview-efb56bdfc9ad.webp" alt="A lone figure climbs a suspended staircase toward a bright sun." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -237,16 +279,22 @@
             <span class="news-card__type">NEWS</span>
             <time class="news-card__date" datetime="2026-11-30">November 30, 2026</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2026-11-30_hyperliquid-rally-etf-inclusion-and-buybacks-drive-price-surge-17660dabcb/">Hyperliquid Rally: ETF Inclusion and Buybacks Drive Price Surge</a></h2>
           <p class="news-card__summary">Hyperliquid&#x27;s price jumped over 7% as investors anticipate its inclusion in Franklin Templeton&#x27;s index ETF, supported by significant token buybacks.</p>
           <div class="news-card__foot">
-            <span>Presence Editorial</span>
+            <span hidden>Presence Editorial</span>
             <a class="digest-topic" href="/topics/defi/">DeFi</a><span>4 min read</span>
           </div>
+          </div>
         </article>
-
+          </div>
+        </section>
+        <section class="digest-day" aria-label="Nov 29, 2026">
+          <time class="digest-stamp" datetime="2026-11-29"><span class="digest-date">Nov 29, 2026</span><span class="digest-weekday">Sunday</span></time>
+          <div>
         <article class="news-card news-card--crypto news-card--with-image">
-          <a class="news-card__media" href="/articles/2026-11-29_tether-increases-bitdeer-stake-amid-revenue-surge-and-share-price-34bfcadfd8/" aria-label="Read Tether Increases Bitdeer Stake Amid Revenue Surge and Share Price Dip">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-11-29_tether-increases-bitdeer-stake-amid-revenue-surge-and-share-price-34bfcadfd8/" aria-label="Read Tether Increases Bitdeer Stake Amid Revenue Surge and Share Price Dip">
             <img src="/assets/img/articles/2026-11-29_tether-increases-bitdeer-stake-amid-revenue-surge-and-share-price-34bfcadfd8/preview-6534fc559906.webp" alt="A ribbon of light links two distant towers." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -254,16 +302,22 @@
             <span class="news-card__type">NEWS</span>
             <time class="news-card__date" datetime="2026-11-29">November 29, 2026</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2026-11-29_tether-increases-bitdeer-stake-amid-revenue-surge-and-share-price-34bfcadfd8/">Tether Increases Bitdeer Stake Amid Revenue Surge and Share Price Dip</a></h2>
           <p class="news-card__summary">Tether acquired $10 million in Bitdeer shares, raising its holding to 41.45 million as the mining firm reported record revenue but widened losses.</p>
           <div class="news-card__foot">
-            <span>Presence Editorial</span>
+            <span hidden>Presence Editorial</span>
             <a class="digest-topic" href="/topics/tether/">Tether</a><span>5 min read</span>
           </div>
+          </div>
         </article>
-
+          </div>
+        </section>
+        <section class="digest-day" aria-label="Nov 28, 2026">
+          <time class="digest-stamp" datetime="2026-11-28"><span class="digest-date">Nov 28, 2026</span><span class="digest-weekday">Saturday</span></time>
+          <div>
         <article class="news-card news-card--crypto news-card--with-image">
-          <a class="news-card__media" href="/articles/2026-11-28_bitcoin-etfs-hit-record-outflows-as-borrowers-slash-debt-6cad785c4f/" aria-label="Read Bitcoin ETFs Hit Record Outflows as Borrowers Slash Debt">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-11-28_bitcoin-etfs-hit-record-outflows-as-borrowers-slash-debt-6cad785c4f/" aria-label="Read Bitcoin ETFs Hit Record Outflows as Borrowers Slash Debt">
             <img src="/assets/img/articles/2026-11-28_bitcoin-etfs-hit-record-outflows-as-borrowers-slash-debt-6cad785c4f/preview-504f49656f21.webp" alt="An hourglass releases a thin stream of light." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -271,16 +325,22 @@
             <span class="news-card__type">NEWS</span>
             <time class="news-card__date" datetime="2026-11-28">November 28, 2026</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2026-11-28_bitcoin-etfs-hit-record-outflows-as-borrowers-slash-debt-6cad785c4f/">Bitcoin ETFs Hit Record Outflows as Borrowers Slash Debt</a></h2>
           <p class="news-card__summary">U.S. spot Bitcoin ETFs saw $5.39B in November withdrawals, driven by crypto borrowers selling assets to repay loans and avoid liquidations.</p>
           <div class="news-card__foot">
-            <span>Presence Editorial</span>
+            <span hidden>Presence Editorial</span>
             <a class="digest-topic" href="/topics/bitcoin/">Bitcoin</a><span>4 min read</span>
           </div>
+          </div>
         </article>
-
+          </div>
+        </section>
+        <section class="digest-day" aria-label="Nov 27, 2026">
+          <time class="digest-stamp" datetime="2026-11-27"><span class="digest-date">Nov 27, 2026</span><span class="digest-weekday">Friday</span></time>
+          <div>
         <article class="news-card news-card--crypto news-card--with-image">
-          <a class="news-card__media" href="/articles/2026-11-27_binance-recruits-capital-markets-experts-for-on-chain-ipo-expansi-1790b6a3e1/" aria-label="Read Binance Recruits Capital Markets Experts for On-Chain IPO Expansion">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-11-27_binance-recruits-capital-markets-experts-for-on-chain-ipo-expansi-1790b6a3e1/" aria-label="Read Binance Recruits Capital Markets Experts for On-Chain IPO Expansion">
             <img src="/assets/img/articles/2026-11-27_binance-recruits-capital-markets-experts-for-on-chain-ipo-expansi-1790b6a3e1/preview-58e67dff6033.webp" alt="Three silhouettes in contrasting colors look in the same direction." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -288,16 +348,22 @@
             <span class="news-card__type">NEWS</span>
             <time class="news-card__date" datetime="2026-11-27">November 27, 2026</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2026-11-27_binance-recruits-capital-markets-experts-for-on-chain-ipo-expansi-1790b6a3e1/">Binance Recruits Capital Markets Experts for On-Chain IPO Expansion</a></h2>
           <p class="news-card__summary">Binance is hiring equity specialists to build tokenized financial products that could support future on-chain initial public offerings.</p>
           <div class="news-card__foot">
-            <span>Presence Editorial</span>
+            <span hidden>Presence Editorial</span>
             <a class="digest-topic" href="/topics/binance/">Binance</a><span>4 min read</span>
           </div>
+          </div>
         </article>
-
+          </div>
+        </section>
+        <section class="digest-day" aria-label="Nov 22, 2026">
+          <time class="digest-stamp" datetime="2026-11-22"><span class="digest-date">Nov 22, 2026</span><span class="digest-weekday">Sunday</span></time>
+          <div>
         <article class="news-card news-card--crypto news-card--with-image">
-          <a class="news-card__media" href="/articles/2026-11-22_ethereum-surges-as-nft-market-hits-33m-weekly-high-c059ac5a33/" aria-label="Read Ethereum Surges as NFT Market Hits $33M Weekly High">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-11-22_ethereum-surges-as-nft-market-hits-33m-weekly-high-c059ac5a33/" aria-label="Read Ethereum Surges as NFT Market Hits $33M Weekly High">
             <img src="/assets/img/articles/2026-11-22_ethereum-surges-as-nft-market-hits-33m-weekly-high-c059ac5a33/preview-24beedeb32ab.webp" alt="A dandelion scatters luminous seeds across the sky." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -305,16 +371,22 @@
             <span class="news-card__type">NEWS</span>
             <time class="news-card__date" datetime="2026-11-22">November 22, 2026</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2026-11-22_ethereum-surges-as-nft-market-hits-33m-weekly-high-c059ac5a33/">Ethereum Surges as NFT Market Hits $33M Weekly High</a></h2>
           <p class="news-card__summary">NFT sales rose 3.88% to $33 million in seven days through Nov. 21, with Ethereum leading blockchains and a Bitcoin collectible fetching the week&#x27;s highest price.</p>
           <div class="news-card__foot">
-            <span>Presence Editorial</span>
+            <span hidden>Presence Editorial</span>
             <a class="digest-topic" href="/topics/ethereum/">Ethereum</a><span>5 min read</span>
           </div>
+          </div>
         </article>
-
+          </div>
+        </section>
+        <section class="digest-day" aria-label="Nov 21, 2026">
+          <time class="digest-stamp" datetime="2026-11-21"><span class="digest-date">Nov 21, 2026</span><span class="digest-weekday">Saturday</span></time>
+          <div>
         <article class="news-card news-card--crypto news-card--with-image">
-          <a class="news-card__media" href="/articles/2026-11-21_solana-retreats-amid-etf-inflow-reversal-8443798358/" aria-label="Read Solana Retreats Amid ETF Inflow Reversal">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-11-21_solana-retreats-amid-etf-inflow-reversal-8443798358/" aria-label="Read Solana Retreats Amid ETF Inflow Reversal">
             <img src="/assets/img/articles/2026-11-21_solana-retreats-amid-etf-inflow-reversal-8443798358/preview-381ae49fe191.webp" alt="A silhouette and its reflection meet over the surface of the water." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -322,16 +394,22 @@
             <span class="news-card__type">NEWS</span>
             <time class="news-card__date" datetime="2026-11-21">November 21, 2026</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2026-11-21_solana-retreats-amid-etf-inflow-reversal-8443798358/">Solana Retreats Amid ETF Inflow Reversal</a></h2>
           <p class="news-card__summary">Solana dropped 6.1% to $68.68 on Nov. 20, erasing recent gains despite a brief surge in U.S. spot ETF inflows earlier that week.</p>
           <div class="news-card__foot">
-            <span>Presence Editorial</span>
+            <span hidden>Presence Editorial</span>
             <a class="digest-topic" href="/topics/solana/">Solana</a><span>4 min read</span>
           </div>
+          </div>
         </article>
-
+          </div>
+        </section>
+        <section class="digest-day" aria-label="Nov 20, 2026">
+          <time class="digest-stamp" datetime="2026-11-20"><span class="digest-date">Nov 20, 2026</span><span class="digest-weekday">Friday</span></time>
+          <div>
         <article class="news-card news-card--crypto news-card--with-image">
-          <a class="news-card__media" href="/articles/2026-11-20_deribit-restarts-trading-following-scheduled-patch-and-market-dis-b4e4472b3a/" aria-label="Read Deribit Restarts Trading Following Scheduled Patch and Market Disruption">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-11-20_deribit-restarts-trading-following-scheduled-patch-and-market-dis-b4e4472b3a/" aria-label="Read Deribit Restarts Trading Following Scheduled Patch and Market Disruption">
             <img src="/assets/img/articles/2026-11-20_deribit-restarts-trading-following-scheduled-patch-and-market-dis-b4e4472b3a/preview-a20f1b78b81c.webp" alt="A luminous chip hovers above a patterned field." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -339,16 +417,22 @@
             <span class="news-card__type">NEWS</span>
             <time class="news-card__date" datetime="2026-11-20">November 20, 2026</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2026-11-20_deribit-restarts-trading-following-scheduled-patch-and-market-dis-b4e4472b3a/">Deribit Restarts Trading Following Scheduled Patch and Market Disruption</a></h2>
           <p class="news-card__summary">Deribit resumed trading on Nov. 20 after a scheduled security patch caused an outage affecting crypto perpetuals, equity-linked contracts, and transfers.</p>
           <div class="news-card__foot">
-            <span>Presence Editorial</span>
+            <span hidden>Presence Editorial</span>
             <a class="digest-topic" href="/topics/exchanges/">Exchanges</a><span>4 min read</span>
           </div>
+          </div>
         </article>
-
+          </div>
+        </section>
+        <section class="digest-day" aria-label="Nov 18, 2026">
+          <time class="digest-stamp" datetime="2026-11-18"><span class="digest-date">Nov 18, 2026</span><span class="digest-weekday">Wednesday</span></time>
+          <div>
         <article class="news-card news-card--crypto news-card--with-image">
-          <a class="news-card__media" href="/articles/2026-11-18_coinbase-unveils-chatgpt-trading-plugin-with-mandatory-user-appro-a8f2fcd0b0/" aria-label="Read Coinbase Unveils ChatGPT Trading Plugin with Mandatory User Approval">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-11-18_coinbase-unveils-chatgpt-trading-plugin-with-mandatory-user-appro-a8f2fcd0b0/" aria-label="Read Coinbase Unveils ChatGPT Trading Plugin with Mandatory User Approval">
             <img src="/assets/img/articles/2026-11-18_coinbase-unveils-chatgpt-trading-plugin-with-mandatory-user-appro-a8f2fcd0b0/preview-609fb5ca86bd.webp" alt="An illuminated constellation extends from a face in profile." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -356,16 +440,22 @@
             <span class="news-card__type">NEWS</span>
             <time class="news-card__date" datetime="2026-11-18">November 18, 2026</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2026-11-18_coinbase-unveils-chatgpt-trading-plugin-with-mandatory-user-appro-a8f2fcd0b0/">Coinbase Unveils ChatGPT Trading Plugin with Mandatory User Approval</a></h2>
           <p class="news-card__summary">Coinbase launched a ChatGPT plugin on Nov. 17 allowing US customers to trade stocks, crypto, and derivatives via conversation while requiring explicit approval for every order.</p>
           <div class="news-card__foot">
-            <span>Presence Editorial</span>
+            <span hidden>Presence Editorial</span>
             <a class="digest-topic" href="/topics/coinbase/">Coinbase</a><span>5 min read</span>
           </div>
+          </div>
         </article>
-
+          </div>
+        </section>
+        <section class="digest-day" aria-label="Nov 15, 2026">
+          <time class="digest-stamp" datetime="2026-11-15"><span class="digest-date">Nov 15, 2026</span><span class="digest-weekday">Sunday</span></time>
+          <div>
         <article class="news-card news-card--crypto news-card--with-image">
-          <a class="news-card__media" href="/articles/2026-11-15_house-oversight-committee-pushes-for-ban-on-official-prediction-m-8f47cbb730/" aria-label="Read House Oversight Committee Pushes for Ban on Official Prediction Market Trading">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-11-15_house-oversight-committee-pushes-for-ban-on-official-prediction-m-8f47cbb730/" aria-label="Read House Oversight Committee Pushes for Ban on Official Prediction Market Trading">
             <img src="/assets/img/articles/2026-11-15_house-oversight-committee-pushes-for-ban-on-official-prediction-m-8f47cbb730/preview-7e1910e73a48.webp" alt="Light falls between the pillars of a monumental building." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -373,16 +463,17 @@
             <span class="news-card__type">NEWS</span>
             <time class="news-card__date" datetime="2026-11-15">November 15, 2026</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2026-11-15_house-oversight-committee-pushes-for-ban-on-official-prediction-m-8f47cbb730/">House Oversight Committee Pushes for Ban on Official Prediction Market Trading</a></h2>
           <p class="news-card__summary">House Oversight Chair James Comer urges Congress to restrict or ban government officials from prediction markets following a review of 1,700 documents and recent insider trading cases.</p>
           <div class="news-card__foot">
-            <span>Presence Editorial</span>
+            <span hidden>Presence Editorial</span>
             <a class="digest-topic" href="/topics/prediction-markets/">Prediction markets</a><span>4 min read</span>
           </div>
+          </div>
         </article>
-
         <article class="news-card news-card--crypto news-card--with-image">
-          <a class="news-card__media" href="/articles/2026-11-15_crypto-etfs-face-1-53-billion-weekly-exodus-as-bitcoin-drains-lea-196f4f49e8/" aria-label="Read Crypto ETFs Face $1.53 Billion Weekly Exodus as Bitcoin Drains Lead">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-11-15_crypto-etfs-face-1-53-billion-weekly-exodus-as-bitcoin-drains-lea-196f4f49e8/" aria-label="Read Crypto ETFs Face $1.53 Billion Weekly Exodus as Bitcoin Drains Lead">
             <img src="/assets/img/articles/2026-11-15_crypto-etfs-face-1-53-billion-weekly-exodus-as-bitcoin-drains-lea-196f4f49e8/preview-4a6362874ad8.webp" alt="An hourglass releases a thin stream of light." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -390,16 +481,22 @@
             <span class="news-card__type">NEWS</span>
             <time class="news-card__date" datetime="2026-11-15">November 15, 2026</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2026-11-15_crypto-etfs-face-1-53-billion-weekly-exodus-as-bitcoin-drains-lea-196f4f49e8/">Crypto ETFs Face $1.53 Billion Weekly Exodus as Bitcoin Drains Lead</a></h2>
           <p class="news-card__summary">US crypto ETFs tracking Bitcoin, Ethereum, Solana, Hyperliquid and Zcash recorded a combined $1.53 billion in net outflows during the trading week of Nov. 9–13.</p>
           <div class="news-card__foot">
-            <span>Presence Editorial</span>
+            <span hidden>Presence Editorial</span>
             <a class="digest-topic" href="/topics/bitcoin/">Bitcoin</a><span>4 min read</span>
           </div>
+          </div>
         </article>
-
+          </div>
+        </section>
+        <section class="digest-day" aria-label="Nov 14, 2026">
+          <time class="digest-stamp" datetime="2026-11-14"><span class="digest-date">Nov 14, 2026</span><span class="digest-weekday">Saturday</span></time>
+          <div>
         <article class="news-card news-card--crypto news-card--with-image">
-          <a class="news-card__media" href="/articles/2026-11-14_fed-s-collins-warns-rate-hikes-may-be-needed-despite-housing-stra-2a31be4cce/" aria-label="Read Fed&#x27;s Collins Warns Rate Hikes May Be Needed Despite Housing Strain">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-11-14_fed-s-collins-warns-rate-hikes-may-be-needed-despite-housing-stra-2a31be4cce/" aria-label="Read Fed&#x27;s Collins Warns Rate Hikes May Be Needed Despite Housing Strain">
             <img src="/assets/img/articles/2026-11-14_fed-s-collins-warns-rate-hikes-may-be-needed-despite-housing-stra-2a31be4cce/preview-2b33d688612b.webp" alt="A figure balances on a tilted beam resting on a sphere." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -407,16 +504,22 @@
             <span class="news-card__type">NEWS</span>
             <time class="news-card__date" datetime="2026-11-14">November 14, 2026</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2026-11-14_fed-s-collins-warns-rate-hikes-may-be-needed-despite-housing-stra-2a31be4cce/">Fed&#x27;s Collins Warns Rate Hikes May Be Needed Despite Housing Strain</a></h2>
           <p class="news-card__summary">Federal Reserve President Susan Collins warns that higher interest rates may be necessary to control inflation, even as they make housing less affordable and weigh on crypto markets.</p>
           <div class="news-card__foot">
-            <span>Presence Editorial</span>
+            <span hidden>Presence Editorial</span>
             <span>4 min read</span>
           </div>
+          </div>
         </article>
-
+          </div>
+        </section>
+        <section class="digest-day" aria-label="Nov 13, 2026">
+          <time class="digest-stamp" datetime="2026-11-13"><span class="digest-date">Nov 13, 2026</span><span class="digest-weekday">Friday</span></time>
+          <div>
         <article class="news-card news-card--crypto news-card--with-image">
-          <a class="news-card__media" href="/articles/2026-11-13_jane-street-swaps-bitcoin-etfs-as-holdings-surge-9557fa6b6a/" aria-label="Read Jane Street Swaps Bitcoin ETFs as Holdings Surge">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-11-13_jane-street-swaps-bitcoin-etfs-as-holdings-surge-9557fa6b6a/" aria-label="Read Jane Street Swaps Bitcoin ETFs as Holdings Surge">
             <img src="/assets/img/articles/2026-11-13_jane-street-swaps-bitcoin-etfs-as-holdings-surge-9557fa6b6a/preview-fbcff26aa934.webp" alt="Colored spheres roll along parallel tracks, changing direction as they fall." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -424,16 +527,22 @@
             <span class="news-card__type">NEWS</span>
             <time class="news-card__date" datetime="2026-11-13">November 13, 2026</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2026-11-13_jane-street-swaps-bitcoin-etfs-as-holdings-surge-9557fa6b6a/">Jane Street Swaps Bitcoin ETFs as Holdings Surge</a></h2>
           <p class="news-card__summary">Jane Street boosted its Fidelity Bitcoin ETF stake to $509M while cutting BlackRock IBIT shares by nearly 19% in Q3 2026.</p>
           <div class="news-card__foot">
-            <span>Presence Editorial</span>
+            <span hidden>Presence Editorial</span>
             <a class="digest-topic" href="/topics/bitcoin/">Bitcoin</a><span>4 min read</span>
           </div>
+          </div>
         </article>
-
+          </div>
+        </section>
+        <section class="digest-day" aria-label="Nov 12, 2026">
+          <time class="digest-stamp" datetime="2026-11-12"><span class="digest-date">Nov 12, 2026</span><span class="digest-weekday">Thursday</span></time>
+          <div>
         <article class="news-card news-card--crypto news-card--with-image">
-          <a class="news-card__media" href="/articles/2026-11-12_israel-discount-bank-launches-crypto-trading-ahead-of-rivals-ca4c410a8c/" aria-label="Read Israel Discount Bank Launches Crypto Trading Ahead of Rivals">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-11-12_israel-discount-bank-launches-crypto-trading-ahead-of-rivals-ca4c410a8c/" aria-label="Read Israel Discount Bank Launches Crypto Trading Ahead of Rivals">
             <img src="/assets/img/articles/2026-11-12_israel-discount-bank-launches-crypto-trading-ahead-of-rivals-ca4c410a8c/preview-119b0267ea72.webp" alt="Light falls between the pillars of a monumental building." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -441,16 +550,22 @@
             <span class="news-card__type">NEWS</span>
             <time class="news-card__date" datetime="2026-11-12">November 12, 2026</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2026-11-12_israel-discount-bank-launches-crypto-trading-ahead-of-rivals-ca4c410a8c/">Israel Discount Bank Launches Crypto Trading Ahead of Rivals</a></h2>
           <p class="news-card__summary">Israel Discount Bank will let eligible adults trade Bitcoin and Ether via its app starting Nov. 26, waiving fees for six months while integrating tax handling.</p>
           <div class="news-card__foot">
-            <span>Presence Editorial</span>
+            <span hidden>Presence Editorial</span>
             <a class="digest-topic" href="/topics/bitcoin/">Bitcoin</a><span>4 min read</span>
           </div>
+          </div>
         </article>
-
+          </div>
+        </section>
+        <section class="digest-day" aria-label="Nov 9, 2026">
+          <time class="digest-stamp" datetime="2026-11-09"><span class="digest-date">Nov 9, 2026</span><span class="digest-weekday">Monday</span></time>
+          <div>
         <article class="news-card news-card--crypto news-card--with-image">
-          <a class="news-card__media" href="/articles/2026-11-09_bitcoin-struggles-near-76k-as-etf-outflows-mount-037761e0e1/" aria-label="Read Bitcoin Struggles Near $76K as ETF Outflows Mount">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-11-09_bitcoin-struggles-near-76k-as-etf-outflows-mount-037761e0e1/" aria-label="Read Bitcoin Struggles Near $76K as ETF Outflows Mount">
             <img src="/assets/img/articles/2026-11-09_bitcoin-struggles-near-76k-as-etf-outflows-mount-037761e0e1/preview-2af33f983daf.webp" alt="A small sailboat crosses rolling waves under a luminous sky." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -458,16 +573,22 @@
             <span class="news-card__type">NEWS</span>
             <time class="news-card__date" datetime="2026-11-09">November 9, 2026</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2026-11-09_bitcoin-struggles-near-76k-as-etf-outflows-mount-037761e0e1/">Bitcoin Struggles Near $76K as ETF Outflows Mount</a></h2>
           <p class="news-card__summary">Bitcoin trades near $76,000 on Nov. 7 despite weak momentum and significant U.S. spot ETF withdrawals totaling over $1.28 billion this week.</p>
           <div class="news-card__foot">
-            <span>Presence Editorial</span>
+            <span hidden>Presence Editorial</span>
             <a class="digest-topic" href="/topics/bitcoin/">Bitcoin</a><span>4 min read</span>
           </div>
+          </div>
         </article>
-
+          </div>
+        </section>
+        <section class="digest-day" aria-label="Nov 7, 2026">
+          <time class="digest-stamp" datetime="2026-11-07"><span class="digest-date">Nov 7, 2026</span><span class="digest-weekday">Saturday</span></time>
+          <div>
         <article class="news-card news-card--crypto news-card--with-image">
-          <a class="news-card__media" href="/articles/2026-11-07_nft-market-slips-as-courtyard-dominates-sales-despite-platform-sh-9141e1beda/" aria-label="Read NFT Market Slips as Courtyard Dominates Sales Despite Platform Shifts">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-11-07_nft-market-slips-as-courtyard-dominates-sales-despite-platform-sh-9141e1beda/" aria-label="Read NFT Market Slips as Courtyard Dominates Sales Despite Platform Shifts">
             <img src="/assets/img/articles/2026-11-07_nft-market-slips-as-courtyard-dominates-sales-despite-platform-sh-9141e1beda/preview-a8e28f4c7fec.webp" alt="A collector carries a bag of colorful spheres down a slope." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -475,16 +596,17 @@
             <span class="news-card__type">NEWS</span>
             <time class="news-card__date" datetime="2026-11-07">November 7, 2026</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2026-11-07_nft-market-slips-as-courtyard-dominates-sales-despite-platform-sh-9141e1beda/">NFT Market Slips as Courtyard Dominates Sales Despite Platform Shifts</a></h2>
           <p class="news-card__summary">Global NFT sales dropped 19.61% to $32.05 million over seven days, with Courtyard leading collections and Ethereum outperforming other chains.</p>
           <div class="news-card__foot">
-            <span>Presence Editorial</span>
+            <span hidden>Presence Editorial</span>
             <a class="digest-topic" href="/topics/nfts/">NFTs</a><span>4 min read</span>
           </div>
+          </div>
         </article>
-
         <article class="news-card news-card--crypto news-card--with-image">
-          <a class="news-card__media" href="/articles/2026-11-07_crypto-etfs-retreat-530m-amid-shift-to-hedging-strategies-61458e28af/" aria-label="Read Crypto ETFs Retreat $530M Amid Shift to Hedging Strategies">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-11-07_crypto-etfs-retreat-530m-amid-shift-to-hedging-strategies-61458e28af/" aria-label="Read Crypto ETFs Retreat $530M Amid Shift to Hedging Strategies">
             <img src="/assets/img/articles/2026-11-07_crypto-etfs-retreat-530m-amid-shift-to-hedging-strategies-61458e28af/preview-9de998f49a30.webp" alt="A lone figure shelters falling luminous droplets under an umbrella." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -492,16 +614,22 @@
             <span class="news-card__type">NEWS</span>
             <time class="news-card__date" datetime="2026-11-07">November 7, 2026</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2026-11-07_crypto-etfs-retreat-530m-amid-shift-to-hedging-strategies-61458e28af/">Crypto ETFs Retreat $530M Amid Shift to Hedging Strategies</a></h2>
           <p class="news-card__summary">U.S. crypto ETFs saw $530M outflows on Nov. 5, with AMINA Bank&#x27;s Andreja Cobeljic citing a shift toward hedging and institutional rotation as potential recovery signals.</p>
           <div class="news-card__foot">
-            <span>Presence Editorial</span>
+            <span hidden>Presence Editorial</span>
             <span>4 min read</span>
           </div>
+          </div>
         </article>
-
+          </div>
+        </section>
+        <section class="digest-day" aria-label="Nov 3, 2026">
+          <time class="digest-stamp" datetime="2026-11-03"><span class="digest-date">Nov 3, 2026</span><span class="digest-weekday">Tuesday</span></time>
+          <div>
         <article class="news-card news-card--crypto news-card--with-image">
-          <a class="news-card__media" href="/articles/2026-11-03_blackrock-ethereum-fund-sees-major-outflows-as-competitors-strugg-e22dfca7db/" aria-label="Read BlackRock Ethereum Fund Sees Major Outflows as Competitors Struggle">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-11-03_blackrock-ethereum-fund-sees-major-outflows-as-competitors-strugg-e22dfca7db/" aria-label="Read BlackRock Ethereum Fund Sees Major Outflows as Competitors Struggle">
             <img src="/assets/img/articles/2026-11-03_blackrock-ethereum-fund-sees-major-outflows-as-competitors-strugg-e22dfca7db/preview-b432d26c6179.webp" alt="Three figures in suits and a hand carrying a heavy bag." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -509,16 +637,22 @@
             <span class="news-card__type">NEWS</span>
             <time class="news-card__date" datetime="2026-11-03">November 3, 2026</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2026-11-03_blackrock-ethereum-fund-sees-major-outflows-as-competitors-strugg-e22dfca7db/">BlackRock Ethereum Fund Sees Major Outflows as Competitors Struggle</a></h2>
           <p class="news-card__summary">BlackRock&#x27;s ETHA fund recorded massive monthly withdrawals of over 580K ETH, accounting for the vast majority of net outflows across tracked Ethereum ETFs.</p>
           <div class="news-card__foot">
-            <span>Presence Editorial</span>
+            <span hidden>Presence Editorial</span>
             <a class="digest-topic" href="/topics/ethereum/">Ethereum</a><span>4 min read</span>
           </div>
+          </div>
         </article>
-
+          </div>
+        </section>
+        <section class="digest-day" aria-label="Nov 1, 2026">
+          <time class="digest-stamp" datetime="2026-11-01"><span class="digest-date">Nov 1, 2026</span><span class="digest-weekday">Sunday</span></time>
+          <div>
         <article class="news-card news-card--crypto news-card--with-image">
-          <a class="news-card__media" href="/articles/2026-11-01_bitcoin-etfs-net-440-8m-amid-binance-hack-fallout-1e42daf8e2/" aria-label="Read Bitcoin ETFs Net $440.8m Amid Binance Hack Fallout">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-11-01_bitcoin-etfs-net-440-8m-amid-binance-hack-fallout-1e42daf8e2/" aria-label="Read Bitcoin ETFs Net $440.8m Amid Binance Hack Fallout">
             <img src="/assets/img/articles/2026-11-01_bitcoin-etfs-net-440-8m-amid-binance-hack-fallout-1e42daf8e2/preview-9e32799a971a.webp" alt="A beam of light rises from a series of stepped towers." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -526,16 +660,22 @@
             <span class="news-card__type">NEWS</span>
             <time class="news-card__date" datetime="2026-11-01">November 1, 2026</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2026-11-01_bitcoin-etfs-net-440-8m-amid-binance-hack-fallout-1e42daf8e2/">Bitcoin ETFs Net $440.8m Amid Binance Hack Fallout</a></h2>
           <p class="news-card__summary">U.S. spot Bitcoin ETFs recorded $440.8 million in net inflows through Oct. 29, led by BlackRock&#x27;s IBIT, despite market volatility following a major Binance hack.</p>
           <div class="news-card__foot">
-            <span>Presence Editorial</span>
+            <span hidden>Presence Editorial</span>
             <a class="digest-topic" href="/topics/security/">Security</a><span>5 min read</span>
           </div>
+          </div>
         </article>
-
+          </div>
+        </section>
+        <section class="digest-day" aria-label="Oct 31, 2026">
+          <time class="digest-stamp" datetime="2026-10-31"><span class="digest-date">Oct 31, 2026</span><span class="digest-weekday">Saturday</span></time>
+          <div>
         <article class="news-card news-card--crypto news-card--with-image">
-          <a class="news-card__media" href="/articles/2026-10-31_bitcoin-etfs-face-largest-daily-outflow-since-june-66eb3059ba/" aria-label="Read Bitcoin ETFs Face Largest Daily Outflow Since June">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-10-31_bitcoin-etfs-face-largest-daily-outflow-since-june-66eb3059ba/" aria-label="Read Bitcoin ETFs Face Largest Daily Outflow Since June">
             <img src="/assets/img/articles/2026-10-31_bitcoin-etfs-face-largest-daily-outflow-since-june-66eb3059ba/preview-492aa6617e3d.webp" alt="Colored spheres roll along parallel tracks, changing direction as they fall." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -543,16 +683,17 @@
             <span class="news-card__type">NEWS</span>
             <time class="news-card__date" datetime="2026-10-31">October 31, 2026</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2026-10-31_bitcoin-etfs-face-largest-daily-outflow-since-june-66eb3059ba/">Bitcoin ETFs Face Largest Daily Outflow Since June</a></h2>
           <p class="news-card__summary">U.S. spot Bitcoin ETFs recorded $643.2 million in net outflows on Oct. 30, their largest daily withdrawal since June.</p>
           <div class="news-card__foot">
-            <span>Presence Editorial</span>
+            <span hidden>Presence Editorial</span>
             <a class="digest-topic" href="/topics/bitcoin/">Bitcoin</a><span>4 min read</span>
           </div>
+          </div>
         </article>
-
         <article class="news-card news-card--crypto news-card--with-image">
-          <a class="news-card__media" href="/articles/2026-10-31_tether-q3-profit-surges-as-reserve-buffer-grows-nearly-twice-5f16c747c6/" aria-label="Read Tether Q3 Profit Surges as Reserve Buffer Grows Nearly Twice">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-10-31_tether-q3-profit-surges-as-reserve-buffer-grows-nearly-twice-5f16c747c6/" aria-label="Read Tether Q3 Profit Surges as Reserve Buffer Grows Nearly Twice">
             <img src="/assets/img/articles/2026-10-31_tether-q3-profit-surges-as-reserve-buffer-grows-nearly-twice-5f16c747c6/preview-8c35310ae3d7.webp" alt="A green shoot unfurls between colorful hills." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -560,16 +701,22 @@
             <span class="news-card__type">NEWS</span>
             <time class="news-card__date" datetime="2026-10-31">October 31, 2026</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2026-10-31_tether-q3-profit-surges-as-reserve-buffer-grows-nearly-twice-5f16c747c6/">Tether Q3 Profit Surges as Reserve Buffer Grows Nearly Twice</a></h2>
           <p class="news-card__summary">Tether reported $1.5B third-quarter profit while rebuilding excess reserves to nearly $8B, driven by Treasury yields and stable token issuance.</p>
           <div class="news-card__foot">
-            <span>Presence Editorial</span>
+            <span hidden>Presence Editorial</span>
             <a class="digest-topic" href="/topics/tether/">Tether</a><span>4 min read</span>
           </div>
+          </div>
         </article>
-
+          </div>
+        </section>
+        <section class="digest-day" aria-label="Oct 28, 2026">
+          <time class="digest-stamp" datetime="2026-10-28"><span class="digest-date">Oct 28, 2026</span><span class="digest-weekday">Wednesday</span></time>
+          <div>
         <article class="news-card news-card--crypto news-card--with-image">
-          <a class="news-card__media" href="/articles/2026-10-28_redotpay-eyes-year-end-us-ipo-filing-with-5b-valuation-talks-65afd4c1c1/" aria-label="Read RedotPay Eyes Year-End US IPO Filing with $5B Valuation Talks">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-10-28_redotpay-eyes-year-end-us-ipo-filing-with-5b-valuation-talks-65afd4c1c1/" aria-label="Read RedotPay Eyes Year-End US IPO Filing with $5B Valuation Talks">
             <img src="/assets/img/articles/2026-10-28_redotpay-eyes-year-end-us-ipo-filing-with-5b-valuation-talks-65afd4c1c1/preview-1314e2459a05.webp" alt="Luminous doorways recede into the distance in front of a traveler." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -577,16 +724,22 @@
             <span class="news-card__type">NEWS</span>
             <time class="news-card__date" datetime="2026-10-28">October 28, 2026</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2026-10-28_redotpay-eyes-year-end-us-ipo-filing-with-5b-valuation-talks-65afd4c1c1/">RedotPay Eyes Year-End US IPO Filing with $5B Valuation Talks</a></h2>
           <p class="news-card__summary">Hong Kong-based RedotPay is considering a confidential U.S. IPO filing by year-end, with potential valuation talks reaching up to $5 billion, amid ongoing legal disputes.</p>
           <div class="news-card__foot">
-            <span>Presence Editorial</span>
+            <span hidden>Presence Editorial</span>
             <span>4 min read</span>
           </div>
+          </div>
         </article>
-
+          </div>
+        </section>
+        <section class="digest-day" aria-label="Oct 24, 2026">
+          <time class="digest-stamp" datetime="2026-10-24"><span class="digest-date">Oct 24, 2026</span><span class="digest-weekday">Saturday</span></time>
+          <div>
         <article class="news-card news-card--crypto news-card--with-image">
-          <a class="news-card__media" href="/articles/2026-10-24_cftc-monitors-prediction-markets-ahead-of-2026-midterms-56418a1a9a/" aria-label="Read CFTC Monitors Prediction Markets Ahead of 2026 Midterms">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-10-24_cftc-monitors-prediction-markets-ahead-of-2026-midterms-56418a1a9a/" aria-label="Read CFTC Monitors Prediction Markets Ahead of 2026 Midterms">
             <img src="/assets/img/articles/2026-10-24_cftc-monitors-prediction-markets-ahead-of-2026-midterms-56418a1a9a/thumbnail-d3ed210d2fd6.webp" alt="A figure on the shore watches a lighthouse beam sweep across the water at sunset." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -594,16 +747,22 @@
             <span class="news-card__type">NEWS</span>
             <time class="news-card__date" datetime="2026-10-24">October 24, 2026</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2026-10-24_cftc-monitors-prediction-markets-ahead-of-2026-midterms-56418a1a9a/">CFTC Monitors Prediction Markets Ahead of 2026 Midterms</a></h2>
           <p class="news-card__summary">The CFTC is monitoring prediction markets for manipulation ahead of the 2026 U.S. midterms, per reporting on Chairman Michael Selig&#x27;s interview; Dune research separately shows $250 million in combined open interest as of Oct. 18.</p>
           <div class="news-card__foot">
-            <span>Presence Editorial</span>
+            <span hidden>Presence Editorial</span>
             <a class="digest-topic" href="/topics/prediction-markets/">Prediction markets</a><span>5 min read</span>
           </div>
+          </div>
         </article>
-
+          </div>
+        </section>
+        <section class="digest-day" aria-label="Oct 19, 2026">
+          <time class="digest-stamp" datetime="2026-10-19"><span class="digest-date">Oct 19, 2026</span><span class="digest-weekday">Monday</span></time>
+          <div>
         <article class="news-card news-card--crypto news-card--with-image">
-          <a class="news-card__media" href="/articles/2026-10-19_multicoin-capital-doubles-down-on-hype-amid-crypto-focus-88b2bc6a29/" aria-label="Read HYPE Leads Multicoin&#x27;s Hedge Fund as Firm Maintains Crypto Focus">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-10-19_multicoin-capital-doubles-down-on-hype-amid-crypto-focus-88b2bc6a29/" aria-label="Read HYPE Leads Multicoin&#x27;s Hedge Fund as Firm Maintains Crypto Focus">
             <img src="/assets/img/articles/2026-10-19_multicoin-capital-doubles-down-on-hype-amid-crypto-focus-88b2bc6a29/preview-0e2d548f2bd5.webp" alt="A lone figure climbs a suspended staircase toward a bright sun." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -611,16 +770,22 @@
             <span class="news-card__type">NEWS</span>
             <time class="news-card__date" datetime="2026-10-19">October 19, 2026</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2026-10-19_multicoin-capital-doubles-down-on-hype-amid-crypto-focus-88b2bc6a29/">HYPE Leads Multicoin&#x27;s Hedge Fund as Firm Maintains Crypto Focus</a></h2>
           <p class="news-card__summary">Multicoin identifies HYPE as its largest hedge-fund holding while retaining its crypto focus. Earlier forecasts and wallet transfers leave the position&#x27;s size undisclosed.</p>
           <div class="news-card__foot">
-            <span>Presence Editorial</span>
+            <span hidden>Presence Editorial</span>
             <span>4 min read</span>
           </div>
+          </div>
         </article>
-
+          </div>
+        </section>
+        <section class="digest-day" aria-label="Oct 17, 2026">
+          <time class="digest-stamp" datetime="2026-10-17"><span class="digest-date">Oct 17, 2026</span><span class="digest-weekday">Saturday</span></time>
+          <div>
         <article class="news-card news-card--crypto news-card--with-image">
-          <a class="news-card__media" href="/articles/2026-10-17_dogecoin-price-drops-below-analyst-s-support-level-despite-whale-2fd0aaa8f0/" aria-label="Read Dogecoin Price Drops Below Analyst’s Support Level Despite Whale Buys">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-10-17_dogecoin-price-drops-below-analyst-s-support-level-despite-whale-2fd0aaa8f0/" aria-label="Read Dogecoin Price Drops Below Analyst’s Support Level Despite Whale Buys">
             <img src="/assets/img/articles/2026-10-17_dogecoin-price-drops-below-analyst-s-support-level-despite-whale-2fd0aaa8f0/preview-5be72c58e648.webp" alt="A red sphere slips through a crack between two opposing cliffs." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -628,16 +793,22 @@
             <span class="news-card__type">NEWS</span>
             <time class="news-card__date" datetime="2026-10-17">October 17, 2026</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2026-10-17_dogecoin-price-drops-below-analyst-s-support-level-despite-whale-2fd0aaa8f0/">Dogecoin Price Drops Below Analyst’s Support Level Despite Whale Buys</a></h2>
           <p class="news-card__summary">Dogecoin&#x27;s price fell below $0.081, despite whale purchases of 600 million DOGE, as analysts identify potential recovery signals.</p>
           <div class="news-card__foot">
-            <span>Presence Editorial</span>
+            <span hidden>Presence Editorial</span>
             <span>2 min read</span>
           </div>
+          </div>
         </article>
-
+          </div>
+        </section>
+        <section class="digest-day" aria-label="Oct 14, 2026">
+          <time class="digest-stamp" datetime="2026-10-14"><span class="digest-date">Oct 14, 2026</span><span class="digest-weekday">Wednesday</span></time>
+          <div>
         <article class="news-card news-card--crypto news-card--with-image">
-          <a class="news-card__media" href="/articles/2026-10-14_perpetuals-plans-tokenized-us-stocks-under-sec-innovation-exempti-4b583546d4/" aria-label="Read Perpetuals Aims to Offer Tokenized U.S. Stocks via SEC Innovation Exemption">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-10-14_perpetuals-plans-tokenized-us-stocks-under-sec-innovation-exempti-4b583546d4/" aria-label="Read Perpetuals Aims to Offer Tokenized U.S. Stocks via SEC Innovation Exemption">
             <img src="/assets/img/articles/2026-10-14_perpetuals-plans-tokenized-us-stocks-under-sec-innovation-exempti-4b583546d4/preview-efb2b161cc07.webp" alt="Luminous doorways recede into the distance in front of a traveler." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -645,16 +816,22 @@
             <span class="news-card__type">NEWS</span>
             <time class="news-card__date" datetime="2026-10-14">October 14, 2026</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2026-10-14_perpetuals-plans-tokenized-us-stocks-under-sec-innovation-exempti-4b583546d4/">Perpetuals Aims to Offer Tokenized U.S. Stocks via SEC Innovation Exemption</a></h2>
           <p class="news-card__summary">Perpetuals outlined a conditional U.S. stock-token offering with shareholder rights, a 30-day venue notice period and exchange-halt requirements.</p>
           <div class="news-card__foot">
-            <span>Presence Editorial</span>
+            <span hidden>Presence Editorial</span>
             <a class="digest-topic" href="/topics/tokenization/">Tokenization</a><span>2 min read</span>
           </div>
+          </div>
         </article>
-
+          </div>
+        </section>
+        <section class="digest-day" aria-label="Oct 8, 2026">
+          <time class="digest-stamp" datetime="2026-10-08"><span class="digest-date">Oct 8, 2026</span><span class="digest-weekday">Thursday</span></time>
+          <div>
         <article class="news-card news-card--crypto news-card--with-image">
-          <a class="news-card__media" href="/articles/2026-10-08_orca-loopscale-formation/" aria-label="Read Orca and Loopscale Merge Into Formation, Betting on a New Model for Onchain Capital Markets">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-10-08_orca-loopscale-formation/" aria-label="Read Orca and Loopscale Merge Into Formation, Betting on a New Model for Onchain Capital Markets">
             <img src="/assets/img/articles/2026-10-08_orca-loopscale-formation/preview-a6745ac57b54.webp" alt="A figure crosses a narrow bridge between two steep cliffs." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -662,16 +839,22 @@
             <span class="news-card__type">NEWS</span>
             <time class="news-card__date" datetime="2026-10-08">October 8, 2026</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2026-10-08_orca-loopscale-formation/">Orca and Loopscale Merge Into Formation, Betting on a New Model for Onchain Capital Markets</a></h2>
           <p class="news-card__summary">Orca and Loopscale combine as Formation, bringing Solana trading, credit and investment vault infrastructure under one organization.</p>
           <div class="news-card__foot">
-            <span>Presence Editorial</span>
+            <span hidden>Presence Editorial</span>
             <a class="digest-topic" href="/topics/solana/">Solana</a><span>11 min read</span>
           </div>
+          </div>
         </article>
-
+          </div>
+        </section>
+        <section class="digest-day" aria-label="Dec 8, 2021">
+          <time class="digest-stamp" datetime="2021-12-08"><span class="digest-date">Dec 8, 2021</span><span class="digest-weekday">Wednesday</span></time>
+          <div>
         <article class="news-card news-card--companies news-card--with-image">
-          <a class="news-card__media" href="/articles/2021-12-08_equity-compensation-in-tech/" aria-label="Read Treating Employee Equity as an Investment, Not a Windfall">
+          <a class="news-card__media" tabindex="-1" href="/articles/2021-12-08_equity-compensation-in-tech/" aria-label="Read Treating Employee Equity as an Investment, Not a Windfall">
             <img src="/assets/img/articles/2021-12-08_equity-compensation-in-tech/preview-03d77f1439c6.webp" alt="A figure balances on a tilted beam resting on a sphere." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -679,16 +862,22 @@
             <span class="news-card__type">ARTICLE</span>
             <time class="news-card__date" datetime="2021-12-08">December 8, 2021</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2021-12-08_equity-compensation-in-tech/">Treating Employee Equity as an Investment, Not a Windfall</a></h2>
           <p class="news-card__summary">Smart equity management strategies for employees with RSUs or stock options, a future-forward vision for companies, and a wish-list for builders.</p>
           <div class="news-card__foot">
             <span>Niya Dragova</span>
             <span>17 min read</span>
           </div>
+          </div>
         </article>
-
+          </div>
+        </section>
+        <section class="digest-day" aria-label="Jun 15, 2021">
+          <time class="digest-stamp" datetime="2021-06-15"><span class="digest-date">Jun 15, 2021</span><span class="digest-weekday">Tuesday</span></time>
+          <div>
         <article class="news-card news-card--companies news-card--with-image">
-          <a class="news-card__media" href="/articles/2021-06-15_speculation-is-necessary-governments-can-help/" aria-label="Read Channeling Speculation Toward Productive Investment">
+          <a class="news-card__media" tabindex="-1" href="/articles/2021-06-15_speculation-is-necessary-governments-can-help/" aria-label="Read Channeling Speculation Toward Productive Investment">
             <img src="/assets/img/articles/2021-06-15_speculation-is-necessary-governments-can-help/preview-20f6d70fb0d4.webp" alt="A beam of light rises from a series of stepped towers." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -696,16 +885,17 @@
             <span class="news-card__type">ARTICLE</span>
             <time class="news-card__date" datetime="2021-06-15">June 15, 2021</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2021-06-15_speculation-is-necessary-governments-can-help/">Channeling Speculation Toward Productive Investment</a></h2>
           <p class="news-card__summary">Instead of trying to eradicate speculative manias, we should channel investors’ innate affinity for speculation into productive ventures.</p>
           <div class="news-card__foot">
             <span>Jamie Catherwood</span>
             <span>19 min read</span>
           </div>
+          </div>
         </article>
-
         <article class="news-card news-card--companies news-card--with-image">
-          <a class="news-card__media" href="/articles/2021-06-15_the-new-market-momentum-reading-the-technical-indicators/" aria-label="Read Using Technical Indicators to Read Shifts in Market Momentum">
+          <a class="news-card__media" tabindex="-1" href="/articles/2021-06-15_the-new-market-momentum-reading-the-technical-indicators/" aria-label="Read Using Technical Indicators to Read Shifts in Market Momentum">
             <img src="/assets/img/articles/2021-06-15_the-new-market-momentum-reading-the-technical-indicators/preview-cb68beb9b8af.webp" alt="A small sailboat crosses rolling waves under a luminous sky." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -713,13 +903,17 @@
             <span class="news-card__type">ARTICLE</span>
             <time class="news-card__date" datetime="2021-06-15">June 15, 2021</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2021-06-15_the-new-market-momentum-reading-the-technical-indicators/">Using Technical Indicators to Read Shifts in Market Momentum</a></h2>
           <p class="news-card__summary">Given the emergence of new forms of unpredictability, mathematical indicators that can isolate breakouts and trend shifts are crucial.</p>
           <div class="news-card__foot">
             <span>Katie Stockton</span>
             <span>7 min read</span>
           </div>
+          </div>
         </article>
+          </div>
+        </section>
       </div>
       <p class="news-empty" id="news-empty" hidden>No news in this section yet.</p>
       <noscript><p class="news-empty">All stories are shown above. Enable JavaScript to filter the archive.</p></noscript>
@@ -791,7 +985,7 @@
   </div>
 </footer>
 
-<script src="/assets/js/site.js?v=85ed92a2494815ae"></script>
-<script src="/assets/js/news.js?v=3128f188d7d4c29d"></script>
+<script src="/assets/js/site.js?v=1660926ecd8a5020"></script>
+<script src="/assets/js/news.js?v=53b1a39deb07c73e"></script>
 </body>
 </html>

@@ -8,9 +8,11 @@
 <title>DeFi — PRESENCE</title>
 <meta name="description" content="Explore Presence reporting, interviews and analysis on DeFi.">
 <link rel="icon" href="/assets/img/presence-icon.png" type="image/png">
-<link rel="stylesheet" href="/assets/css/fonts.css?v=ab6db16dd132ea99">
-<link rel="stylesheet" href="/assets/css/site.css?v=ef7228537b64eea7">
+<link rel="stylesheet" href="/assets/css/fonts.css?v=9d78bb5fd5cd28b2">
+<link rel="stylesheet" href="/assets/css/site.css?v=422c7a97252fddfc">
 <template data-presence-slot="SEO:START"></template>
+<link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="canonical" href="https://presence.news/topics/defi/">
 <link rel="alternate" type="application/rss+xml" title="PRESENCE RSS" href="https://presence.news/feed.xml">
 <meta name="robots" content="max-image-preview:large">
@@ -101,6 +103,7 @@
     </nav>
     <div class="nav__cta">
       <a class="nav-search-link" href="/search/">Search</a>
+      <a class="nav-saved" href="/saved/" title="Saved stories and reading progress" aria-label="Saved"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v17l-7-5-7 5z"></path></svg><span>Saved</span></a>
       <a class="nav-account-link" href="/account/" aria-label="Create an account or sign in">Account</a>
       <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Menu">
         <span></span><span></span>
@@ -125,9 +128,12 @@
         </div>
       </header>
 
-      <div class="news-grid" id="news-grid">
-                <article class="news-card news-card--crypto news-card--with-image">
-          <a class="news-card__media" href="/articles/2026-12-09_tether-to-invest-in-ethena-labs-for-stablecoin-expansion-7e4250748e/" aria-label="Read Tether to Invest in Ethena Labs for Stablecoin Expansion">
+      <div class="news-grid digest" id="news-grid">
+                <section class="digest-day" aria-label="Dec 9, 2026">
+          <time class="digest-stamp" datetime="2026-12-09"><span class="digest-date">Dec 9, 2026</span><span class="digest-weekday">Wednesday</span></time>
+          <div>
+        <article class="news-card news-card--crypto news-card--with-image">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-12-09_tether-to-invest-in-ethena-labs-for-stablecoin-expansion-7e4250748e/" aria-label="Read Tether to Invest in Ethena Labs for Stablecoin Expansion">
             <img src="/assets/img/articles/2026-12-09_tether-to-invest-in-ethena-labs-for-stablecoin-expansion-7e4250748e/preview-0fbb20594c01.webp" alt="A bright seed floats between two outstretched hands." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -135,16 +141,22 @@
             <span class="news-card__type">NEWS</span>
             <time class="news-card__date" datetime="2026-12-09">December 9, 2026</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2026-12-09_tether-to-invest-in-ethena-labs-for-stablecoin-expansion-7e4250748e/">Tether to Invest in Ethena Labs for Stablecoin Expansion</a></h2>
           <p class="news-card__summary">Tether announced an undisclosed strategic investment in Ethena Labs to deploy USDT and USAT across decentralized finance, aiming to expand stablecoin adoption.</p>
           <div class="news-card__foot">
-            <span>Presence Editorial</span>
+            <span hidden>Presence Editorial</span>
             <a class="digest-topic" href="/topics/stablecoins/">Stablecoins</a><span>4 min read</span>
           </div>
+          </div>
         </article>
-
+          </div>
+        </section>
+        <section class="digest-day" aria-label="Dec 5, 2026">
+          <time class="digest-stamp" datetime="2026-12-05"><span class="digest-date">Dec 5, 2026</span><span class="digest-weekday">Saturday</span></time>
+          <div>
         <article class="news-card news-card--crypto news-card--with-image">
-          <a class="news-card__media" href="/articles/2026-12-05_maverick-protocol-hit-by-suspected-180k-exploit-across-ethereum-a-7407e8a966/" aria-label="Read Maverick Protocol Hit by Suspected $180K Exploit Across Ethereum and BNB">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-12-05_maverick-protocol-hit-by-suspected-180k-exploit-across-ethereum-a-7407e8a966/" aria-label="Read Maverick Protocol Hit by Suspected $180K Exploit Across Ethereum and BNB">
             <img src="/assets/img/articles/2026-12-05_maverick-protocol-hit-by-suspected-180k-exploit-across-ethereum-a-7407e8a966/preview-ec9026a37479.webp" alt="A floating mask hangs in front of a faceless silhouette." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -152,16 +164,22 @@
             <span class="news-card__type">NEWS</span>
             <time class="news-card__date" datetime="2026-12-05">December 5, 2026</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2026-12-05_maverick-protocol-hit-by-suspected-180k-exploit-across-ethereum-a-7407e8a966/">Maverick Protocol Hit by Suspected $180K Exploit Across Ethereum and BNB</a></h2>
           <p class="news-card__summary">Decentralized finance platform Maverick Protocol reportedly suffered a security exploit involving approximately $180,000 in losses across Ethereum and BNB Smart Chain.</p>
           <div class="news-card__foot">
-            <span>Presence Editorial</span>
+            <span hidden>Presence Editorial</span>
             <a class="digest-topic" href="/topics/security/">Security</a><span>4 min read</span>
           </div>
+          </div>
         </article>
-
+          </div>
+        </section>
+        <section class="digest-day" aria-label="Nov 30, 2026">
+          <time class="digest-stamp" datetime="2026-11-30"><span class="digest-date">Nov 30, 2026</span><span class="digest-weekday">Monday</span></time>
+          <div>
         <article class="news-card news-card--crypto news-card--with-image">
-          <a class="news-card__media" href="/articles/2026-11-30_hyperliquid-rally-etf-inclusion-and-buybacks-drive-price-surge-17660dabcb/" aria-label="Read Hyperliquid Rally: ETF Inclusion and Buybacks Drive Price Surge">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-11-30_hyperliquid-rally-etf-inclusion-and-buybacks-drive-price-surge-17660dabcb/" aria-label="Read Hyperliquid Rally: ETF Inclusion and Buybacks Drive Price Surge">
             <img src="/assets/img/articles/2026-11-30_hyperliquid-rally-etf-inclusion-and-buybacks-drive-price-surge-17660dabcb/preview-efb56bdfc9ad.webp" alt="A lone figure climbs a suspended staircase toward a bright sun." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -169,16 +187,22 @@
             <span class="news-card__type">NEWS</span>
             <time class="news-card__date" datetime="2026-11-30">November 30, 2026</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2026-11-30_hyperliquid-rally-etf-inclusion-and-buybacks-drive-price-surge-17660dabcb/">Hyperliquid Rally: ETF Inclusion and Buybacks Drive Price Surge</a></h2>
           <p class="news-card__summary">Hyperliquid&#x27;s price jumped over 7% as investors anticipate its inclusion in Franklin Templeton&#x27;s index ETF, supported by significant token buybacks.</p>
           <div class="news-card__foot">
-            <span>Presence Editorial</span>
+            <span hidden>Presence Editorial</span>
             <a class="digest-topic" href="/topics/markets/">Markets</a><span>4 min read</span>
           </div>
+          </div>
         </article>
-
+          </div>
+        </section>
+        <section class="digest-day" aria-label="Nov 15, 2026">
+          <time class="digest-stamp" datetime="2026-11-15"><span class="digest-date">Nov 15, 2026</span><span class="digest-weekday">Sunday</span></time>
+          <div>
         <article class="news-card news-card--crypto news-card--with-image">
-          <a class="news-card__media" href="/articles/2026-11-15_crypto-etfs-face-1-53-billion-weekly-exodus-as-bitcoin-drains-lea-196f4f49e8/" aria-label="Read Crypto ETFs Face $1.53 Billion Weekly Exodus as Bitcoin Drains Lead">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-11-15_crypto-etfs-face-1-53-billion-weekly-exodus-as-bitcoin-drains-lea-196f4f49e8/" aria-label="Read Crypto ETFs Face $1.53 Billion Weekly Exodus as Bitcoin Drains Lead">
             <img src="/assets/img/articles/2026-11-15_crypto-etfs-face-1-53-billion-weekly-exodus-as-bitcoin-drains-lea-196f4f49e8/preview-4a6362874ad8.webp" alt="An hourglass releases a thin stream of light." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -186,16 +210,22 @@
             <span class="news-card__type">NEWS</span>
             <time class="news-card__date" datetime="2026-11-15">November 15, 2026</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2026-11-15_crypto-etfs-face-1-53-billion-weekly-exodus-as-bitcoin-drains-lea-196f4f49e8/">Crypto ETFs Face $1.53 Billion Weekly Exodus as Bitcoin Drains Lead</a></h2>
           <p class="news-card__summary">US crypto ETFs tracking Bitcoin, Ethereum, Solana, Hyperliquid and Zcash recorded a combined $1.53 billion in net outflows during the trading week of Nov. 9–13.</p>
           <div class="news-card__foot">
-            <span>Presence Editorial</span>
+            <span hidden>Presence Editorial</span>
             <a class="digest-topic" href="/topics/bitcoin/">Bitcoin</a><span>4 min read</span>
           </div>
+          </div>
         </article>
-
+          </div>
+        </section>
+        <section class="digest-day" aria-label="Nov 10, 2026">
+          <time class="digest-stamp" datetime="2026-11-10"><span class="digest-date">Nov 10, 2026</span><span class="digest-weekday">Tuesday</span></time>
+          <div>
         <article class="news-card news-card--crypto news-card--with-image">
-          <a class="news-card__media" href="/articles/2026-11-10_tron-hits-413-million-accounts-amid-mixed-defi-performance-58641e5f0d/" aria-label="Read TRON Hits 413 Million Accounts Amid Mixed DeFi Performance">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-11-10_tron-hits-413-million-accounts-amid-mixed-defi-performance-58641e5f0d/" aria-label="Read TRON Hits 413 Million Accounts Amid Mixed DeFi Performance">
             <img src="/assets/img/articles/2026-11-10_tron-hits-413-million-accounts-amid-mixed-defi-performance-58641e5f0d/preview-d73eecfb69f7.webp" alt="A web of illuminated spheres connects distant points in the dark." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -203,16 +233,22 @@
             <span class="news-card__type">NEWS</span>
             <time class="news-card__date" datetime="2026-11-10">November 10, 2026</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2026-11-10_tron-hits-413-million-accounts-amid-mixed-defi-performance-58641e5f0d/">TRON Hits 413 Million Accounts Amid Mixed DeFi Performance</a></h2>
           <p class="news-card__summary">TRON surpassed 413 million total accounts on November 8, averaging 4.52 million daily active addresses and $24.86 billion in USDT transfers while DeFi TVL fell to $4.96 billion.</p>
           <div class="news-card__foot">
-            <span>Presence Editorial</span>
+            <span hidden>Presence Editorial</span>
             <a class="digest-topic" href="/topics/tether/">Tether</a><span>4 min read</span>
           </div>
+          </div>
         </article>
-
+          </div>
+        </section>
+        <section class="digest-day" aria-label="Oct 16, 2026">
+          <time class="digest-stamp" datetime="2026-10-16"><span class="digest-date">Oct 16, 2026</span><span class="digest-weekday">Friday</span></time>
+          <div>
         <article class="news-card news-card--crypto news-card--with-image">
-          <a class="news-card__media" href="/articles/2026-10-16_tesla-crypto-futures-drop-after-roadster-presentation-d6e2d8f9d4/" aria-label="Read Tesla Crypto Futures Drop After Roadster Presentation">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-10-16_tesla-crypto-futures-drop-after-roadster-presentation-d6e2d8f9d4/" aria-label="Read Tesla Crypto Futures Drop After Roadster Presentation">
             <img src="/assets/img/articles/2026-10-16_tesla-crypto-futures-drop-after-roadster-presentation-d6e2d8f9d4/preview-8d9c8f4c4835.webp" alt="A crack divides a luminous sphere into two halves." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -220,16 +256,22 @@
             <span class="news-card__type">NEWS</span>
             <time class="news-card__date" datetime="2026-10-16">October 16, 2026</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2026-10-16_tesla-crypto-futures-drop-after-roadster-presentation-d6e2d8f9d4/">Tesla Crypto Futures Drop After Roadster Presentation</a></h2>
           <p class="news-card__summary">Tesla-linked perpetual futures on Hyperliquid fell to $357 after climbing toward $380 following Elon Musk’s demonstration of a thruster-equipped Roadster.</p>
           <div class="news-card__foot">
-            <span>Presence Editorial</span>
+            <span hidden>Presence Editorial</span>
             <span>2 min read</span>
           </div>
+          </div>
         </article>
-
+          </div>
+        </section>
+        <section class="digest-day" aria-label="Oct 15, 2026">
+          <time class="digest-stamp" datetime="2026-10-15"><span class="digest-date">Oct 15, 2026</span><span class="digest-weekday">Thursday</span></time>
+          <div>
         <article class="news-card news-card--crypto news-card--with-image">
-          <a class="news-card__media" href="/articles/2026-10-15_curve-finance-sees-significant-loan-growth-amidst-sectoral-recove-8cc2734309/" aria-label="Read Curve Reports 68% Quarterly Loan Growth Led by LlamaLend v2">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-10-15_curve-finance-sees-significant-loan-growth-amidst-sectoral-recove-8cc2734309/" aria-label="Read Curve Reports 68% Quarterly Loan Growth Led by LlamaLend v2">
             <img src="/assets/img/articles/2026-10-15_curve-finance-sees-significant-loan-growth-amidst-sectoral-recove-8cc2734309/preview-5c0c7a3be189.webp" alt="A beam of light rises from a series of stepped towers." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -237,16 +279,22 @@
             <span class="news-card__type">NEWS</span>
             <time class="news-card__date" datetime="2026-10-15">October 15, 2026</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2026-10-15_curve-finance-sees-significant-loan-growth-amidst-sectoral-recove-8cc2734309/">Curve Reports 68% Quarterly Loan Growth Led by LlamaLend v2</a></h2>
           <p class="news-card__summary">Curve reported $70.9 million in active loans and 68% quarterly growth. The separate sector comparison uses the end of 2025 as its baseline; further markets remain proposed.</p>
           <div class="news-card__foot">
-            <span>Presence Editorial</span>
+            <span hidden>Presence Editorial</span>
             <span>2 min read</span>
           </div>
+          </div>
         </article>
-
+          </div>
+        </section>
+        <section class="digest-day" aria-label="Jan 13, 2022">
+          <time class="digest-stamp" datetime="2022-01-13"><span class="digest-date">Jan 13, 2022</span><span class="digest-weekday">Thursday</span></time>
+          <div>
         <article class="news-card news-card--crypto news-card--with-image">
-          <a class="news-card__media" href="/articles/2022-01-13_defi-gives-financial-privacy-will-regulation-take-it-away/" aria-label="Read Financial Privacy in DeFi and the Questions Regulation Raises">
+          <a class="news-card__media" tabindex="-1" href="/articles/2022-01-13_defi-gives-financial-privacy-will-regulation-take-it-away/" aria-label="Read Financial Privacy in DeFi and the Questions Regulation Raises">
             <img src="/assets/img/articles/2022-01-13_defi-gives-financial-privacy-will-regulation-take-it-away/preview-63bad0eb7547.webp" alt="A floating mask hangs in front of a faceless silhouette." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -254,16 +302,22 @@
             <span class="news-card__type">ARTICLE</span>
             <time class="news-card__date" datetime="2022-01-13">January 13, 2022</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2022-01-13_defi-gives-financial-privacy-will-regulation-take-it-away/">Financial Privacy in DeFi and the Questions Regulation Raises</a></h2>
           <p class="news-card__summary">The Fourth Amendment protects our privacy rights in material that we keep private. The government can’t search our homes or computers, for instance, unless it has a warrant based on specific probable cause to believe…</p>
           <div class="news-card__foot">
             <span>Zoran Basich</span>
             <a class="digest-topic" href="/topics/policy/">Policy</a><span>14 min read</span>
           </div>
+          </div>
         </article>
-
+          </div>
+        </section>
+        <section class="digest-day" aria-label="Nov 3, 2021">
+          <time class="digest-stamp" datetime="2021-11-03"><span class="digest-date">Nov 3, 2021</span><span class="digest-weekday">Wednesday</span></time>
+          <div>
         <article class="news-card news-card--crypto news-card--with-image">
-          <a class="news-card__media" href="/articles/2021-11-03_building-and-running-a-dao-why-governance-matters/" aria-label="Read The Governance Choices That Shape a DAO">
+          <a class="news-card__media" tabindex="-1" href="/articles/2021-11-03_building-and-running-a-dao-why-governance-matters/" aria-label="Read The Governance Choices That Shape a DAO">
             <img src="/assets/img/articles/2021-11-03_building-and-running-a-dao-why-governance-matters/preview-b92de3ca5b4d.webp" alt="Small figures stand on opposite sides of a giant voting box." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -271,16 +325,22 @@
             <span class="news-card__type">ARTICLE</span>
             <time class="news-card__date" datetime="2021-11-03">November 3, 2021</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2021-11-03_building-and-running-a-dao-why-governance-matters/">The Governance Choices That Shape a DAO</a></h2>
           <p class="news-card__summary">As DeFi and NFT communities grow enormously in size, how to govern decentralized protocols takes on added importance. Now and over the next few years, one of the most immediate challenges facing these communities is…</p>
           <div class="news-card__foot">
             <span>Zoran Basich</span>
             <a class="digest-topic" href="/topics/governance/">Governance</a><span>20 min read</span>
           </div>
+          </div>
         </article>
-
+          </div>
+        </section>
+        <section class="digest-day" aria-label="Jun 15, 2021">
+          <time class="digest-stamp" datetime="2021-06-15"><span class="digest-date">Jun 15, 2021</span><span class="digest-weekday">Tuesday</span></time>
+          <div>
         <article class="news-card news-card--crypto news-card--with-image">
-          <a class="news-card__media" href="/articles/2021-06-15_what-is-decentralized-finance/" aria-label="Read Understanding the Building Blocks of Decentralized Finance">
+          <a class="news-card__media" tabindex="-1" href="/articles/2021-06-15_what-is-decentralized-finance/" aria-label="Read Understanding the Building Blocks of Decentralized Finance">
             <img src="/assets/img/articles/2021-06-15_what-is-decentralized-finance/preview-29e2ec3a6051.webp" alt="Glowing transparent layers stack above a dark landscape." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -288,13 +348,17 @@
             <span class="news-card__type">ARTICLE</span>
             <time class="news-card__date" datetime="2021-06-15">June 15, 2021</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2021-06-15_what-is-decentralized-finance/">Understanding the Building Blocks of Decentralized Finance</a></h2>
           <p class="news-card__summary">There’s been a lot of hype, buzz, skepticism, confusion, and excitement around decentralized finance aka “DeFi,” the ecosystem of blockchain-enabled products and services that replace traditional financial…</p>
           <div class="news-card__foot">
             <span>Zoran Basich</span>
             <a class="digest-topic" href="/topics/governance/">Governance</a><span>14 min read</span>
           </div>
+          </div>
         </article>
+          </div>
+        </section>
       </div>
       <p class="news-empty" id="news-empty" hidden>No news in this section yet.</p>
       <noscript><p class="news-empty">All stories are shown above. Enable JavaScript to filter the archive.</p></noscript>
@@ -366,7 +430,7 @@
   </div>
 </footer>
 
-<script src="/assets/js/site.js?v=85ed92a2494815ae"></script>
-<script src="/assets/js/news.js?v=3128f188d7d4c29d"></script>
+<script src="/assets/js/site.js?v=1660926ecd8a5020"></script>
+<script src="/assets/js/news.js?v=53b1a39deb07c73e"></script>
 </body>
 </html>

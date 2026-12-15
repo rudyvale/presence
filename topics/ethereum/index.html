@@ -8,9 +8,11 @@
 <title>Ethereum — PRESENCE</title>
 <meta name="description" content="Explore Presence reporting, interviews and analysis on Ethereum.">
 <link rel="icon" href="/assets/img/presence-icon.png" type="image/png">
-<link rel="stylesheet" href="/assets/css/fonts.css?v=ab6db16dd132ea99">
-<link rel="stylesheet" href="/assets/css/site.css?v=ef7228537b64eea7">
+<link rel="stylesheet" href="/assets/css/fonts.css?v=9d78bb5fd5cd28b2">
+<link rel="stylesheet" href="/assets/css/site.css?v=422c7a97252fddfc">
 <template data-presence-slot="SEO:START"></template>
+<link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="canonical" href="https://presence.news/topics/ethereum/">
 <link rel="alternate" type="application/rss+xml" title="PRESENCE RSS" href="https://presence.news/feed.xml">
 <meta name="robots" content="max-image-preview:large">
@@ -101,6 +103,7 @@
     </nav>
     <div class="nav__cta">
       <a class="nav-search-link" href="/search/">Search</a>
+      <a class="nav-saved" href="/saved/" title="Saved stories and reading progress" aria-label="Saved"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v17l-7-5-7 5z"></path></svg><span>Saved</span></a>
       <a class="nav-account-link" href="/account/" aria-label="Create an account or sign in">Account</a>
       <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Menu">
         <span></span><span></span>
@@ -125,9 +128,12 @@
         </div>
       </header>
 
-      <div class="news-grid" id="news-grid">
-                <article class="news-card news-card--crypto news-card--with-image">
-          <a class="news-card__media" href="/articles/2026-12-15_ethereum-launches-hegot-devnet-to-test-quantum-resistant-security-e3b75f6606/" aria-label="Read Ethereum Launches Hegotá Devnet to Test Quantum-Resistant Security">
+      <div class="news-grid digest" id="news-grid">
+                <section class="digest-day" aria-label="Dec 15, 2026">
+          <time class="digest-stamp" datetime="2026-12-15"><span class="digest-date">Dec 15, 2026</span><span class="digest-weekday">Tuesday</span></time>
+          <div>
+        <article class="news-card news-card--crypto news-card--with-image">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-12-15_ethereum-launches-hegot-devnet-to-test-quantum-resistant-security-e3b75f6606/" aria-label="Read Ethereum Launches Hegotá Devnet to Test Quantum-Resistant Security">
             <img src="/assets/img/articles/2026-12-15_ethereum-launches-hegot-devnet-to-test-quantum-resistant-security-e3b75f6606/preview-ee4072b661da.webp" alt="A web of illuminated spheres connects distant points in the dark." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -135,16 +141,22 @@
             <span class="news-card__type">NEWS</span>
             <time class="news-card__date" datetime="2026-12-15">December 15, 2026</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2026-12-15_ethereum-launches-hegot-devnet-to-test-quantum-resistant-security-e3b75f6606/">Ethereum Launches Hegotá Devnet to Test Quantum-Resistant Security</a></h2>
           <p class="news-card__summary">Ethereum launches Hegotá devnet-0 to test post-quantum security, with a proposed mainnet upgrade in early 2027.</p>
           <div class="news-card__foot">
-            <span>Presence Editorial</span>
+            <span hidden>Presence Editorial</span>
             <a class="digest-topic" href="/topics/security/">Security</a><span>4 min read</span>
           </div>
+          </div>
         </article>
-
+          </div>
+        </section>
+        <section class="digest-day" aria-label="Dec 12, 2026">
+          <time class="digest-stamp" datetime="2026-12-12"><span class="digest-date">Dec 12, 2026</span><span class="digest-weekday">Saturday</span></time>
+          <div>
         <article class="news-card news-card--crypto news-card--with-image">
-          <a class="news-card__media" href="/articles/2026-12-12_tangem-executes-first-quantum-safe-ethereum-transfer-without-bloc-2c633f0587/" aria-label="Read Tangem Executes First Quantum-Safe Ethereum Transfer Without Blockchain Upgrade">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-12-12_tangem-executes-first-quantum-safe-ethereum-transfer-without-bloc-2c633f0587/" aria-label="Read Tangem Executes First Quantum-Safe Ethereum Transfer Without Blockchain Upgrade">
             <img src="/assets/img/articles/2026-12-12_tangem-executes-first-quantum-safe-ethereum-transfer-without-bloc-2c633f0587/preview-dd5e5e940049.webp" alt="A figure crosses a narrow bridge between two steep cliffs." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -152,16 +164,22 @@
             <span class="news-card__type">NEWS</span>
             <time class="news-card__date" datetime="2026-12-12">December 12, 2026</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2026-12-12_tangem-executes-first-quantum-safe-ethereum-transfer-without-bloc-2c633f0587/">Tangem Executes First Quantum-Safe Ethereum Transfer Without Blockchain Upgrade</a></h2>
           <p class="news-card__summary">Swiss wallet maker Tangem successfully executed a quantum-protected transaction on Ethereum using a hybrid signature system that requires no protocol changes or hardware replacement.</p>
           <div class="news-card__foot">
-            <span>Presence Editorial</span>
+            <span hidden>Presence Editorial</span>
             <a class="digest-topic" href="/topics/networks/">Networks</a><span>4 min read</span>
           </div>
+          </div>
         </article>
-
+          </div>
+        </section>
+        <section class="digest-day" aria-label="Dec 7, 2026">
+          <time class="digest-stamp" datetime="2026-12-07"><span class="digest-date">Dec 7, 2026</span><span class="digest-weekday">Monday</span></time>
+          <div>
         <article class="news-card news-card--crypto news-card--with-image">
-          <a class="news-card__media" href="/articles/2026-12-07_bitmine-approaches-5-ethereum-supply-target-amid-market-volatilit-dccc55056d/" aria-label="Read Bitmine Approaches 5% Ethereum Supply Target Amid Market Volatility">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-12-07_bitmine-approaches-5-ethereum-supply-target-amid-market-volatilit-dccc55056d/" aria-label="Read Bitmine Approaches 5% Ethereum Supply Target Amid Market Volatility">
             <img src="/assets/img/articles/2026-12-07_bitmine-approaches-5-ethereum-supply-target-amid-market-volatilit-dccc55056d/preview-d348b5f3d6f5.webp" alt="A beam of light rises from a series of stepped towers." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -169,16 +187,22 @@
             <span class="news-card__type">NEWS</span>
             <time class="news-card__date" datetime="2026-12-07">December 7, 2026</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2026-12-07_bitmine-approaches-5-ethereum-supply-target-amid-market-volatilit-dccc55056d/">Bitmine Approaches 5% Ethereum Supply Target Amid Market Volatility</a></h2>
           <p class="news-card__summary">Bitmine Immersion Technologies increased its Ethereum holdings by 8,623 tokens last week, nearing a 5% supply target while navigating post-quantum cryptography concerns and market downturns.</p>
           <div class="news-card__foot">
-            <span>Presence Editorial</span>
+            <span hidden>Presence Editorial</span>
             <a class="digest-topic" href="/topics/markets/">Markets</a><span>4 min read</span>
           </div>
+          </div>
         </article>
-
+          </div>
+        </section>
+        <section class="digest-day" aria-label="Dec 5, 2026">
+          <time class="digest-stamp" datetime="2026-12-05"><span class="digest-date">Dec 5, 2026</span><span class="digest-weekday">Saturday</span></time>
+          <div>
         <article class="news-card news-card--crypto news-card--with-image">
-          <a class="news-card__media" href="/articles/2026-12-05_maverick-protocol-hit-by-suspected-180k-exploit-across-ethereum-a-7407e8a966/" aria-label="Read Maverick Protocol Hit by Suspected $180K Exploit Across Ethereum and BNB">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-12-05_maverick-protocol-hit-by-suspected-180k-exploit-across-ethereum-a-7407e8a966/" aria-label="Read Maverick Protocol Hit by Suspected $180K Exploit Across Ethereum and BNB">
             <img src="/assets/img/articles/2026-12-05_maverick-protocol-hit-by-suspected-180k-exploit-across-ethereum-a-7407e8a966/preview-ec9026a37479.webp" alt="A floating mask hangs in front of a faceless silhouette." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -186,16 +210,22 @@
             <span class="news-card__type">NEWS</span>
             <time class="news-card__date" datetime="2026-12-05">December 5, 2026</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2026-12-05_maverick-protocol-hit-by-suspected-180k-exploit-across-ethereum-a-7407e8a966/">Maverick Protocol Hit by Suspected $180K Exploit Across Ethereum and BNB</a></h2>
           <p class="news-card__summary">Decentralized finance platform Maverick Protocol reportedly suffered a security exploit involving approximately $180,000 in losses across Ethereum and BNB Smart Chain.</p>
           <div class="news-card__foot">
-            <span>Presence Editorial</span>
+            <span hidden>Presence Editorial</span>
             <a class="digest-topic" href="/topics/security/">Security</a><span>4 min read</span>
           </div>
+          </div>
         </article>
-
+          </div>
+        </section>
+        <section class="digest-day" aria-label="Dec 4, 2026">
+          <time class="digest-stamp" datetime="2026-12-04"><span class="digest-date">Dec 4, 2026</span><span class="digest-weekday">Friday</span></time>
+          <div>
         <article class="news-card news-card--crypto news-card--with-image">
-          <a class="news-card__media" href="/articles/2026-12-04_openai-halts-crypto-research-amid-quantum-threat-fears-abc44633bc/" aria-label="Read OpenAI Halts Crypto Research Amid Quantum Threat Fears">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-12-04_openai-halts-crypto-research-amid-quantum-threat-fears-abc44633bc/" aria-label="Read OpenAI Halts Crypto Research Amid Quantum Threat Fears">
             <img src="/assets/img/articles/2026-12-04_openai-halts-crypto-research-amid-quantum-threat-fears-abc44633bc/preview-52e2f9f66689.webp" alt="An oversized eye watches a field of shifting parallel stripes." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -203,16 +233,22 @@
             <span class="news-card__type">NEWS</span>
             <time class="news-card__date" datetime="2026-12-04">December 4, 2026</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2026-12-04_openai-halts-crypto-research-amid-quantum-threat-fears-abc44633bc/">OpenAI Halts Crypto Research Amid Quantum Threat Fears</a></h2>
           <p class="news-card__summary">OpenAI restricts internal AI research into cryptography to prevent potential breakthroughs that could compromise Bitcoin and Ethereum security.</p>
           <div class="news-card__foot">
-            <span>Presence Editorial</span>
+            <span hidden>Presence Editorial</span>
             <a class="digest-topic" href="/topics/openai/">OpenAI</a><span>4 min read</span>
           </div>
+          </div>
         </article>
-
+          </div>
+        </section>
+        <section class="digest-day" aria-label="Dec 3, 2026">
+          <time class="digest-stamp" datetime="2026-12-03"><span class="digest-date">Dec 3, 2026</span><span class="digest-weekday">Thursday</span></time>
+          <div>
         <article class="news-card news-card--crypto news-card--with-image">
-          <a class="news-card__media" href="/articles/2026-12-03_apechain-network-halted-following-massive-yield-mechanism-exploit-eb612d11a2/" aria-label="Read ApeChain Network Halted Following Massive Yield Mechanism Exploit">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-12-03_apechain-network-halted-following-massive-yield-mechanism-exploit-eb612d11a2/" aria-label="Read ApeChain Network Halted Following Massive Yield Mechanism Exploit">
             <img src="/assets/img/articles/2026-12-03_apechain-network-halted-following-massive-yield-mechanism-exploit-eb612d11a2/preview-3b0eae0775a0.webp" alt="An illuminated sphere waits at a barrier between massive pillars." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -220,16 +256,22 @@
             <span class="news-card__type">NEWS</span>
             <time class="news-card__date" datetime="2026-12-03">December 3, 2026</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2026-12-03_apechain-network-halted-following-massive-yield-mechanism-exploit-eb612d11a2/">ApeChain Network Halted Following Massive Yield Mechanism Exploit</a></h2>
           <p class="news-card__summary">ApeChain suspended operations after an attacker exploited a yield vulnerability to steal roughly $9.87 million in APE tokens, freezing only 130 million while the rest were moved to Ethereum.</p>
           <div class="news-card__foot">
-            <span>Presence Editorial</span>
+            <span hidden>Presence Editorial</span>
             <a class="digest-topic" href="/topics/security/">Security</a><span>4 min read</span>
           </div>
+          </div>
         </article>
-
+          </div>
+        </section>
+        <section class="digest-day" aria-label="Dec 1, 2026">
+          <time class="digest-stamp" datetime="2026-12-01"><span class="digest-date">Dec 1, 2026</span><span class="digest-weekday">Tuesday</span></time>
+          <div>
         <article class="news-card news-card--crypto news-card--with-image">
-          <a class="news-card__media" href="/articles/2026-12-01_sberbank-launches-regulated-crypto-pilot-in-russia-173f9c6b97/" aria-label="Read Sberbank Launches Regulated Crypto Pilot in Russia">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-12-01_sberbank-launches-regulated-crypto-pilot-in-russia-173f9c6b97/" aria-label="Read Sberbank Launches Regulated Crypto Pilot in Russia">
             <img src="/assets/img/articles/2026-12-01_sberbank-launches-regulated-crypto-pilot-in-russia-173f9c6b97/preview-14604467faf1.webp" alt="Luminous doorways recede into the distance in front of a traveler." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -237,16 +279,22 @@
             <span class="news-card__type">NEWS</span>
             <time class="news-card__date" datetime="2026-12-01">December 1, 2026</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2026-12-01_sberbank-launches-regulated-crypto-pilot-in-russia-173f9c6b97/">Sberbank Launches Regulated Crypto Pilot in Russia</a></h2>
           <p class="news-card__summary">Russia&#x27;s Sberbank completed its first pilot Bitcoin and Ethereum trades via the Moscow Exchange as it rolls out a regulated digital asset market.</p>
           <div class="news-card__foot">
-            <span>Presence Editorial</span>
+            <span hidden>Presence Editorial</span>
             <a class="digest-topic" href="/topics/policy/">Policy</a><span>4 min read</span>
           </div>
+          </div>
         </article>
-
+          </div>
+        </section>
+        <section class="digest-day" aria-label="Nov 22, 2026">
+          <time class="digest-stamp" datetime="2026-11-22"><span class="digest-date">Nov 22, 2026</span><span class="digest-weekday">Sunday</span></time>
+          <div>
         <article class="news-card news-card--crypto news-card--with-image">
-          <a class="news-card__media" href="/articles/2026-11-22_ethereum-surges-as-nft-market-hits-33m-weekly-high-c059ac5a33/" aria-label="Read Ethereum Surges as NFT Market Hits $33M Weekly High">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-11-22_ethereum-surges-as-nft-market-hits-33m-weekly-high-c059ac5a33/" aria-label="Read Ethereum Surges as NFT Market Hits $33M Weekly High">
             <img src="/assets/img/articles/2026-11-22_ethereum-surges-as-nft-market-hits-33m-weekly-high-c059ac5a33/preview-24beedeb32ab.webp" alt="A dandelion scatters luminous seeds across the sky." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -254,16 +302,22 @@
             <span class="news-card__type">NEWS</span>
             <time class="news-card__date" datetime="2026-11-22">November 22, 2026</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2026-11-22_ethereum-surges-as-nft-market-hits-33m-weekly-high-c059ac5a33/">Ethereum Surges as NFT Market Hits $33M Weekly High</a></h2>
           <p class="news-card__summary">NFT sales rose 3.88% to $33 million in seven days through Nov. 21, with Ethereum leading blockchains and a Bitcoin collectible fetching the week&#x27;s highest price.</p>
           <div class="news-card__foot">
-            <span>Presence Editorial</span>
+            <span hidden>Presence Editorial</span>
             <a class="digest-topic" href="/topics/nfts/">NFTs</a><span>5 min read</span>
           </div>
+          </div>
         </article>
-
+          </div>
+        </section>
+        <section class="digest-day" aria-label="Nov 17, 2026">
+          <time class="digest-stamp" datetime="2026-11-17"><span class="digest-date">Nov 17, 2026</span><span class="digest-weekday">Tuesday</span></time>
+          <div>
         <article class="news-card news-card--crypto news-card--with-image">
-          <a class="news-card__media" href="/articles/2026-11-17_intesa-sanpaolo-shifts-crypto-strategy-boosting-xrp-and-solana-wh-26fd855619/" aria-label="Read Intesa Sanpaolo Shifts Crypto Strategy: Boosting XRP and Solana While Trimming Bitcoin">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-11-17_intesa-sanpaolo-shifts-crypto-strategy-boosting-xrp-and-solana-wh-26fd855619/" aria-label="Read Intesa Sanpaolo Shifts Crypto Strategy: Boosting XRP and Solana While Trimming Bitcoin">
             <img src="/assets/img/articles/2026-11-17_intesa-sanpaolo-shifts-crypto-strategy-boosting-xrp-and-solana-wh-26fd855619/preview-016658548682.webp" alt="Colored spheres roll along parallel tracks, changing direction as they fall." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -271,16 +325,22 @@
             <span class="news-card__type">NEWS</span>
             <time class="news-card__date" datetime="2026-11-17">November 17, 2026</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2026-11-17_intesa-sanpaolo-shifts-crypto-strategy-boosting-xrp-and-solana-wh-26fd855619/">Intesa Sanpaolo Shifts Crypto Strategy: Boosting XRP and Solana While Trimming Bitcoin</a></h2>
           <p class="news-card__summary">Italy&#x27;s Intesa Sanpaolo increased its crypto ETF portfolio to $108.56 million in Q3 2026 by adding XRP and Solana while significantly reducing Bitcoin and Ethereum positions.</p>
           <div class="news-card__foot">
-            <span>Presence Editorial</span>
+            <span hidden>Presence Editorial</span>
             <a class="digest-topic" href="/topics/bitcoin/">Bitcoin</a><span>4 min read</span>
           </div>
+          </div>
         </article>
-
+          </div>
+        </section>
+        <section class="digest-day" aria-label="Nov 16, 2026">
+          <time class="digest-stamp" datetime="2026-11-16"><span class="digest-date">Nov 16, 2026</span><span class="digest-weekday">Monday</span></time>
+          <div>
         <article class="news-card news-card--crypto news-card--with-image">
-          <a class="news-card__media" href="/articles/2026-11-16_ethereum-draft-introduces-shared-payment-model-for-batch-proofs-a506ff16c1/" aria-label="Read Ethereum Draft Introduces Shared Payment Model for Batch Proofs">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-11-16_ethereum-draft-introduces-shared-payment-model-for-batch-proofs-a506ff16c1/" aria-label="Read Ethereum Draft Introduces Shared Payment Model for Batch Proofs">
             <img src="/assets/img/articles/2026-11-16_ethereum-draft-introduces-shared-payment-model-for-batch-proofs-a506ff16c1/preview-966eed4294df.webp" alt="Glowing transparent layers stack above a dark landscape." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -288,16 +348,22 @@
             <span class="news-card__type">NEWS</span>
             <time class="news-card__date" datetime="2026-11-16">November 16, 2026</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2026-11-16_ethereum-draft-introduces-shared-payment-model-for-batch-proofs-a506ff16c1/">Ethereum Draft Introduces Shared Payment Model for Batch Proofs</a></h2>
           <p class="news-card__summary">An Ethereum draft by Marchhill proposes a system where sponsors pay for batch proofs while individual transactions retain separate payments and signatures.</p>
           <div class="news-card__foot">
-            <span>Presence Editorial</span>
+            <span hidden>Presence Editorial</span>
             <a class="digest-topic" href="/topics/payments/">Payments</a><span>4 min read</span>
           </div>
+          </div>
         </article>
-
+          </div>
+        </section>
+        <section class="digest-day" aria-label="Nov 15, 2026">
+          <time class="digest-stamp" datetime="2026-11-15"><span class="digest-date">Nov 15, 2026</span><span class="digest-weekday">Sunday</span></time>
+          <div>
         <article class="news-card news-card--crypto news-card--with-image">
-          <a class="news-card__media" href="/articles/2026-11-15_crypto-etfs-face-1-53-billion-weekly-exodus-as-bitcoin-drains-lea-196f4f49e8/" aria-label="Read Crypto ETFs Face $1.53 Billion Weekly Exodus as Bitcoin Drains Lead">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-11-15_crypto-etfs-face-1-53-billion-weekly-exodus-as-bitcoin-drains-lea-196f4f49e8/" aria-label="Read Crypto ETFs Face $1.53 Billion Weekly Exodus as Bitcoin Drains Lead">
             <img src="/assets/img/articles/2026-11-15_crypto-etfs-face-1-53-billion-weekly-exodus-as-bitcoin-drains-lea-196f4f49e8/preview-4a6362874ad8.webp" alt="An hourglass releases a thin stream of light." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -305,16 +371,22 @@
             <span class="news-card__type">NEWS</span>
             <time class="news-card__date" datetime="2026-11-15">November 15, 2026</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2026-11-15_crypto-etfs-face-1-53-billion-weekly-exodus-as-bitcoin-drains-lea-196f4f49e8/">Crypto ETFs Face $1.53 Billion Weekly Exodus as Bitcoin Drains Lead</a></h2>
           <p class="news-card__summary">US crypto ETFs tracking Bitcoin, Ethereum, Solana, Hyperliquid and Zcash recorded a combined $1.53 billion in net outflows during the trading week of Nov. 9–13.</p>
           <div class="news-card__foot">
-            <span>Presence Editorial</span>
+            <span hidden>Presence Editorial</span>
             <a class="digest-topic" href="/topics/bitcoin/">Bitcoin</a><span>4 min read</span>
           </div>
+          </div>
         </article>
-
+          </div>
+        </section>
+        <section class="digest-day" aria-label="Nov 12, 2026">
+          <time class="digest-stamp" datetime="2026-11-12"><span class="digest-date">Nov 12, 2026</span><span class="digest-weekday">Thursday</span></time>
+          <div>
         <article class="news-card news-card--crypto news-card--with-image">
-          <a class="news-card__media" href="/articles/2026-11-12_israel-discount-bank-launches-crypto-trading-ahead-of-rivals-ca4c410a8c/" aria-label="Read Israel Discount Bank Launches Crypto Trading Ahead of Rivals">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-11-12_israel-discount-bank-launches-crypto-trading-ahead-of-rivals-ca4c410a8c/" aria-label="Read Israel Discount Bank Launches Crypto Trading Ahead of Rivals">
             <img src="/assets/img/articles/2026-11-12_israel-discount-bank-launches-crypto-trading-ahead-of-rivals-ca4c410a8c/preview-119b0267ea72.webp" alt="Light falls between the pillars of a monumental building." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -322,16 +394,22 @@
             <span class="news-card__type">NEWS</span>
             <time class="news-card__date" datetime="2026-11-12">November 12, 2026</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2026-11-12_israel-discount-bank-launches-crypto-trading-ahead-of-rivals-ca4c410a8c/">Israel Discount Bank Launches Crypto Trading Ahead of Rivals</a></h2>
           <p class="news-card__summary">Israel Discount Bank will let eligible adults trade Bitcoin and Ether via its app starting Nov. 26, waiving fees for six months while integrating tax handling.</p>
           <div class="news-card__foot">
-            <span>Presence Editorial</span>
+            <span hidden>Presence Editorial</span>
             <a class="digest-topic" href="/topics/markets/">Markets</a><span>4 min read</span>
           </div>
+          </div>
         </article>
-
+          </div>
+        </section>
+        <section class="digest-day" aria-label="Nov 7, 2026">
+          <time class="digest-stamp" datetime="2026-11-07"><span class="digest-date">Nov 7, 2026</span><span class="digest-weekday">Saturday</span></time>
+          <div>
         <article class="news-card news-card--crypto news-card--with-image">
-          <a class="news-card__media" href="/articles/2026-11-07_nft-market-slips-as-courtyard-dominates-sales-despite-platform-sh-9141e1beda/" aria-label="Read NFT Market Slips as Courtyard Dominates Sales Despite Platform Shifts">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-11-07_nft-market-slips-as-courtyard-dominates-sales-despite-platform-sh-9141e1beda/" aria-label="Read NFT Market Slips as Courtyard Dominates Sales Despite Platform Shifts">
             <img src="/assets/img/articles/2026-11-07_nft-market-slips-as-courtyard-dominates-sales-despite-platform-sh-9141e1beda/preview-a8e28f4c7fec.webp" alt="A collector carries a bag of colorful spheres down a slope." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -339,16 +417,22 @@
             <span class="news-card__type">NEWS</span>
             <time class="news-card__date" datetime="2026-11-07">November 7, 2026</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2026-11-07_nft-market-slips-as-courtyard-dominates-sales-despite-platform-sh-9141e1beda/">NFT Market Slips as Courtyard Dominates Sales Despite Platform Shifts</a></h2>
           <p class="news-card__summary">Global NFT sales dropped 19.61% to $32.05 million over seven days, with Courtyard leading collections and Ethereum outperforming other chains.</p>
           <div class="news-card__foot">
-            <span>Presence Editorial</span>
+            <span hidden>Presence Editorial</span>
             <a class="digest-topic" href="/topics/nfts/">NFTs</a><span>4 min read</span>
           </div>
+          </div>
         </article>
-
+          </div>
+        </section>
+        <section class="digest-day" aria-label="Nov 6, 2026">
+          <time class="digest-stamp" datetime="2026-11-06"><span class="digest-date">Nov 6, 2026</span><span class="digest-weekday">Friday</span></time>
+          <div>
         <article class="news-card news-card--crypto news-card--with-image">
-          <a class="news-card__media" href="/articles/2026-11-06_binance-initiates-lengthy-arbitrum-governance-vote-to-recover-sto-62f2c2e449/" aria-label="Read Binance Initiates Lengthy Arbitrum Governance Vote to Recover Stolen Assets">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-11-06_binance-initiates-lengthy-arbitrum-governance-vote-to-recover-sto-62f2c2e449/" aria-label="Read Binance Initiates Lengthy Arbitrum Governance Vote to Recover Stolen Assets">
             <img src="/assets/img/articles/2026-11-06_binance-initiates-lengthy-arbitrum-governance-vote-to-recover-sto-62f2c2e449/preview-0cf63335162a.webp" alt="Small figures stand on opposite sides of a giant voting box." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -356,16 +440,22 @@
             <span class="news-card__type">NEWS</span>
             <time class="news-card__date" datetime="2026-11-06">November 6, 2026</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2026-11-06_binance-initiates-lengthy-arbitrum-governance-vote-to-recover-sto-62f2c2e449/">Binance Initiates Lengthy Arbitrum Governance Vote to Recover Stolen Assets</a></h2>
           <p class="news-card__summary">Binance has requested a seven-week governance process on Arbitrum to release 8,426 ETH and 74.56 million ARB frozen following a hot-wallet exploit.</p>
           <div class="news-card__foot">
-            <span>Presence Editorial</span>
+            <span hidden>Presence Editorial</span>
             <a class="digest-topic" href="/topics/security/">Security</a><span>4 min read</span>
           </div>
+          </div>
         </article>
-
+          </div>
+        </section>
+        <section class="digest-day" aria-label="Nov 3, 2026">
+          <time class="digest-stamp" datetime="2026-11-03"><span class="digest-date">Nov 3, 2026</span><span class="digest-weekday">Tuesday</span></time>
+          <div>
         <article class="news-card news-card--crypto news-card--with-image">
-          <a class="news-card__media" href="/articles/2026-11-03_blackrock-ethereum-fund-sees-major-outflows-as-competitors-strugg-e22dfca7db/" aria-label="Read BlackRock Ethereum Fund Sees Major Outflows as Competitors Struggle">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-11-03_blackrock-ethereum-fund-sees-major-outflows-as-competitors-strugg-e22dfca7db/" aria-label="Read BlackRock Ethereum Fund Sees Major Outflows as Competitors Struggle">
             <img src="/assets/img/articles/2026-11-03_blackrock-ethereum-fund-sees-major-outflows-as-competitors-strugg-e22dfca7db/preview-b432d26c6179.webp" alt="Three figures in suits and a hand carrying a heavy bag." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -373,16 +463,22 @@
             <span class="news-card__type">NEWS</span>
             <time class="news-card__date" datetime="2026-11-03">November 3, 2026</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2026-11-03_blackrock-ethereum-fund-sees-major-outflows-as-competitors-strugg-e22dfca7db/">BlackRock Ethereum Fund Sees Major Outflows as Competitors Struggle</a></h2>
           <p class="news-card__summary">BlackRock&#x27;s ETHA fund recorded massive monthly withdrawals of over 580K ETH, accounting for the vast majority of net outflows across tracked Ethereum ETFs.</p>
           <div class="news-card__foot">
-            <span>Presence Editorial</span>
+            <span hidden>Presence Editorial</span>
             <a class="digest-topic" href="/topics/blackrock/">BlackRock</a><span>4 min read</span>
           </div>
+          </div>
         </article>
-
+          </div>
+        </section>
+        <section class="digest-day" aria-label="Oct 26, 2026">
+          <time class="digest-stamp" datetime="2026-10-26"><span class="digest-date">Oct 26, 2026</span><span class="digest-weekday">Monday</span></time>
+          <div>
         <article class="news-card news-card--crypto news-card--with-image">
-          <a class="news-card__media" href="/articles/2026-10-26_fhenix-deploys-encrypted-computation-on-ethereum-and-arbitrum-9bdaafef7c/" aria-label="Read Fhenix Deploys Encrypted Computation on Ethereum and Arbitrum">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-10-26_fhenix-deploys-encrypted-computation-on-ethereum-and-arbitrum-9bdaafef7c/" aria-label="Read Fhenix Deploys Encrypted Computation on Ethereum and Arbitrum">
             <img src="/assets/img/articles/2026-10-26_fhenix-deploys-encrypted-computation-on-ethereum-and-arbitrum-9bdaafef7c/preview-d21221776d1f.webp" alt="Cascades of glowing dots descend from a cloud." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -390,16 +486,22 @@
             <span class="news-card__type">NEWS</span>
             <time class="news-card__date" datetime="2026-10-26">October 26, 2026</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2026-10-26_fhenix-deploys-encrypted-computation-on-ethereum-and-arbitrum-9bdaafef7c/">Fhenix Deploys Encrypted Computation on Ethereum and Arbitrum</a></h2>
           <p class="news-card__summary">Fhenix launched its CoFHE coprocessor on Ethereum and Arbitrum mainnets, enabling smart contracts to process encrypted data for confidential finance.</p>
           <div class="news-card__foot">
-            <span>Presence Editorial</span>
+            <span hidden>Presence Editorial</span>
             <a class="digest-topic" href="/topics/arbitrum/">Arbitrum</a><span>4 min read</span>
           </div>
+          </div>
         </article>
-
+          </div>
+        </section>
+        <section class="digest-day" aria-label="Oct 11, 2026">
+          <time class="digest-stamp" datetime="2026-10-11"><span class="digest-date">Oct 11, 2026</span><span class="digest-weekday">Sunday</span></time>
+          <div>
         <article class="news-card news-card--crypto news-card--with-image">
-          <a class="news-card__media" href="/articles/2026-10-11_joe-lubin-decentralization-ai-web3/" aria-label="Read Joe Lubin on decentralization, AI and the next phase of Web3">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-10-11_joe-lubin-decentralization-ai-web3/" aria-label="Read Joe Lubin on decentralization, AI and the next phase of Web3">
             <img src="/assets/img/articles/2026-10-11_joe-lubin-decentralization-ai-web3/preview-28e4e102f354.webp" alt="Two profiles face one another across a constellation of connected lights." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -407,16 +509,22 @@
             <span class="news-card__type">INTERVIEW</span>
             <time class="news-card__date" datetime="2026-10-11">October 11, 2026</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2026-10-11_joe-lubin-decentralization-ai-web3/">Joe Lubin on decentralization, AI and the next phase of Web3</a></h2>
           <p class="news-card__summary">Ethereum co-founder and Consensys CEO Joe Lubin on decentralization, regulation, and why blockchain and artificial intelligence need each other.</p>
           <div class="news-card__foot">
             <span>Joe Lubin</span>
             <a class="digest-topic" href="/topics/ai/">AI</a><span>10 min read</span>
           </div>
+          </div>
         </article>
-
+          </div>
+        </section>
+        <section class="digest-day" aria-label="Oct 6, 2026">
+          <time class="digest-stamp" datetime="2026-10-06"><span class="digest-date">Oct 6, 2026</span><span class="digest-weekday">Tuesday</span></time>
+          <div>
         <article class="news-card news-card--crypto news-card--with-image">
-          <a class="news-card__media" href="/articles/2026-10-06_ethereum-layer-2-shakeout/" aria-label="Read Ethereum’s Layer 2 Shakeout Begins as Pudgy Penguins’ Abstract and Blast Shut Down">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-10-06_ethereum-layer-2-shakeout/" aria-label="Read Ethereum’s Layer 2 Shakeout Begins as Pudgy Penguins’ Abstract and Blast Shut Down">
             <img src="/assets/img/articles/2026-10-06_ethereum-layer-2-shakeout/preview-3b9b1d22509b.webp" alt="Glowing transparent layers stack above a dark landscape." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -424,16 +532,22 @@
             <span class="news-card__type">NEWS</span>
             <time class="news-card__date" datetime="2026-10-06">October 6, 2026</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2026-10-06_ethereum-layer-2-shakeout/">Ethereum’s Layer 2 Shakeout Begins as Pudgy Penguins’ Abstract and Blast Shut Down</a></h2>
           <p class="news-card__summary">Abstract and Blast are winding down, exposing the economic pressures facing independent Ethereum Layer 2 networks.</p>
           <div class="news-card__foot">
-            <span>Presence Editorial</span>
+            <span hidden>Presence Editorial</span>
             <a class="digest-topic" href="/topics/networks/">Networks</a><span>11 min read</span>
           </div>
+          </div>
         </article>
-
+          </div>
+        </section>
+        <section class="digest-day" aria-label="Sep 9, 2026">
+          <time class="digest-stamp" datetime="2026-09-09"><span class="digest-date">Sep 9, 2026</span><span class="digest-weekday">Wednesday</span></time>
+          <div>
         <article class="news-card news-card--crypto news-card--with-image">
-          <a class="news-card__media" href="/articles/2026-09-09_credible-neutrality-guiding-principle/" aria-label="Read Vitalik Buterin on Building Systems People Can Trust as Fair">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-09-09_credible-neutrality-guiding-principle/" aria-label="Read Vitalik Buterin on Building Systems People Can Trust as Fair">
             <img src="/assets/img/articles/2026-09-09_credible-neutrality-guiding-principle/preview-20cd80a69f2f.webp" alt="Two faces share a beam of light that balances a sun between them." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -441,16 +555,22 @@
             <span class="news-card__type">ARTICLE</span>
             <time class="news-card__date" datetime="2026-09-09">September 9, 2026</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2026-09-09_credible-neutrality-guiding-principle/">Vitalik Buterin on Building Systems People Can Trust as Fair</a></h2>
           <p class="news-card__summary">Vitalik Buterin argues that mechanisms governing high-stakes outcomes must be credibly neutral, then sets out practical rules for making them fair, legible, and effective.</p>
           <div class="news-card__foot">
             <span>Vitalik Buterin</span>
             <a class="digest-topic" href="/topics/governance/">Governance</a><span>11 min read</span>
           </div>
+          </div>
         </article>
-
+          </div>
+        </section>
+        <section class="digest-day" aria-label="Jul 27, 2022">
+          <time class="digest-stamp" datetime="2022-07-27"><span class="digest-date">Jul 27, 2022</span><span class="digest-weekday">Wednesday</span></time>
+          <div>
         <article class="news-card news-card--crypto news-card--with-image">
-          <a class="news-card__media" href="/articles/2022-07-27_how-the-merge-will-impact-future-ethereum-upgrades/" aria-label="Read Ethereum After the Merge: Scaling, Statelessness, and the Road Ahead">
+          <a class="news-card__media" tabindex="-1" href="/articles/2022-07-27_how-the-merge-will-impact-future-ethereum-upgrades/" aria-label="Read Ethereum After the Merge: Scaling, Statelessness, and the Road Ahead">
             <img src="/assets/img/articles/2022-07-27_how-the-merge-will-impact-future-ethereum-upgrades/preview-4ba531031420.webp" alt="Bright bodies orbit a sphere on intersecting paths." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -458,16 +578,17 @@
             <span class="news-card__type">ARTICLE</span>
             <time class="news-card__date" datetime="2022-07-27">July 27, 2022</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2022-07-27_how-the-merge-will-impact-future-ethereum-upgrades/">Ethereum After the Merge: Scaling, Statelessness, and the Road Ahead</a></h2>
           <p class="news-card__summary">Danny Ryan details the path forward for scalability, explains the possibility of stateless Ethereum, and shares lessons learned from testing.</p>
           <div class="news-card__foot">
             <span>Danny Ryan</span>
             <span>13 min read</span>
           </div>
+          </div>
         </article>
-
         <article class="news-card news-card--crypto news-card--with-image">
-          <a class="news-card__media" href="/articles/2022-07-27_what-the-merge-means-for-ethereum-with-danny-ryan/" aria-label="Read Danny Ryan on Ethereum’s Transition to Proof of Stake">
+          <a class="news-card__media" tabindex="-1" href="/articles/2022-07-27_what-the-merge-means-for-ethereum-with-danny-ryan/" aria-label="Read Danny Ryan on Ethereum’s Transition to Proof of Stake">
             <img src="/assets/img/articles/2022-07-27_what-the-merge-means-for-ethereum-with-danny-ryan/preview-beeb2f9c89ad.webp" alt="A green shoot unfurls between colorful hills." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -475,16 +596,22 @@
             <span class="news-card__type">ARTICLE</span>
             <time class="news-card__date" datetime="2022-07-27">July 27, 2022</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2022-07-27_what-the-merge-means-for-ethereum-with-danny-ryan/">Danny Ryan on Ethereum’s Transition to Proof of Stake</a></h2>
           <p class="news-card__summary">The Ethereum Foundation&#x27;s Danny Ryan discusses how the Merge will increase security and explains how proof of stake impacts developers.</p>
           <div class="news-card__foot">
             <span>Danny Ryan</span>
             <a class="digest-topic" href="/topics/security/">Security</a><span>15 min read</span>
           </div>
+          </div>
         </article>
-
+          </div>
+        </section>
+        <section class="digest-day" aria-label="Jun 15, 2021">
+          <time class="digest-stamp" datetime="2021-06-15"><span class="digest-date">Jun 15, 2021</span><span class="digest-weekday">Tuesday</span></time>
+          <div>
         <article class="news-card news-card--crypto news-card--with-image">
-          <a class="news-card__media" href="/articles/2021-06-15_how-composability-unlocks-crypto-and-everything-else/" aria-label="Read How Composable Software Creates Room for New Ideas">
+          <a class="news-card__media" tabindex="-1" href="/articles/2021-06-15_how-composability-unlocks-crypto-and-everything-else/" aria-label="Read How Composable Software Creates Room for New Ideas">
             <img src="/assets/img/articles/2021-06-15_how-composability-unlocks-crypto-and-everything-else/preview-6ca476862315.webp" alt="Glowing transparent layers stack above a dark landscape." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -492,13 +619,17 @@
             <span class="news-card__type">ARTICLE</span>
             <time class="news-card__date" datetime="2021-06-15">June 15, 2021</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2021-06-15_how-composability-unlocks-crypto-and-everything-else/">How Composable Software Creates Room for New Ideas</a></h2>
           <p class="news-card__summary">While many in tech and beyond have heard of bitcoin, cryptocurrency, and the concept of a blockchain, less well-known are smart contracts, the major innovation of Ethereum. They’re programs that anyone can write and…</p>
           <div class="news-card__foot">
             <span>Zoran Basich</span>
             <a class="digest-topic" href="/topics/software/">Software</a><span>10 min read</span>
           </div>
+          </div>
         </article>
+          </div>
+        </section>
       </div>
       <p class="news-empty" id="news-empty" hidden>No news in this section yet.</p>
       <noscript><p class="news-empty">All stories are shown above. Enable JavaScript to filter the archive.</p></noscript>
@@ -570,7 +701,7 @@
   </div>
 </footer>
 
-<script src="/assets/js/site.js?v=85ed92a2494815ae"></script>
-<script src="/assets/js/news.js?v=3128f188d7d4c29d"></script>
+<script src="/assets/js/site.js?v=1660926ecd8a5020"></script>
+<script src="/assets/js/news.js?v=53b1a39deb07c73e"></script>
 </body>
 </html>

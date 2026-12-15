@@ -14,9 +14,11 @@
 <meta name="twitter:title" content="Web3 and the Return of User-Owned Networks">
 <meta name="twitter:description" content="Web1 (roughly 1990-2005) was about open protocols that were decentralized and community-governed. Most of the value accrued to the edges of the network — users and builders. Web2 (roughly 2005-2020) was about siloed…">
 <link rel="icon" href="/assets/img/presence-icon.png" type="image/png">
-<link rel="stylesheet" href="/assets/css/fonts.css?v=ab6db16dd132ea99">
-<link rel="stylesheet" href="/assets/css/site.css?v=ef7228537b64eea7">
+<link rel="stylesheet" href="/assets/css/fonts.css?v=9d78bb5fd5cd28b2">
+<link rel="stylesheet" href="/assets/css/site.css?v=422c7a97252fddfc">
 <template data-presence-slot="SEO:START"></template>
+<link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="canonical" href="https://presence.news/articles/2021-10-07_why-web3-matters/">
 <link rel="alternate" type="application/rss+xml" title="PRESENCE RSS" href="https://presence.news/feed.xml">
 <meta name="robots" content="max-image-preview:large">
@@ -30,6 +32,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://presence.news/assets/img/presence-banner-82e5cd328f.png">
 <meta name="twitter:image:alt" content="Presence — crypto, technology, and the people behind it.">
+<link rel="preload" href="/assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <meta name="twitter:site" content="@PresenceWeb3">
 <script type="application/ld+json">
 {
@@ -93,6 +96,7 @@
     </nav>
     <div class="nav__cta">
       <a class="nav-search-link" href="/search/">Search</a>
+      <a class="nav-saved" href="/saved/" title="Saved stories and reading progress" aria-label="Saved"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v17l-7-5-7 5z"></path></svg><span>Saved</span></a>
       <a class="nav-account-link" href="/account/" aria-label="Create an account or sign in">Account</a>
       <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Menu">
         <span></span><span></span>
@@ -112,6 +116,7 @@
       <img src="/assets/img/articles/2021-10-07_why-web3-matters/illustration-2427ddb5eb71.webp" alt="A lattice of connected spheres against a bright disk." width="1280" height="720" decoding="async" fetchpriority="high">
     </figure>
 
+    <div class="article-tools"></div>
     <div class="article__body">
       <p>Web1 (roughly 1990-2005) centered on open, decentralized, community-run protocols. Most of the value flowed to the network’s edges — users and builders.</p>
       <p>Web2 (roughly 2005-2020) centered on centralized, siloed services operated by corporations. Most of the value flowed to a small set of companies like Google, Apple, Amazon, and Facebook.</p>
@@ -177,7 +182,7 @@
 
   </article>
 
-  <aside class="sidebar article-sidebar" aria-label="Sponsored and related coverage" data-recommend="/articles/2021-12-09_the-web3-playbook-using-token-incentives-to-bootstrap-new-networks/">
+  <aside class="sidebar article-sidebar" aria-label="Sponsored and related coverage" data-recommend="/articles/2021-12-09_the-web3-playbook-using-token-incentives-to-bootstrap-new-networks/" data-recommend-title="How Token Incentives Help New Networks Get Started" data-recommend-summary="The killer app of the internet is networks. The web and email are networks. Social apps like Instagram and Twitter are networks. Marketplaces like Uber and Airbnb are networks. Networks get more valuable with more…" data-recommend-image="/assets/img/articles/2021-12-09_the-web3-playbook-using-token-incentives-to-bootstrap-new-networks/preview-9830be73ef4a.webp">
     <a class="article-sponsor" href="https://vizor.cash/" rel="sponsored noopener noreferrer" target="_blank">
       <img src="/assets/img/vizor-zcash-landscape-a15c1b40.webp" alt="Your balance is nobody’s business. Store and spend Zcash with Vizor Wallet." width="1400" height="800" loading="lazy" decoding="async">
       <span>Sponsored · Vizor</span>
@@ -272,6 +277,6 @@
   </template>
 </footer>
 
-<script src="/assets/js/site.js?v=85ed92a2494815ae"></script>
+<script src="/assets/js/site.js?v=1660926ecd8a5020"></script>
 </body>
 </html>

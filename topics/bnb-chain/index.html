@@ -8,9 +8,11 @@
 <title>BNB Chain — PRESENCE</title>
 <meta name="description" content="Explore Presence reporting, interviews and analysis on BNB Chain.">
 <link rel="icon" href="/assets/img/presence-icon.png" type="image/png">
-<link rel="stylesheet" href="/assets/css/fonts.css?v=ab6db16dd132ea99">
-<link rel="stylesheet" href="/assets/css/site.css?v=ef7228537b64eea7">
+<link rel="stylesheet" href="/assets/css/fonts.css?v=9d78bb5fd5cd28b2">
+<link rel="stylesheet" href="/assets/css/site.css?v=422c7a97252fddfc">
 <template data-presence-slot="SEO:START"></template>
+<link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="canonical" href="https://presence.news/topics/bnb-chain/">
 <link rel="alternate" type="application/rss+xml" title="PRESENCE RSS" href="https://presence.news/feed.xml">
 <meta name="robots" content="max-image-preview:large">
@@ -101,6 +103,7 @@
     </nav>
     <div class="nav__cta">
       <a class="nav-search-link" href="/search/">Search</a>
+      <a class="nav-saved" href="/saved/" title="Saved stories and reading progress" aria-label="Saved"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v17l-7-5-7 5z"></path></svg><span>Saved</span></a>
       <a class="nav-account-link" href="/account/" aria-label="Create an account or sign in">Account</a>
       <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Menu">
         <span></span><span></span>
@@ -125,9 +128,12 @@
         </div>
       </header>
 
-      <div class="news-grid" id="news-grid">
-                <article class="news-card news-card--crypto news-card--with-image">
-          <a class="news-card__media" href="/articles/2026-12-11_bnb-chain-resets-devnet-3-ahead-of-new-layer-1-rollout-35900583c1/" aria-label="Read BNB Chain Resets Devnet-3 Ahead of New Layer-1 Rollout">
+      <div class="news-grid digest" id="news-grid">
+                <section class="digest-day" aria-label="Dec 11, 2026">
+          <time class="digest-stamp" datetime="2026-12-11"><span class="digest-date">Dec 11, 2026</span><span class="digest-weekday">Friday</span></time>
+          <div>
+        <article class="news-card news-card--crypto news-card--with-image">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-12-11_bnb-chain-resets-devnet-3-ahead-of-new-layer-1-rollout-35900583c1/" aria-label="Read BNB Chain Resets Devnet-3 Ahead of New Layer-1 Rollout">
             <img src="/assets/img/articles/2026-12-11_bnb-chain-resets-devnet-3-ahead-of-new-layer-1-rollout-35900583c1/preview-70cbc10e2b9b.webp" alt="A luminous chip hovers above a patterned field." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -135,16 +141,22 @@
             <span class="news-card__type">NEWS</span>
             <time class="news-card__date" datetime="2026-12-11">December 11, 2026</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2026-12-11_bnb-chain-resets-devnet-3-ahead-of-new-layer-1-rollout-35900583c1/">BNB Chain Resets Devnet-3 Ahead of New Layer-1 Rollout</a></h2>
           <p class="news-card__summary">BNB Chain schedules a December 14 reset for its new layer-1 devnet, urging users to bridge testnet tokens before the operation.</p>
           <div class="news-card__foot">
-            <span>Presence Editorial</span>
+            <span hidden>Presence Editorial</span>
             <a class="digest-topic" href="/topics/networks/">Networks</a><span>4 min read</span>
           </div>
+          </div>
         </article>
-
+          </div>
+        </section>
+        <section class="digest-day" aria-label="Dec 5, 2026">
+          <time class="digest-stamp" datetime="2026-12-05"><span class="digest-date">Dec 5, 2026</span><span class="digest-weekday">Saturday</span></time>
+          <div>
         <article class="news-card news-card--crypto news-card--with-image">
-          <a class="news-card__media" href="/articles/2026-12-05_maverick-protocol-hit-by-suspected-180k-exploit-across-ethereum-a-7407e8a966/" aria-label="Read Maverick Protocol Hit by Suspected $180K Exploit Across Ethereum and BNB">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-12-05_maverick-protocol-hit-by-suspected-180k-exploit-across-ethereum-a-7407e8a966/" aria-label="Read Maverick Protocol Hit by Suspected $180K Exploit Across Ethereum and BNB">
             <img src="/assets/img/articles/2026-12-05_maverick-protocol-hit-by-suspected-180k-exploit-across-ethereum-a-7407e8a966/preview-ec9026a37479.webp" alt="A floating mask hangs in front of a faceless silhouette." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -152,13 +164,17 @@
             <span class="news-card__type">NEWS</span>
             <time class="news-card__date" datetime="2026-12-05">December 5, 2026</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2026-12-05_maverick-protocol-hit-by-suspected-180k-exploit-across-ethereum-a-7407e8a966/">Maverick Protocol Hit by Suspected $180K Exploit Across Ethereum and BNB</a></h2>
           <p class="news-card__summary">Decentralized finance platform Maverick Protocol reportedly suffered a security exploit involving approximately $180,000 in losses across Ethereum and BNB Smart Chain.</p>
           <div class="news-card__foot">
-            <span>Presence Editorial</span>
+            <span hidden>Presence Editorial</span>
             <a class="digest-topic" href="/topics/security/">Security</a><span>4 min read</span>
           </div>
+          </div>
         </article>
+          </div>
+        </section>
       </div>
       <p class="news-empty" id="news-empty" hidden>No news in this section yet.</p>
       <noscript><p class="news-empty">All stories are shown above. Enable JavaScript to filter the archive.</p></noscript>
@@ -230,7 +246,7 @@
   </div>
 </footer>
 
-<script src="/assets/js/site.js?v=85ed92a2494815ae"></script>
-<script src="/assets/js/news.js?v=3128f188d7d4c29d"></script>
+<script src="/assets/js/site.js?v=1660926ecd8a5020"></script>
+<script src="/assets/js/news.js?v=53b1a39deb07c73e"></script>
 </body>
 </html>

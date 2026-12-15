@@ -8,9 +8,11 @@
 <title>Payments — PRESENCE</title>
 <meta name="description" content="Explore Presence reporting, interviews and analysis on Payments.">
 <link rel="icon" href="/assets/img/presence-icon.png" type="image/png">
-<link rel="stylesheet" href="/assets/css/fonts.css?v=ab6db16dd132ea99">
-<link rel="stylesheet" href="/assets/css/site.css?v=ef7228537b64eea7">
+<link rel="stylesheet" href="/assets/css/fonts.css?v=9d78bb5fd5cd28b2">
+<link rel="stylesheet" href="/assets/css/site.css?v=422c7a97252fddfc">
 <template data-presence-slot="SEO:START"></template>
+<link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="canonical" href="https://presence.news/topics/payments/">
 <link rel="alternate" type="application/rss+xml" title="PRESENCE RSS" href="https://presence.news/feed.xml">
 <meta name="robots" content="max-image-preview:large">
@@ -101,6 +103,7 @@
     </nav>
     <div class="nav__cta">
       <a class="nav-search-link" href="/search/">Search</a>
+      <a class="nav-saved" href="/saved/" title="Saved stories and reading progress" aria-label="Saved"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v17l-7-5-7 5z"></path></svg><span>Saved</span></a>
       <a class="nav-account-link" href="/account/" aria-label="Create an account or sign in">Account</a>
       <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Menu">
         <span></span><span></span>
@@ -125,9 +128,12 @@
         </div>
       </header>
 
-      <div class="news-grid" id="news-grid">
-                <article class="news-card news-card--crypto news-card--with-image">
-          <a class="news-card__media" href="/articles/2026-12-14_binance-pay-launches-qr-code-payments-for-tourists-in-indonesia-5d8462d6ef/" aria-label="Read Binance Pay Launches QR Code Payments for Tourists in Indonesia">
+      <div class="news-grid digest" id="news-grid">
+                <section class="digest-day" aria-label="Dec 14, 2026">
+          <time class="digest-stamp" datetime="2026-12-14"><span class="digest-date">Dec 14, 2026</span><span class="digest-weekday">Monday</span></time>
+          <div>
+        <article class="news-card news-card--crypto news-card--with-image">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-12-14_binance-pay-launches-qr-code-payments-for-tourists-in-indonesia-5d8462d6ef/" aria-label="Read Binance Pay Launches QR Code Payments for Tourists in Indonesia">
             <img src="/assets/img/articles/2026-12-14_binance-pay-launches-qr-code-payments-for-tourists-in-indonesia-5d8462d6ef/preview-0c84f7616b1d.webp" alt="A glowing card is offered by a stylized hand." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -135,16 +141,22 @@
             <span class="news-card__type">NEWS</span>
             <time class="news-card__date" datetime="2026-12-14">December 14, 2026</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2026-12-14_binance-pay-launches-qr-code-payments-for-tourists-in-indonesia-5d8462d6ef/">Binance Pay Launches QR Code Payments for Tourists in Indonesia</a></h2>
           <p class="news-card__summary">Binance enables fee-free QR payments with a 10% discount for verified international tourists at millions of Indonesian merchants.</p>
           <div class="news-card__foot">
-            <span>Presence Editorial</span>
+            <span hidden>Presence Editorial</span>
             <a class="digest-topic" href="/topics/binance/">Binance</a><span>4 min read</span>
           </div>
+          </div>
         </article>
-
+          </div>
+        </section>
+        <section class="digest-day" aria-label="Dec 9, 2026">
+          <time class="digest-stamp" datetime="2026-12-09"><span class="digest-date">Dec 9, 2026</span><span class="digest-weekday">Wednesday</span></time>
+          <div>
         <article class="news-card news-card--crypto news-card--with-image">
-          <a class="news-card__media" href="/articles/2026-12-09_argentine-trader-demands-refund-after-crypto-exchange-liquidates-60c425df7a/" aria-label="Read Argentine Trader Demands Refund After Crypto Exchange Liquidates Position Due to Payment Error">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-12-09_argentine-trader-demands-refund-after-crypto-exchange-liquidates-60c425df7a/" aria-label="Read Argentine Trader Demands Refund After Crypto Exchange Liquidates Position Due to Payment Error">
             <img src="/assets/img/articles/2026-12-09_argentine-trader-demands-refund-after-crypto-exchange-liquidates-60c425df7a/preview-d89b74afd215.webp" alt="A figure balances on a tilted beam resting on a sphere." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -152,16 +164,22 @@
             <span class="news-card__type">NEWS</span>
             <time class="news-card__date" datetime="2026-12-09">December 9, 2026</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2026-12-09_argentine-trader-demands-refund-after-crypto-exchange-liquidates-60c425df7a/">Argentine Trader Demands Refund After Crypto Exchange Liquidates Position Due to Payment Error</a></h2>
           <p class="news-card__summary">Argentine trader Javier Caruso seeks a refund of 15,284.8809 USDT from LBank after his Bitcoin futures position was liquidated on July 10 due to payment errors he attributes to an undisclosed address-length limit.</p>
           <div class="news-card__foot">
-            <span>Presence Editorial</span>
+            <span hidden>Presence Editorial</span>
             <a class="digest-topic" href="/topics/exchanges/">Exchanges</a><span>4 min read</span>
           </div>
+          </div>
         </article>
-
+          </div>
+        </section>
+        <section class="digest-day" aria-label="Dec 4, 2026">
+          <time class="digest-stamp" datetime="2026-12-04"><span class="digest-date">Dec 4, 2026</span><span class="digest-weekday">Friday</span></time>
+          <div>
         <article class="news-card news-card--crypto news-card--with-image">
-          <a class="news-card__media" href="/articles/2026-12-04_polygon-labs-integrates-base-network-into-open-money-stack-for-cr-9237798a5e/" aria-label="Read Polygon Labs Integrates Base Network into Open Money Stack for Cross-Border Settlements">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-12-04_polygon-labs-integrates-base-network-into-open-money-stack-for-cr-9237798a5e/" aria-label="Read Polygon Labs Integrates Base Network into Open Money Stack for Cross-Border Settlements">
             <img src="/assets/img/articles/2026-12-04_polygon-labs-integrates-base-network-into-open-money-stack-for-cr-9237798a5e/preview-eab42e42c16a.webp" alt="A web of illuminated spheres connects distant points in the dark." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -169,16 +187,22 @@
             <span class="news-card__type">NEWS</span>
             <time class="news-card__date" datetime="2026-12-04">December 4, 2026</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2026-12-04_polygon-labs-integrates-base-network-into-open-money-stack-for-cr-9237798a5e/">Polygon Labs Integrates Base Network into Open Money Stack for Cross-Border Settlements</a></h2>
           <p class="news-card__summary">Polygon Labs has launched its Open Money Stack on Coinbase&#x27;s Base network, enabling businesses to settle cross-border payments in USDC or local currency within a single integration.</p>
           <div class="news-card__foot">
-            <span>Presence Editorial</span>
+            <span hidden>Presence Editorial</span>
             <a class="digest-topic" href="/topics/networks/">Networks</a><span>4 min read</span>
           </div>
+          </div>
         </article>
-
+          </div>
+        </section>
+        <section class="digest-day" aria-label="Nov 23, 2026">
+          <time class="digest-stamp" datetime="2026-11-23"><span class="digest-date">Nov 23, 2026</span><span class="digest-weekday">Monday</span></time>
+          <div>
         <article class="news-card news-card--crypto news-card--with-image">
-          <a class="news-card__media" href="/articles/2026-11-23_clapp-crypto-card-enables-direct-stablecoin-spending-b9a4be6545/" aria-label="Read Clapp Crypto Card Enables Direct Stablecoin Spending">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-11-23_clapp-crypto-card-enables-direct-stablecoin-spending-b9a4be6545/" aria-label="Read Clapp Crypto Card Enables Direct Stablecoin Spending">
             <img src="/assets/img/articles/2026-11-23_clapp-crypto-card-enables-direct-stablecoin-spending-b9a4be6545/preview-bd7e94df333c.webp" alt="A glowing card is offered by a stylized hand." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -186,16 +210,22 @@
             <span class="news-card__type">NEWS</span>
             <time class="news-card__date" datetime="2026-11-23">November 23, 2026</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2026-11-23_clapp-crypto-card-enables-direct-stablecoin-spending-b9a4be6545/">Clapp Crypto Card Enables Direct Stablecoin Spending</a></h2>
           <p class="news-card__summary">Clapp Finance launches a Visa card allowing users to spend USDT and USDC balances directly at merchants without prior conversion.</p>
           <div class="news-card__foot">
-            <span>Presence Editorial</span>
+            <span hidden>Presence Editorial</span>
             <a class="digest-topic" href="/topics/stablecoins/">Stablecoins</a><span>4 min read</span>
           </div>
+          </div>
         </article>
-
+          </div>
+        </section>
+        <section class="digest-day" aria-label="Nov 16, 2026">
+          <time class="digest-stamp" datetime="2026-11-16"><span class="digest-date">Nov 16, 2026</span><span class="digest-weekday">Monday</span></time>
+          <div>
         <article class="news-card news-card--crypto news-card--with-image">
-          <a class="news-card__media" href="/articles/2026-11-16_ethereum-draft-introduces-shared-payment-model-for-batch-proofs-a506ff16c1/" aria-label="Read Ethereum Draft Introduces Shared Payment Model for Batch Proofs">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-11-16_ethereum-draft-introduces-shared-payment-model-for-batch-proofs-a506ff16c1/" aria-label="Read Ethereum Draft Introduces Shared Payment Model for Batch Proofs">
             <img src="/assets/img/articles/2026-11-16_ethereum-draft-introduces-shared-payment-model-for-batch-proofs-a506ff16c1/preview-966eed4294df.webp" alt="Glowing transparent layers stack above a dark landscape." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -203,16 +233,22 @@
             <span class="news-card__type">NEWS</span>
             <time class="news-card__date" datetime="2026-11-16">November 16, 2026</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2026-11-16_ethereum-draft-introduces-shared-payment-model-for-batch-proofs-a506ff16c1/">Ethereum Draft Introduces Shared Payment Model for Batch Proofs</a></h2>
           <p class="news-card__summary">An Ethereum draft by Marchhill proposes a system where sponsors pay for batch proofs while individual transactions retain separate payments and signatures.</p>
           <div class="news-card__foot">
-            <span>Presence Editorial</span>
+            <span hidden>Presence Editorial</span>
             <a class="digest-topic" href="/topics/ethereum/">Ethereum</a><span>4 min read</span>
           </div>
+          </div>
         </article>
-
+          </div>
+        </section>
+        <section class="digest-day" aria-label="Nov 11, 2026">
+          <time class="digest-stamp" datetime="2026-11-11"><span class="digest-date">Nov 11, 2026</span><span class="digest-weekday">Wednesday</span></time>
+          <div>
         <article class="news-card news-card--crypto news-card--with-image">
-          <a class="news-card__media" href="/articles/2026-11-11_crypto-debit-cards-leave-brands-exposed-to-upstream-failures-a6be3eee04/" aria-label="Read Crypto Debit Cards Leave Brands Exposed to Upstream Failures">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-11-11_crypto-debit-cards-leave-brands-exposed-to-upstream-failures-a6be3eee04/" aria-label="Read Crypto Debit Cards Leave Brands Exposed to Upstream Failures">
             <img src="/assets/img/articles/2026-11-11_crypto-debit-cards-leave-brands-exposed-to-upstream-failures-a6be3eee04/preview-ef977371ad32.webp" alt="A glowing card is offered by a stylized hand." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -220,16 +256,22 @@
             <span class="news-card__type">NEWS</span>
             <time class="news-card__date" datetime="2026-11-11">November 11, 2026</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2026-11-11_crypto-debit-cards-leave-brands-exposed-to-upstream-failures-a6be3eee04/">Crypto Debit Cards Leave Brands Exposed to Upstream Failures</a></h2>
           <p class="news-card__summary">Recent exploits and insolvencies reveal that crypto fintech brands often lack control over shared banking infrastructure, leaving customer funds vulnerable despite strong consumer-facing brands.</p>
           <div class="news-card__foot">
-            <span>Presence Editorial</span>
+            <span hidden>Presence Editorial</span>
             <a class="digest-topic" href="/topics/security/">Security</a><span>4 min read</span>
           </div>
+          </div>
         </article>
-
+          </div>
+        </section>
+        <section class="digest-day" aria-label="Oct 25, 2026">
+          <time class="digest-stamp" datetime="2026-10-25"><span class="digest-date">Oct 25, 2026</span><span class="digest-weekday">Sunday</span></time>
+          <div>
         <article class="news-card news-card--crypto news-card--with-image">
-          <a class="news-card__media" href="/articles/2026-10-25_uk-banks-face-complaints-on-crypto-payment-restrictions-amid-regu-699534cac7/" aria-label="Read UK Banks Face Complaints on Crypto Payment Restrictions Amid Regulatory Uncertainty">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-10-25_uk-banks-face-complaints-on-crypto-payment-restrictions-amid-regu-699534cac7/" aria-label="Read UK Banks Face Complaints on Crypto Payment Restrictions Amid Regulatory Uncertainty">
             <img src="/assets/img/articles/2026-10-25_uk-banks-face-complaints-on-crypto-payment-restrictions-amid-regu-699534cac7/preview-a5e1382f0714.webp" alt="An illuminated sphere waits at a barrier between massive pillars." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -237,16 +279,22 @@
             <span class="news-card__type">NEWS</span>
             <time class="news-card__date" datetime="2026-10-25">October 25, 2026</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2026-10-25_uk-banks-face-complaints-on-crypto-payment-restrictions-amid-regu-699534cac7/">UK Banks Face Complaints on Crypto Payment Restrictions Amid Regulatory Uncertainty</a></h2>
           <p class="news-card__summary">Stand With Crypto recorded 10,092 complaints from 9,803 people over 90 days regarding cryptocurrency payment restrictions at UK banks.</p>
           <div class="news-card__foot">
-            <span>Presence Editorial</span>
+            <span hidden>Presence Editorial</span>
             <a class="digest-topic" href="/topics/policy/">Policy</a><span>4 min read</span>
           </div>
+          </div>
         </article>
-
+          </div>
+        </section>
+        <section class="digest-day" aria-label="Oct 15, 2026">
+          <time class="digest-stamp" datetime="2026-10-15"><span class="digest-date">Oct 15, 2026</span><span class="digest-weekday">Thursday</span></time>
+          <div>
         <article class="news-card news-card--crypto news-card--with-image">
-          <a class="news-card__media" href="/articles/2026-10-15_base-138-million-x402-payments-and-agent-attribution-a1375a43f0/" aria-label="Read Base Logs Over 138 Million x402 Payments as Agent Attribution Remains Unclear">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-10-15_base-138-million-x402-payments-and-agent-attribution-a1375a43f0/" aria-label="Read Base Logs Over 138 Million x402 Payments as Agent Attribution Remains Unclear">
             <img src="/assets/img/articles/2026-10-15_base-138-million-x402-payments-and-agent-attribution-a1375a43f0/preview-ec01d87aea8a.webp" alt="Colored spheres roll along parallel tracks, changing direction as they fall." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -254,16 +302,22 @@
             <span class="news-card__type">NEWS</span>
             <time class="news-card__date" datetime="2026-10-15">October 15, 2026</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2026-10-15_base-138-million-x402-payments-and-agent-attribution-a1375a43f0/">Base Logs Over 138 Million x402 Payments as Agent Attribution Remains Unclear</a></h2>
           <p class="news-card__summary">Chainalysis tracked over 138 million x402 payments on Base. Recipients span different services, while wallet activity alone cannot establish autonomous-agent spending.</p>
           <div class="news-card__foot">
-            <span>Presence Editorial</span>
+            <span hidden>Presence Editorial</span>
             <span>2 min read</span>
           </div>
+          </div>
         </article>
-
+          </div>
+        </section>
+        <section class="digest-day" aria-label="Oct 28, 2021">
+          <time class="digest-stamp" datetime="2021-10-28"><span class="digest-date">Oct 28, 2021</span><span class="digest-weekday">Thursday</span></time>
+          <div>
         <article class="news-card news-card--companies news-card--with-image">
-          <a class="news-card__media" href="/articles/2021-10-28_creator-platforms-neglect-the-sell/" aria-label="Read Creator Platforms Need to Help Make the Sale">
+          <a class="news-card__media" tabindex="-1" href="/articles/2021-10-28_creator-platforms-neglect-the-sell/" aria-label="Read Creator Platforms Need to Help Make the Sale">
             <img src="/assets/img/articles/2021-10-28_creator-platforms-neglect-the-sell/preview-14179669205d.webp" alt="A glowing card is offered by a stylized hand." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -271,13 +325,17 @@
             <span class="news-card__type">ARTICLE</span>
             <time class="news-card__date" datetime="2021-10-28">October 28, 2021</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2021-10-28_creator-platforms-neglect-the-sell/">Creator Platforms Need to Help Make the Sale</a></h2>
           <p class="news-card__summary">In the rush to build frictionless payment features, the actual sales pitch—the &quot;here&#x27;s why you should pay&quot;—is too often an afterthought.</p>
           <div class="news-card__foot">
             <span>Nathan Baschez</span>
             <a class="digest-topic" href="/topics/creators/">Creators</a><span>11 min read</span>
           </div>
+          </div>
         </article>
+          </div>
+        </section>
       </div>
       <p class="news-empty" id="news-empty" hidden>No news in this section yet.</p>
       <noscript><p class="news-empty">All stories are shown above. Enable JavaScript to filter the archive.</p></noscript>
@@ -349,7 +407,7 @@
   </div>
 </footer>
 
-<script src="/assets/js/site.js?v=85ed92a2494815ae"></script>
-<script src="/assets/js/news.js?v=3128f188d7d4c29d"></script>
+<script src="/assets/js/site.js?v=1660926ecd8a5020"></script>
+<script src="/assets/js/news.js?v=53b1a39deb07c73e"></script>
 </body>
 </html>

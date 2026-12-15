@@ -8,10 +8,12 @@
 <title>Reader account — PRESENCE</title>
 <meta name="description" content="Sign in to your Presence reader account.">
 <link rel="icon" href="/assets/img/presence-icon.png" type="image/png">
-<link rel="stylesheet" href="/assets/css/fonts.css?v=ab6db16dd132ea99">
-<link rel="stylesheet" href="/assets/css/site.css?v=ef7228537b64eea7">
-<link rel="stylesheet" href="/assets/css/account.css?v=04b0c817f1a3c89d">
+<link rel="stylesheet" href="/assets/css/fonts.css?v=9d78bb5fd5cd28b2">
+<link rel="stylesheet" href="/assets/css/site.css?v=422c7a97252fddfc">
+<link rel="stylesheet" href="/assets/css/account.css?v=b39bd1d82a959b3f">
 <template data-presence-slot="SEO:START"></template>
+<link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="canonical" href="https://presence.news/account/">
 <link rel="alternate" type="application/rss+xml" title="PRESENCE RSS" href="https://presence.news/feed.xml">
 <meta name="robots" content="noindex,follow">
@@ -101,6 +103,7 @@
     </nav>
     <div class="nav__cta">
       <a class="nav-search-link" href="/search/">Search</a>
+      <a class="nav-saved" href="/saved/" title="Saved stories and reading progress" aria-label="Saved"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v17l-7-5-7 5z"></path></svg><span>Saved</span></a>
       <a class="nav-account-link" href="/account/" aria-label="Create an account or sign in">Account</a>
       <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Menu">
         <span></span><span></span>
@@ -200,7 +203,7 @@
     </nav>
   </div>
 </footer>
-<script src="/assets/js/site.js?v=85ed92a2494815ae" defer></script>
+<script src="/assets/js/site.js?v=1660926ecd8a5020" defer></script>
 <script src="/assets/js/supabase-auth.js?v=5b06abb19843c508" defer></script>
 <script src="/assets/js/account.js?v=4f773e7712e50fb3" defer></script>
 </body>

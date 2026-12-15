@@ -8,9 +8,11 @@
 <title>Securitize — PRESENCE</title>
 <meta name="description" content="Explore Presence reporting, interviews and analysis on Securitize.">
 <link rel="icon" href="/assets/img/presence-icon.png" type="image/png">
-<link rel="stylesheet" href="/assets/css/fonts.css?v=ab6db16dd132ea99">
-<link rel="stylesheet" href="/assets/css/site.css?v=ef7228537b64eea7">
+<link rel="stylesheet" href="/assets/css/fonts.css?v=9d78bb5fd5cd28b2">
+<link rel="stylesheet" href="/assets/css/site.css?v=422c7a97252fddfc">
 <template data-presence-slot="SEO:START"></template>
+<link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="canonical" href="https://presence.news/topics/securitize/">
 <link rel="alternate" type="application/rss+xml" title="PRESENCE RSS" href="https://presence.news/feed.xml">
 <meta name="robots" content="max-image-preview:large">
@@ -101,6 +103,7 @@
     </nav>
     <div class="nav__cta">
       <a class="nav-search-link" href="/search/">Search</a>
+      <a class="nav-saved" href="/saved/" title="Saved stories and reading progress" aria-label="Saved"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v17l-7-5-7 5z"></path></svg><span>Saved</span></a>
       <a class="nav-account-link" href="/account/" aria-label="Create an account or sign in">Account</a>
       <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Menu">
         <span></span><span></span>
@@ -125,9 +128,12 @@
         </div>
       </header>
 
-      <div class="news-grid" id="news-grid">
-                <article class="news-card news-card--crypto news-card--with-image">
-          <a class="news-card__media" href="/articles/2026-11-20_solana-tokenized-equities-surge-past-1-billion-mark-amid-institut-8fdee36847/" aria-label="Read Solana Tokenized Equities Surge Past $1 Billion Mark Amid Institutional Expansion">
+      <div class="news-grid digest" id="news-grid">
+                <section class="digest-day" aria-label="Nov 20, 2026">
+          <time class="digest-stamp" datetime="2026-11-20"><span class="digest-date">Nov 20, 2026</span><span class="digest-weekday">Friday</span></time>
+          <div>
+        <article class="news-card news-card--crypto news-card--with-image">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-11-20_solana-tokenized-equities-surge-past-1-billion-mark-amid-institut-8fdee36847/" aria-label="Read Solana Tokenized Equities Surge Past $1 Billion Mark Amid Institutional Expansion">
             <img src="/assets/img/articles/2026-11-20_solana-tokenized-equities-surge-past-1-billion-mark-amid-institut-8fdee36847/preview-f8265e24dbcc.webp" alt="A beam of light rises from a series of stepped towers." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -135,16 +141,22 @@
             <span class="news-card__type">NEWS</span>
             <time class="news-card__date" datetime="2026-11-20">November 20, 2026</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2026-11-20_solana-tokenized-equities-surge-past-1-billion-mark-amid-institut-8fdee36847/">Solana Tokenized Equities Surge Past $1 Billion Mark Amid Institutional Expansion</a></h2>
           <p class="news-card__summary">Tokenized equities on Solana reached $1.22 billion in circulating value by November 2026, nearly doubling October levels as firms like Ondo and Securitize expand offerings.</p>
           <div class="news-card__foot">
-            <span>Presence Editorial</span>
+            <span hidden>Presence Editorial</span>
             <a class="digest-topic" href="/topics/solana/">Solana</a><span>4 min read</span>
           </div>
+          </div>
         </article>
-
+          </div>
+        </section>
+        <section class="digest-day" aria-label="Nov 13, 2026">
+          <time class="digest-stamp" datetime="2026-11-13"><span class="digest-date">Nov 13, 2026</span><span class="digest-weekday">Friday</span></time>
+          <div>
         <article class="news-card news-card--crypto news-card--with-image">
-          <a class="news-card__media" href="/articles/2026-11-13_securitize-and-ethena-launch-100m-liquidity-bridge-for-blackrock-a2df0819c8/" aria-label="Read Securitize and Ethena Launch $100M Liquidity Bridge for BlackRock&#x27;s BUIDL">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-11-13_securitize-and-ethena-launch-100m-liquidity-bridge-for-blackrock-a2df0819c8/" aria-label="Read Securitize and Ethena Launch $100M Liquidity Bridge for BlackRock&#x27;s BUIDL">
             <img src="/assets/img/articles/2026-11-13_securitize-and-ethena-launch-100m-liquidity-bridge-for-blackrock-a2df0819c8/preview-7eba73a448d9.webp" alt="A figure crosses a narrow bridge between two steep cliffs." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -152,16 +164,22 @@
             <span class="news-card__type">NEWS</span>
             <time class="news-card__date" datetime="2026-11-13">November 13, 2026</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2026-11-13_securitize-and-ethena-launch-100m-liquidity-bridge-for-blackrock-a2df0819c8/">Securitize and Ethena Launch $100M Liquidity Bridge for BlackRock&#x27;s BUIDL</a></h2>
           <p class="news-card__summary">Securitize and Ethena launched a liquidity facility allowing eligible BlackRock BUIDL holders to swap tokens for stablecoins around the clock with up to $100 million in total capacity.</p>
           <div class="news-card__foot">
-            <span>Presence Editorial</span>
+            <span hidden>Presence Editorial</span>
             <a class="digest-topic" href="/topics/blackrock/">BlackRock</a><span>4 min read</span>
           </div>
+          </div>
         </article>
-
+          </div>
+        </section>
+        <section class="digest-day" aria-label="Oct 28, 2026">
+          <time class="digest-stamp" datetime="2026-10-28"><span class="digest-date">Oct 28, 2026</span><span class="digest-weekday">Wednesday</span></time>
+          <div>
         <article class="news-card news-card--crypto news-card--with-image">
-          <a class="news-card__media" href="/articles/2026-10-28_securitize-adds-stellar-as-17th-blockchain-for-institutional-toke-973e900214/" aria-label="Read Securitize Adds Stellar as 17th Blockchain for Institutional Tokenization">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-10-28_securitize-adds-stellar-as-17th-blockchain-for-institutional-toke-973e900214/" aria-label="Read Securitize Adds Stellar as 17th Blockchain for Institutional Tokenization">
             <img src="/assets/img/articles/2026-10-28_securitize-adds-stellar-as-17th-blockchain-for-institutional-toke-973e900214/preview-2c4c6f023c14.webp" alt="A web of illuminated spheres connects distant points in the dark." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -169,13 +187,17 @@
             <span class="news-card__type">NEWS</span>
             <time class="news-card__date" datetime="2026-10-28">October 28, 2026</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2026-10-28_securitize-adds-stellar-as-17th-blockchain-for-institutional-toke-973e900214/">Securitize Adds Stellar as 17th Blockchain for Institutional Tokenization</a></h2>
           <p class="news-card__summary">Securitize announced plans to integrate the Stellar network as its 17th blockchain option for issuing regulated financial products, though no specific launch date or assets were confirmed.</p>
           <div class="news-card__foot">
-            <span>Presence Editorial</span>
+            <span hidden>Presence Editorial</span>
             <a class="digest-topic" href="/topics/networks/">Networks</a><span>5 min read</span>
           </div>
+          </div>
         </article>
+          </div>
+        </section>
       </div>
       <p class="news-empty" id="news-empty" hidden>No news in this section yet.</p>
       <noscript><p class="news-empty">All stories are shown above. Enable JavaScript to filter the archive.</p></noscript>
@@ -247,7 +269,7 @@
   </div>
 </footer>
 
-<script src="/assets/js/site.js?v=85ed92a2494815ae"></script>
-<script src="/assets/js/news.js?v=3128f188d7d4c29d"></script>
+<script src="/assets/js/site.js?v=1660926ecd8a5020"></script>
+<script src="/assets/js/news.js?v=53b1a39deb07c73e"></script>
 </body>
 </html>

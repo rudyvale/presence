@@ -8,9 +8,11 @@
 <title>Creators — PRESENCE</title>
 <meta name="description" content="Explore Presence reporting, interviews and analysis on Creators.">
 <link rel="icon" href="/assets/img/presence-icon.png" type="image/png">
-<link rel="stylesheet" href="/assets/css/fonts.css?v=ab6db16dd132ea99">
-<link rel="stylesheet" href="/assets/css/site.css?v=ef7228537b64eea7">
+<link rel="stylesheet" href="/assets/css/fonts.css?v=9d78bb5fd5cd28b2">
+<link rel="stylesheet" href="/assets/css/site.css?v=422c7a97252fddfc">
 <template data-presence-slot="SEO:START"></template>
+<link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="canonical" href="https://presence.news/topics/creators/">
 <link rel="alternate" type="application/rss+xml" title="PRESENCE RSS" href="https://presence.news/feed.xml">
 <meta name="robots" content="max-image-preview:large">
@@ -101,6 +103,7 @@
     </nav>
     <div class="nav__cta">
       <a class="nav-search-link" href="/search/">Search</a>
+      <a class="nav-saved" href="/saved/" title="Saved stories and reading progress" aria-label="Saved"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v17l-7-5-7 5z"></path></svg><span>Saved</span></a>
       <a class="nav-account-link" href="/account/" aria-label="Create an account or sign in">Account</a>
       <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Menu">
         <span></span><span></span>
@@ -125,9 +128,12 @@
         </div>
       </header>
 
-      <div class="news-grid" id="news-grid">
-                <article class="news-card news-card--crypto news-card--with-image">
-          <a class="news-card__media" href="/articles/2022-07-15_info-diet-a16z-crypto-elena-burger/" aria-label="Read Inside Elena Burger’s Reading and Media Routine">
+      <div class="news-grid digest" id="news-grid">
+                <section class="digest-day" aria-label="Jul 15, 2022">
+          <time class="digest-stamp" datetime="2022-07-15"><span class="digest-date">Jul 15, 2022</span><span class="digest-weekday">Friday</span></time>
+          <div>
+        <article class="news-card news-card--crypto news-card--with-image">
+          <a class="news-card__media" tabindex="-1" href="/articles/2022-07-15_info-diet-a16z-crypto-elena-burger/" aria-label="Read Inside Elena Burger’s Reading and Media Routine">
             <img src="/assets/img/articles/2022-07-15_info-diet-a16z-crypto-elena-burger/preview-bd7e503d698c.webp" alt="A reader leans over the brightly lit pages of a book." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -135,16 +141,22 @@
             <span class="news-card__type">ARTICLE</span>
             <time class="news-card__date" datetime="2022-07-15">July 15, 2022</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2022-07-15_info-diet-a16z-crypto-elena-burger/">Inside Elena Burger’s Reading and Media Routine</a></h2>
           <p class="news-card__summary">Info Diet offers a peek into the personally curated feeds and media habits of the people shaping the future. In each installment, a different builder spends two days chronicling all the content they consume in order…</p>
           <div class="news-card__foot">
             <span>Elena Burger</span>
             <span>10 min read</span>
           </div>
+          </div>
         </article>
-
+          </div>
+        </section>
+        <section class="digest-day" aria-label="Nov 10, 2021">
+          <time class="digest-stamp" datetime="2021-11-10"><span class="digest-date">Nov 10, 2021</span><span class="digest-weekday">Wednesday</span></time>
+          <div>
         <article class="news-card news-card--technology news-card--with-image">
-          <a class="news-card__media" href="/articles/2021-11-10_creator-economy-levels/" aria-label="Read From Hobbyist to Mogul: What Creators Need at Every Stage">
+          <a class="news-card__media" tabindex="-1" href="/articles/2021-11-10_creator-economy-levels/" aria-label="Read From Hobbyist to Mogul: What Creators Need at Every Stage">
             <img src="/assets/img/articles/2021-11-10_creator-economy-levels/preview-20bb56c55215.webp" alt="A beam of light rises from a series of stepped towers." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -152,16 +164,22 @@
             <span class="news-card__type">ARTICLE</span>
             <time class="news-card__date" datetime="2021-11-10">November 10, 2021</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2021-11-10_creator-economy-levels/">From Hobbyist to Mogul: What Creators Need at Every Stage</a></h2>
           <p class="news-card__summary">Are creator platforms enabling the 99 percent to chase their childhood dreams? Or are they helping the 0.1 percent expand their wealth?</p>
           <div class="news-card__foot">
             <span>Dan Runcie</span>
             <span>9 min read</span>
           </div>
+          </div>
         </article>
-
+          </div>
+        </section>
+        <section class="digest-day" aria-label="Oct 28, 2021">
+          <time class="digest-stamp" datetime="2021-10-28"><span class="digest-date">Oct 28, 2021</span><span class="digest-weekday">Thursday</span></time>
+          <div>
         <article class="news-card news-card--companies news-card--with-image">
-          <a class="news-card__media" href="/articles/2021-10-28_creator-platforms-neglect-the-sell/" aria-label="Read Creator Platforms Need to Help Make the Sale">
+          <a class="news-card__media" tabindex="-1" href="/articles/2021-10-28_creator-platforms-neglect-the-sell/" aria-label="Read Creator Platforms Need to Help Make the Sale">
             <img src="/assets/img/articles/2021-10-28_creator-platforms-neglect-the-sell/preview-14179669205d.webp" alt="A glowing card is offered by a stylized hand." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -169,16 +187,22 @@
             <span class="news-card__type">ARTICLE</span>
             <time class="news-card__date" datetime="2021-10-28">October 28, 2021</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2021-10-28_creator-platforms-neglect-the-sell/">Creator Platforms Need to Help Make the Sale</a></h2>
           <p class="news-card__summary">In the rush to build frictionless payment features, the actual sales pitch—the &quot;here&#x27;s why you should pay&quot;—is too often an afterthought.</p>
           <div class="news-card__foot">
             <span>Nathan Baschez</span>
             <a class="digest-topic" href="/topics/payments/">Payments</a><span>11 min read</span>
           </div>
+          </div>
         </article>
-
+          </div>
+        </section>
+        <section class="digest-day" aria-label="Oct 5, 2021">
+          <time class="digest-stamp" datetime="2021-10-05"><span class="digest-date">Oct 5, 2021</span><span class="digest-weekday">Tuesday</span></time>
+          <div>
         <article class="news-card news-card--companies news-card--with-image">
-          <a class="news-card__media" href="/articles/2021-10-05_music-copyright-ugc/" aria-label="Read What Music Can Learn From Gaming’s Creator Ecosystem">
+          <a class="news-card__media" tabindex="-1" href="/articles/2021-10-05_music-copyright-ugc/" aria-label="Read What Music Can Learn From Gaming’s Creator Ecosystem">
             <img src="/assets/img/articles/2021-10-05_music-copyright-ugc/preview-e67072a2d936.webp" alt="Radiating waves pass between figures on distant hilltops." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -186,16 +210,22 @@
             <span class="news-card__type">ARTICLE</span>
             <time class="news-card__date" datetime="2021-10-05">October 5, 2021</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2021-10-05_music-copyright-ugc/">What Music Can Learn From Gaming’s Creator Ecosystem</a></h2>
           <p class="news-card__summary">If the music business can revise its draconian approach to copyright and UGC, it will empower tech startups to do for audio what TikTok did for video.</p>
           <div class="news-card__foot">
             <span>Dave Edwards</span>
             <span>22 min read</span>
           </div>
+          </div>
         </article>
-
+          </div>
+        </section>
+        <section class="digest-day" aria-label="Sep 22, 2021">
+          <time class="digest-stamp" datetime="2021-09-22"><span class="digest-date">Sep 22, 2021</span><span class="digest-weekday">Wednesday</span></time>
+          <div>
         <article class="news-card news-card--technology news-card--with-image">
-          <a class="news-card__media" href="/articles/2021-09-22_latin-america-creator-economy/" aria-label="Read Why Latin America’s Creators Struggle to Turn Reach Into Revenue">
+          <a class="news-card__media" tabindex="-1" href="/articles/2021-09-22_latin-america-creator-economy/" aria-label="Read Why Latin America’s Creators Struggle to Turn Reach Into Revenue">
             <img src="/assets/img/articles/2021-09-22_latin-america-creator-economy/preview-80284b4ee3c8.webp" alt="A red sphere slips through a crack between two opposing cliffs." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -203,16 +233,22 @@
             <span class="news-card__type">ARTICLE</span>
             <time class="news-card__date" datetime="2021-09-22">September 22, 2021</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2021-09-22_latin-america-creator-economy/">Why Latin America’s Creators Struggle to Turn Reach Into Revenue</a></h2>
           <p class="news-card__summary">Though LatAm leads the world in internet and digital media consumption, its creators still struggle to cash in on their influence.</p>
           <div class="news-card__foot">
             <span>Julio Vasconcellos</span>
             <span>8 min read</span>
           </div>
+          </div>
         </article>
-
+          </div>
+        </section>
+        <section class="digest-day" aria-label="Sep 13, 2021">
+          <time class="digest-stamp" datetime="2021-09-13"><span class="digest-date">Sep 13, 2021</span><span class="digest-weekday">Monday</span></time>
+          <div>
         <article class="news-card news-card--crypto news-card--with-image">
-          <a class="news-card__media" href="/articles/2021-09-13_minimum-viable-participation-in-crypto-games-costs-accessibility/" aria-label="Read Lowering the Barriers to Participation in Crypto Games">
+          <a class="news-card__media" tabindex="-1" href="/articles/2021-09-13_minimum-viable-participation-in-crypto-games-costs-accessibility/" aria-label="Read Lowering the Barriers to Participation in Crypto Games">
             <img src="/assets/img/articles/2021-09-13_minimum-viable-participation-in-crypto-games-costs-accessibility/preview-4f8f792bd9cc.webp" alt="A profile speaks through a cone of light." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -220,16 +256,22 @@
             <span class="news-card__type">ARTICLE</span>
             <time class="news-card__date" datetime="2021-09-13">September 13, 2021</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2021-09-13_minimum-viable-participation-in-crypto-games-costs-accessibility/">Lowering the Barriers to Participation in Crypto Games</a></h2>
           <p class="news-card__summary">When people talk about the recent past and envision the distant future of crypto, conversation always comes back to the cycle of wealth creation and redistribution. Consciously or unconsciously, there’s an…</p>
           <div class="news-card__foot">
             <span>Zoran Basich</span>
             <span>11 min read</span>
           </div>
+          </div>
         </article>
-
+          </div>
+        </section>
+        <section class="digest-day" aria-label="Jun 15, 2021">
+          <time class="digest-stamp" datetime="2021-06-15"><span class="digest-date">Jun 15, 2021</span><span class="digest-weekday">Tuesday</span></time>
+          <div>
         <article class="news-card news-card--crypto news-card--with-image">
-          <a class="news-card__media" href="/articles/2021-06-15_creator-tokens-and-community-tokens/" aria-label="Read How Creator Tokens Could Pave the Way for Community Tokens">
+          <a class="news-card__media" tabindex="-1" href="/articles/2021-06-15_creator-tokens-and-community-tokens/" aria-label="Read How Creator Tokens Could Pave the Way for Community Tokens">
             <img src="/assets/img/articles/2021-06-15_creator-tokens-and-community-tokens/preview-a05674621f64.webp" alt="A dandelion scatters luminous seeds across the sky." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -237,15 +279,16 @@
             <span class="news-card__type">ARTICLE</span>
             <time class="news-card__date" datetime="2021-06-15">June 15, 2021</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2021-06-15_creator-tokens-and-community-tokens/">How Creator Tokens Could Pave the Way for Community Tokens</a></h2>
           <p class="news-card__summary">Over the past year, social tokens — those issued by creators and communities to access exclusive perks and invest in works — have taken off in the world of crypto and beyond. Celebrity artists and athletes like…</p>
           <div class="news-card__foot">
             <span>8 min read</span>
           </div>
+          </div>
         </article>
-
         <article class="news-card news-card--crypto news-card--with-image">
-          <a class="news-card__media" href="/articles/2021-06-15_crypto-and-community-owned-characters/" aria-label="Read Building Entertainment Around Characters a Community Owns">
+          <a class="news-card__media" tabindex="-1" href="/articles/2021-06-15_crypto-and-community-owned-characters/" aria-label="Read Building Entertainment Around Characters a Community Owns">
             <img src="/assets/img/articles/2021-06-15_crypto-and-community-owned-characters/preview-5c685221ec78.webp" alt="A floating mask hangs in front of a faceless silhouette." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -253,16 +296,17 @@
             <span class="news-card__type">ARTICLE</span>
             <time class="news-card__date" datetime="2021-06-15">June 15, 2021</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2021-06-15_crypto-and-community-owned-characters/">Building Entertainment Around Characters a Community Owns</a></h2>
           <p class="news-card__summary">Every day we consume popular entertainment centered on characters. A collection of successful characters can become the foundation for a franchise — e.g. Star Wars, Marvel, Harry Potter — that can span decades, and…</p>
           <div class="news-card__foot">
             <span>Zoran Basich</span>
             <span>16 min read</span>
           </div>
+          </div>
         </article>
-
         <article class="news-card news-card--technology news-card--with-image">
-          <a class="news-card__media" href="/articles/2021-06-15_fans-drive-hit-ips/" aria-label="Read How Fans Help Build Enduring Entertainment Franchises">
+          <a class="news-card__media" tabindex="-1" href="/articles/2021-06-15_fans-drive-hit-ips/" aria-label="Read How Fans Help Build Enduring Entertainment Franchises">
             <img src="/assets/img/articles/2021-06-15_fans-drive-hit-ips/preview-d945980b8d23.webp" alt="Three silhouettes in contrasting colors look in the same direction." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -270,16 +314,17 @@
             <span class="news-card__type">ARTICLE</span>
             <time class="news-card__date" datetime="2021-06-15">June 15, 2021</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2021-06-15_fans-drive-hit-ips/">How Fans Help Build Enduring Entertainment Franchises</a></h2>
           <p class="news-card__summary">The franchises of the future need to be designed to ensure quality and canon even when we hand over ownership to the fans.</p>
           <div class="news-card__foot">
             <span>Jade Raymond</span>
             <span>11 min read</span>
           </div>
+          </div>
         </article>
-
         <article class="news-card news-card--technology news-card--with-image">
-          <a class="news-card__media" href="/articles/2021-06-15_the-creator-economy-for-gaming/" aria-label="Read How Players Are Becoming Creators and Earning Through Games">
+          <a class="news-card__media" tabindex="-1" href="/articles/2021-06-15_the-creator-economy-for-gaming/" aria-label="Read How Players Are Becoming Creators and Earning Through Games">
             <img src="/assets/img/articles/2021-06-15_the-creator-economy-for-gaming/preview-bcd799a167d0.webp" alt="A joystick reaches up from a game console into a glowing sky." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -287,16 +332,22 @@
             <span class="news-card__type">ARTICLE</span>
             <time class="news-card__date" datetime="2021-06-15">June 15, 2021</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2021-06-15_the-creator-economy-for-gaming/">How Players Are Becoming Creators and Earning Through Games</a></h2>
           <p class="news-card__summary">Players are finding new ways to monetize, whether by building original game worlds, selling in-game goods, or engaging with fans using new streamer tools.</p>
           <div class="news-card__foot">
             <span>Joost van Dreunen</span>
             <span>9 min read</span>
           </div>
+          </div>
         </article>
-
+          </div>
+        </section>
+        <section class="digest-day" aria-label="Feb 27, 2021">
+          <time class="digest-stamp" datetime="2021-02-27"><span class="digest-date">Feb 27, 2021</span><span class="digest-weekday">Saturday</span></time>
+          <div>
         <article class="news-card news-card--crypto news-card--with-image">
-          <a class="news-card__media" href="/articles/2021-02-27_nfts-thousand-true-fans/" aria-label="Read How NFTs Could Help Creators Build Around Their Closest Fans">
+          <a class="news-card__media" tabindex="-1" href="/articles/2021-02-27_nfts-thousand-true-fans/" aria-label="Read How NFTs Could Help Creators Build Around Their Closest Fans">
             <img src="/assets/img/articles/2021-02-27_nfts-thousand-true-fans/preview-7726b777c54c.webp" alt="A tiny figure walks among towering luminous stems." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
@@ -304,13 +355,17 @@
             <span class="news-card__type">ARTICLE</span>
             <time class="news-card__date" datetime="2021-02-27">February 27, 2021</time>
           </div>
+          <div class="digest-copy">
           <h2><a href="/articles/2021-02-27_nfts-thousand-true-fans/">How NFTs Could Help Creators Build Around Their Closest Fans</a></h2>
           <p class="news-card__summary">In his classic 2008 essay “1000 True Fans,” Kevin Kelly predicted that the internet would transform the economics of creative activities: To be a successful creator you don’t need millions. You don’t need millions of…</p>
           <div class="news-card__foot">
             <span>Chris Dixon</span>
             <a class="digest-topic" href="/topics/nfts/">NFTs</a><span>5 min read</span>
           </div>
+          </div>
         </article>
+          </div>
+        </section>
       </div>
       <p class="news-empty" id="news-empty" hidden>No news in this section yet.</p>
       <noscript><p class="news-empty">All stories are shown above. Enable JavaScript to filter the archive.</p></noscript>
@@ -382,7 +437,7 @@
   </div>
 </footer>
 
-<script src="/assets/js/site.js?v=85ed92a2494815ae"></script>
-<script src="/assets/js/news.js?v=3128f188d7d4c29d"></script>
+<script src="/assets/js/site.js?v=1660926ecd8a5020"></script>
+<script src="/assets/js/news.js?v=53b1a39deb07c73e"></script>
 </body>
 </html>
