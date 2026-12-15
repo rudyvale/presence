@@ -106,9 +106,18 @@
   font-family: "Newsreader Fallback";
   src: local("Times New Roman Bold"), local("Liberation Serif Bold");
   font-weight: 550 800;
-  size-adjust: 106%;
-  ascent-override: 69.34%;
-  descent-override: 25%;
+  size-adjust: 105%;
+  ascent-override: 70%;
+  descent-override: 25.24%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: "Archivo Meta Fallback";
+  src: local("Arial"), local("Liberation Sans");
+  size-adjust: 98%;
+  ascent-override: 89.59%;
+  descent-override: 21.43%;
   line-gap-override: 0%;
 }
 

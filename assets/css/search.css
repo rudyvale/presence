@@ -53,9 +53,8 @@
   font: 500 clamp(1.7rem, 3.2vw, 2.8rem)/1.2 var(--font-editorial);
 }
 
-.search-bar input:focus-visible {
-  outline: 0;
-  box-shadow: 0 1px var(--cyan);
+.search-bar:focus-within {
+  border-bottom-color: #9c9aa6;
 }
 
 .search-bar input::placeholder {
@@ -63,8 +62,7 @@
 }
 
 .search-clear:hover {
-  text-decoration: underline;
-  text-underline-offset: 3px;
+  color: var(--text);
 }
 
 .search-results {
@@ -120,6 +118,14 @@
   display: flex;
   flex-wrap: wrap;
   gap: 4px 12px;
+}
+
+/* The archive link follows the results. Wait for the initial query before
+   showing it so it never jumps from the suggestions to the end of the list. */
+@media (scripting: enabled) {
+  .search-page main:has(.search-bar__field[hidden]) .search-browse {
+    visibility: hidden;
+  }
 }
 
 .search-browse {

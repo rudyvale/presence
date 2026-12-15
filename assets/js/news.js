@@ -42,7 +42,6 @@
 
   // Preserve the server-rendered rows and their image boxes while filtering.
   const groups = Array.from(grid.querySelectorAll(".digest-day"));
-  const filters = listing.querySelectorAll(".news-filter");
   const filterNotice = document.createElement("p");
   filterNotice.className = "news-filter-notice";
   filterNotice.hidden = true;
@@ -94,12 +93,6 @@
     const terms = searchTerms(query);
     const visibleStories = categoryStories.filter((card) => matchesTerms(card, terms));
 
-    filters.forEach((link) => {
-      const url = new URL(link.href);
-      if (query) url.searchParams.set("q", query);
-      else url.searchParams.delete("q");
-      link.setAttribute("href", url.pathname + url.search);
-    });
     filterNotice.hidden = !newsPage || category === "all";
     if (!filterNotice.hidden) {
       const clear = document.createElement("a");
