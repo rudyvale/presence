@@ -1,4 +1,5 @@
 .newsletter-main {
+  container: newsletter / inline-size;
   width: min(1050px, calc(100% - var(--page-gutter-left) - var(--page-gutter-right)));
   padding-block: clamp(44px, 8vw, 104px) 72px;
 }
@@ -14,7 +15,7 @@
   margin: 0 0 16px;
   max-width: 13ch;
   font-family: var(--font-display);
-  font-size: clamp(3rem, 7.3vw, 6.7rem);
+  font-size: min(10.7cqi, clamp(3rem, 7.3vw, 6.7rem));
   line-height: .96;
   letter-spacing: -.055em;
 }
@@ -53,7 +54,12 @@
   color: inherit;
   font: inherit;
 }
-.newsletter-signup .btn { flex: none; }
+.newsletter-form-row input::placeholder {
+  font-size: min(1em, 9.2cqi);
+  color: var(--muted);
+  opacity: 1;
+}
+.newsletter-signup .btn { flex: none; padding-block: 10px; }
 .newsletter-editions { padding-top: clamp(30px, 5vw, 55px); }
 .newsletter-editions > h2 {
   margin: 0 0 18px;
@@ -106,11 +112,14 @@
   color: var(--muted);
 }
 .newsletter-rss { margin-top: 24px; }
-@media (max-width: 740px) {
+@container newsletter (width < 46rem) {
   .newsletter-masthead { grid-template-columns: minmax(0, 1fr); gap: 28px; }
-  .newsletter-intro h1 { max-width: none; }
+  .newsletter-intro h1 {
+    max-width: none;
+    font-size: min(20cqi, clamp(3rem, 7.3vw, 6.7rem));
+  }
 }
-@media (max-width: 430px) {
+@container newsletter (width < 24rem) {
   .newsletter-form-row { flex-direction: column; }
   .newsletter-form-row .btn { width: 100%; }
 }
