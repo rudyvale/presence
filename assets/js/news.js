@@ -24,7 +24,7 @@
   const results = document.querySelector("[data-news-results]");
   if (!listing || !grid || !empty || !(search instanceof HTMLInputElement)) return;
 
-  const { normalize, searchTerms, matchesTerms, suggestedQuery, saveSearchState } = window.PresenceSearch;
+  const { normalize, normalizeSearch, searchTerms, matchesTerms, keywordHint, suggestedQuery, saveSearchState } = window.PresenceSearch;
   const digest = newsPage || listing.dataset.listing === "topic";
   const cards = Array.from(grid.querySelectorAll(".news-card"), (element) => {
     const category = normalize(element.querySelector(".news-card__category").textContent);
@@ -37,7 +37,7 @@
     const mark = window.PresenceReader.makeBookmark(url, title);
     if (digest) element.append(mark);
     else element.prepend(mark);
-    return { element, category, title, authors, searchText: normalize([title, summary, authors, category, type, topic].join(" ")) };
+    return { element, category, title, authors, searchText: normalizeSearch([title, summary, authors, category, type, topic].join(" ")) };
   });
 
   // Preserve the server-rendered rows and their image boxes while filtering.
@@ -57,7 +57,8 @@
   const renderEmpty = (terms, items, query) => {
     empty.replaceChildren();
     const message = document.createElement("span");
-    message.textContent = query ? "No matches in this section." : "No stories in this section yet.";
+    const hint = keywordHint(terms);
+    message.textContent = hint || (query ? "No matches in this section." : "No stories in this section yet.");
     empty.append(message);
     if (!query) return;
 
@@ -80,7 +81,8 @@
     reset.type = "button";
     reset.textContent = "Clear search";
     reset.addEventListener("click", () => setQuery(""));
-    actions.append(archive, reset);
+    if (!hint) actions.append(archive);
+    actions.append(reset);
     empty.append(actions);
   };
 

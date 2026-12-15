@@ -690,17 +690,13 @@
     saveSearchState({ ...history.state, readingList }, location.href);
     renderLibrary();
   };
-  const renderLibrary = (trigger) => {
+  const renderLibrary = (trigger, changedKey) => {
     if (!library) return;
     const catalog = new Map(stories.map((story) => [story.url, story]));
-    const actions = [...library.querySelectorAll("section:not([hidden]) button")];
-    const focusIndex = actions.indexOf(trigger);
     const ongoing = library.querySelector("#continue-reading");
     const list = library.querySelector("#bookmarks .library-rows");
     const reading = ongoing.querySelector(".library-rows");
     const empty = library.querySelector(".library-empty");
-    list.replaceChildren();
-    reading.replaceChildren();
     const addRow = (container, story, position) => {
       const row = document.createElement("article");
       row.className = "library-row";
@@ -751,6 +747,14 @@
       tab.setAttribute("aria-pressed", String(name === activeList));
       tab.querySelector("span").textContent = name === "bookmarks" ? selected.length : recent.length;
     });
+    // Updates in the other list only change its count.
+    if (changedKey && changedKey !== (inProgress ? progressKey : savedKey)) return;
+    const container = inProgress ? reading : list;
+    const focus = trigger || document.activeElement;
+    const previous = focus?.closest(".library-row");
+    const focusIndex = previous ? [...container.children].indexOf(previous) : -1;
+    list.replaceChildren();
+    reading.replaceChildren();
     if (inProgress) {
       recent.forEach((entry) => addRow(reading, catalog.get(entry.url), entry));
     } else {
@@ -759,7 +763,7 @@
     empty.hidden = Boolean(list.childElementCount || reading.childElementCount);
     if (!empty.hidden) {
       if (terms.length) {
-        empty.textContent = "No matches in this list. ";
+        empty.textContent = keywordHint(terms) || "No matches in this list. ";
         const clear = appendText(empty, "button", "archive-correction", "Clear search");
         clear.type = "button";
         clear.addEventListener("click", () => {
@@ -774,8 +778,12 @@
       }
     }
     if (focusIndex >= 0) {
-      const remaining = library.querySelectorAll("section:not([hidden]) button");
-      (remaining[Math.min(focusIndex, remaining.length - 1)] || library.querySelector('[aria-pressed="true"]')).focus();
+      const link = previous.querySelector("h3 a");
+      const rows = [...container.children];
+      const same = rows.find((row) => row.querySelector("h3 a").href === link.href);
+      const next = same || rows[Math.min(focusIndex, rows.length - 1)];
+      const target = next?.querySelector(focus === link ? "h3 a" : "button");
+      (target || library.querySelector('.library-switch [aria-pressed="true"]')).focus();
     }
   };
   librarySearch?.addEventListener("input", updateLibraryView);
@@ -788,10 +796,8 @@
 
   syncSaved();
   window.addEventListener("storage", (event) => {
-    if (!event.key || event.key === savedKey || event.key === progressKey) {
-      syncSaved();
-      renderLibrary();
-    }
+    if (!event.key || event.key === savedKey) syncSaved();
+    if (!event.key || event.key === savedKey || event.key === progressKey) renderLibrary(null, event.key);
   });
   window.addEventListener("pageshow", (event) => {
     if (event.persisted) {
@@ -972,6 +978,12 @@
     };
 
     ticker.replaceChildren(makeSequence(), makeSequence(true));
+    ticker.addEventListener("focusin", (event) => {
+      const link = event.target;
+      if (!link.matches(".story-ticker__item:focus-visible")) return;
+      const inline = link.offsetWidth > ticker.parentElement.clientWidth ? "start" : "nearest";
+      link.scrollIntoView({ block: "nearest", inline, behavior: "instant" });
+    });
     tickerRegion?.classList.add("is-ready");
     if (tickerControl) {
       tickerControl.hidden = false;
@@ -1000,7 +1012,8 @@
     ["eu", ["european union"]],
     ["sec", ["securities and exchange commission"]]
   ]);
-  const storySearchText = (item) => normalize(
+  const normalizeSearch = (text) => normalize(text.replace(/\bc\+\+/gi, "cplusplus").replace(/\bc#/gi, "csharp"));
+  const storySearchText = (item) => normalizeSearch(
     [item.title, item.author, item.summary, item.category, item.type, item.searchTopics].join(" ")
   );
   // A dotted initialism is one search term, not several one-letter substrings.
@@ -1009,8 +1022,12 @@
       const term = match.replaceAll(".", "").toLowerCase();
       return abbreviations.has(term) ? term : match;
     });
-    return normalize(query).split(" ").filter(Boolean);
+    const terms = normalizeSearch(query).split(" ").filter(Boolean);
+    // Only an empty field should match every story.
+    return terms.length || !query.trim() ? terms : [query.trim()];
   };
+  const keywordHint = (terms) => terms.length === 1 && !/[\p{L}\p{N}]/u.test(terms[0])
+    ? "Enter a word or number to search. " : "";
   const matchesTerm = (text, term) => {
     const aliases = abbreviations.get(term);
     if (!aliases) return text.includes(term);
@@ -1051,7 +1068,9 @@
   // The static section pages load news.js after this shared script.
   if (document.querySelector("[data-listing]")) {
     window.PresenceReader = Object.freeze({ makeBookmark, syncSaved });
-    window.PresenceSearch = Object.freeze({ normalize, searchTerms, matchesTerms, suggestedQuery, saveSearchState });
+    window.PresenceSearch = Object.freeze({
+      normalize, normalizeSearch, searchTerms, matchesTerms, keywordHint, suggestedQuery, saveSearchState
+    });
   }
 
   renderLibrary();
@@ -1095,20 +1114,20 @@
       : 24;
   };
 
-  const saveArchiveLocation = () => {
+  const archiveLocation = (category, visible) => {
     const url = new URL(window.location.href);
     const query = archiveSearch?.value.trim() || "";
-    const category = archiveState.category;
     url.searchParams.delete("author");
     url.searchParams.delete("q");
     if (query) url.searchParams.set(archiveState.author ? "author" : "q", query);
     if (category !== "all") url.searchParams.set("topic", category);
     else url.searchParams.delete("topic");
-    if (archiveState.visible > 24) url.searchParams.set("count", String(archiveState.visible));
+    if (visible > 24) url.searchParams.set("count", String(visible));
     else url.searchParams.delete("count");
     url.hash = suggestions ? "" : "search";
-    saveSearchState(null, url);
+    return url;
   };
+  const saveArchiveLocation = () => saveSearchState(null, archiveLocation(archiveState.category, archiveState.visible));
 
   const makeSearchRow = (item) => {
     const row = document.createElement("article");
@@ -1188,12 +1207,18 @@
   const renderMatchingPages = (terms) => {
     if (!pageResults) return;
     pageResults.replaceChildren();
-    if (terms.length && !archiveState.author) {
+    if (terms.length && !archiveState.author && archiveState.category === "all") {
       for (const link of siteLinks) {
         if (matchesTerms(link, terms)) appendText(pageResults, "a", "", link.label).href = link.href;
       }
     }
     pageResults.parentElement.hidden = !pageResults.childElementCount;
+  };
+
+  const offerAllSections = () => {
+    if (archiveState.category === "all") return;
+    const link = appendText(archiveStatus, "a", "archive-all-sections", "Search all sections");
+    link.href = archiveLocation("all", 24);
   };
 
   const renderArchive = ({ append = false, focusNew = false } = {}) => {
@@ -1208,6 +1233,7 @@
       if (!suggestions.hidden) {
         archiveMore.hidden = true;
         archiveRoot.replaceChildren();
+        archiveStatus.replaceChildren();
         return;
       }
     }
@@ -1220,36 +1246,45 @@
     if (focusNew) rows[0]?.querySelector("h3 a")?.focus();
     archiveMore.hidden = visible.length >= filtered.length;
     const section = archiveState.category === "all" ? "" : ` in ${categoryLabel(archiveState.category)}`;
+    const message = document.createElement("span");
+    archiveStatus.replaceChildren(message);
     if (filtered.length) {
       const prefix = visible.length < filtered.length ? `Showing ${visible.length} of ` : "";
-      archiveStatus.textContent = `${prefix}${filtered.length} ${filtered.length === 1 ? "article" : "articles"}${section}`;
+      message.textContent = `${prefix}${filtered.length} ${filtered.length === 1 ? "article" : "articles"}${section}`;
+      offerAllSections();
       return;
     }
     if (pageResults?.childElementCount) {
       archiveStatus.hidden = true;
       return;
     }
+    const hint = keywordHint(terms);
+    if (hint) {
+      message.textContent = hint;
+      offerAllSections();
+      return;
+    }
     const correction = archiveState.author ? "" : suggestedQuery(terms, archiveState.items, archiveState.category);
-    archiveStatus.textContent = "No articles found. ";
+    message.textContent = `No articles found${section}. `;
     if (correction) {
-      archiveStatus.append("Did you mean ");
-      const button = appendText(archiveStatus, "button", "archive-correction", correction);
+      message.append("Did you mean ");
+      const button = appendText(message, "button", "archive-correction", correction);
       button.type = "button";
       button.addEventListener("click", () => {
         archiveSearch.value = correction;
         archiveSearch.focus();
         resetAndRenderArchive();
       });
-      archiveStatus.append("?");
+      message.append("?");
     } else {
-      archiveStatus.append("Try a shorter title or a last name.");
+      message.append("Try a shorter title or a last name.");
     }
-    if (suggestions) suggestions.hidden = false;
+    offerAllSections();
+    if (suggestions && !section) suggestions.hidden = false;
   };
 
   const resetAndRenderArchive = () => {
     archiveState.author = "";
-    archiveState.category = "all";
     archiveState.visible = 24;
     saveArchiveLocation();
     renderArchive();
