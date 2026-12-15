@@ -2,6 +2,23 @@ window.PRESENCE_NEWS = [
   {
     "category": "crypto",
     "type": "NEWS",
+    "title": "Russia Shifts Crypto Tax Agent Role to Exchanges",
+    "summary": "Russia's Finance Ministry proposes making crypto exchanges tax agents for investors while exempting stablecoins from VAT pending a Dec. 17 review.",
+    "author": "Presence Editorial",
+    "date": "2026-12-15",
+    "readingTime": "4 min read",
+    "url": "/articles/2026-12-15_russia-shifts-crypto-tax-agent-role-to-exchanges-343ca50b51/",
+    "promotable": true,
+    "image": "/assets/img/articles/2026-12-15_russia-shifts-crypto-tax-agent-role-to-exchanges-343ca50b51/illustration-636d57f0.webp",
+    "imageAlt": "A faceted Ethereum diamond inside a series of luminous orbits.",
+    "thumbnail": "/assets/img/articles/2026-12-15_russia-shifts-crypto-tax-agent-role-to-exchanges-343ca50b51/thumbnail-636d57f0.webp",
+    "backdrop": "/assets/img/articles/2026-12-15_russia-shifts-crypto-tax-agent-role-to-exchanges-343ca50b51/backdrop-636d57f0.webp",
+    "preview": "/assets/img/articles/2026-12-15_russia-shifts-crypto-tax-agent-role-to-exchanges-343ca50b51/preview-b43a043114d3.webp",
+    "previewAlt": "Luminous doorways recede into the distance in front of a traveler."
+  },
+  {
+    "category": "crypto",
+    "type": "NEWS",
     "title": "Ethereum Launches Hegotá Devnet to Test Quantum-Resistant Security",
     "summary": "Ethereum launches Hegotá devnet-0 to test post-quantum security, with a proposed mainnet upgrade in early 2027.",
     "author": "Presence Editorial",
