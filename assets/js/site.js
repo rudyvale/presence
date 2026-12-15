@@ -43,7 +43,10 @@
     });
 
     document.addEventListener("keydown", (event) => {
-      if (event.key === "Escape" && closeMenu()) toggle.focus();
+      if (event.key === "Escape" && closeMenu()) {
+        event.preventDefault();
+        toggle.focus();
+      }
     });
 
     const closeOutsideMenu = (event) => {
@@ -118,6 +121,7 @@
       if (scroller.scrollHeight - scroller.clientHeight - scroller.scrollTop > 32) return;
       tracking.abort();
       inviteTemplate.after(invite);
+      invite.scrollIntoView({ block: "end", behavior: "instant" });
     };
 
     const trackScrollIntent = () => {
@@ -152,7 +156,9 @@
         if (event.key === preference && event.newValue === "1") removeInvite();
       });
       document.addEventListener("keydown", (event) => {
-        if (event.key === "Escape" && invite.isConnected && !invite.hidden) dismissInvite();
+        if (event.key !== "Escape" || event.defaultPrevented || !invite.isConnected || invite.hidden) return;
+        const bounds = invite.getBoundingClientRect();
+        if (bounds.top < innerHeight && bounds.bottom > 0) dismissInvite();
       });
       invite.querySelector('button[aria-label="Dismiss newsletter invitation"]').addEventListener("click", dismissInvite);
       const subscribeLink = invite.querySelector('a[href="/newsletter/#subscribe"]');
@@ -172,7 +178,8 @@
           reveal.setAttribute("aria-expanded", "true");
           reveal.hidden = true;
           form.hidden = false;
-          emailInput.focus();
+          invite.scrollIntoView({ block: "end", behavior: "instant" });
+          emailInput.focus({ preventScroll: true });
         });
         subscribeLink.replaceWith(reveal);
         form.addEventListener("submit", (event) => {
@@ -567,10 +574,16 @@
     const url = safeStoryUrl(location.pathname);
     if (!url || !articleMeta) return;
     const blocks = [...body.children].filter((el) => !el.classList.contains("article-recommendation"));
-    const previous = positions().find((entry) => entry.url === url);
+    const currentPosition = () => positions().find((entry) => entry.url === url && blocks[entry.block]);
+    let resume;
     let timer;
     let dirty = false;
     const inset = () => Math.ceil(document.querySelector(".reading-progress").getBoundingClientRect().bottom + 14);
+    const savePosition = (position) => {
+      const rest = positions().filter((entry) => entry.url !== url);
+      const next = position ? [position, ...rest].slice(0, 20) : rest;
+      if (storeList(progressKey, next)) updateResume(position);
+    };
     const capture = () => {
       clearTimeout(timer);
       if (!dirty) return;
@@ -578,9 +591,8 @@
       const top = inset();
       const bounds = body.getBoundingClientRect();
       if (bounds.top > top) return;
-      const rest = positions().filter((entry) => entry.url !== url);
       if (bounds.bottom <= innerHeight + 1) {
-        storeList(progressKey, rest);
+        savePosition(null);
         return;
       }
       const block = blocks.findIndex((el) => el.getBoundingClientRect().bottom > top);
@@ -588,26 +600,41 @@
       const rect = blocks[block].getBoundingClientRect();
       const offset = Math.max(0, (top - rect.top) / rect.height);
       const percent = Math.max(1, Math.floor(100 * scrollY / (scrollY + bounds.bottom - innerHeight)));
-      storeList(progressKey, [{ url, block, offset, percent }, ...rest].slice(0, 20));
+      savePosition({ url, block, offset, percent });
     };
     const restore = async () => {
       await ready;
+      const previous = currentPosition();
+      if (!previous) return;
       const anchor = blocks[previous.block];
-      if (!anchor) return;
       const rect = anchor.getBoundingClientRect();
       window.scrollBy({top: rect.top + previous.offset * rect.height - inset(), behavior: "instant"});
       anchor.tabIndex = -1;
       anchor.focus({ preventScroll: true });
     };
-    if (previous && blocks[previous.block]) {
-      const resume = appendText(articleMeta, "button", "resume-reading", "Continue reading · " + previous.percent + "%");
-      resume.type = "button";
-      resume.addEventListener("click", restore);
-      if (location.hash === "#resume" && performance.getEntriesByType("navigation")[0]?.type !== "back_forward") {
-        restore();
-        history.replaceState(history.state, "", location.pathname + location.search);
+    const updateResume = (position) => {
+      if (!position) {
+        resume?.remove();
+        resume = null;
+        return;
       }
+      if (!resume) {
+        resume = appendText(articleMeta, "button", "resume-reading", "");
+        resume.type = "button";
+        resume.addEventListener("click", restore);
+      }
+      resume.textContent = "Continue reading · " + position.percent + "%";
+    };
+    const syncResume = () => updateResume(currentPosition());
+    syncResume();
+    if (location.hash === "#resume" && performance.getEntriesByType("navigation")[0]?.type !== "back_forward") {
+      restore();
+      history.replaceState(history.state, "", location.pathname + location.search);
     }
+    window.addEventListener("storage", (event) => {
+      if (!event.key || event.key === progressKey) syncResume();
+    });
+    window.addEventListener("pageshow", syncResume);
     window.addEventListener("scroll", () => {
       dirty = true;
       clearTimeout(timer);

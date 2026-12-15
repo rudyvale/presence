@@ -14,11 +14,26 @@
   if (requestedReason && reasonSelect instanceof HTMLSelectElement && !reasonSelect.value) {
     const option = Array.from(reasonSelect.options).find((item) => item.value.toLowerCase() === requestedReason);
     if (option) option.selected = true;
-    if (option?.value === "Premium") {
-      form.elements.namedItem("subject").value ||= "Presence Premium";
-      form.elements.namedItem("message").value ||= "When will Presence Premium launch and how much will membership cost?";
-    }
   }
+  const premiumDefaults = [
+    [form.elements.namedItem("subject"), "Presence Premium"],
+    [form.elements.namedItem("message"), "When will Presence Premium launch and how much will membership cost?"]
+  ];
+  const prefilled = new Set();
+  const updateReason = () => {
+    for (const [field, text] of premiumDefaults) {
+      if (reasonSelect.value === "Premium" && !field.value) {
+        field.value = text;
+        prefilled.add(field);
+      } else if (reasonSelect.value !== "Premium" && prefilled.delete(field) && field.value === text) {
+        field.value = "";
+      }
+    }
+  };
+  updateReason();
+  reasonSelect.addEventListener("change", updateReason);
+  form.addEventListener("input", (event) => prefilled.delete(event.target));
+  form.addEventListener("reset", () => prefilled.clear());
   let submissionVersion = 0;
 
   const clearFeedback = () => {

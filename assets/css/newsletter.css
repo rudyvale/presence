@@ -9,7 +9,6 @@
   align-items: end;
   padding-bottom: clamp(32px, 5vw, 64px);
   border-bottom: 1px solid var(--line, #333044);
-  scroll-margin-top: 85px;
 }
 .newsletter-intro h1 {
   margin: 0 0 16px;
@@ -63,7 +62,6 @@
 .newsletter-issue {
   padding: 0;
   border-top: 1px solid var(--line, #333044);
-  scroll-margin-top: 85px;
 }
 .newsletter-issue summary {
   display: flex;

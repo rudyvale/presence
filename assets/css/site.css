@@ -54,10 +54,11 @@ html {
   /* Filtering a long list down to one result must not recenter the page. */
   scrollbar-gutter: stable;
   scroll-behavior: smooth;
+  scroll-padding-top: calc(var(--nav-height) + var(--chrome-gap) + env(safe-area-inset-top));
 }
 
-:target {
-  scroll-margin-top: calc(var(--nav-height) + var(--progress-height) + var(--chrome-gap) + env(safe-area-inset-top));
+html:has(.reading-progress) {
+  scroll-padding-top: calc(var(--nav-height) + var(--progress-height) + var(--chrome-gap) + env(safe-area-inset-top));
 }
 
 /* Don't let a long smooth scroll race the final layout of a linked section. */
@@ -951,9 +952,14 @@ html .nav-search-link::after {
 }
 
 .article__meta {
+  --resume-height: 44px;
   font-family: "Archivo", "Archivo Meta Fallback", Arial, sans-serif;
   color: var(--muted);
-  margin-bottom: 28px;
+  margin-bottom: var(--resume-height);
+}
+
+.article__meta:has(.resume-reading) {
+  margin-bottom: 0;
 }
 
 .article__body {
@@ -966,7 +972,7 @@ html .nav-search-link::after {
 }
 
 .article__hero-media {
-  margin: 32px 0 38px;
+  margin-bottom: 38px;
   overflow: hidden;
   border: 1px solid var(--line);
   background: var(--bg-soft);
@@ -1862,9 +1868,7 @@ html .nav-search-link::after {
 }
 
 .newsletter-invite {
-  position: sticky;
-  z-index: 4;
-  bottom: max(12px, env(safe-area-inset-bottom));
+  scroll-margin-bottom: max(18px, env(safe-area-inset-bottom));
   display: flex;
   align-items: center;
   gap: 8px;
@@ -1923,8 +1927,6 @@ html .nav-search-link::after {
   display: grid;
   grid-template-columns: minmax(0, 1fr) 44px;
   width: min(27rem, var(--wrap));
-  max-height: calc(100dvh - 24px);
-  overflow: auto;
   padding: 6px 12px 14px;
   gap: 4px 8px;
 }
@@ -1946,6 +1948,12 @@ html .nav-search-link::after {
   display: grid;
   grid-template-columns: minmax(0, 1fr) auto;
   gap: 6px;
+}
+
+@media (max-width: 24rem) {
+  .newsletter-invite .newsletter-form-row {
+    grid-template-columns: minmax(0, 1fr);
+  }
 }
 
 .newsletter-invite input[type="email"] {
@@ -4640,7 +4648,8 @@ button.bookmark { color: var(--muted); align-self: start; }
 }
 .article-tools button.bookmark { grid-column: 2; min-height: 50px; color: var(--text); }
 .article-tools details { grid-column: 1; grid-row: 1; }
-.article-tools button:last-of-type { min-width: calc(4.5em + 27px); }
+.article-tools button span { min-width: 4.5em; text-align: left; }
+.article-tools .bookmark span { min-width: 3em; }
 .article-tools .bookmark[aria-pressed=true] { color: var(--cyan); }
 .article-topics {
   border-top: 1px solid var(--line);
@@ -4660,8 +4669,7 @@ button.bookmark { color: var(--muted); align-self: start; }
   border: none;
   color: var(--cyan);
   font: 550 .93rem var(--font-body);
-  min-height: 44px;
-  margin-top: 6px;
+  min-height: var(--resume-height);
   cursor: pointer;
 }
 .resume-reading:hover { text-decoration: underline; }

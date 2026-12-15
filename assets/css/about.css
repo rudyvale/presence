@@ -149,7 +149,7 @@
   font-size: clamp(1.85rem, 3vw, 2.5rem);
   font-weight: 500;
   line-height: 1.15;
-  scroll-margin-top: calc(var(--nav-height) + 28px);
+  scroll-margin-top: 12px;
 }
 
 .about-story p {
