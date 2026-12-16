@@ -151,4 +151,5 @@
       ? "Message copied, but Telegram could not open automatically. Open it using the link below and paste your message."
       : "Your message has not been sent. Copy the prepared text below, then open Telegram and paste it into the chat.";
   });
+  if (submitButton) submitButton.disabled = false;
 })();

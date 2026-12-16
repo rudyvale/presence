@@ -482,10 +482,6 @@
     return svg;
   };
 
-  document.querySelector(".nav-account-link")?.prepend(articleIcon(
-    "M16 8a4 4 0 1 1-8 0 4 4 0 1 1 8 0M4.5 21a7.5 6 0 0 1 15 0"
-  ));
-
   // Only article paths and positions live on this device. Titles and links
   // always come from the validated catalog, never from browser storage.
   const savedKey = "presence-saved-v1";
