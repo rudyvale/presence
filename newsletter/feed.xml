@@ -6,7 +6,17 @@
     <description>A daily digest of news, interviews and essays published by Presence.</description>
     <language>en</language>
     <atom:link rel="self" type="application/rss+xml" href="https://presence.news/newsletter/feed.xml" />
-    <lastBuildDate>Tue, 15 Dec 2026 21:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 21:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Presence Newsletter · Wednesday, December 16, 2026</title>
+      <link>https://presence.news/newsletter/#issue-2026-12-16</link>
+      <guid isPermaLink="true">https://presence.news/newsletter/#issue-2026-12-16</guid>
+      <pubDate>Wed, 16 Dec 2026 21:00:00 GMT</pubDate>
+      <description>&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://presence.news/articles/2026-12-16_perak-police-discard-1-855-seized-bitcoin-rigs-after-legal-proces-8e0c03aa66/"&gt;Perak Police Discard 1,855 Seized Bitcoin Rigs After Legal Process Ends&lt;/a&gt;&lt;p&gt;Perak police disposed of 1,855 seized Bitcoin mining machines valued at RM371,000 after legal proceedings concluded for 86 cases.&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://presence.news/articles/2026-12-16_polygon-chain-scales-capacity-and-launches-fast-confirmations-2d8c66be9b/"&gt;Polygon Chain Scales Capacity and Launches Fast Confirmations&lt;/a&gt;&lt;p&gt;Polygon Labs expanded execution capacity fivefold since July 2025 and introduced 200ms preliminary confirmations for institutional stablecoin payments.&lt;/p&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
+    </item>
     <item>
       <title>Presence Newsletter · Tuesday, December 15, 2026</title>
       <link>https://presence.news/newsletter/#issue-2026-12-15</link>
@@ -135,16 +145,6 @@
       <description>&lt;ul&gt;
 &lt;li&gt;&lt;a href="https://presence.news/articles/2026-12-03_apechain-network-halted-following-massive-yield-mechanism-exploit-eb612d11a2/"&gt;ApeChain Network Halted Following Massive Yield Mechanism Exploit&lt;/a&gt;&lt;p&gt;ApeChain suspended operations after an attacker exploited a yield vulnerability to steal roughly $9.87 million in APE tokens, freezing only 130 million while the rest were moved to Ethereum.&lt;/p&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href="https://presence.news/articles/2026-12-03_hong-kong-advances-licensing-bill-for-four-new-crypto-service-cat-e2f86041b5/"&gt;Hong Kong Advances Licensing Bill for Four New Crypto Service Categories&lt;/a&gt;&lt;p&gt;Hong Kong introduced a bill to license four additional crypto service types, bringing dealers and custodians under a new regulatory regime with no immediate start date set.&lt;/p&gt;&lt;/li&gt;
-&lt;/ul&gt;</description>
-    </item>
-    <item>
-      <title>Presence Newsletter · Wednesday, December 2, 2026</title>
-      <link>https://presence.news/newsletter/#issue-2026-12-02</link>
-      <guid isPermaLink="true">https://presence.news/newsletter/#issue-2026-12-02</guid>
-      <pubDate>Wed, 02 Dec 2026 21:00:00 GMT</pubDate>
-      <description>&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://presence.news/articles/2026-12-02_binance-lists-monad-with-marketing-fund-and-seed-tag-restrictions-da66596e29/"&gt;Binance Lists Monad with Marketing Fund and Seed Tag Restrictions&lt;/a&gt;&lt;p&gt;Binance will list Monad on Dec. 2 with a waived fee, an 850 million MON marketing fund, and seed tag risk requirements for traders.&lt;/p&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://presence.news/articles/2026-12-02_putin-targets-crypto-taxation-as-russian-market-expands-6910854743/"&gt;Putin Targets Crypto Taxation as Russian Market Expands&lt;/a&gt;&lt;p&gt;President Putin estimates 3.7 trillion rubles in Russian crypto investments while new tax rules and trading restrictions take effect.&lt;/p&gt;&lt;/li&gt;
 &lt;/ul&gt;</description>
     </item>
   </channel>
