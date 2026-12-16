@@ -84,9 +84,11 @@
   column-gap: clamp(28px, 5vw, 70px);
 }
 
-.search-suggestions h2 {
-  font: 600 0.9rem/1.5 var(--font-body);
+:root .search-suggestions h2 {
+  font: 650 .74rem/1.45 var(--font-body);
   color: var(--cyan);
+  text-transform: uppercase;
+  letter-spacing: .1em;
   margin-bottom: 12px;
 }
 
@@ -100,21 +102,42 @@
   border-top: 1px solid var(--line);
 }
 
-.search-suggestions li:last-child {
+.search-suggestions li:last-of-type {
   border-bottom: 1px solid var(--line);
 }
 
 .search-suggestions li a,
-.search-hit h3 {
+:root .search-hit h3 {
   display: block;
-  font: 550 1.08rem/1.35 var(--font-editorial);
+  font: 620 clamp(1.25rem, 1.68vw, 1.45rem)/1.13 var(--font-editorial);
+  font-variation-settings: "opsz" 46;
+  letter-spacing: -.025em;
+  text-wrap: pretty;
 }
+.search-suggestions li a { text-wrap: balance; }
 
 .search-suggestions time {
   display: block;
   margin-top: 6px;
   color: var(--muted);
   font-size: 0.8rem;
+}
+
+/* Each section has a heading and three stories. Keep paired dates on the same line. */
+@supports (grid-template-rows: subgrid) {
+  @container results (width >= 37rem) {
+    .search-suggestions :is(section, ul) {
+      display: grid;
+      grid-template-rows: subgrid;
+      grid-row: span 4;
+    }
+    .search-suggestions ul { grid-row: span 3; }
+    .search-suggestions li {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+  }
 }
 
 /* The archive link follows the results. Wait for the initial query before
@@ -160,13 +183,6 @@
   }
 }
 
-@supports (text-box: trim-start cap alphabetic) {
-  .search-hit h3 {
-    text-box: trim-start cap alphabetic;
-    padding-block-start: .055em;
-  }
-}
-
 .search-hit .archive-thumb {
   grid-row: 1 / span 2;
 }
@@ -185,9 +201,8 @@
     padding-block: var(--card-inset);
   }
   .search-hit .archive-thumb { aspect-ratio: 4 / 3; }
-  .search-hit h3 {
+  :root .search-hit h3 {
     font-size: clamp(1.125rem, 4.7vw, 1.38rem);
-    line-height: 1.13;
   }
 }
 

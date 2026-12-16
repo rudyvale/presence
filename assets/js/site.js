@@ -513,7 +513,7 @@
 
   const bookmarkPath = "M5 4a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v17l-7-5-7 5z";
   let messageTimer;
-  const announce = (message) => {
+  const announce = (message, undo) => {
     let notice = document.querySelector(".reader-notice");
     if (!notice) {
       notice = appendText(document.body, "div", "reader-notice", "");
@@ -521,7 +521,23 @@
     }
     notice.textContent = message;
     clearTimeout(messageTimer);
-    messageTimer = setTimeout(() => { notice.textContent = ""; }, 3000);
+    const clear = () => { notice.textContent = ""; };
+    messageTimer = setTimeout(clear, undo ? 10000 : 3000);
+    if (!undo) return;
+    const action = appendText(notice, "button", "reader-notice__undo", "Undo");
+    action.type = "button";
+    action.setAttribute("aria-keyshortcuts", "Control+z Meta+z");
+    action.addEventListener("click", undo);
+    const pause = () => clearTimeout(messageTimer);
+    const restart = () => {
+      if (!action.isConnected || action.matches(":hover, :focus")) return;
+      pause();
+      messageTimer = setTimeout(clear, 10000);
+    };
+    action.addEventListener("focus", pause);
+    action.addEventListener("blur", restart);
+    action.addEventListener("pointerenter", pause);
+    action.addEventListener("pointerleave", restart);
   };
   const updateMark = (button, selected) => {
     button.setAttribute("aria-pressed", String(selected));
@@ -560,10 +576,85 @@
           { duration: 330, easing: "ease-out" }
         );
       }
-      announce(removing ? "Removed from saved" : "Saved in this browser");
+      if (library && removing) offerRestore(savedKey, url);
+      else announce(removing ? "Removed from saved" : "Saved in this browser");
       if (library) renderLibrary(button);
     });
     return button;
+  };
+
+  const addReadingSize = (body, preserve) => {
+    const preference = "presence-text-size-v1";
+    const choices = [90, 100, 115, 130, 150];
+    const readSize = () => {
+      try {
+        const size = Number(localStorage.getItem(preference));
+        if (choices.includes(size)) return size;
+      } catch {}
+      return 100;
+    };
+    const picker = document.createElement("details");
+    picker.className = "reading-size";
+    const summary = appendText(picker, "summary", "", "");
+    appendText(summary, "span", "", "Aa");
+    summary.title = "Text size";
+    const panel = appendText(picker, "div", "reading-size__panel", "");
+    panel.setAttribute("role", "group");
+    panel.setAttribute("aria-label", "Article text size");
+    appendText(panel, "span", "reading-size__label", "Text size");
+    const reset = appendText(panel, "button", "reading-size__reset", "Reset");
+    const down = appendText(panel, "button", "reading-size__step", "−");
+    const value = appendText(panel, "output", "", "");
+    const up = appendText(panel, "button", "reading-size__step", "+");
+    let current;
+    const apply = (size, initial = false) => {
+      if (current === size) return;
+      current = size;
+      const resize = () => { body.dataset.textSize = size; };
+      if (initial) resize();
+      else preserve(resize);
+      value.textContent = size + "%";
+      summary.setAttribute("aria-label", "Text size, " + value.textContent);
+      down.setAttribute("aria-disabled", String(size === choices[0]));
+      up.setAttribute("aria-disabled", String(size === choices.at(-1)));
+      reset.setAttribute("aria-disabled", String(size === 100));
+    };
+    const setup = (button, label, step) => {
+      button.type = "button";
+      button.setAttribute("aria-label", label);
+      button.addEventListener("click", () => {
+        if (button.getAttribute("aria-disabled") === "true") return;
+        apply(step ? choices[choices.indexOf(current) + step] : 100);
+        try {
+          if (current === 100) localStorage.removeItem(preference);
+          else localStorage.setItem(preference, String(current));
+        } catch {
+          announce("Text size changed for this page only.");
+        }
+      });
+    };
+    setup(reset, "Reset text size", 0);
+    setup(down, "Decrease text size", -1);
+    setup(up, "Increase text size", 1);
+    picker.addEventListener("keydown", (event) => {
+      if (event.key !== "Escape" || !picker.open) return;
+      event.preventDefault();
+      picker.open = false;
+      summary.focus({ preventScroll: true });
+    });
+    const closeOutside = (event) => {
+      if (picker.open && !picker.contains(event.target)) picker.open = false;
+    };
+    document.addEventListener("click", closeOutside);
+    document.addEventListener("focusin", closeOutside);
+    window.addEventListener("storage", (event) => {
+      if (!event.key || event.key === preference) apply(readSize());
+    });
+    window.addEventListener("pageshow", (event) => {
+      if (event.persisted) apply(readSize());
+    });
+    readingProgress.append(picker);
+    apply(readSize(), true);
   };
 
   // Keep the reading anchor relative to a paragraph so it also works after
@@ -577,8 +668,10 @@
     let resume;
     let timer;
     let dirty = false;
+    let visible;
     let atProfile = !!document.querySelector(".author:target");
     window.addEventListener("hashchange", () => {
+      visible = null;
       atProfile = !!document.querySelector(".author:target");
     });
     const inset = () => Math.ceil(document.querySelector(".reading-progress").getBoundingClientRect().bottom + 14);
@@ -595,11 +688,33 @@
       }
       return { block, offset: (top - rect.top) / rect.height };
     };
-    const scrollToAnchor = ({ block, offset, gap }) => {
+    const rememberView = (anchor) => {
+      visible = { anchor, width: innerWidth, y: scrollY };
+    };
+    const scrollToAnchor = (anchor) => {
+      const { block, offset, gap } = anchor;
       const rect = blocks[block].getBoundingClientRect();
       const distance = gap ? -gap * gapBefore(block, rect) : offset * rect.height;
       window.scrollBy({top: rect.top + distance - inset(), behavior: "instant"});
+      rememberView(anchor);
     };
+    // Only reflow a settled reading position. A scroll still in progress wins.
+    const reflow = () => {
+      if (!visible || visible.width === innerWidth || window.matchMedia("print").matches) return;
+      if (dirty && Math.abs(scrollY - visible.y) > 1) visible = null;
+      else scrollToAnchor(visible.anchor);
+    };
+    window.addEventListener("resize", reflow);
+    addReadingSize(body, (resize) => {
+      const top = inset();
+      const bounds = body.getBoundingClientRect();
+      const anchor = bounds.top <= top && bounds.bottom > top ? findAnchor(top) : null;
+      resize();
+      if (anchor) scrollToAnchor(anchor);
+      else if (bounds.bottom <= top) {
+        window.scrollBy({top: body.getBoundingClientRect().bottom - bounds.bottom, behavior: "instant"});
+      }
+    });
     const savePosition = (position) => {
       const rest = positions().filter((entry) => entry.url !== url);
       const next = position ? [position, ...rest].slice(0, 20) : rest;
@@ -608,6 +723,8 @@
     const capture = () => {
       clearTimeout(timer);
       if (!dirty) return;
+      reflow();
+      visible = null;
       dirty = false;
       const top = inset();
       const bounds = body.getBoundingClientRect();
@@ -621,6 +738,7 @@
       const anchor = findAnchor(top);
       if (!anchor) return;
       const percent = Math.max(1, Math.floor(100 * scrollY / (scrollY + bounds.bottom - innerHeight)));
+      rememberView(anchor);
       savePosition({ url, ...anchor, percent });
     };
     const restore = async () => {
@@ -710,6 +828,58 @@
     saveSearchState({ ...history.state, readingList }, location.href);
     renderLibrary();
   };
+  // Keep the last unfiltered display order through a run of deletions. Two
+  // tabs can undo neighbouring rows in either order, so indices alone drift.
+  const listOrder = new Map();
+  const rememberOrder = (key, urls) => {
+    const previous = listOrder.get(key) || [];
+    let matched = 0;
+    for (const url of previous) if (url === urls[matched]) matched++;
+    if (matched !== urls.length) listOrder.set(key, urls);
+  };
+  const offerRestore = (key, entry) => {
+    const progress = key === progressKey;
+    const url = progress ? entry.url : entry;
+    const order = listOrder.get(key) || [];
+    const older = new Set(order.slice(order.indexOf(url) + 1));
+    announce(progress ? "Reading position removed" : "Bookmark removed", () => {
+      const current = progress ? positions() : [...bookmarks()];
+      if (!current.some((item) => (progress ? item.url : item) === url)) {
+        if (progress && current.length >= 20) {
+          announce("Reading history is full. Newer positions were kept.");
+          return;
+        }
+        // Positions are stored newest first, bookmarks oldest first.
+        if (progress) {
+          const next = current.findIndex((item) => older.has(item.url));
+          current.splice(next < 0 ? current.length : next, 0, entry);
+        } else {
+          current.splice(current.findLastIndex((item) => older.has(item)) + 1, 0, entry);
+        }
+        if (!storeList(key, current)) {
+          announce("Couldn’t restore this story. Check your browser’s storage settings.");
+          return;
+        }
+      }
+      syncSaved();
+      renderLibrary(null, key);
+      const restored = [...library.querySelectorAll(".library-row h3 a")].find((link) => link.pathname === url);
+      const tab = library.querySelector('.library-switch [aria-pressed="true"]');
+      (restored || tab).focus({ preventScroll: true });
+      announce(progress ? "Reading position restored" : "Bookmark restored");
+    });
+  };
+  if (library) document.addEventListener("keydown", (event) => {
+    if (event.defaultPrevented || event.altKey || event.shiftKey || event.isComposing ||
+        !(event.ctrlKey || event.metaKey) || event.key.toLowerCase() !== "z" ||
+        event.target.closest?.("input, textarea, [contenteditable=true]")) return;
+    const undo = document.querySelector(".reader-notice__undo");
+    if (undo) {
+      event.preventDefault();
+      undo.click();
+    }
+  });
+
   const renderLibrary = (trigger, changedKey) => {
     if (!library) return;
     const catalog = new Map(stories.map((story) => [story.url, story]));
@@ -727,23 +897,37 @@
       heading.append(link);
       copy.append(heading);
       const meta = appendStoryMeta(copy, story);
-      if (position) meta.prepend(position.percent + "% read ");
+      if (position) {
+        const label = appendText(meta, "span", "library-percent", position.percent + "% read");
+        meta.prepend(label);
+      }
       if (story.thumbnail) {
         const image = storyImageLink({ ...story, image: story.thumbnail }, "archive-thumb");
         image.href = link.href;
+        if (position) {
+          const progress = document.createElement("progress");
+          progress.max = 100;
+          progress.value = position.percent;
+          progress.setAttribute("aria-hidden", "true");
+          image.append(progress);
+        }
         row.append(image);
       }
       row.append(copy);
       if (position) {
         const dismiss = appendText(row, "button", "bookmark", "");
         dismiss.type = "button";
-        dismiss.append(articleIcon("M6 6l12 12M6 18 18 6", "4 0 16 24"));
+        dismiss.append(articleIcon("M5 5l14 14M5 19 19 5", "4 2 16 24"));
         dismiss.title = "Forget reading position";
         dismiss.setAttribute("aria-label", "Forget reading position for " + story.title);
         dismiss.addEventListener("click", () => {
-          if (storeList(progressKey, positions().filter((entry) => entry.url !== story.url))) {
+          const items = positions();
+          const index = items.findIndex((entry) => entry.url === story.url);
+          if (index === -1) return renderLibrary(dismiss);
+          const [removed] = items.splice(index, 1);
+          if (storeList(progressKey, items)) {
             renderLibrary(dismiss);
-            announce("Reading position removed");
+            offerRestore(progressKey, removed);
           } else announce("Couldn’t remove reading position");
         });
       } else {
@@ -757,8 +941,12 @@
       if (!item) return false;
       return matchesTerms({ searchText: storySearchText(item) }, terms);
     };
-    const recent = positions().filter((entry) => matches(entry.url));
-    const selected = [...saved].reverse().filter(matches);
+    const unfinished = positions();
+    const marked = [...saved].reverse();
+    rememberOrder(progressKey, unfinished.map((entry) => entry.url));
+    rememberOrder(savedKey, marked);
+    const recent = unfinished.filter((entry) => matches(entry.url));
+    const selected = marked.filter(matches);
     const inProgress = activeList === "continue-reading";
     ongoing.hidden = !inProgress;
     list.parentElement.hidden = inProgress;
@@ -1047,6 +1235,8 @@
     // Swipes change slides only while the whole image fits. Keep native panning and pinch zoom.
     let swipe;
     let suppressClick = false;
+    const horizontalSwipe = (point, threshold) => swipe &&
+      Math.abs(point.clientX - swipe.clientX) > Math.max(threshold, Math.abs(point.clientY - swipe.clientY) * 1.5);
     canvas.addEventListener("pointerdown", (event) => {
       drag = swipe = null;
       suppressClick = false;
@@ -1066,14 +1256,18 @@
       suppressClick = true;
       canvas.scrollTo(drag.left + dx, drag.top + dy);
     });
+    // A native fling can swallow the next tap on a gallery control. Only claim
+    // the horizontal movement of one finger once its direction is clear.
+    if (multiple) canvas.addEventListener("touchmove", (event) => {
+      if (event.cancelable && event.touches.length === 1 && horizontalSwipe(event.touches[0], 8)) {
+        event.preventDefault();
+      }
+    }, { passive: false });
     canvas.addEventListener("pointercancel", () => { swipe = drag = null; });
     canvas.addEventListener("pointerup", (event) => {
-      if (swipe?.pointerId === event.pointerId) {
-        const dx = event.clientX - swipe.clientX;
-        if (Math.abs(dx) > Math.max(44, Math.abs(event.clientY - swipe.clientY) * 1.5)) {
-          suppressClick = true;
-          select(index + (dx < 0 ? 1 : -1));
-        }
+      if (swipe?.pointerId === event.pointerId && horizontalSwipe(event, 44)) {
+        suppressClick = true;
+        select(index + (event.clientX < swipe.clientX ? 1 : -1));
       }
       swipe = drag = null;
     });
@@ -1188,7 +1382,7 @@
     if (story.author) appendText(meta, "span", "story-name", story.author + " ");
     const details = appendText(meta, "span", "story-details", "");
     const date = makeStoryTime(story);
-    if (date) details.append(date, " · ");
+    if (date) details.append(date);
     appendText(details, "span", "story-duration", story.readingTime);
     return meta;
   };

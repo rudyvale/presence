@@ -16,7 +16,7 @@
   max-width: 13ch;
   font-family: var(--font-display);
   font-size: clamp(3rem, 8cqi, 6rem);
-  line-height: .96;
+  line-height: 1.02;
   letter-spacing: -.055em;
 }
 .newsletter-intro p {
