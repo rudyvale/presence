@@ -15,7 +15,7 @@
 <meta name="twitter:description" content="To truly augment human intelligence, we need to design new workflows for machine learning models such as GPT-3 and AI code-generation models.">
 <link rel="icon" href="/assets/img/presence-icon.png" type="image/png">
 <link rel="stylesheet" href="/assets/css/fonts.css?v=6f33a045a446bb35">
-<link rel="stylesheet" href="/assets/css/site.css?v=4c5228be26a4683a">
+<link rel="stylesheet" href="/assets/css/site.css?v=90127124e99f391e">
 <template data-presence-slot="SEO:START"></template>
 <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -110,7 +110,7 @@
   <article>
     <span class="article__cat">Technology</span>
     <h1 class="article__title">Putting GPT-3 Into Human Workflows: Part Two</h1>
-    <p class="article__meta">Niko Grupen · <time datetime="2022-03-08">March 8, 2022</time> · 9 min read</p>
+    <p class="article__meta"><span class="article__byline"><a href="/search/?author=Niko%20Grupen">Niko Grupen</a></span> <span class="article__info"><time datetime="2022-03-08">March 8, 2022</time> <span class="article__duration"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 1 0 18 9 9 0 1 1 0-18M12 7v5l3 2"></path></svg>9 min read</span></span></p>
 
     <figure class="article__hero-media">
       <img src="/assets/img/articles/2022-03-08_alphafold-gpt-3-and-how-to-augment-intelligence-with-ai-pt-2/illustration-382d26a18fb7.webp" alt="A tunnel of rotating square frames among connected points of light." width="1280" height="720" decoding="async" fetchpriority="high">
@@ -120,7 +120,7 @@
     <div class="article__body">
       <p class="article__lede">As we saw in Part 1, you can begin addressing a range of important problems by constructing augmentation infrastructure around an artificial intelligence model’s strengths. Does the model produce text? Build around text. Can it predict 3D structures accurately? Build around 3D structures. But taking an artificial intelligence system entirely at face value also has its own limits.</p>
       <p class="article__lede">Douglas Engelbart used the phrase co-evolution to describe how humanity’s tools and the methods for using them change and advance together. Models like GPT-3 and DALL-E mark a major step in the evolution of tools, but that is only one side of the equation. If you build around the model without also building new tools and processes for it, you are left with whatever it gives you. The model’s shortcomings become your shortcomings. If you dislike the outcome, you have to repair it yourself. And because training any of the large, complicated AI systems we have discussed so far demands enormous amounts of data and computation, you probably do not have the resources to alter the model very much.</p>
-      <p class="article__image"><img src="/assets/img/articles/2022-03-08_alphafold-gpt-3-and-how-to-augment-intelligence-with-ai-pt-2/images/02_bff698ec.webp" alt="Co-evolution throughout the (recent) history of technology." width="2000" height="1016" loading="lazy" decoding="async"></p>
+      <p class="article__image"><img src="/assets/img/articles/2022-03-08_alphafold-gpt-3-and-how-to-augment-intelligence-with-ai-pt-2/images/02_bff698ec.webp" alt="Co-evolution throughout the (recent) history of technology." width="1920" height="975" loading="lazy" decoding="async"></p>
       <p>This is somewhat of a dilemma: on the one hand, we lack the resources to meaningfully alter the model. On the other hand, to solve for our particular use case, we need to change the model, or at least find better ways to work with it. For prompt-based models like GPT-3 and DALL-E, the two simplest ways to address this fixed-model dilemma are prompt-hacking and fine-tuning — neither of which is especially efficient:</p>
       <ul>
         <li>Prompt-hacking: GPT-3 and DALL-E work from natural-language prompts — given a descriptive sentence (or even a set of input/output examples, in GPT-3’s case), the model produces one or more outputs. The quality of the model’s results depends heavily on that prompt, so what do you do when the output falls short of your expectations or your application’s needs? You can simply try another prompt! This iterative trial-and-error method is called prompt-hacking. Fine-tuning: Note that earlier I said, “You likely don’t have the resources to change the model all that much,” not, “You likely don’t have the resources to change the model at all.” In fact, you can adjust the model a little through a process known as fine-tuning. If you have data specific to your use case, you can provide it to the model, and the model becomes better suited to your application and more likely to be accurate (that is, it is fine-tuned to your application). While fine-tuning improves on the blind searching of prompt-hacking, it depends on data, which usually means locating enough high-quality data points and labeling them by hand.</li>
@@ -133,7 +133,7 @@
       <p>To let your users do the work for you, you will want to build a recursive loop that cross-checks user activity against each prompt and turns engagement metrics into a ranking of your active content prompts. Once you have that, standard A/B testing will automatically reveal prompt insights and you can promote good prompts, drop bad ones, and even compare how similar newly generated prompts are to ones you have tested before.</p>
       <p>But that is not all — the same user engagement signal can also be used for fine-tuning.</p>
       <p>Let’s step back one more time and concentrate on GPT-3’s performance. As long as you keep a record of the inputs you are sending to GPT-3 (asset types + candidate themes), you can combine that data with the quality rankings you just received from further down in your content pipeline to build a dataset of successful and unsuccessful input-output pairs. That dataset can then be used to fine-tune GPT-3 on game-design-focused prompt generation, making it even better at creating prompts for your application.</p>
-      <p class="article__image"><img src="/assets/img/articles/2022-03-08_alphafold-gpt-3-and-how-to-augment-intelligence-with-ai-pt-2/images/03_8421cb03.webp" alt="A cyclical, user-driven pipeline for automated prompt management and fine-tuning, in the context of our skin generation example for gaming." width="2000" height="1016" loading="lazy" decoding="async"></p>
+      <p class="article__image"><img src="/assets/img/articles/2022-03-08_alphafold-gpt-3-and-how-to-augment-intelligence-with-ai-pt-2/images/03_8421cb03.webp" alt="A cyclical, user-driven pipeline for automated prompt management and fine-tuning, in the context of our skin generation example for gaming." width="1920" height="975" loading="lazy" decoding="async"></p>
       <p>This user-driven cyclical pipeline helps DALL-E create better content for your users by surfacing the best prompts, and helps GPT-3 generate better prompts by fine-tuning on examples produced from your own user activity. With no need to worry about prompt-hacking and fine-tuning, you are free to focus on larger-ticket items, like which assets come next in the pipeline, and which new content themes might lead to even more interesting skins later on.</p>
       <h2>Personalized learning experiences</h2>
       <p>There is also a huge opportunity to build middleware that connects creative industries and creative, personalized content-generating models. AI models and the services they enable (for example, code-generation assistants) could be useful in use cases that call for novel content creation. This, again, depends on using our understanding of the AI system and how it functions to imagine ways we can adjust its behavior ever so slightly to create new and better experiences.</p>
@@ -143,7 +143,7 @@
         <li>Skill level: This is obvious. The exercises should sit in the Goldilocks zone of the user’s current abilities — not too easy, not too hard. (As a result, this is also what is known as the Flow Zone — meaning the blend of task difficulty and user ability most likely to help the user enter a state of flow.) Age range: If the user is a child, examples featuring superheroes and sports figures may be the most exciting. If the user is an adult, cute examples may not be as appealing as, say, current affairs or pop culture references. Intended occupation: Many people do learn to code in order to get a new job. Being able to work on programming problems tied to, say, finance or security might create a more satisfying learning experience for a future financial or security engineer.</li>
       </ul>
       <p>Writing the docstrings yourself is tedious and manual, so personalizing these tools’ outputs should be as automated as possible. Fortunately, we know of another AI system, GPT-3, that is excellent at generating virtually any kind of text — so perhaps we can outsource the docstring creation to GPT-3.</p>
-      <p class="article__image"><img src="/assets/img/articles/2022-03-08_alphafold-gpt-3-and-how-to-augment-intelligence-with-ai-pt-2/images/04_e7ca6c05.webp" alt="" width="2000" height="1287" loading="lazy" decoding="async"></p>
+      <p class="article__image"><img src="/assets/img/articles/2022-03-08_alphafold-gpt-3-and-how-to-augment-intelligence-with-ai-pt-2/images/04_e7ca6c05.webp" alt="Two workflows show where personalized criteria can guide GPT-3 and Copilot in creating a library of coding exercises." width="1920" height="1236" loading="lazy" decoding="async"></p>
       <p>This can be done in one of two ways. One option is to ask GPT-3 to create generic docstrings that match a particular skill or concept (for example, looping, recursion, etc.). With a single prompt, you can produce any number of boilerplate docstrings. Then, using a curated list of target themes and keywords (a small amount of manual effort), you can swap variable names in the boilerplate to fit your target audience. Alternatively, you can try giving GPT-3 both the target skills/concepts and themes at the same time and let GPT-3 adapt the docstrings to your themes automatically.</p>
       <p>Of course, the success of this idea depends on the quality of GPT-3’s content. For one thing, you will want to make sure the exercises generated by this combination of GPT-3 and a coding assistant are appropriate for the user’s age. Perhaps an aligned model like InstructGPT would be better here.</p>
       <h2>The path forward</h2>
@@ -153,13 +153,10 @@
 
         <section class="authors" aria-labelledby="author-profiles-title">
       <h2 class="visually-hidden" id="author-profiles-title">About the author</h2>
-      <div class="author">
-        <div class="author__avatar" aria-hidden="true">
-          <img src="/assets/img/presence-logo.webp" alt="" width="64" height="64" decoding="async" loading="lazy">
-        </div>
+      <div class="author" id="author-1">
+        <div class="author__avatar" aria-hidden="true">NG</div>
         <p class="author__bio"><strong>Niko Grupen</strong> is a Ph.D. student at Cornell, where he thinks about how the ingredients of human intelligence can make AI more capable. Prior to Cornell, Niko was a Machine Learning Engineer at Apple.</p>
         <div class="author__links">
-          <span>Explore</span>
           <a href="/search/?author=Niko%20Grupen" aria-label="More articles by Niko Grupen">More articles</a>
         </div>
       </div>
@@ -281,6 +278,6 @@
   </template>
 </footer>
 
-<script src="/assets/js/site.js?v=331368921af16d91"></script>
+<script src="/assets/js/site.js?v=a7573746986be137"></script>
 </body>
 </html>

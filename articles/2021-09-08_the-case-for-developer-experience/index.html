@@ -15,7 +15,7 @@
 <meta name="twitter:description" content="How are developers supposed to manage and coordinate fast-moving, heterogeneous systems including maintenance &amp; operations — and free themselves to build?">
 <link rel="icon" href="/assets/img/presence-icon.png" type="image/png">
 <link rel="stylesheet" href="/assets/css/fonts.css?v=6f33a045a446bb35">
-<link rel="stylesheet" href="/assets/css/site.css?v=4c5228be26a4683a">
+<link rel="stylesheet" href="/assets/css/site.css?v=90127124e99f391e">
 <template data-presence-slot="SEO:START"></template>
 <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -110,7 +110,7 @@
   <article>
     <span class="article__cat">Technology</span>
     <h1 class="article__title">Building Developer Tools for Messy, Evolving Systems</h1>
-    <p class="article__meta">Jean Yang · <time datetime="2021-09-08">September 8, 2021</time> · 19 min read</p>
+    <p class="article__meta"><span class="article__byline"><a href="/search/?author=Jean%20Yang">Jean Yang</a></span> <span class="article__info"><time datetime="2021-09-08">September 8, 2021</time> <span class="article__duration"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 1 0 18 9 9 0 1 1 0-18M12 7v5l3 2"></path></svg>19 min read</span></span></p>
 
     <figure class="article__hero-media">
       <img src="/assets/img/articles/2021-09-08_the-case-for-developer-experience/illustration-f7a57463b3dc.webp" alt="A set of separated layers among connected points of light." width="1280" height="720" decoding="async" fetchpriority="high">
@@ -140,7 +140,7 @@
       <h2>The Software Heterogeneity Problem</h2>
       <p>Here’s how the Software Heterogeneity Problem came to pose one of the biggest challenges to good developer experience today: Even the simplest web app has a front end, an application layer, and a database. As the needs of a system evolve, along with the tools available, tech stacks inevitably become messy collages of tools, full of their own languages, technologies, workflows.</p>
       <p>Moreover, high-performance technology organizations from Netflix to Amazon to Uber are increasingly adopting complex Death Star-like systems with thousands of microservices:</p>
-      <p class="article__image"><img src="/assets/img/articles/2021-09-08_the-case-for-developer-experience/images/02_6179433e.webp" alt="" width="1024" height="450" loading="lazy" decoding="async"></p>
+      <p class="article__image"><img src="/assets/img/articles/2021-09-08_the-case-for-developer-experience/images/02_6179433e.webp" alt="Service maps for Hailo, Netflix and Twitter trace dense connections among hundreds of microservices." width="1024" height="450" loading="lazy" decoding="async"></p>
       <p>One implication of all this is that testing software — as a way to determine whether source code violates a specification — makes less and less sense in isolation.</p>
       <p>More broadly, tools that provide automated software assurance to one service at a time become less effective in scope given the messy realities they exist within. For example, static code analyzers that operate by semantically modeling the code assume the worst when checking across network calls, so they are not very useful for reasoning about cross-service interactions.</p>
       <p>But it’s not just in these types of systems where the utility of application-level software quality tools is lost. The minute that code calls any code outside the known system, the scope of code-level solutions becomes greatly diminished.</p>
@@ -187,13 +187,10 @@
 
         <section class="authors" aria-labelledby="author-profiles-title">
       <h2 class="visually-hidden" id="author-profiles-title">About the author</h2>
-      <div class="author">
-        <div class="author__avatar" aria-hidden="true">
-          <img src="/assets/img/presence-logo.webp" alt="" width="64" height="64" decoding="async" loading="lazy">
-        </div>
+      <div class="author" id="author-1">
+        <div class="author__avatar" aria-hidden="true">JY</div>
         <p class="author__bio"><strong>Jean Yang</strong> is the founder and CEO of Akita Software. Previously, she was a professor of Computer Science at Carnegie Mellon University.</p>
         <div class="author__links">
-          <span>Explore</span>
           <a href="/search/?author=Jean%20Yang" aria-label="More articles by Jean Yang">More articles</a>
         </div>
       </div>
@@ -315,6 +312,6 @@
   </template>
 </footer>
 
-<script src="/assets/js/site.js?v=331368921af16d91"></script>
+<script src="/assets/js/site.js?v=a7573746986be137"></script>
 </body>
 </html>

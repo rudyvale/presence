@@ -15,7 +15,7 @@
 <meta name="twitter:description" content="Chainguard&#x27;s Kim Lewandowski explains why secure software supply chains are all the rage right now, and why open source is a double-edged security sword.">
 <link rel="icon" href="/assets/img/presence-icon.png" type="image/png">
 <link rel="stylesheet" href="/assets/css/fonts.css?v=6f33a045a446bb35">
-<link rel="stylesheet" href="/assets/css/site.css?v=4c5228be26a4683a">
+<link rel="stylesheet" href="/assets/css/site.css?v=90127124e99f391e">
 <template data-presence-slot="SEO:START"></template>
 <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -110,7 +110,7 @@
   <article>
     <span class="article__cat">Technology</span>
     <h1 class="article__title">Protecting the Dependencies Behind Modern Software</h1>
-    <p class="article__meta">Kim Lewandowski · <time datetime="2022-06-09">June 9, 2022</time> · 14 min read</p>
+    <p class="article__meta"><span class="article__byline"><a href="#author-1">Kim Lewandowski</a></span> <span class="article__info"><time datetime="2022-06-09">June 9, 2022</time> <span class="article__duration"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 1 0 18 9 9 0 1 1 0-18M12 7v5l3 2"></path></svg>14 min read</span></span></p>
 
     <figure class="article__hero-media">
       <img src="/assets/img/articles/2022-06-09_securing-the-software-supply-chain/illustration-53280b786580.webp" alt="A steel padlock over a network of intersecting arcs." width="1280" height="720" decoding="async" fetchpriority="high">
@@ -141,7 +141,7 @@
       <p>You can make the case either way, but I think the reality — and this is how it should be — is that open source makes up the vast majority of our software applications today. And what that does is let companies innovate and speed up production of what they’re trying to do. But along with that comes risk.</p>
       <p>When we talk about open source security risks, there are lots of open source projects — many of them that companies depend on, or that a developer will simply find and use because it does what it needs to do — that are not very well supported or maintained. There isn’t always a large enterprise company behind these things. There’s an xkcd image that keeps getting shared around, and it’s all this modern infrastructure and architecture being held up by this tiny little block maintained by some lonely developer in Nebraska. That’s really the situation.</p>
       <p>So, while open source is amazing and has moved us all further ahead in technology and everything, it comes with risk around unsupported projects, not knowing how they’re being maintained, what best practices they’re following, and that sort of thing.</p>
-      <p class="article__image"><img src="/assets/img/articles/2022-06-09_securing-the-software-supply-chain/images/02_949e650c.webp" alt="Source: xkcd" width="385" height="489" loading="lazy" decoding="async"></p>
+      <p class="article__image"><img src="/assets/img/articles/2022-06-09_securing-the-software-supply-chain/images/02_949e650c.webp" alt="In an xkcd comic, a single small project maintained by one person in Nebraska supports a tower of modern digital infrastructure." width="385" height="489" loading="lazy" decoding="async"></p>
       <h2>Container security</h2>
       <p><strong>How much of the software supply chain conversation really is about containers, and the now very common practice of packaging applications and tools as containers?</strong></p>
       <p>Well, that’s what we’re focused on from my company’s point of view, because that’s where we have the most expertise right now. And container development, in general, is simply where people are heading. Unfortunately, I’ve seen security pushed even further down the priority list as people move to containerized app development. If I’m a developer, I’m not a security developer — I need to ship a feature, I need to get my product built. If there’s some open source package that does image editing or video editing that I need, I might just take that instead of writing the code from scratch, without even thinking twice.</p>
@@ -191,14 +191,11 @@
 
         <section class="authors" aria-labelledby="author-profiles-title">
       <h2 class="visually-hidden" id="author-profiles-title">About the author</h2>
-      <div class="author">
-        <div class="author__avatar" aria-hidden="true">
-          <img src="/assets/img/presence-logo.webp" alt="" width="64" height="64" decoding="async" loading="lazy">
-        </div>
+      <div class="author" id="author-1">
+        <div class="author__avatar" aria-hidden="true">KL</div>
         <p class="author__bio"><strong>Kim Lewandowski</strong> is co-founder and head of product at Chainguard.</p>
         <div class="author__links">
-          <span>Explore</span>
-          <a href="/search/?author=Kim%20Lewandowski" aria-label="More articles by Kim Lewandowski">More articles</a>
+          <a href="/technology/">More in Technology</a>
         </div>
       </div>
     </section>
@@ -319,6 +316,6 @@
   </template>
 </footer>
 
-<script src="/assets/js/site.js?v=331368921af16d91"></script>
+<script src="/assets/js/site.js?v=a7573746986be137"></script>
 </body>
 </html>

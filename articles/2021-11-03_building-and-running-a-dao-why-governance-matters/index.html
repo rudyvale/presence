@@ -15,7 +15,7 @@
 <meta name="twitter:description" content="As DeFi and NFT communities grow enormously in size, how to govern decentralized protocols takes on added importance. Now and over the next few years, one of the most immediate challenges facing these communities is…">
 <link rel="icon" href="/assets/img/presence-icon.png" type="image/png">
 <link rel="stylesheet" href="/assets/css/fonts.css?v=6f33a045a446bb35">
-<link rel="stylesheet" href="/assets/css/site.css?v=4c5228be26a4683a">
+<link rel="stylesheet" href="/assets/css/site.css?v=90127124e99f391e">
 <template data-presence-slot="SEO:START"></template>
 <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -110,7 +110,7 @@
   <article>
     <span class="article__cat">Crypto</span>
     <h1 class="article__title">The Governance Choices That Shape a DAO</h1>
-    <p class="article__meta">Zoran Basich · <time datetime="2021-11-03">November 3, 2021</time> · 20 min read</p>
+    <p class="article__meta"><span class="article__byline"><a href="/search/?author=Zoran%20Basich">Zoran Basich</a></span> <span class="article__info"><time datetime="2021-11-03">November 3, 2021</time> <span class="article__duration"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 1 0 18 9 9 0 1 1 0-18M12 7v5l3 2"></path></svg>20 min read</span></span></p>
 
     <figure class="article__hero-media">
       <img src="/assets/img/articles/2021-11-03_building-and-running-a-dao-why-governance-matters/illustration-9c1c36ea74bc.webp" alt="A classical columned facade among connected points of light." width="1280" height="720" decoding="async" fetchpriority="high">
@@ -175,7 +175,7 @@
       <h2>Risk management</h2>
       <p>Since a DAO’s balance sheet is usually composed of risky assets, handling a DAO’s currency exposure so that future operations can be financed becomes more and more important. Many DeFi and NFT DAOs have treasuries worth hundreds of millions or even billions of dollars in assets. Those assets are intended to fund development and audits, supply insurance if an underlying protocol breaks, and support user growth and acquisition. To achieve these aims, DAOs must manage treasuries against specific metrics or key performance indicators (KPIs), such as, “Can we survive a 95% drawdown in asset prices?” or “Can we still purchase NFTs of high value if we earn X% interest on our holdings?”</p>
       <p>Here’s a recent example of this in action: Network participants in Aave, a decentralized money market protocol, last week spotted possible weaknesses in using xSushi as collateral inside the protocol, because of an oracle mispricing problem (which was exploited in CREAM Finance for $130 million). Gauntlet ran simulations to evaluate the danger, and determined that under present market conditions potential attackers would not be able to succeed in manipulating the currency. As an extra safeguard, Gauntlet introduced a proposal in Aave governance, which participants approved overwhelmingly, to turn off certain forms of borrowing to reduce the risk. (Aave’s DAO is a Gauntlet client.)</p>
-      <p class="article__image"><img src="/assets/img/articles/2021-11-03_building-and-running-a-dao-why-governance-matters/images/01_f8666a85.webp" alt="" width="2000" height="712" loading="lazy" decoding="async"></p>
+      <p class="article__image"><img src="/assets/img/articles/2021-11-03_building-and-running-a-dao-why-governance-matters/images/01_f8666a85.webp" alt="An Aave governance vote shows overwhelming support for temporarily disabling selected borrowing markets." width="1920" height="684" loading="lazy" decoding="async"></p>
       <p>Here, we can see three important governance dynamics at work — a financially aligned community that is alert to possible threats, modeling that tests the real shape of the threat, and a governance process already in place to implement needed changes (with a bias toward security).</p>
       <h2>Asset curation</h2>
       <p>The most obvious setting for asset curation is NFT collection DAOs, such as PleasrDAO. These DAOs naturally function as curators of art and culture, with the DAO governance token used to vote on whether assets are added or removed. But DeFi DAOs often encounter this issue too. While some mechanisms, such as Uniswap, permit permissionless asset addition — anyone can open a trading pool with a new asset — others that involve leverage cannot do that. In particular, lending protocols like Aave and Compound use governance to decide which assets may be added or removed. That is because several parameters have to be set for each asset — margin requirement, interest rate curves, insurance costs — and those choices are vital for protocol safety.</p>
@@ -187,15 +187,15 @@
       <p>First, quantitative tools have appeared that let your community see the risk in the DAO (and potentially, the related protocol) as a function of market conditions and let DAO members grasp what it means to vote on lowering collateral/margin requirements or raising an interest rate, for example. This gives greater transparency into the level of risk held by a DAO treasury and allows the community to adjust treasury composition to meet specific KPIs.</p>
       <p>The billions of dollars of assets held by lending protocols Aave and Compound, for example, effectively serve as an insurance backstop for the underlying lending protocols. For instance, if there is a major price shock that leads many loans to default, causing losses to lenders in the protocol, these DAOs can use their treasuries to make lenders whole (see, for example, the Compound DAI liquidation event).</p>
       <p>Changing protocol parameters, such as collateral requirements, helps lower the chance that the DAO will need to spend its treasury on such backstop events. Below is an example of a live dashboard for tracking risk in different Aave markets. (Disclosure: I am the founder and CEO of Gauntlet, which provides these services). The tools used to measure risk include simulation tools that merge tools used in algorithmic trading and AI (e.g. AlphaGo).</p>
-      <p class="article__image"><img src="/assets/img/articles/2021-11-03_building-and-running-a-dao-why-governance-matters/images/02_7f70644b.webp" alt="" width="2000" height="979" loading="lazy" decoding="async"></p>
+      <p class="article__image"><img src="/assets/img/articles/2021-11-03_building-and-running-a-dao-why-governance-matters/images/02_7f70644b.webp" alt="Gauntlet compares Aave collateral risks for DAI, USDC, wrapped ether and wrapped bitcoin across four measures." width="1920" height="940" loading="lazy" decoding="async"></p>
       <p>The purpose of such tools and services is to let communities grow to larger and more diverse populations. As protocols become more and more complex and interconnected because of smart-contract composability, governance becomes gradually harder for every new member. This, in turn, makes it more difficult for new members to join a DAO and take part in a meaningful way.</p>
       <p>By helping users simply interpret the complex behavior hidden inside a DAO, visualizations can assist with onboarding new members. For instance, tools can let all members understand what they are voting on without needing to understand the underlying technical intricacies. Each DAO tool or service can then focus on providing clear, easy-to-understand dashboards of a DAO’s health from technical, financial, and community angles.</p>
       <p>Within DeFi, the main problems that DAOs usually handle involve financial and technical risk, so their tokenholders use tools to evaluate such risks. They can also help proxy voters (e.g. voters who delegate their voting rights to another voter) judge how well their proxies are performing in improving protocol performance.</p>
       <h2>Partition into “subgroups”</h2>
       <p>Another possible tactic that can help broaden a DAO’s membership and scope is splitting a DAO into subgroups that each work independently and concentrate on specific tasks (development, marketing, etc.). One of the first DAOs to split itself successfully was Yearn Finance. Yearn’s fast growth and constant product evolution created a need to divide the team into multiple teams that independently managed tasks like front-end UX, core protocol development, and marketing. Early Yearn contributors tracheopteryx, zemm, and zakku created Coordinape, an “Asana for DAOs,” to help contributors coordinate. This product let DAOs manage tasks and payroll across teams, time zones, and pseudonymous identities.</p>
-      <p class="article__image"><img src="/assets/img/articles/2021-11-03_building-and-running-a-dao-why-governance-matters/images/03_b81e8307.webp" alt="" width="2000" height="1023" loading="lazy" decoding="async"></p>
+      <p class="article__image"><img src="/assets/img/articles/2021-11-03_building-and-running-a-dao-why-governance-matters/images/03_b81e8307.webp" alt="Coordinape lets Yearn contributors allocate tokens to teammates in recognition of their work." width="1920" height="982" loading="lazy" decoding="async"></p>
       <p>For a more decentralized method, one can use DAO smart contracts to explicitly divide a DAO into teams. One can do this by letting certain subgroups (known as sub-DAOs or pods), call certain functions within the DAO’s smart contract. Orca Protocol has built tools around automating this process so that people without development experience can easily create pods. This protocol lets you create authorized groups that can manage certain functions within a DAO, allowing different subgroups of your community to carry out each of these tasks independently.</p>
-      <p class="article__image"><img src="/assets/img/articles/2021-11-03_building-and-running-a-dao-why-governance-matters/images/04_399ad11b.webp" alt="" width="2000" height="1181" loading="lazy" decoding="async"></p>
+      <p class="article__image"><img src="/assets/img/articles/2021-11-03_building-and-running-a-dao-why-governance-matters/images/04_399ad11b.webp" alt="Orca Protocol diagram of a pod, from creating the group to distributing membership tokens with one vote per token." width="1920" height="1134" loading="lazy" decoding="async"></p>
       <h2>Hire staff</h2>
       <p>A final point on DAO governance: once a DAO reaches a sufficiently large community and asset base, it becomes important to bring on people who can devote their time full-time to maintenance, communication, and administrative work. Still, DAOs need to avoid creating any “Active Participants” that token holders may come to depend on for driving the underlying token’s value. So any new service providers have to be added with decentralization in mind.</p>
       <p>DAOs that do not succeed in hiring full-time developers, community managers, and other staff often end up at a crossroads when their assets run low or require servicing. Once-hot DeFi protocols lost momentum as their DAO treasuries emptied, and no DAO member felt they had enough agency to keep operations going (e.g. through protocol improvements or asset reallocation).</p>
@@ -208,13 +208,10 @@
 
         <section class="authors" aria-labelledby="author-profiles-title">
       <h2 class="visually-hidden" id="author-profiles-title">About the author</h2>
-      <div class="author">
-        <div class="author__avatar" aria-hidden="true">
-          <img src="/assets/img/presence-logo.webp" alt="" width="64" height="64" decoding="async" loading="lazy">
-        </div>
+      <div class="author" id="author-1">
+        <div class="author__avatar" aria-hidden="true">ZB</div>
         <p class="author__bio"><strong>Zoran Basich</strong> is an editor and podcast host who covered crypto and web3 at Andreessen Horowitz.</p>
         <div class="author__links">
-          <span>Explore</span>
           <a href="/search/?author=Zoran%20Basich" aria-label="More articles by Zoran Basich">More articles</a>
         </div>
       </div>
@@ -336,6 +333,6 @@
   </template>
 </footer>
 
-<script src="/assets/js/site.js?v=331368921af16d91"></script>
+<script src="/assets/js/site.js?v=a7573746986be137"></script>
 </body>
 </html>

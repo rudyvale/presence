@@ -1,13 +1,13 @@
 .newsletter-main {
   container: newsletter / inline-size;
-  width: min(1050px, calc(100% - var(--page-gutter-left) - var(--page-gutter-right)));
-  padding-block: clamp(44px, 8vw, 104px) 72px;
+  --edition-gap: clamp(28px, 4vw, 64px);
+  padding-block: clamp(44px, 5vw, 76px) 72px;
 }
 .newsletter-masthead {
   display: grid;
-  grid-template-columns: minmax(0, 1.15fr) minmax(250px, .85fr);
-  gap: clamp(28px, 6vw, 88px);
-  align-items: end;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--edition-gap);
+  align-items: center;
   padding-bottom: clamp(32px, 5vw, 64px);
   border-bottom: 1px solid var(--line, #333044);
 }
@@ -15,12 +15,13 @@
   margin: 0 0 16px;
   max-width: 13ch;
   font-family: var(--font-display);
-  font-size: min(10.7cqi, clamp(3rem, 7.3vw, 6.7rem));
+  font-size: clamp(3rem, 8cqi, 6rem);
   line-height: .96;
   letter-spacing: -.055em;
 }
 .newsletter-intro p {
   max-width: 36ch;
+  text-wrap: balance;
   color: var(--muted);
   font-size: clamp(1.05rem, 2vw, 1.35rem);
   line-height: 1.5;
@@ -88,21 +89,40 @@
   border: solid currentColor;
   border-width: 0 1.5px 1.5px 0;
   transform: rotate(45deg);
+  transition: transform 180ms ease;
 }
 .newsletter-issue[open] summary::after {
   transform: rotate(225deg);
   color: var(--cyan);
 }
 .newsletter-issue[open] summary { color: var(--text); }
+.newsletter-issue summary:is(:hover, :focus-visible) { color: var(--cyan); }
 .newsletter-issue ul {
   margin: 0 0 24px;
   list-style: none;
-  max-width: 76ch;
+  display: grid;
+  gap: 20px;
 }
-.newsletter-issue li + li { margin-top: 20px; }
+@container newsletter (width >= 46rem) {
+  .newsletter-issue ul {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0 var(--edition-gap);
+    margin-bottom: 4px;
+  }
+  .newsletter-issue li {
+    padding-bottom: 20px;
+    grid-row: span 2;
+    display: grid;
+    grid-template-rows: subgrid;
+  }
+  .newsletter-issue li:only-child { grid-column: 1 / -1; max-width: 76ch; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .newsletter-issue[open] ul { animation: unfold 190ms var(--motion-ease); }
+}
 .newsletter-issue li a {
   display: block;
-  font: 600 clamp(1.3rem, 2vw, 1.6rem)/1.16 var(--font-editorial);
+  font: 600 clamp(1.3rem, 2.1vw, 1.82rem)/1.12 var(--font-editorial);
   text-wrap: pretty;
 }
 .newsletter-issue li p {

@@ -15,7 +15,7 @@
 <meta name="twitter:description" content="What does it mean to be productive? At the beginning of the pandemic, when many workers went remote, some managers were tempted to start counting things — whether hours, objects, or other things. But they’re about…">
 <link rel="icon" href="/assets/img/presence-icon.png" type="image/png">
 <link rel="stylesheet" href="/assets/css/fonts.css?v=6f33a045a446bb35">
-<link rel="stylesheet" href="/assets/css/site.css?v=4c5228be26a4683a">
+<link rel="stylesheet" href="/assets/css/site.css?v=90127124e99f391e">
 <template data-presence-slot="SEO:START"></template>
 <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -110,7 +110,7 @@
   <article>
     <span class="article__cat">Technology</span>
     <h1 class="article__title">Measuring Productivity by Outcomes Instead of Activity</h1>
-    <p class="article__meta">Nicole Forsgren · <time datetime="2021-06-15">June 15, 2021</time> · 12 min read</p>
+    <p class="article__meta"><span class="article__byline"><a href="#author-1">Nicole Forsgren</a></span> <span class="article__info"><time datetime="2021-06-15">June 15, 2021</time> <span class="article__duration"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 1 0 18 9 9 0 1 1 0-18M12 7v5l3 2"></path></svg>12 min read</span></span></p>
 
     <figure class="article__hero-media">
       <img src="/assets/img/articles/2021-06-15_on-workplace-productivity/illustration-e126bc5c7e08.webp" alt="An arrow at the center of a target among connected points of light." width="1280" height="720" decoding="async" fetchpriority="high">
@@ -136,12 +136,12 @@
       <h2>Remote development, collaboration, and productivity</h2>
       <p>How did knowledge workers (again, primarily developers) do on these measures during the pandemic? COVID-19 and work-from-home lockdowns offered an unprecedented chance to measure how people work in highly uncertain conditions, as well as remote ones. For instance, research I led with GitHub last year showed that teams worked longer hours and pushed more code compared to the year before, across four time zones around the world: UK Time Zone, US Eastern Time Zone, US Pacific Time Zone, and Japan Standard Time Zone.</p>
       <p>Using “push window” — the time between first and last push to a developer’s main branch or repository — as a rough approximation of time spent working, we saw developers across all time zones working longer compared to the previous year when lockdown started, with many developers working 10-20 minutes more per day, and then jumping to 60-80 minutes more per day during June and July 2020.</p>
-      <p class="article__image"><img src="/assets/img/articles/2021-06-15_on-workplace-productivity/images/02_ce6f2318.webp" alt="" width="2000" height="926" loading="lazy" decoding="async"></p>
+      <p class="article__image"><img src="/assets/img/articles/2021-06-15_on-workplace-productivity/images/02_ce6f2318.webp" alt="GitHub data show a longer interval between developers’ first and last pushes during the early weeks of COVID-19 lockdowns." width="1920" height="889" loading="lazy" decoding="async"></p>
       <p>In other words: people were working more as the pandemic went on.</p>
       <p>To see if this was just developers spreading their work out while they adjusted to new work routines and schedules, we looked at how much work they did, using the number of pushes as a rough proxy. Again, we saw largely consistent work compared to the previous year across the time zones we studied, with some showing jumps until it leveled out — but we didn’t observe any notable decreases.</p>
       <p>But this work doesn’t happen in isolation; development is about collaboration. And even in a year with our routines upended, developers collaborated more, and faster. One of the major ways that developers collaborate is through pull requests. Merging a pull request involves a group of developers on a project reviewing changes, discussing the code, and sometimes following up with additional commits; finally, the pull request is merged. To proxy this collaborative process, we measured how long it took teams to merge pull requests and compared it to the previous year.</p>
       <p>Open source teams, who have been used to working and collaborating remotely, started merging code 3.5 hours faster in April as lockdowns started happening, and throughout the rest of 2020 ranged from 1-7 hours faster compared to the year before. Even teams working in more traditional workplace settings saw faster collaboration, with initial improvements to merge time in April jumping about one hour, then ranging from two hours slower to five hours faster, with most time periods showing improvement compared to the year before.</p>
-      <p class="article__image"><img src="/assets/img/articles/2021-06-15_on-workplace-productivity/images/03_f6cd9daf.webp" alt="" width="2000" height="801" loading="lazy" decoding="async"></p>
+      <p class="article__image"><img src="/assets/img/articles/2021-06-15_on-workplace-productivity/images/03_f6cd9daf.webp" alt="After an initial spike, the time to merge open-source pull requests fell below the previous year’s levels. Source, GitHub." width="1920" height="769" loading="lazy" decoding="async"></p>
       <p>At a quick glance, one could walk away from this data and declare “productivity is up!”</p>
       <p>However, we also know that continued work under pressure isn’t sustainable. Recent findings from the 2021 Work Trend Index — based on a Microsoft study of more than 30000 people in 31 countries and on an analysis of trillions of productivity and labor signals across Microsoft 365 and LinkedIn — highlighted that “high productivity is masking an exhausted workforce”. The report also noted that over 40% of the global workforce is considering leaving their employer this year.</p>
       <p>If we don’t take seriously the need to rethink how we measure — and thus more effectively aim remedies at — our productivity problem, we won’t have a productivity problem left to worry about.</p>
@@ -163,14 +163,11 @@
 
         <section class="authors" aria-labelledby="author-profiles-title">
       <h2 class="visually-hidden" id="author-profiles-title">About the author</h2>
-      <div class="author">
-        <div class="author__avatar" aria-hidden="true">
-          <img src="/assets/img/presence-logo.webp" alt="" width="64" height="64" decoding="async" loading="lazy">
-        </div>
+      <div class="author" id="author-1">
+        <div class="author__avatar" aria-hidden="true">NF</div>
         <p class="author__bio"><strong>Nicole Forsgren</strong> is the VP, Research &amp; Strategy at GitHub. Author of the award-winning book “Accelerate: The Science of Lean Software and DevOps”, she was also lead investigator on the largest DevOps studies to date.</p>
         <div class="author__links">
-          <span>Explore</span>
-          <a href="/search/?author=Nicole%20Forsgren" aria-label="More articles by Nicole Forsgren">More articles</a>
+          <a href="/technology/">More in Technology</a>
         </div>
       </div>
     </section>
@@ -291,6 +288,6 @@
   </template>
 </footer>
 
-<script src="/assets/js/site.js?v=331368921af16d91"></script>
+<script src="/assets/js/site.js?v=a7573746986be137"></script>
 </body>
 </html>

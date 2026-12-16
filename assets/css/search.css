@@ -27,10 +27,11 @@
   place-items: center;
   width: 44px;
   height: 44px;
-  margin-left: -10px;
+  margin-left: -13px;
 }
 
 .search-clear {
+  text-align: right;
   min-width: 44px;
   min-height: 44px;
   border: 0;
@@ -109,19 +110,11 @@
   font: 550 1.08rem/1.35 var(--font-editorial);
 }
 
-.search-suggestions time,
-.search-hit p {
+.search-suggestions time {
   display: block;
   margin-top: 6px;
   color: var(--muted);
   font-size: 0.8rem;
-}
-
-.search-hit p {
-  overflow-wrap: anywhere;
-  display: flex;
-  flex-wrap: wrap;
-  gap: 4px 12px;
 }
 
 /* The archive link follows the results. Wait for the initial query before
@@ -184,6 +177,20 @@
   }
 }
 
+@container results (width < 44rem) {
+  .search-hit:has(.archive-thumb) {
+    --card-inset: 16px;
+    grid-template-columns: 25cqi minmax(0, 1fr);
+    column-gap: 10px;
+    padding-block: var(--card-inset);
+  }
+  .search-hit .archive-thumb { aspect-ratio: 4 / 3; }
+  .search-hit h3 {
+    font-size: clamp(1.125rem, 4.7vw, 1.38rem);
+    line-height: 1.13;
+  }
+}
+
 @container results (width < 14rem) {
   .search-hit:has(.archive-thumb) {
     padding-right: 0;
@@ -192,7 +199,7 @@
     grid-row: auto;
   }
   .search-hit .archive-thumb {
-    width: 45%;
+    width: 50%;
     aspect-ratio: 16 / 9;
     grid-row: auto;
     margin-bottom: 12px;

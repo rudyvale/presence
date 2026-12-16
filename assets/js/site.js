@@ -158,7 +158,7 @@
       document.addEventListener("keydown", (event) => {
         if (event.key !== "Escape" || event.defaultPrevented || !invite.isConnected || invite.hidden) return;
         const bounds = invite.getBoundingClientRect();
-        if (bounds.top < innerHeight && bounds.bottom > 0) dismissInvite();
+        if (invite.contains(event.target) || (bounds.top < innerHeight && bounds.bottom > 0)) dismissInvite();
       });
       invite.querySelector('button[aria-label="Dismiss newsletter invitation"]').addEventListener("click", dismissInvite);
       const subscribeLink = invite.querySelector('a[href="/newsletter/#subscribe"]');
@@ -318,6 +318,20 @@
     window.addEventListener("load", scheduleReadingProgress);
     if (typeof window.ResizeObserver === "function") {
       new window.ResizeObserver(scheduleReadingProgress).observe(readingArticle);
+
+      // A rail taller than the viewport must scroll with the story so that
+      // its last link can be reached without first finishing the article.
+      const rail = document.querySelector(".article-sidebar");
+      if (rail) {
+        const fitRail = () => {
+          const chrome = (navigation?.offsetHeight || 0) + readingProgress.offsetHeight;
+          rail.classList.toggle("is-tall", rail.offsetHeight + chrome + 32 > window.innerHeight);
+        };
+        const resize = new window.ResizeObserver(fitRail);
+        resize.observe(rail);
+        resize.observe(readingProgress);
+        window.addEventListener("resize", fitRail, { passive: true });
+      }
     }
     scheduleReadingProgress();
   }
@@ -399,10 +413,9 @@
     });
   };
 
-  const readStories = () => Array.isArray(window.PRESENCE_NEWS)
+  const stories = Array.isArray(window.PRESENCE_NEWS)
     ? window.PRESENCE_NEWS.map(safeStory).filter(Boolean)
     : [];
-  const stories = readStories();
 
   const normalize = (value) => String(value || "").toLowerCase().normalize("NFD")
     .replace(/\p{M}/gu, "").replace(/['’]/g, "").replace(/[^\p{L}\p{N}]+/gu, " ").trim();
@@ -426,43 +439,6 @@
     link.href = story.url;
     link.textContent = story.title;
     return link;
-  };
-
-  const updateAuthorLinks = async () => {
-    if (!readingArticle.querySelector('.author__links a[href^="/search/?author="]')) return;
-    // Standalone articles don't preload the archive. Keep reading independent of its availability.
-    if (!Array.isArray(window.PRESENCE_NEWS)) {
-      try {
-        await import("/assets/js/news-data.js");
-      } catch {
-        return;
-      }
-    }
-    const catalog = stories.length ? stories : readStories();
-    const current = catalog.find((story) => story.url === window.location.pathname);
-    if (current) {
-      const archives = new Map();
-      readingArticle.querySelectorAll('.author__links a[href^="/search/?author="]').forEach((link) => {
-        const name = normalize(new URL(link.href).searchParams.get("author"));
-        if (catalog.some((story) => story !== current && byAuthor(story.author, name))) {
-          archives.set(name, link.href);
-          return;
-        }
-        link.href = `/${current.category}/`;
-        link.textContent = `More in ${categoryLabel(current.category)}`;
-        link.removeAttribute("aria-label");
-      });
-      const byline = articleMeta?.querySelector(".article__byline");
-      if (!byline || !archives.size) return;
-      const names = byline.textContent.split(" & ");
-      byline.replaceChildren();
-      names.forEach((name, index) => {
-        if (index) byline.append(" & ");
-        const href = archives.get(normalize(name));
-        if (href) appendText(byline, "a", "", name).href = href;
-        else byline.append(name);
-      });
-    }
   };
 
   const addArticleRecommendation = (body) => {
@@ -496,9 +472,9 @@
     target.before(link);
   };
 
-  const articleIcon = (path) => {
+  const articleIcon = (path, viewBox = "0 0 24 24") => {
     const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
-    svg.setAttribute("viewBox", "0 0 24 24");
+    svg.setAttribute("viewBox", viewBox);
     svg.setAttribute("aria-hidden", "true");
     const line = document.createElementNS(svg.namespaceURI, "path");
     line.setAttribute("d", path);
@@ -526,7 +502,8 @@
   const positions = () => getList(progressKey).filter((entry) =>
     safeStoryUrl(entry?.url) && Number.isInteger(entry.percent) && entry.percent > 0 && entry.percent < 100 &&
     Number.isInteger(entry.block) && entry.block >= 0 && entry.offset >= 0 && entry.offset <= 1 &&
-    Number.isFinite(entry.offset)
+    Number.isFinite(entry.offset) &&
+    (entry.gap == null || (Number.isFinite(entry.gap) && entry.gap >= 0 && entry.gap <= 1))
   );
   const storeList = (key, values) => {
     try {
@@ -569,7 +546,7 @@
     button.className = "bookmark";
     button.dataset.mark = url;
     button.setAttribute("aria-label", "Save " + title);
-    button.append(articleIcon(bookmarkPath));
+    button.append(articleIcon(bookmarkPath, withLabel ? undefined : "4 0 16 24"));
     if (withLabel) appendText(button, "span", "", "");
     updateMark(button, saved.has(url));
     button.addEventListener("click", () => {
@@ -604,7 +581,29 @@
     let resume;
     let timer;
     let dirty = false;
+    let atProfile = !!document.querySelector(".author:target");
+    window.addEventListener("hashchange", () => {
+      atProfile = !!document.querySelector(".author:target");
+    });
     const inset = () => Math.ceil(document.querySelector(".reading-progress").getBoundingClientRect().bottom + 14);
+    // The top reading line can fall between paragraphs or on a related story.
+    // Keep that space proportional when the viewport changes between visits.
+    const gapBefore = (i, rect) => i ? Math.max(0, rect.top - blocks[i - 1].getBoundingClientRect().bottom) : 0;
+    const findAnchor = (top) => {
+      const block = blocks.findIndex((el) => el.getBoundingClientRect().bottom > top);
+      if (block === -1) return null;
+      const rect = blocks[block].getBoundingClientRect();
+      if (rect.top > top) {
+        const space = gapBefore(block, rect);
+        return { block, offset: 0, gap: space ? Math.min(1, (rect.top - top) / space) : 0 };
+      }
+      return { block, offset: (top - rect.top) / rect.height };
+    };
+    const scrollToAnchor = ({ block, offset, gap }) => {
+      const rect = blocks[block].getBoundingClientRect();
+      const distance = gap ? -gap * gapBefore(block, rect) : offset * rect.height;
+      window.scrollBy({top: rect.top + distance - inset(), behavior: "instant"});
+    };
     const savePosition = (position) => {
       const rest = positions().filter((entry) => entry.url !== url);
       const next = position ? [position, ...rest].slice(0, 20) : rest;
@@ -618,23 +617,22 @@
       const bounds = body.getBoundingClientRect();
       if (bounds.top > top) return;
       if (bounds.bottom <= innerHeight + 1) {
-        savePosition(null);
+        // Visiting the bio from the byline should leave an unfinished story in the library.
+        if (!atProfile) savePosition(null);
         return;
       }
-      const block = blocks.findIndex((el) => el.getBoundingClientRect().bottom > top);
-      if (block === -1) return;
-      const rect = blocks[block].getBoundingClientRect();
-      const offset = Math.max(0, (top - rect.top) / rect.height);
+      atProfile = false;
+      const anchor = findAnchor(top);
+      if (!anchor) return;
       const percent = Math.max(1, Math.floor(100 * scrollY / (scrollY + bounds.bottom - innerHeight)));
-      savePosition({ url, block, offset, percent });
+      savePosition({ url, ...anchor, percent });
     };
     const restore = async () => {
       await ready;
       const previous = currentPosition();
       if (!previous) return;
       const anchor = blocks[previous.block];
-      const rect = anchor.getBoundingClientRect();
-      window.scrollBy({top: rect.top + previous.offset * rect.height - inset(), behavior: "instant"});
+      scrollToAnchor(previous);
       anchor.tabIndex = -1;
       anchor.focus({ preventScroll: true });
     };
@@ -733,7 +731,7 @@
       heading.append(link);
       copy.append(heading);
       const meta = appendStoryMeta(copy, story);
-      if (position) meta.prepend(position.percent + "% read · ");
+      if (position) meta.prepend(position.percent + "% read ");
       if (story.thumbnail) {
         const image = storyImageLink({ ...story, image: story.thumbnail }, "archive-thumb");
         image.href = link.href;
@@ -743,7 +741,7 @@
       if (position) {
         const dismiss = appendText(row, "button", "bookmark", "");
         dismiss.type = "button";
-        dismiss.append(articleIcon("M6 6l12 12M6 18 18 6"));
+        dismiss.append(articleIcon("M6 6l12 12M6 18 18 6", "4 0 16 24"));
         dismiss.title = "Forget reading position";
         dismiss.setAttribute("aria-label", "Forget reading position for " + story.title);
         dismiss.addEventListener("click", () => {
@@ -917,88 +915,196 @@
 
   const enableImageViewer = () => {
     if (!window.HTMLDialogElement?.prototype.showModal) return;
-    const pictures = readingArticle.querySelectorAll(".article__hero-media > :is(img, picture), .article__image > img:only-child");
+    const pictures = [...readingArticle.querySelectorAll(".article__hero-media img, .article__image > img:only-child")];
     if (!pictures.length) return;
+
     const viewer = document.createElement("dialog");
     viewer.className = "figure-viewer";
     viewer.setAttribute("aria-label", "Image viewer");
     const toolbar = appendText(viewer, "div", "figure-viewer__tools", "");
-    const zoom = appendText(toolbar, "button", "", "Zoom in");
-    const close = appendText(toolbar, "button", "", "Close");
-    close.append(articleIcon("M5 5l14 14M19 5 5 19"));
+    const control = (parent, name, icon, text = "") => {
+      const button = appendText(parent, "button", "figure-viewer__button", "");
+      button.type = "button";
+      button.setAttribute("aria-label", name);
+      button.title = name;
+      button.append(articleIcon(icon));
+      if (text) appendText(button, "span", "", text);
+      return button;
+    };
+    const multiple = pictures.length > 1;
+    let previous, next, counter;
+    if (multiple) {
+      previous = control(toolbar, "Previous image", "M20 12H4m7-7-7 7 7 7");
+      counter = appendText(toolbar, "span", "figure-viewer__count", "");
+      counter.setAttribute("role", "status");
+      next = control(toolbar, "Next image", "M4 12h16m-7-7 7 7-7 7");
+    }
+    const lens = "M18 10.5a7.5 7.5 0 1 1-15 0 7.5 7.5 0 1 1 15 0M16 16l5 5M7 10.5h7";
+    const zoom = control(toolbar, "Zoom in", lens, "Zoom in");
+    zoom.classList.add("figure-viewer__zoom");
+    const close = control(toolbar, "Close", "M5 5l14 14M19 5 5 19", "Close");
+    close.autofocus = true;
     const canvas = appendText(viewer, "div", "figure-viewer__canvas", "");
     canvas.tabIndex = 0;
     canvas.setAttribute("role", "region");
     canvas.setAttribute("aria-label", "Image");
-    const full = new Image();
-    full.draggable = false;
-    canvas.append(full);
+    const caption = appendText(viewer, "div", "figure-viewer__caption", "");
+    const description = appendText(caption, "p", "", "");
+    description.setAttribute("aria-hidden", "true"); // The same description is available on the image.
+    const locate = control(caption, "View in article", "M5 5h14v14H5zM9 10h6M9 14h4", "View in article");
 
-    const reset = () => {
-      full.removeAttribute("width");
-      viewer.classList.remove("is-enlarged");
-      zoom.textContent = "Zoom in";
+    let index = 0;
+    let full;
+    let drag;
+    const setZoom = (enlarged) => {
+      viewer.classList.toggle("is-enlarged", enlarged);
+      const label = enlarged ? "Fit image" : "Zoom in";
+      zoom.setAttribute("aria-label", label);
+      zoom.title = label;
+      zoom.lastChild.textContent = label;
+      zoom.querySelector("path").setAttribute("d", lens + (enlarged ? "" : "M10.5 7v7"));
+      if (!enlarged) full.removeAttribute("width");
     };
+    const select = (position) => {
+      index = (position + pictures.length) % pictures.length;
+      const image = pictures[index];
+      const cover = !!image.closest(".article__hero-media");
+      if (counter) counter.textContent = (index + 1) + " / " + pictures.length;
+      caption.hidden = cover;
+      description.textContent = cover ? "" : image.alt;
+      description.scrollTop = 0;
+      drag = null;
+      const photo = new Image();
+      full = photo;
+      setZoom(false);
+      photo.alt = image.alt;
+      photo.draggable = false;
+      zoom.disabled = true;
+      canvas.setAttribute("aria-busy", "true");
+      canvas.replaceChildren(photo);
+      photo.onload = () => {
+        if (photo !== full) return;
+        canvas.removeAttribute("aria-busy");
+        zoom.disabled = false;
+      };
+      photo.onerror = () => {
+        if (photo !== full) return;
+        canvas.removeAttribute("aria-busy");
+        const notice = document.createElement("div");
+        notice.setAttribute("role", "status");
+        notice.className = "figure-viewer__error";
+        appendText(notice, "p", "", "This image couldn’t load.");
+        const retry = appendText(notice, "button", "figure-viewer__button", "Try again");
+        retry.type = "button";
+        retry.onclick = () => {
+          canvas.focus({ preventScroll: true });
+          select(index);
+        };
+        canvas.replaceChildren(notice);
+      };
+      // The cover can have a small animated preview. Inline diagrams can have a sharper source.
+      if (!cover && image.srcset) photo.srcset = image.srcset;
+      photo.src = image.src;
+    };
+
     const toggleZoom = (event) => {
+      if (zoom.disabled) return;
       if (viewer.classList.contains("is-enlarged")) {
-        reset();
+        setZoom(false);
         return;
       }
       const rect = full.getBoundingClientRect();
       if (!rect.width || !rect.height) return;
       const x = event.target === full ? (event.clientX - rect.x) / rect.width : 0.5;
       const y = event.target === full ? (event.clientY - rect.y) / rect.height : 0.5;
-      full.width = Math.round(Math.max(rect.width * 2, Math.min(full.naturalWidth, rect.width * 3)));
-      viewer.classList.add("is-enlarged");
-      zoom.textContent = "Fit image";
+      full.width = Math.round(Math.max(rect.width * 2, Math.min(full.naturalWidth, rect.width * 4)));
+      setZoom(true);
       canvas.scrollLeft = full.clientWidth * x - canvas.clientWidth / 2;
       canvas.scrollTop = full.clientHeight * y - canvas.clientHeight / 2;
       canvas.focus({ preventScroll: true });
     };
-    // Let touchscreens pan natively. Mouse users can drag in either direction.
-    let drag;
-    full.addEventListener("pointerdown", (event) => {
-      drag = null;
-      if (event.pointerType !== "mouse" || event.button || !viewer.classList.contains("is-enlarged")) return;
-      drag = { x: event.clientX, y: event.clientY, left: canvas.scrollLeft, top: canvas.scrollTop };
-      full.setPointerCapture(event.pointerId);
+    previous?.addEventListener("click", () => select(index - 1));
+    next?.addEventListener("click", () => select(index + 1));
+    zoom.addEventListener("click", toggleZoom);
+    close.addEventListener("click", () => viewer.close());
+    locate.addEventListener("click", () => {
+      const target = pictures[index].closest(".figure-expand");
+      viewer.close();
+      target.focus({ preventScroll: true });
+      const room = innerHeight - readingProgress.getBoundingClientRect().bottom - 32;
+      target.scrollIntoView({ block: target.offsetHeight > room ? "start" : "center", behavior: "instant" });
     });
-    full.addEventListener("pointermove", (event) => {
+    viewer.addEventListener("keydown", (event) => {
+      if (event.altKey || event.ctrlKey || event.metaKey || (event.shiftKey && event.key !== "+")) return;
+      const enlarged = viewer.classList.contains("is-enlarged");
+      if (multiple && !enlarged && ["ArrowLeft", "ArrowRight", "Home", "End"].includes(event.key)) {
+        event.preventDefault();
+        const to = { ArrowLeft: index - 1, ArrowRight: index + 1, Home: 0, End: pictures.length - 1 };
+        select(to[event.key]);
+        if (event.target === locate && caption.hidden) close.focus();
+      } else if (enlarged ? ["-", "0"].includes(event.key) : ["+", "="].includes(event.key)) {
+        event.preventDefault();
+        toggleZoom(event);
+      }
+    });
+
+    // Swipes change slides only while the whole image fits. Keep native panning and pinch zoom.
+    let swipe;
+    let suppressClick = false;
+    canvas.addEventListener("pointerdown", (event) => {
+      drag = swipe = null;
+      suppressClick = false;
+      if (!event.isPrimary || event.button || event.target.closest("button")) return;
+      if (!viewer.classList.contains("is-enlarged")) {
+        if (multiple && event.pointerType !== "mouse") swipe = event;
+      } else if (event.pointerType === "mouse" && event.target === full) {
+        drag = { x: event.clientX, y: event.clientY, left: canvas.scrollLeft, top: canvas.scrollTop };
+        full.setPointerCapture(event.pointerId);
+      }
+    });
+    canvas.addEventListener("pointermove", (event) => {
       if (!drag || !full.hasPointerCapture(event.pointerId)) return;
       const dx = drag.x - event.clientX;
       const dy = drag.y - event.clientY;
-      if (!drag.moved && Math.hypot(dx, dy) < 4) return;
-      drag.moved = true;
+      if (!suppressClick && Math.hypot(dx, dy) < 4) return;
+      suppressClick = true;
       canvas.scrollTo(drag.left + dx, drag.top + dy);
     });
-    full.addEventListener("click", (event) => {
-      if (!drag?.moved) toggleZoom(event);
+    canvas.addEventListener("pointercancel", () => { swipe = drag = null; });
+    canvas.addEventListener("pointerup", (event) => {
+      if (swipe?.pointerId === event.pointerId) {
+        const dx = event.clientX - swipe.clientX;
+        if (Math.abs(dx) > Math.max(44, Math.abs(event.clientY - swipe.clientY) * 1.5)) {
+          suppressClick = true;
+          select(index + (dx < 0 ? 1 : -1));
+        }
+      }
+      swipe = drag = null;
     });
-    zoom.addEventListener("click", toggleZoom);
-    close.addEventListener("click", () => viewer.close());
     viewer.addEventListener("click", (event) => {
-      if (event.target === canvas || event.target === viewer) viewer.close();
+      if (suppressClick && canvas.contains(event.target) && event.detail) return;
+      if (event.target === full) toggleZoom(event);
+      else if (event.target === canvas || event.target === viewer) viewer.close();
     });
     viewer.addEventListener("close", () => {
       if (viewer.open) return;
-      reset();
-      full.removeAttribute("src");
+      canvas.replaceChildren();
+      full = drag = swipe = null;
     });
-    pictures.forEach((media) => {
-      const image = media.matches("img") ? media : media.querySelector("img");
-      if (!image) return;
+
+    pictures.forEach((image, i) => {
+      const media = image.closest("picture") || image;
       const button = document.createElement("button");
       button.type = "button";
       button.className = "figure-expand";
       button.setAttribute("aria-haspopup", "dialog");
-      button.setAttribute("aria-label", image.alt ? "Enlarge image: " + image.alt : "Enlarge image");
+      const number = multiple ? " " + (i + 1) + " of " + pictures.length : "";
+      button.setAttribute("aria-label", "Enlarge image" + number + (image.alt ? ": " + image.alt : ""));
       media.before(button);
       button.append(media, articleIcon("M4 10V4h6M14 4h6v6M20 14v6h-6M10 20H4v-6"));
       button.addEventListener("click", () => {
         if (!viewer.isConnected) document.body.append(viewer);
-        full.alt = image.alt;
-        // The animated preview may be a 512px thumbnail. Use the original for zoom.
-        full.src = image.src;
+        select(i);
         viewer.showModal();
       });
     });
@@ -1008,25 +1114,14 @@
     const category = readingArticle.querySelector(".article__cat");
     const names = category?.textContent.trim().split(" / ");
     if (names?.every((name) => /^(News|Crypto|Technology|Companies)$/.test(name))) {
+      const section = names[0].toLowerCase();
+      menu?.querySelector(`a[href="/${section}/"]`)?.setAttribute("aria-current", "location");
       category.replaceChildren();
       names.forEach((name, index) => {
         if (index) category.append(" / ");
         appendText(category, "a", "", name).href = "/" + name.toLowerCase() + "/";
       });
     }
-    const time = articleMeta?.querySelector("time");
-    if (!time) return;
-    const author = time.previousSibling?.textContent.replace(/\s*·\s*$/, "").trim();
-    const length = time.nextSibling?.textContent.replace(/^\s*·\s*/, "").trim();
-    if (!length) return;
-    const info = document.createElement("span");
-    info.className = "article__info";
-    info.append(time);
-    const duration = appendText(info, "span", "article__duration", length);
-    duration.prepend(articleIcon("M12 3a9 9 0 1 1 0 18 9 9 0 1 1 0-18M12 7v5l3 2"));
-    articleMeta.replaceChildren();
-    if (author) appendText(articleMeta, "span", "article__byline", author);
-    articleMeta.append(info);
   };
 
   const addCopyLink = (tools) => {
@@ -1077,7 +1172,6 @@
     // Insert the card before resolving deep links and saved reading positions.
     const target = headings.find((heading) => heading.id && "#" + heading.id === location.hash);
     addArticleRecommendation(articleBody);
-    updateAuthorLinks();
     trackReading(articleBody, document.fonts.ready);
     if (target && performance.getEntriesByType("navigation")[0]?.type !== "back_forward") {
       document.fonts.ready.then(() => {
@@ -1094,14 +1188,12 @@
   }
 
   const appendStoryMeta = (parent, story) => {
-    const meta = document.createElement("p");
-    meta.className = "story-author";
-    if (story.author) meta.append(document.createTextNode(`${story.author} · `));
-
-    const publicationTime = makeStoryTime(story);
-    if (publicationTime) meta.append(publicationTime, document.createTextNode(" · "));
-    meta.append(document.createTextNode(story.readingTime));
-    parent.append(meta);
+    const meta = appendText(parent, "p", "story-author", "");
+    if (story.author) appendText(meta, "span", "story-name", story.author + " ");
+    const details = appendText(meta, "span", "story-details", "");
+    const date = makeStoryTime(story);
+    if (date) details.append(date, " · ");
+    appendText(details, "span", "story-duration", story.readingTime);
     return meta;
   };
 
@@ -1323,55 +1415,28 @@
   };
   const saveArchiveLocation = () => saveSearchState(null, archiveLocation(archiveState.category, archiveState.visible));
 
-  const makeSearchRow = (item) => {
-    const row = document.createElement("article");
-    row.className = "search-hit";
-    const heading = document.createElement("h3");
-    const link = appendText(heading, "a", "", item.title);
-    link.href = item.localUrl;
-    const meta = document.createElement("p");
-    const date = makeStoryTime(item);
-    if (date) meta.append(date);
-    appendText(meta, "span", "", categoryLabel(item.category));
-    appendText(meta, "span", "", item.readingTime);
-    if (item.authors) appendText(meta, "span", "", item.authors);
-    if (item.image) row.append(storyImageLink(item, "archive-thumb"));
-    row.append(heading, meta, makeBookmark(item.localUrl, item.title));
-    return row;
-  };
-
+  // Archive and site search share the same story hierarchy and keyboard order.
   const makeArchiveRow = (item) => {
-    const article = document.createElement("article");
-    article.className = "archive-row";
+    const row = document.createElement("article");
+    row.className = suggestions ? "search-hit" : "archive-row";
+    if (item.image) row.append(storyImageLink(item, "archive-thumb"));
 
-    if (item.image) article.append(storyImageLink(item, "archive-thumb"));
+    const heading = appendText(row, "h3", "", "");
+    appendText(heading, "a", "", item.title).href = item.localUrl;
 
-    const meta = document.createElement("p");
-    meta.className = "archive-row__meta";
-    appendText(meta, "span", "", categoryLabel(item.category));
-    const publicationTime = makeStoryTime(item);
-    if (publicationTime) meta.append(publicationTime);
-    const readingTime = safeReadingTime(item.readingTime);
-    appendText(meta, "span", "", readingTime || item.source);
+    const meta = appendText(row, "p", "listing-meta", "");
+    const publication = appendText(meta, "span", "", "");
+    appendText(publication, "span", "listing-category", categoryLabel(item.category) + " ");
+    const date = makeStoryTime(item);
+    if (date) publication.append(date);
 
-    const heading = document.createElement("h3");
-    const link = document.createElement("a");
-    link.href = item.localUrl;
-    link.textContent = item.title;
-    heading.append(link);
+    meta.append(" ");
+    const credit = appendText(meta, "span", "", "");
+    if (item.authors) appendText(credit, "span", "", item.authors + " ");
+    appendText(credit, "span", "story-duration", item.readingTime);
 
-    const foot = document.createElement("div");
-    foot.className = "archive-row__foot";
-    if (item.authors) appendText(foot, "p", "story-author", item.authors);
-    const sourceLink = document.createElement("a");
-    sourceLink.className = "archive-row__source";
-    sourceLink.href = item.localUrl;
-    sourceLink.textContent = "Read article";
-    sourceLink.setAttribute("aria-label", `Open ${item.title} on PRESENCE`);
-    foot.append(sourceLink);
-
-    article.append(meta, heading, foot, makeBookmark(item.localUrl, item.title));
-    return article;
+    row.append(makeBookmark(item.localUrl, item.title));
+    return row;
   };
 
   const filteredArchiveItems = (terms) => {
@@ -1434,7 +1499,7 @@
     const filtered = filteredArchiveItems(terms);
     const visible = filtered.slice(0, archiveState.visible);
     const previousCount = append ? archiveRoot.children.length : 0;
-    const rows = visible.slice(previousCount).map(suggestions ? makeSearchRow : makeArchiveRow);
+    const rows = visible.slice(previousCount).map(makeArchiveRow);
     if (append) archiveRoot.append(...rows);
     else archiveRoot.replaceChildren(...rows);
     if (focusNew) rows[0]?.querySelector("h3 a")?.focus();
@@ -1520,7 +1585,6 @@
     date: story.date,
     republishedDate: story.republishedDate,
     readingTime: story.readingTime,
-    source: "PRESENCE",
     category: story.category,
     image: story.thumbnail,
     imageAlt: story.imageAlt,
