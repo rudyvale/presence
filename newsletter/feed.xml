@@ -6,7 +6,17 @@
     <description>A daily digest of news, interviews and essays published by Presence.</description>
     <language>en</language>
     <atom:link rel="self" type="application/rss+xml" href="https://presence.news/newsletter/feed.xml" />
-    <lastBuildDate>Wed, 16 Dec 2026 21:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 21:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Presence Newsletter · Thursday, December 17, 2026</title>
+      <link>https://presence.news/newsletter/#issue-2026-12-17</link>
+      <guid isPermaLink="true">https://presence.news/newsletter/#issue-2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 21:00:00 GMT</pubDate>
+      <description>&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://presence.news/articles/2026-12-17_dubai-dfsa-tightens-stablecoin-reserve-rules-for-2027-fee9a23779/"&gt;Dubai DFSA Tightens Stablecoin Reserve Rules for 2027&lt;/a&gt;&lt;p&gt;Starting Jan 1, 2027, Dubai&amp;#x27;s DFSA requires stablecoin reserves to consist entirely of the tracked currency or its denominated assets.&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://presence.news/articles/2026-12-17_sturne-automates-crypto-payments-and-stablecoin-conversion-for-me-a77c4a341d/"&gt;Sturne Automates Crypto Payments and Stablecoin Conversion for Merchants&lt;/a&gt;&lt;p&gt;Sturne automates crypto payments and stablecoin conversion for merchants, offering zero-fee exchange options and tools for revenue management.&lt;/p&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
+    </item>
     <item>
       <title>Presence Newsletter · Wednesday, December 16, 2026</title>
       <link>https://presence.news/newsletter/#issue-2026-12-16</link>
@@ -135,16 +145,6 @@
       <description>&lt;ul&gt;
 &lt;li&gt;&lt;a href="https://presence.news/articles/2026-12-04_polygon-labs-integrates-base-network-into-open-money-stack-for-cr-9237798a5e/"&gt;Polygon Labs Integrates Base Network into Open Money Stack for Cross-Border Settlements&lt;/a&gt;&lt;p&gt;Polygon Labs has launched its Open Money Stack on Coinbase&amp;#x27;s Base network, enabling businesses to settle cross-border payments in USDC or local currency within a single integration.&lt;/p&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href="https://presence.news/articles/2026-12-04_openai-halts-crypto-research-amid-quantum-threat-fears-abc44633bc/"&gt;OpenAI Halts Crypto Research Amid Quantum Threat Fears&lt;/a&gt;&lt;p&gt;OpenAI restricts internal AI research into cryptography to prevent potential breakthroughs that could compromise Bitcoin and Ethereum security.&lt;/p&gt;&lt;/li&gt;
-&lt;/ul&gt;</description>
-    </item>
-    <item>
-      <title>Presence Newsletter · Thursday, December 3, 2026</title>
-      <link>https://presence.news/newsletter/#issue-2026-12-03</link>
-      <guid isPermaLink="true">https://presence.news/newsletter/#issue-2026-12-03</guid>
-      <pubDate>Thu, 03 Dec 2026 21:00:00 GMT</pubDate>
-      <description>&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://presence.news/articles/2026-12-03_apechain-network-halted-following-massive-yield-mechanism-exploit-eb612d11a2/"&gt;ApeChain Network Halted Following Massive Yield Mechanism Exploit&lt;/a&gt;&lt;p&gt;ApeChain suspended operations after an attacker exploited a yield vulnerability to steal roughly $9.87 million in APE tokens, freezing only 130 million while the rest were moved to Ethereum.&lt;/p&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://presence.news/articles/2026-12-03_hong-kong-advances-licensing-bill-for-four-new-crypto-service-cat-e2f86041b5/"&gt;Hong Kong Advances Licensing Bill for Four New Crypto Service Categories&lt;/a&gt;&lt;p&gt;Hong Kong introduced a bill to license four additional crypto service types, bringing dealers and custodians under a new regulatory regime with no immediate start date set.&lt;/p&gt;&lt;/li&gt;
 &lt;/ul&gt;</description>
     </item>
   </channel>
