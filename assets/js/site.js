@@ -62,6 +62,17 @@
     });
   }
 
+  if (matchMedia("(prefers-reduced-motion: no-preference)").matches) {
+    document.addEventListener("load", event => {
+      const image = event.target;
+      if (image instanceof HTMLImageElement && image.loading === "lazy" &&
+          !image.closest(".figure-viewer") && image.getBoundingClientRect().top < innerHeight) {
+        image.classList.add("loaded-in-view");
+        image.addEventListener("animationend", () => image.classList.remove("loaded-in-view"), { once: true });
+      }
+    }, true);
+  }
+
   const year = document.querySelector("[data-year]");
   if (year) year.textContent = String(new Date().getFullYear());
 
@@ -258,6 +269,16 @@
     }
   }
 
+  // Measure only the distance between the first line at the reading edge and
+  // the last line entering the viewport. The masthead and hero are not text.
+  const readingEdge = () => Math.ceil(readingProgress.getBoundingClientRect().bottom + 14);
+  const calculateReadingProgress = () => {
+    const bounds = (articleBody || readingArticle).getBoundingClientRect();
+    const distance = readingEdge() - bounds.top;
+    if (distance <= 1) return 0;
+    const remaining = bounds.bottom - innerHeight;
+    return remaining <= 1 ? 100 : Math.min(99, Math.floor(100 * distance / (distance + remaining)));
+  };
   let updateSections;
   const readingProgress = readingArticle && document.createElement("div");
   if (readingProgress) {
@@ -286,14 +307,6 @@
 
     let readingProgressFrame = null;
     let previousReadingProgress = -1;
-
-    const calculateReadingProgress = () => {
-      // Reading ends at the final line, before the author and subscription blocks.
-      const remaining = (articleBody || readingArticle).getBoundingClientRect().bottom - window.innerHeight;
-      if (remaining <= 1) return 100;
-      const read = Math.max(0, window.scrollY);
-      return Math.floor(100 * read / (read + remaining));
-    };
 
     const updateReadingProgress = () => {
       readingProgressFrame = null;
@@ -482,8 +495,7 @@
     return svg;
   };
 
-  // Only article paths and positions live on this device. Titles and links
-  // always come from the validated catalog, never from browser storage.
+  // Resolve article paths against the current catalog before displaying saved items.
   const savedKey = "presence-saved-v1";
   const progressKey = "presence-positions-v1";
   const getList = (key) => {
@@ -510,6 +522,30 @@
       return false;
     }
   };
+
+  const readKey = "presence-read-v1";
+  const readStories = () => new Set(getList(readKey).filter(safeStoryUrl));
+  const showRead = (root = document) => {
+    const read = readStories();
+    root.querySelectorAll(".news-card, .front-page article, .latest-row, .search-hit, .archive-row, .library-row").forEach(row => {
+      const link = row.querySelector("h2 a, h3 a");
+      if (!link) return;
+      row.classList.toggle("story-read", read.has(link.pathname));
+      if (row.classList.contains("story-read")) link.setAttribute("aria-label", link.textContent + ", read");
+      else link.removeAttribute("aria-label");
+    });
+  };
+  const markRead = (url, complete) => {
+    const values = readStories();
+    if (values.has(url) === complete) return true;
+    if (complete) values.add(url);
+    else values.delete(url);
+    if (!storeList(readKey, [...values].slice(-1000))) return false;
+    window.dispatchEvent(new Event("presence-read"));
+    return true;
+  };
+  window.addEventListener("storage", event => { if (!event.key || event.key === readKey) showRead(); });
+  window.addEventListener("pageshow", () => showRead());
 
   const bookmarkPath = "M5 4a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v17l-7-5-7 5z";
   let messageTimer;
@@ -674,7 +710,7 @@
       visible = null;
       atProfile = !!document.querySelector(".author:target");
     });
-    const inset = () => Math.ceil(document.querySelector(".reading-progress").getBoundingClientRect().bottom + 14);
+    const inset = readingEdge;
     // The top reading line can fall between paragraphs or on a related story.
     // Keep that space proportional when the viewport changes between visits.
     const gapBefore = (i, rect) => i ? Math.max(0, rect.top - blocks[i - 1].getBoundingClientRect().bottom) : 0;
@@ -705,7 +741,7 @@
       else scrollToAnchor(visible.anchor);
     };
     window.addEventListener("resize", reflow);
-    addReadingSize(body, (resize) => {
+    const preserve = (resize) => {
       const top = inset();
       const bounds = body.getBoundingClientRect();
       const anchor = bounds.top <= top && bounds.bottom > top ? findAnchor(top) : null;
@@ -714,7 +750,10 @@
       else if (bounds.bottom <= top) {
         window.scrollBy({top: body.getBoundingClientRect().bottom - bounds.bottom, behavior: "instant"});
       }
-    });
+    };
+    addReadingSize(body, preserve);
+    window.PresenceReading?.start({body, blocks, url, preserve, announce, articleIcon,
+      getList, storeList, safeStoryUrl, markRead, readStories, readingEdge});
     const savePosition = (position) => {
       const rest = positions().filter((entry) => entry.url !== url);
       const next = position ? [position, ...rest].slice(0, 20) : rest;
@@ -731,13 +770,16 @@
       if (bounds.top > top) return;
       if (bounds.bottom <= innerHeight + 1) {
         // Visiting the bio from the byline should leave an unfinished story in the library.
-        if (!atProfile) savePosition(null);
+        if (!atProfile) {
+          if (!document.body.hasAttribute("data-keep-unread") && bounds.bottom >= top) markRead(url, true);
+          savePosition(null);
+        }
         return;
       }
       atProfile = false;
       const anchor = findAnchor(top);
       if (!anchor) return;
-      const percent = Math.max(1, Math.floor(100 * scrollY / (scrollY + bounds.bottom - innerHeight)));
+      const percent = Math.max(1, calculateReadingProgress());
       rememberView(anchor);
       savePosition({ url, ...anchor, percent });
     };
@@ -804,21 +846,26 @@
     };
     window.addEventListener("pagehide", flush);
     window.addEventListener("popstate", () => { pending = null; });
-    return (state, url) => {
+    const schedule = (state, url) => {
       pending = { state, url };
       clearTimeout(timer);
       const delay = 160 - (performance.now() - lastWrite);
       if (delay <= 0) flush();
       else timer = setTimeout(flush, delay);
     };
+    schedule.flush = flush;
+    return schedule;
   })();
 
   const library = document.querySelector("[data-library]");
   const librarySearch = library?.querySelector("input");
   const previousList = library && history.state?.readingList;
-  let activeList = previousList?.tab === "bookmarks" || previousList?.tab === "continue-reading"
+  const quoteKey = "presence-quotes-v1";
+  const savedQuotes = () => window.PresenceReading?.loadQuotes(getList, safeStoryUrl) || [];
+  let activeList = ["bookmarks", "continue-reading", "quotes"].includes(previousList?.tab)
     ? previousList.tab
-    : library && !saved.size && positions().length ? "continue-reading" : "bookmarks";
+    : library && !saved.size && positions().length ? "continue-reading"
+    : library && !saved.size && savedQuotes().length ? "quotes" : "bookmarks";
   if (librarySearch && typeof previousList?.query === "string") {
     librarySearch.value = previousList.query.slice(0, librarySearch.maxLength);
   }
@@ -947,28 +994,38 @@
     rememberOrder(savedKey, marked);
     const recent = unfinished.filter((entry) => matches(entry.url));
     const selected = marked.filter(matches);
+    const quotes = savedQuotes().filter(q => catalog.has(q.url) &&
+      matchesTerms({searchText: storySearchText(catalog.get(q.url)) + " " + normalizeSearch(q.text)}, terms));
+    const quotePanel = library.querySelector("#quotes");
+    const quoteList = quotePanel.querySelector(".library-rows");
+    const quoting = activeList === "quotes";
+    quotePanel.hidden = !quoting;
     const inProgress = activeList === "continue-reading";
     ongoing.hidden = !inProgress;
-    list.parentElement.hidden = inProgress;
+    list.parentElement.hidden = inProgress || quoting;
     library.querySelectorAll(".library-switch button").forEach((tab) => {
       const name = tab.getAttribute("aria-controls");
       tab.setAttribute("aria-pressed", String(name === activeList));
-      tab.querySelector("span").textContent = name === "bookmarks" ? selected.length : recent.length;
+      tab.querySelector("span").textContent = name === "bookmarks" ? selected.length : name === "quotes" ? quotes.length : recent.length;
     });
     // Updates in the other list only change its count.
-    if (changedKey && changedKey !== (inProgress ? progressKey : savedKey)) return;
+    if (changedKey && changedKey !== (quoting ? quoteKey : inProgress ? progressKey : savedKey)) return;
     const container = inProgress ? reading : list;
     const focus = trigger || document.activeElement;
     const previous = focus?.closest(".library-row");
     const focusIndex = previous ? [...container.children].indexOf(previous) : -1;
     list.replaceChildren();
     reading.replaceChildren();
-    if (inProgress) {
+    quoteList.replaceChildren();
+    if (quoting) {
+      window.PresenceReading?.renderQuotes({quoteList, quotes, catalog, announce, storeList, savedQuotes, renderLibrary});
+    } else if (inProgress) {
       recent.forEach((entry) => addRow(reading, catalog.get(entry.url), entry));
     } else {
       selected.forEach((url) => addRow(list, catalog.get(url)));
     }
-    empty.hidden = Boolean(list.childElementCount || reading.childElementCount);
+    showRead(library);
+    empty.hidden = Boolean(list.childElementCount || reading.childElementCount || quoteList.childElementCount);
     if (!empty.hidden) {
       if (terms.length) {
         empty.textContent = keywordHint(terms) || "No matches in this list. ";
@@ -980,7 +1037,7 @@
           librarySearch.focus();
         });
       } else {
-        empty.textContent = inProgress ? "Unfinished stories will appear here as you read. "
+        empty.textContent = quoting ? "Select text in an article to save a quote here. " : inProgress ? "Unfinished stories will appear here as you read. "
           : "Use the bookmark icon on any story to save it here. ";
         appendText(empty, "a", "", "Browse news").href = "/news/";
       }
@@ -1005,7 +1062,7 @@
   syncSaved();
   window.addEventListener("storage", (event) => {
     if (!event.key || event.key === savedKey) syncSaved();
-    if (!event.key || event.key === savedKey || event.key === progressKey) renderLibrary(null, event.key);
+    if (!event.key || event.key === savedKey || event.key === progressKey || event.key === quoteKey) renderLibrary(null, event.key);
   });
   window.addEventListener("pageshow", (event) => {
     if (event.persisted) {
@@ -1430,11 +1487,13 @@
     window.addEventListener("pageshow", refreshAges);
   }
 
+  const inEdition = new Set([...document.querySelectorAll(".front-page h2 a")].map(link => link.pathname));
   const ticker = document.querySelector("[data-story-ticker]");
   if (ticker && editorialStories.length) {
     const tickerRegion = ticker.closest(".story-ticker");
     const tickerControl = tickerRegion?.querySelector("[data-ticker-control]");
-    const tickerStories = editorialStories.slice(0, 8);
+    const tickerStories = editorialStories.filter(item => !inEdition.has(item.url)).slice(0, 8);
+    tickerStories.forEach(item => inEdition.add(item.url));
     const makeSequence = (hidden = false) => {
       const sequence = document.createElement("div");
       sequence.className = "story-ticker__sequence";
@@ -1446,7 +1505,7 @@
         link.href = story.url;
         if (hidden) link.tabIndex = -1;
         const label = document.createElement("span");
-        label.textContent = index === 0 ? "Latest" : story.category;
+        label.textContent = index === 0 ? "More news" : story.category;
         link.append(label, document.createTextNode(story.title));
         sequence.append(link);
       });
@@ -1543,7 +1602,7 @@
 
   // The static section pages load news.js after this shared script.
   if (document.querySelector("[data-listing]")) {
-    window.PresenceReader = Object.freeze({ makeBookmark, syncSaved });
+    window.PresenceReader = Object.freeze({ makeBookmark, syncSaved, getList, storeList, announce, readStories, showRead });
     window.PresenceSearch = Object.freeze({
       normalize, normalizeSearch, searchTerms, matchesTerms, keywordHint, suggestedQuery, saveSearchState
     });
@@ -1633,6 +1692,7 @@
     const category = archiveState.category;
     return archiveState.items.filter((item) => {
       const matchesCategory = category === "all" || item.category === category;
+      if (!terms.length && category === "all" && !archiveState.author && inEdition.has(item.localUrl)) return false;
       if (archiveState.author) return matchesCategory && byAuthor(item.authors, archiveState.author);
       return matchesCategory && matchesTerms(item, terms);
     });
@@ -1670,8 +1730,33 @@
     link.href = archiveLocation("all", 24);
   };
 
+  const directory = document.getElementById("author-directory")?.content;
+  const renderAuthor = () => {
+    if (!directory) return;
+    document.querySelector(".writer-profile")?.remove();
+    if (!archiveState.author) return;
+    const bio = [...directory.children].find(entry => normalize(entry.dataset.author) === archiveState.author);
+    if (!bio) return;
+    const panel = document.createElement("section");
+    panel.className = "writer-profile";
+    const name = bio.dataset.author;
+    const initials = name.split(" ").map(word => word[0]);
+    const mark = name === "Presence Editorial"
+      ? appendText(panel, "img", "writer-mark", "")
+      : appendText(panel, "div", "writer-initials", (initials[0] + (initials.length > 1 ? initials.at(-1) : "")).toUpperCase());
+    if (mark.tagName === "IMG") { mark.src = "/assets/img/presence-logo.webp"; mark.alt = ""; }
+    mark.setAttribute("aria-hidden", "true");
+    const text = appendText(panel, "div", "", "");
+    appendText(text, "h2", "", name);
+    appendText(text, "p", "", name === "Presence Editorial"
+      ? "Reporting on crypto markets, policy and the technology behind digital assets."
+      : bio.textContent);
+    archiveStatus.before(panel);
+  };
+
   const renderArchive = ({ append = false, focusNew = false } = {}) => {
     const terms = searchTerms(archiveSearch.value);
+    if (!append) renderAuthor();
     if (clearSearch) clearSearch.hidden = !archiveSearch.value;
     renderMatchingPages(terms);
     archiveStatus.hidden = false;
@@ -1692,6 +1777,7 @@
     const rows = visible.slice(previousCount).map(makeArchiveRow);
     if (append) archiveRoot.append(...rows);
     else archiveRoot.replaceChildren(...rows);
+    showRead(archiveRoot);
     if (focusNew) rows[0]?.querySelector("h3 a")?.focus();
     archiveMore.hidden = visible.length >= filtered.length;
     const section = archiveState.category === "all" ? "" : ` in ${categoryLabel(archiveState.category)}`;
@@ -1700,6 +1786,9 @@
     if (filtered.length) {
       const prefix = visible.length < filtered.length ? `Showing ${visible.length} of ` : "";
       message.textContent = `${prefix}${filtered.length} ${filtered.length === 1 ? "article" : "articles"}${section}`;
+      if (inEdition.size && !terms.length && !archiveState.author && archiveState.category === "all") {
+        message.textContent += " beyond today’s front page";
+      }
       offerAllSections();
       return;
     }

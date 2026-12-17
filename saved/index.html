@@ -8,8 +8,9 @@
 <title>Saved — PRESENCE</title>
 <meta name="description" content="Your saved articles and reading progress on this device.">
 <link rel="icon" href="/assets/img/presence-icon.png" type="image/png">
+<script src="/assets/js/theme.js?v=6e6d87c6d2ac2486"></script>
 <link rel="stylesheet" href="/assets/css/fonts.css?v=6f33a045a446bb35">
-<link rel="stylesheet" href="/assets/css/site.css?v=84329291efbf8915">
+<link rel="stylesheet" href="/assets/css/site.css?v=3c7b6b7635fe37a2">
 <template data-presence-slot="SEO:START"></template>
 <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -114,7 +115,7 @@
 
 <main id="main" class="catalog-wrap library" data-library>
   <header class="digest-header">
-    <div><h1>Saved</h1><p>Bookmarks and reading progress stay in this browser.</p></div>
+    <div><h1>Saved</h1><p>Bookmarks, reading progress and quotes stay in this browser.</p></div>
     <a class="browse-topics" href="/news/">All news</a>
     <div class="news-search">
       <input type="search" aria-label="Search saved stories" placeholder="Search saved stories" maxlength="300" autocomplete="off">
@@ -123,9 +124,11 @@
   <div class="library-switch" role="group" aria-label="Reading lists">
     <button type="button" aria-pressed="true" aria-controls="bookmarks">Bookmarks <span></span></button>
     <button type="button" aria-pressed="false" aria-controls="continue-reading">Continue reading <span></span></button>
+    <button type="button" aria-pressed="false" aria-controls="quotes">Quotes <span></span></button>
   </div>
   <section id="bookmarks" aria-label="Bookmarks"><div class="library-rows"></div></section>
   <section id="continue-reading" aria-label="Continue reading" hidden><div class="library-rows"></div></section>
+  <section id="quotes" aria-label="Saved quotes" hidden><div class="library-rows"></div></section>
   <p class="library-empty" role="status">Enable JavaScript to see your saved stories.</p>
 </main>
 
@@ -193,7 +196,8 @@
   </div>
 </footer>
 
-<script src="/assets/js/news-data.js?v=2ced45201b13dd7d"></script>
-<script src="/assets/js/site.js?v=c6082d77a9d759fd"></script>
+<script src="/assets/js/news-data.js?v=fa89f974ab102a4c"></script>
+<script src="/assets/js/reading.js?v=526f44a02cc9ad9b"></script>
+<script src="/assets/js/site.js?v=737e2e4f6b46c565"></script>
 </body>
 </html>

@@ -13,8 +13,8 @@ window.PRESENCE_NEWS = [
     "imageAlt": "A contactless payment card against a layered mountain landscape.",
     "thumbnail": "/assets/img/articles/2026-12-17_dubai-dfsa-tightens-stablecoin-reserve-rules-for-2027-fee9a23779/thumbnail-695ebc24.webp",
     "backdrop": "/assets/img/articles/2026-12-17_dubai-dfsa-tightens-stablecoin-reserve-rules-for-2027-fee9a23779/backdrop-695ebc24.webp",
-    "preview": "/assets/img/articles/2026-12-17_dubai-dfsa-tightens-stablecoin-reserve-rules-for-2027-fee9a23779/preview-99eda467c8f2.webp",
-    "previewAlt": "A bright seed floats between two outstretched hands.",
+    "preview": "/assets/img/articles/2026-12-17_dubai-dfsa-tightens-stablecoin-reserve-rules-for-2027-fee9a23779/preview-4ba4a47f728d.webp",
+    "previewAlt": "A glowing coin balances above a colonnade framed by a desert skyline.",
     "publishedAt": 1797531455,
     "searchTopics": "Stablecoins"
   },
@@ -32,8 +32,8 @@ window.PRESENCE_NEWS = [
     "imageAlt": "A contactless payment card against a bright disk.",
     "thumbnail": "/assets/img/articles/2026-12-17_sturne-automates-crypto-payments-and-stablecoin-conversion-for-me-a77c4a341d/thumbnail-02afa13b.webp",
     "backdrop": "/assets/img/articles/2026-12-17_sturne-automates-crypto-payments-and-stablecoin-conversion-for-me-a77c4a341d/backdrop-02afa13b.webp",
-    "preview": "/assets/img/articles/2026-12-17_sturne-automates-crypto-payments-and-stablecoin-conversion-for-me-a77c4a341d/preview-68ee8898a136.webp",
-    "previewAlt": "A bright seed floats between two outstretched hands.",
+    "preview": "/assets/img/articles/2026-12-17_sturne-automates-crypto-payments-and-stablecoin-conversion-for-me-a77c4a341d/preview-8f70ce535b0f.webp",
+    "previewAlt": "A strip of paper curls from a checkout terminal as a coin passes through it.",
     "publishedAt": 1797490961,
     "searchTopics": "Payments Stablecoins Exchanges"
   },
