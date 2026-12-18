@@ -2425,7 +2425,6 @@ html:has(.figure-viewer[open]) { overflow: hidden; }
   color: white;
 }
 
-.footer__social a > img,
 .footer__social a > svg {
   box-sizing: content-box;
   width: 18px;
@@ -6398,7 +6397,8 @@ button.bookmark { color: var(--muted); align-self: start; }
   }
   [data-paper] .article__body a.article-recommendation:hover { border-color: var(--cyan); }
   [data-paper] .article__body a:not(.article-recommendation) { color: var(--cyan); }
-  [data-paper] :is(.article__body, .reading-progress__value, .footer a, .front-lead .front-summary, .story-name) { color:var(--text); }
+  :where([data-paper]) .footer a { color: var(--text); }
+  [data-paper] :is(.article__body, .reading-progress__value, .front-lead .front-summary, .story-name) { color:var(--text); }
   [data-paper] :is(.news-card__summary, .digest .news-card__summary, .front-summary, .archive-status, .footer__brand p,
       .article-recommendation__summary, .article-recommendation__source, .reader-intro, .reader-state p, .premium-intro p:not(.front-section),
       .newsletter-invite form p, .archive-header > div > p:last-child) { color: var(--muted); }
