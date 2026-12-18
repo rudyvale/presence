@@ -3308,7 +3308,6 @@ html:has(.figure-viewer[open]) { overflow: hidden; }
   margin-left: env(safe-area-inset-left);
 }
 
-.story-ticker__viewport:focus-visible,
 .story-ticker__item:focus-visible {
   outline-offset: -3px;
 }
@@ -3323,54 +3322,7 @@ html:has(.figure-viewer[open]) { overflow: hidden; }
   animation: story-ticker-scroll 58s linear infinite;
 }
 
-.story-ticker__viewport:hover .story-ticker__track,
-.story-ticker__viewport:focus-within .story-ticker__track,
-.story-ticker.is-paused .story-ticker__track {
-  animation-play-state: paused;
-}
-
-.story-ticker__control {
-  position: absolute;
-  top: 0;
-  right: env(safe-area-inset-right);
-  z-index: 2;
-  width: 44px;
-  height: 100%;
-  border: 0;
-  border-left: 1px solid var(--line);
-  outline-offset: -3px;
-  color: var(--muted);
-  background: #100f15;
-  font-size: 0;
-  cursor: pointer;
-}
-
-.story-ticker__control:is(:hover, :focus-visible) {
-  color: var(--cyan);
-}
-
-.story-ticker__control::before {
-  content: "";
-  display: block;
-  margin: auto;
-  width: 11px;
-  height: 13px;
-  border-inline: 3px solid;
-}
-
-.story-ticker.is-paused .story-ticker__control::before {
-  width: 0;
-  height: 0;
-  border: solid transparent;
-  border-width: 7px 0 7px 11px;
-  border-left-color: currentColor;
-}
-
 @media (prefers-reduced-motion: no-preference) {
-  .story-ticker__control:not([hidden]) + .story-ticker__viewport {
-    margin-right: calc(44px + env(safe-area-inset-right));
-  }
-
   /* Let Tab scroll through the original headlines without the moving offset. */
   .story-ticker__viewport {
     overflow: clip;
@@ -3985,10 +3937,6 @@ html:has(.figure-viewer[open]) { overflow: hidden; }
   }
 
   .story-ticker__sequence[aria-hidden="true"] {
-    display: none;
-  }
-
-  .story-ticker__control {
     display: none;
   }
 }
@@ -6385,7 +6333,7 @@ button.bookmark { color: var(--muted); align-self: start; }
     --edition-band: var(--panel);
   }
   [data-paper] body::before, [data-paper] .archive-section::before { display:none; }
-  [data-paper] :is(.nav, .nav__links, .reading-progress, .story-ticker__control, .archive-section, .archive-controls) {
+  [data-paper] :is(.nav, .nav__links, .reading-progress, .archive-section, .archive-controls) {
     background: var(--bg);
   }
   [data-paper] .nav { box-shadow: inset 0 -1px var(--line); }

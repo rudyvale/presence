@@ -1490,8 +1490,6 @@
   const inEdition = new Set([...document.querySelectorAll(".front-page h2 a")].map(link => link.pathname));
   const ticker = document.querySelector("[data-story-ticker]");
   if (ticker && editorialStories.length) {
-    const tickerRegion = ticker.closest(".story-ticker");
-    const tickerControl = tickerRegion?.querySelector("[data-ticker-control]");
     const tickerStories = editorialStories.filter(item => !inEdition.has(item.url)).slice(0, 8);
     tickerStories.forEach(item => inEdition.add(item.url));
     const makeSequence = (hidden = false) => {
@@ -1519,17 +1517,7 @@
       const inline = link.offsetWidth > ticker.parentElement.clientWidth ? "start" : "nearest";
       link.scrollIntoView({ block: "nearest", inline, behavior: "instant" });
     });
-    tickerRegion?.classList.add("is-ready");
-    if (tickerControl) {
-      tickerControl.hidden = false;
-      tickerControl.setAttribute("aria-label", "Pause ticker");
-    }
-
-    tickerControl?.addEventListener("click", () => {
-      const paused = tickerRegion.classList.toggle("is-paused");
-      tickerControl.textContent = paused ? "Play ticker" : "Pause ticker";
-      tickerControl.setAttribute("aria-label", tickerControl.textContent);
-    });
+    ticker.closest(".story-ticker")?.classList.add("is-ready");
   }
 
   // Match short abbreviations as words. For example, "AI" also occurs inside "blockchain".
