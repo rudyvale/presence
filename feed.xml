@@ -7,7 +7,14 @@
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
     <description>Technology, crypto, science, and the companies shaping what comes next.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 17 Dec 2026 18:17:35 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 07:01:21 GMT</lastBuildDate>
+    <item>
+      <title>Vitalik Buterin Warns Satoshi's Bitcoin May Lack Recovery Path in Quantum Migration</title>
+      <link>https://presence.news/articles/2026-12-18_vitalik-buterin-warns-satoshi-s-bitcoin-may-lack-recovery-path-in-386bdbe0a0/</link>
+      <guid isPermaLink="false">presence:articles/2026-12-18_vitalik-buterin-warns-satoshi-s-bitcoin-may-lack-recovery-path-in-386bdbe0a0</guid>
+      <pubDate>Fri, 18 Dec 2026 07:01:21 GMT</pubDate>
+      <description>Ethereum co-founder Vitalik Buterin suggests Satoshi Nakamoto's early Bitcoin holdings might remain unrecoverable if a post-quantum upgrade relies on seed phrases absent in pre-deterministic wallets.</description>
+    </item>
     <item>
       <title>Dubai DFSA Tightens Stablecoin Reserve Rules for 2027</title>
       <link>https://presence.news/articles/2026-12-17_dubai-dfsa-tightens-stablecoin-reserve-rules-for-2027-fee9a23779/</link>
