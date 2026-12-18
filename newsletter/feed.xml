@@ -6,7 +6,17 @@
     <description>A daily digest of news, interviews and essays published by Presence.</description>
     <language>en</language>
     <atom:link rel="self" type="application/rss+xml" href="https://presence.news/newsletter/feed.xml" />
-    <lastBuildDate>Thu, 17 Dec 2026 21:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 21:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Presence Newsletter · Friday, December 18, 2026</title>
+      <link>https://presence.news/newsletter/#issue-2026-12-18</link>
+      <guid isPermaLink="true">https://presence.news/newsletter/#issue-2026-12-18</guid>
+      <pubDate>Fri, 18 Dec 2026 21:00:00 GMT</pubDate>
+      <description>&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://presence.news/articles/2026-12-18_scallop-launches-perpetual-trading-beta-on-sui-with-nvidia-and-sp-24f1592380/"&gt;Scallop Launches Perpetual Trading Beta on Sui with Nvidia and SpaceX Markets&lt;/a&gt;&lt;p&gt;Decentralized finance protocol Scallop opened a public beta for perpetual trading on the Sui blockchain, featuring seven markets including tokenized assets like Nvidia and SpaceX.&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://presence.news/articles/2026-12-18_vitalik-buterin-warns-satoshi-s-bitcoin-may-lack-recovery-path-in-386bdbe0a0/"&gt;Vitalik Buterin Warns Satoshi&amp;#x27;s Bitcoin May Lack Recovery Path in Quantum Migration&lt;/a&gt;&lt;p&gt;Ethereum co-founder Vitalik Buterin suggests Satoshi Nakamoto&amp;#x27;s early Bitcoin holdings might remain unrecoverable if a post-quantum upgrade relies on seed phrases absent in pre-deterministic wallets.&lt;/p&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
+    </item>
     <item>
       <title>Presence Newsletter · Thursday, December 17, 2026</title>
       <link>https://presence.news/newsletter/#issue-2026-12-17</link>
@@ -135,16 +145,6 @@
       <description>&lt;ul&gt;
 &lt;li&gt;&lt;a href="https://presence.news/articles/2026-12-05_mark-cuban-trims-crypto-stakes-amid-utility-critique-0cce69b0cf/"&gt;Mark Cuban Trims Crypto Stakes Amid Utility Critique&lt;/a&gt;&lt;p&gt;Billionaire Mark Cuban reduced his cryptocurrency holdings significantly, citing the industry&amp;#x27;s failure to deliver meaningful consumer applications.&lt;/p&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href="https://presence.news/articles/2026-12-05_maverick-protocol-hit-by-suspected-180k-exploit-across-ethereum-a-7407e8a966/"&gt;Maverick Protocol Hit by Suspected $180K Exploit Across Ethereum and BNB&lt;/a&gt;&lt;p&gt;Decentralized finance platform Maverick Protocol reportedly suffered a security exploit involving approximately $180,000 in losses across Ethereum and BNB Smart Chain.&lt;/p&gt;&lt;/li&gt;
-&lt;/ul&gt;</description>
-    </item>
-    <item>
-      <title>Presence Newsletter · Friday, December 4, 2026</title>
-      <link>https://presence.news/newsletter/#issue-2026-12-04</link>
-      <guid isPermaLink="true">https://presence.news/newsletter/#issue-2026-12-04</guid>
-      <pubDate>Fri, 04 Dec 2026 21:00:00 GMT</pubDate>
-      <description>&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://presence.news/articles/2026-12-04_polygon-labs-integrates-base-network-into-open-money-stack-for-cr-9237798a5e/"&gt;Polygon Labs Integrates Base Network into Open Money Stack for Cross-Border Settlements&lt;/a&gt;&lt;p&gt;Polygon Labs has launched its Open Money Stack on Coinbase&amp;#x27;s Base network, enabling businesses to settle cross-border payments in USDC or local currency within a single integration.&lt;/p&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://presence.news/articles/2026-12-04_openai-halts-crypto-research-amid-quantum-threat-fears-abc44633bc/"&gt;OpenAI Halts Crypto Research Amid Quantum Threat Fears&lt;/a&gt;&lt;p&gt;OpenAI restricts internal AI research into cryptography to prevent potential breakthroughs that could compromise Bitcoin and Ethereum security.&lt;/p&gt;&lt;/li&gt;
 &lt;/ul&gt;</description>
     </item>
   </channel>
