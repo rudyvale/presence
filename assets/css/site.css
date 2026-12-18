@@ -6062,8 +6062,8 @@ button.bookmark { color: var(--muted); align-self: start; }
 
 /* The masthead and article tools use the same icon weight and tap targets. */
 :root { --panel: #18171e; --field-edge: #625e6b; }
-:where(.feed-nav, .feed-editor, .feed-intro, .passage-prompt, .speech-controls)[hidden] { display: none; }
-:is(.theme-switch, .reader-commands button, .speech-controls button, .feed-nav button,
+:where(.feed-nav, .feed-editor, .feed-intro, .passage-prompt)[hidden] { display: none; }
+:is(.theme-switch, .reader-commands button, .feed-nav button,
     .feed-editor button, .article-end button, .saved-passage button, .reader-dialog button, .news-empty > button) {
   appearance: none;
   background: none;
@@ -6242,11 +6242,9 @@ button.bookmark { color: var(--muted); align-self: start; }
 }
 .reader-commands { grid-area: 1 / 4; display: flex; align-items: center; pointer-events: auto; margin-left: 12px; }
 .reader-commands button { min-height: var(--progress-height); font-size: .8rem; }
-.reader-commands .listen-toggle { padding-right: 12px; }
 .reading-size { grid-area: 1 / 5; margin-left: 0; }
-:is(.reader-commands, .speech-controls, .saved-passage, .reader-dialog) button:is(:hover,[aria-pressed=true],[aria-expanded=true]) { color: var(--cyan); }
+:is(.reader-commands, .saved-passage, .reader-dialog) button:is(:hover,[aria-pressed=true],[aria-expanded=true]) { color: var(--cyan); }
 
-.reader-commands .listen-toggle span { line-height: 1; }
 .article-end { justify-content: space-between; padding-block: 20px; }
 .article-end a, .article-end button, .saved-passage button { font: 550 .85rem/1.4 var(--font-body); color: var(--cyan); }
 .article-end a, .quote-actions a { display: inline-flex; min-height: 44px; align-items: center; }
@@ -6303,19 +6301,14 @@ button.bookmark { color: var(--muted); align-self: start; }
     inset: 0 auto 0 -11px;
     border-left: 2px solid var(--warm);
   }
-  .article__body > .speaking-passage { color: var(--text); background: color-mix(in srgb,var(--cyan) 9%,transparent); }
 }
 @media (max-width: 900px) {
-  .reading-progress:has(.reading-sections:not([hidden])) { grid-template-columns: min(49%, 100% - 180px) minmax(0,1fr) auto auto auto; }
+  .reading-progress:has(.reading-sections:not([hidden])) { grid-template-columns: min(49%, 100% - 136px) minmax(0,1fr) auto auto auto; }
   .reader-commands { margin-left: 4px; }
-  .reader-commands .listen-toggle { padding: 0; }
-  .reader-commands .listen-toggle span {
-    position: absolute; width: 1px; height: 1px; clip-path: inset(50%); overflow: hidden;
-  }
 }
-.speech-controls:not([hidden]), .passage-prompt:not([hidden]) {
+.passage-prompt:not([hidden]) {
   position: fixed;
-  z-index: 75;
+  z-index: 77;
   bottom: max(22px, env(safe-area-inset-bottom));
   left: 50%;
   transform: translateX(-50%);
@@ -6323,23 +6316,9 @@ button.bookmark { color: var(--muted); align-self: start; }
   align-items: center;
   max-width: calc(100vw - 24px);
   width: max-content;
-  padding: 5px 9px;
   background: var(--text);
   color: var(--bg);
   box-shadow: 0 8px 32px #0003;
-}
-.speech-controls button:is(:hover,:focus-visible) { color: inherit; background: color-mix(in srgb, currentColor 12%, transparent); }
-.speech-controls button[aria-label] { font-size: 1.45rem; }
-.speech-controls button:not([aria-label]) { width: 60px; }
-.speech-controls span { font: 500 .8rem var(--font-body); font-variant-numeric: tabular-nums; min-width: 5.5rem; text-align:center; }
-.speech-controls select { font: 600 .85rem var(--font-body); color: inherit; background: var(--text); border: 0; min-height: 44px; }
-body:has(.passage-prompt:not([hidden])) .speech-controls { bottom: 88px; }
-@media (width < 30rem) {
-  .speech-controls span { display: none; }
-  .speech-controls:not([hidden]) { padding-inline: 0; }
-}
-.passage-prompt:not([hidden]) {
-  z-index: 77;
   cursor: pointer;
   padding: 12px 20px;
   min-height: 48px;
@@ -6383,7 +6362,7 @@ body:has(.passage-prompt:not([hidden])) .speech-controls { bottom: 88px; }
 }
 @media (width < 32rem) { .writer-profile { flex-direction:column; gap:12px; } }
 @media print {
-  .reader-commands, .article-end, .speech-controls, .passage-prompt, .story-history, .theme-switch { display:none !important; }
+  .reader-commands, .article-end, .passage-prompt, .story-history, .theme-switch { display:none !important; }
 }
 
 /* Paper edition. The art retains its original colors. */

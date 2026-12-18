@@ -753,7 +753,7 @@
     };
     addReadingSize(body, preserve);
     window.PresenceReading?.start({body, blocks, url, preserve, announce, articleIcon,
-      getList, storeList, safeStoryUrl, markRead, readStories, readingEdge});
+      getList, storeList, safeStoryUrl, markRead, readStories});
     const savePosition = (position) => {
       const rest = positions().filter((entry) => entry.url !== url);
       const next = position ? [position, ...rest].slice(0, 20) : rest;
