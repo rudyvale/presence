@@ -3322,6 +3322,12 @@ html:has(.figure-viewer[open]) { overflow: hidden; }
   animation: story-ticker-scroll 58s linear infinite;
 }
 
+@media (hover: hover) {
+  .story-ticker__viewport:hover .story-ticker__track {
+    animation-play-state: paused;
+  }
+}
+
 @media (prefers-reduced-motion: no-preference) {
   /* Let Tab scroll through the original headlines without the moving offset. */
   .story-ticker__viewport {
