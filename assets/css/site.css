@@ -4841,10 +4841,12 @@ html:not(:has(.reading-progress)) .article-sidebar,
   width: 100%;
   height: auto;
   aspect-ratio: 5 / 2;
+  object-fit: cover;
 }
 
 .x-articles h3 {
   margin-top: 14px;
+  overflow-wrap: anywhere;
   font-size: clamp(1.17rem, 1.52vw, 1.45rem);
   line-height: 1.14;
   text-wrap: balance;
