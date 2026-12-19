@@ -185,16 +185,14 @@ a:hover {
 }
 
 .brand__word {
-  font-family: var(--font-display);
+  font-family: var(--font-wordmark, var(--font-display));
   font-weight: 700;
   letter-spacing: 0.08em;
   font-size: 1rem;
 }
 
-/* Keep navigation still while the condensed wordmark loads. */
-@container navigation (width > max(860px, 54rem)) {
-  .brand__word { width: 5em; }
-}
+/* Reserve the wordmark before the condensed font loads at every width. */
+.nav .brand__word { width: 5em; }
 
 .nav__links {
   display: flex;
@@ -3283,7 +3281,6 @@ html:has(.figure-viewer[open]) { overflow: hidden; }
 }
 
 :root [data-listing] .wrap,
-.nav__inner,
 .article-layout,
 .newsletter-main,
 .premium,
@@ -3292,6 +3289,14 @@ html:has(.figure-viewer[open]) { overflow: hidden; }
   margin-inline: auto;
   position: relative;
   z-index: 1;
+}
+
+/* Let the menu cover the entire masthead, including the page gutters.
+   Its navigation container still measures the space between the gutters. */
+.nav__inner {
+  width: 100%;
+  padding-left: max(var(--page-gutter-left), (100% - var(--edition-width)) / 2);
+  padding-right: max(var(--page-gutter-right), (100% - var(--edition-width)) / 2);
 }
 
 .story-ticker {
@@ -4494,6 +4499,7 @@ html:not(:has(.reading-progress)) .article-sidebar,
 }
 
 .front-page .front-lead h2 {
+  font-family: var(--font-lead, var(--heading));
   font-size: clamp(2.6rem, 4.7vw, 4.5rem);
   line-height: 1.035;
   letter-spacing: -0.022em;
@@ -4676,9 +4682,13 @@ html:not(:has(.reading-progress)) .article-sidebar,
       align-items: stretch;
     }
 
+    /* Let long headlines use part of the cover instead of stretching
+       the news rows in the adjacent column. */
     .front-lead .front-image {
       display: grid;
-      flex: 1 0 auto;
+      grid-template-rows: minmax(0, 1fr);
+      min-height: 0;
+      flex: 1 0 21cqi;
       margin-top: var(--row-space);
     }
 
@@ -4727,6 +4737,16 @@ html:not(:has(.reading-progress)) .article-sidebar,
 }
 
 @container front (width >= 60rem) {
+  /* Base type on the capped edition. A wider viewport or text zoom
+     must not stretch the row shared with the sponsor. */
+  .front-picks h2 {
+    font-size: clamp(1.24rem, 1.86cqi, 1.66rem);
+  }
+
+  .front-picks .front-summary {
+    font-size: clamp(.96rem, 1.27cqi, 1.14rem);
+  }
+
   @supports (grid-template-rows: subgrid) {
     .front-picks,
     .front-picks .front-pick:nth-child(3) {
@@ -4774,12 +4794,12 @@ html:not(:has(.reading-progress)) .article-sidebar,
 
 @container front (60rem <= width < 70rem) {
   .front-page {
-    --space: 1.55vw;
+    --space: 1.65cqi;
     grid-template-columns: 26% minmax(0, 1fr) calc(12.875rem + var(--space));
   }
 
   .front-page .front-lead h2 {
-    font-size: max(2.6rem, 4.48vw);
+    font-size: max(2.6rem, 4.7cqi);
   }
 
   .front-page .front-lead .front-summary {
@@ -5027,11 +5047,17 @@ html:not(:has(.reading-progress)) .article-sidebar,
   }
 
   .front-pick .front-image {
+    display: block;
     width: 100%;
   }
 
   .front-more {
     margin-inline: 0;
+  }
+
+  .front-more .front-pick {
+    margin-top: 20px;
+    padding-top: 20px;
   }
 }
 
@@ -5587,7 +5613,7 @@ button.bookmark { color: var(--muted); align-self: start; }
 @container navigation (width < 24rem) {
   .nav__inner:has(.nav-saved) .nav__cta { gap: 2px; }
 }
-@container navigation (width < calc(219px + 4.7rem)) {
+@container navigation (width < calc(217px + 4.4rem)) {
   .nav__inner:has(.nav-saved) .brand__word { display: none; }
 }
 
@@ -6022,7 +6048,7 @@ button.bookmark { color: var(--muted); align-self: start; }
 .theme-switch span, :root:not([data-paper]) .theme-switch svg > path, [data-paper] .theme-switch g { display: none; }
 .theme-switch:hover { color: var(--cyan); }
 @container navigation (width <= 860px) or (width <= 54rem) {
-  .theme-switch { justify-content: start; padding-inline: 8px; grid-column: 1 / -1; }
+  .theme-switch { justify-content: start; padding-inline: 14px; grid-column: 1 / -1; }
   .theme-switch span { display: inline; }
 }
 @container navigation (width > max(860px,54rem)) and (width < max(1140px,72rem)) {
