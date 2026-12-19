@@ -4649,8 +4649,9 @@ html:not(:has(.reading-progress)) .article-sidebar,
   .editorial-catalog > .catalog-wrap { container: front / inline-size; }
 }
 
-/* Shared tracks keep the feature, sponsor and News rules on the same
-   baselines. All tracks grow with their content, including larger type. */
+/* Let the sponsor and News heading size their own rows. The lead spans
+   both plus the first three stories, so wrapping its headline changes
+   the cover height without opening gaps above the bylines or News. */
 @container front (width >= 44rem) {
   @supports (grid-template-rows: subgrid) {
     .front-page {
@@ -4661,13 +4662,11 @@ html:not(:has(.reading-progress)) .article-sidebar,
         "picks lead news"
         "picks lead news"
         "picks lead news"
-        "picks lead news"
         "picks more news"
         "picks more news";
-      grid-template-rows: repeat(8, auto);
+      grid-template-rows: max-content max-content repeat(5, auto);
     }
 
-    .front-lead,
     .front-more,
     .home-page .front-page .latest-column,
     .home-page .front-page .latest-list {
@@ -4678,25 +4677,15 @@ html:not(:has(.reading-progress)) .article-sidebar,
     }
 
     .front-lead .front-image {
-      grid-row: 2 / -1;
+      display: grid;
+      flex: 1 0 auto;
+      margin-top: var(--row-space);
     }
 
     .front-lead .front-image img {
       height: 100%;
     }
 
-    .front-page .front-copy {
-      display: flex;
-      flex-direction: column;
-      flex: 1;
-    }
-
-    .front-page .front-copy .story-author {
-      margin-top: auto;
-      padding-top: 10px;
-    }
-
-    .front-lead .front-image,
     .front-more .front-pick,
     .front-page .catalog-heading,
     .front-page .latest-row:nth-of-type(n+4) {
@@ -4707,10 +4696,6 @@ html:not(:has(.reading-progress)) .article-sidebar,
 
     .home-page .front-page .index-ad {
       margin: 0;
-    }
-
-    .front-page .catalog-heading {
-      align-self: start;
     }
 
     .home-page .front-page .latest-list {
@@ -4735,9 +4720,8 @@ html:not(:has(.reading-progress)) .article-sidebar,
       max-width: 29ch;
     }
 
-    .front-page .latest-row:nth-of-type(n+4) .story-author {
-      margin-top: auto;
-      padding-top: 6px;
+    .front-page .latest-row:nth-of-type(n+4) {
+      justify-content: flex-start;
     }
   }
 }
@@ -4752,8 +4736,19 @@ html:not(:has(.reading-progress)) .article-sidebar,
       align-items: stretch;
     }
 
+    /* Keep a visible cover when the credit wraps. Give spare height to
+       the artwork so the author stays next to the summary. */
+    .front-picks .front-pick:first-child .front-image {
+      flex: 1 0 10cqi;
+    }
+
+    .front-picks .front-image :is(picture, img) {
+      display: block;
+      height: 100%;
+    }
+
     .front-picks .front-pick:nth-child(2) {
-      grid-row: span 3;
+      grid-row: span 2;
     }
 
     .front-picks .front-pick:nth-child(3) {
@@ -4765,7 +4760,6 @@ html:not(:has(.reading-progress)) .article-sidebar,
     }
 
     .front-picks .front-pick:nth-child(3) .front-image {
-      align-self: end;
       margin-bottom: 0;
     }
 
@@ -4774,10 +4768,6 @@ html:not(:has(.reading-progress)) .article-sidebar,
       margin-top: var(--row-space);
       padding-top: var(--row-space);
       border-top: 1px solid var(--line);
-    }
-
-    .front-page .latest-row:nth-of-type(2) {
-      grid-row: span 2;
     }
   }
 }
@@ -4919,8 +4909,7 @@ html:not(:has(.reading-progress)) .article-sidebar,
   }
 
   @supports (grid-template-rows: subgrid) {
-    /* The lead shares its boundaries with the sponsor and the first three
-       stories. The two shorter features sit beside the last two stories. */
+    /* On tablets the picks follow the two-column lead and News grid. */
     .front-page {
       grid-template-areas:
         "lead news"
@@ -4931,27 +4920,14 @@ html:not(:has(.reading-progress)) .article-sidebar,
         "more news"
         "more news"
         "picks picks";
-      grid-template-rows: repeat(8, auto);
+      grid-template-rows: max-content max-content repeat(6, auto);
     }
+  }
 
-    .front-picks .front-pick,
-    .front-picks .front-copy,
-    .front-picks .front-copy .story-author {
-      display: grid;
-      grid-template-rows: subgrid;
-      grid-template-columns: minmax(0, 1fr);
-      align-items: start;
-    }
-
-    .front-picks .front-pick { grid-row: span 6; }
-    .front-picks .front-copy { grid-row: 2 / -1; }
-
-    /* A multi-author credit can wrap without moving the date beside it. */
-    .front-picks .front-copy .story-author {
-      grid-row: span 2;
-      margin-top: 0;
-    }
-    .front-picks .story-details { grid-row: 2; }
+  /* Keep each credit together directly under its own summary. */
+  .front-picks .story-author:has(.story-details) {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
   }
 }
 
