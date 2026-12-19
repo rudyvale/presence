@@ -7,7 +7,14 @@
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
     <description>Technology, crypto, science, and the companies shaping what comes next.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 19 Dec 2026 07:51:18 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 15:51:51 GMT</lastBuildDate>
+    <item>
+      <title>Circle Launches Quantum-Resistant Key Registry Without Fund Recovery Guarantees</title>
+      <link>https://presence.news/articles/2026-12-19_circle-launches-quantum-resistant-key-registry-without-fund-recov-a9c2a98156/</link>
+      <guid isPermaLink="false">presence:articles/2026-12-19_circle-launches-quantum-resistant-key-registry-without-fund-recov-a9c2a98156</guid>
+      <pubDate>Sat, 19 Dec 2026 15:51:51 GMT</pubDate>
+      <description>Circle launched a public registry on 27 blockchains to link existing addresses to quantum-resistant keys, though it explicitly denies any commitment to recover funds or alter contracts based on these entries.</description>
+    </item>
     <item>
       <title>Constellation Network Announces Shutdown of Hypergraph Blockchain</title>
       <link>https://presence.news/articles/2026-12-19_constellation-network-announces-shutdown-of-hypergraph-blockchain-e4aa61fd22/</link>
