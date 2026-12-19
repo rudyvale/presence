@@ -6,7 +6,17 @@
     <description>A daily digest of news, interviews and essays published by Presence.</description>
     <language>en</language>
     <atom:link rel="self" type="application/rss+xml" href="https://presence.news/newsletter/feed.xml" />
-    <lastBuildDate>Fri, 18 Dec 2026 21:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 21:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Presence Newsletter · Saturday, December 19, 2026</title>
+      <link>https://presence.news/newsletter/#issue-2026-12-19</link>
+      <guid isPermaLink="true">https://presence.news/newsletter/#issue-2026-12-19</guid>
+      <pubDate>Sat, 19 Dec 2026 21:00:00 GMT</pubDate>
+      <description>&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://presence.news/articles/2026-12-19_circle-launches-quantum-resistant-key-registry-without-fund-recov-a9c2a98156/"&gt;Circle Launches Quantum-Resistant Key Registry Without Fund Recovery Guarantees&lt;/a&gt;&lt;p&gt;Circle launched a public registry on 27 blockchains to link existing addresses to quantum-resistant keys, though it explicitly denies any commitment to recover funds or alter contracts based on these entries.&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://presence.news/articles/2026-12-19_constellation-network-announces-shutdown-of-hypergraph-blockchain-e4aa61fd22/"&gt;Constellation Network Announces Shutdown of Hypergraph Blockchain&lt;/a&gt;&lt;p&gt;Constellation Network plans to cease operations on its Hypergraph blockchain by January 2027 due to funding constraints, migrating assets to Base.&lt;/p&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
+    </item>
     <item>
       <title>Presence Newsletter · Friday, December 18, 2026</title>
       <link>https://presence.news/newsletter/#issue-2026-12-18</link>
@@ -135,16 +145,6 @@
       <description>&lt;ul&gt;
 &lt;li&gt;&lt;a href="https://presence.news/articles/2026-12-06_bitcoin-cash-out-rankings-wyoming-tops-index-as-california-lags-0e827a3478/"&gt;Bitcoin Cash-Out Rankings: Wyoming Tops Index as California Lags&lt;/a&gt;&lt;p&gt;Arch Lending&amp;#x27;s new index ranks Wyoming first for Bitcoin cash-outs due to favorable tax rates, while California trails last because of high capital gains taxes and strict kiosk limits.&lt;/p&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href="https://presence.news/articles/2026-12-06_quantum-fears-shake-crypto-markets-more-than-banks-41eb8bf767/"&gt;Quantum Fears Shake Crypto Markets More Than Banks&lt;/a&gt;&lt;p&gt;Executives warn that perceived quantum computing threats are driving Bitcoin&amp;#x27;s decline while traditional banking systems face potentially greater long-term security risks.&lt;/p&gt;&lt;/li&gt;
-&lt;/ul&gt;</description>
-    </item>
-    <item>
-      <title>Presence Newsletter · Saturday, December 5, 2026</title>
-      <link>https://presence.news/newsletter/#issue-2026-12-05</link>
-      <guid isPermaLink="true">https://presence.news/newsletter/#issue-2026-12-05</guid>
-      <pubDate>Sat, 05 Dec 2026 21:00:00 GMT</pubDate>
-      <description>&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://presence.news/articles/2026-12-05_mark-cuban-trims-crypto-stakes-amid-utility-critique-0cce69b0cf/"&gt;Mark Cuban Trims Crypto Stakes Amid Utility Critique&lt;/a&gt;&lt;p&gt;Billionaire Mark Cuban reduced his cryptocurrency holdings significantly, citing the industry&amp;#x27;s failure to deliver meaningful consumer applications.&lt;/p&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://presence.news/articles/2026-12-05_maverick-protocol-hit-by-suspected-180k-exploit-across-ethereum-a-7407e8a966/"&gt;Maverick Protocol Hit by Suspected $180K Exploit Across Ethereum and BNB&lt;/a&gt;&lt;p&gt;Decentralized finance platform Maverick Protocol reportedly suffered a security exploit involving approximately $180,000 in losses across Ethereum and BNB Smart Chain.&lt;/p&gt;&lt;/li&gt;
 &lt;/ul&gt;</description>
     </item>
   </channel>
