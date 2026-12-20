@@ -6,7 +6,17 @@
     <description>A daily digest of news, interviews and essays published by Presence.</description>
     <language>en</language>
     <atom:link rel="self" type="application/rss+xml" href="https://presence.news/newsletter/feed.xml" />
-    <lastBuildDate>Sat, 19 Dec 2026 21:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 21:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Presence Newsletter · Sunday, December 20, 2026</title>
+      <link>https://presence.news/newsletter/#issue-2026-12-20</link>
+      <guid isPermaLink="true">https://presence.news/newsletter/#issue-2026-12-20</guid>
+      <pubDate>Sun, 20 Dec 2026 21:00:00 GMT</pubDate>
+      <description>&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://presence.news/articles/2026-12-20_monaco-approves-limited-crypto-licensing-while-excluding-exchange-0d44b41f5e/"&gt;Monaco Approves Limited Crypto Licensing While Excluding Exchanges&lt;/a&gt;&lt;p&gt;Monaco&amp;#x27;s National Council passed Bill No. 1131 on Dec. 17, permitting banks to offer investment advice and portfolio management for digital assets while excluding custody and exchange operations.&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://presence.news/articles/2026-12-20_1password-traces-us-data-leak-to-fake-job-interview-05edaad721/"&gt;1Password Traces US Data Leak to Fake Job Interview&lt;/a&gt;&lt;p&gt;1Password confirmed a November breach where a fraudulent job interview exposed US customer records, though encrypted vaults remained secure.&lt;/p&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
+    </item>
     <item>
       <title>Presence Newsletter · Saturday, December 19, 2026</title>
       <link>https://presence.news/newsletter/#issue-2026-12-19</link>
@@ -135,16 +145,6 @@
       <description>&lt;ul&gt;
 &lt;li&gt;&lt;a href="https://presence.news/articles/2026-12-07_bitmine-approaches-5-ethereum-supply-target-amid-market-volatilit-dccc55056d/"&gt;Bitmine Approaches 5% Ethereum Supply Target Amid Market Volatility&lt;/a&gt;&lt;p&gt;Bitmine Immersion Technologies increased its Ethereum holdings by 8,623 tokens last week, nearing a 5% supply target while navigating post-quantum cryptography concerns and market downturns.&lt;/p&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href="https://presence.news/articles/2026-12-07_wall-street-crypto-assets-face-massive-paper-losses-amid-security-74176e67cc/"&gt;Wall Street Crypto Assets Face Massive Paper Losses Amid Security Fears&lt;/a&gt;&lt;p&gt;US spot Bitcoin ETFs excluding Grayscale hold $35 billion in unrealized losses as withdrawals continue despite a history of net inflows.&lt;/p&gt;&lt;/li&gt;
-&lt;/ul&gt;</description>
-    </item>
-    <item>
-      <title>Presence Newsletter · Sunday, December 6, 2026</title>
-      <link>https://presence.news/newsletter/#issue-2026-12-06</link>
-      <guid isPermaLink="true">https://presence.news/newsletter/#issue-2026-12-06</guid>
-      <pubDate>Sun, 06 Dec 2026 21:00:00 GMT</pubDate>
-      <description>&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://presence.news/articles/2026-12-06_bitcoin-cash-out-rankings-wyoming-tops-index-as-california-lags-0e827a3478/"&gt;Bitcoin Cash-Out Rankings: Wyoming Tops Index as California Lags&lt;/a&gt;&lt;p&gt;Arch Lending&amp;#x27;s new index ranks Wyoming first for Bitcoin cash-outs due to favorable tax rates, while California trails last because of high capital gains taxes and strict kiosk limits.&lt;/p&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://presence.news/articles/2026-12-06_quantum-fears-shake-crypto-markets-more-than-banks-41eb8bf767/"&gt;Quantum Fears Shake Crypto Markets More Than Banks&lt;/a&gt;&lt;p&gt;Executives warn that perceived quantum computing threats are driving Bitcoin&amp;#x27;s decline while traditional banking systems face potentially greater long-term security risks.&lt;/p&gt;&lt;/li&gt;
 &lt;/ul&gt;</description>
     </item>
   </channel>
