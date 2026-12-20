@@ -7,7 +7,14 @@
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
     <description>Technology, crypto, science, and the companies shaping what comes next.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 19 Dec 2026 15:51:51 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 08:29:57 GMT</lastBuildDate>
+    <item>
+      <title>1Password Traces US Data Leak to Fake Job Interview</title>
+      <link>https://presence.news/articles/2026-12-20_1password-traces-us-data-leak-to-fake-job-interview-05edaad721/</link>
+      <guid isPermaLink="false">presence:articles/2026-12-20_1password-traces-us-data-leak-to-fake-job-interview-05edaad721</guid>
+      <pubDate>Sun, 20 Dec 2026 08:29:57 GMT</pubDate>
+      <description>1Password confirmed a November breach where a fraudulent job interview exposed US customer records, though encrypted vaults remained secure.</description>
+    </item>
     <item>
       <title>Circle Launches Quantum-Resistant Key Registry Without Fund Recovery Guarantees</title>
       <link>https://presence.news/articles/2026-12-19_circle-launches-quantum-resistant-key-registry-without-fund-recov-a9c2a98156/</link>
