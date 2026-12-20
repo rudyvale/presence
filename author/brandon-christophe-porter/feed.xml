@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>Brandon Christophe Porter — PRESENCE</title>
+    <link>https://presence.news/author/brandon-christophe-porter/</link>
+    <description>Articles by Brandon Christophe Porter on Presence.</description>
+    <atom:link href="https://presence.news/author/brandon-christophe-porter/feed.xml" rel="self" type="application/rss+xml" />
+  </channel>
+</rss>
