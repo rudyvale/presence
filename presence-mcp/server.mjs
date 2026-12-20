@@ -1,6 +1,7 @@
 import { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js";
 import { load } from "cheerio/slim";
 import { z } from "zod";
+import search from "../assets/js/search-terms.js";
 
 const site = "https://presence.news";
 const articleId = /^\d{4}-\d{2}-\d{2}_[a-z0-9]+(?:-[a-z0-9]+)*$/;
@@ -31,9 +32,10 @@ async function archive() {
   if (!catalog) throw new Error("The Presence archive format has changed.");
   const articles = JSON.parse(catalog[1])
     .filter((entry) => entry && typeof entry.title === "string" && publicArticleId(entry.url))
+    .sort((a, b) => timestamp(b) - timestamp(a))
     .map((entry) => {
       const id = publicArticleId(entry.url);
-      return {
+      const article = {
         id,
         title: entry.title,
         url: `${site}/articles/${id}/`,
@@ -44,14 +46,15 @@ async function archive() {
         published: entry.date,
         republished: entry.republishedDate,
       };
-    })
-    .sort((a, b) => (b.republished ?? b.published ?? "").localeCompare(a.republished ?? a.published ?? ""));
+      return { article, searchText: search.storySearchText(entry) };
+    });
   if (!articles.length) throw new Error("The Presence archive is temporarily empty.");
   cachedCatalog = { articles, expiresAt: Date.now() + catalogLifetime };
   return articles;
 }
 
-const searchKey = (text) => text.normalize("NFKC").toLocaleLowerCase("en");
+const timestamp = (entry) => Number.isSafeInteger(entry.publishedAt)
+  ? entry.publishedAt : Date.parse(entry.republishedDate || entry.date) / 1000;
 const response = (data) => ({ content: [{ type: "text", text: JSON.stringify(data) }] });
 const topicInput = z.enum(topics).optional().describe("Only include stories in this topic.");
 const limitInput = z.number().int().min(1).max(20).default(8);
@@ -64,17 +67,15 @@ export function createPresenceServer() {
   );
 
   server.registerTool("search_articles", {
-    description: "Search the titles, summaries and authors of public Presence stories. Returns matching entries with canonical links.",
+    description: "Search titles, summaries, authors and topics in the public Presence archive. Returns matching stories with canonical links.",
     inputSchema: { query: z.string().trim().min(1).max(200), topic: topicInput, limit: limitInput },
     annotations: readOnly,
   }, async ({ query, topic, limit }) => {
-    const terms = searchKey(query).split(/\s+/);
-    const matches = (await archive()).filter((article) => {
-      if (topic && article.topic !== topic) return false;
-      const metadata = searchKey([article.title, article.author, article.summary].join(" "));
-      return terms.every((term) => metadata.includes(term));
-    });
-    return response({ total: matches.length, articles: matches.slice(0, limit) });
+    const terms = search.searchTerms(query);
+    if (!terms.length) throw new Error("Enter a word or number to search.");
+    const matches = (await archive()).filter((item) =>
+      (!topic || item.article.topic === topic) && search.matchesTerms(item, terms));
+    return response({ total: matches.length, articles: matches.slice(0, limit).map(item => item.article) });
   });
 
   server.registerTool("list_recent_articles", {
@@ -83,7 +84,8 @@ export function createPresenceServer() {
     annotations: readOnly,
   }, async ({ topic, limit }) => {
     const articles = await archive();
-    return response({ articles: articles.filter((article) => !topic || article.topic === topic).slice(0, limit) });
+    const recent = articles.filter(item => !topic || item.article.topic === topic).slice(0, limit);
+    return response({ articles: recent.map(item => item.article) });
   });
 
   server.registerTool("get_article", {
@@ -94,11 +96,11 @@ export function createPresenceServer() {
     let id = publicArticleId(article);
     if (!id) throw new Error("Use a Presence article URL or an ID returned by search_articles.");
     const articles = await archive();
-    let entry = articles.find((item) => item.id === id);
+    let entry = articles.find((item) => item.article.id === id)?.article;
     if (!entry) {
       const aliases = JSON.parse(await readPublicFile("/assets/data/article-redirects.json"));
       id = publicArticleId(aliases[`/articles/${id}/`]);
-      entry = articles.find((item) => item.id === id);
+      entry = articles.find((item) => item.article.id === id)?.article;
     }
     if (!entry) throw new Error("This article is not in the public Presence archive.");
 

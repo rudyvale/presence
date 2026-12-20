@@ -52,7 +52,7 @@
   border: 0;
   background: transparent;
   color: var(--text);
-  font: 500 clamp(1.7rem, 3.2vw, 2.8rem)/1.2 var(--font-editorial);
+  font: 500 clamp(1rem, min(6cqi, max(1.7rem, 3.2vw)), 2.8rem)/1.2 var(--font-editorial);
 }
 
 .search-bar:focus-within {
@@ -71,6 +71,52 @@
 .search-results {
   container: results / inline-size;
   padding: clamp(8px, 1.5vw, 20px) 0 54px;
+}
+
+/* A staff profile is searchable even before its first byline. */
+.archive-pages:has([data-author]) {
+  display: block;
+}
+.archive-pages:has([data-author]) > span { display: none; }
+.archive-pages a[data-author] {
+  display: grid;
+  grid-template-columns: 60px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 4px 16px;
+  width: 100%;
+  padding-block: 16px;
+  border-block: 1px solid var(--line);
+  color: var(--text);
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+.archive-pages [data-author] img {
+  grid-row: 1 / 3;
+  clip-path: circle(50%);
+}
+.archive-pages [data-author] strong {
+  align-self: end;
+  font: 620 clamp(1.35rem, 3cqi, 1.8rem)/1.12 var(--font-editorial);
+  letter-spacing: -.025em;
+}
+.archive-pages [data-author] small {
+  grid-area: 2 / 2;
+  align-self: start;
+  font-size: .85rem;
+  color: var(--muted);
+}
+.archive-pages [data-author]::after {
+  content: "→";
+  grid-area: 1 / 3 / 3;
+  color: var(--cyan);
+  font-size: 1.25rem;
+}
+.archive-pages [data-author]:is(:hover, :focus-visible) strong { color: var(--cyan); }
+@container results (width < 18rem) {
+  .archive-pages a[data-author] { grid-template-columns: minmax(0, 1fr) auto; }
+  .archive-pages [data-author] img { grid-row: 1; }
+  .archive-pages [data-author] strong, .archive-pages [data-author] small { grid-column: 1 / -1; grid-row: auto; }
+  .archive-pages [data-author]::after { grid-area: 1 / 2; }
 }
 
 .search-suggestions {
@@ -114,7 +160,11 @@
   letter-spacing: -.025em;
   text-wrap: pretty;
 }
-.search-suggestions li a { text-wrap: balance; }
+.search-suggestions li a {
+  text-wrap: balance;
+  overflow-wrap: anywhere;
+  hyphens: auto;
+}
 
 .search-suggestions time {
   display: block;
@@ -160,7 +210,7 @@
 @container results (width < 37rem) {
   .search-suggestions:not([hidden]),
   .search-grid:not([hidden]) {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
   .search-suggestions {
     row-gap: 24px;

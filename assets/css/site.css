@@ -11,8 +11,9 @@
   --pink: #e24a8c;
   --cyan: #5ce1ff;
   --grad: linear-gradient(115deg, #ffb268, #fa728e 55%, #bb90fb);
-  --page-gutter-left: max(var(--edition-gutter), env(safe-area-inset-left));
-  --page-gutter-right: max(var(--edition-gutter), env(safe-area-inset-right));
+  /* Centred columns must clear a cutout on either side in landscape. */
+  --page-gutter-left: max(var(--edition-gutter), env(safe-area-inset-left), env(safe-area-inset-right));
+  --page-gutter-right: var(--page-gutter-left);
   --wrap: min(1120px, calc(100% - var(--page-gutter-left) - var(--page-gutter-right)));
   --radius: 0;
   --edition-gutter: 32px;
@@ -63,7 +64,7 @@ html:has(.article-layout) {
 }
 
 /* Don't let a long smooth scroll race the final layout of a linked section. */
-html:has(.article__body h2:target, .author:target) {
+html:has(.article__body h2:target, .author:target, .about-story :target) {
   scroll-behavior: auto;
 }
 
@@ -929,8 +930,7 @@ html .nav-search-link::after {
   grid-template-columns: 0px minmax(0, 1fr) auto auto;
   align-items: center;
   min-height: var(--progress-height);
-  padding-left: max(var(--edition-gutter), env(safe-area-inset-left), (100% - var(--edition-width)) / 2);
-  padding-right: max(var(--edition-gutter), env(safe-area-inset-right), (100% - var(--edition-width)) / 2);
+  padding-inline: max(var(--page-gutter-left), (100% - var(--edition-width)) / 2);
   background: #09080e;
   box-shadow: inset 0 -1px var(--line);
   pointer-events: none;
@@ -2050,7 +2050,7 @@ html:has(.figure-viewer[open]) { overflow: hidden; }
 }
 
 .page-hero h1 {
-  font-size: clamp(2.3rem, 5vw, 4rem);
+  font-size: min(clamp(2.3rem, 5vw, 4rem), 20vw);
   margin-bottom: 22px;
 }
 
@@ -2714,7 +2714,7 @@ html:has(.figure-viewer[open]) { overflow: hidden; }
       linear-gradient(180deg, rgba(20, 17, 36, 0.98), rgba(8, 7, 14, 0.99)),
       #0a0812;
     border-bottom: 1px solid transparent;
-    padding: 0 max(20px, env(safe-area-inset-right)) 0 max(20px, env(safe-area-inset-left));
+    padding: 0 calc(var(--page-gutter-left) - 14px);
     overscroll-behavior: contain;
     box-shadow: 0 24px 48px rgba(0, 0, 0, 0.34);
     transition:
@@ -3295,8 +3295,7 @@ html:has(.figure-viewer[open]) { overflow: hidden; }
    Its navigation container still measures the space between the gutters. */
 .nav__inner {
   width: 100%;
-  padding-left: max(var(--page-gutter-left), (100% - var(--edition-width)) / 2);
-  padding-right: max(var(--page-gutter-right), (100% - var(--edition-width)) / 2);
+  padding-inline: max(var(--page-gutter-left), (100% - var(--edition-width)) / 2);
 }
 
 .story-ticker {
@@ -4655,9 +4654,8 @@ html:not(:has(.reading-progress)) .article-sidebar,
   .editorial-catalog > .catalog-wrap { container: front / inline-size; }
 }
 
-/* Let the sponsor and News heading size their own rows. The lead spans
-   both plus the first three stories, so wrapping its headline changes
-   the cover height without opening gaps above the bylines or News. */
+/* Share the first row across the lead copy, sponsor and first pick.
+   The cover starts at the News rule and ends with the third headline. */
 @container front (width >= 44rem) {
   @supports (grid-template-rows: subgrid) {
     .front-page {
@@ -4673,6 +4671,7 @@ html:not(:has(.reading-progress)) .article-sidebar,
       grid-template-rows: max-content max-content repeat(5, auto);
     }
 
+    .front-lead,
     .front-more,
     .home-page .front-page .latest-column,
     .home-page .front-page .latest-list {
@@ -4682,13 +4681,11 @@ html:not(:has(.reading-progress)) .article-sidebar,
       align-items: stretch;
     }
 
-    /* Let long headlines use part of the cover instead of stretching
-       the news rows in the adjacent column. */
     .front-lead .front-image {
-      display: grid;
-      grid-template-rows: minmax(0, 1fr);
-      min-height: 0;
-      flex: 1 0 21cqi;
+      grid-row: 2 / -1;
+      /* Fill the news rows without letting the source aspect ratio stretch them. */
+      contain: size;
+      min-height: 21cqi;
       margin-top: var(--row-space);
     }
 
@@ -4944,9 +4941,22 @@ html:not(:has(.reading-progress)) .article-sidebar,
         "picks picks";
       grid-template-rows: max-content max-content repeat(6, auto);
     }
+
+    /* Share the image, section, headline, summary, author and date rows. */
+    .front-picks .front-pick,
+    .front-picks .front-copy,
+    .front-picks .story-author:has(.story-details) {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      grid-template-rows: subgrid;
+      align-items: stretch;
+    }
+    .front-picks .front-pick { grid-row: span 6; }
+    .front-picks .front-copy { grid-row: span 5; }
+    .front-picks .story-author { grid-row: span 2; }
   }
 
-  /* Keep each credit together directly under its own summary. */
+  /* Stack the credits in browsers without subgrid as well. */
   .front-picks .story-author:has(.story-details) {
     display: grid;
     grid-template-columns: minmax(0, 1fr);
@@ -5024,7 +5034,7 @@ html:not(:has(.reading-progress)) .article-sidebar,
   }
 
   .front-page .front-lead h2 {
-    font-size: clamp(1.95rem, 8.82vw, 3.2rem);
+    font-size: min(clamp(1.95rem, 8.82vw, 3.2rem), 17vw);
     line-height: 1.055;
   }
 
@@ -5913,6 +5923,32 @@ button.bookmark { color: var(--muted); align-self: start; }
 }
 .library-switch button:hover, .library-switch [aria-pressed=true] span { color: var(--cyan); }
 .library[data-library] section { padding-block: 0; }
+@container catalog (width < 24rem) {
+  .library .library-switch {
+    display: grid;
+    grid-template-columns: auto auto auto;
+    column-gap: 6px;
+  }
+  .library-switch button {
+    padding-block: 6px;
+    overflow-wrap: anywhere;
+  }
+  .library-switch span {
+    display: block;
+    margin: 3px 0 0;
+    text-align: center;
+  }
+}
+@container catalog (width < 16rem) {
+  .library .library-switch { grid-template-columns: minmax(0, 1fr); }
+  .library-switch button {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    text-align: left;
+  }
+  .library-switch span { margin: 0; text-align: end; }
+}
 
 /* Use the field’s existing border for both pointer and keyboard focus. */
 :root :is(input, select, textarea):focus,
@@ -6067,6 +6103,10 @@ button.bookmark { color: var(--muted); align-self: start; }
 @media (scripting: enabled) {
   /* Reserve the toolbar while the catalog script initializes. */
   .feed-nav[hidden] { display: flex; flex-wrap: wrap; column-gap: clamp(14px, 2.4vw, 32px); visibility: hidden; }
+  .topic-follow[hidden] { display: inline-flex; visibility: hidden; }
+  /* Keep the tab row in place until its click handlers and counts are ready. */
+  .library-switch:has(span:empty) { visibility: hidden; }
+  .library-switch span:empty::before { content: "0"; }
 }
 .feed-nav:not([hidden]), .feed-modes, .feed-editor > div, .feed-options, .article-end,
 .reader-dialog header, .quote-actions, .saved-passage > div {
@@ -6093,12 +6133,17 @@ button.bookmark { color: var(--muted); align-self: start; }
   border: 1px solid currentColor;
 }
 .feed-unread[aria-pressed=true]::before { color: var(--cyan); background: currentColor; box-shadow: inset 0 0 0 2px var(--bg); }
+.digest-header p:has(.topic-follow) {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0 12px;
+}
 .topic-follow:not([hidden]) {
   display:inline-flex;
   flex-wrap:wrap;
   align-items:baseline;
   gap: 0 16px;
-  margin-left:14px;
 }
 .topic-follow button, .topic-follow a:not([hidden]) {
   display:inline-flex;
@@ -6175,8 +6220,6 @@ button.bookmark { color: var(--muted); align-self: start; }
   .feed-editor { padding-block: 16px; }
   .feed-editor button, .feed-options span { font-size: .8rem; }
   .feed-options span { padding-inline: .62rem; }
-  .digest-header p:has(.topic-follow:not([hidden])) { display:flex; flex-wrap:wrap; align-items:baseline; gap:0 12px; }
-  .topic-follow:not([hidden]) { margin:0; }
   .feed-options { gap: 6px; }
   :root .news-grid.digest { --story-size: clamp(1.06rem, 4.52vw, 1.3rem); --story-inset: 14px; }
   :root .news-grid.digest .digest-day .news-card h2 { line-height: 1.14; letter-spacing: -.018em; }
@@ -6184,12 +6227,15 @@ button.bookmark { color: var(--muted); align-self: start; }
   .digest-copy { margin-left: 12px; }
   .digest .news-card__foot { padding-top: 6px; }
   .library-switch { flex-wrap: wrap; column-gap: 14px; }
-  .library-switch span { min-width: 0; }
+}
+@container catalog (width < 19.5rem) {
+  .topic-follow { flex-basis: 100%; }
 }
 @container catalog (width < 14rem) {
   :root .news-grid.digest .digest-day .news-card { grid-template-columns: minmax(0, 1fr) 44px; }
   .digest-copy { margin: 0; }
   .feed-nav button { overflow-wrap: anywhere; max-width: 100%; }
+  .topic-follow button, .topic-follow a:not([hidden]) { font-size: min(.84rem, 8.5cqi); }
 }
 
 /* Reading strip stays independent of the body type size. */

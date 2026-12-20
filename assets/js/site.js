@@ -271,7 +271,8 @@
 
   // Measure only the distance between the first line at the reading edge and
   // the last line entering the viewport. The masthead and hero are not text.
-  const readingEdge = () => Math.ceil(readingProgress.getBoundingClientRect().bottom + 14);
+  // Use the resting edge even when a saved story opens during the entrance animation.
+  const readingEdge = () => readingProgress.offsetTop + readingProgress.offsetHeight + 14;
   const calculateReadingProgress = () => {
     const bounds = (articleBody || readingArticle).getBoundingClientRect();
     const distance = readingEdge() - bounds.top;
@@ -1520,45 +1521,9 @@
     ticker.closest(".story-ticker")?.classList.add("is-ready");
   }
 
-  // Match short abbreviations as words. For example, "AI" also occurs inside "blockchain".
-  const abbreviations = new Map([
-    ["ai", ["artificial intelligence"]],
-    ["btc", ["bitcoin", "bitcoins"]],
-    ["eth", ["ethereum", "ether"]],
-    ["sol", ["solana"]],
-    ["nft", ["nfts", "non fungible token", "non fungible tokens"]],
-    ["defi", ["decentralized finance"]],
-    ["dao", ["daos", "decentralized autonomous organization"]],
-    ["llm", ["llms", "large language model", "large language models"]],
-    ["us", ["united states"]],
-    ["uk", ["united kingdom"]],
-    ["eu", ["european union"]],
-    ["sec", ["securities and exchange commission"]]
-  ]);
-  const normalizeSearch = (text) => normalize(text.replace(/\bc\+\+/gi, "cplusplus").replace(/\bc#/gi, "csharp"));
-  const storySearchText = (item) => normalizeSearch(
-    [item.title, item.author, item.summary, item.category, item.type, item.searchTopics].join(" ")
-  );
-  // A dotted initialism is one search term, not several one-letter substrings.
-  const searchTerms = (value) => {
-    const query = value.replace(/\b(?:[a-z]\.)+[a-z]\b\.?/gi, (match) => {
-      const term = match.replaceAll(".", "").toLowerCase();
-      return abbreviations.has(term) ? term : match;
-    });
-    const terms = normalizeSearch(query).split(" ").filter(Boolean);
-    // Only an empty field should match every story.
-    return terms.length || !query.trim() ? terms : [query.trim()];
-  };
+  const { normalizeSearch, storySearchText, searchTerms, matchesTerm, matchesTerms } = window.PresenceTerms || {};
   const keywordHint = (terms) => terms.length === 1 && !/[\p{L}\p{N}]/u.test(terms[0])
     ? "Enter a word or number to search. " : "";
-  const matchesTerm = (text, term) => {
-    const aliases = abbreviations.get(term);
-    if (!aliases) return text.includes(term);
-    const words = " " + text + " ";
-    return words.includes(" " + term + " ") || words.includes(" " + term.split("").join(" ") + " ") ||
-      aliases.some((alias) => words.includes(" " + alias + " "));
-  };
-  const matchesTerms = (item, terms) => terms.every((term) => matchesTerm(item.searchText, term));
 
   // Only offer one edit, and only if the resulting query has a real match.
   const oneEditAway = (a, b) => {
@@ -1687,6 +1652,7 @@
   };
 
   const pageResults = document.querySelector("[data-search-pages]");
+  const directory = document.getElementById("author-directory")?.content;
   const siteLinks = [];
   if (pageResults) {
     for (const link of document.querySelectorAll('#nav-menu a[href], .nav-account-link, .nav-saved, .footer__updates a[href="/newsletter/"]')) {
@@ -1694,7 +1660,12 @@
       const keywords = link.classList.contains("nav-saved") ? "bookmarks continue reading" : "";
       siteLinks.push({ label, href: link.href, searchText: normalize(label + " " + keywords) });
     }
+    for (const profile of directory?.querySelectorAll("a[data-author]") || []) {
+      const label = profile.dataset.author;
+      siteLinks.push({ label, profile, searchText: normalizeSearch(label) });
+    }
     siteLinks.push(
+      { label: "Our team", href: "/about/#team", searchText: "our team authors" },
       { label: "Topics", href: "/topics/", searchText: "topics" },
       { label: "Advertise with us", href: "/contact/?reason=advertising#contact-form", searchText: "advertise advertising" },
       { label: "RSS feed", href: "/feed.xml", searchText: "rss feed" },
@@ -1704,9 +1675,12 @@
   const renderMatchingPages = (terms) => {
     if (!pageResults) return;
     pageResults.replaceChildren();
-    if (terms.length && !archiveState.author && archiveState.category === "all") {
+    if (terms.length && archiveState.category === "all") {
       for (const link of siteLinks) {
-        if (matchesTerms(link, terms)) appendText(pageResults, "a", "", link.label).href = link.href;
+        if (archiveState.author && (!link.profile || normalize(link.label) !== archiveState.author)) continue;
+        if (!matchesTerms(link, terms)) continue;
+        if (link.profile) pageResults.append(link.profile.cloneNode(true));
+        else appendText(pageResults, "a", "", link.label).href = link.href;
       }
     }
     pageResults.parentElement.hidden = !pageResults.childElementCount;
@@ -1718,12 +1692,11 @@
     link.href = archiveLocation("all", 24);
   };
 
-  const directory = document.getElementById("author-directory")?.content;
   const renderAuthor = () => {
     if (!directory) return;
     document.querySelector(".writer-profile")?.remove();
     if (!archiveState.author) return;
-    const bio = [...directory.children].find(entry => normalize(entry.dataset.author) === archiveState.author);
+    const bio = [...directory.querySelectorAll("p[data-author]")].find(entry => normalize(entry.dataset.author) === archiveState.author);
     if (!bio) return;
     const panel = document.createElement("section");
     panel.className = "writer-profile";

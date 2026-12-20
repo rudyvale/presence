@@ -81,6 +81,10 @@
   mask-size: 694.4px 32px;
 }
 
+[data-paper] .about-trust__logo {
+  background-color: var(--muted);
+}
+
 .about-trust__logo--coinbase {
   width: 114px;
   mask-position: -33px -1px;
@@ -277,6 +281,10 @@
 }
 
 @media (max-width: 44rem) {
+  .about-team {
+    container-type: inline-size;
+  }
+
   .author-page {
     padding-block: 34px 46px;
   }
@@ -319,6 +327,25 @@
   .profile-social a {
     width: 44px;
     height: 44px;
+  }
+
+  /* At large text sizes let the name use the full line below the portrait. */
+  @container (width < 16rem) {
+    .profile-portrait,
+    .person-profile > .profile-avatar {
+      grid-row: 1;
+    }
+
+    .profile-role {
+      align-self: center;
+      margin: 0;
+    }
+
+    .person-profile .profile-copy :is(h1, h3) {
+      grid-column: 1 / -1;
+      margin-top: 16px;
+      font-size: min(1.75rem, 17cqi);
+    }
   }
 }
 
