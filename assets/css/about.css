@@ -171,13 +171,7 @@
   color: var(--text);
 }
 
-.about-team-link {
-  align-items: center;
-  min-height: 44px;
-}
-
-.about-founder,
-.about-team-link:hover {
+.about-founder {
   text-decoration: underline;
   text-underline-offset: .22em;
 }
@@ -193,7 +187,7 @@
   padding-block: clamp(32px, 4vw, 48px);
 }
 
-.about-team .person-profile:last-child {
+.about-team .person-profile:last-of-type {
   padding-bottom: 0;
 }
 
