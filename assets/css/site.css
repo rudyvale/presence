@@ -1240,15 +1240,33 @@ html .nav-search-link::after {
   text-wrap: pretty;
 }
 
-.article__byline a {
+.article__byline a,
+.article__source a {
   text-decoration: underline;
   text-decoration-color: var(--muted);
   text-underline-offset: .22em;
 }
 
-.article__byline a:hover {
+.article__byline a:hover,
+.article__source a:is(:hover, :focus-visible) {
   color: var(--cyan);
   text-decoration-color: currentColor;
+}
+
+.article__meta > .article__source {
+  flex-basis: 100%;
+  margin-top: .25em;
+}
+
+.article__source svg {
+  display: inline-block;
+  width: .9em;
+  height: .9em;
+  margin-left: .12em;
+  vertical-align: -.05em;
+  stroke: currentColor;
+  stroke-width: 1.6;
+  fill: none;
 }
 
 .article__info,

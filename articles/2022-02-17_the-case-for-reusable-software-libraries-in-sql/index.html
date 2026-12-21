@@ -1,0 +1,332 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; connect-src 'self'; font-src 'self'; form-action https://api.follow.it/subscription-form/V2w0UFFkM1RLNnc4YjRxR2FId1NSZnJkdWpTQjNHVnlWY0lBdzhJMmtCcytNMmFEaXN5WGR3WkpWUGpaZUpMQWYrcitCTXF1U3p4VGJMU2FMR1lHNDV3VG5tU2RvZUd5VGkxd20wSW5vcVp2MExYZm8vTUtlZzd2REFpV0JDamJ8aUFYRDNXQ0xLd3VXeDhCendaQVhaNDNvZDZIY2ZNd2NWdVBNWW92eTJVaz0=/8 https://follow.it; frame-src 'none'; img-src 'self'; manifest-src 'none'; media-src 'none'; object-src 'none'; script-src 'self'; style-src 'self'; worker-src 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="no-referrer">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The Case for Reusable Software Libraries in SQL — PRESENCE</title>
+<meta name="description" content="Fivetran CEO George Fraser discusses the lack of software libraries for SQL, and how their emergence could change the nature of data analysis.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="PRESENCE">
+<meta property="og:title" content="The Case for Reusable Software Libraries in SQL">
+<meta property="og:description" content="Fivetran CEO George Fraser discusses the lack of software libraries for SQL, and how their emergence could change the nature of data analysis.">
+<meta name="twitter:title" content="The Case for Reusable Software Libraries in SQL">
+<meta name="twitter:description" content="Fivetran CEO George Fraser discusses the lack of software libraries for SQL, and how their emergence could change the nature of data analysis.">
+<link rel="icon" href="/assets/img/presence-icon.png" type="image/png">
+<script src="/assets/js/theme.js?v=6e6d87c6d2ac2486"></script>
+<link rel="stylesheet" href="/assets/css/fonts.css?v=cada80bc581fd7fe">
+<link rel="stylesheet" href="/assets/css/site.css?v=cd318bbfca0071d7">
+<template data-presence-slot="SEO:START"></template>
+<link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="canonical" href="https://presence.news/articles/2022-02-17_the-case-for-reusable-software-libraries-in-sql/">
+<link rel="alternate" type="application/rss+xml" title="PRESENCE RSS" href="https://presence.news/feed.xml">
+<meta name="robots" content="max-image-preview:large">
+<meta property="og:url" content="https://presence.news/articles/2022-02-17_the-case-for-reusable-software-libraries-in-sql/">
+<meta property="og:image" content="https://presence.news/assets/img/presence-banner-82e5cd328f.png">
+<meta property="og:image:secure_url" content="https://presence.news/assets/img/presence-banner-82e5cd328f.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1500">
+<meta property="og:image:height" content="500">
+<meta property="og:image:alt" content="Presence — crypto, technology, and the people behind it.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://presence.news/assets/img/presence-banner-82e5cd328f.png">
+<meta name="twitter:image:alt" content="Presence — crypto, technology, and the people behind it.">
+<link rel="preload" href="/assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<meta property="article:published_time" content="2022-02-17">
+<meta name="twitter:site" content="@PresenceWeb3">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://presence.news/#organization",
+      "name": "PRESENCE",
+      "url": "https://presence.news/",
+      "logo": "https://presence.news/assets/img/presence-icon.png",
+      "sameAs": [
+        "https://t.me/presencemedia",
+        "https://x.com/PresenceWeb3"
+      ]
+    },
+    {
+      "@type": "Article",
+      "@id": "https://presence.news/articles/2022-02-17_the-case-for-reusable-software-libraries-in-sql/#article",
+      "headline": "The Case for Reusable Software Libraries in SQL",
+      "description": "Fivetran CEO George Fraser discusses the lack of software libraries for SQL, and how their emergence could change the nature of data analysis.",
+      "mainEntityOfPage": "https://presence.news/articles/2022-02-17_the-case-for-reusable-software-libraries-in-sql/",
+      "image": [
+        "https://presence.news/assets/img/presence-banner-82e5cd328f.png"
+      ],
+      "thumbnailUrl": "https://presence.news/assets/img/presence-banner-82e5cd328f.png",
+      "author": [
+        {
+          "@type": "Person",
+          "name": "George Fraser"
+        },
+        {
+          "@type": "Person",
+          "name": "Derrick Harris"
+        }
+      ],
+      "publisher": {
+        "@id": "https://presence.news/#organization"
+      },
+      "datePublished": "2022-02-17",
+      "isBasedOn": {
+        "@type": "Article",
+        "url": "https://future.com/sql-needs-software-libraries/",
+        "name": "Why SQL Needs Software Libraries",
+        "datePublished": "2022-02-17",
+        "publisher": {
+          "@type": "Organization",
+          "name": "Future"
+        }
+      },
+      "articleSection": "Technology"
+    }
+  ]
+}
+</script>
+<template data-presence-slot="SEO:END"></template>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav">
+  <div class="wrap nav__inner">
+    <a class="brand" href="/" aria-label="Presence home">
+      <img class="brand__mark" src="/assets/img/presence-logo.webp" alt="" decoding="async">
+      <span class="brand__word">PRESENCE</span>
+    </a>
+    <nav class="nav__links" id="nav-menu" aria-label="Primary navigation">
+      <a href="/news/">News</a>
+      <a href="/crypto/">Crypto</a>
+      <a href="/technology/">Technology</a>
+      <a href="/companies/">Companies</a>
+
+      <a href="/mcp/">MCP</a>
+      <a href="/about/">About</a>
+      <a href="/contact/">Contact</a>
+      <a class="nav-premium" href="/premium/">Premium</a>
+    </nav>
+    <div class="nav__cta">
+      <a class="nav-search-link" href="/search/">Search</a>
+      <a class="nav-saved" href="/saved/" title="Saved stories and reading progress" aria-label="Saved"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v17l-7-5-7 5z"></path></svg><span>Saved</span></a>
+      <a class="nav-account-link" href="/account/" aria-label="Create an account or sign in"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 8a4 4 0 1 1-8 0 4 4 0 1 1 8 0M4.5 21a7.5 6 0 0 1 15 0"/></svg>Account</a>
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Menu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<img class="article-backdrop" src="/assets/img/articles/2022-02-17_sql-needs-software-libraries/backdrop-c1ed23c91766.webp" width="640" height="240" alt="" aria-hidden="true" fetchpriority="low" decoding="async">
+<main id="main" class="wrap article-layout">
+  <article data-previous-urls="/articles/2022-02-17_sql-needs-software-libraries/">
+    <span class="article__cat">Technology</span>
+    <h1 class="article__title">The Case for Reusable Software Libraries in SQL</h1>
+    <p class="article__meta"><span class="article__byline"><a href="#author-1">George Fraser</a> &amp; <a href="/search/?author=Derrick%20Harris">Derrick Harris</a></span> <span class="article__info"><span class="article__source">From <a href="https://future.com/sql-needs-software-libraries/" rel="external">Future<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13 13 3M4 3h9v9"></path></svg></a> · <time datetime="2022-02-17">February 17, 2022</time></span> <span class="article__duration"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 1 0 18 9 9 0 1 1 0-18M12 7v5l3 2"></path></svg>12 min read</span></span></p>
+
+    <figure class="article__hero-media">
+      <img src="/assets/img/articles/2022-02-17_sql-needs-software-libraries/illustration-c1ed23c91766.webp" alt="A stack of metallic data disks over a network of intersecting arcs." width="1280" height="720" decoding="async" fetchpriority="high">
+    </figure>
+
+    <div class="article-tools"></div>
+    <div class="article__body">
+      <p class="article__lede">Critics of SQL (structured query language) have tried, but they’ve never truly managed to chip away at its appeal. Even decades after it was invented, most of the world’s databases still rely on SQL, and most data analysis still takes place through SQL queries. It isn’t much of a leap to say the digital world runs on SQL.</p>
+      <p class="article__lede">Yet for all its popularity, SQL still has limitations that reduce how useful it is, even for advanced users. In this interview with Fivetran co-founder and CEO George Fraser, we look at one of them: the fact that SQL lacks an open source ecosystem of software libraries for handling certain common use cases, and that those libraries would work across popular SQL systems. Because of that, knowledge gained on one SQL database may not carry over to another, and far too many complicated queries are getting written.</p>
+      <p>This is a hard issue to fix because of the way the SQL ecosystem works, but solving it could spark a whole new wave of innovation in data analysis. And Fraser believes one potential answer is already in front of us.</p>
+      <hr>
+      <p><strong>To make sure everyone can follow along, can you give a quick explanation of what SQL is?</strong></p>
+      <p>GEORGE FRASER: SQL is a programming language used only for working with databases. It is everywhere, sitting beneath the surface of nearly every software application. When you open your Facebook feed, all the data about who commented on what, what your uncle just posted, is stored across a bunch of SQL databases. And when the page loads, a whole set of SQL queries runs to retrieve all that information.</p>
+      <p>The same is true if, for example, you’re taking your car in for repairs – the information about what has been done to your car is likely kept in a SQL database somewhere. This Zoom call we’re on right now, I’m sure there are a bunch of records in a SQL database somewhere that represent this call. Really, the world runs on SQL.</p>
+      <p>Structured data – in the case of a social media post, that could be ‘name,’ ‘post content,’ ‘time of post,’ whether it contains an image, things like that – is usually kept in SQL databases. There are other types of databases, but their usage is tiny compared with SQL databases.</p>
+      <p><strong>And yet, people are always saying that SQL can’t do certain things, or that SQL is not something else. Why is that?</strong></p>
+      <p>I can’t remember the exact original saying, but it’s something like, ‘There are two kinds of technology: technology people complain about, and technology that doesn’t matter.’ Database management systems and SQL, the language used to interact with them 99 percent of the time, were among the earliest computer applications. When computers were invented, one of the first things people built was databases, because one of the most useful things you can do with computers is keep a lot of data, modify it, pull it back out, and summarize it. So this goes way back.</p>
+      <p>SQL itself was developed in the ’70s, and it has many strong qualities. It was also extremely successful and became broadly adopted. It’s a bit like the air we breathe. At this point, for technologists, it’s like asking a fish about water.</p>
+      <p>People criticize it because it isn’t flawless. Nothing is. But it’s difficult to alter for a number of reasons. And some of its flaws have really persisted for a very long time.</p>
+      <h2>Software library</h2>
+      <p>Code that carries out specific, clearly defined operations, often alongside or on top of an application’s or language’s built-in capabilities. Popular library examples include pandas for data analysis in Python, MLlib for machine learning with Apache Spark, and PostGIS for working with geographic data in SQL.</p>
+      <p><strong>One of those flaws, which you’ve written about, is that SQL isn’t a library language – you can’t conveniently pair software libraries with it. Why is that something worth fixing?</strong></p>
+      <p>If I step back one level, there are many problems with SQL. And some of them are minor issues that probably aren’t worth addressing. People like to note – and this is a kind of programmer inside-baseball – that the order of the clauses is arguably incorrect and that it would have been better in a different order. But by now, it’s not a major issue and it’s far too late to change. I view that as a small problem. There’s a reason that hasn’t turned out to be SQL’s fatal flaw. And there are other things like this that are small problems.</p>
+      <p>But I think there is one really large problem with SQL, which is that it isn’t a library language. The open source software revolution, which has transformed how we build every other kind of software, has not reached SQL.</p>
+      <p>This matters especially when you’re trying to use SQL for analytical workloads. There is no need for libraries when you’re using SQL the way it is used in my examples of your data on Facebook, or the data about your car repair, or the data about this call we’re on right now. You’re just pulling records and updating them one at a time. It isn’t a library language, but who cares?</p>
+      <p>But because 99 percent of the world’s important data lives in SQL databases, people use SQL not only to retrieve data, but to actually summarize and analyze it. And when analysts write SQL, they write large SQL queries that are highly complex and that do fancy things like rolling averages and nearly anything you can think of. And there, the fact that there is no open source SQL ecosystem, that it is not a strong library language, is a major problem. Because every analyst who uses SQL to analyze data has to begin from scratch.</p>
+      <p>That’s the situation we’re still in with SQL, but I think there is a way out.</p>
+      <h2>Analytical databases</h2>
+      <p>Analytical databases are used to support business decision-making through dashboards, reports, and other forms of data analysis. This is different from transactional databases, which generally read, write, and fetch application data in response to events (such as someone making a car-repair appointment online.)</p>
+      <p><strong>Why doesn’t SQL have an ecosystem of software libraries?</strong></p>
+      <p>I think there are two reasons. One is that SQL is not really one language. Every database management system that supports SQL – and there are a lot of them – supports a somewhat different SQL. If we’re talking about analytics, we’re talking about perhaps 10 databases. That alone makes it harder because whatever you build, you’re going to have to build it 10 times.</p>
+      <p>And the other reason is that there is simply no way to distribute SQL. Even if you create an amazing open source SQL library for a specific database, how on earth do you get it to other people? There is no package manager for SQL. Golang has a built-in package manager. Rust has Cargo. Java has Maven. Every programming language has some package manager that either came with the language at the start, or achieved community adoption or escape velocity, and then became the de facto package manager. That’s how you share code, and until recently SQL had no package manager.</p>
+      <p>There are actually a couple of open source libraries for SQL. My favorite example is PostGIS, which is the exception to what I’m talking about. It’s a library for Postgres that handles geographic data, something a lot of people wanted to do. Even with all those obstacles, it was so valuable to a small group of people – and that’s what you really need when you’re doing new things: you need to appeal a lot to a few people and not a little to everyone – that they would install binaries on their database by following instructions from websites. Then the big cloud vendors, because PostGIS was popular, simply pre-packaged it with their databases. So through heroic effort, people were able to adopt this one example of an SQL library, for a particular flavor of SQL, Postgres, over the years, in practice.</p>
+      <p>But if you look at that exception, you can see the issue: It’s extremely difficult to get distribution for an open source SQL library.</p>
+      <p><strong>How do you solve this problem, given the way the SQL ecosystem works today?</strong></p>
+      <p>I think the answer is dbt, a build tool and a package manager for SQL. Package managers let programmers share code. I can write some code, publish it to a package repository, and then you can use that code immediately in your project right now.</p>
+      <p>Build tools are a little harder to explain. If you’re a programmer and you write a lot of code, your job still isn’t finished. Something always has to happen to turn that code into something that actually does something. In the dbt example, you need to deploy that code into a database. Or you need to compile that code into a program or God knows what else. There is always some kind of build step where you take this code, which is basically a bunch of text written by a human being, and turn it into something that is actually useful. In dbt’s case, what it does is deploy that code into the database so it really starts doing things in the real world, instead of just sitting on your screen and staring back at you all day long.</p>
+      <p>Now, if dbt were to become the platform that makes this possible, it would need to be almost ubiquitous, which I think could happen. SQL analysts had never really had good developer tools. They only had proprietary products made by companies trying to sell them their database, or whatever it was. I like to joke that dbt was analysts’ first good relationship, and so they’re all intensely loyal to dbt for now anyway.</p>
+      <p>And we’ve started to see this happen to some extent already, although it’s not a perfect example of what we’re talking about. But Fivetran, for example, built a library that gets reused across our dozens of dbt models, so users don’t have to reinstall and relearn the same things for each model they want to use. The fragmentation problem, that each database management system implements slightly different SQL, should be manageable at the database level because if you’re targeting analysts who use SQL for data analysis, you’re basically just targeting Snowflake, Databricks, BigQuery, Redshift, and SQL Server. Maybe somebody else will break through and then there will be one more, but it’s a reasonable number, not a thousand in the end here today.</p>
+      <div class="article__callout">
+        <p>“The open source software revolution, which has changed how we build every other kind of software, has not come to SQL.”</p>
+      </div>
+      <p><strong>SQL databases have been around forever, so what changed over the past several years that means we need more libraries and a better overall developer experience now?</strong></p>
+      <p>I think it’s the performance of SQL databases for analytical workloads. Years ago, there were no SQL databases—except really, really expensive ones—that were fast enough for complex analytical workloads. So when you wanted to do a complex analytical workload on a large set of data, you would pull the data out of the database and put it into a special-purpose tool, often an OLAP cube optimized to run very specific kinds of queries very quickly. These OLAP cubes all have their own languages, tools, GUIs, and whatever else. It was very much a commercial ecosystem that was not centered around a single language like SQL is in practice.</p>
+      <p>In the last 10 years, though, SQL databases got so fast and cheap for analytical workloads that a lot of this has simply moved down into the database. A lot of these special-purpose data-analysis tools that you would connect to just vanished. The database was fast enough on its own, and better in some ways because it was more flexible, so people started doing a lot of their analysis right in the database. That led to more SQL code and more complicated code, which created the need for a better way to organize it and build it well.</p>
+      <p>Before, everyone was just using ad hoc SQL build processes. It could be as simple as copying and pasting some code from one place to another and pressing a button to run it. That would work fine if your code was not that complicated and there were only, like, two people in the whole company who worked on this part of it. But then as people started doing their analysis from soup to nuts inside the database, they needed something like dbt.</p>
+      <p><strong>Assuming your theory bears fruit, what do you think would make for useful or popular SQL libraries?</strong></p>
+      <p>Time-series analysis might be it. Doing rolling averages and things like that is very awkward in SQL using the built-in capabilities, like window functions in practice.</p>
+      <p>Another really useful open-source library I would love to see is approximate aggregation. It’s a thing that exists in all these different databases, but it’s usually not very user-friendly, so people hardly use it. Or it’s just different across systems, so nobody bothers to learn it; they just learn the regular average. And, boy, it would be nice if there were just a uniform way to handle approximate aggregate cases. It would be great if someone wrote a friendly wrapper around the built-in approximate aggregation capabilities of popular systems, and then as a user you could just use that there.</p>
+      <div class="article__callout">
+        <p>“Open source code was an absolute revolution in software development, so the same thing could happen for SQL developers – it could be a catalyst.”</p>
+      </div>
+      <p><strong>What’s the net effect on the SQL ecosystem if this idea takes off and becomes hugely popular?</strong></p>
+      <p>Well, open source code was an absolute revolution in software development, so the same thing could happen for SQL developers – it could be a catalyst. You could see these widely used libraries emerge, the ones everyone learns, puts on their LinkedIn profiles, and uses every day at work. And it helps analysts be more productive: one analyst, twice as much done because they’re leaning on this open source code they’ve been using for years in real life today.</p>
+      <p>It could also mean fewer mistakes, because every line of code you write is a chance to make one. The more you can rely on widely tested things, the fewer mistakes you make. These are all things that have happened in Java and C++ and other languages, and it’s just sort of waiting to happen in SQL there.</p>
+      <p>You mentioned LinkedIn. A standard set of tools and skills would seem valuable for employees changing jobs and companies trying to hire, too.</p>
+      <p>It’s huge. Everyone wants to think of these things in terms of the tech dimensions, but one of the most important parts of open source code is that you can take it with you. You learn once how to use that library and, if it’s popular enough, there’s a good chance your next job will use it, too. So it creates more of an incentive for individuals to learn these things because they don’t have to worry that this knowledge will become useless in a couple of years if they change jobs down the line.</p>
+    </div>
+
+        <section class="authors" aria-labelledby="author-profiles-title">
+      <h2 class="visually-hidden" id="author-profiles-title">About the authors</h2>
+      <div class="author" id="author-1">
+        <div class="author__avatar" aria-hidden="true">GF</div>
+        <p class="author__bio"><strong>George Fraser</strong> is co-founder and CEO of Fivetran.</p>
+        <div class="author__links">
+          <a href="/technology/">More in Technology</a>
+        </div>
+      </div>
+      <div class="author" id="author-2">
+        <div class="author__avatar" aria-hidden="true">DH</div>
+        <p class="author__bio"><strong>Derrick Harris</strong> covered enterprise technology and artificial intelligence for Future.</p>
+        <div class="author__links">
+          <a href="/search/?author=Derrick%20Harris" aria-label="More articles by Derrick Harris">More articles</a>
+        </div>
+      </div>
+    </section>
+    <aside class="article-disclaimer" aria-label="Disclaimer">
+      <p>Views expressed in “posts” (including articles, podcasts, videos, and social media) are those of the individuals quoted therein and are not necessarily the views of AH Presence Media, L.L.C. (“Presence”) or its respective affiliates. Certain information contained in here has been obtained from third-party sources, including from portfolio companies of funds managed by Presence. While taken from sources believed to be reliable, Presence has not independently verified such information and makes no representations about the enduring accuracy of the information or its appropriateness for a given situation.</p>
+      <p>This content is provided for informational purposes only, and should not be relied upon as legal, business, investment, or tax advice. You should consult your own advisers as to those matters. References to any securities or digital assets are for illustrative purposes only, and do not constitute an investment recommendation or offer to provide investment advisory services.</p>
+      <p>Charts and graphs provided within are for informational purposes solely and should not be relied upon when making any investment decision. Past performance is not indicative of future results. The content speaks only as of the date indicated. Any projections, estimates, forecasts, targets, prospects, and/or opinions expressed in these materials are subject to change without notice and may differ or be contrary to opinions expressed by others.</p>
+    </aside>
+
+    <template data-presence-slot="FOLLOW:START"></template>
+    <aside class="article-follow" aria-labelledby="follow-presence-title">
+      <h2 id="follow-presence-title">Follow Presence</h2>
+      <div class="article-follow__actions">
+        <a class="btn btn--grad" href="https://t.me/presencemedia" target="_blank" rel="noopener noreferrer">Join Telegram</a>
+        <a class="btn btn--quiet" href="https://x.com/PresenceWeb3" target="_blank" rel="noopener noreferrer">Follow on X</a>
+        <details class="rss-help">
+          <summary class="btn btn--quiet">Subscribe via RSS</summary>
+          <p>Get new Presence articles automatically in your RSS reader. Copy <a href="/feed.xml">presence.news/feed.xml</a> and add it to your reader to subscribe.</p>
+        </details>
+      </div>
+    </aside>
+    <template data-presence-slot="FOLLOW:END"></template>
+
+  </article>
+
+  <aside class="sidebar article-sidebar" aria-label="Sponsored and related coverage" data-recommend="/articles/2022-06-09_protecting-the-dependencies-behind-modern-software/" data-recommend-title="Protecting the Dependencies Behind Modern Software" data-recommend-summary="Chainguard&#x27;s Kim Lewandowski explains why secure software supply chains are all the rage right now, and why open source is a double-edged security sword." data-recommend-image="/assets/img/articles/2022-06-09_securing-the-software-supply-chain/preview-c04b3780a039.webp">
+    <a class="article-sponsor" href="https://vizor.cash/" rel="sponsored noopener noreferrer" target="_blank">
+      <img src="/assets/img/vizor-zcash-landscape-a15c1b40.webp" alt="Your balance is nobody’s business. Store and spend Zcash with Vizor Wallet." width="1400" height="800" loading="lazy" decoding="async">
+      <span>Sponsored · Vizor</span>
+    </a>
+    <nav class="article-related" aria-labelledby="more-from-presence">
+      <h2 id="more-from-presence">More from Presence</h2>
+      <ul>
+        <li><a href="/articles/2021-10-08_making-software-people-can-recognize-themselves-in/">Making Software People Can Recognize Themselves In</a></li>
+        <li><a href="/articles/2021-06-15_how-software-could-reshape-legal-systems/">How Software Could Reshape Legal Systems</a></li>
+        <li><a href="/articles/2022-09-27_when-more-software-stops-helping-a-company/">When More Software Stops Helping a Company</a></li>
+      </ul><div class="article-topics"><a href="/topics/software/">Software</a></div>
+    </nav>
+  </aside>
+</main>
+
+<footer class="footer">
+  <div class="catalog-wrap footer__inner">
+    <div class="footer__brand">
+      <a class="brand" href="/">
+        <img class="brand__mark" src="/assets/img/presence-logo.webp" width="32" height="32" alt="" loading="lazy" decoding="async">
+        <span class="brand__word">PRESENCE</span>
+      </a>
+      <p>Independent reporting on crypto markets, technology and the companies behind them.</p>
+      <p class="footer__disclosure">Market coverage is for general information. Investment decisions are the reader’s own.</p>
+    </div>
+    <nav aria-label="Footer sections">
+      <ul>
+        <li><a href="/news/">News</a></li>
+        <li><a href="/crypto/">Crypto</a></li>
+        <li><a href="/technology/">Technology</a></li>
+        <li><a href="/companies/">Companies</a></li>
+      </ul>
+    </nav>
+    <nav aria-label="About and contact">
+      <ul>
+        <li><a href="/about/">About Presence</a></li>
+        <li><a href="/contact/">Tips &amp; corrections</a></li>
+        <li><a href="/contact/?reason=advertising#contact-form">Advertise with us</a></li>
+      </ul>
+    </nav>
+    <nav aria-label="Reader resources">
+      <ul>
+        <li><a href="/premium/">Presence Premium</a></li>
+        <li><a href="/search/">Search the archive</a></li>
+        <li><a href="/newsletter/feed.xml">Daily digest RSS</a></li>
+        <li><a href="/mcp/">MCP server</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="catalog-wrap footer__legal">
+    <span>&copy; <span data-year>2026</span> PRESENCE | All Rights Reserved.</span>
+    <nav class="footer__updates" aria-label="Publication updates">
+      <a href="/newsletter/">Newsletter</a>
+    </nav>
+    <nav class="footer__social" aria-label="Follow Presence">
+      <ul>
+        <li>
+          <a href="https://x.com/PresenceWeb3" target="_blank" rel="noopener noreferrer" aria-label="Presence on X" title="X">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+              <path d="M14.234 10.162 22.977 0h-2.072l-7.591 8.824L7.251 0H.258l9.168 13.343L.258 24H2.33l8.016-9.318L16.749 24h6.993zm-2.837 3.299-.929-1.329L3.076 1.56h3.182l5.965 8.532.929 1.329 7.754 11.09h-3.182z"/>
+            </svg>
+          </a>
+        </li>
+        <li>
+          <a href="https://t.me/presencemedia" target="_blank" rel="noopener noreferrer" aria-label="Presence on Telegram" title="Telegram">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+              <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+            </svg>
+          </a>
+        </li>
+        <li>
+          <a href="/feed.xml" aria-label="Presence RSS feed" title="RSS">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true" focusable="false">
+              <circle cx="5" cy="19" r="2" fill="currentColor" stroke="none"/>
+              <path d="M4 11a9 9 0 0 1 9 9M4 4a16 16 0 0 1 16 16"/>
+            </svg>
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </div>
+  <template data-newsletter-invite>
+    <aside class="newsletter-invite" aria-label="Presence newsletter">
+      <p class="newsletter-invite__intro">Get new stories by email.</p>
+      <a class="newsletter-invite__cta" href="/newsletter/#subscribe">Subscribe</a>
+      <button class="newsletter-invite__dismiss" type="button" aria-label="Dismiss newsletter invitation"><span aria-hidden="true">&times;</span></button>
+      <form data-newsletter-subscribe hidden method="post" action="https://api.follow.it/subscription-form/V2w0UFFkM1RLNnc4YjRxR2FId1NSZnJkdWpTQjNHVnlWY0lBdzhJMmtCcytNMmFEaXN5WGR3WkpWUGpaZUpMQWYrcitCTXF1U3p4VGJMU2FMR1lHNDV3VG5tU2RvZUd5VGkxd20wSW5vcVp2MExYZm8vTUtlZzd2REFpV0JDamJ8aUFYRDNXQ0xLd3VXeDhCendaQVhaNDNvZDZIY2ZNd2NWdVBNWW92eTJVaz0=/8">
+        <label for="invite-newsletter-email">Email address</label>
+        <div class="newsletter-form-row">
+          <input type="email" name="email" id="invite-newsletter-email" placeholder="you@example.com" autocomplete="email" maxlength="254" required>
+          <button type="submit" class="btn btn--grad">Subscribe</button>
+        </div>
+        <p>Email delivery by follow.it. Unsubscribe in any email.</p>
+      </form>
+    </aside>
+  </template>
+</footer>
+
+<script src="/assets/js/reading.js?v=44d087d93b1461bc"></script>
+<script src="/assets/js/site.js?v=21b89612e90d0282"></script>
+</body>
+</html>

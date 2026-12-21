@@ -39,7 +39,7 @@
     else element.prepend(mark);
     const tags = (element.dataset.tags || "").split(" ").filter(Boolean);
     const date = element.querySelector(".news-card__date").dateTime;
-    return { element, category, title, authors, url, date, tags, searchText: normalizeSearch([title, summary, authors, category, type, topic].join(" ")) };
+    return { element, category, title, authors, url, date, tags, searchText: normalizeSearch([title, summary, authors, category, type, topic, element.dataset.sourceTitle].join(" ")) };
   });
 
   // Preserve the server-rendered rows and their image boxes while filtering.

@@ -249,7 +249,12 @@
 
   const listingDate = (story) => story.republishedDate || story.date;
 
-  const makeStoryTime = (story) => makePublicationTime(listingDate(story));
+  const makeStoryTime = (story) => {
+    const time = makePublicationTime(listingDate(story));
+    if (time && story.republishedDate) time.prepend("On Presence · ");
+    else if (time && story.archiveSource && story.date < "2019-01-01") time.prepend("Archive · ");
+    return time;
+  };
 
   const readingArticle = document.querySelector("main.article-layout > article");
   const articleBody = readingArticle?.querySelector(".article__body");
@@ -499,10 +504,28 @@
   // Resolve article paths against the current catalog before displaying saved items.
   const savedKey = "presence-saved-v1";
   const progressKey = "presence-positions-v1";
+  // Resolve only the routes present on this page. Reading a single article
+  // shouldn't need to download the whole archive or rewrite other saved data.
+  const previousPaths = new Map();
+  const registerPaths = (url, previous) => {
+    if (!safeStoryUrl(url) || !Array.isArray(previous)) return;
+    for (const path of previous) if (safeStoryUrl(path)) previousPaths.set(path, url);
+  };
+  for (const story of stories) registerPaths(story.url, story.previousUrls);
+  for (const item of document.querySelectorAll("[data-previous-urls]")) {
+    const url = item === readingArticle ? location.pathname : item.querySelector("h2 a")?.pathname;
+    registerPaths(url, item.dataset.previousUrls.split(" "));
+  }
+  const currentEntry = (entry) => {
+    if (typeof entry === "string") return previousPaths.get(entry) || entry;
+    const url = previousPaths.get(entry?.url);
+    return url ? { ...entry, url } : entry;
+  };
   const getList = (key) => {
     try {
       const data = JSON.parse(localStorage.getItem(key));
-      return Array.isArray(data) ? data : [];
+      if (!Array.isArray(data)) return [];
+      return previousPaths.size ? data.map(currentEntry) : data;
     } catch {
       return [];
     }
@@ -1824,6 +1847,7 @@
     authors: story.author,
     date: story.date,
     republishedDate: story.republishedDate,
+    archiveSource: story.archiveSource,
     readingTime: story.readingTime,
     category: story.category,
     image: story.thumbnail,

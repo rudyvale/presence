@@ -1,0 +1,351 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; connect-src 'self'; font-src 'self'; form-action https://api.follow.it/subscription-form/V2w0UFFkM1RLNnc4YjRxR2FId1NSZnJkdWpTQjNHVnlWY0lBdzhJMmtCcytNMmFEaXN5WGR3WkpWUGpaZUpMQWYrcitCTXF1U3p4VGJMU2FMR1lHNDV3VG5tU2RvZUd5VGkxd20wSW5vcVp2MExYZm8vTUtlZzd2REFpV0JDamJ8aUFYRDNXQ0xLd3VXeDhCendaQVhaNDNvZDZIY2ZNd2NWdVBNWW92eTJVaz0=/8 https://follow.it; frame-src 'none'; img-src 'self'; manifest-src 'none'; media-src 'none'; object-src 'none'; script-src 'self'; style-src 'self'; worker-src 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="no-referrer">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Protecting the Dependencies Behind Modern Software — PRESENCE</title>
+<meta name="description" content="Chainguard&#x27;s Kim Lewandowski explains why secure software supply chains are all the rage right now, and why open source is a double-edged security sword.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="PRESENCE">
+<meta property="og:title" content="Protecting the Dependencies Behind Modern Software">
+<meta property="og:description" content="Chainguard&#x27;s Kim Lewandowski explains why secure software supply chains are all the rage right now, and why open source is a double-edged security sword.">
+<meta name="twitter:title" content="Protecting the Dependencies Behind Modern Software">
+<meta name="twitter:description" content="Chainguard&#x27;s Kim Lewandowski explains why secure software supply chains are all the rage right now, and why open source is a double-edged security sword.">
+<link rel="icon" href="/assets/img/presence-icon.png" type="image/png">
+<script src="/assets/js/theme.js?v=6e6d87c6d2ac2486"></script>
+<link rel="stylesheet" href="/assets/css/fonts.css?v=cada80bc581fd7fe">
+<link rel="stylesheet" href="/assets/css/site.css?v=cd318bbfca0071d7">
+<template data-presence-slot="SEO:START"></template>
+<link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="canonical" href="https://presence.news/articles/2022-06-09_protecting-the-dependencies-behind-modern-software/">
+<link rel="alternate" type="application/rss+xml" title="PRESENCE RSS" href="https://presence.news/feed.xml">
+<meta name="robots" content="max-image-preview:large">
+<meta property="og:url" content="https://presence.news/articles/2022-06-09_protecting-the-dependencies-behind-modern-software/">
+<meta property="og:image" content="https://presence.news/assets/img/presence-banner-82e5cd328f.png">
+<meta property="og:image:secure_url" content="https://presence.news/assets/img/presence-banner-82e5cd328f.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1500">
+<meta property="og:image:height" content="500">
+<meta property="og:image:alt" content="Presence — crypto, technology, and the people behind it.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://presence.news/assets/img/presence-banner-82e5cd328f.png">
+<meta name="twitter:image:alt" content="Presence — crypto, technology, and the people behind it.">
+<link rel="preload" href="/assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<meta property="article:published_time" content="2022-06-09">
+<meta name="twitter:site" content="@PresenceWeb3">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://presence.news/#organization",
+      "name": "PRESENCE",
+      "url": "https://presence.news/",
+      "logo": "https://presence.news/assets/img/presence-icon.png",
+      "sameAs": [
+        "https://t.me/presencemedia",
+        "https://x.com/PresenceWeb3"
+      ]
+    },
+    {
+      "@type": "Article",
+      "@id": "https://presence.news/articles/2022-06-09_protecting-the-dependencies-behind-modern-software/#article",
+      "headline": "Protecting the Dependencies Behind Modern Software",
+      "description": "Chainguard's Kim Lewandowski explains why secure software supply chains are all the rage right now, and why open source is a double-edged security sword.",
+      "mainEntityOfPage": "https://presence.news/articles/2022-06-09_protecting-the-dependencies-behind-modern-software/",
+      "image": [
+        "https://presence.news/assets/img/presence-banner-82e5cd328f.png"
+      ],
+      "thumbnailUrl": "https://presence.news/assets/img/presence-banner-82e5cd328f.png",
+      "author": [
+        {
+          "@type": "Person",
+          "name": "Kim Lewandowski"
+        },
+        {
+          "@type": "Person",
+          "name": "Derrick Harris"
+        }
+      ],
+      "publisher": {
+        "@id": "https://presence.news/#organization"
+      },
+      "datePublished": "2022-06-09",
+      "isBasedOn": {
+        "@type": "Article",
+        "url": "https://future.com/securing-the-software-supply-chain/",
+        "name": "Why the Software Supply Chain Needs More Security",
+        "datePublished": "2022-06-09",
+        "publisher": {
+          "@type": "Organization",
+          "name": "Future"
+        }
+      },
+      "articleSection": "Technology"
+    }
+  ]
+}
+</script>
+<template data-presence-slot="SEO:END"></template>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav">
+  <div class="wrap nav__inner">
+    <a class="brand" href="/" aria-label="Presence home">
+      <img class="brand__mark" src="/assets/img/presence-logo.webp" alt="" decoding="async">
+      <span class="brand__word">PRESENCE</span>
+    </a>
+    <nav class="nav__links" id="nav-menu" aria-label="Primary navigation">
+      <a href="/news/">News</a>
+      <a href="/crypto/">Crypto</a>
+      <a href="/technology/">Technology</a>
+      <a href="/companies/">Companies</a>
+
+      <a href="/mcp/">MCP</a>
+      <a href="/about/">About</a>
+      <a href="/contact/">Contact</a>
+      <a class="nav-premium" href="/premium/">Premium</a>
+    </nav>
+    <div class="nav__cta">
+      <a class="nav-search-link" href="/search/">Search</a>
+      <a class="nav-saved" href="/saved/" title="Saved stories and reading progress" aria-label="Saved"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v17l-7-5-7 5z"></path></svg><span>Saved</span></a>
+      <a class="nav-account-link" href="/account/" aria-label="Create an account or sign in"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 8a4 4 0 1 1-8 0 4 4 0 1 1 8 0M4.5 21a7.5 6 0 0 1 15 0"/></svg>Account</a>
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Menu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<img class="article-backdrop" src="/assets/img/articles/2022-06-09_securing-the-software-supply-chain/backdrop-53280b786580.webp" width="640" height="240" alt="" aria-hidden="true" fetchpriority="low" decoding="async">
+<main id="main" class="wrap article-layout">
+  <article data-previous-urls="/articles/2022-06-09_securing-the-software-supply-chain/">
+    <span class="article__cat">Technology</span>
+    <h1 class="article__title">Protecting the Dependencies Behind Modern Software</h1>
+    <p class="article__meta"><span class="article__byline"><a href="#author-1">Kim Lewandowski</a> &amp; <a href="/search/?author=Derrick%20Harris">Derrick Harris</a></span> <span class="article__info"><span class="article__source">From <a href="https://future.com/securing-the-software-supply-chain/" rel="external">Future<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13 13 3M4 3h9v9"></path></svg></a> · <time datetime="2022-06-09">June 9, 2022</time></span> <span class="article__duration"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 1 0 18 9 9 0 1 1 0-18M12 7v5l3 2"></path></svg>14 min read</span></span></p>
+
+    <figure class="article__hero-media">
+      <img src="/assets/img/articles/2022-06-09_securing-the-software-supply-chain/illustration-53280b786580.webp" alt="A steel padlock over a network of intersecting arcs." width="1280" height="720" decoding="async" fetchpriority="high">
+    </figure>
+
+    <div class="article-tools"></div>
+    <div class="article__body">
+      <p class="article__lede">Kim Lewandowski is co-founder and head of product at the security startup Chainguard. Before Chainguard, she was a product manager at Google, most recently focused on hardening the company’s development pipeline and the open source tools it relied on.</p>
+      <p class="article__lede">In this interview, she talks about what a secure software supply chain means and why the idea has gained such strong traction over the last several years. She also looks at the difficulty of balancing developer productivity with the need to review open source components, and at why large enterprises need to back the open source tools they use in the interest of security and project longevity.</p>
+      <hr>
+      <h2>What is a secure software supply chain?</h2>
+      <p><strong>You worked on a lot of projects during your time at Google, but one of the more relevant ones for the purpose of this discussion is Tekton. Can you explain Tekton briefly?</strong></p>
+      <p>KIM LEWANDOWSKI: Tekton is an open source project. It’s a CI/CD framework and a highly pluggable system that helps developers with the source-to-deploy pipeline. While I was starting Tekton, that was when I heard many customers at many companies asking about security; it was always top of mind for everyone involved.</p>
+      <p>Then there was the chance to help protect Google from open source security threats. There was a very natural transition from doing the actual CI/CD implementation pipeline work and then examining it through a security lens. Not only the vulnerabilities piece, but a broader set of risks that companies take on when they begin depending more heavily on open source.</p>
+      <p><strong>So, basically the idea of a secure software supply chain. How would you define that for someone who’s not up to speed on that discussion?</strong></p>
+      <p>Some people hear the phrase and assume it refers to the physical supply chain — manufacturing, shipping, and so on — and in a way it does. Consider how products such as our laptops are made: there are so many separate steps, stages, and parts that go into the final result. When you think about the software supply chain and software such as Zoom, for example, which we’re using now, there are hundreds, if not thousands, of developers underneath it who contributed code that ended up in the finished product. And then it becomes even more complex, because the final product is built from so many other dependencies.</p>
+      <p>And there are other kinds of supply chain attacks, like developer impersonation or project takeover. It’s a bit more comprehensive than simply thinking about a vulnerability in the code or something.</p>
+      <p>When you begin to look at the whole picture — how the software moved from a developer writing code all the way to the end — there are weaknesses at every link and stage in that pipeline. All the dependencies, all the things used to build the software, and all the parts in between are what we’ve been calling the software supply chain.</p>
+      <h2>Why now?</h2>
+      <p><strong>Why is this the subject of conversation now? What changed about the way apps are developed and the way systems are built and architected that is making people pay attention to the various pieces that make up their applications?</strong></p>
+      <p>I think about it a bit like the pandemic that’s going on right now. There’s one major incident, and everyone scrambles and focuses on it and chips away at it a little, and then something else happens and it’s a similar story. So I don’t think the problem is new exactly, but we have seen a huge rise in attacks over the last few years. For supply chain attacks, the latest number I’ve seen is a 650% increase in 2021.</p>
+      <p>There are many different reasons. One reason I’ve heard is that we’ve gotten better at protecting other things in technology, so this is the next weakest link attackers have latched onto. And open source has become much more widely adopted and it introduces an entire set of different risk vectors that we haven’t done a great job securing against. And just the economics of it — with some of the attacks we’ve seen recently, like the Log4j exploit, attackers are getting a lot of bang for their buck.</p>
+      <p>But it’s not exactly a new idea: the one paper that’s always cited is Ken Thompson’s Reflections on Trusting Trust, from 1984, which explains how you could backdoor a compiler and then do lots of malicious things through it.</p>
+      <div class="article__callout">
+        <p>All the dependencies, all the things used to build the software, and all the pieces in between are what we’ve been referring to as the software supply chain.</p>
+      </div>
+      <p>What is the role of open source in all of this? You’ve called it a security risk, but there is also an argument that open source is more secure, because you have all those extra eyes on it …</p>
+      <p>You can make the case either way, but I think the reality — and this is how it should be — is that open source makes up the vast majority of our software applications today. And what that does is let companies innovate and speed up production of what they’re trying to do. But along with that comes risk.</p>
+      <p>When we talk about open source security risks, there are lots of open source projects — many of them that companies depend on, or that a developer will simply find and use because it does what it needs to do — that are not very well supported or maintained. There isn’t always a large enterprise company behind these things. There’s an xkcd image that keeps getting shared around, and it’s all this modern infrastructure and architecture being held up by this tiny little block maintained by some lonely developer in Nebraska. That’s really the situation.</p>
+      <p>So, while open source is amazing and has moved us all further ahead in technology and everything, it comes with risk around unsupported projects, not knowing how they’re being maintained, what best practices they’re following, and that sort of thing.</p>
+      <p class="article__image"><img src="/assets/img/articles/2022-06-09_securing-the-software-supply-chain/images/02_949e650c.webp" alt="In an xkcd comic, a single small project maintained by one person in Nebraska supports a tower of modern digital infrastructure." width="385" height="489" loading="lazy" decoding="async"></p>
+      <h2>Container security</h2>
+      <p><strong>How much of the software supply chain conversation really is about containers, and the now very common practice of packaging applications and tools as containers?</strong></p>
+      <p>Well, that’s what we’re focused on from my company’s point of view, because that’s where we have the most expertise right now. And container development, in general, is simply where people are heading. Unfortunately, I’ve seen security pushed even further down the priority list as people move to containerized app development. If I’m a developer, I’m not a security developer — I need to ship a feature, I need to get my product built. If there’s some open source package that does image editing or video editing that I need, I might just take that instead of writing the code from scratch, without even thinking twice.</p>
+      <p><strong>Aside from carefully vetting the container images you’re pulling, what’s the answer there? If you look at Docker Hub, for example, there are reports saying that some not-insignificant percentage of images have vulnerabilities. How do you vet them all?</strong></p>
+      <p>It would be worth hearing how you define careful vetting, because I think that is where it begins. It is simply not the case that the people pulling in these packages, or containers, are doing a line-by-line review of the code. In Docker Hub, there is no way to even trace where the source code came from that was placed into the container.</p>
+      <p>Returning to the physical supply chain analogy, you have to be able to trace these things back to their origin, first of all: Who developed them? What engineers are putting code into them? How was it built? What packages and what dependencies went into it? Understanding these pipelines, and having evidence of relevant information along the way, will let you make better trust decisions than you can today.</p>
+      <div class="article__callout">
+        <p>Security has been pushed even further down the priority list as people move to containerized app development. If I am a developer, I am not a security developer — I need to ship a feature, I need to get my product built.</p>
+      </div>
+      <p>That sounds like a case for standardization inside organizations, and for making sure different teams and different developers are not all building snowflakes or following different guidelines.</p>
+      <p>Exactly. And that is where we are seeing big enterprises struggle today, because we all know the SolarWinds incident was something that attacked the build system, specifically. So now companies are taking a more closely scrutinized look at how the code is being built even internally. This is not just open source risk that we are talking about — insider risk is a real thing that large companies need to worry about.</p>
+      <p>It is usually the Wild West, because companies do not want to get in the way of how their developers are getting their jobs done. So they say, “Hey, devs, go take any tool, go use any build system you need to get your job done.” But then from a security standpoint, that becomes a nightmare. There is one company I talked to that has something like 120 different build systems. Imagine manufacturing, say, a medicine in 120 different factories that you do not understand anything about.</p>
+      <h2>Balancing productivity and security</h2>
+      <p><strong>How are individuals or companies supposed to square that circle, where on one hand, we say developer productivity is job number one, and on the other hand we say security is job number one?</strong></p>
+      <p>I think the first thing is awareness. There is still not broad awareness of the risks that are out there and how people are thinking about these things, even at more executive level. I do not know if people are fully aware of the different threat models involved here, just as a starting point. I do think the answer here is making developer-friendly tools in different technologies that make this less difficult. Chainguard’s mission is to make the software supply chain secure by default, because we think the only way you can get developers to adopt more secure practices and more secure tooling is to make sure you are not getting in their way — make it super easy for them.</p>
+      <p>I just got off a call about an open source thing we are working on for developers to cryptographically sign Git commits that does not get in their way at all. You are able to sign your code commit with your credentials, and then people can verify on the other side, basically. That is one example of how a developer can start being more secure without lots of things getting in their way.</p>
+      <p>Now, this does put a little bit more onus on developers because you have to log in and do an identity flow, but the economics show that if you catch things earlier, you are not paying so much for them on the other side.</p>
+      <p>However, the way we have been looking at the problem is that it is not only shifting left, it is shifting all the way right, too. You have to understand what the heck you are running in your production systems and be able to trace it back. That was a big thing we saw with the fallout of the Log4j incident: lots of companies not knowing if they were impacted at all. So I think we do need things on both sides of the spectrum to help solve this problem.</p>
+      <p>Many organizations are afraid to update, as they think everything will break. The downside of this is that they leave vulnerable software running, and when they do update many versions later, it is a nightmare. We need to get organizations updating more often. Broadly, I think the key to all of this is the automation piece — to get out of developers’ way, and to shift left and right to make sure things are as automated as possible.</p>
+      <h2>Shifting Left</h2>
+      <p>Shifting left is the practice of doing testing, security checks, and other processes earlier in the software development lifecycle, in order to catch them early and avoid problems in the later stages.</p>
+      <p><strong>If everything is so complex, why are so many people committed to microservices or cloud-native development or whatever you want to call it? Is there not an argument for dialing it back?</strong></p>
+      <p>Maybe someone is going to make that argument, but I am not going to make that argument. In terms of what it has done for us as a society, and the technology coming out of it now, I think containers just give us a new way to reason about these problems and to be able to catch up. And I do not even know if it is “catch up” because, to be honest, I am not sure how good the tooling compares without the container stuff as we were doing with VMs and whatnot.</p>
+      <p>We think the problem is tractable, I guess, but it is just a lot of work, especially when you start talking about these open source projects that everyone depends on. Because they are not supported by large enterprises; large enterprises might use them but, often, they are not contributing back to the project or providing any sort of financial support.</p>
+      <h2>Securing open source</h2>
+      <p><strong>Supporting open source projects is a big topic of discussion, but beyond better tooling, what can be done to improve the security aspect in particular?</strong></p>
+      <p>It is huge. Overall, I think it is a number of things: I think it is resources for these projects. I think it is large enterprises just taking a better look at their inventory, the things they are relying on, and hopefully contributing back where they are taking dependencies on some of these projects. There are efforts to make more curated open source projects, where people know they are more hardened.</p>
+      <p>I also do think that there has been a lot of talk at the government level around the software supply chain, and introducing more regulation around it. So companies selling directly to the government will be required to do a certain number of things or meet certain compliance requirements. And then it just becomes another turtles all the way down problem, because those people selling to the government rely on their own vendors, who are using their own open source code. We are just going to see it trickle down all the way, I think, over the next 5 or 10 years.</p>
+      <div class="article__callout">
+        <p>[CISOs] have a tremendous amount of pressure on them to make things more secure, but it is hard for them to come down with a hammer across an entire organization and say, “You must start doing things this way!”</p>
+      </div>
+      <p><strong>Can this have a California emissions standard type of effect, where if you are building something to comply with one major market or buyer, everyone benefits?</strong></p>
+      <p>This is an enormous problem area, and I genuinely think it is a positive thing for everybody that these large companies are all joining forces to improve the overall state of affairs. So any momentum inside open source communities, or in major open source efforts like Kubernetes, is just great to watch, and I only hope we add more fuel to that fire over the next few years or so. Because I do think it is not a competitive edge for many of these companies, but it does shield them and also helps raise everyone else up.</p>
+      <h2>Who's the buyer and what's coming next?</h2>
+      <p><strong>Who are you speaking with, or what sort of person are you speaking with, inside possible customers?</strong></p>
+      <p>We’re still quite early — we launched in October and only recently announced our first product — but many of the people reaching out to us come from regulated industries. Banks, healthcare, anyone in a regulated space — this is all very much on our radar. I talk with CISOs and try to understand what is keeping them up at night, and I ask how they plan to deal with software supply chain issues. And are they worried about new regulation? How are they going to satisfy that?</p>
+      <p>But in the end, you also have to sell these things to developers, because they are the ones actually using them day to day. I think that is where the champions matter — being able to demonstrate and highlight different capabilities to developers and security teams so they can understand how this will really function in their actual production environments. It is a bit like a sandwich model: the people up here have the money, and the people down here are the ones doing the work.</p>
+      <p>I do not know whether I would envy the CISOs at these companies. They are under a huge amount of pressure to make things more secure, but it is difficult for them to bring down the hammer across an entire organization and say, “You must start doing things this way!” It is about finding that balance between improving security and not making everyone angry.</p>
+      <div class="article__callout">
+        <p>Many organizations are afraid to upgrade because they assume everything will break. The downside is that they keep vulnerable software running, and when they finally do update many versions later, it becomes a nightmare.</p>
+      </div>
+      <p><strong>What does the future look like for what we might call “legacy” security approaches, firewalls and antivirus programs and the like, in a world that is increasingly focused on software supply chains, zero-trust, and these more modern methods?</strong></p>
+      <p>With firewalls, I think the truth is that we are not all operating behind closed walls. A lot of migration to the cloud is still happening, both for infrastructure and for SaaS, which means you need a framework like zero-trust to validate access to data, resources, or whatever at the user level instead of simply trusting everything on the network.</p>
+      <p>And let’s not forget that you are still going to run open source software inside all of these firewalled environments. There are probably very few systems in existence today that are fully air-gapped and do not use any open source or third-party code. If any of those components are vulnerable and get exploited, attackers are already inside your network and the call is coming from inside the house.</p>
+      <p>My only hope is that people begin taking this more seriously, start examining their systems — where their risks are — and start adopting the best practices and other things that are coming down. Because I think a lot of good things are happening, especially in the open source communities, to help make everyone’s lives a little better.</p>
+    </div>
+
+        <section class="authors" aria-labelledby="author-profiles-title">
+      <h2 class="visually-hidden" id="author-profiles-title">About the authors</h2>
+      <div class="author" id="author-1">
+        <div class="author__avatar" aria-hidden="true">KL</div>
+        <p class="author__bio"><strong>Kim Lewandowski</strong> is co-founder and head of product at Chainguard.</p>
+        <div class="author__links">
+          <a href="/technology/">More in Technology</a>
+        </div>
+      </div>
+      <div class="author" id="author-2">
+        <div class="author__avatar" aria-hidden="true">DH</div>
+        <p class="author__bio"><strong>Derrick Harris</strong> covered enterprise technology and artificial intelligence for Future.</p>
+        <div class="author__links">
+          <a href="/search/?author=Derrick%20Harris" aria-label="More articles by Derrick Harris">More articles</a>
+        </div>
+      </div>
+    </section>
+    <aside class="article-disclaimer" aria-label="Disclaimer">
+      <p>Views expressed in “posts” (including articles, podcasts, videos, and social media) are those of the individuals quoted therein and are not necessarily the views of AH Presence Media, L.L.C. (“Presence”) or its respective affiliates. Certain information contained in here has been obtained from third-party sources, including from portfolio companies of funds managed by Presence. While taken from sources believed to be reliable, Presence has not independently verified such information and makes no representations about the enduring accuracy of the information or its appropriateness for a given situation.</p>
+      <p>This content is provided for informational purposes only, and should not be relied upon as legal, business, investment, or tax advice. You should consult your own advisers as to those matters. References to any securities or digital assets are for illustrative purposes only, and do not constitute an investment recommendation or offer to provide investment advisory services.</p>
+      <p>Charts and graphs provided within are for informational purposes solely and should not be relied upon when making any investment decision. Past performance is not indicative of future results. The content speaks only as of the date indicated. Any projections, estimates, forecasts, targets, prospects, and/or opinions expressed in these materials are subject to change without notice and may differ or be contrary to opinions expressed by others.</p>
+    </aside>
+
+    <template data-presence-slot="FOLLOW:START"></template>
+    <aside class="article-follow" aria-labelledby="follow-presence-title">
+      <h2 id="follow-presence-title">Follow Presence</h2>
+      <div class="article-follow__actions">
+        <a class="btn btn--grad" href="https://t.me/presencemedia" target="_blank" rel="noopener noreferrer">Join Telegram</a>
+        <a class="btn btn--quiet" href="https://x.com/PresenceWeb3" target="_blank" rel="noopener noreferrer">Follow on X</a>
+        <details class="rss-help">
+          <summary class="btn btn--quiet">Subscribe via RSS</summary>
+          <p>Get new Presence articles automatically in your RSS reader. Copy <a href="/feed.xml">presence.news/feed.xml</a> and add it to your reader to subscribe.</p>
+        </details>
+      </div>
+    </aside>
+    <template data-presence-slot="FOLLOW:END"></template>
+
+  </article>
+
+  <aside class="sidebar article-sidebar" aria-label="Sponsored and related coverage" data-recommend="/articles/2022-07-27_danny-ryan-on-ethereums-transition-to-proof-of-stake/" data-recommend-title="Danny Ryan on Ethereum’s Transition to Proof of Stake" data-recommend-summary="The Ethereum Foundation&#x27;s Danny Ryan discusses how the Merge will increase security and explains how proof of stake impacts developers." data-recommend-image="/assets/img/articles/2022-07-27_what-the-merge-means-for-ethereum-with-danny-ryan/preview-beeb2f9c89ad.webp">
+    <a class="article-sponsor" href="https://vizor.cash/" rel="sponsored noopener noreferrer" target="_blank">
+      <img src="/assets/img/vizor-zcash-landscape-a15c1b40.webp" alt="Your balance is nobody’s business. Store and spend Zcash with Vizor Wallet." width="1400" height="800" loading="lazy" decoding="async">
+      <span>Sponsored · Vizor</span>
+    </a>
+    <nav class="article-related" aria-labelledby="more-from-presence">
+      <h2 id="more-from-presence">More from Presence</h2>
+      <ul>
+        <li><a href="/articles/2022-02-17_the-case-for-reusable-software-libraries-in-sql/">The Case for Reusable Software Libraries in SQL</a></li>
+        <li><a href="/articles/2021-10-08_making-software-people-can-recognize-themselves-in/">Making Software People Can Recognize Themselves In</a></li>
+        <li><a href="/articles/2021-06-15_how-software-could-reshape-legal-systems/">How Software Could Reshape Legal Systems</a></li>
+      </ul><div class="article-topics"><a href="/topics/software/">Software</a><a href="/topics/security/">Security</a></div>
+    </nav>
+  </aside>
+</main>
+
+<footer class="footer">
+  <div class="catalog-wrap footer__inner">
+    <div class="footer__brand">
+      <a class="brand" href="/">
+        <img class="brand__mark" src="/assets/img/presence-logo.webp" width="32" height="32" alt="" loading="lazy" decoding="async">
+        <span class="brand__word">PRESENCE</span>
+      </a>
+      <p>Independent reporting on crypto markets, technology and the companies behind them.</p>
+      <p class="footer__disclosure">Market coverage is for general information. Investment decisions are the reader’s own.</p>
+    </div>
+    <nav aria-label="Footer sections">
+      <ul>
+        <li><a href="/news/">News</a></li>
+        <li><a href="/crypto/">Crypto</a></li>
+        <li><a href="/technology/">Technology</a></li>
+        <li><a href="/companies/">Companies</a></li>
+      </ul>
+    </nav>
+    <nav aria-label="About and contact">
+      <ul>
+        <li><a href="/about/">About Presence</a></li>
+        <li><a href="/contact/">Tips &amp; corrections</a></li>
+        <li><a href="/contact/?reason=advertising#contact-form">Advertise with us</a></li>
+      </ul>
+    </nav>
+    <nav aria-label="Reader resources">
+      <ul>
+        <li><a href="/premium/">Presence Premium</a></li>
+        <li><a href="/search/">Search the archive</a></li>
+        <li><a href="/newsletter/feed.xml">Daily digest RSS</a></li>
+        <li><a href="/mcp/">MCP server</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="catalog-wrap footer__legal">
+    <span>&copy; <span data-year>2026</span> PRESENCE | All Rights Reserved.</span>
+    <nav class="footer__updates" aria-label="Publication updates">
+      <a href="/newsletter/">Newsletter</a>
+    </nav>
+    <nav class="footer__social" aria-label="Follow Presence">
+      <ul>
+        <li>
+          <a href="https://x.com/PresenceWeb3" target="_blank" rel="noopener noreferrer" aria-label="Presence on X" title="X">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+              <path d="M14.234 10.162 22.977 0h-2.072l-7.591 8.824L7.251 0H.258l9.168 13.343L.258 24H2.33l8.016-9.318L16.749 24h6.993zm-2.837 3.299-.929-1.329L3.076 1.56h3.182l5.965 8.532.929 1.329 7.754 11.09h-3.182z"/>
+            </svg>
+          </a>
+        </li>
+        <li>
+          <a href="https://t.me/presencemedia" target="_blank" rel="noopener noreferrer" aria-label="Presence on Telegram" title="Telegram">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+              <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+            </svg>
+          </a>
+        </li>
+        <li>
+          <a href="/feed.xml" aria-label="Presence RSS feed" title="RSS">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true" focusable="false">
+              <circle cx="5" cy="19" r="2" fill="currentColor" stroke="none"/>
+              <path d="M4 11a9 9 0 0 1 9 9M4 4a16 16 0 0 1 16 16"/>
+            </svg>
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </div>
+  <template data-newsletter-invite>
+    <aside class="newsletter-invite" aria-label="Presence newsletter">
+      <p class="newsletter-invite__intro">Get new stories by email.</p>
+      <a class="newsletter-invite__cta" href="/newsletter/#subscribe">Subscribe</a>
+      <button class="newsletter-invite__dismiss" type="button" aria-label="Dismiss newsletter invitation"><span aria-hidden="true">&times;</span></button>
+      <form data-newsletter-subscribe hidden method="post" action="https://api.follow.it/subscription-form/V2w0UFFkM1RLNnc4YjRxR2FId1NSZnJkdWpTQjNHVnlWY0lBdzhJMmtCcytNMmFEaXN5WGR3WkpWUGpaZUpMQWYrcitCTXF1U3p4VGJMU2FMR1lHNDV3VG5tU2RvZUd5VGkxd20wSW5vcVp2MExYZm8vTUtlZzd2REFpV0JDamJ8aUFYRDNXQ0xLd3VXeDhCendaQVhaNDNvZDZIY2ZNd2NWdVBNWW92eTJVaz0=/8">
+        <label for="invite-newsletter-email">Email address</label>
+        <div class="newsletter-form-row">
+          <input type="email" name="email" id="invite-newsletter-email" placeholder="you@example.com" autocomplete="email" maxlength="254" required>
+          <button type="submit" class="btn btn--grad">Subscribe</button>
+        </div>
+        <p>Email delivery by follow.it. Unsubscribe in any email.</p>
+      </form>
+    </aside>
+  </template>
+</footer>
+
+<script src="/assets/js/reading.js?v=44d087d93b1461bc"></script>
+<script src="/assets/js/site.js?v=21b89612e90d0282"></script>
+</body>
+</html>

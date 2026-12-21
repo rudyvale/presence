@@ -2257,7 +2257,10 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2026-10-15_base-138-million-x402-payments-and-agent-attribution-a1375a43f0/preview-ec01d87aea8a.webp",
     "previewAlt": "Colored spheres roll along parallel tracks, changing direction as they fall.",
     "publishedAt": 1792022400,
-    "searchTopics": "Payments"
+    "searchTopics": "Payments",
+    "previousUrls": [
+      "/articles/2026-10-15_ai-agents-make-billions-of-crypto-payments-a1375a43f0/"
+    ]
   },
   {
     "category": "crypto",
@@ -2439,10 +2442,10 @@ window.PRESENCE_NEWS = [
     "type": "ARTICLE",
     "title": "What It Takes to Make Machine Learning Work in Biology",
     "summary": "Computational genomics pioneer Jimmy Lin explains what many machine learning-focused biotech companies and get wrong about hiring, data, and communication.",
-    "author": "Jimmy Lin",
+    "author": "Jimmy Lin & Nicole Neuman",
     "date": "2022-10-05",
     "readingTime": "12 min read",
-    "url": "/articles/2022-10-05_why-applying-machine-learning-to-biology-is-hard-but-worth-it/",
+    "url": "/articles/2022-10-05_what-it-takes-to-make-machine-learning-work-in-biology/",
     "promotable": true,
     "image": "/assets/img/articles/2022-10-05_why-applying-machine-learning-to-biology-is-hard-but-worth-it/illustration-c9affd510002.webp",
     "thumbnail": "/assets/img/articles/2022-10-05_why-applying-machine-learning-to-biology-is-hard-but-worth-it/thumbnail-c9affd510002.webp",
@@ -2451,7 +2454,15 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2022-10-05_why-applying-machine-learning-to-biology-is-hard-but-worth-it/preview-43ee7f46c457.webp",
     "previewAlt": "Two undulating chains weave into a colorful double helix.",
     "publishedAt": 1664978413,
-    "searchTopics": "AI Science"
+    "searchTopics": "AI Science",
+    "archiveSource": {
+      "name": "Future",
+      "url": "https://future.com/why-applying-machine-learning-to-biology-is-hard-but-worth-it/",
+      "title": "Why Applying Machine Learning to Biology is Hard – But Worth It"
+    },
+    "previousUrls": [
+      "/articles/2022-10-05_why-applying-machine-learning-to-biology-is-hard-but-worth-it/"
+    ]
   },
   {
     "category": "companies",
@@ -2461,7 +2472,7 @@ window.PRESENCE_NEWS = [
     "author": "Andrej Safundzic",
     "date": "2022-09-27",
     "readingTime": "11 min read",
-    "url": "/articles/2022-09-27_did-we-overeat-on-software/",
+    "url": "/articles/2022-09-27_when-more-software-stops-helping-a-company/",
     "promotable": true,
     "image": "/assets/img/articles/2022-09-27_did-we-overeat-on-software/illustration-327dd6495c67.webp",
     "thumbnail": "/assets/img/articles/2022-09-27_did-we-overeat-on-software/thumbnail-327dd6495c67.webp",
@@ -2470,7 +2481,15 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2022-09-27_did-we-overeat-on-software/preview-f326739983de.webp",
     "previewAlt": "Glowing transparent layers stack above a dark landscape.",
     "publishedAt": 1664287205,
-    "searchTopics": "Software"
+    "searchTopics": "Software",
+    "archiveSource": {
+      "name": "Future",
+      "url": "https://future.com/did-we-overeat-on-software/",
+      "title": "Did We Overeat on Software?"
+    },
+    "previousUrls": [
+      "/articles/2022-09-27_did-we-overeat-on-software/"
+    ]
   },
   {
     "category": "companies",
@@ -2480,7 +2499,7 @@ window.PRESENCE_NEWS = [
     "author": "Zach Caceres",
     "date": "2022-09-13",
     "readingTime": "6 min read",
-    "url": "/articles/2022-09-13_cities-broken-api/",
+    "url": "/articles/2022-09-13_treating-cities-like-platforms-the-case-for-better-land-use-rules/",
     "promotable": true,
     "image": "/assets/img/articles/2022-09-13_cities-broken-api/illustration-fbb5c15ab8af.webp",
     "thumbnail": "/assets/img/articles/2022-09-13_cities-broken-api/thumbnail-fbb5c15ab8af.webp",
@@ -2489,7 +2508,15 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2022-09-13_cities-broken-api/preview-4d044d236739.webp",
     "previewAlt": "Light falls between the pillars of a monumental building.",
     "publishedAt": 1663081228,
-    "searchTopics": ""
+    "searchTopics": "",
+    "archiveSource": {
+      "name": "Future",
+      "url": "https://future.com/cities-broken-api/",
+      "title": "Our Cities Have an API Problem. Startups Can Fix It."
+    },
+    "previousUrls": [
+      "/articles/2022-09-13_cities-broken-api/"
+    ]
   },
   {
     "category": "companies",
@@ -2499,7 +2526,7 @@ window.PRESENCE_NEWS = [
     "author": "Ryan Glasgow",
     "date": "2022-09-01",
     "readingTime": "13 min read",
-    "url": "/articles/2026-09-09_user-research-as-you-grow/",
+    "url": "/articles/2026-09-09_how-growing-companies-can-stay-close-to-their-users/",
     "promotable": true,
     "republishedDate": "2026-09-09",
     "image": "/assets/img/articles/2026-09-09_user-research-as-you-grow/illustration-5887ea657814.webp",
@@ -2509,7 +2536,16 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2026-09-09_user-research-as-you-grow/preview-aea29e29a655.webp",
     "previewAlt": "Radiating waves pass between figures on distant hilltops.",
     "publishedAt": 1788962409,
-    "searchTopics": ""
+    "searchTopics": "",
+    "archiveSource": {
+      "name": "Future",
+      "url": "https://future.com/user-research-as-you-grow/",
+      "title": "Research Twice, Build Once: How to Know Your Users as You Grow"
+    },
+    "previousUrls": [
+      "/articles/2022-09-01_user-research-as-you-grow/",
+      "/articles/2026-09-09_user-research-as-you-grow/"
+    ]
   },
   {
     "category": "companies",
@@ -2519,7 +2555,7 @@ window.PRESENCE_NEWS = [
     "author": "Michael Mignano",
     "date": "2022-08-31",
     "readingTime": "18 min read",
-    "url": "/articles/2022-08-31_grow-or-die-supergoals/",
+    "url": "/articles/2022-08-31_using-one-urgent-goal-to-turn-a-company-around/",
     "promotable": true,
     "thumbnail": "/assets/img/articles/2022-08-31_grow-or-die-supergoals/thumbnail-2b5404822801.webp",
     "image": "/assets/img/articles/2022-08-31_grow-or-die-supergoals/illustration-2b5404822801.webp",
@@ -2528,17 +2564,25 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2022-08-31_grow-or-die-supergoals/preview-888331918de3.webp",
     "previewAlt": "A large lens reveals a small figure on the horizon.",
     "publishedAt": 1661970166,
-    "searchTopics": ""
+    "searchTopics": "",
+    "archiveSource": {
+      "name": "Future",
+      "url": "https://future.com/grow-or-die-supergoals/",
+      "title": "Grow or Die: A Framework for Turning Your Company Around Fast"
+    },
+    "previousUrls": [
+      "/articles/2022-08-31_grow-or-die-supergoals/"
+    ]
   },
   {
     "category": "technology",
     "type": "ARTICLE",
     "title": "Synthetic Embryos: Scientific Promise and Practical Limits",
     "summary": "Caltech Professor Magda Zernicka-Goetz explains recent progress in building 'synthetic' embryos from stem cells and their applications.",
-    "author": "Magda Zernicka-Goetz",
+    "author": "Magda Zernicka-Goetz & Nicole Neuman",
     "date": "2022-08-30",
     "readingTime": "12 min read",
-    "url": "/articles/2022-08-30_what-synthetic-embryos-can-do/",
+    "url": "/articles/2022-08-30_synthetic-embryos-scientific-promise-and-practical-limits/",
     "promotable": true,
     "thumbnail": "/assets/img/articles/2022-08-30_what-synthetic-embryos-can-do/thumbnail-c733bb867a46.webp",
     "image": "/assets/img/articles/2022-08-30_what-synthetic-embryos-can-do/illustration-c733bb867a46.webp",
@@ -2547,17 +2591,25 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2022-08-30_what-synthetic-embryos-can-do/preview-00170942786e.webp",
     "previewAlt": "A tiny figure walks among towering luminous stems.",
     "publishedAt": 1661870432,
-    "searchTopics": "Science"
+    "searchTopics": "Science",
+    "archiveSource": {
+      "name": "Future",
+      "url": "https://future.com/what-synthetic-embryos-can-do/",
+      "title": "What Synthetic Embryos Can and Can’t Do, Now and in the Future"
+    },
+    "previousUrls": [
+      "/articles/2022-08-30_what-synthetic-embryos-can-do/"
+    ]
   },
   {
     "category": "companies",
     "type": "ARTICLE",
     "title": "Jason Fried on Small Teams, Short Cycles, and Building to Last",
     "summary": "The Basecamp and HEY cofounder discusses the power of short-term thinking, his framework for startup longevity, and the key thing he looks for when hiring remote.",
-    "author": "Jason Fried",
+    "author": "Jason Fried & Lauren Murrow",
     "date": "2022-08-29",
     "readingTime": "15 min read",
-    "url": "/articles/2022-08-29_jason-fried-basecamp-hey-interview/",
+    "url": "/articles/2022-08-29_jason-fried-on-small-teams-short-cycles-and-building-to-last/",
     "promotable": true,
     "thumbnail": "/assets/img/articles/2022-08-29_jason-fried-basecamp-hey-interview/thumbnail-8d1c7288fbb1.webp",
     "image": "/assets/img/articles/2022-08-29_jason-fried-basecamp-hey-interview/illustration-8d1c7288fbb1.webp",
@@ -2566,17 +2618,25 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2022-08-29_jason-fried-basecamp-hey-interview/preview-e0ad1e20baca.webp",
     "previewAlt": "Three silhouettes in contrasting colors look in the same direction.",
     "publishedAt": 1661785253,
-    "searchTopics": ""
+    "searchTopics": "",
+    "archiveSource": {
+      "name": "Future",
+      "url": "https://future.com/jason-fried-basecamp-hey-interview/",
+      "title": "Jason Fried on Why He Doesn’t Do Planning or Politics at Work"
+    },
+    "previousUrls": [
+      "/articles/2022-08-29_jason-fried-basecamp-hey-interview/"
+    ]
   },
   {
     "category": "crypto",
     "type": "ARTICLE",
     "title": "CC0 or Commercial Rights: The Choice Facing NFT Communities",
     "summary": "A Slack chat to talk about CC0, commercial rights for NFTs, and the future of intellectual property in web3.",
-    "author": "Chase Chapman & Nuzayra Haque-Shah & Austin Hurwitz",
+    "author": "Chase Chapman & Nuzayra Haque-Shah & Austin Hurwitz & Jeff Benson",
     "date": "2022-08-26",
     "readingTime": "14 min read",
-    "url": "/articles/2022-08-26_thinking-through-cc0-and-ip-for-nfts/",
+    "url": "/articles/2022-08-26_cc0-or-commercial-rights-the-choice-facing-nft-communities/",
     "promotable": true,
     "thumbnail": "/assets/img/articles/2022-08-26_thinking-through-cc0-and-ip-for-nfts/thumbnail-ccbec862c05a.webp",
     "image": "/assets/img/articles/2022-08-26_thinking-through-cc0-and-ip-for-nfts/illustration-ccbec862c05a.webp",
@@ -2585,7 +2645,15 @@ window.PRESENCE_NEWS = [
     "motionThumbnail": "/assets/img/articles/2022-08-26_thinking-through-cc0-and-ip-for-nfts/motion-thumb-ccbec862c05a.webp",
     "featuredRank": 3,
     "publishedAt": 1661526011,
-    "searchTopics": "NFTs"
+    "searchTopics": "NFTs",
+    "archiveSource": {
+      "name": "Future",
+      "url": "https://future.com/thinking-through-cc0-and-ip-for-nfts/",
+      "title": "Thinking Through CC0 and IP for NFT Communities"
+    },
+    "previousUrls": [
+      "/articles/2022-08-26_thinking-through-cc0-and-ip-for-nfts/"
+    ]
   },
   {
     "category": "companies",
@@ -2595,7 +2663,7 @@ window.PRESENCE_NEWS = [
     "author": "Chris Herd",
     "date": "2022-08-23",
     "readingTime": "5 min read",
-    "url": "/articles/2022-08-23_remote-startups-hire-top-talent/",
+    "url": "/articles/2022-08-23_why-flexible-startups-have-an-edge-in-hiring/",
     "promotable": true,
     "thumbnail": "/assets/img/articles/2022-08-23_remote-startups-hire-top-talent/thumbnail-17120c5b20a1.webp",
     "image": "/assets/img/articles/2022-08-23_remote-startups-hire-top-talent/illustration-17120c5b20a1.webp",
@@ -2604,7 +2672,15 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2022-08-23_remote-startups-hire-top-talent/preview-39c8b6bdff95.webp",
     "previewAlt": "A lone figure climbs a suspended staircase toward a bright sun.",
     "publishedAt": 1661263240,
-    "searchTopics": "Startups"
+    "searchTopics": "Startups",
+    "archiveSource": {
+      "name": "Future",
+      "url": "https://future.com/remote-startups-hire-top-talent/",
+      "title": "Remote Startups Will Win the War for Top Talent"
+    },
+    "previousUrls": [
+      "/articles/2022-08-23_remote-startups-hire-top-talent/"
+    ]
   },
   {
     "category": "technology",
@@ -2614,7 +2690,7 @@ window.PRESENCE_NEWS = [
     "author": "Josh Nicholson",
     "date": "2022-08-18",
     "readingTime": "11 min read",
-    "url": "/articles/2022-08-18_how-to-build-gpt-3-for-science/",
+    "url": "/articles/2022-08-18_what-a-gpt-3-for-scientific-research-would-require/",
     "promotable": true,
     "thumbnail": "/assets/img/articles/2022-08-18_how-to-build-gpt-3-for-science/thumbnail-0445c0aa41c7.webp",
     "image": "/assets/img/articles/2022-08-18_how-to-build-gpt-3-for-science/illustration-0445c0aa41c7.webp",
@@ -2623,7 +2699,15 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2022-08-18_how-to-build-gpt-3-for-science/preview-d81fab77e333.webp",
     "previewAlt": "A glowing idea takes shape in a translucent light bulb.",
     "publishedAt": 1660834800,
-    "searchTopics": "OpenAI AI Science"
+    "searchTopics": "OpenAI AI Science",
+    "archiveSource": {
+      "name": "Future",
+      "url": "https://future.com/how-to-build-gpt-3-for-science/",
+      "title": "How to Build a GPT-3 for Science"
+    },
+    "previousUrls": [
+      "/articles/2022-08-18_how-to-build-gpt-3-for-science/"
+    ]
   },
   {
     "category": "technology",
@@ -2633,7 +2717,7 @@ window.PRESENCE_NEWS = [
     "author": "Jason Feifer",
     "date": "2022-08-17",
     "readingTime": "6 min read",
-    "url": "/articles/2022-08-17_cycle-of-tech-panics-build-for-tomorrow/",
+    "url": "/articles/2022-08-17_why-technology-panics-repeat-and-how-to-move-past-them/",
     "promotable": true,
     "thumbnail": "/assets/img/articles/2022-08-17_cycle-of-tech-panics-build-for-tomorrow/thumbnail-8709515b488b.webp",
     "image": "/assets/img/articles/2022-08-17_cycle-of-tech-panics-build-for-tomorrow/illustration-8709515b488b.webp",
@@ -2642,7 +2726,15 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2022-08-17_cycle-of-tech-panics-build-for-tomorrow/preview-05d937944b21.webp",
     "previewAlt": "A lone figure shelters falling luminous droplets under an umbrella.",
     "publishedAt": 1660744814,
-    "searchTopics": ""
+    "searchTopics": "",
+    "archiveSource": {
+      "name": "Future",
+      "url": "https://future.com/cycle-of-tech-panics-build-for-tomorrow/",
+      "title": "Tech Fear-Mongering Isn’t New—But It’s Time to Break the Cycle"
+    },
+    "previousUrls": [
+      "/articles/2022-08-17_cycle-of-tech-panics-build-for-tomorrow/"
+    ]
   },
   {
     "category": "crypto",
@@ -2652,7 +2744,7 @@ window.PRESENCE_NEWS = [
     "author": "Jon Radoff",
     "date": "2022-08-12",
     "readingTime": "13 min read",
-    "url": "/articles/2022-08-12_unbundling-digital-identity-unlocks-new-ways-to-play-and-build/",
+    "url": "/articles/2022-08-12_avatars-wallets-and-the-many-parts-of-digital-identity/",
     "promotable": true,
     "thumbnail": "/assets/img/articles/2022-08-12_unbundling-digital-identity-unlocks-new-ways-to-play-and-build/thumbnail-d91b108fbc76.webp",
     "image": "/assets/img/articles/2022-08-12_unbundling-digital-identity-unlocks-new-ways-to-play-and-build/illustration-d91b108fbc76.webp",
@@ -2661,17 +2753,25 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2022-08-12_unbundling-digital-identity-unlocks-new-ways-to-play-and-build/preview-faec3bfba2c2.webp",
     "previewAlt": "A floating blue shape with two glowing eyes against a red sky.",
     "publishedAt": 1660316442,
-    "searchTopics": ""
+    "searchTopics": "",
+    "archiveSource": {
+      "name": "Future",
+      "url": "https://future.com/unbundling-digital-identity-unlocks-new-ways-to-play-and-build/",
+      "title": "Unbundling Digital Identity Unlocks New Ways to Play and Build"
+    },
+    "previousUrls": [
+      "/articles/2022-08-12_unbundling-digital-identity-unlocks-new-ways-to-play-and-build/"
+    ]
   },
   {
     "category": "technology",
     "type": "ARTICLE",
     "title": "Commerce Beyond the Storefront: The Headless Approach",
     "summary": "Commercetools CEO Dirk Hoerig explains headless commerce and microservices, and why we'll see innovation in AR, in-car, and B2B commerce.",
-    "author": "Dirk Hoerig",
+    "author": "Dirk Hoerig & Derrick Harris",
     "date": "2022-08-11",
     "readingTime": "13 min read",
-    "url": "/articles/2022-08-11_headless-commerce-change-how-we-buy/",
+    "url": "/articles/2022-08-11_commerce-beyond-the-storefront-the-headless-approach/",
     "promotable": true,
     "thumbnail": "/assets/img/articles/2022-08-11_headless-commerce-change-how-we-buy/thumbnail-e871ad4c9249.webp",
     "image": "/assets/img/articles/2022-08-11_headless-commerce-change-how-we-buy/illustration-e871ad4c9249.webp",
@@ -2680,7 +2780,15 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2022-08-11_headless-commerce-change-how-we-buy/preview-c2f29c2b8e8b.webp",
     "previewAlt": "Luminous doorways recede into the distance in front of a traveler.",
     "publishedAt": 1660226444,
-    "searchTopics": ""
+    "searchTopics": "",
+    "archiveSource": {
+      "name": "Future",
+      "url": "https://future.com/headless-commerce-change-how-we-buy/",
+      "title": "How Headless Commerce Will Change How and Where We Buy"
+    },
+    "previousUrls": [
+      "/articles/2022-08-11_headless-commerce-change-how-we-buy/"
+    ]
   },
   {
     "category": "technology",
@@ -2690,7 +2798,7 @@ window.PRESENCE_NEWS = [
     "author": "Ben Stokes",
     "date": "2022-08-09",
     "readingTime": "9 min read",
-    "url": "/articles/2022-08-09_developers-side-projects/",
+    "url": "/articles/2022-08-09_small-bets-new-skills-the-appeal-of-developer-side-projects/",
     "promotable": true,
     "thumbnail": "/assets/img/articles/2022-08-09_developers-side-projects/thumbnail-718f284b2118.webp",
     "image": "/assets/img/articles/2022-08-09_developers-side-projects/illustration-718f284b2118.webp",
@@ -2699,7 +2807,15 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2022-08-09_developers-side-projects/preview-1ad224f3cab0.webp",
     "previewAlt": "A silhouette and its reflection meet over the surface of the water.",
     "publishedAt": 1660053643,
-    "searchTopics": "Software"
+    "searchTopics": "Software",
+    "archiveSource": {
+      "name": "Future",
+      "url": "https://future.com/developers-side-projects/",
+      "title": "Why Developers Are Building So Many Side Projects"
+    },
+    "previousUrls": [
+      "/articles/2022-08-09_developers-side-projects/"
+    ]
   },
   {
     "category": "technology",
@@ -2709,7 +2825,7 @@ window.PRESENCE_NEWS = [
     "author": "Patrick Mineault",
     "date": "2022-08-04",
     "readingTime": "18 min read",
-    "url": "/articles/2022-08-04_applications-ai-models-of-the-brain-aka-neuroai/",
+    "url": "/articles/2022-08-04_modeling-the-brain-to-predict-what-people-see-and-hear/",
     "promotable": true,
     "thumbnail": "/assets/img/articles/2022-08-04_applications-ai-models-of-the-brain-aka-neuroai/thumbnail-38da85736229.webp",
     "image": "/assets/img/articles/2022-08-04_applications-ai-models-of-the-brain-aka-neuroai/illustration-38da85736229.webp",
@@ -2718,7 +2834,15 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2022-08-04_applications-ai-models-of-the-brain-aka-neuroai/preview-dc1023763abb.webp",
     "previewAlt": "An illuminated constellation extends from a face in profile.",
     "publishedAt": 1659625219,
-    "searchTopics": "AI Science"
+    "searchTopics": "AI Science",
+    "archiveSource": {
+      "name": "Future",
+      "url": "https://future.com/applications-ai-models-of-the-brain-aka-neuroai/",
+      "title": "AI’s Next Frontier: Brains on Demand"
+    },
+    "previousUrls": [
+      "/articles/2022-08-04_applications-ai-models-of-the-brain-aka-neuroai/"
+    ]
   },
   {
     "category": "technology",
@@ -2728,7 +2852,7 @@ window.PRESENCE_NEWS = [
     "author": "Chris Tweten",
     "date": "2022-08-03",
     "readingTime": "9 min read",
-    "url": "/articles/2022-08-03_will-gpt-3-ai-change-seo/",
+    "url": "/articles/2022-08-03_ai-generated-copy-and-the-changing-work-of-seo/",
     "promotable": true,
     "thumbnail": "/assets/img/articles/2022-08-03_will-gpt-3-ai-change-seo/thumbnail-751aea8aaf0c.webp",
     "image": "/assets/img/articles/2022-08-03_will-gpt-3-ai-change-seo/illustration-751aea8aaf0c.webp",
@@ -2737,17 +2861,25 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2022-08-03_will-gpt-3-ai-change-seo/preview-4e605fab80d6.webp",
     "previewAlt": "A profile speaks through a cone of light.",
     "publishedAt": 1659538854,
-    "searchTopics": "AI OpenAI"
+    "searchTopics": "AI OpenAI",
+    "archiveSource": {
+      "name": "Future",
+      "url": "https://future.com/will-gpt-3-ai-change-seo/",
+      "title": "How AI Copywriters Are Changing SEO"
+    },
+    "previousUrls": [
+      "/articles/2022-08-03_will-gpt-3-ai-change-seo/"
+    ]
   },
   {
     "category": "technology",
     "type": "ARTICLE",
     "title": "Sam Lambert on Cloud-Prem Databases and Engineering Leadership",
     "summary": "Sam Lambert is CEO of PlanetScale, a MySQL-compatiable serverless database provider. Prior to joining PlanetScale (then as chief product officer), he was VP of engineering at GitHub. In this interview, Lambert…",
-    "author": "Sam Lambert",
+    "author": "Sam Lambert & Derrick Harris",
     "date": "2022-08-02",
     "readingTime": "15 min read",
-    "url": "/articles/2022-08-02_planetscale-cloud-prem-engineering-management/",
+    "url": "/articles/2022-08-02_sam-lambert-on-cloud-prem-databases-and-engineering-leadership/",
     "promotable": true,
     "thumbnail": "/assets/img/articles/2022-08-02_planetscale-cloud-prem-engineering-management/thumbnail-13c59969fda3.webp",
     "image": "/assets/img/articles/2022-08-02_planetscale-cloud-prem-engineering-management/illustration-13c59969fda3.webp",
@@ -2756,17 +2888,25 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2022-08-02_planetscale-cloud-prem-engineering-management/preview-9f0c97326f79.webp",
     "previewAlt": "Cascades of glowing dots descend from a cloud.",
     "publishedAt": 1659448801,
-    "searchTopics": "Software"
+    "searchTopics": "Software",
+    "archiveSource": {
+      "name": "Future",
+      "url": "https://future.com/planetscale-cloud-prem-engineering-management/",
+      "title": "PlanetScale CEO on Cloud-Prem and Climbing the Engineering Ladder"
+    },
+    "previousUrls": [
+      "/articles/2022-08-02_planetscale-cloud-prem-engineering-management/"
+    ]
   },
   {
     "category": "crypto",
     "type": "ARTICLE",
     "title": "Ethereum After the Merge: Scaling, Statelessness, and the Road Ahead",
     "summary": "Danny Ryan details the path forward for scalability, explains the possibility of stateless Ethereum, and shares lessons learned from testing.",
-    "author": "Danny Ryan",
+    "author": "Danny Ryan & Jeff Benson",
     "date": "2022-07-27",
     "readingTime": "13 min read",
-    "url": "/articles/2022-07-27_how-the-merge-will-impact-future-ethereum-upgrades/",
+    "url": "/articles/2022-07-27_ethereum-after-the-merge-scaling-statelessness-and-the-road-ahead/",
     "promotable": true,
     "thumbnail": "/assets/img/articles/2022-07-27_how-the-merge-will-impact-future-ethereum-upgrades/thumbnail-3bd7da0a8eff.webp",
     "image": "/assets/img/articles/2022-07-27_how-the-merge-will-impact-future-ethereum-upgrades/illustration-3bd7da0a8eff.webp",
@@ -2775,17 +2915,25 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2022-07-27_how-the-merge-will-impact-future-ethereum-upgrades/preview-4ba531031420.webp",
     "previewAlt": "Bright bodies orbit a sphere on intersecting paths.",
     "publishedAt": 1658935908,
-    "searchTopics": "Ethereum"
+    "searchTopics": "Ethereum",
+    "archiveSource": {
+      "name": "Future",
+      "url": "https://future.com/how-the-merge-will-impact-future-ethereum-upgrades/",
+      "title": "What’s After Proof of Stake for Ethereum?"
+    },
+    "previousUrls": [
+      "/articles/2022-07-27_how-the-merge-will-impact-future-ethereum-upgrades/"
+    ]
   },
   {
     "category": "crypto",
     "type": "ARTICLE",
     "title": "Danny Ryan on Ethereum’s Transition to Proof of Stake",
     "summary": "The Ethereum Foundation's Danny Ryan discusses how the Merge will increase security and explains how proof of stake impacts developers.",
-    "author": "Danny Ryan",
+    "author": "Danny Ryan & Jeff Benson",
     "date": "2022-07-27",
     "readingTime": "15 min read",
-    "url": "/articles/2022-07-27_what-the-merge-means-for-ethereum-with-danny-ryan/",
+    "url": "/articles/2022-07-27_danny-ryan-on-ethereums-transition-to-proof-of-stake/",
     "promotable": true,
     "thumbnail": "/assets/img/articles/2022-07-27_what-the-merge-means-for-ethereum-with-danny-ryan/thumbnail-7afcf97a1a30.webp",
     "image": "/assets/img/articles/2022-07-27_what-the-merge-means-for-ethereum-with-danny-ryan/illustration-7afcf97a1a30.webp",
@@ -2794,17 +2942,25 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2022-07-27_what-the-merge-means-for-ethereum-with-danny-ryan/preview-beeb2f9c89ad.webp",
     "previewAlt": "A green shoot unfurls between colorful hills.",
     "publishedAt": 1658935018,
-    "searchTopics": "Ethereum Security Software"
+    "searchTopics": "Ethereum Security Software",
+    "archiveSource": {
+      "name": "Future",
+      "url": "https://future.com/what-the-merge-means-for-ethereum-with-danny-ryan/",
+      "title": "What the Merge Means for Ethereum"
+    },
+    "previousUrls": [
+      "/articles/2022-07-27_what-the-merge-means-for-ethereum-with-danny-ryan/"
+    ]
   },
   {
     "category": "companies",
     "type": "ARTICLE",
     "title": "Thomas Graf on Cilium and Networking for Kubernetes",
     "summary": "Isovalent co-founder and Cilium creator Thomas Graf discusses the state of cloud native networking and where the future of enterprise Kubernetes lies.",
-    "author": "Thomas Graf",
+    "author": "Thomas Graf & Derrick Harris",
     "date": "2022-07-26",
     "readingTime": "13 min read",
-    "url": "/articles/2022-07-26_kubernetes-networking-and-finding-the-vmware-of-cloud-native/",
+    "url": "/articles/2022-07-26_thomas-graf-on-cilium-and-networking-for-kubernetes/",
     "promotable": true,
     "thumbnail": "/assets/img/articles/2022-07-26_kubernetes-networking-and-finding-the-vmware-of-cloud-native/thumbnail-b02a5c50f2f1.webp",
     "image": "/assets/img/articles/2022-07-26_kubernetes-networking-and-finding-the-vmware-of-cloud-native/illustration-b02a5c50f2f1.webp",
@@ -2813,17 +2969,25 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2022-07-26_kubernetes-networking-and-finding-the-vmware-of-cloud-native/preview-49bc111e26f9.webp",
     "previewAlt": "A ribbon of light links two distant towers.",
     "publishedAt": 1658844004,
-    "searchTopics": ""
+    "searchTopics": "",
+    "archiveSource": {
+      "name": "Future",
+      "url": "https://future.com/kubernetes-networking-and-finding-the-vmware-of-cloud-native/",
+      "title": "Cilium, Service Meshes, and the Future of Enterprise Networking"
+    },
+    "previousUrls": [
+      "/articles/2022-07-26_kubernetes-networking-and-finding-the-vmware-of-cloud-native/"
+    ]
   },
   {
     "category": "technology",
     "type": "ARTICLE",
     "title": "How Deep Learning Became Accessible to Domain Specialists",
     "summary": "Jeremy Howard of fast.ai discusses the impacts of deep learning and AI now being accessible to people without PhDs in those spaces.",
-    "author": "Jeremy Howard",
+    "author": "Jeremy Howard & Derrick Harris",
     "date": "2022-07-21",
     "readingTime": "17 min read",
-    "url": "/articles/2022-07-21_the-rise-of-domain-experts-in-deep-learning/",
+    "url": "/articles/2022-07-21_how-deep-learning-became-accessible-to-domain-specialists/",
     "promotable": true,
     "thumbnail": "/assets/img/articles/2022-07-21_the-rise-of-domain-experts-in-deep-learning/thumbnail-98fc0b0a7f52.webp",
     "image": "/assets/img/articles/2022-07-21_the-rise-of-domain-experts-in-deep-learning/illustration-98fc0b0a7f52.webp",
@@ -2832,7 +2996,15 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2022-07-21_the-rise-of-domain-experts-in-deep-learning/preview-e1c2a124c75a.webp",
     "previewAlt": "A luminous chip hovers above a patterned field.",
     "publishedAt": 1658412043,
-    "searchTopics": "AI"
+    "searchTopics": "AI",
+    "archiveSource": {
+      "name": "Future",
+      "url": "https://future.com/the-rise-of-domain-experts-in-deep-learning/",
+      "title": "The Rise of Domain Experts in Deep Learning"
+    },
+    "previousUrls": [
+      "/articles/2022-07-21_the-rise-of-domain-experts-in-deep-learning/"
+    ]
   },
   {
     "category": "companies",
@@ -2842,7 +3014,7 @@ window.PRESENCE_NEWS = [
     "author": "Justine Moore & John Koelliker",
     "date": "2022-07-18",
     "readingTime": "9 min read",
-    "url": "/articles/2022-07-18_when-where-how-to-expand-marketplace-businesses/",
+    "url": "/articles/2022-07-18_how-marketplace-operators-decide-when-and-where-to-expand/",
     "promotable": true,
     "thumbnail": "/assets/img/articles/2022-07-18_when-where-how-to-expand-marketplace-businesses/thumbnail-725733432279.webp",
     "image": "/assets/img/articles/2022-07-18_when-where-how-to-expand-marketplace-businesses/illustration-725733432279.webp",
@@ -2851,7 +3023,15 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2022-07-18_when-where-how-to-expand-marketplace-businesses/preview-5b6a63989e38.webp",
     "previewAlt": "A traveler stands at the opening between tall geometric walls.",
     "publishedAt": 1658156428,
-    "searchTopics": ""
+    "searchTopics": "",
+    "archiveSource": {
+      "name": "Future",
+      "url": "https://future.com/when-where-how-to-expand-marketplace-businesses/",
+      "title": "When to Expand Your Marketplace Business, According to 14 Operators"
+    },
+    "previousUrls": [
+      "/articles/2022-07-18_when-where-how-to-expand-marketplace-businesses/"
+    ]
   },
   {
     "category": "crypto",
@@ -2861,7 +3041,7 @@ window.PRESENCE_NEWS = [
     "author": "Elena Burger",
     "date": "2022-07-15",
     "readingTime": "10 min read",
-    "url": "/articles/2022-07-15_info-diet-a16z-crypto-elena-burger/",
+    "url": "/articles/2022-07-15_inside-elena-burgers-reading-and-media-routine/",
     "promotable": true,
     "thumbnail": "/assets/img/articles/2022-07-15_info-diet-a16z-crypto-elena-burger/thumbnail-1ce396289007.webp",
     "image": "/assets/img/articles/2022-07-15_info-diet-a16z-crypto-elena-burger/illustration-1ce396289007.webp",
@@ -2870,7 +3050,15 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2022-07-15_info-diet-a16z-crypto-elena-burger/preview-bd7e503d698c.webp",
     "previewAlt": "A reader leans over the brightly lit pages of a book.",
     "publishedAt": 1657876124,
-    "searchTopics": "Creators"
+    "searchTopics": "Creators",
+    "archiveSource": {
+      "name": "Future",
+      "url": "https://future.com/info-diet-a16z-crypto-elena-burger/",
+      "title": "Info Diet: a16z Crypto’s Elena Burger"
+    },
+    "previousUrls": [
+      "/articles/2022-07-15_info-diet-a16z-crypto-elena-burger/"
+    ]
   },
   {
     "category": "companies",
@@ -2880,7 +3068,7 @@ window.PRESENCE_NEWS = [
     "author": "Vassilis Tziokas",
     "date": "2022-07-12",
     "readingTime": "11 min read",
-    "url": "/articles/2022-07-12_sales-enablement-the-underrated-cog-of-enterprise-commercial-engines/",
+    "url": "/articles/2022-07-12_the-people-processes-and-tools-behind-effective-sales-teams/",
     "promotable": true,
     "thumbnail": "/assets/img/articles/2022-07-12_sales-enablement-the-underrated-cog-of-enterprise-commercial-engines/thumbnail-25216227e630.webp",
     "image": "/assets/img/articles/2022-07-12_sales-enablement-the-underrated-cog-of-enterprise-commercial-engines/illustration-25216227e630.webp",
@@ -2889,17 +3077,25 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2022-07-12_sales-enablement-the-underrated-cog-of-enterprise-commercial-engines/preview-f2824e11f94e.webp",
     "previewAlt": "Three silhouettes in contrasting colors look in the same direction.",
     "publishedAt": 1657634412,
-    "searchTopics": ""
+    "searchTopics": "",
+    "archiveSource": {
+      "name": "Future",
+      "url": "https://future.com/sales-enablement-the-underrated-cog-of-enterprise-commercial-engines/",
+      "title": "Sales Enablement: The Underrated Cog of Enterprise Commercial Engines"
+    },
+    "previousUrls": [
+      "/articles/2022-07-12_sales-enablement-the-underrated-cog-of-enterprise-commercial-engines/"
+    ]
   },
   {
     "category": "crypto",
     "type": "ARTICLE",
     "title": "DeSci in the First Half of 2022: Research Meets Web3",
     "summary": "The first half of 2022 saw momentum gains for a movement at the intersection of web3 and science: decentralized science (DeSci).",
-    "author": "Presence Editorial",
+    "author": "Future Editorial",
     "date": "2022-06-30",
     "readingTime": "2 min read",
-    "url": "/articles/2022-06-30_first-half-2022-web3-decentralized-science-desci/",
+    "url": "/articles/2022-06-30_desci-in-the-first-half-of-2022-research-meets-web3/",
     "promotable": true,
     "thumbnail": "/assets/img/articles/2022-06-30_first-half-2022-web3-decentralized-science-desci/thumbnail-dccfe9296a63.webp",
     "image": "/assets/img/articles/2022-06-30_first-half-2022-web3-decentralized-science-desci/illustration-dccfe9296a63.webp",
@@ -2908,17 +3104,25 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2022-06-30_first-half-2022-web3-decentralized-science-desci/preview-5ab555a50968.webp",
     "previewAlt": "Two undulating chains weave into a colorful double helix.",
     "publishedAt": 1656601255,
-    "searchTopics": "Science Governance"
+    "searchTopics": "Science Governance",
+    "archiveSource": {
+      "name": "Future",
+      "url": "https://future.com/first-half-2022-web3-decentralized-science-desci/",
+      "title": "Mid-year Recap: Web3 x Science Movement Gains Momentum"
+    },
+    "previousUrls": [
+      "/articles/2022-06-30_first-half-2022-web3-decentralized-science-desci/"
+    ]
   },
   {
     "category": "crypto",
     "type": "ARTICLE",
     "title": "Seven Crypto and Web3 Ideas From the First Half of 2022",
     "summary": "Seven pieces that cover some of the big ideas, movements, and research areas in crypto and web3 over the last several months.",
-    "author": "Presence Editorial",
+    "author": "Future Editorial",
     "date": "2022-06-29",
     "readingTime": "4 min read",
-    "url": "/articles/2022-06-29_crypto-web3-so-far-in-2022/",
+    "url": "/articles/2022-06-29_seven-crypto-and-web3-ideas-from-the-first-half-of-2022/",
     "promotable": true,
     "thumbnail": "/assets/img/articles/2022-06-29_crypto-web3-so-far-in-2022/thumbnail-394569b6da73.webp",
     "image": "/assets/img/articles/2022-06-29_crypto-web3-so-far-in-2022/illustration-394569b6da73.webp",
@@ -2927,17 +3131,25 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2022-06-29_crypto-web3-so-far-in-2022/preview-a359e75ede61.webp",
     "previewAlt": "A glowing idea takes shape in a translucent light bulb.",
     "publishedAt": 1656514850,
-    "searchTopics": ""
+    "searchTopics": "",
+    "archiveSource": {
+      "name": "Future",
+      "url": "https://future.com/crypto-web3-so-far-in-2022/",
+      "title": "Crypto/Web3 So Far in 2022"
+    },
+    "previousUrls": [
+      "/articles/2022-06-29_crypto-web3-so-far-in-2022/"
+    ]
   },
   {
     "category": "technology",
     "type": "ARTICLE",
     "title": "AI in Early 2022: Bigger Models and Practical Applications",
     "summary": "A recap of artificial intelligence and machine learning coverage so far in 2022, as well as the biggest advances in AI/ML research.",
-    "author": "Presence Editorial",
+    "author": "Future Editorial",
     "date": "2022-06-27",
     "readingTime": "3 min read",
-    "url": "/articles/2022-06-27_the-year-in-ai-so-far-massive-models-and-how-to-use-them/",
+    "url": "/articles/2022-06-27_ai-in-early-2022-bigger-models-and-practical-applications/",
     "promotable": true,
     "thumbnail": "/assets/img/articles/2022-06-27_the-year-in-ai-so-far-massive-models-and-how-to-use-them/thumbnail-d3fd107e67cc.webp",
     "image": "/assets/img/articles/2022-06-27_the-year-in-ai-so-far-massive-models-and-how-to-use-them/illustration-d3fd107e67cc.webp",
@@ -2946,7 +3158,15 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2022-06-27_the-year-in-ai-so-far-massive-models-and-how-to-use-them/preview-82bc0cb00fa2.webp",
     "previewAlt": "Glowing transparent layers stack above a dark landscape.",
     "publishedAt": 1656338419,
-    "searchTopics": "AI"
+    "searchTopics": "AI",
+    "archiveSource": {
+      "name": "Future",
+      "url": "https://future.com/the-year-in-ai-so-far-massive-models-and-how-to-use-them/",
+      "title": "The Year in AI So Far: Massive Models and How to Use Them"
+    },
+    "previousUrls": [
+      "/articles/2022-06-27_the-year-in-ai-so-far-massive-models-and-how-to-use-them/"
+    ]
   },
   {
     "category": "technology",
@@ -2956,7 +3176,7 @@ window.PRESENCE_NEWS = [
     "author": "Thomas Dimson",
     "date": "2022-06-24",
     "readingTime": "14 min read",
-    "url": "/articles/2022-06-24_forget-open-source-algorithms-focus-on-experiments-instead/",
+    "url": "/articles/2022-06-24_recommendation-systems-need-experiments-not-just-open-code/",
     "promotable": true,
     "thumbnail": "/assets/img/articles/2022-06-24_forget-open-source-algorithms-focus-on-experiments-instead/thumbnail-a6feaf31edf5.webp",
     "image": "/assets/img/articles/2022-06-24_forget-open-source-algorithms-focus-on-experiments-instead/illustration-a6feaf31edf5.webp",
@@ -2965,17 +3185,25 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2022-06-24_forget-open-source-algorithms-focus-on-experiments-instead/preview-fad16db65120.webp",
     "previewAlt": "A large lens reveals a small figure on the horizon.",
     "publishedAt": 1656087468,
-    "searchTopics": ""
+    "searchTopics": "",
+    "archiveSource": {
+      "name": "Future",
+      "url": "https://future.com/forget-open-source-algorithms-focus-on-experiments-instead/",
+      "title": "How Recommendation Algorithms Actually Work"
+    },
+    "previousUrls": [
+      "/articles/2022-06-24_forget-open-source-algorithms-focus-on-experiments-instead/"
+    ]
   },
   {
     "category": "technology",
     "type": "ARTICLE",
     "title": "Daphne Koller on the Ingredients for Another AlphaFold Breakthrough",
     "summary": "AI expert Daphne Koller of insitro identifies what we'll need for future AlphaFold-level successes and explains why some fail the academia-to-biotech transition.",
-    "author": "Daphne Koller",
+    "author": "Daphne Koller & Nicole Neuman",
     "date": "2022-06-22",
     "readingTime": "14 min read",
-    "url": "/articles/2022-06-22_koller-insitro-drug-discovery-ai-alphafold/",
+    "url": "/articles/2022-06-22_daphne-koller-on-the-ingredients-for-another-alphafold-breakthrough/",
     "promotable": true,
     "thumbnail": "/assets/img/articles/2022-06-22_koller-insitro-drug-discovery-ai-alphafold/thumbnail-13679ffc5767.webp",
     "image": "/assets/img/articles/2022-06-22_koller-insitro-drug-discovery-ai-alphafold/illustration-13679ffc5767.webp",
@@ -2984,7 +3212,15 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2022-06-22_koller-insitro-drug-discovery-ai-alphafold/preview-9cd13572f17f.webp",
     "previewAlt": "Bright bodies orbit a sphere on intersecting paths.",
     "publishedAt": 1655931034,
-    "searchTopics": "AI Science"
+    "searchTopics": "AI Science",
+    "archiveSource": {
+      "name": "Future",
+      "url": "https://future.com/koller-insitro-drug-discovery-ai-alphafold/",
+      "title": "insitro CEO Daphne Koller on what we'll need for the next AlphaFold"
+    },
+    "previousUrls": [
+      "/articles/2022-06-22_koller-insitro-drug-discovery-ai-alphafold/"
+    ]
   },
   {
     "category": "crypto",
@@ -2994,7 +3230,7 @@ window.PRESENCE_NEWS = [
     "author": "Peter Yang",
     "date": "2022-06-16",
     "readingTime": "7 min read",
-    "url": "/articles/2022-06-16_a-practical-guide-to-nft-memberships-for-creators/",
+    "url": "/articles/2022-06-16_building-a-membership-business-with-nfts/",
     "promotable": true,
     "thumbnail": "/assets/img/articles/2022-06-16_a-practical-guide-to-nft-memberships-for-creators/thumbnail-2369aa74ce41.webp",
     "image": "/assets/img/articles/2022-06-16_a-practical-guide-to-nft-memberships-for-creators/illustration-2369aa74ce41.webp",
@@ -3003,17 +3239,25 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2022-06-16_a-practical-guide-to-nft-memberships-for-creators/preview-59349fb3fad2.webp",
     "previewAlt": "Luminous doorways recede into the distance in front of a traveler.",
     "publishedAt": 1655391193,
-    "searchTopics": "NFTs"
+    "searchTopics": "NFTs",
+    "archiveSource": {
+      "name": "Future",
+      "url": "https://future.com/a-practical-guide-to-nft-memberships-for-creators/",
+      "title": "A Practical Guide to NFT Memberships for Creators"
+    },
+    "previousUrls": [
+      "/articles/2022-06-16_a-practical-guide-to-nft-memberships-for-creators/"
+    ]
   },
   {
     "category": "companies",
     "type": "ARTICLE",
     "title": "Microalgae and the Search for Cleaner Manufacturing",
     "summary": "An interview with Provectus Algae CEO Nusqe Spanton about starting a synbio company, using microalgae as a platform, bioprospecting and more.",
-    "author": "Nusqe Spanton",
+    "author": "Nusqe Spanton & Nicole Neuman",
     "date": "2022-06-10",
     "readingTime": "13 min read",
-    "url": "/articles/2022-06-10_synbio-algae-carbon-neutral-biomanufacturing/",
+    "url": "/articles/2022-06-10_microalgae-and-the-search-for-cleaner-manufacturing/",
     "promotable": true,
     "thumbnail": "/assets/img/articles/2022-06-10_synbio-algae-carbon-neutral-biomanufacturing/thumbnail-bbd33cb65fa5.webp",
     "image": "/assets/img/articles/2022-06-10_synbio-algae-carbon-neutral-biomanufacturing/illustration-bbd33cb65fa5.webp",
@@ -3022,17 +3266,25 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2022-06-10_synbio-algae-carbon-neutral-biomanufacturing/preview-bbd760ceedf9.webp",
     "previewAlt": "A tiny figure walks among towering luminous stems.",
     "publishedAt": 1654887172,
-    "searchTopics": ""
+    "searchTopics": "",
+    "archiveSource": {
+      "name": "Future",
+      "url": "https://future.com/synbio-algae-carbon-neutral-biomanufacturing/",
+      "title": "Can Synthetic Biology and Pond Scum Deliver Carbon-Neutral Manufacturing?"
+    },
+    "previousUrls": [
+      "/articles/2022-06-10_synbio-algae-carbon-neutral-biomanufacturing/"
+    ]
   },
   {
     "category": "technology",
     "type": "ARTICLE",
     "title": "Protecting the Dependencies Behind Modern Software",
     "summary": "Chainguard's Kim Lewandowski explains why secure software supply chains are all the rage right now, and why open source is a double-edged security sword.",
-    "author": "Kim Lewandowski",
+    "author": "Kim Lewandowski & Derrick Harris",
     "date": "2022-06-09",
     "readingTime": "14 min read",
-    "url": "/articles/2022-06-09_securing-the-software-supply-chain/",
+    "url": "/articles/2022-06-09_protecting-the-dependencies-behind-modern-software/",
     "promotable": true,
     "thumbnail": "/assets/img/articles/2022-06-09_securing-the-software-supply-chain/thumbnail-53280b786580.webp",
     "image": "/assets/img/articles/2022-06-09_securing-the-software-supply-chain/illustration-53280b786580.webp",
@@ -3041,7 +3293,15 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2022-06-09_securing-the-software-supply-chain/preview-c04b3780a039.webp",
     "previewAlt": "Light pours through a giant keyhole in front of a small figure.",
     "publishedAt": 1654792227,
-    "searchTopics": "Software Security"
+    "searchTopics": "Software Security",
+    "archiveSource": {
+      "name": "Future",
+      "url": "https://future.com/securing-the-software-supply-chain/",
+      "title": "Why the Software Supply Chain Needs More Security"
+    },
+    "previousUrls": [
+      "/articles/2022-06-09_securing-the-software-supply-chain/"
+    ]
   },
   {
     "category": "companies",
@@ -3051,7 +3311,7 @@ window.PRESENCE_NEWS = [
     "author": "Michelle Kennedy",
     "date": "2022-06-03",
     "readingTime": "6 min read",
-    "url": "/articles/2022-06-03_info-diet-peanut-ceo-michelle-kennedy/",
+    "url": "/articles/2022-06-03_what-michelle-kennedy-reads-to-build-and-unwind/",
     "promotable": true,
     "thumbnail": "/assets/img/articles/2022-06-03_info-diet-peanut-ceo-michelle-kennedy/thumbnail-82cc8a05d753.webp",
     "image": "/assets/img/articles/2022-06-03_info-diet-peanut-ceo-michelle-kennedy/illustration-82cc8a05d753.webp",
@@ -3060,7 +3320,15 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2022-06-03_info-diet-peanut-ceo-michelle-kennedy/preview-d32ca19d939a.webp",
     "previewAlt": "A reader walks across the pages of a vast open book.",
     "publishedAt": 1654267979,
-    "searchTopics": ""
+    "searchTopics": "",
+    "archiveSource": {
+      "name": "Future",
+      "url": "https://future.com/info-diet-peanut-ceo-michelle-kennedy/",
+      "title": "Info Diet: Peanut CEO Michelle Kennedy"
+    },
+    "previousUrls": [
+      "/articles/2022-06-03_info-diet-peanut-ceo-michelle-kennedy/"
+    ]
   },
   {
     "category": "companies",
@@ -3070,7 +3338,7 @@ window.PRESENCE_NEWS = [
     "author": "Jeff Decker",
     "date": "2022-06-03",
     "readingTime": "13 min read",
-    "url": "/articles/2022-06-03_the-iron-man-model-startups-military/",
+    "url": "/articles/2022-06-03_how-defense-startups-can-build-a-working-relationship-with-the-pentagon/",
     "promotable": true,
     "thumbnail": "/assets/img/articles/2022-06-03_the-iron-man-model-startups-military/thumbnail-91d06810e18c.webp",
     "image": "/assets/img/articles/2022-06-03_the-iron-man-model-startups-military/illustration-91d06810e18c.webp",
@@ -3079,7 +3347,15 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2022-06-03_the-iron-man-model-startups-military/preview-27df761b4e53.webp",
     "previewAlt": "A figure crosses a narrow bridge between two steep cliffs.",
     "publishedAt": 1654264859,
-    "searchTopics": "Startups"
+    "searchTopics": "Startups",
+    "archiveSource": {
+      "name": "Future",
+      "url": "https://future.com/the-iron-man-model-startups-military/",
+      "title": "The Iron Man Model: How Startups and the Military Can Work Together"
+    },
+    "previousUrls": [
+      "/articles/2022-06-03_the-iron-man-model-startups-military/"
+    ]
   },
   {
     "category": "technology",
@@ -3089,7 +3365,7 @@ window.PRESENCE_NEWS = [
     "author": "Beena Ammanath",
     "date": "2022-05-27",
     "readingTime": "9 min read",
-    "url": "/articles/2022-05-27_7-techniques-for-building-reliable-ai-models/",
+    "url": "/articles/2022-05-27_seven-ways-to-make-ai-models-hold-up-in-production/",
     "promotable": true,
     "thumbnail": "/assets/img/articles/2022-05-27_7-techniques-for-building-reliable-ai-models/thumbnail-fbd39ea88fca.webp",
     "image": "/assets/img/articles/2022-05-27_7-techniques-for-building-reliable-ai-models/illustration-fbd39ea88fca.webp",
@@ -3098,7 +3374,15 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2022-05-27_7-techniques-for-building-reliable-ai-models/preview-79457dae2eb9.webp",
     "previewAlt": "A lone figure shelters falling luminous droplets under an umbrella.",
     "publishedAt": 1653660044,
-    "searchTopics": "AI"
+    "searchTopics": "AI",
+    "archiveSource": {
+      "name": "Future",
+      "url": "https://future.com/7-techniques-for-building-reliable-ai-models/",
+      "title": "7 Techniques for Building Reliable AI Models"
+    },
+    "previousUrls": [
+      "/articles/2022-05-27_7-techniques-for-building-reliable-ai-models/"
+    ]
   },
   {
     "category": "companies",
@@ -3108,7 +3392,7 @@ window.PRESENCE_NEWS = [
     "author": "Melissa Daimler",
     "date": "2022-05-20",
     "readingTime": "13 min read",
-    "url": "/articles/2022-05-20_practices-company-culture-design/",
+    "url": "/articles/2022-05-20_changing-company-culture-through-everyday-practices/",
     "promotable": true,
     "thumbnail": "/assets/img/articles/2022-05-20_practices-company-culture-design/thumbnail-2338fc47a2f0.webp",
     "image": "/assets/img/articles/2022-05-20_practices-company-culture-design/illustration-2338fc47a2f0.webp",
@@ -3117,7 +3401,15 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2022-05-20_practices-company-culture-design/preview-87245a1986cf.webp",
     "previewAlt": "A silhouette and its reflection meet over the surface of the water.",
     "publishedAt": 1653058825,
-    "searchTopics": ""
+    "searchTopics": "",
+    "archiveSource": {
+      "name": "Future",
+      "url": "https://future.com/practices-company-culture-design/",
+      "title": "How to Design (and Redesign) the Practices of Company Culture"
+    },
+    "previousUrls": [
+      "/articles/2022-05-20_practices-company-culture-design/"
+    ]
   },
   {
     "category": "technology",
@@ -3127,7 +3419,7 @@ window.PRESENCE_NEWS = [
     "author": "Jeremiah Lowin",
     "date": "2022-05-19",
     "readingTime": "11 min read",
-    "url": "/articles/2022-05-19_negative-engineering-and-the-art-of-failing-successfully/",
+    "url": "/articles/2022-05-19_the-engineering-work-that-keeps-small-failures-small/",
     "promotable": true,
     "thumbnail": "/assets/img/articles/2022-05-19_negative-engineering-and-the-art-of-failing-successfully/thumbnail-1500ec436246.webp",
     "image": "/assets/img/articles/2022-05-19_negative-engineering-and-the-art-of-failing-successfully/illustration-1500ec436246.webp",
@@ -3136,7 +3428,15 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2022-05-19_negative-engineering-and-the-art-of-failing-successfully/preview-5f963666297a.webp",
     "previewAlt": "An illuminated sphere waits at a barrier between massive pillars.",
     "publishedAt": 1652968847,
-    "searchTopics": "Software"
+    "searchTopics": "Software",
+    "archiveSource": {
+      "name": "Future",
+      "url": "https://future.com/negative-engineering-and-the-art-of-failing-successfully/",
+      "title": "What Is Negative Engineering?"
+    },
+    "previousUrls": [
+      "/articles/2022-05-19_negative-engineering-and-the-art-of-failing-successfully/"
+    ]
   },
   {
     "category": "companies",
@@ -3146,7 +3446,7 @@ window.PRESENCE_NEWS = [
     "author": "Jacob Westphal",
     "date": "2022-05-18",
     "readingTime": "19 min read",
-    "url": "/articles/2026-04-12_college-ambassador-program-how-to-for-startups/",
+    "url": "/articles/2026-04-12_building-a-college-ambassador-program-for-your-startup/",
     "promotable": true,
     "republishedDate": "2026-04-12",
     "thumbnail": "/assets/img/articles/2026-04-12_college-ambassador-program-how-to-for-startups/thumbnail-4b38ddb717c7.webp",
@@ -3156,17 +3456,26 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2026-04-12_college-ambassador-program-how-to-for-startups/preview-e43f23811cf7.webp",
     "previewAlt": "Radiating waves pass between figures on distant hilltops.",
     "publishedAt": 1776006049,
-    "searchTopics": "Startups Governance"
+    "searchTopics": "Startups Governance",
+    "archiveSource": {
+      "name": "Future",
+      "url": "https://future.com/college-ambassador-program-how-to-for-startups/",
+      "title": "A Startup’s Guide to Launching College Ambassador Programs"
+    },
+    "previousUrls": [
+      "/articles/2022-05-18_college-ambassador-program-how-to-for-startups/",
+      "/articles/2026-04-12_college-ambassador-program-how-to-for-startups/"
+    ]
   },
   {
     "category": "companies",
     "type": "ARTICLE",
     "title": "Fred Lalonde on Hopper’s Expansion Beyond Travel Booking",
     "summary": "A Q&A with Fred Lalonde on building for Gen Z, the gamification of travel, and more.",
-    "author": "Frederic Lalonde",
+    "author": "Frederic Lalonde & Theresa Fisher",
     "date": "2022-05-16",
     "readingTime": "16 min read",
-    "url": "/articles/2022-05-16_hoppers-big-bet-all-travelers-worry-but-not-about-the-same-thing/",
+    "url": "/articles/2022-05-16_fred-lalonde-on-hoppers-expansion-beyond-travel-booking/",
     "promotable": true,
     "thumbnail": "/assets/img/articles/2022-05-16_hoppers-big-bet-all-travelers-worry-but-not-about-the-same-thing/thumbnail-aa38b54bf420.webp",
     "image": "/assets/img/articles/2022-05-16_hoppers-big-bet-all-travelers-worry-but-not-about-the-same-thing/illustration-aa38b54bf420.webp",
@@ -3175,7 +3484,15 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2022-05-16_hoppers-big-bet-all-travelers-worry-but-not-about-the-same-thing/preview-febdde063c79.webp",
     "previewAlt": "A small sailboat crosses rolling waves under a luminous sky.",
     "publishedAt": 1652715214,
-    "searchTopics": ""
+    "searchTopics": "",
+    "archiveSource": {
+      "name": "Future",
+      "url": "https://future.com/hoppers-big-bet-all-travelers-worry-but-not-about-the-same-thing/",
+      "title": "Hopper CEO on Super-App Ambitions and Becoming an Everything Startup"
+    },
+    "previousUrls": [
+      "/articles/2022-05-16_hoppers-big-bet-all-travelers-worry-but-not-about-the-same-thing/"
+    ]
   },
   {
     "category": "companies",
@@ -3185,7 +3502,7 @@ window.PRESENCE_NEWS = [
     "author": "Rajiv Ayyangar",
     "date": "2022-05-12",
     "readingTime": "6 min read",
-    "url": "/articles/2022-05-12_info-diet-tandem-ceo-rajiv-ayyangar/",
+    "url": "/articles/2022-05-12_a-look-at-rajiv-ayyangars-daily-information-habits/",
     "promotable": true,
     "thumbnail": "/assets/img/articles/2022-05-12_info-diet-tandem-ceo-rajiv-ayyangar/thumbnail-b1663c3bbc8d.webp",
     "image": "/assets/img/articles/2022-05-12_info-diet-tandem-ceo-rajiv-ayyangar/illustration-b1663c3bbc8d.webp",
@@ -3194,7 +3511,15 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2022-05-12_info-diet-tandem-ceo-rajiv-ayyangar/preview-e3aef244485e.webp",
     "previewAlt": "A large lens reveals a small figure on the horizon.",
     "publishedAt": 1652382235,
-    "searchTopics": ""
+    "searchTopics": "",
+    "archiveSource": {
+      "name": "Future",
+      "url": "https://future.com/info-diet-tandem-ceo-rajiv-ayyangar/",
+      "title": "Info Diet: Tandem CEO Rajiv Ayyangar"
+    },
+    "previousUrls": [
+      "/articles/2022-05-12_info-diet-tandem-ceo-rajiv-ayyangar/"
+    ]
   },
   {
     "category": "companies",
@@ -3204,7 +3529,7 @@ window.PRESENCE_NEWS = [
     "author": "Tyler Cowen & Daniel Gross",
     "date": "2022-05-11",
     "readingTime": "8 min read",
-    "url": "/articles/2022-05-11_how-to-make-talent-scouts-work-for-you/",
+    "url": "/articles/2022-05-11_using-talent-scouts-to-find-people-others-overlook/",
     "promotable": true,
     "thumbnail": "/assets/img/articles/2022-05-11_how-to-make-talent-scouts-work-for-you/thumbnail-b6d4ab0cbc50.webp",
     "image": "/assets/img/articles/2022-05-11_how-to-make-talent-scouts-work-for-you/illustration-b6d4ab0cbc50.webp",
@@ -3213,17 +3538,25 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2022-05-11_how-to-make-talent-scouts-work-for-you/preview-98ed4444a00e.webp",
     "previewAlt": "An oversized eye watches a field of shifting parallel stripes.",
     "publishedAt": 1652277644,
-    "searchTopics": ""
+    "searchTopics": "",
+    "archiveSource": {
+      "name": "Future",
+      "url": "https://future.com/how-to-make-talent-scouts-work-for-you/",
+      "title": "How to Make Talent Scouts Work for You"
+    },
+    "previousUrls": [
+      "/articles/2022-05-11_how-to-make-talent-scouts-work-for-you/"
+    ]
   },
   {
     "category": "companies",
     "type": "ARTICLE",
     "title": "Mark Porter on Databases, Cloud Partnerships, and On-Prem Demand",
     "summary": "MongoDB CTO Mark Porter discusses working with cloud providers as frenemies, and building consumer services for Southeast Asia at Grab.",
-    "author": "Mark Porter",
+    "author": "Mark Porter & Derrick Harris",
     "date": "2022-05-10",
     "readingTime": "15 min read",
-    "url": "/articles/2022-05-10_mongodb-cto-cloud-providers-southeast-asia/",
+    "url": "/articles/2022-05-10_mark-porter-on-databases-cloud-partnerships-and-on-prem-demand/",
     "promotable": true,
     "thumbnail": "/assets/img/articles/2022-05-10_mongodb-cto-cloud-providers-southeast-asia/thumbnail-d0d6bd5d224d.webp",
     "image": "/assets/img/articles/2022-05-10_mongodb-cto-cloud-providers-southeast-asia/illustration-d0d6bd5d224d.webp",
@@ -3232,17 +3565,25 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2022-05-10_mongodb-cto-cloud-providers-southeast-asia/preview-9a403ee6c3db.webp",
     "previewAlt": "Cascades of glowing dots descend from a cloud.",
     "publishedAt": 1652191255,
-    "searchTopics": "Software"
+    "searchTopics": "Software",
+    "archiveSource": {
+      "name": "Future",
+      "url": "https://future.com/mongodb-cto-cloud-providers-southeast-asia/",
+      "title": "MongoDB CTO on (no)SQL, Superapps, and Southeast Asia"
+    },
+    "previousUrls": [
+      "/articles/2022-05-10_mongodb-cto-cloud-providers-southeast-asia/"
+    ]
   },
   {
     "category": "crypto",
     "type": "ARTICLE",
     "title": "The Seven Building Blocks of an Open Metaverse",
     "summary": "There has been a lot of buzz about “the metaverse” since its coinage in the ‘90s, but especially during the pandemic (given the surge in online activity), and even more so after Facebook changed its name to Meta. Is…",
-    "author": "",
+    "author": "Liz Harkavy & Eddy Lazzarin & Arianna Simpson",
     "date": "2022-05-06",
     "readingTime": "10 min read",
-    "url": "/articles/2022-05-06_7-essential-ingredients-of-a-metaverse/",
+    "url": "/articles/2022-05-06_the-seven-building-blocks-of-an-open-metaverse/",
     "promotable": true,
     "thumbnail": "/assets/img/articles/2022-05-06_7-essential-ingredients-of-a-metaverse/thumbnail-ccf53e19ae07.webp",
     "image": "/assets/img/articles/2022-05-06_7-essential-ingredients-of-a-metaverse/illustration-ccf53e19ae07.webp",
@@ -3251,7 +3592,15 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2022-05-06_7-essential-ingredients-of-a-metaverse/preview-05ded249459f.webp",
     "previewAlt": "Luminous doorways recede into the distance in front of a traveler.",
     "publishedAt": 1651833075,
-    "searchTopics": ""
+    "searchTopics": "",
+    "archiveSource": {
+      "name": "Future",
+      "url": "https://future.com/7-essential-ingredients-of-a-metaverse/",
+      "title": "7 Essential Ingredients of a Metaverse"
+    },
+    "previousUrls": [
+      "/articles/2022-05-06_7-essential-ingredients-of-a-metaverse/"
+    ]
   },
   {
     "category": "companies",
@@ -3261,7 +3610,7 @@ window.PRESENCE_NEWS = [
     "author": "Amber Atherton",
     "date": "2022-05-03",
     "readingTime": "7 min read",
-    "url": "/articles/2022-05-03_to-start-building-a-community-master-these-two-concepts/",
+    "url": "/articles/2022-05-03_two-foundations-for-turning-a-products-audience-into-a-community/",
     "promotable": true,
     "thumbnail": "/assets/img/articles/2022-05-03_to-start-building-a-community-master-these-two-concepts/thumbnail-a9bb4f0bd516.webp",
     "image": "/assets/img/articles/2022-05-03_to-start-building-a-community-master-these-two-concepts/illustration-a9bb4f0bd516.webp",
@@ -3270,7 +3619,15 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2022-05-03_to-start-building-a-community-master-these-two-concepts/preview-51d023e9c30f.webp",
     "previewAlt": "A web of illuminated spheres connects distant points in the dark.",
     "publishedAt": 1651594319,
-    "searchTopics": ""
+    "searchTopics": "",
+    "archiveSource": {
+      "name": "Future",
+      "url": "https://future.com/to-start-building-a-community-master-these-two-concepts/",
+      "title": "To Start Building a Community, Master These Two Concepts"
+    },
+    "previousUrls": [
+      "/articles/2022-05-03_to-start-building-a-community-master-these-two-concepts/"
+    ]
   },
   {
     "category": "technology",
@@ -3280,7 +3637,7 @@ window.PRESENCE_NEWS = [
     "author": "Sari Azout",
     "date": "2022-05-02",
     "readingTime": "11 min read",
-    "url": "/articles/2022-05-02_the-future-of-search-is-boutique/",
+    "url": "/articles/2022-05-02_why-smaller-curated-search-engines-deserve-a-place/",
     "promotable": true,
     "thumbnail": "/assets/img/articles/2022-05-02_the-future-of-search-is-boutique/thumbnail-29c3e59f2e23.webp",
     "image": "/assets/img/articles/2022-05-02_the-future-of-search-is-boutique/illustration-29c3e59f2e23.webp",
@@ -3289,7 +3646,15 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2022-05-02_the-future-of-search-is-boutique/preview-3cc66c7af795.webp",
     "previewAlt": "A reader walks across the pages of a vast open book.",
     "publishedAt": 1651500029,
-    "searchTopics": ""
+    "searchTopics": "",
+    "archiveSource": {
+      "name": "Future",
+      "url": "https://future.com/the-future-of-search-is-boutique/",
+      "title": "The Future of Search Is Boutique"
+    },
+    "previousUrls": [
+      "/articles/2022-05-02_the-future-of-search-is-boutique/"
+    ]
   },
   {
     "category": "companies",
@@ -3299,7 +3664,7 @@ window.PRESENCE_NEWS = [
     "author": "Sean Kim",
     "date": "2022-04-29",
     "readingTime": "6 min read",
-    "url": "/articles/2022-04-29_info-diet-sean-kim/",
+    "url": "/articles/2022-04-29_inside-sean-kims-reading-listening-and-viewing-routine/",
     "promotable": true,
     "thumbnail": "/assets/img/articles/2022-04-29_info-diet-sean-kim/thumbnail-a32a536e0f1c.webp",
     "image": "/assets/img/articles/2022-04-29_info-diet-sean-kim/illustration-a32a536e0f1c.webp",
@@ -3308,17 +3673,25 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2022-04-29_info-diet-sean-kim/preview-10dc25e40094.webp",
     "previewAlt": "A reader leans over the brightly lit pages of a book.",
     "publishedAt": 1651244402,
-    "searchTopics": ""
+    "searchTopics": "",
+    "archiveSource": {
+      "name": "Future",
+      "url": "https://future.com/info-diet-sean-kim/",
+      "title": "Info Diet: Kajabi President Sean Kim"
+    },
+    "previousUrls": [
+      "/articles/2022-04-29_info-diet-sean-kim/"
+    ]
   },
   {
     "category": "companies",
     "type": "ARTICLE",
     "title": "John List on Testing Whether an Idea Can Scale",
     "summary": "Walmart Chief Economist John List on using data analysis and the scientific method to bridge the gap between idea and successful venture.",
-    "author": "John List",
+    "author": "John List & Derrick Harris",
     "date": "2022-04-22",
     "readingTime": "14 min read",
-    "url": "/articles/2022-04-22_data-science-and-economics-art-of-ideas/",
+    "url": "/articles/2022-04-22_john-list-on-testing-whether-an-idea-can-scale/",
     "promotable": true,
     "thumbnail": "/assets/img/articles/2022-04-22_data-science-and-economics-art-of-ideas/thumbnail-0134a11ac4d7.webp",
     "image": "/assets/img/articles/2022-04-22_data-science-and-economics-art-of-ideas/illustration-0134a11ac4d7.webp",
@@ -3327,7 +3700,15 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2022-04-22_data-science-and-economics-art-of-ideas/preview-67533e514e14.webp",
     "previewAlt": "A beam of light rises from a series of stepped towers.",
     "publishedAt": 1650636048,
-    "searchTopics": "Science"
+    "searchTopics": "Science",
+    "archiveSource": {
+      "name": "Future",
+      "url": "https://future.com/data-science-and-economics-art-of-ideas/",
+      "title": "Will It Scale? Applying Data, Science, and Economics to the Art of Ideas"
+    },
+    "previousUrls": [
+      "/articles/2022-04-22_data-science-and-economics-art-of-ideas/"
+    ]
   },
   {
     "category": "crypto",
@@ -3337,7 +3718,7 @@ window.PRESENCE_NEWS = [
     "author": "Jocelynn Pearl",
     "date": "2022-04-21",
     "readingTime": "10 min read",
-    "url": "/articles/2022-04-21_a-guide-to-decentralized-biotech/",
+    "url": "/articles/2022-04-21_shared-labs-and-daos-rethinking-how-biotech-gets-built/",
     "promotable": true,
     "thumbnail": "/assets/img/articles/2022-04-21_a-guide-to-decentralized-biotech/thumbnail-3e292c73a78e.webp",
     "image": "/assets/img/articles/2022-04-21_a-guide-to-decentralized-biotech/illustration-3e292c73a78e.webp",
@@ -3346,7 +3727,15 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2022-04-21_a-guide-to-decentralized-biotech/preview-9c6b6b9e1cc3.webp",
     "previewAlt": "Two undulating chains weave into a colorful double helix.",
     "publishedAt": 1650500211,
-    "searchTopics": "Governance Science"
+    "searchTopics": "Governance Science",
+    "archiveSource": {
+      "name": "Future",
+      "url": "https://future.com/a-guide-to-decentralized-biotech/",
+      "title": "A Guide to Decentralized Biotech"
+    },
+    "previousUrls": [
+      "/articles/2022-04-21_a-guide-to-decentralized-biotech/"
+    ]
   },
   {
     "category": "companies",
@@ -3356,7 +3745,7 @@ window.PRESENCE_NEWS = [
     "author": "Frederic Kerrest",
     "date": "2022-04-18",
     "readingTime": "9 min read",
-    "url": "/articles/2022-04-18_managing-your-mental-health-while-running-a-startup/",
+    "url": "/articles/2022-04-18_protecting-your-mental-health-as-a-startup-founder/",
     "promotable": true,
     "thumbnail": "/assets/img/articles/2022-04-18_managing-your-mental-health-while-running-a-startup/thumbnail-6eb048226625.webp",
     "image": "/assets/img/articles/2022-04-18_managing-your-mental-health-while-running-a-startup/illustration-6eb048226625.webp",
@@ -3365,7 +3754,15 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2022-04-18_managing-your-mental-health-while-running-a-startup/preview-923e46fcc5c8.webp",
     "previewAlt": "A lone figure shelters falling luminous droplets under an umbrella.",
     "publishedAt": 1650290409,
-    "searchTopics": "Startups Science"
+    "searchTopics": "Startups Science",
+    "archiveSource": {
+      "name": "Future",
+      "url": "https://future.com/managing-your-mental-health-while-running-a-startup/",
+      "title": "Managing Your Mental Health While Running a Startup"
+    },
+    "previousUrls": [
+      "/articles/2022-04-18_managing-your-mental-health-while-running-a-startup/"
+    ]
   },
   {
     "category": "companies",
@@ -3375,7 +3772,7 @@ window.PRESENCE_NEWS = [
     "author": "Olivia Moore & Brandon Barros",
     "date": "2022-04-14",
     "readingTime": "20 min read",
-    "url": "/articles/2022-04-14_marketplace-100/",
+    "url": "/articles/2022-04-14_inside-the-2022-marketplace-100-rankings/",
     "promotable": true,
     "thumbnail": "/assets/img/articles/2022-04-14_marketplace-100/thumbnail-ad00863e09da.webp",
     "image": "/assets/img/articles/2022-04-14_marketplace-100/illustration-ad00863e09da.webp",
@@ -3384,7 +3781,15 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2022-04-14_marketplace-100/preview-3f061144cfee.webp",
     "previewAlt": "A traveler stands at the opening between tall geometric walls.",
     "publishedAt": 1649916036,
-    "searchTopics": ""
+    "searchTopics": "",
+    "archiveSource": {
+      "name": "Future",
+      "url": "https://future.com/marketplace-100/",
+      "title": "The Marketplace 100: 2022"
+    },
+    "previousUrls": [
+      "/articles/2022-04-14_marketplace-100/"
+    ]
   },
   {
     "category": "companies",
@@ -3394,7 +3799,7 @@ window.PRESENCE_NEWS = [
     "author": "Patrick Woods",
     "date": "2022-04-12",
     "readingTime": "12 min read",
-    "url": "/articles/2022-04-12_drive-business-growth-by-fostering-community-gtc/",
+    "url": "/articles/2022-04-12_creating-customer-value-through-community-building/",
     "promotable": true,
     "thumbnail": "/assets/img/articles/2022-04-12_drive-business-growth-by-fostering-community-gtc/thumbnail-b21fa6f2f8de.webp",
     "image": "/assets/img/articles/2022-04-12_drive-business-growth-by-fostering-community-gtc/illustration-b21fa6f2f8de.webp",
@@ -3403,17 +3808,25 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2022-04-12_drive-business-growth-by-fostering-community-gtc/preview-a92327dc97c9.webp",
     "previewAlt": "Three silhouettes in contrasting colors look in the same direction.",
     "publishedAt": 1649772000,
-    "searchTopics": ""
+    "searchTopics": "",
+    "archiveSource": {
+      "name": "Future",
+      "url": "https://future.com/drive-business-growth-by-fostering-community-gtc/",
+      "title": "How to Drive Business Growth By Fostering Your Community"
+    },
+    "previousUrls": [
+      "/articles/2022-04-12_drive-business-growth-by-fostering-community-gtc/"
+    ]
   },
   {
     "category": "crypto",
     "type": "ARTICLE",
     "title": "A Builder’s Framework for Decentralizing Web3 Projects",
     "summary": "The promise of decentralization has been heavily discussed and debated, from why it matters to the bigger question of who will control the software that powers the internet. These questions are critical, because as…",
-    "author": "Sonal Chokshi",
+    "author": "Miles Jennings",
     "date": "2022-04-07",
     "readingTime": "31 min read",
-    "url": "/articles/2022-04-07_web3-decentralization-models-framework-principles-how-to/",
+    "url": "/articles/2022-04-07_a-builders-framework-for-decentralizing-web3-projects/",
     "promotable": true,
     "thumbnail": "/assets/img/articles/2022-04-07_web3-decentralization-models-framework-principles-how-to/thumbnail-6bfa61752f81.webp",
     "image": "/assets/img/articles/2022-04-07_web3-decentralization-models-framework-principles-how-to/illustration-6bfa61752f81.webp",
@@ -3422,7 +3835,15 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2022-04-07_web3-decentralization-models-framework-principles-how-to/preview-92b7e51324f9.webp",
     "previewAlt": "Glowing transparent layers stack above a dark landscape.",
     "publishedAt": 1649322953,
-    "searchTopics": "Governance Software"
+    "searchTopics": "Governance Software",
+    "archiveSource": {
+      "name": "Future",
+      "url": "https://future.com/web3-decentralization-models-framework-principles-how-to/",
+      "title": "Decentralization for Web3 Builders: Principles, Models, How"
+    },
+    "previousUrls": [
+      "/articles/2022-04-07_web3-decentralization-models-framework-principles-how-to/"
+    ]
   },
   {
     "category": "crypto",
@@ -3432,7 +3853,7 @@ window.PRESENCE_NEWS = [
     "author": "Jenny Wang & Michael Chiang",
     "date": "2022-04-04",
     "readingTime": "6 min read",
-    "url": "/articles/2022-04-04_can-community-composability-help-web2-users-make-the-jump-to-web3/",
+    "url": "/articles/2022-04-04_bringing-existing-communities-from-web2-into-web3/",
     "promotable": true,
     "thumbnail": "/assets/img/articles/2022-04-04_can-community-composability-help-web2-users-make-the-jump-to-web3/thumbnail-a15deb9fbe26.webp",
     "image": "/assets/img/articles/2022-04-04_can-community-composability-help-web2-users-make-the-jump-to-web3/illustration-a15deb9fbe26.webp",
@@ -3441,7 +3862,15 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2022-04-04_can-community-composability-help-web2-users-make-the-jump-to-web3/preview-85a9ad38eaad.webp",
     "previewAlt": "A figure crosses a narrow bridge between two steep cliffs.",
     "publishedAt": 1649091728,
-    "searchTopics": ""
+    "searchTopics": "",
+    "archiveSource": {
+      "name": "Future",
+      "url": "https://future.com/can-community-composability-help-web2-users-make-the-jump-to-web3/",
+      "title": "Can ‘Community Composability’ Help Web2 Users Make the Jump to Web3?"
+    },
+    "previousUrls": [
+      "/articles/2022-04-04_can-community-composability-help-web2-users-make-the-jump-to-web3/"
+    ]
   },
   {
     "category": "companies",
@@ -3451,7 +3880,7 @@ window.PRESENCE_NEWS = [
     "author": "Jennifer Li & Sarah Wang & Jamie Sullivan",
     "date": "2022-03-23",
     "readingTime": "10 min read",
-    "url": "/articles/2022-03-23_data50/",
+    "url": "/articles/2022-03-23_data50-mapping-the-leading-data-startups-of-2022/",
     "promotable": true,
     "thumbnail": "/assets/img/articles/2022-03-23_data50/thumbnail-1c266dc5bfdd.webp",
     "image": "/assets/img/articles/2022-03-23_data50/illustration-1c266dc5bfdd.webp",
@@ -3460,7 +3889,15 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2022-03-23_data50/preview-e07b938b067b.webp",
     "previewAlt": "A web of illuminated spheres connects distant points in the dark.",
     "publishedAt": 1648015243,
-    "searchTopics": "Startups"
+    "searchTopics": "Startups",
+    "archiveSource": {
+      "name": "Future",
+      "url": "https://future.com/data50/",
+      "title": "Data50: The World’s Top 50 Data Startups"
+    },
+    "previousUrls": [
+      "/articles/2022-03-23_data50/"
+    ]
   },
   {
     "category": "companies",
@@ -3470,7 +3907,7 @@ window.PRESENCE_NEWS = [
     "author": "Babak Siavoshy",
     "date": "2022-03-18",
     "readingTime": "15 min read",
-    "url": "/articles/2022-03-18_data-rights-stifle-innovation-in-the-dod/",
+    "url": "/articles/2022-03-18_reworking-defense-data-rights-to-make-room-for-innovation/",
     "promotable": true,
     "thumbnail": "/assets/img/articles/2022-03-18_data-rights-stifle-innovation-in-the-dod/thumbnail-50561b9d7a1b.webp",
     "image": "/assets/img/articles/2022-03-18_data-rights-stifle-innovation-in-the-dod/illustration-50561b9d7a1b.webp",
@@ -3479,17 +3916,25 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2022-03-18_data-rights-stifle-innovation-in-the-dod/preview-d66a8c61d770.webp",
     "previewAlt": "Light pours through a giant keyhole in front of a small figure.",
     "publishedAt": 1647612031,
-    "searchTopics": "Policy Software"
+    "searchTopics": "Policy Software",
+    "archiveSource": {
+      "name": "Future",
+      "url": "https://future.com/data-rights-stifle-innovation-in-the-dod/",
+      "title": "How Data Rights Stifle Innovation in the DoD (and How to Fix Them)"
+    },
+    "previousUrls": [
+      "/articles/2022-03-18_data-rights-stifle-innovation-in-the-dod/"
+    ]
   },
   {
     "category": "companies",
     "type": "ARTICLE",
     "title": "Selling to Enterprises Starts With Understanding How They Operate",
     "summary": "Unqork founder Gary Hoberman, who spent decades managing Wall Street IT budgets, gives advice for startups getting started with enterprise sales.",
-    "author": "Gary Hoberman",
+    "author": "Gary Hoberman & Derrick Harris",
     "date": "2022-03-17",
     "readingTime": "9 min read",
-    "url": "/articles/2022-03-17_the-key-to-enterprise-sales/",
+    "url": "/articles/2022-03-17_selling-to-enterprises-starts-with-understanding-how-they-operate/",
     "promotable": true,
     "thumbnail": "/assets/img/articles/2022-03-17_the-key-to-enterprise-sales/thumbnail-c543c75d37d3.webp",
     "image": "/assets/img/articles/2022-03-17_the-key-to-enterprise-sales/illustration-c543c75d37d3.webp",
@@ -3498,7 +3943,15 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2022-03-17_the-key-to-enterprise-sales/preview-c31809949feb.webp",
     "previewAlt": "Light falls between the pillars of a monumental building.",
     "publishedAt": 1647525608,
-    "searchTopics": ""
+    "searchTopics": "",
+    "archiveSource": {
+      "name": "Future",
+      "url": "https://future.com/the-key-to-enterprise-sales/",
+      "title": "The Key to Enterprise Sales Is Understanding Enterprises"
+    },
+    "previousUrls": [
+      "/articles/2022-03-17_the-key-to-enterprise-sales/"
+    ]
   },
   {
     "category": "companies",
@@ -3508,7 +3961,7 @@ window.PRESENCE_NEWS = [
     "author": "Afton Vechery",
     "date": "2022-03-11",
     "readingTime": "9 min read",
-    "url": "/articles/2022-03-11_what-modern-fertility-founder-afton-vechery-reads/",
+    "url": "/articles/2022-03-11_what-afton-vechery-reads-follows-and-listens-to/",
     "promotable": true,
     "thumbnail": "/assets/img/articles/2022-03-11_what-modern-fertility-founder-afton-vechery-reads/thumbnail-d71a5fcde124.webp",
     "image": "/assets/img/articles/2022-03-11_what-modern-fertility-founder-afton-vechery-reads/illustration-d71a5fcde124.webp",
@@ -3517,7 +3970,15 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2022-03-11_what-modern-fertility-founder-afton-vechery-reads/preview-0b9c6725db24.webp",
     "previewAlt": "A reader leans over the brightly lit pages of a book.",
     "publishedAt": 1647023460,
-    "searchTopics": "Science"
+    "searchTopics": "Science",
+    "archiveSource": {
+      "name": "Future",
+      "url": "https://future.com/what-modern-fertility-founder-afton-vechery-reads/",
+      "title": "Info Diet: Modern Fertility CEO Afton Vechery"
+    },
+    "previousUrls": [
+      "/articles/2022-03-11_what-modern-fertility-founder-afton-vechery-reads/"
+    ]
   },
   {
     "category": "technology",
@@ -3527,7 +3988,7 @@ window.PRESENCE_NEWS = [
     "author": "Niko Grupen",
     "date": "2022-03-08",
     "readingTime": "9 min read",
-    "url": "/articles/2022-03-08_alphafold-gpt-3-and-how-to-augment-intelligence-with-ai-pt-2/",
+    "url": "/articles/2022-03-08_putting-gpt-3-into-human-workflows-part-two/",
     "promotable": true,
     "thumbnail": "/assets/img/articles/2022-03-08_alphafold-gpt-3-and-how-to-augment-intelligence-with-ai-pt-2/thumbnail-382d26a18fb7.webp",
     "image": "/assets/img/articles/2022-03-08_alphafold-gpt-3-and-how-to-augment-intelligence-with-ai-pt-2/illustration-382d26a18fb7.webp",
@@ -3536,7 +3997,15 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2022-03-08_alphafold-gpt-3-and-how-to-augment-intelligence-with-ai-pt-2/preview-256959cc64d6.webp",
     "previewAlt": "A luminous chip hovers above a patterned field.",
     "publishedAt": 1646755207,
-    "searchTopics": "OpenAI AI"
+    "searchTopics": "OpenAI AI",
+    "archiveSource": {
+      "name": "Future",
+      "url": "https://future.com/alphafold-gpt-3-and-how-to-augment-intelligence-with-ai-pt-2/",
+      "title": "AlphaFold, GPT-3 and How to Augment Intelligence with AI (Pt. 2)"
+    },
+    "previousUrls": [
+      "/articles/2022-03-08_alphafold-gpt-3-and-how-to-augment-intelligence-with-ai-pt-2/"
+    ]
   },
   {
     "category": "technology",
@@ -3546,7 +4015,7 @@ window.PRESENCE_NEWS = [
     "author": "Niko Grupen",
     "date": "2022-03-07",
     "readingTime": "12 min read",
-    "url": "/articles/2022-03-07_alphafold-gpt-3-and-how-to-augment-intelligence-with-ai/",
+    "url": "/articles/2022-03-07_how-alphafold-and-gpt-3-can-extend-human-capabilities-part-one/",
     "promotable": true,
     "thumbnail": "/assets/img/articles/2022-03-07_alphafold-gpt-3-and-how-to-augment-intelligence-with-ai/thumbnail-89e30fc915a7.webp",
     "image": "/assets/img/articles/2022-03-07_alphafold-gpt-3-and-how-to-augment-intelligence-with-ai/illustration-89e30fc915a7.webp",
@@ -3555,17 +4024,25 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2022-03-07_alphafold-gpt-3-and-how-to-augment-intelligence-with-ai/preview-290e30e75618.webp",
     "previewAlt": "An illuminated constellation extends from a face in profile.",
     "publishedAt": 1646671542,
-    "searchTopics": "OpenAI AI"
+    "searchTopics": "OpenAI AI",
+    "archiveSource": {
+      "name": "Future",
+      "url": "https://future.com/alphafold-gpt-3-and-how-to-augment-intelligence-with-ai/",
+      "title": "AlphaFold, GPT-3 and How to Augment Intelligence with AI"
+    },
+    "previousUrls": [
+      "/articles/2022-03-07_alphafold-gpt-3-and-how-to-augment-intelligence-with-ai/"
+    ]
   },
   {
     "category": "companies",
     "type": "ARTICLE",
     "title": "Richard Socher on Ten Years of Change in AI Startups",
     "summary": "Richard Socher discusses advances in NLP, and how the experience for AI startups has changed since the early days of deep learning.",
-    "author": "Richard Socher",
+    "author": "Richard Socher & Derrick Harris",
     "date": "2022-03-02",
     "readingTime": "16 min read",
-    "url": "/articles/2022-03-02_a-decade-of-deep-learning-ai-startup/",
+    "url": "/articles/2022-03-02_richard-socher-on-ten-years-of-change-in-ai-startups/",
     "promotable": true,
     "thumbnail": "/assets/img/articles/2022-03-02_a-decade-of-deep-learning-ai-startup/thumbnail-8ef1eeef0d8d.webp",
     "image": "/assets/img/articles/2022-03-02_a-decade-of-deep-learning-ai-startup/illustration-8ef1eeef0d8d.webp",
@@ -3574,17 +4051,25 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2022-03-02_a-decade-of-deep-learning-ai-startup/preview-69bcba373f14.webp",
     "previewAlt": "A lone figure climbs a suspended staircase toward a bright sun.",
     "publishedAt": 1646236803,
-    "searchTopics": "AI Startups"
+    "searchTopics": "AI Startups",
+    "archiveSource": {
+      "name": "Future",
+      "url": "https://future.com/a-decade-of-deep-learning-ai-startup/",
+      "title": "A Decade of Deep Learning: How the AI Startup Experience Has Evolved"
+    },
+    "previousUrls": [
+      "/articles/2022-03-02_a-decade-of-deep-learning-ai-startup/"
+    ]
   },
   {
     "category": "technology",
     "type": "ARTICLE",
     "title": "The Future of the a16z Podcast",
     "summary": "The long-running a16z Podcast is looking for a new host to lead the flagship show of the a16z podcast network into its next phase of growth.",
-    "author": "",
+    "author": "Amelia Salyers",
     "date": "2022-02-23",
     "readingTime": "2 min read",
-    "url": "/articles/2022-02-23_announcing-search-new-host-the-a16z-podcast/",
+    "url": "/articles/2022-02-23_the-future-of-the-a16z-podcast/",
     "promotable": true,
     "thumbnail": "/assets/img/articles/2022-02-23_announcing-search-new-host-the-a16z-podcast/thumbnail-4491a193a8bc.webp",
     "image": "/assets/img/articles/2022-02-23_announcing-search-new-host-the-a16z-podcast/illustration-4491a193a8bc.webp",
@@ -3593,7 +4078,15 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2022-02-23_announcing-search-new-host-the-a16z-podcast/preview-89557b83c70e.webp",
     "previewAlt": "A profile speaks through a cone of light.",
     "publishedAt": 1645641445,
-    "searchTopics": ""
+    "searchTopics": "",
+    "archiveSource": {
+      "name": "Future",
+      "url": "https://future.com/announcing-search-new-host-the-a16z-podcast/",
+      "title": "The Future of the a16z Podcast"
+    },
+    "previousUrls": [
+      "/articles/2022-02-23_announcing-search-new-host-the-a16z-podcast/"
+    ]
   },
   {
     "category": "crypto",
@@ -3603,7 +4096,7 @@ window.PRESENCE_NEWS = [
     "author": "Mahesh Vellanki",
     "date": "2022-02-18",
     "readingTime": "11 min read",
-    "url": "/articles/2022-02-18_missing-link-web2-web3-custody-wallets/",
+    "url": "/articles/2022-02-18_why-custody-is-central-to-bringing-web2-users-into-crypto/",
     "promotable": true,
     "thumbnail": "/assets/img/articles/2022-02-18_missing-link-web2-web3-custody-wallets/thumbnail-8b6a3e048d20.webp",
     "image": "/assets/img/articles/2022-02-18_missing-link-web2-web3-custody-wallets/illustration-8b6a3e048d20.webp",
@@ -3612,17 +4105,25 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2022-02-18_missing-link-web2-web3-custody-wallets/preview-9e37c7a2d1cc.webp",
     "previewAlt": "A pool of light falls across an open vault door.",
     "publishedAt": 1645173079,
-    "searchTopics": ""
+    "searchTopics": "",
+    "archiveSource": {
+      "name": "Future",
+      "url": "https://future.com/missing-link-web2-web3-custody-wallets/",
+      "title": "The Missing Link Between Web2 and Web3: Custody"
+    },
+    "previousUrls": [
+      "/articles/2022-02-18_missing-link-web2-web3-custody-wallets/"
+    ]
   },
   {
     "category": "technology",
     "type": "ARTICLE",
     "title": "The Case for Reusable Software Libraries in SQL",
     "summary": "Fivetran CEO George Fraser discusses the lack of software libraries for SQL, and how their emergence could change the nature of data analysis.",
-    "author": "George Fraser",
+    "author": "George Fraser & Derrick Harris",
     "date": "2022-02-17",
     "readingTime": "12 min read",
-    "url": "/articles/2022-02-17_sql-needs-software-libraries/",
+    "url": "/articles/2022-02-17_the-case-for-reusable-software-libraries-in-sql/",
     "promotable": true,
     "thumbnail": "/assets/img/articles/2022-02-17_sql-needs-software-libraries/thumbnail-c1ed23c91766.webp",
     "image": "/assets/img/articles/2022-02-17_sql-needs-software-libraries/illustration-c1ed23c91766.webp",
@@ -3631,7 +4132,15 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2022-02-17_sql-needs-software-libraries/preview-dc259c8a36fa.webp",
     "previewAlt": "Glowing transparent layers stack above a dark landscape.",
     "publishedAt": 1645113607,
-    "searchTopics": "Software"
+    "searchTopics": "Software",
+    "archiveSource": {
+      "name": "Future",
+      "url": "https://future.com/sql-needs-software-libraries/",
+      "title": "Why SQL Needs Software Libraries"
+    },
+    "previousUrls": [
+      "/articles/2022-02-17_sql-needs-software-libraries/"
+    ]
   },
   {
     "category": "technology",
@@ -3641,7 +4150,7 @@ window.PRESENCE_NEWS = [
     "author": "Jean Yang",
     "date": "2022-02-16",
     "readingTime": "13 min read",
-    "url": "/articles/2022-02-16_software-development-building-for-99-developers/",
+    "url": "/articles/2022-02-16_developer-tools-for-the-teams-outside-big-tech/",
     "promotable": true,
     "thumbnail": "/assets/img/articles/2022-02-16_software-development-building-for-99-developers/thumbnail-35db375416e9.webp",
     "image": "/assets/img/articles/2022-02-16_software-development-building-for-99-developers/illustration-35db375416e9.webp",
@@ -3650,7 +4159,15 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2022-02-16_software-development-building-for-99-developers/preview-a1068bf3e546.webp",
     "previewAlt": "Colored spheres roll along parallel tracks, changing direction as they fall.",
     "publishedAt": 1645027210,
-    "searchTopics": "Software"
+    "searchTopics": "Software",
+    "archiveSource": {
+      "name": "Future",
+      "url": "https://future.com/software-development-building-for-99-developers/",
+      "title": "Building for the 99% Developers"
+    },
+    "previousUrls": [
+      "/articles/2022-02-16_software-development-building-for-99-developers/"
+    ]
   },
   {
     "category": "companies",
@@ -3660,7 +4177,7 @@ window.PRESENCE_NEWS = [
     "author": "Amjad Masad",
     "date": "2022-02-14",
     "readingTime": "5 min read",
-    "url": "/articles/2022-02-14_what-replit-ceo-amjad-massad-reads/",
+    "url": "/articles/2022-02-14_amjad-masads-reading-routine-at-replit/",
     "promotable": true,
     "thumbnail": "/assets/img/articles/2022-02-14_what-replit-ceo-amjad-massad-reads/thumbnail-5fd9bbf7bf30.webp",
     "image": "/assets/img/articles/2022-02-14_what-replit-ceo-amjad-massad-reads/illustration-5fd9bbf7bf30.webp",
@@ -3669,7 +4186,15 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2022-02-14_what-replit-ceo-amjad-massad-reads/preview-b085fce2d2cd.webp",
     "previewAlt": "A reader leans over the brightly lit pages of a book.",
     "publishedAt": 1644870076,
-    "searchTopics": ""
+    "searchTopics": "",
+    "archiveSource": {
+      "name": "Future",
+      "url": "https://future.com/what-replit-ceo-amjad-massad-reads/",
+      "title": "Info Diet: Replit CEO Amjad Masad"
+    },
+    "previousUrls": [
+      "/articles/2022-02-14_what-replit-ceo-amjad-massad-reads/"
+    ]
   },
   {
     "category": "companies",
@@ -3679,7 +4204,7 @@ window.PRESENCE_NEWS = [
     "author": "Elliot Turner",
     "date": "2022-02-11",
     "readingTime": "10 min read",
-    "url": "/articles/2022-02-11_ai-ml-foundation-models-for-the-rest-of-us/",
+    "url": "/articles/2022-02-11_a-startups-options-for-working-with-large-ai-models/",
     "promotable": true,
     "thumbnail": "/assets/img/articles/2022-02-11_ai-ml-foundation-models-for-the-rest-of-us/thumbnail-3e6533a45d29.webp",
     "image": "/assets/img/articles/2022-02-11_ai-ml-foundation-models-for-the-rest-of-us/illustration-3e6533a45d29.webp",
@@ -3688,17 +4213,25 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2022-02-11_ai-ml-foundation-models-for-the-rest-of-us/preview-1b20e3e59068.webp",
     "previewAlt": "Cascades of glowing dots descend from a cloud.",
     "publishedAt": 1644591654,
-    "searchTopics": "AI Startups"
+    "searchTopics": "AI Startups",
+    "archiveSource": {
+      "name": "Future",
+      "url": "https://future.com/ai-ml-foundation-models-for-the-rest-of-us/",
+      "title": "How to Use Massive AI Models (Like GPT-3) in Your Startup"
+    },
+    "previousUrls": [
+      "/articles/2022-02-11_ai-ml-foundation-models-for-the-rest-of-us/"
+    ]
   },
   {
     "category": "crypto",
     "type": "ARTICLE",
     "title": "How DeSci Uses Web3 Tools to Organize Scientific Research",
     "summary": "A growing number of scientists and entrepreneurs are leveraging blockchain tools, including smart contracts and tokens, in an attempt to improve modern science. Collectively, their work has become known as the…",
-    "author": "",
+    "author": "Sarah Hamburg",
     "date": "2022-02-09",
     "readingTime": "10 min read",
-    "url": "/articles/2022-02-09_what-is-decentralized-science-aka-desci/",
+    "url": "/articles/2022-02-09_how-desci-uses-web3-tools-to-organize-scientific-research/",
     "promotable": true,
     "thumbnail": "/assets/img/articles/2022-02-09_what-is-decentralized-science-aka-desci/thumbnail-a92ecf61e5b9.webp",
     "image": "/assets/img/articles/2022-02-09_what-is-decentralized-science-aka-desci/illustration-a92ecf61e5b9.webp",
@@ -3707,17 +4240,25 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2022-02-09_what-is-decentralized-science-aka-desci/preview-5fc3abd44db4.webp",
     "previewAlt": "Bright bodies orbit a sphere on intersecting paths.",
     "publishedAt": 1644400146,
-    "searchTopics": "Science"
+    "searchTopics": "Science",
+    "archiveSource": {
+      "name": "Future",
+      "url": "https://future.com/what-is-decentralized-science-aka-desci/",
+      "title": "A Guide to DeSci, the Latest Web3 Movement"
+    },
+    "previousUrls": [
+      "/articles/2022-02-09_what-is-decentralized-science-aka-desci/"
+    ]
   },
   {
     "category": "crypto",
     "type": "ARTICLE",
     "title": "Launching in Web3: Communities, Incentives, and Growth Metrics",
     "summary": "Every company faces some version of the “cold start problem”: How do you get started from nothing? How do you acquire customers? How do you create network effects — where your product or service becomes more valuable…",
-    "author": "Zoran Basich",
+    "author": "Maggie Hsu",
     "date": "2022-02-04",
     "readingTime": "26 min read",
-    "url": "/articles/2022-02-04_go-to-market-in-web3/",
+    "url": "/articles/2022-02-04_launching-in-web3-communities-incentives-and-growth-metrics/",
     "promotable": true,
     "thumbnail": "/assets/img/articles/2022-02-04_go-to-market-in-web3/thumbnail-689495df682b.webp",
     "image": "/assets/img/articles/2022-02-04_go-to-market-in-web3/illustration-689495df682b.webp",
@@ -3726,7 +4267,15 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2022-02-04_go-to-market-in-web3/preview-f61bb0f85bfb.webp",
     "previewAlt": "A dandelion scatters luminous seeds across the sky.",
     "publishedAt": 1643976433,
-    "searchTopics": "Governance"
+    "searchTopics": "Governance",
+    "archiveSource": {
+      "name": "Future",
+      "url": "https://future.com/go-to-market-in-web3/",
+      "title": "Go-to-Market in Web3: New Mindsets, Tactics, Metrics"
+    },
+    "previousUrls": [
+      "/articles/2022-02-04_go-to-market-in-web3/"
+    ]
   },
   {
     "category": "technology",
@@ -3736,7 +4285,7 @@ window.PRESENCE_NEWS = [
     "author": "Justin Gage",
     "date": "2022-01-28",
     "readingTime": "16 min read",
-    "url": "/articles/2022-01-28_excel-in-tech-without-learning-to-code/",
+    "url": "/articles/2022-01-28_building-a-technology-career-without-becoming-a-programmer/",
     "promotable": true,
     "thumbnail": "/assets/img/articles/2022-01-28_excel-in-tech-without-learning-to-code/thumbnail-a8a37f875865.webp",
     "image": "/assets/img/articles/2022-01-28_excel-in-tech-without-learning-to-code/illustration-a8a37f875865.webp",
@@ -3745,17 +4294,25 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2022-01-28_excel-in-tech-without-learning-to-code/preview-d268c0a56da0.webp",
     "previewAlt": "A lone figure climbs a suspended staircase toward a bright sun.",
     "publishedAt": 1643385604,
-    "searchTopics": ""
+    "searchTopics": "",
+    "archiveSource": {
+      "name": "Future",
+      "url": "https://future.com/excel-in-tech-without-learning-to-code/",
+      "title": "How to Excel in Tech Without Learning to Code"
+    },
+    "previousUrls": [
+      "/articles/2022-01-28_excel-in-tech-without-learning-to-code/"
+    ]
   },
   {
     "category": "crypto",
     "type": "ARTICLE",
     "title": "Financial Privacy in DeFi and the Questions Regulation Raises",
     "summary": "The Fourth Amendment protects our privacy rights in material that we keep private. The government can’t search our homes or computers, for instance, unless it has a warrant based on specific probable cause to believe…",
-    "author": "Zoran Basich",
+    "author": "Eugene Volokh",
     "date": "2022-01-13",
     "readingTime": "14 min read",
-    "url": "/articles/2022-01-13_defi-gives-financial-privacy-will-regulation-take-it-away/",
+    "url": "/articles/2022-01-13_financial-privacy-in-defi-and-the-questions-regulation-raises/",
     "promotable": true,
     "thumbnail": "/assets/img/articles/2022-01-13_defi-gives-financial-privacy-will-regulation-take-it-away/thumbnail-2f145b345deb.webp",
     "image": "/assets/img/articles/2022-01-13_defi-gives-financial-privacy-will-regulation-take-it-away/illustration-2f145b345deb.webp",
@@ -3764,7 +4321,15 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2022-01-13_defi-gives-financial-privacy-will-regulation-take-it-away/preview-63bad0eb7547.webp",
     "previewAlt": "A floating mask hangs in front of a faceless silhouette.",
     "publishedAt": 1642097596,
-    "searchTopics": "Policy DeFi"
+    "searchTopics": "Policy DeFi",
+    "archiveSource": {
+      "name": "Future",
+      "url": "https://future.com/defi-gives-financial-privacy-will-regulation-take-it-away/",
+      "title": "DeFi Gives Financial Privacy — Will Regulation Take It Away?"
+    },
+    "previousUrls": [
+      "/articles/2022-01-13_defi-gives-financial-privacy-will-regulation-take-it-away/"
+    ]
   },
   {
     "category": "technology",
@@ -3774,7 +4339,7 @@ window.PRESENCE_NEWS = [
     "author": "Carly Ayres",
     "date": "2022-01-11",
     "readingTime": "10 min read",
-    "url": "/articles/2022-01-11_automated-design-apps-design-systems/",
+    "url": "/articles/2022-01-11_how-design-automation-changes-the-designers-role/",
     "promotable": true,
     "thumbnail": "/assets/img/articles/2022-01-11_automated-design-apps-design-systems/thumbnail-36a20397a731.webp",
     "image": "/assets/img/articles/2022-01-11_automated-design-apps-design-systems/illustration-36a20397a731.webp",
@@ -3783,17 +4348,25 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2022-01-11_automated-design-apps-design-systems/preview-c510b8b11b9c.webp",
     "previewAlt": "A glowing idea takes shape in a translucent light bulb.",
     "publishedAt": 1641913220,
-    "searchTopics": "Software"
+    "searchTopics": "Software",
+    "archiveSource": {
+      "name": "Future",
+      "url": "https://future.com/automated-design-apps-design-systems/",
+      "title": "Software Is Automating Design. What Does That Mean For Designers?"
+    },
+    "previousUrls": [
+      "/articles/2022-01-11_automated-design-apps-design-systems/"
+    ]
   },
   {
     "category": "crypto",
     "type": "ARTICLE",
     "title": "Earning a Living Through DAOs and Crypto Networks",
     "summary": "In the future, it’s likely that the average person will not work for a company. Instead, people will earn income in non-traditional ways by taking actions such as playing games, learning new skills, creating art, or…",
-    "author": "Zoran Basich",
+    "author": "Ben Schecter",
     "date": "2021-12-17",
     "readingTime": "18 min read",
-    "url": "/articles/2021-12-17_the-future-of-work-daos-crypto-networks/",
+    "url": "/articles/2021-12-17_earning-a-living-through-daos-and-crypto-networks/",
     "promotable": true,
     "thumbnail": "/assets/img/articles/2021-12-17_the-future-of-work-daos-crypto-networks/thumbnail-4e918e2c7d31.webp",
     "image": "/assets/img/articles/2021-12-17_the-future-of-work-daos-crypto-networks/illustration-4e918e2c7d31.webp",
@@ -3802,17 +4375,25 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2021-12-17_the-future-of-work-daos-crypto-networks/preview-11d0667f372d.webp",
     "previewAlt": "A bright seed floats between two outstretched hands.",
     "publishedAt": 1639760251,
-    "searchTopics": "Governance Networks"
+    "searchTopics": "Governance Networks",
+    "archiveSource": {
+      "name": "Future",
+      "url": "https://future.com/the-future-of-work-daos-crypto-networks/",
+      "title": "The Future of Work is Not Corporate — It’s DAOs and Crypto Networks"
+    },
+    "previousUrls": [
+      "/articles/2021-12-17_the-future-of-work-daos-crypto-networks/"
+    ]
   },
   {
     "category": "crypto",
     "type": "ARTICLE",
     "title": "How Token Incentives Help New Networks Get Started",
     "summary": "The killer app of the internet is networks. The web and email are networks. Social apps like Instagram and Twitter are networks. Marketplaces like Uber and Airbnb are networks. Networks get more valuable with more…",
-    "author": "Zoran Basich",
+    "author": "Chris Dixon",
     "date": "2021-12-09",
     "readingTime": "3 min read",
-    "url": "/articles/2021-12-09_the-web3-playbook-using-token-incentives-to-bootstrap-new-networks/",
+    "url": "/articles/2021-12-09_how-token-incentives-help-new-networks-get-started/",
     "promotable": true,
     "thumbnail": "/assets/img/articles/2021-12-09_the-web3-playbook-using-token-incentives-to-bootstrap-new-networks/thumbnail-fecb571777bb.webp",
     "image": "/assets/img/articles/2021-12-09_the-web3-playbook-using-token-incentives-to-bootstrap-new-networks/illustration-fecb571777bb.webp",
@@ -3821,7 +4402,15 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2021-12-09_the-web3-playbook-using-token-incentives-to-bootstrap-new-networks/preview-9830be73ef4a.webp",
     "previewAlt": "A green shoot unfurls between colorful hills.",
     "publishedAt": 1639091091,
-    "searchTopics": "Governance Networks"
+    "searchTopics": "Governance Networks",
+    "archiveSource": {
+      "name": "Future",
+      "url": "https://future.com/the-web3-playbook-using-token-incentives-to-bootstrap-new-networks/",
+      "title": "The Web3 Playbook: Using Token Incentives to Bootstrap New Networks"
+    },
+    "previousUrls": [
+      "/articles/2021-12-09_the-web3-playbook-using-token-incentives-to-bootstrap-new-networks/"
+    ]
   },
   {
     "category": "companies",
@@ -3831,7 +4420,7 @@ window.PRESENCE_NEWS = [
     "author": "Niya Dragova",
     "date": "2021-12-08",
     "readingTime": "17 min read",
-    "url": "/articles/2021-12-08_equity-compensation-in-tech/",
+    "url": "/articles/2021-12-08_treating-employee-equity-as-an-investment-not-a-windfall/",
     "promotable": true,
     "thumbnail": "/assets/img/articles/2021-12-08_equity-compensation-in-tech/thumbnail-c345a3e372d2.webp",
     "image": "/assets/img/articles/2021-12-08_equity-compensation-in-tech/illustration-c345a3e372d2.webp",
@@ -3840,17 +4429,25 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2021-12-08_equity-compensation-in-tech/preview-03d77f1439c6.webp",
     "previewAlt": "A figure balances on a tilted beam resting on a sphere.",
     "publishedAt": 1638975636,
-    "searchTopics": "Markets"
+    "searchTopics": "Markets",
+    "archiveSource": {
+      "name": "Future",
+      "url": "https://future.com/equity-compensation-in-tech/",
+      "title": "Rethinking Equity Compensation: From Lottery Ticket to Financial Wedge"
+    },
+    "previousUrls": [
+      "/articles/2021-12-08_equity-compensation-in-tech/"
+    ]
   },
   {
     "category": "crypto",
     "type": "ARTICLE",
     "title": "A Reading Guide to DAOs, Their Governance, and Their Uses",
     "summary": "What is (and isn’t) a DAO? Why do DAOs matter? How do DAOs fit into web3, crypto, the creator economy, future of work, and many other areas? Inspired by our NFT Canon earlier this year (and original Crypto Canon)…",
-    "author": "Zoran Basich",
+    "author": "Sonal Chokshi & Zoran Basich & Guy Wuollet",
     "date": "2021-11-20",
     "readingTime": "9 min read",
-    "url": "/articles/2021-11-20_dao-canon/",
+    "url": "/articles/2021-11-20_a-reading-guide-to-daos-their-governance-and-their-uses/",
     "promotable": true,
     "thumbnail": "/assets/img/articles/2021-11-20_dao-canon/thumbnail-dab81ea4e5d8.webp",
     "image": "/assets/img/articles/2021-11-20_dao-canon/illustration-dab81ea4e5d8.webp",
@@ -3859,17 +4456,25 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2021-11-20_dao-canon/preview-7f0a780cf50e.webp",
     "previewAlt": "A reader walks across the pages of a vast open book.",
     "publishedAt": 1637378766,
-    "searchTopics": "Governance NFTs"
+    "searchTopics": "Governance NFTs",
+    "archiveSource": {
+      "name": "Future",
+      "url": "https://future.com/dao-canon/",
+      "title": "DAOs, a Canon"
+    },
+    "previousUrls": [
+      "/articles/2021-11-20_dao-canon/"
+    ]
   },
   {
     "category": "crypto",
     "type": "ARTICLE",
     "title": "Making Online Reputation Portable With Decentralized Identity",
     "summary": "This is the second installment of a two-part series on reputation systems in web3. Read part one here. Web3 is based on the premise that each internet user will have a unique internet identifier, like an email…",
-    "author": "",
+    "author": "Scott Kominers & Jad Esber",
     "date": "2021-11-18",
     "readingTime": "11 min read",
-    "url": "/articles/2021-11-18_decentralized-identity-on-chain-reputation/",
+    "url": "/articles/2021-11-18_making-online-reputation-portable-with-decentralized-identity/",
     "promotable": true,
     "thumbnail": "/assets/img/articles/2021-11-18_decentralized-identity-on-chain-reputation/thumbnail-46d02eb0518c.webp",
     "image": "/assets/img/articles/2021-11-18_decentralized-identity-on-chain-reputation/illustration-46d02eb0518c.webp",
@@ -3878,17 +4483,25 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2021-11-18_decentralized-identity-on-chain-reputation/preview-d1800af5ca11.webp",
     "previewAlt": "A silhouette and its reflection meet over the surface of the water.",
     "publishedAt": 1637247622,
-    "searchTopics": "Governance"
+    "searchTopics": "Governance",
+    "archiveSource": {
+      "name": "Future",
+      "url": "https://future.com/decentralized-identity-on-chain-reputation/",
+      "title": "Decentralized Identity: Your Reputation Travels With You"
+    },
+    "previousUrls": [
+      "/articles/2021-11-18_decentralized-identity-on-chain-reputation/"
+    ]
   },
   {
     "category": "crypto",
     "type": "ARTICLE",
     "title": "Measuring Blockchain Access Beyond Speed and Transaction Fees",
     "summary": "As blockchain technology rapidly gains the attention of a mass audience, the conversation is still centered solely around technical topics related to the scalability of a network — transactions per second, latency…",
-    "author": "Zoran Basich",
+    "author": "Dieter Shirley & Benjamin Ebner",
     "date": "2021-11-16",
     "readingTime": "17 min read",
-    "url": "/articles/2021-11-16_blockchain-networks-and-the-human-factor-how-to-know-whether-theyre-accessible/",
+    "url": "/articles/2021-11-16_measuring-blockchain-access-beyond-speed-and-transaction-fees/",
     "promotable": true,
     "thumbnail": "/assets/img/articles/2021-11-16_blockchain-networks-and-the-human-factor-how-to-know-whether-theyre-accessible/thumbnail-55cbb487cb9c.webp",
     "image": "/assets/img/articles/2021-11-16_blockchain-networks-and-the-human-factor-how-to-know-whether-theyre-accessible/illustration-55cbb487cb9c.webp",
@@ -3897,7 +4510,15 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2021-11-16_blockchain-networks-and-the-human-factor-how-to-know-whether-theyre-accessible/preview-c44b2a58d63d.webp",
     "previewAlt": "A ribbon of light links two distant towers.",
     "publishedAt": 1637105428,
-    "searchTopics": "Networks"
+    "searchTopics": "Networks",
+    "archiveSource": {
+      "name": "Future",
+      "url": "https://future.com/blockchain-networks-and-the-human-factor-how-to-know-whether-theyre-accessible/",
+      "title": "Blockchain Networks and the Human Factor: How to Know Whether They’re Accessible"
+    },
+    "previousUrls": [
+      "/articles/2021-11-16_blockchain-networks-and-the-human-factor-how-to-know-whether-theyre-accessible/"
+    ]
   },
   {
     "category": "technology",
@@ -3907,7 +4528,7 @@ window.PRESENCE_NEWS = [
     "author": "Dan Runcie",
     "date": "2021-11-10",
     "readingTime": "9 min read",
-    "url": "/articles/2021-11-10_creator-economy-levels/",
+    "url": "/articles/2021-11-10_from-hobbyist-to-mogul-what-creators-need-at-every-stage/",
     "promotable": true,
     "thumbnail": "/assets/img/articles/2021-11-10_creator-economy-levels/thumbnail-821c84d117f8.webp",
     "image": "/assets/img/articles/2021-11-10_creator-economy-levels/illustration-821c84d117f8.webp",
@@ -3916,7 +4537,15 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2021-11-10_creator-economy-levels/preview-20bb56c55215.webp",
     "previewAlt": "A beam of light rises from a series of stepped towers.",
     "publishedAt": 1636556443,
-    "searchTopics": "Creators"
+    "searchTopics": "Creators",
+    "archiveSource": {
+      "name": "Future",
+      "url": "https://future.com/creator-economy-levels/",
+      "title": "The Overlooked Levels of the Creator Economy"
+    },
+    "previousUrls": [
+      "/articles/2021-11-10_creator-economy-levels/"
+    ]
   },
   {
     "category": "technology",
@@ -3926,7 +4555,7 @@ window.PRESENCE_NEWS = [
     "author": "Keith Schacht",
     "date": "2021-11-04",
     "readingTime": "9 min read",
-    "url": "/articles/2021-11-04_web-browser-for-kids/",
+    "url": "/articles/2021-11-04_designing-a-web-browser-for-children-under-ten/",
     "promotable": true,
     "thumbnail": "/assets/img/articles/2021-11-04_web-browser-for-kids/thumbnail-ab3f012904bb.webp",
     "image": "/assets/img/articles/2021-11-04_web-browser-for-kids/illustration-ab3f012904bb.webp",
@@ -3935,17 +4564,25 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2021-11-04_web-browser-for-kids/preview-b45ded2d2569.webp",
     "previewAlt": "Luminous doorways recede into the distance in front of a traveler.",
     "publishedAt": 1636038039,
-    "searchTopics": ""
+    "searchTopics": "",
+    "archiveSource": {
+      "name": "Future",
+      "url": "https://future.com/web-browser-for-kids/",
+      "title": "The Future of Kidtech: A Web Browser for the Under-10 Set"
+    },
+    "previousUrls": [
+      "/articles/2021-11-04_web-browser-for-kids/"
+    ]
   },
   {
     "category": "crypto",
     "type": "ARTICLE",
     "title": "The Governance Choices That Shape a DAO",
     "summary": "As DeFi and NFT communities grow enormously in size, how to govern decentralized protocols takes on added importance. Now and over the next few years, one of the most immediate challenges facing these communities is…",
-    "author": "Zoran Basich",
+    "author": "Tarun Chitra",
     "date": "2021-11-03",
     "readingTime": "20 min read",
-    "url": "/articles/2021-11-03_building-and-running-a-dao-why-governance-matters/",
+    "url": "/articles/2021-11-03_the-governance-choices-that-shape-a-dao/",
     "promotable": true,
     "thumbnail": "/assets/img/articles/2021-11-03_building-and-running-a-dao-why-governance-matters/thumbnail-9c1c36ea74bc.webp",
     "image": "/assets/img/articles/2021-11-03_building-and-running-a-dao-why-governance-matters/illustration-9c1c36ea74bc.webp",
@@ -3954,7 +4591,15 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2021-11-03_building-and-running-a-dao-why-governance-matters/preview-b92de3ca5b4d.webp",
     "previewAlt": "Small figures stand on opposite sides of a giant voting box.",
     "publishedAt": 1635948039,
-    "searchTopics": "Governance DeFi NFTs"
+    "searchTopics": "Governance DeFi NFTs",
+    "archiveSource": {
+      "name": "Future",
+      "url": "https://future.com/building-and-running-a-dao-why-governance-matters/",
+      "title": "Building and Running a DAO: Why Governance Matters"
+    },
+    "previousUrls": [
+      "/articles/2021-11-03_building-and-running-a-dao-why-governance-matters/"
+    ]
   },
   {
     "category": "companies",
@@ -3964,7 +4609,7 @@ window.PRESENCE_NEWS = [
     "author": "Nathan Baschez",
     "date": "2021-10-28",
     "readingTime": "11 min read",
-    "url": "/articles/2021-10-28_creator-platforms-neglect-the-sell/",
+    "url": "/articles/2021-10-28_creator-platforms-need-to-help-make-the-sale/",
     "promotable": true,
     "thumbnail": "/assets/img/articles/2021-10-28_creator-platforms-neglect-the-sell/thumbnail-66366e0cc26a.webp",
     "image": "/assets/img/articles/2021-10-28_creator-platforms-neglect-the-sell/illustration-66366e0cc26a.webp",
@@ -3973,7 +4618,15 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2021-10-28_creator-platforms-neglect-the-sell/preview-14179669205d.webp",
     "previewAlt": "A glowing card is offered by a stylized hand.",
     "publishedAt": 1635433242,
-    "searchTopics": "Creators Payments"
+    "searchTopics": "Creators Payments",
+    "archiveSource": {
+      "name": "Future",
+      "url": "https://future.com/creator-platforms-neglect-the-sell/",
+      "title": "What’s Next for Creator Platforms? Learning to Sell"
+    },
+    "previousUrls": [
+      "/articles/2021-10-28_creator-platforms-neglect-the-sell/"
+    ]
   },
   {
     "category": "technology",
@@ -3983,7 +4636,7 @@ window.PRESENCE_NEWS = [
     "author": "Rui Ma",
     "date": "2021-10-19",
     "readingTime": "8 min read",
-    "url": "/articles/2021-10-19_strategy-behind-china-tech/",
+    "url": "/articles/2021-10-19_why-chinas-tech-companies-keep-reinventing-their-core-products/",
     "promotable": true,
     "thumbnail": "/assets/img/articles/2021-10-19_strategy-behind-china-tech/thumbnail-c0529d74d568.webp",
     "image": "/assets/img/articles/2021-10-19_strategy-behind-china-tech/illustration-c0529d74d568.webp",
@@ -3992,17 +4645,25 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2021-10-19_strategy-behind-china-tech/preview-2b5ec8e9a6e5.webp",
     "previewAlt": "A lone figure climbs a suspended staircase toward a bright sun.",
     "publishedAt": 1634655619,
-    "searchTopics": ""
+    "searchTopics": "",
+    "archiveSource": {
+      "name": "Future",
+      "url": "https://future.com/strategy-behind-china-tech/",
+      "title": "The Brazen Strategy Behind China Tech’s Growth"
+    },
+    "previousUrls": [
+      "/articles/2021-10-19_strategy-behind-china-tech/"
+    ]
   },
   {
     "category": "crypto",
     "type": "ARTICLE",
     "title": "Why Tokens Can Be More Than Money or Collectibles",
     "summary": "Major computing waves generally have two eras: the skeuomorphic era and the native era. In the skeuomorphic era, the design thinking is largely adapted from older domains. For example, the early web was mostly…",
-    "author": "Zoran Basich",
+    "author": "Chris Dixon",
     "date": "2021-10-13",
     "readingTime": "3 min read",
-    "url": "/articles/2021-10-13_tokens-are-a-new-digital-primitive/",
+    "url": "/articles/2021-10-13_why-tokens-can-be-more-than-money-or-collectibles/",
     "promotable": true,
     "thumbnail": "/assets/img/articles/2021-10-13_tokens-are-a-new-digital-primitive/thumbnail-b8063f98a136.webp",
     "image": "/assets/img/articles/2021-10-13_tokens-are-a-new-digital-primitive/illustration-b8063f98a136.webp",
@@ -4011,7 +4672,15 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2021-10-13_tokens-are-a-new-digital-primitive/preview-47c21fcb62a0.webp",
     "previewAlt": "Bright bodies orbit a sphere on intersecting paths.",
     "publishedAt": 1634137255,
-    "searchTopics": ""
+    "searchTopics": "",
+    "archiveSource": {
+      "name": "Future",
+      "url": "https://future.com/tokens-are-a-new-digital-primitive/",
+      "title": "Tokens: A New Digital Primitive"
+    },
+    "previousUrls": [
+      "/articles/2021-10-13_tokens-are-a-new-digital-primitive/"
+    ]
   },
   {
     "category": "crypto",
@@ -4021,7 +4690,7 @@ window.PRESENCE_NEWS = [
     "author": "Parag Khanna",
     "date": "2021-10-12",
     "readingTime": "9 min read",
-    "url": "/articles/2021-10-12_the-world-needs-a-new-protocol-for-global-travel/",
+    "url": "/articles/2021-10-12_rethinking-the-rules-that-govern-global-travel/",
     "promotable": true,
     "thumbnail": "/assets/img/articles/2021-10-12_the-world-needs-a-new-protocol-for-global-travel/thumbnail-9d3a433838c2.webp",
     "image": "/assets/img/articles/2021-10-12_the-world-needs-a-new-protocol-for-global-travel/illustration-9d3a433838c2.webp",
@@ -4030,7 +4699,15 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2021-10-12_the-world-needs-a-new-protocol-for-global-travel/preview-807c2743db73.webp",
     "previewAlt": "A small sailboat crosses rolling waves under a luminous sky.",
     "publishedAt": 1634054834,
-    "searchTopics": ""
+    "searchTopics": "",
+    "archiveSource": {
+      "name": "Future",
+      "url": "https://future.com/the-world-needs-a-new-protocol-for-global-travel/",
+      "title": "The World Needs a New Protocol for Global Travel"
+    },
+    "previousUrls": [
+      "/articles/2021-10-12_the-world-needs-a-new-protocol-for-global-travel/"
+    ]
   },
   {
     "category": "technology",
@@ -4040,7 +4717,7 @@ window.PRESENCE_NEWS = [
     "author": "Molly Mielke",
     "date": "2021-10-08",
     "readingTime": "10 min read",
-    "url": "/articles/2021-10-08_software-style-over-branding/",
+    "url": "/articles/2021-10-08_making-software-people-can-recognize-themselves-in/",
     "promotable": true,
     "thumbnail": "/assets/img/articles/2021-10-08_software-style-over-branding/thumbnail-65639bf130f4.webp",
     "image": "/assets/img/articles/2021-10-08_software-style-over-branding/illustration-65639bf130f4.webp",
@@ -4049,17 +4726,25 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2021-10-08_software-style-over-branding/preview-cc6961ef1c7c.webp",
     "previewAlt": "A silhouette and its reflection meet over the surface of the water.",
     "publishedAt": 1633707037,
-    "searchTopics": "Software"
+    "searchTopics": "Software",
+    "archiveSource": {
+      "name": "Future",
+      "url": "https://future.com/software-style-over-branding/",
+      "title": "Why We Crave Software With Style Over “Branding”"
+    },
+    "previousUrls": [
+      "/articles/2021-10-08_software-style-over-branding/"
+    ]
   },
   {
     "category": "crypto",
     "type": "ARTICLE",
     "title": "Web3 and the Return of User-Owned Networks",
     "summary": "Web1 (roughly 1990-2005) was about open protocols that were decentralized and community-governed. Most of the value accrued to the edges of the network — users and builders. Web2 (roughly 2005-2020) was about siloed…",
-    "author": "Zoran Basich",
+    "author": "Chris Dixon",
     "date": "2021-10-07",
     "readingTime": "3 min read",
-    "url": "/articles/2021-10-07_why-web3-matters/",
+    "url": "/articles/2021-10-07_web3-and-the-return-of-user-owned-networks/",
     "promotable": true,
     "thumbnail": "/assets/img/articles/2021-10-07_why-web3-matters/thumbnail-2427ddb5eb71.webp",
     "image": "/assets/img/articles/2021-10-07_why-web3-matters/illustration-2427ddb5eb71.webp",
@@ -4068,7 +4753,15 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2021-10-07_why-web3-matters/preview-5f06dd0b3fc8.webp",
     "previewAlt": "A web of illuminated spheres connects distant points in the dark.",
     "publishedAt": 1633611646,
-    "searchTopics": "Networks Governance"
+    "searchTopics": "Networks Governance",
+    "archiveSource": {
+      "name": "Future",
+      "url": "https://future.com/why-web3-matters/",
+      "title": "Why Web3 Matters"
+    },
+    "previousUrls": [
+      "/articles/2021-10-07_why-web3-matters/"
+    ]
   },
   {
     "category": "companies",
@@ -4078,7 +4771,7 @@ window.PRESENCE_NEWS = [
     "author": "Dave Edwards",
     "date": "2021-10-05",
     "readingTime": "22 min read",
-    "url": "/articles/2021-10-05_music-copyright-ugc/",
+    "url": "/articles/2021-10-05_what-music-can-learn-from-gamings-creator-ecosystem/",
     "promotable": true,
     "thumbnail": "/assets/img/articles/2021-10-05_music-copyright-ugc/thumbnail-78716c9e1e3d.webp",
     "image": "/assets/img/articles/2021-10-05_music-copyright-ugc/illustration-78716c9e1e3d.webp",
@@ -4087,17 +4780,25 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2021-10-05_music-copyright-ugc/preview-e67072a2d936.webp",
     "previewAlt": "Radiating waves pass between figures on distant hilltops.",
     "publishedAt": 1633451416,
-    "searchTopics": "Creators"
+    "searchTopics": "Creators",
+    "archiveSource": {
+      "name": "Future",
+      "url": "https://future.com/music-copyright-ugc/",
+      "title": "The Music Industry Is Built on Artists, but Shuns Creators"
+    },
+    "previousUrls": [
+      "/articles/2021-10-05_music-copyright-ugc/"
+    ]
   },
   {
     "category": "crypto",
     "type": "ARTICLE",
     "title": "Designing Reputation Systems That Reward Useful Contributions",
     "summary": "Reputation systems present an opportunity for platforms to recognize—and thus incentivize—participants’ high-quality contributions, including content creation, moderation, community building, and gameplay. This is…",
-    "author": "",
+    "author": "Jad Esber & Scott Kominers",
     "date": "2021-09-30",
     "readingTime": "15 min read",
-    "url": "/articles/2021-09-30_reputation-based-systems/",
+    "url": "/articles/2021-09-30_designing-reputation-systems-that-reward-useful-contributions/",
     "promotable": true,
     "thumbnail": "/assets/img/articles/2021-09-30_reputation-based-systems/thumbnail-aab1d23bab94.webp",
     "image": "/assets/img/articles/2021-09-30_reputation-based-systems/illustration-aab1d23bab94.webp",
@@ -4106,17 +4807,25 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2021-09-30_reputation-based-systems/preview-628bd34a2615.webp",
     "previewAlt": "A large lens reveals a small figure on the horizon.",
     "publishedAt": 1633014022,
-    "searchTopics": ""
+    "searchTopics": "",
+    "archiveSource": {
+      "name": "Future",
+      "url": "https://future.com/reputation-based-systems/",
+      "title": "A Novel Framework for Reputation-Based Systems"
+    },
+    "previousUrls": [
+      "/articles/2021-09-30_reputation-based-systems/"
+    ]
   },
   {
     "category": "crypto",
     "type": "ARTICLE",
     "title": "The Role Stablecoins Could Play in Financial Access",
     "summary": "The promise of providing financial services to underserved communities around the globe is a key motivation for our work, and we’ve been concerned by a counterintuitive trend that’s taken root in Western economies…",
-    "author": "Zoran Basich",
+    "author": "Katie Haun & Tomicah Tillemann & James Rathmell",
     "date": "2021-09-27",
     "readingTime": "10 min read",
-    "url": "/articles/2021-09-27_stablecoins-stability-and-financial-inclusion/",
+    "url": "/articles/2021-09-27_the-role-stablecoins-could-play-in-financial-access/",
     "promotable": true,
     "thumbnail": "/assets/img/articles/2021-09-27_stablecoins-stability-and-financial-inclusion/thumbnail-8d2afb48b016.webp",
     "image": "/assets/img/articles/2021-09-27_stablecoins-stability-and-financial-inclusion/illustration-8d2afb48b016.webp",
@@ -4125,7 +4834,15 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2021-09-27_stablecoins-stability-and-financial-inclusion/preview-37aca70b9c92.webp",
     "previewAlt": "A figure crosses a narrow bridge between two steep cliffs.",
     "publishedAt": 1632733237,
-    "searchTopics": "Stablecoins"
+    "searchTopics": "Stablecoins",
+    "archiveSource": {
+      "name": "Future",
+      "url": "https://future.com/stablecoins-stability-and-financial-inclusion/",
+      "title": "Stablecoins, Stability, and Financial Inclusion"
+    },
+    "previousUrls": [
+      "/articles/2021-09-27_stablecoins-stability-and-financial-inclusion/"
+    ]
   },
   {
     "category": "technology",
@@ -4135,7 +4852,7 @@ window.PRESENCE_NEWS = [
     "author": "Julio Vasconcellos",
     "date": "2021-09-22",
     "readingTime": "8 min read",
-    "url": "/articles/2021-09-22_latin-america-creator-economy/",
+    "url": "/articles/2021-09-22_why-latin-americas-creators-struggle-to-turn-reach-into-revenue/",
     "promotable": true,
     "thumbnail": "/assets/img/articles/2021-09-22_latin-america-creator-economy/thumbnail-dfd891f17b05.webp",
     "image": "/assets/img/articles/2021-09-22_latin-america-creator-economy/illustration-dfd891f17b05.webp",
@@ -4144,7 +4861,15 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2021-09-22_latin-america-creator-economy/preview-80284b4ee3c8.webp",
     "previewAlt": "A red sphere slips through a crack between two opposing cliffs.",
     "publishedAt": 1632322807,
-    "searchTopics": "Creators"
+    "searchTopics": "Creators",
+    "archiveSource": {
+      "name": "Future",
+      "url": "https://future.com/latin-america-creator-economy/",
+      "title": "Inside Latin America’s Creator Economy: Rich in Influence, Poor in Cash"
+    },
+    "previousUrls": [
+      "/articles/2021-09-22_latin-america-creator-economy/"
+    ]
   },
   {
     "category": "technology",
@@ -4154,7 +4879,7 @@ window.PRESENCE_NEWS = [
     "author": "Scott Gottlieb",
     "date": "2021-09-21",
     "readingTime": "7 min read",
-    "url": "/articles/2021-09-21_global-labs-pose-major-threat-heres-what-u-s-should-do/",
+    "url": "/articles/2021-09-21_scott-gottlieb-on-laboratory-risks-and-the-u-s-response/",
     "promotable": true,
     "thumbnail": "/assets/img/articles/2021-09-21_global-labs-pose-major-threat-heres-what-u-s-should-do/thumbnail-bbc7db4f55e7.webp",
     "image": "/assets/img/articles/2021-09-21_global-labs-pose-major-threat-heres-what-u-s-should-do/illustration-bbc7db4f55e7.webp",
@@ -4163,7 +4888,15 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2021-09-21_global-labs-pose-major-threat-heres-what-u-s-should-do/preview-a077806ac080.webp",
     "previewAlt": "Two undulating chains weave into a colorful double helix.",
     "publishedAt": 1632239330,
-    "searchTopics": "Science"
+    "searchTopics": "Science",
+    "archiveSource": {
+      "name": "Future",
+      "url": "https://future.com/global-labs-pose-major-threat-heres-what-u-s-should-do/",
+      "title": "Global Labs Pose Major Threat — Here’s What U.S. Should Do"
+    },
+    "previousUrls": [
+      "/articles/2021-09-21_global-labs-pose-major-threat-heres-what-u-s-should-do/"
+    ]
   },
   {
     "category": "technology",
@@ -4173,7 +4906,7 @@ window.PRESENCE_NEWS = [
     "author": "Andrew Scott",
     "date": "2021-09-15",
     "readingTime": "7 min read",
-    "url": "/articles/2021-09-15_economic-case-for-curbing-aging/",
+    "url": "/articles/2021-09-15_the-economic-value-of-an-extra-year-in-good-health/",
     "promotable": true,
     "thumbnail": "/assets/img/articles/2021-09-15_economic-case-for-curbing-aging/thumbnail-61da2ccf77fc.webp",
     "image": "/assets/img/articles/2021-09-15_economic-case-for-curbing-aging/illustration-61da2ccf77fc.webp",
@@ -4182,17 +4915,25 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2021-09-15_economic-case-for-curbing-aging/preview-73cdf6c1b54a.webp",
     "previewAlt": "A green shoot unfurls between colorful hills.",
     "publishedAt": 1631718030,
-    "searchTopics": "Science"
+    "searchTopics": "Science",
+    "archiveSource": {
+      "name": "Future",
+      "url": "https://future.com/economic-case-for-curbing-aging/",
+      "title": "The Average American Would Pay $242,000 For One Extra Year of Good Health"
+    },
+    "previousUrls": [
+      "/articles/2021-09-15_economic-case-for-curbing-aging/"
+    ]
   },
   {
     "category": "crypto",
     "type": "ARTICLE",
     "title": "Lowering the Barriers to Participation in Crypto Games",
     "summary": "When people talk about the recent past and envision the distant future of crypto, conversation always comes back to the cycle of wealth creation and redistribution. Consciously or unconsciously, there’s an…",
-    "author": "Zoran Basich",
+    "author": "Elena Burger",
     "date": "2021-09-13",
     "readingTime": "11 min read",
-    "url": "/articles/2021-09-13_minimum-viable-participation-in-crypto-games-costs-accessibility/",
+    "url": "/articles/2021-09-13_lowering-the-barriers-to-participation-in-crypto-games/",
     "promotable": true,
     "thumbnail": "/assets/img/articles/2021-09-13_minimum-viable-participation-in-crypto-games-costs-accessibility/thumbnail-267e8d0af22a.webp",
     "image": "/assets/img/articles/2021-09-13_minimum-viable-participation-in-crypto-games-costs-accessibility/illustration-267e8d0af22a.webp",
@@ -4201,7 +4942,15 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2021-09-13_minimum-viable-participation-in-crypto-games-costs-accessibility/preview-4f8f792bd9cc.webp",
     "previewAlt": "A profile speaks through a cone of light.",
     "publishedAt": 1631567736,
-    "searchTopics": "Creators"
+    "searchTopics": "Creators",
+    "archiveSource": {
+      "name": "Future",
+      "url": "https://future.com/minimum-viable-participation-in-crypto-games-costs-accessibility/",
+      "title": "Minimum Viable Participation in Crypto: Games, Costs, & Accessibility"
+    },
+    "previousUrls": [
+      "/articles/2021-09-13_minimum-viable-participation-in-crypto-games-costs-accessibility/"
+    ]
   },
   {
     "category": "technology",
@@ -4211,7 +4960,7 @@ window.PRESENCE_NEWS = [
     "author": "Hannah Zeavin",
     "date": "2021-09-08",
     "readingTime": "10 min read",
-    "url": "/articles/2021-09-08_virtual-therapy-distanced-intimacy/",
+    "url": "/articles/2021-09-08_what-virtual-therapy-changes-about-connection-and-care/",
     "promotable": true,
     "thumbnail": "/assets/img/articles/2021-09-08_virtual-therapy-distanced-intimacy/thumbnail-6a6ddf38be0c.webp",
     "image": "/assets/img/articles/2021-09-08_virtual-therapy-distanced-intimacy/illustration-6a6ddf38be0c.webp",
@@ -4220,7 +4969,15 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2021-09-08_virtual-therapy-distanced-intimacy/preview-2610be74ddc0.webp",
     "previewAlt": "Radiating waves pass between figures on distant hilltops.",
     "publishedAt": 1631087986,
-    "searchTopics": ""
+    "searchTopics": "",
+    "archiveSource": {
+      "name": "Future",
+      "url": "https://future.com/virtual-therapy-distanced-intimacy/",
+      "title": "The Therapist Will See You Now. But Where?"
+    },
+    "previousUrls": [
+      "/articles/2021-09-08_virtual-therapy-distanced-intimacy/"
+    ]
   },
   {
     "category": "technology",
@@ -4230,7 +4987,7 @@ window.PRESENCE_NEWS = [
     "author": "José Luis Ricón",
     "date": "2021-09-08",
     "readingTime": "28 min read",
-    "url": "/articles/2021-09-08_why-california-burns-the-facts-behind-the-flames/",
+    "url": "/articles/2021-09-08_understanding-the-forces-behind-californias-wildfires/",
     "promotable": true,
     "thumbnail": "/assets/img/articles/2021-09-08_why-california-burns-the-facts-behind-the-flames/thumbnail-d7a63f610b53.webp",
     "image": "/assets/img/articles/2021-09-08_why-california-burns-the-facts-behind-the-flames/illustration-d7a63f610b53.webp",
@@ -4239,7 +4996,15 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2021-09-08_why-california-burns-the-facts-behind-the-flames/preview-85d6b3da0e2b.webp",
     "previewAlt": "A crack divides a luminous sphere into two halves.",
     "publishedAt": 1631087910,
-    "searchTopics": "Science"
+    "searchTopics": "Science",
+    "archiveSource": {
+      "name": "Future",
+      "url": "https://future.com/why-california-burns-the-facts-behind-the-flames/",
+      "title": "Why California Burns: The Facts Behind the Flames"
+    },
+    "previousUrls": [
+      "/articles/2021-09-08_why-california-burns-the-facts-behind-the-flames/"
+    ]
   },
   {
     "category": "technology",
@@ -4249,7 +5014,7 @@ window.PRESENCE_NEWS = [
     "author": "Jean Yang",
     "date": "2021-09-08",
     "readingTime": "19 min read",
-    "url": "/articles/2021-09-08_the-case-for-developer-experience/",
+    "url": "/articles/2021-09-08_building-developer-tools-for-messy-evolving-systems/",
     "promotable": true,
     "thumbnail": "/assets/img/articles/2021-09-08_the-case-for-developer-experience/thumbnail-f7a57463b3dc.webp",
     "image": "/assets/img/articles/2021-09-08_the-case-for-developer-experience/illustration-f7a57463b3dc.webp",
@@ -4258,7 +5023,15 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2021-09-08_the-case-for-developer-experience/preview-26de6091efe1.webp",
     "previewAlt": "Glowing transparent layers stack above a dark landscape.",
     "publishedAt": 1631087874,
-    "searchTopics": "Software"
+    "searchTopics": "Software",
+    "archiveSource": {
+      "name": "Future",
+      "url": "https://future.com/the-case-for-developer-experience/",
+      "title": "The Case for ‘Developer Experience’"
+    },
+    "previousUrls": [
+      "/articles/2021-09-08_the-case-for-developer-experience/"
+    ]
   },
   {
     "category": "technology",
@@ -4268,7 +5041,7 @@ window.PRESENCE_NEWS = [
     "author": "Marty Strenczewilk",
     "date": "2021-09-08",
     "readingTime": "13 min read",
-    "url": "/articles/2021-09-08_esports-business-models/",
+    "url": "/articles/2021-09-08_why-esports-needs-its-own-business-model/",
     "promotable": true,
     "thumbnail": "/assets/img/articles/2021-09-08_esports-business-models/thumbnail-674fa54c68ae.webp",
     "image": "/assets/img/articles/2021-09-08_esports-business-models/illustration-674fa54c68ae.webp",
@@ -4277,7 +5050,15 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2021-09-08_esports-business-models/preview-b119d0a7947e.webp",
     "previewAlt": "Three silhouettes in contrasting colors look in the same direction.",
     "publishedAt": 1631087812,
-    "searchTopics": ""
+    "searchTopics": "",
+    "archiveSource": {
+      "name": "Future",
+      "url": "https://future.com/esports-business-models/",
+      "title": "It’s Time for Esports to Stop Idolizing Traditional Sports"
+    },
+    "previousUrls": [
+      "/articles/2021-09-08_esports-business-models/"
+    ]
   },
   {
     "category": "technology",
@@ -4287,7 +5068,7 @@ window.PRESENCE_NEWS = [
     "author": "Ryan Petersen",
     "date": "2021-06-24",
     "readingTime": "10 min read",
-    "url": "/articles/2021-06-24_global-shipping-infrastructure-and-ever-given/",
+    "url": "/articles/2021-06-24_what-the-ever-given-exposed-about-global-shipping/",
     "promotable": true,
     "thumbnail": "/assets/img/articles/2021-06-24_global-shipping-infrastructure-and-ever-given/thumbnail-ed40df4c68aa.webp",
     "image": "/assets/img/articles/2021-06-24_global-shipping-infrastructure-and-ever-given/illustration-ed40df4c68aa.webp",
@@ -4296,7 +5077,15 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2021-06-24_global-shipping-infrastructure-and-ever-given/preview-6c62994e6d15.webp",
     "previewAlt": "A small sailboat crosses rolling waves under a luminous sky.",
     "publishedAt": 1624492809,
-    "searchTopics": ""
+    "searchTopics": "",
+    "archiveSource": {
+      "name": "Future",
+      "url": "https://future.com/global-shipping-infrastructure-and-ever-given/",
+      "title": "Global Shipping Infrastructure and the Ever Given"
+    },
+    "previousUrls": [
+      "/articles/2021-06-24_global-shipping-infrastructure-and-ever-given/"
+    ]
   },
   {
     "category": "companies",
@@ -4306,7 +5095,7 @@ window.PRESENCE_NEWS = [
     "author": "Rajiv Ayyangar",
     "date": "2021-06-16",
     "readingTime": "17 min read",
-    "url": "/articles/2021-06-16_hybrid-anxiety-optimism-future-of-work/",
+    "url": "/articles/2021-06-16_the-difficult-choices-behind-making-hybrid-work-succeed/",
     "promotable": true,
     "thumbnail": "/assets/img/articles/2021-06-16_hybrid-anxiety-optimism-future-of-work/thumbnail-996292c77e0c.webp",
     "image": "/assets/img/articles/2021-06-16_hybrid-anxiety-optimism-future-of-work/illustration-996292c77e0c.webp",
@@ -4315,7 +5104,15 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2021-06-16_hybrid-anxiety-optimism-future-of-work/preview-a0062d3e926f.webp",
     "previewAlt": "A traveler stands at the opening between tall geometric walls.",
     "publishedAt": 1623826865,
-    "searchTopics": ""
+    "searchTopics": "",
+    "archiveSource": {
+      "name": "Future",
+      "url": "https://future.com/hybrid-anxiety-optimism-future-of-work/",
+      "title": "Hybrid Anxiety and Hybrid Optimism: The Near Future of Work"
+    },
+    "previousUrls": [
+      "/articles/2021-06-16_hybrid-anxiety-optimism-future-of-work/"
+    ]
   },
   {
     "category": "technology",
@@ -4325,7 +5122,7 @@ window.PRESENCE_NEWS = [
     "author": "Betül Kaçar",
     "date": "2021-06-16",
     "readingTime": "6 min read",
-    "url": "/articles/2021-06-16_extinction-mining-ancient-innovation-future-solutions/",
+    "url": "/articles/2021-06-16_what-extinct-life-can-teach-us-about-solving-new-problems/",
     "promotable": true,
     "thumbnail": "/assets/img/articles/2021-06-16_extinction-mining-ancient-innovation-future-solutions/thumbnail-a179cc41ef30.webp",
     "image": "/assets/img/articles/2021-06-16_extinction-mining-ancient-innovation-future-solutions/illustration-a179cc41ef30.webp",
@@ -4334,7 +5131,15 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2021-06-16_extinction-mining-ancient-innovation-future-solutions/preview-00d851a6174c.webp",
     "previewAlt": "A tiny figure walks among towering luminous stems.",
     "publishedAt": 1623801619,
-    "searchTopics": ""
+    "searchTopics": "",
+    "archiveSource": {
+      "name": "Future",
+      "url": "https://future.com/extinction-mining-ancient-innovation-future-solutions/",
+      "title": "Extinction Isn’t an End: Mining Ancient Innovation for Future Solutions"
+    },
+    "previousUrls": [
+      "/articles/2021-06-16_extinction-mining-ancient-innovation-future-solutions/"
+    ]
   },
   {
     "category": "technology",
@@ -4344,7 +5149,7 @@ window.PRESENCE_NEWS = [
     "author": "Nicole Forsgren",
     "date": "2021-06-15",
     "readingTime": "12 min read",
-    "url": "/articles/2021-06-15_on-workplace-productivity/",
+    "url": "/articles/2021-06-15_measuring-productivity-by-outcomes-instead-of-activity/",
     "promotable": true,
     "thumbnail": "/assets/img/articles/2021-06-15_on-workplace-productivity/thumbnail-e126bc5c7e08.webp",
     "image": "/assets/img/articles/2021-06-15_on-workplace-productivity/illustration-e126bc5c7e08.webp",
@@ -4353,7 +5158,15 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2021-06-15_on-workplace-productivity/preview-df2215c08a9b.webp",
     "previewAlt": "A large lens reveals a small figure on the horizon.",
     "publishedAt": 1623715652,
-    "searchTopics": ""
+    "searchTopics": "",
+    "archiveSource": {
+      "name": "Future",
+      "url": "https://future.com/on-workplace-productivity/",
+      "title": "On Workplace Productivity"
+    },
+    "previousUrls": [
+      "/articles/2021-06-15_on-workplace-productivity/"
+    ]
   },
   {
     "category": "technology",
@@ -4363,7 +5176,7 @@ window.PRESENCE_NEWS = [
     "author": "Caleb Watney",
     "date": "2021-06-15",
     "readingTime": "21 min read",
-    "url": "/articles/2021-06-15_marshall-plan-to-solve-global-vaccine-shortfall/",
+    "url": "/articles/2021-06-15_a-plan-to-close-the-global-covid-19-vaccine-gap/",
     "promotable": true,
     "thumbnail": "/assets/img/articles/2021-06-15_marshall-plan-to-solve-global-vaccine-shortfall/thumbnail-69beeb919990.webp",
     "image": "/assets/img/articles/2021-06-15_marshall-plan-to-solve-global-vaccine-shortfall/illustration-69beeb919990.webp",
@@ -4372,7 +5185,15 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2021-06-15_marshall-plan-to-solve-global-vaccine-shortfall/preview-7201abcf4705.webp",
     "previewAlt": "A bright seed floats between two outstretched hands.",
     "publishedAt": 1623715611,
-    "searchTopics": "Science"
+    "searchTopics": "Science",
+    "archiveSource": {
+      "name": "Future",
+      "url": "https://future.com/marshall-plan-to-solve-global-vaccine-shortfall/",
+      "title": "A Marshall Plan to Solve the Global Vaccine Shortfall"
+    },
+    "previousUrls": [
+      "/articles/2021-06-15_marshall-plan-to-solve-global-vaccine-shortfall/"
+    ]
   },
   {
     "category": "technology",
@@ -4382,7 +5203,7 @@ window.PRESENCE_NEWS = [
     "author": "Wes Kao",
     "date": "2021-06-15",
     "readingTime": "15 min read",
-    "url": "/articles/2021-06-15_cohort-based-courses/",
+    "url": "/articles/2021-06-15_why-learning-together-gives-online-courses-an-edge/",
     "promotable": true,
     "thumbnail": "/assets/img/articles/2021-06-15_cohort-based-courses/thumbnail-b0bb03882a69.webp",
     "image": "/assets/img/articles/2021-06-15_cohort-based-courses/illustration-b0bb03882a69.webp",
@@ -4391,17 +5212,25 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2021-06-15_cohort-based-courses/preview-eecab9827287.webp",
     "previewAlt": "A reader walks across the pages of a vast open book.",
     "publishedAt": 1623715522,
-    "searchTopics": ""
+    "searchTopics": "",
+    "archiveSource": {
+      "name": "Future",
+      "url": "https://future.com/cohort-based-courses/",
+      "title": "In Online Ed, Content Is No Longer King—Cohorts Are"
+    },
+    "previousUrls": [
+      "/articles/2021-06-15_cohort-based-courses/"
+    ]
   },
   {
     "category": "crypto",
     "type": "ARTICLE",
     "title": "Understanding the Building Blocks of Decentralized Finance",
     "summary": "There’s been a lot of hype, buzz, skepticism, confusion, and excitement around decentralized finance aka “DeFi,” the ecosystem of blockchain-enabled products and services that replace traditional financial…",
-    "author": "Zoran Basich",
+    "author": "Marvin Ammori",
     "date": "2021-06-15",
     "readingTime": "14 min read",
-    "url": "/articles/2021-06-15_what-is-decentralized-finance/",
+    "url": "/articles/2021-06-15_understanding-the-building-blocks-of-decentralized-finance/",
     "promotable": true,
     "thumbnail": "/assets/img/articles/2021-06-15_what-is-decentralized-finance/thumbnail-c3c8a2a8df95.webp",
     "image": "/assets/img/articles/2021-06-15_what-is-decentralized-finance/illustration-c3c8a2a8df95.webp",
@@ -4410,7 +5239,15 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2021-06-15_what-is-decentralized-finance/preview-29e2ec3a6051.webp",
     "previewAlt": "Glowing transparent layers stack above a dark landscape.",
     "publishedAt": 1623715453,
-    "searchTopics": "DeFi Governance"
+    "searchTopics": "DeFi Governance",
+    "archiveSource": {
+      "name": "Future",
+      "url": "https://future.com/what-is-decentralized-finance/",
+      "title": "Decentralized Finance: What It Is, Why It Matters"
+    },
+    "previousUrls": [
+      "/articles/2021-06-15_what-is-decentralized-finance/"
+    ]
   },
   {
     "category": "technology",
@@ -4420,7 +5257,7 @@ window.PRESENCE_NEWS = [
     "author": "Joshua Browder",
     "date": "2021-06-15",
     "readingTime": "9 min read",
-    "url": "/articles/2021-06-15_law-as-code/",
+    "url": "/articles/2021-06-15_how-software-could-reshape-legal-systems/",
     "promotable": true,
     "thumbnail": "/assets/img/articles/2021-06-15_law-as-code/thumbnail-6373dc265404.webp",
     "image": "/assets/img/articles/2021-06-15_law-as-code/illustration-6373dc265404.webp",
@@ -4429,7 +5266,15 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2021-06-15_law-as-code/preview-d51551accf1d.webp",
     "previewAlt": "Light falls between the pillars of a monumental building.",
     "publishedAt": 1623715438,
-    "searchTopics": "Software"
+    "searchTopics": "Software",
+    "archiveSource": {
+      "name": "Future",
+      "url": "https://future.com/law-as-code/",
+      "title": "Law As Code: A Legal System Shaped By Software"
+    },
+    "previousUrls": [
+      "/articles/2021-06-15_law-as-code/"
+    ]
   },
   {
     "category": "companies",
@@ -4439,7 +5284,7 @@ window.PRESENCE_NEWS = [
     "author": "Lenny Rachitsky",
     "date": "2021-06-15",
     "readingTime": "14 min read",
-    "url": "/articles/2026-09-09_north-star-metrics/",
+    "url": "/articles/2026-09-09_finding-the-metric-that-guides-your-business/",
     "promotable": true,
     "republishedDate": "2026-09-09",
     "thumbnail": "/assets/img/articles/2026-09-09_north-star-metrics/thumbnail-faa73f518585.webp",
@@ -4449,17 +5294,26 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2026-09-09_north-star-metrics/preview-0d4d2c290371.webp",
     "previewAlt": "An oversized eye watches a field of shifting parallel stripes.",
     "publishedAt": 1788912127,
-    "searchTopics": ""
+    "searchTopics": "",
+    "archiveSource": {
+      "name": "Future",
+      "url": "https://future.com/north-star-metrics/",
+      "title": "Choosing Your North Star Metric"
+    },
+    "previousUrls": [
+      "/articles/2021-06-15_north-star-metrics/",
+      "/articles/2026-09-09_north-star-metrics/"
+    ]
   },
   {
     "category": "crypto",
     "type": "ARTICLE",
     "title": "How Creator Tokens Could Pave the Way for Community Tokens",
     "summary": "Over the past year, social tokens — those issued by creators and communities to access exclusive perks and invest in works — have taken off in the world of crypto and beyond. Celebrity artists and athletes like…",
-    "author": "",
+    "author": "Alex Masmej",
     "date": "2021-06-15",
     "readingTime": "8 min read",
-    "url": "/articles/2021-06-15_creator-tokens-and-community-tokens/",
+    "url": "/articles/2021-06-15_how-creator-tokens-could-pave-the-way-for-community-tokens/",
     "promotable": true,
     "thumbnail": "/assets/img/articles/2021-06-15_creator-tokens-and-community-tokens/thumbnail-5091eb92cd41.webp",
     "image": "/assets/img/articles/2021-06-15_creator-tokens-and-community-tokens/illustration-5091eb92cd41.webp",
@@ -4468,17 +5322,25 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2021-06-15_creator-tokens-and-community-tokens/preview-a05674621f64.webp",
     "previewAlt": "A dandelion scatters luminous seeds across the sky.",
     "publishedAt": 1623715313,
-    "searchTopics": "Creators"
+    "searchTopics": "Creators",
+    "archiveSource": {
+      "name": "Future",
+      "url": "https://future.com/creator-tokens-and-community-tokens/",
+      "title": "Why Creator Tokens Will Precede Community Tokens"
+    },
+    "previousUrls": [
+      "/articles/2021-06-15_creator-tokens-and-community-tokens/"
+    ]
   },
   {
     "category": "crypto",
     "type": "ARTICLE",
     "title": "Building Entertainment Around Characters a Community Owns",
     "summary": "Every day we consume popular entertainment centered on characters. A collection of successful characters can become the foundation for a franchise — e.g. Star Wars, Marvel, Harry Potter — that can span decades, and…",
-    "author": "Zoran Basich",
+    "author": "Cuy Sheffield",
     "date": "2021-06-15",
     "readingTime": "16 min read",
-    "url": "/articles/2021-06-15_crypto-and-community-owned-characters/",
+    "url": "/articles/2021-06-15_building-entertainment-around-characters-a-community-owns/",
     "promotable": true,
     "thumbnail": "/assets/img/articles/2021-06-15_crypto-and-community-owned-characters/thumbnail-162821c5fa51.webp",
     "image": "/assets/img/articles/2021-06-15_crypto-and-community-owned-characters/illustration-162821c5fa51.webp",
@@ -4487,7 +5349,15 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2021-06-15_crypto-and-community-owned-characters/preview-5c685221ec78.webp",
     "previewAlt": "A floating mask hangs in front of a faceless silhouette.",
     "publishedAt": 1623715311,
-    "searchTopics": "Creators"
+    "searchTopics": "Creators",
+    "archiveSource": {
+      "name": "Future",
+      "url": "https://future.com/crypto-and-community-owned-characters/",
+      "title": "“Fantasy Hollywood” — Crypto and Community-Owned Characters"
+    },
+    "previousUrls": [
+      "/articles/2021-06-15_crypto-and-community-owned-characters/"
+    ]
   },
   {
     "category": "companies",
@@ -4497,7 +5367,7 @@ window.PRESENCE_NEWS = [
     "author": "Jamie Catherwood",
     "date": "2021-06-15",
     "readingTime": "19 min read",
-    "url": "/articles/2021-06-15_speculation-is-necessary-governments-can-help/",
+    "url": "/articles/2021-06-15_channeling-speculation-toward-productive-investment/",
     "promotable": true,
     "thumbnail": "/assets/img/articles/2021-06-15_speculation-is-necessary-governments-can-help/thumbnail-af4665918a8c.webp",
     "image": "/assets/img/articles/2021-06-15_speculation-is-necessary-governments-can-help/illustration-af4665918a8c.webp",
@@ -4506,7 +5376,15 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2021-06-15_speculation-is-necessary-governments-can-help/preview-20f6d70fb0d4.webp",
     "previewAlt": "A beam of light rises from a series of stepped towers.",
     "publishedAt": 1623715311,
-    "searchTopics": "Markets"
+    "searchTopics": "Markets",
+    "archiveSource": {
+      "name": "Future",
+      "url": "https://future.com/speculation-is-necessary-governments-can-help/",
+      "title": "Speculation is Necessary. Governments Can Help."
+    },
+    "previousUrls": [
+      "/articles/2021-06-15_speculation-is-necessary-governments-can-help/"
+    ]
   },
   {
     "category": "technology",
@@ -4516,7 +5394,7 @@ window.PRESENCE_NEWS = [
     "author": "Julie Zhuo",
     "date": "2021-06-15",
     "readingTime": "10 min read",
-    "url": "/articles/2026-09-09_product-thinking/",
+    "url": "/articles/2026-09-09_developing-the-judgment-behind-products-people-love/",
     "promotable": true,
     "republishedDate": "2026-09-09",
     "thumbnail": "/assets/img/articles/2026-09-09_product-thinking/thumbnail-4ff2a9413e05.webp",
@@ -4526,17 +5404,26 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2026-09-09_product-thinking/preview-34a2e1ca60b2.webp",
     "previewAlt": "A glowing idea takes shape in a translucent light bulb.",
     "publishedAt": 1788912107,
-    "searchTopics": ""
+    "searchTopics": "",
+    "archiveSource": {
+      "name": "Future",
+      "url": "https://future.com/product-thinking/",
+      "title": "The Power of Product Thinking"
+    },
+    "previousUrls": [
+      "/articles/2021-06-15_product-thinking/",
+      "/articles/2026-09-09_product-thinking/"
+    ]
   },
   {
     "category": "crypto",
     "type": "ARTICLE",
     "title": "The Different Roles Tokens Play in Digital Economies",
     "summary": "One of the big, frequently discussed ideas of crypto is that it enables creators and communities to build their own internet-native economies. A key component of these economies is tokens, which got a bad rap during…",
-    "author": "Zoran Basich",
+    "author": "Patrick Rivera",
     "date": "2021-06-15",
     "readingTime": "17 min read",
-    "url": "/articles/2021-06-15_a-taxonomy-of-tokens-distinctions-with-a-difference/",
+    "url": "/articles/2021-06-15_the-different-roles-tokens-play-in-digital-economies/",
     "promotable": true,
     "thumbnail": "/assets/img/articles/2021-06-15_a-taxonomy-of-tokens-distinctions-with-a-difference/thumbnail-5b8a000aa204.webp",
     "image": "/assets/img/articles/2021-06-15_a-taxonomy-of-tokens-distinctions-with-a-difference/illustration-5b8a000aa204.webp",
@@ -4545,7 +5432,15 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2021-06-15_a-taxonomy-of-tokens-distinctions-with-a-difference/preview-e2bd82b7cc2a.webp",
     "previewAlt": "Colored spheres roll along parallel tracks, changing direction as they fall.",
     "publishedAt": 1623715305,
-    "searchTopics": ""
+    "searchTopics": "",
+    "archiveSource": {
+      "name": "Future",
+      "url": "https://future.com/a-taxonomy-of-tokens-distinctions-with-a-difference/",
+      "title": "Designing Internet-Native Economies: A Guide to Crypto Tokens"
+    },
+    "previousUrls": [
+      "/articles/2021-06-15_a-taxonomy-of-tokens-distinctions-with-a-difference/"
+    ]
   },
   {
     "category": "companies",
@@ -4555,7 +5450,7 @@ window.PRESENCE_NEWS = [
     "author": "Patrick Woods",
     "date": "2021-06-15",
     "readingTime": "15 min read",
-    "url": "/articles/2021-06-15_community-e2-89-a0-marketing-why-we-need-go-to-community-not-just-go-to-market/",
+    "url": "/articles/2021-06-15_why-building-a-community-requires-more-than-marketing/",
     "promotable": true,
     "thumbnail": "/assets/img/articles/2021-06-15_community-e2-89-a0-marketing-why-we-need-go-to-community-not-just-go-to-market/thumbnail-64c66264e5b8.webp",
     "image": "/assets/img/articles/2021-06-15_community-e2-89-a0-marketing-why-we-need-go-to-community-not-just-go-to-market/illustration-64c66264e5b8.webp",
@@ -4564,7 +5459,15 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2021-06-15_community-e2-89-a0-marketing-why-we-need-go-to-community-not-just-go-to-market/preview-292eb99a6a69.webp",
     "previewAlt": "Radiating waves pass between figures on distant hilltops.",
     "publishedAt": 1623715304,
-    "searchTopics": ""
+    "searchTopics": "",
+    "archiveSource": {
+      "name": "Future",
+      "url": "https://future.com/community-%e2%89%a0-marketing-why-we-need-go-to-community-not-just-go-to-market/",
+      "title": "Community ≠ Marketing: Why We Need Go-to-Community, Not Just Go-to-Market"
+    },
+    "previousUrls": [
+      "/articles/2021-06-15_community-e2-89-a0-marketing-why-we-need-go-to-community-not-just-go-to-market/"
+    ]
   },
   {
     "category": "technology",
@@ -4574,7 +5477,7 @@ window.PRESENCE_NEWS = [
     "author": "Patrick Collison & Tyler Cowen & Patrick Hsu",
     "date": "2021-06-15",
     "readingTime": "18 min read",
-    "url": "/articles/2021-06-15_what-we-learned-doing-fast-grants/",
+    "url": "/articles/2021-06-15_fast-grants-and-the-case-for-more-flexible-science-funding/",
     "promotable": true,
     "thumbnail": "/assets/img/articles/2021-06-15_what-we-learned-doing-fast-grants/thumbnail-c71993a162e8.webp",
     "image": "/assets/img/articles/2021-06-15_what-we-learned-doing-fast-grants/illustration-c71993a162e8.webp",
@@ -4583,7 +5486,15 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2021-06-15_what-we-learned-doing-fast-grants/preview-2e2baaad6949.webp",
     "previewAlt": "Two undulating chains weave into a colorful double helix.",
     "publishedAt": 1623715303,
-    "searchTopics": "Science"
+    "searchTopics": "Science",
+    "archiveSource": {
+      "name": "Future",
+      "url": "https://future.com/what-we-learned-doing-fast-grants/",
+      "title": "What We Learned Doing Fast Grants"
+    },
+    "previousUrls": [
+      "/articles/2021-06-15_what-we-learned-doing-fast-grants/"
+    ]
   },
   {
     "category": "technology",
@@ -4593,7 +5504,7 @@ window.PRESENCE_NEWS = [
     "author": "Bruno Macaes",
     "date": "2021-06-15",
     "readingTime": "10 min read",
-    "url": "/articles/2021-06-15_the-world-game/",
+    "url": "/articles/2021-06-15_how-technology-changes-the-rules-of-global-competition/",
     "promotable": true,
     "thumbnail": "/assets/img/articles/2021-06-15_the-world-game/thumbnail-a4ef5b1b7cf6.webp",
     "image": "/assets/img/articles/2021-06-15_the-world-game/illustration-a4ef5b1b7cf6.webp",
@@ -4602,7 +5513,15 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2021-06-15_the-world-game/preview-7cc1b2d0c977.webp",
     "previewAlt": "A figure balances on a tilted beam resting on a sphere.",
     "publishedAt": 1623715288,
-    "searchTopics": ""
+    "searchTopics": "",
+    "archiveSource": {
+      "name": "Future",
+      "url": "https://future.com/the-world-game/",
+      "title": "The World Game"
+    },
+    "previousUrls": [
+      "/articles/2021-06-15_the-world-game/"
+    ]
   },
   {
     "category": "technology",
@@ -4612,7 +5531,7 @@ window.PRESENCE_NEWS = [
     "author": "Jade Raymond",
     "date": "2021-06-15",
     "readingTime": "11 min read",
-    "url": "/articles/2021-06-15_fans-drive-hit-ips/",
+    "url": "/articles/2021-06-15_how-fans-help-build-enduring-entertainment-franchises/",
     "promotable": true,
     "thumbnail": "/assets/img/articles/2021-06-15_fans-drive-hit-ips/thumbnail-77d5b926350b.webp",
     "image": "/assets/img/articles/2021-06-15_fans-drive-hit-ips/illustration-77d5b926350b.webp",
@@ -4621,7 +5540,15 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2021-06-15_fans-drive-hit-ips/preview-d945980b8d23.webp",
     "previewAlt": "Three silhouettes in contrasting colors look in the same direction.",
     "publishedAt": 1623715287,
-    "searchTopics": "Creators"
+    "searchTopics": "Creators",
+    "archiveSource": {
+      "name": "Future",
+      "url": "https://future.com/fans-drive-hit-ips/",
+      "title": "Fans, Not Professional Developers, Will Drive the Hit IPs of the Future"
+    },
+    "previousUrls": [
+      "/articles/2021-06-15_fans-drive-hit-ips/"
+    ]
   },
   {
     "category": "companies",
@@ -4631,7 +5558,7 @@ window.PRESENCE_NEWS = [
     "author": "Katie Stockton",
     "date": "2021-06-15",
     "readingTime": "7 min read",
-    "url": "/articles/2021-06-15_the-new-market-momentum-reading-the-technical-indicators/",
+    "url": "/articles/2021-06-15_using-technical-indicators-to-read-shifts-in-market-momentum/",
     "promotable": true,
     "thumbnail": "/assets/img/articles/2021-06-15_the-new-market-momentum-reading-the-technical-indicators/thumbnail-142dc0b25c41.webp",
     "image": "/assets/img/articles/2021-06-15_the-new-market-momentum-reading-the-technical-indicators/illustration-142dc0b25c41.webp",
@@ -4640,17 +5567,25 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2021-06-15_the-new-market-momentum-reading-the-technical-indicators/preview-cb68beb9b8af.webp",
     "previewAlt": "A small sailboat crosses rolling waves under a luminous sky.",
     "publishedAt": 1623715282,
-    "searchTopics": "Markets"
+    "searchTopics": "Markets",
+    "archiveSource": {
+      "name": "Future",
+      "url": "https://future.com/the-new-market-momentum-reading-the-technical-indicators/",
+      "title": "The New Market Momentum: Reading the Technical Indicators"
+    },
+    "previousUrls": [
+      "/articles/2021-06-15_the-new-market-momentum-reading-the-technical-indicators/"
+    ]
   },
   {
     "category": "crypto",
     "type": "ARTICLE",
     "title": "How Composable Software Creates Room for New Ideas",
     "summary": "While many in tech and beyond have heard of bitcoin, cryptocurrency, and the concept of a blockchain, less well-known are smart contracts, the major innovation of Ethereum. They’re programs that anyone can write and…",
-    "author": "Zoran Basich",
+    "author": "Linda Xie",
     "date": "2021-06-15",
     "readingTime": "10 min read",
-    "url": "/articles/2021-06-15_how-composability-unlocks-crypto-and-everything-else/",
+    "url": "/articles/2021-06-15_how-composable-software-creates-room-for-new-ideas/",
     "promotable": true,
     "thumbnail": "/assets/img/articles/2021-06-15_how-composability-unlocks-crypto-and-everything-else/thumbnail-f77f766b21d5.webp",
     "image": "/assets/img/articles/2021-06-15_how-composability-unlocks-crypto-and-everything-else/illustration-f77f766b21d5.webp",
@@ -4659,17 +5594,25 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2021-06-15_how-composability-unlocks-crypto-and-everything-else/preview-6ca476862315.webp",
     "previewAlt": "Glowing transparent layers stack above a dark landscape.",
     "publishedAt": 1623715275,
-    "searchTopics": "Software Bitcoin Ethereum"
+    "searchTopics": "Software Bitcoin Ethereum",
+    "archiveSource": {
+      "name": "Future",
+      "url": "https://future.com/how-composability-unlocks-crypto-and-everything-else/",
+      "title": "Composability is Innovation"
+    },
+    "previousUrls": [
+      "/articles/2021-06-15_how-composability-unlocks-crypto-and-everything-else/"
+    ]
   },
   {
     "category": "companies",
     "type": "ARTICLE",
     "title": "Rebuilding the Web Around Personal Data Privacy",
     "summary": "Our private lives have become a public commodity. Today, the business model of the web is to provide free services in exchange for personal data. Web services then sell this data. The user is not given a choice and…",
-    "author": "Zoran Basich",
+    "author": "Howard Wu",
     "date": "2021-06-15",
     "readingTime": "9 min read",
-    "url": "/articles/2021-06-15_a-privacy-layer-for-the-web-can-change-everything/",
+    "url": "/articles/2021-06-15_rebuilding-the-web-around-personal-data-privacy/",
     "promotable": true,
     "thumbnail": "/assets/img/articles/2021-06-15_a-privacy-layer-for-the-web-can-change-everything/thumbnail-82cac0e1ed81.webp",
     "image": "/assets/img/articles/2021-06-15_a-privacy-layer-for-the-web-can-change-everything/illustration-82cac0e1ed81.webp",
@@ -4678,7 +5621,15 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2021-06-15_a-privacy-layer-for-the-web-can-change-everything/preview-98f857e46f51.webp",
     "previewAlt": "Light pours through a giant keyhole in front of a small figure.",
     "publishedAt": 1623715272,
-    "searchTopics": "Exchanges"
+    "searchTopics": "Exchanges",
+    "archiveSource": {
+      "name": "Future",
+      "url": "https://future.com/a-privacy-layer-for-the-web-can-change-everything/",
+      "title": "How the Coming Privacy Layer Will Fix the Broken Web"
+    },
+    "previousUrls": [
+      "/articles/2021-06-15_a-privacy-layer-for-the-web-can-change-everything/"
+    ]
   },
   {
     "category": "technology",
@@ -4688,7 +5639,7 @@ window.PRESENCE_NEWS = [
     "author": "Byrne Hobart",
     "date": "2021-06-15",
     "readingTime": "10 min read",
-    "url": "/articles/2021-06-15_well-behaved-bubbles-history-innovation/",
+    "url": "/articles/2021-06-15_when-speculative-bubbles-help-coordinate-innovation/",
     "promotable": true,
     "thumbnail": "/assets/img/articles/2021-06-15_well-behaved-bubbles-history-innovation/thumbnail-406ed36e775c.webp",
     "image": "/assets/img/articles/2021-06-15_well-behaved-bubbles-history-innovation/illustration-406ed36e775c.webp",
@@ -4697,7 +5648,15 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2021-06-15_well-behaved-bubbles-history-innovation/preview-899d4ec32103.webp",
     "previewAlt": "Bright bodies orbit a sphere on intersecting paths.",
     "publishedAt": 1623715271,
-    "searchTopics": ""
+    "searchTopics": "",
+    "archiveSource": {
+      "name": "Future",
+      "url": "https://future.com/well-behaved-bubbles-history-innovation/",
+      "title": "Well-Behaved Bubbles Often Make History"
+    },
+    "previousUrls": [
+      "/articles/2021-06-15_well-behaved-bubbles-history-innovation/"
+    ]
   },
   {
     "category": "technology",
@@ -4707,7 +5666,7 @@ window.PRESENCE_NEWS = [
     "author": "Malcolm MacLeod",
     "date": "2021-06-15",
     "readingTime": "12 min read",
-    "url": "/articles/2021-06-15_publomics-replication-crisis/",
+    "url": "/articles/2021-06-15_using-large-scale-literature-analysis-to-tackle-the-replication-crisis/",
     "promotable": true,
     "thumbnail": "/assets/img/articles/2021-06-15_publomics-replication-crisis/thumbnail-324baa7eb540.webp",
     "image": "/assets/img/articles/2021-06-15_publomics-replication-crisis/illustration-324baa7eb540.webp",
@@ -4716,7 +5675,15 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2021-06-15_publomics-replication-crisis/preview-622481c57f94.webp",
     "previewAlt": "A reader walks across the pages of a vast open book.",
     "publishedAt": 1623715270,
-    "searchTopics": "Science"
+    "searchTopics": "Science",
+    "archiveSource": {
+      "name": "Future",
+      "url": "https://future.com/publomics-replication-crisis/",
+      "title": "An “Omics” Answer to the Replication Crisis"
+    },
+    "previousUrls": [
+      "/articles/2021-06-15_publomics-replication-crisis/"
+    ]
   },
   {
     "category": "technology",
@@ -4726,7 +5693,7 @@ window.PRESENCE_NEWS = [
     "author": "Dan Wang",
     "date": "2021-06-15",
     "readingTime": "7 min read",
-    "url": "/articles/2021-06-15_the-silicon-in-silicon-valley-again/",
+    "url": "/articles/2021-06-15_why-progress-in-the-physical-world-still-matters-to-tech/",
     "promotable": true,
     "thumbnail": "/assets/img/articles/2021-06-15_the-silicon-in-silicon-valley-again/thumbnail-c201db185795.webp",
     "image": "/assets/img/articles/2021-06-15_the-silicon-in-silicon-valley-again/illustration-c201db185795.webp",
@@ -4735,7 +5702,15 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2021-06-15_the-silicon-in-silicon-valley-again/preview-e7ef10888d94.webp",
     "previewAlt": "A figure crosses a narrow bridge between two steep cliffs.",
     "publishedAt": 1623715266,
-    "searchTopics": ""
+    "searchTopics": "",
+    "archiveSource": {
+      "name": "Future",
+      "url": "https://future.com/the-silicon-in-silicon-valley-again/",
+      "title": "The Silicon in Silicon Valley, Again"
+    },
+    "previousUrls": [
+      "/articles/2021-06-15_the-silicon-in-silicon-valley-again/"
+    ]
   },
   {
     "category": "technology",
@@ -4745,7 +5720,7 @@ window.PRESENCE_NEWS = [
     "author": "Leidy Klotz",
     "date": "2021-06-15",
     "readingTime": "6 min read",
-    "url": "/articles/2021-06-15_the-untapped-potential-of-subtraction/",
+    "url": "/articles/2021-06-15_solving-problems-by-taking-things-away/",
     "promotable": true,
     "thumbnail": "/assets/img/articles/2021-06-15_the-untapped-potential-of-subtraction/thumbnail-065745bb3b3a.webp",
     "image": "/assets/img/articles/2021-06-15_the-untapped-potential-of-subtraction/illustration-065745bb3b3a.webp",
@@ -4754,7 +5729,15 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2021-06-15_the-untapped-potential-of-subtraction/preview-23422de74ff5.webp",
     "previewAlt": "An hourglass releases a thin stream of light.",
     "publishedAt": 1623715264,
-    "searchTopics": ""
+    "searchTopics": "",
+    "archiveSource": {
+      "name": "Future",
+      "url": "https://future.com/the-untapped-potential-of-subtraction/",
+      "title": "The Untapped Potential of Less"
+    },
+    "previousUrls": [
+      "/articles/2021-06-15_the-untapped-potential-of-subtraction/"
+    ]
   },
   {
     "category": "technology",
@@ -4764,7 +5747,7 @@ window.PRESENCE_NEWS = [
     "author": "Joost van Dreunen",
     "date": "2021-06-15",
     "readingTime": "9 min read",
-    "url": "/articles/2021-06-15_the-creator-economy-for-gaming/",
+    "url": "/articles/2021-06-15_how-players-are-becoming-creators-and-earning-through-games/",
     "promotable": true,
     "thumbnail": "/assets/img/articles/2021-06-15_the-creator-economy-for-gaming/thumbnail-59e3793664e0.webp",
     "image": "/assets/img/articles/2021-06-15_the-creator-economy-for-gaming/illustration-59e3793664e0.webp",
@@ -4773,17 +5756,25 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2021-06-15_the-creator-economy-for-gaming/preview-bcd799a167d0.webp",
     "previewAlt": "A joystick reaches up from a game console into a glowing sky.",
     "publishedAt": 1623715261,
-    "searchTopics": "Creators"
+    "searchTopics": "Creators",
+    "archiveSource": {
+      "name": "Future",
+      "url": "https://future.com/the-creator-economy-for-gaming/",
+      "title": "The Creator Economy Comes for Gaming"
+    },
+    "previousUrls": [
+      "/articles/2021-06-15_the-creator-economy-for-gaming/"
+    ]
   },
   {
     "category": "crypto",
     "type": "ARTICLE",
     "title": "A Curated Guide to Understanding and Building With NFTs",
     "summary": "The NFT Canon is a go-to resource for artists and creators, developers, corporations and institutions, communities and other organizations seeking to understand or do more with non-fungible tokens. It’s a curated…",
-    "author": "Sonal Chokshi",
+    "author": "Sonal Chokshi & Chris Dixon & Denis Nazarov & Jesse Walden & Linda Xie",
     "date": "2021-04-02",
     "readingTime": "12 min read",
-    "url": "/articles/2021-04-02_nft-canon/",
+    "url": "/articles/2021-04-02_a-curated-guide-to-understanding-and-building-with-nfts/",
     "promotable": true,
     "thumbnail": "/assets/img/articles/2021-04-02_nft-canon/thumbnail-001ef2f47cd5.webp",
     "image": "/assets/img/articles/2021-04-02_nft-canon/illustration-001ef2f47cd5.webp",
@@ -4792,7 +5783,15 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2021-04-02_nft-canon/preview-1d24a3aa4fcd.webp",
     "previewAlt": "A reader walks across the pages of a vast open book.",
     "publishedAt": 1617339644,
-    "searchTopics": "NFTs Software"
+    "searchTopics": "NFTs Software",
+    "archiveSource": {
+      "name": "Future",
+      "url": "https://future.com/nft-canon/",
+      "title": "NFT Canon"
+    },
+    "previousUrls": [
+      "/articles/2021-04-02_nft-canon/"
+    ]
   },
   {
     "category": "crypto",
@@ -4802,7 +5801,7 @@ window.PRESENCE_NEWS = [
     "author": "Chris Dixon",
     "date": "2021-02-27",
     "readingTime": "5 min read",
-    "url": "/articles/2021-02-27_nfts-thousand-true-fans/",
+    "url": "/articles/2021-02-27_how-nfts-could-help-creators-build-around-their-closest-fans/",
     "promotable": true,
     "thumbnail": "/assets/img/articles/2021-02-27_nfts-thousand-true-fans/thumbnail-1896adf1da2c.webp",
     "image": "/assets/img/articles/2021-02-27_nfts-thousand-true-fans/illustration-1896adf1da2c.webp",
@@ -4811,7 +5810,15 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2021-02-27_nfts-thousand-true-fans/preview-7726b777c54c.webp",
     "previewAlt": "A tiny figure walks among towering luminous stems.",
     "publishedAt": 1614422196,
-    "searchTopics": "NFTs Creators"
+    "searchTopics": "NFTs Creators",
+    "archiveSource": {
+      "name": "Future",
+      "url": "https://future.com/nfts-thousand-true-fans/",
+      "title": "NFTs and a Thousand True Fans"
+    },
+    "previousUrls": [
+      "/articles/2021-02-27_nfts-thousand-true-fans/"
+    ]
   },
   {
     "category": "crypto",
@@ -4821,7 +5828,7 @@ window.PRESENCE_NEWS = [
     "author": "Chris Dixon",
     "date": "2021-01-14",
     "readingTime": "5 min read",
-    "url": "/articles/2021-01-14_control-software-powers-internet/",
+    "url": "/articles/2021-01-14_the-choice-between-open-protocols-and-privately-owned-platforms/",
     "promotable": true,
     "thumbnail": "/assets/img/articles/2021-01-14_control-software-powers-internet/thumbnail-fe612889c652.webp",
     "image": "/assets/img/articles/2021-01-14_control-software-powers-internet/illustration-fe612889c652.webp",
@@ -4830,17 +5837,25 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2021-01-14_control-software-powers-internet/preview-54468ffd578d.webp",
     "previewAlt": "An illuminated sphere waits at a barrier between massive pillars.",
     "publishedAt": 1610600456,
-    "searchTopics": "Networks Software"
+    "searchTopics": "Networks Software",
+    "archiveSource": {
+      "name": "Future",
+      "url": "https://future.com/control-software-powers-internet/",
+      "title": "Who Will Control the Software That Powers the Internet?"
+    },
+    "previousUrls": [
+      "/articles/2021-01-14_control-software-powers-internet/"
+    ]
   },
   {
     "category": "crypto",
     "type": "ARTICLE",
     "title": "Lessons for Crypto Builders From the 2020 Startup School",
     "summary": "Crypto has gone through an eventful year. Decentralized exchanges and platforms that allow users to trade, loan, or borrow cryptocurrency have soared in volume. Developers are taking advantage of the flexible…",
-    "author": "Presence Editorial",
+    "author": "Future Editorial",
     "date": "2020-12-28",
     "readingTime": "22 min read",
-    "url": "/articles/2020-12-28_state-crypto-builders-guide/",
+    "url": "/articles/2020-12-28_lessons-for-crypto-builders-from-the-2020-startup-school/",
     "promotable": true,
     "thumbnail": "/assets/img/articles/2020-12-28_state-crypto-builders-guide/thumbnail-17c19509b564.webp",
     "image": "/assets/img/articles/2020-12-28_state-crypto-builders-guide/illustration-17c19509b564.webp",
@@ -4849,7 +5864,15 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2020-12-28_state-crypto-builders-guide/preview-3830e973d270.webp",
     "previewAlt": "A lone figure climbs a suspended staircase toward a bright sun.",
     "publishedAt": 1609146054,
-    "searchTopics": "Startups Exchanges Governance Software"
+    "searchTopics": "Startups Exchanges Governance Software",
+    "archiveSource": {
+      "name": "Future",
+      "url": "https://future.com/state-crypto-builders-guide/",
+      "title": "The State of Crypto: A Builder’s Guide From Crypto Startup School"
+    },
+    "previousUrls": [
+      "/articles/2020-12-28_state-crypto-builders-guide/"
+    ]
   },
   {
     "category": "crypto",
@@ -4859,7 +5882,7 @@ window.PRESENCE_NEWS = [
     "author": "Jesse Walden",
     "date": "2020-04-08",
     "readingTime": "5 min read",
-    "url": "/articles/2020-04-08_crypto-business-model/",
+    "url": "/articles/2020-04-08_how-crypto-changes-who-captures-a-networks-value/",
     "promotable": true,
     "thumbnail": "/assets/img/articles/2020-04-08_crypto-business-model/thumbnail-e09db5f1ead1.webp",
     "image": "/assets/img/articles/2020-04-08_crypto-business-model/illustration-e09db5f1ead1.webp",
@@ -4868,7 +5891,15 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2020-04-08_crypto-business-model/preview-18fae88a06c6.webp",
     "previewAlt": "A web of illuminated spheres connects distant points in the dark.",
     "publishedAt": 1586338782,
-    "searchTopics": "Networks Software"
+    "searchTopics": "Networks Software",
+    "archiveSource": {
+      "name": "Future",
+      "url": "https://future.com/crypto-business-model/",
+      "title": "Crypto’s Business Model is Familiar. What Isn’t is Who Benefits"
+    },
+    "previousUrls": [
+      "/articles/2020-04-08_crypto-business-model/"
+    ]
   },
   {
     "category": "crypto",
@@ -4880,14 +5911,23 @@ window.PRESENCE_NEWS = [
     "readingTime": "11 min read",
     "image": "/assets/img/articles/2020-01-03_credible-neutrality-guiding-principle/vitalik-buterin.webp",
     "imageAlt": "Vitalik Buterin speaking on stage against a purple network with the Ethereum symbol.",
-    "url": "/articles/2026-09-09_credible-neutrality-guiding-principle/",
+    "url": "/articles/2026-09-09_vitalik-buterin-on-building-systems-people-can-trust-as-fair/",
     "promotable": true,
     "featuredRank": 2,
     "republishedDate": "2026-09-09",
     "preview": "/assets/img/articles/2026-09-09_credible-neutrality-guiding-principle/preview-20cd80a69f2f.webp",
     "previewAlt": "Two faces share a beam of light that balances a sun between them.",
     "publishedAt": 1788912000,
-    "searchTopics": "Governance Ethereum"
+    "searchTopics": "Governance Ethereum",
+    "archiveSource": {
+      "name": "Nakamoto",
+      "url": "https://balajis.com/p/credible-neutrality",
+      "title": "Credible Neutrality As A Guiding Principle"
+    },
+    "previousUrls": [
+      "/articles/2020-01-03_credible-neutrality-guiding-principle/",
+      "/articles/2026-09-09_credible-neutrality-guiding-principle/"
+    ]
   },
   {
     "category": "companies",
@@ -4897,7 +5937,7 @@ window.PRESENCE_NEWS = [
     "author": "Anu Hariharan",
     "date": "2016-03-07",
     "readingTime": "1 min read",
-    "url": "/articles/2016-03-07_all-about-network-effects/",
+    "url": "/articles/2016-03-07_understanding-network-effects-platforms-and-marketplaces/",
     "promotable": true,
     "thumbnail": "/assets/img/articles/2016-03-07_all-about-network-effects/thumbnail-83cae2e63b3d.webp",
     "image": "/assets/img/articles/2016-03-07_all-about-network-effects/illustration-83cae2e63b3d.webp",
@@ -4906,6 +5946,14 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2016-03-07_all-about-network-effects/preview-d35723269c3b.webp",
     "previewAlt": "A web of illuminated spheres connects distant points in the dark.",
     "publishedAt": 1457370004,
-    "searchTopics": "Networks"
+    "searchTopics": "Networks",
+    "archiveSource": {
+      "name": "Future",
+      "url": "https://future.com/all-about-network-effects/",
+      "title": "All about Network Effects"
+    },
+    "previousUrls": [
+      "/articles/2016-03-07_all-about-network-effects/"
+    ]
   }
 ];
