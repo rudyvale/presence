@@ -6,7 +6,17 @@
     <description>A daily digest of news, interviews and essays published by Presence.</description>
     <language>en</language>
     <atom:link rel="self" type="application/rss+xml" href="https://presence.news/newsletter/feed.xml" />
-    <lastBuildDate>Sun, 20 Dec 2026 21:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 21:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Presence Newsletter · Monday, December 21, 2026</title>
+      <link>https://presence.news/newsletter/#issue-2026-12-21</link>
+      <guid isPermaLink="true">https://presence.news/newsletter/#issue-2026-12-21</guid>
+      <pubDate>Mon, 21 Dec 2026 21:00:00 GMT</pubDate>
+      <description>&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://presence.news/articles/2026-12-21_slowmist-warns-crypto-stealing-exploits-spread-to-everyday-apps-1e2e44b05d/"&gt;SlowMist Warns Crypto-Stealing Exploits Spread to Everyday Apps&lt;/a&gt;&lt;p&gt;Security firm SlowMist reports that crypto-stealing exploits are now indiscriminately targeting everyday apps and websites on vulnerable iPhones.&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://presence.news/articles/2026-12-21_ethereum-developers-schedule-key-retirement-proposals-for-hegot-u-bb1e4e57e3/"&gt;Ethereum Developers Schedule Key Retirement Proposals for Hegotá Upgrade&lt;/a&gt;&lt;p&gt;Ethereum developers scheduled two proposals on Dec. 17 to let users permanently retire old wallet keys ahead of quantum threats, targeting a spec freeze by Dec. 29.&lt;/p&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
+    </item>
     <item>
       <title>Presence Newsletter · Sunday, December 20, 2026</title>
       <link>https://presence.news/newsletter/#issue-2026-12-20</link>
@@ -135,16 +145,6 @@
       <description>&lt;ul&gt;
 &lt;li&gt;&lt;a href="https://presence.news/articles/2026-12-08_remixpoint-shifts-strategy-bitcoin-sales-opened-warrants-rejected-66e45c74ec/"&gt;Remixpoint Shifts Strategy: Bitcoin Sales Opened, Warrants Rejected&lt;/a&gt;&lt;p&gt;Japanese firm Remixpoint allows partial Bitcoin sales while rejecting warrant fundraising, citing recent share weakness and a focus on financial stability.&lt;/p&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href="https://presence.news/articles/2026-12-08_docsend-phishing-campaign-targets-ledger-and-trezor-users-c9814c7d61/"&gt;DocSend Phishing Campaign Targets Ledger and Trezor Users&lt;/a&gt;&lt;p&gt;SlowMist uncovered a phishing campaign using DocSend to distribute counterfeit wallet apps that steal recovery phrases via Telegram.&lt;/p&gt;&lt;/li&gt;
-&lt;/ul&gt;</description>
-    </item>
-    <item>
-      <title>Presence Newsletter · Monday, December 7, 2026</title>
-      <link>https://presence.news/newsletter/#issue-2026-12-07</link>
-      <guid isPermaLink="true">https://presence.news/newsletter/#issue-2026-12-07</guid>
-      <pubDate>Mon, 07 Dec 2026 21:00:00 GMT</pubDate>
-      <description>&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://presence.news/articles/2026-12-07_bitmine-approaches-5-ethereum-supply-target-amid-market-volatilit-dccc55056d/"&gt;Bitmine Approaches 5% Ethereum Supply Target Amid Market Volatility&lt;/a&gt;&lt;p&gt;Bitmine Immersion Technologies increased its Ethereum holdings by 8,623 tokens last week, nearing a 5% supply target while navigating post-quantum cryptography concerns and market downturns.&lt;/p&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://presence.news/articles/2026-12-07_wall-street-crypto-assets-face-massive-paper-losses-amid-security-74176e67cc/"&gt;Wall Street Crypto Assets Face Massive Paper Losses Amid Security Fears&lt;/a&gt;&lt;p&gt;US spot Bitcoin ETFs excluding Grayscale hold $35 billion in unrealized losses as withdrawals continue despite a history of net inflows.&lt;/p&gt;&lt;/li&gt;
 &lt;/ul&gt;</description>
     </item>
   </channel>
