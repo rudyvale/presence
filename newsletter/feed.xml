@@ -6,7 +6,17 @@
     <description>A daily digest of news, interviews and essays published by Presence.</description>
     <language>en</language>
     <atom:link rel="self" type="application/rss+xml" href="https://presence.news/newsletter/feed.xml" />
-    <lastBuildDate>Mon, 21 Dec 2026 21:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 21:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Presence Newsletter · Tuesday, December 22, 2026</title>
+      <link>https://presence.news/newsletter/#issue-2026-12-22</link>
+      <guid isPermaLink="true">https://presence.news/newsletter/#issue-2026-12-22</guid>
+      <pubDate>Tue, 22 Dec 2026 21:00:00 GMT</pubDate>
+      <description>&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://presence.news/articles/2026-12-22_binance-tightens-leverage-caps-on-altcoin-futures-amid-margin-rul-eebca2a1a2/"&gt;Binance Tightens Leverage Caps on Altcoin Futures Amid Margin Rule Overhaul&lt;/a&gt;&lt;p&gt;Binance reduces maximum leverage on nine altcoins while adjusting position limits and maintenance margins for a broader set of 22 trading pairs starting Saturday.&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://presence.news/articles/2026-12-22_jpmorgan-secures-first-japanese-client-for-blockchain-deposit-ser-911e7fd342/"&gt;JPMorgan Secures First Japanese Client for Blockchain Deposit Service&lt;/a&gt;&lt;p&gt;JPMorgan Chase has secured its first Japanese banking client to offer instant overseas fund transfers in yen and dollars via blockchain.&lt;/p&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
+    </item>
     <item>
       <title>Presence Newsletter · Monday, December 21, 2026</title>
       <link>https://presence.news/newsletter/#issue-2026-12-21</link>
@@ -151,21 +161,6 @@
 &lt;li&gt;&lt;a href="https://presence.news/articles/2026-12-09_ethena-pay-makes-its-earn-vault-available-to-u-s-users-d15bec1a/"&gt;Ethena Pay Makes Its Earn+ Vault Available to U.S. Users&lt;/a&gt;&lt;p&gt;The opt-in vault generates yield through an approximately 11x leveraged USDe loop on Aave v4, with deposit caps and no insurance.&lt;/p&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href="https://presence.news/articles/2026-12-09_starknet-releases-l1-code-for-a-proof-of-work-chain-10c1d98c/"&gt;Starknet Releases L1 Code for a Proof-of-Work Chain&lt;/a&gt;&lt;p&gt;The early, unaudited repository outlines a STRK-only network designed for merge-mining with Bitcoin, with a public testnet expected around Jan. 18, 2027.&lt;/p&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href="https://presence.news/articles/2026-12-09_venice-plans-to-cut-annual-vvv-emissions-to-1m-by-march-d8478f27/"&gt;Venice Plans to Cut Annual VVV Emissions to 1M by March&lt;/a&gt;&lt;p&gt;Three reductions beginning Jan. 5 would narrow the gap between VVV burns and new issuance, while roughly halving staking rewards.&lt;/p&gt;&lt;/li&gt;
-&lt;/ul&gt;</description>
-    </item>
-    <item>
-      <title>Presence Newsletter · Tuesday, December 8, 2026</title>
-      <link>https://presence.news/newsletter/#issue-2026-12-08</link>
-      <guid isPermaLink="true">https://presence.news/newsletter/#issue-2026-12-08</guid>
-      <pubDate>Tue, 08 Dec 2026 21:00:00 GMT</pubDate>
-      <description>&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://presence.news/articles/2026-12-08_remixpoint-shifts-strategy-bitcoin-sales-opened-warrants-rejected-66e45c74ec/"&gt;Remixpoint Shifts Strategy: Bitcoin Sales Opened, Warrants Rejected&lt;/a&gt;&lt;p&gt;Japanese firm Remixpoint allows partial Bitcoin sales while rejecting warrant fundraising, citing recent share weakness and a focus on financial stability.&lt;/p&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://presence.news/articles/2026-12-08_docsend-phishing-campaign-targets-ledger-and-trezor-users-c9814c7d61/"&gt;DocSend Phishing Campaign Targets Ledger and Trezor Users&lt;/a&gt;&lt;p&gt;SlowMist uncovered a phishing campaign using DocSend to distribute counterfeit wallet apps that steal recovery phrases via Telegram.&lt;/p&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://presence.news/articles/2026-12-08_bitcoin-developers-present-shrincs-based-post-quantum-upgrade-design-082552ee/"&gt;Bitcoin Developers Present SHRINCS-Based Post-Quantum Upgrade Design&lt;/a&gt;&lt;p&gt;The proposal combines hash-based SHRINCS signatures with the larger P-521 curve, while omitting Bitcoin’s current curve as confidence in it “seems to be eroding.”&lt;/p&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://presence.news/articles/2026-12-08_ethena-is-a-swing-state-in-the-stablecoin-war-c217f49a/"&gt;Ethena Is a Swing State in the Stablecoin War&lt;/a&gt;&lt;p&gt;Tether plans to invest in Ethena, six months after Coinbase did. Here’s why both dollar giants want a stake in the protocol.&lt;/p&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://presence.news/articles/2026-12-08_ethereum-expands-post-quantum-testnet-as-vitalik-advocates-june-mainnet-upgrade-07c5373e/"&gt;Ethereum Expands Post-Quantum Testnet as Vitalik Advocates June Mainnet Upgrade&lt;/a&gt;&lt;p&gt;The new test network, pq-devnet-2, starts with 65,536 validators using quantum-resistant signatures—6.5 times the number on the first devnet.&lt;/p&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://presence.news/articles/2026-12-08_report-ai-labs-identify-a-non-quantum-weakness-in-elliptic-curve-cryptography-79fbf388/"&gt;Report: AI Labs Identify a Non-Quantum Weakness in Elliptic Curve Cryptography&lt;/a&gt;&lt;p&gt;Sources cited by the New York Times say the attack is not theoretical and requires no quantum computer, but may affect only “a weaker version of E.C.C.”&lt;/p&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://presence.news/articles/2026-12-08_tether-s-investment-in-ethena-6b466b61/"&gt;Tether’s Investment in Ethena&lt;/a&gt;&lt;p&gt;Tether plans to invest in Ethena six months after Coinbase did. Here’s why both dollar giants want a stake.&lt;/p&gt;&lt;/li&gt;
 &lt;/ul&gt;</description>
     </item>
   </channel>
