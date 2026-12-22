@@ -241,6 +241,7 @@
 .profile-social {
   margin-top: 22px;
   display: flex;
+  flex-wrap: wrap;
   gap: 8px;
 }
 
@@ -269,6 +270,7 @@
 .profile-rss { --icon: url("/assets/img/social-rss.svg"); }
 .profile-x { --icon: url("/assets/img/social-x.svg"); }
 .profile-linkedin { --icon: url("/assets/img/social-linkedin.svg"); }
+.profile-telegram { --icon: url("/assets/img/social-telegram.svg"); }
 
 .profile-stories {
   margin-top: 48px;

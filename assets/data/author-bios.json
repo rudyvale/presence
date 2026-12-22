@@ -454,14 +454,16 @@
       "source": "https://presence.news/about/#ren-wu",
       "profile": "ren-wu",
       "role": "Senior Writer and Editor-in-Chief",
-      "x": "https://x.com/0xRenny"
+      "x": "https://x.com/0xRenny",
+      "telegram": "https://t.me/rennywu"
     },
     "Adrian Keller": {
       "bio": "Adrian Keller is the Founder and CEO of Presence. A Messari, The Block and CoinDesk alumnus, he also teaches journalism as an adjunct professor at NYU.",
       "source": "https://presence.news/about/#adrian-keller",
       "profile": "adrian-keller",
       "role": "Founder and CEO",
-      "x": "https://x.com/adrianklr"
+      "x": "https://x.com/adrianklr",
+      "telegram": "https://t.me/Keller_eth"
     },
     "Zanna Gusatsenko": {
       "bio": "Zanna Gusatsenko is a Senior Product Manager at Presence and Adyen, with a background in financial technology, digital product development, and business strategy. Before joining Adyen, she spent nearly four years at Wise, progressing from product analysis to product management, following her earlier career in business analysis at SEB Eesti. Having studied at the University of Tartu, Zanna maintains a particular interest in the evolution of financial services, consumer behaviour, and how emerging technologies shape the way people interact with digital products.",
@@ -469,7 +471,8 @@
       "profile": "zanna-gusatsenko",
       "role": "Senior Product Manager",
       "x": "https://x.com/zannagus",
-      "linkedin": "https://www.linkedin.com/in/zannagus/"
+      "linkedin": "https://www.linkedin.com/in/zannagus/",
+      "telegram": "https://t.me/zannagus"
     },
     "Brandon Christophe Porter": {
       "bio": "Brandon Christophe Porter is Head of Media & Communications at Presence, with a professional background spanning traditional finance, digital asset infrastructure, and financial technology. Previously, Brandon held positions in digital asset product management at Bitpanda, financial analysis at Deutsche Börse Group, and fintech business analysis at N26. Brandon holds an MSc from the Frankfurt School of Finance & Management and is an avid collector of generative art, with a particular interest in the intersection of technology, finance, and digital culture.",
@@ -477,7 +480,8 @@
       "profile": "brandon-christophe-porter",
       "role": "Head of Media & Communications",
       "x": "https://x.com/bcprtr",
-      "linkedin": "https://www.linkedin.com/in/brandonchr/"
+      "linkedin": "https://www.linkedin.com/in/brandonchr/",
+      "telegram": "https://t.me/bcprtr"
     },
     "Alex Masmej": {
       "bio": "Alex Masmej co-founded Showtime, a social network for sharing NFTs.",
