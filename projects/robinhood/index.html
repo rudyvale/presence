@@ -10,7 +10,7 @@
 <link rel="icon" href="/assets/img/presence-icon.png" type="image/png">
 <script src="/assets/js/theme.js?v=6e6d87c6d2ac2486"></script>
 <link rel="stylesheet" href="/assets/css/fonts.css?v=cada80bc581fd7fe">
-<link rel="stylesheet" href="/assets/css/site.css?v=1678e60aae3a89db">
+<link rel="stylesheet" href="/assets/css/site.css?v=38af5cf964d57785">
 <template data-presence-slot="SEO:START"></template>
 <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -128,10 +128,48 @@
   </header>
   <section class="project-coverage" aria-labelledby="project-heading">
     <div class="project-tools">
-      <h2 id="project-heading">Related articles <span>2</span></h2>
-
+      <h2 id="project-heading">Related articles <span>32</span></h2>
+      <div class="project-filter">
+        <label class="visually-hidden" for="news-search">Search articles about Robinhood</label>
+        <input type="search" id="news-search" data-news-search autocomplete="off" placeholder="Search these articles">
+        <span class="visually-hidden" data-news-results aria-live="polite"></span>
+      </div>
     </div>
     <div class="news-grid is-filtered" id="news-grid">
+        <article class="news-card news-card--companies news-card--with-image" data-source-title="🏴 Robinhood&#x27;s Perps Problem" data-topics="CME Derivatives Perpetual futures Robinhood U.S. regulation" data-tags="">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-12-10_robinhood-s-perpetuals-problem-23124054/" aria-label="Read 🏴 Robinhood’s Perpetuals Problem">
+            <img src="/assets/img/articles/2026-12-10_robinhood-s-perpetuals-problem-23124054/preview-21d28aa4c858.webp" alt="🏴 Robinhood’s Perpetuals Problem" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Companies</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2026-12-10">December 10, 2026</time>
+          </div>
+          <h2><a href="/articles/2026-12-10_robinhood-s-perpetuals-problem-23124054/">🏴 Robinhood’s Perpetuals Problem</a></h2>
+          <p class="news-card__summary">Robinhood offers perpetual futures to U.S. users through a European venue, relying on a legal classification that CME is challenging in court.</p>
+          <div class="news-card__foot">
+            <span>Bankless</span>
+            <span>Editor · Adrian Keller</span>
+            <span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Coinbase Launches a Trading Plugin for ChatGPT" data-topics="Coinbase OpenAI AI Markets AI trading ChatGPT Crypto trading OpenAI policy trading safeguards" data-tags="coinbase openai ai markets">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-11-17_coinbase-brings-trading-to-chatgpt-with-a-new-plugin-ac8658f2/" aria-label="Read Coinbase Brings Trading to ChatGPT With a New Plugin">
+            <img src="/assets/img/articles/2026-11-17_coinbase-brings-trading-to-chatgpt-with-a-new-plugin-ac8658f2/preview-f2f1c0b546c7.webp" alt="Coinbase Brings Trading to ChatGPT With a New Plugin" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2026-11-17">November 17, 2026</time>
+          </div>
+          <h2><a href="/articles/2026-11-17_coinbase-brings-trading-to-chatgpt-with-a-new-plugin-ac8658f2/">Coinbase Brings Trading to ChatGPT With a New Plugin</a></h2>
+          <p class="news-card__summary">U.S. users can now trade crypto and other assets within ChatGPT, but each order requires approval through a Coinbase confirmation card.</p>
+          <div class="news-card__foot">
+            <span>William M. Peaster</span>
+            <span>Editor · Adrian Keller</span>
+            <a class="digest-topic" href="/topics/coinbase/">Coinbase</a><span>2 min read</span>
+          </div>
+        </article>
         <article class="news-card news-card--crypto news-card--with-image" data-topics="Arbitrum Startups Security" data-tags="arbitrum startups security">
           <a class="news-card__media" tabindex="-1" href="/articles/2026-10-30_certik-joins-arbitrum-and-robinhood-crypto-to-secure-web3-startup-64ddda4c3c/" aria-label="Read CertiK Joins Arbitrum and Robinhood Crypto to Secure Web3 Startups">
             <img src="/assets/img/articles/2026-10-30_certik-joins-arbitrum-and-robinhood-crypto-to-secure-web3-startup-64ddda4c3c/preview-ad85b9ba6981.webp" alt="A figure crosses a narrow bridge between two steep cliffs." width="1280" height="720" decoding="async" loading="lazy">
@@ -146,6 +184,482 @@
           <div class="news-card__foot">
             <span>Presence Editorial</span>
             <a class="digest-topic" href="/topics/arbitrum/">Arbitrum</a><span>2 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Lighter Set to Add Binary Options Support to Its ZK Prover" data-topics="binary options perpetuals DEXs prediction markets real-world assets USDC ZK proofs" data-tags="">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-09-21_lighter-s-zk-prover-repository-shows-work-on-binary-options-e0a0dcd1/" aria-label="Read Lighter’s ZK Prover Repository Shows Work on Binary Options">
+            <img src="/assets/img/articles/2026-09-21_lighter-s-zk-prover-repository-shows-work-on-binary-options-e0a0dcd1/preview-e5419cafb18b.webp" alt="Lighter’s ZK Prover Repository Shows Work on Binary Options" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2026-09-21">September 21, 2026</time>
+          </div>
+          <h2><a href="/articles/2026-09-21_lighter-s-zk-prover-repository-shows-work-on-binary-options-e0a0dcd1/">Lighter’s ZK Prover Repository Shows Work on Binary Options</a></h2>
+          <p class="news-card__summary">Lighter’s prover repository now includes a commit titled “Binary options support.”</p>
+          <div class="news-card__foot">
+            <span>William M. Peaster</span>
+            <span>Editor · Presence Editorial</span>
+            <span>2 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--companies news-card--with-image" data-source-title="Robinhood Takes Stakes in Crypto.com, OG.com" data-topics="Markets Prediction markets Crypto.com event contracts financial services OG.com prediction markets Robinhood" data-tags="markets prediction-markets">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-09-08_robinhood-takes-stakes-in-crypto-com-and-og-com-ef85e948/" aria-label="Read Robinhood Takes Stakes in Crypto.com and OG.com">
+            <img src="/assets/img/articles/2026-09-08_robinhood-takes-stakes-in-crypto-com-and-og-com-ef85e948/preview-c693b332892c.webp" alt="Robinhood Takes Stakes in Crypto.com and OG.com" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Companies</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2026-09-08">September 8, 2026</time>
+          </div>
+          <h2><a href="/articles/2026-09-08_robinhood-takes-stakes-in-crypto-com-and-og-com-ef85e948/">Robinhood Takes Stakes in Crypto.com and OG.com</a></h2>
+          <p class="news-card__summary">Robinhood plans to add OG.com prediction markets and acquire minority stakes in both OG and Crypto.com as it expands its event-contract business.</p>
+          <div class="news-card__foot">
+            <span>David Christopher</span>
+            <span>Editor · Presence Editorial</span>
+            <a class="digest-topic" href="/topics/markets/">Markets</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="While Some Crypto Firms Collapse, Others Are Buying" data-topics="crypto acquisitions crypto exchanges Market competition onchain infrastructure Stablecoins" data-tags="">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-07-27_as-some-crypto-firms-collapse-others-buy-infrastructure-407f5943/" aria-label="Read As Some Crypto Firms Collapse, Others Buy Infrastructure">
+            <img src="/assets/img/articles/2026-07-27_as-some-crypto-firms-collapse-others-buy-infrastructure-407f5943/preview-2c887f731de9.webp" alt="As Some Crypto Firms Collapse, Others Buy Infrastructure" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">ANALYSIS</span>
+            <time class="news-card__date" datetime="2026-07-27">July 27, 2026</time>
+          </div>
+          <h2><a href="/articles/2026-07-27_as-some-crypto-firms-collapse-others-buy-infrastructure-407f5943/">As Some Crypto Firms Collapse, Others Buy Infrastructure</a></h2>
+          <p class="news-card__summary">MoonPay, Circle, and Kraken all acquired infrastructure this month, but each did so for a different reason.</p>
+          <div class="news-card__foot">
+            <span>David Christopher</span>
+            <span>Editor · Brandon Christophe Porter</span>
+            <span>5 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Kraken Rebuilds App Around Embedded AI Intelligence" data-topics="AI Coinbase AI in trading apps Automated trading Crypto platforms Financial intelligence personal finance" data-tags="ai coinbase">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-07-10_kraken-rebuilds-its-app-around-embedded-ai-08c285e3/" aria-label="Read Kraken Rebuilds Its App Around Embedded AI">
+            <img src="/assets/img/articles/2026-07-10_kraken-rebuilds-its-app-around-embedded-ai-08c285e3/preview-154e3266dcac.webp" alt="Kraken Rebuilds Its App Around Embedded AI" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2026-07-10">July 10, 2026</time>
+          </div>
+          <h2><a href="/articles/2026-07-10_kraken-rebuilds-its-app-around-embedded-ai-08c285e3/">Kraken Rebuilds Its App Around Embedded AI</a></h2>
+          <p class="news-card__summary">Kraken is redesigning its app with AI at its core, joining Coinbase and Robinhood in integrating AI throughout their platforms.</p>
+          <div class="news-card__foot">
+            <span>David Christopher</span>
+            <span>Editor · Presence Editorial</span>
+            <a class="digest-topic" href="/topics/ai/">AI</a><span>2 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--companies news-card--with-image" data-source-title="eToro Leads $12.5M Round for Onchain Perps Platform Extended" data-topics="DeFi Digital wallets eToro Extended Perpetual futures" data-tags="">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-07-02_etoro-leads-12-5m-funding-round-for-onchain-perpetuals-platform-extended-a10a90a6/" aria-label="Read eToro Leads $12.5M Funding Round for Onchain Perpetuals Platform Extended">
+            <img src="/assets/img/articles/2026-07-02_etoro-leads-12-5m-funding-round-for-onchain-perpetuals-platform-extended-a10a90a6/preview-100922c6ba3c.webp" alt="eToro Leads $12.5M Funding Round for Onchain Perpetuals Platform Extended" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Companies</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2026-07-02">July 2, 2026</time>
+          </div>
+          <h2><a href="/articles/2026-07-02_etoro-leads-12-5m-funding-round-for-onchain-perpetuals-platform-extended-a10a90a6/">eToro Leads $12.5M Funding Round for Onchain Perpetuals Platform Extended</a></h2>
+          <p class="news-card__summary">Retail broker eToro led a $12.5 million funding round for Extended, an onchain perpetual futures platform founded by former Revolut employees. eToro plans to integrate the platform into Zengo, the self-custodial wallet it acquired in April.</p>
+          <div class="news-card__foot">
+            <span>David Christopher</span>
+            <span>Editor · Presence Editorial</span>
+            <span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--technology news-card--with-image" data-source-title="The Research You Were Never Going to Read" data-topics="Coinbase AI AI agents Automated trading crypto exchanges financial services Fintech platforms Investment research" data-tags="coinbase ai">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-06-16_the-research-you-were-unlikely-to-read-526493c3/" aria-label="Read The Research You Were Unlikely to Read">
+            <img src="/assets/img/articles/2026-06-16_the-research-you-were-unlikely-to-read-526493c3/preview-d05ffe73193f.webp" alt="The Research You Were Unlikely to Read" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Technology</span>
+            <span class="news-card__type">ANALYSIS</span>
+            <time class="news-card__date" datetime="2026-06-16">June 16, 2026</time>
+          </div>
+          <h2><a href="/articles/2026-06-16_the-research-you-were-unlikely-to-read-526493c3/">The Research You Were Unlikely to Read</a></h2>
+          <p class="news-card__summary">Coinbase is joining a growing group of fintechs using AI agents to make their platforms more valuable as a whole.</p>
+          <div class="news-card__foot">
+            <span>David Christopher</span>
+            <span>Editor · Ren Wu</span>
+            <a class="digest-topic" href="/topics/coinbase/">Coinbase</a><span>4 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--companies news-card--with-image" data-source-title="Robinhood Shares Plunge on Cold Q1 Earnings Report" data-topics="Exchanges crypto revenue Q1 2026 results retail trading Robinhood earnings Trading volumes" data-tags="exchanges">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-04-28_robinhood-shares-slide-after-disappointing-q1-earnings-494a1813/" aria-label="Read Robinhood Shares Slide After Disappointing Q1 Earnings">
+            <img src="/assets/img/articles/2026-04-28_robinhood-shares-slide-after-disappointing-q1-earnings-494a1813/preview-699dbfa8ee38.webp" alt="Robinhood Shares Slide After Disappointing Q1 Earnings" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Companies</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2026-04-28">April 28, 2026</time>
+          </div>
+          <h2><a href="/articles/2026-04-28_robinhood-shares-slide-after-disappointing-q1-earnings-494a1813/">Robinhood Shares Slide After Disappointing Q1 Earnings</a></h2>
+          <p class="news-card__summary">The retail-focused crypto exchange fell short of earnings forecasts, and its shares dropped further after the market closed.</p>
+          <div class="news-card__foot">
+            <span>Jack Inabinet</span>
+            <span>Editor · Presence Editorial</span>
+            <a class="digest-topic" href="/topics/exchanges/">Exchanges</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="The Signal is Fake" data-topics="AI-generated identities financial misinformation identity infrastructure KYC verification proof of personhood social finance" data-tags="">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-03-27_the-feed-s-signal-is-unreliable-1458f3c5/" aria-label="Read The Feed’s Signal Is Unreliable">
+            <img src="/assets/img/articles/2026-03-27_the-feed-s-signal-is-unreliable-1458f3c5/preview-de67278367cc.webp" alt="The Feed’s Signal Is Unreliable" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">ANALYSIS</span>
+            <time class="news-card__date" datetime="2026-03-27">March 27, 2026</time>
+          </div>
+          <h2><a href="/articles/2026-03-27_the-feed-s-signal-is-unreliable-1458f3c5/">The Feed’s Signal Is Unreliable</a></h2>
+          <p class="news-card__summary">Retail investors rely on the feed, but it is not necessarily trustworthy.</p>
+          <div class="news-card__foot">
+            <span>David Christopher</span>
+            <span>Editor · Ren Wu</span>
+            <span>4 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Robinhood Launches Testnet for Arbitrum-Based L2 Blockchain" data-topics="Arbitrum Networks Ethereum Tokenization Ethereum Layer 2 Public testnet Robinhood Chain tokenized real-world assets" data-tags="arbitrum networks ethereum tokenization">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-02-10_robinhood-opens-public-testnet-for-arbitrum-based-layer-2-337a68d5/" aria-label="Read Robinhood Opens Public Testnet for Arbitrum-Based Layer 2">
+            <img src="/assets/img/articles/2026-02-10_robinhood-opens-public-testnet-for-arbitrum-based-layer-2-337a68d5/preview-81f10a25e753.webp" alt="Robinhood Opens Public Testnet for Arbitrum-Based Layer 2" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2026-02-10">February 10, 2026</time>
+          </div>
+          <h2><a href="/articles/2026-02-10_robinhood-opens-public-testnet-for-arbitrum-based-layer-2-337a68d5/">Robinhood Opens Public Testnet for Arbitrum-Based Layer 2</a></h2>
+          <p class="news-card__summary">Robinhood has opened the public testnet for Robinhood Chain, an Ethereum Layer 2 built on Arbitrum and focused on tokenized real-world assets.</p>
+          <div class="news-card__foot">
+            <span>David Christopher</span>
+            <span>Editor · Presence Editorial</span>
+            <a class="digest-topic" href="/topics/arbitrum/">Arbitrum</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Ethereum Perps DEX Lighter Raises $68M at $1.5B Valuation" data-topics="Markets Ethereum Crypto funding Decentralized exchanges Layer 2 Lighter Perpetual futures" data-tags="markets ethereum">
+          <a class="news-card__media" tabindex="-1" href="/articles/2025-11-11_lighter-raises-68-million-at-a-1-5-billion-valuation-3512a771/" aria-label="Read Lighter Raises $68 Million at a $1.5 Billion Valuation">
+            <img src="/assets/img/articles/2025-11-11_lighter-raises-68-million-at-a-1-5-billion-valuation-3512a771/preview-2b26df4415ba.webp" alt="Lighter Raises $68 Million at a $1.5 Billion Valuation" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2025-11-11">November 11, 2025</time>
+          </div>
+          <h2><a href="/articles/2025-11-11_lighter-raises-68-million-at-a-1-5-billion-valuation-3512a771/">Lighter Raises $68 Million at a $1.5 Billion Valuation</a></h2>
+          <p class="news-card__summary">Ethereum-based trading protocol Lighter has raised $68 million at a $1.5 billion valuation, according to The Block .</p>
+          <div class="news-card__foot">
+            <span>Bankless</span>
+            <span>Editor · Presence Editorial</span>
+            <a class="digest-topic" href="/topics/markets/">Markets</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--companies news-card--with-image" data-source-title="Robinhood Crypto Revenue Surges 300% in Q3" data-topics="crypto revenue international expansion prediction markets Q3 earnings Robinhood trading platforms" data-tags="">
+          <a class="news-card__media" tabindex="-1" href="/articles/2025-11-06_robinhood-s-q3-crypto-revenue-jumps-300-9b6b08a1/" aria-label="Read Robinhood’s Q3 Crypto Revenue Jumps 300%">
+            <img src="/assets/img/articles/2025-11-06_robinhood-s-q3-crypto-revenue-jumps-300-9b6b08a1/preview-8fcc5e4f6c13.webp" alt="Robinhood’s Q3 Crypto Revenue Jumps 300%" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Companies</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2025-11-06">November 6, 2025</time>
+          </div>
+          <h2><a href="/articles/2025-11-06_robinhood-s-q3-crypto-revenue-jumps-300-9b6b08a1/">Robinhood’s Q3 Crypto Revenue Jumps 300%</a></h2>
+          <p class="news-card__summary">A sharp recovery in crypto and expansion into new markets helped the trading platform beat Wall Street’s expectations.</p>
+          <div class="news-card__foot">
+            <span>Bankless</span>
+            <span>Editor · Presence Editorial</span>
+            <span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Kraken Expands xStocks to European Customers" data-topics="Tokenization DeFi European markets Kraken real-world assets tokenized equities xStocks" data-tags="tokenization">
+          <a class="news-card__media" tabindex="-1" href="/articles/2025-09-10_kraken-brings-xstocks-to-european-customers-a56b64de/" aria-label="Read Kraken Brings xStocks to European Customers">
+            <img src="/assets/img/articles/2025-09-10_kraken-brings-xstocks-to-european-customers-a56b64de/preview-6416cb2db9e8.webp" alt="Kraken Brings xStocks to European Customers" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2025-09-10">September 10, 2025</time>
+          </div>
+          <h2><a href="/articles/2025-09-10_kraken-brings-xstocks-to-european-customers-a56b64de/">Kraken Brings xStocks to European Customers</a></h2>
+          <p class="news-card__summary">Kraken’s tokenized equities product has exceeded $3.8 billion in trading volume since launch.</p>
+          <div class="news-card__foot">
+            <span>Bankless</span>
+            <span>Editor · Presence Editorial</span>
+            <a class="digest-topic" href="/topics/tokenization/">Tokenization</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--companies news-card--with-image" data-source-title="Robinhood Joins S&amp;P 500, Strategy Gets Snubbed" data-topics="Bitcoin index rebalancing Robinhood S&amp;P 500 inclusion stock market Strategy" data-tags="bitcoin">
+          <a class="news-card__media" tabindex="-1" href="/articles/2025-09-08_robinhood-enters-s-p-500-as-strategy-misses-out-c0cee055/" aria-label="Read Robinhood Enters S&amp;P 500 as Strategy Misses Out">
+            <img src="/assets/img/articles/2025-09-08_robinhood-enters-s-p-500-as-strategy-misses-out-c0cee055/preview-0415d06337d1.webp" alt="Robinhood Enters S&amp;P 500 as Strategy Misses Out" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Companies</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2025-09-08">September 8, 2025</time>
+          </div>
+          <h2><a href="/articles/2025-09-08_robinhood-enters-s-p-500-as-strategy-misses-out-c0cee055/">Robinhood Enters S&amp;P 500 as Strategy Misses Out</a></h2>
+          <p class="news-card__summary">HOOD rose 15% on the inclusion news, while MSTR slipped after its bitcoin-driven profits failed to persuade the index committee.</p>
+          <div class="news-card__foot">
+            <span>Bankless</span>
+            <span>Editor · Presence Editorial</span>
+            <a class="digest-topic" href="/topics/bitcoin/">Bitcoin</a><span>2 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--companies news-card--with-image" data-source-title="Robinhood Adds Football Prediction Markets" data-topics="Prediction markets Markets Crypto payments Football Kalshi prediction markets Robinhood sports betting" data-tags="prediction-markets markets">
+          <a class="news-card__media" tabindex="-1" href="/articles/2025-08-19_robinhood-introduces-football-prediction-markets-1f7af359/" aria-label="Read Robinhood Introduces Football Prediction Markets">
+            <img src="/assets/img/articles/2025-08-19_robinhood-introduces-football-prediction-markets-1f7af359/preview-1e87a0798a15.webp" alt="Robinhood Introduces Football Prediction Markets" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Companies</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2025-08-19">August 19, 2025</time>
+          </div>
+          <h2><a href="/articles/2025-08-19_robinhood-introduces-football-prediction-markets-1f7af359/">Robinhood Introduces Football Prediction Markets</a></h2>
+          <p class="news-card__summary">Robinhood is entering football wagering through a partnership with Kalshi.</p>
+          <div class="news-card__foot">
+            <span>Bankless</span>
+            <span>Editor · Zanna Gusatsenko</span>
+            <a class="digest-topic" href="/topics/prediction-markets/">Prediction markets</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Hot Topics at EthCC 2025" data-topics="Ethereum EthCC 2025 institutional blockchain adoption Mobile crypto apps onchain privacy real-world asset tokenization tokenized stocks" data-tags="ethereum">
+          <a class="news-card__media" tabindex="-1" href="/articles/2025-07-07_the-defining-conversations-at-ethcc-2025-57c29c9b/" aria-label="Read The Defining Conversations at EthCC 2025">
+            <img src="/assets/img/articles/2025-07-07_the-defining-conversations-at-ethcc-2025-57c29c9b/preview-0bcdb314da4c.webp" alt="The Defining Conversations at EthCC 2025" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">ANALYSIS</span>
+            <time class="news-card__date" datetime="2025-07-07">July 7, 2025</time>
+          </div>
+          <h2><a href="/articles/2025-07-07_the-defining-conversations-at-ethcc-2025-57c29c9b/">The Defining Conversations at EthCC 2025</a></h2>
+          <p class="news-card__summary">A look at what Ethereum builders were discussing in Cannes.</p>
+          <div class="news-card__foot">
+            <span>David Christopher</span>
+            <span>Editor · Ren Wu</span>
+            <a class="digest-topic" href="/topics/ethereum/">Ethereum</a><span>4 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="OpenAI Pushes Back on Robinhood&#x27;s &#x27;Stock Tokens&#x27;" data-topics="OpenAI Markets Arbitrum Derivatives Private companies Robinhood tokenization" data-tags="openai markets">
+          <a class="news-card__media" tabindex="-1" href="/articles/2025-07-03_openai-objects-to-robinhood-s-stock-tokens-f80cf2e9/" aria-label="Read OpenAI Objects to Robinhood’s “Stock Tokens”">
+            <img src="/assets/img/articles/2025-07-03_openai-objects-to-robinhood-s-stock-tokens-f80cf2e9/preview-dbcf61e0b2aa.webp" alt="OpenAI Objects to Robinhood’s “Stock Tokens”" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2025-07-03">July 3, 2025</time>
+          </div>
+          <h2><a href="/articles/2025-07-03_openai-objects-to-robinhood-s-stock-tokens-f80cf2e9/">OpenAI Objects to Robinhood’s “Stock Tokens”</a></h2>
+          <p class="news-card__summary">Robinhood has clarified that the tokens are “derivatives” and do not represent equity stakes.</p>
+          <div class="news-card__foot">
+            <span>Bankless</span>
+            <span>Editor · Brandon Christophe Porter</span>
+            <a class="digest-topic" href="/topics/openai/">OpenAI</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Robinhood Unveils &#x27;Stock Tokens&#x27; &amp; Teases New L2" data-topics="Networks Markets Arbitrum Crypto trading Layer 2 Robinhood staking tokenized stocks" data-tags="networks markets">
+          <a class="news-card__media" tabindex="-1" href="/articles/2025-06-30_robinhood-launches-stock-tokens-and-previews-a-new-layer-2-6d3e84ae/" aria-label="Read Robinhood Launches Stock Tokens and Previews a New Layer 2">
+            <img src="/assets/img/articles/2025-06-30_robinhood-launches-stock-tokens-and-previews-a-new-layer-2-6d3e84ae/preview-83624d5dd78d.webp" alt="Robinhood Launches Stock Tokens and Previews a New Layer 2" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2025-06-30">June 30, 2025</time>
+          </div>
+          <h2><a href="/articles/2025-06-30_robinhood-launches-stock-tokens-and-previews-a-new-layer-2-6d3e84ae/">Robinhood Launches Stock Tokens and Previews a New Layer 2</a></h2>
+          <p class="news-card__summary">The fintech company is bringing together its two core interests: stock trading and crypto.</p>
+          <div class="news-card__foot">
+            <span>Bankless</span>
+            <span>Editor · Presence Editorial</span>
+            <a class="digest-topic" href="/topics/networks/">Networks</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Robinhood Completes its $200M Bitstamp Acquisition" data-topics="Bitstamp acquisition Crypto exchange Global expansion institutional crypto Robinhood" data-tags="">
+          <a class="news-card__media" tabindex="-1" href="/articles/2025-06-03_robinhood-finalizes-its-200m-acquisition-of-bitstamp-88bca67e/" aria-label="Read Robinhood Finalizes Its $200M Acquisition of Bitstamp">
+            <img src="/assets/img/articles/2025-06-03_robinhood-finalizes-its-200m-acquisition-of-bitstamp-88bca67e/preview-2770810ebcd8.webp" alt="Robinhood Finalizes Its $200M Acquisition of Bitstamp" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2025-06-03">June 3, 2025</time>
+          </div>
+          <h2><a href="/articles/2025-06-03_robinhood-finalizes-its-200m-acquisition-of-bitstamp-88bca67e/">Robinhood Finalizes Its $200M Acquisition of Bitstamp</a></h2>
+          <p class="news-card__summary">The widely anticipated deal was first announced in June 2024.</p>
+          <div class="news-card__foot">
+            <span>Bankless</span>
+            <span>Editor · Brandon Christophe Porter</span>
+            <span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--companies news-card--with-image" data-source-title="Robinhood Acquiring WonderFi for $179M" data-topics="Canadian crypto market Crypto exchange platforms international expansion Robinhood acquisition WonderFi" data-tags="">
+          <a class="news-card__media" tabindex="-1" href="/articles/2025-05-13_robinhood-to-acquire-wonderfi-for-179m-c50517bb/" aria-label="Read Robinhood to Acquire WonderFi for $179M">
+            <img src="/assets/img/articles/2025-05-13_robinhood-to-acquire-wonderfi-for-179m-c50517bb/preview-a455bde4554f.webp" alt="Robinhood to Acquire WonderFi for $179M" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Companies</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2025-05-13">May 13, 2025</time>
+          </div>
+          <h2><a href="/articles/2025-05-13_robinhood-to-acquire-wonderfi-for-179m-c50517bb/">Robinhood to Acquire WonderFi for $179M</a></h2>
+          <p class="news-card__summary">The deal marks Robinhood’s latest major investment in the crypto sector.</p>
+          <div class="news-card__foot">
+            <span>Bankless</span>
+            <span>Editor · Brandon Christophe Porter</span>
+            <span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="SEC Closing Investigation into Robinhood&#x27;s Crypto Platform" data-topics="Policy crypto regulation Digital asset securities Robinhood SEC investigation Wells Notice" data-tags="policy">
+          <a class="news-card__media" tabindex="-1" href="/articles/2025-02-24_sec-ends-investigation-into-robinhood-s-crypto-business-f5b93412/" aria-label="Read SEC Ends Investigation Into Robinhood’s Crypto Business">
+            <img src="/assets/img/articles/2025-02-24_sec-ends-investigation-into-robinhood-s-crypto-business-f5b93412/preview-93bde85289c2.webp" alt="SEC Ends Investigation Into Robinhood’s Crypto Business" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2025-02-24">February 24, 2025</time>
+          </div>
+          <h2><a href="/articles/2025-02-24_sec-ends-investigation-into-robinhood-s-crypto-business-f5b93412/">SEC Ends Investigation Into Robinhood’s Crypto Business</a></h2>
+          <p class="news-card__summary">The SEC is bringing investigations into several crypto companies to a close.</p>
+          <div class="news-card__foot">
+            <span>Bankless</span>
+            <span>Editor · Adrian Keller</span>
+            <a class="digest-topic" href="/topics/policy/">Policy</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Robinhood Teases Bitcoin Futures Trading Alongside Oil and Gold" data-topics="Bitcoin Bitcoin futures Commodities crypto derivatives retail trading Robinhood" data-tags="bitcoin">
+          <a class="news-card__media" tabindex="-1" href="/articles/2025-01-29_robinhood-signals-bitcoin-futures-offering-alongside-oil-and-gold-e122cd7b/" aria-label="Read Robinhood Signals Bitcoin Futures Offering Alongside Oil and Gold">
+            <img src="/assets/img/articles/2025-01-29_robinhood-signals-bitcoin-futures-offering-alongside-oil-and-gold-e122cd7b/preview-34d93843de28.webp" alt="Robinhood Signals Bitcoin Futures Offering Alongside Oil and Gold" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2025-01-29">January 29, 2025</time>
+          </div>
+          <h2><a href="/articles/2025-01-29_robinhood-signals-bitcoin-futures-offering-alongside-oil-and-gold-e122cd7b/">Robinhood Signals Bitcoin Futures Offering Alongside Oil and Gold</a></h2>
+          <p class="news-card__summary">Robinhood is preparing more advanced crypto trading tools for retail investors.</p>
+          <div class="news-card__foot">
+            <span>Kazu Umemoto</span>
+            <span>Editor · Presence Editorial</span>
+            <a class="digest-topic" href="/topics/bitcoin/">Bitcoin</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="JPMorgan Expecting Numerous Big Crypto Regulatory Wins" data-topics="Policy Bank crypto custody Bitcoin reserve proposal FIT21 SEC enforcement stablecoin policy U.S. crypto regulation" data-tags="policy">
+          <a class="news-card__media" tabindex="-1" href="/articles/2024-11-15_jpmorgan-sees-major-potential-crypto-regulatory-wins-6f7f91cb/" aria-label="Read JPMorgan Sees Major Potential Crypto Regulatory Wins">
+            <img src="/assets/img/articles/2024-11-15_jpmorgan-sees-major-potential-crypto-regulatory-wins-6f7f91cb/preview-478d7589b51b.webp" alt="JPMorgan Sees Major Potential Crypto Regulatory Wins" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2024-11-15">November 15, 2024</time>
+          </div>
+          <h2><a href="/articles/2024-11-15_jpmorgan-sees-major-potential-crypto-regulatory-wins-6f7f91cb/">JPMorgan Sees Major Potential Crypto Regulatory Wins</a></h2>
+          <p class="news-card__summary">With Donald Trump returning to office and Republicans controlling Congress, JPMorgan analysts expect swift action on crypto policy.</p>
+          <div class="news-card__foot">
+            <span>Kazu Umemoto</span>
+            <span>Editor · Adrian Keller</span>
+            <a class="digest-topic" href="/topics/policy/">Policy</a><span>2 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Next? BTC $100K." data-topics="Bitcoin Policy Bitcoin price crypto regulation ETF inflows Ethereum meme coins prediction markets" data-tags="bitcoin policy">
+          <a class="news-card__media" tabindex="-1" href="/articles/2024-11-15_what-s-next-bitcoin-nears-100k-c324be64/" aria-label="Read What’s Next? Bitcoin Nears $100K">
+            <img src="/assets/img/articles/2024-11-15_what-s-next-bitcoin-nears-100k-c324be64/preview-5da960d141c2.webp" alt="What’s Next? Bitcoin Nears $100K" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">MARKET UPDATE</span>
+            <time class="news-card__date" datetime="2024-11-15">November 15, 2024</time>
+          </div>
+          <h2><a href="/articles/2024-11-15_what-s-next-bitcoin-nears-100k-c324be64/">What’s Next? Bitcoin Nears $100K</a></h2>
+          <p class="news-card__summary">Weekly recap: Gary Gensler’s departure from the SEC and Bitcoin’s approach to $100K.</p>
+          <div class="news-card__foot">
+            <span>David Christopher</span>
+            <span>Editor · Adrian Keller</span>
+            <a class="digest-topic" href="/topics/bitcoin/">Bitcoin</a><span>3 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Robinhood Expands Crypto Offerings in Trump Era Shift" data-topics="Crypto markets cryptocurrency listings Robinhood SEC Trump administration U.S. regulation" data-tags="">
+          <a class="news-card__media" tabindex="-1" href="/articles/2024-11-13_robinhood-broadens-its-crypto-lineup-amid-a-political-shift-392f6cc9/" aria-label="Read Robinhood Broadens Its Crypto Lineup Amid a Political Shift">
+            <img src="/assets/img/articles/2024-11-13_robinhood-broadens-its-crypto-lineup-amid-a-political-shift-392f6cc9/preview-16c7b4930520.webp" alt="Robinhood Broadens Its Crypto Lineup Amid a Political Shift" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2024-11-13">November 13, 2024</time>
+          </div>
+          <h2><a href="/articles/2024-11-13_robinhood-broadens-its-crypto-lineup-amid-a-political-shift-392f6cc9/">Robinhood Broadens Its Crypto Lineup Amid a Political Shift</a></h2>
+          <p class="news-card__summary">The mainstream stock-trading app is once again expanding its cryptocurrency offerings.</p>
+          <div class="news-card__foot">
+            <span>William M. Peaster</span>
+            <span>Editor · Adrian Keller</span>
+            <span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Robinhood Exec is Reportedly Top Pick to Lead SEC under Trump" data-topics="Policy crypto regulation Dan Gallagher Donald Trump Robinhood SEC" data-tags="policy">
+          <a class="news-card__media" tabindex="-1" href="/articles/2024-10-07_robinhood-s-dan-gallagher-reportedly-a-top-pick-to-lead-the-sec-under-trump-70df5fad/" aria-label="Read Robinhood’s Dan Gallagher Reportedly a Top Pick to Lead the SEC Under Trump">
+            <img src="/assets/img/articles/2024-10-07_robinhood-s-dan-gallagher-reportedly-a-top-pick-to-lead-the-sec-under-trump-70df5fad/preview-8cdf4a735165.webp" alt="Robinhood’s Dan Gallagher Reportedly a Top Pick to Lead the SEC Under Trump" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2024-10-07">October 7, 2024</time>
+          </div>
+          <h2><a href="/articles/2024-10-07_robinhood-s-dan-gallagher-reportedly-a-top-pick-to-lead-the-sec-under-trump-70df5fad/">Robinhood’s Dan Gallagher Reportedly a Top Pick to Lead the SEC Under Trump</a></h2>
+          <p class="news-card__summary">Robinhood Chief Legal Officer Dan Gallagher is reportedly a leading contender to replace Gary Gensler as SEC chair if Donald Trump wins the election, according to Politico.</p>
+          <div class="news-card__foot">
+            <span>David Christopher</span>
+            <span>Editor · Adrian Keller</span>
+            <a class="digest-topic" href="/topics/policy/">Policy</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Congress Roasts SEC in Hearing Over &#x27;Politicized&#x27; Regulation" data-topics="Policy Congressional oversight Digital assets Regulation by enforcement Robinhood SEC crypto regulation" data-tags="policy">
+          <a class="news-card__media" tabindex="-1" href="/articles/2024-09-18_lawmakers-challenge-sec-s-politicized-crypto-regulation-at-hearing-dd5d0296/" aria-label="Read Lawmakers Challenge SEC’s “Politicized” Crypto Regulation at Hearing">
+            <img src="/assets/img/articles/2024-09-18_lawmakers-challenge-sec-s-politicized-crypto-regulation-at-hearing-dd5d0296/preview-0d052f9ab37e.webp" alt="Lawmakers Challenge SEC’s “Politicized” Crypto Regulation at Hearing" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2024-09-18">September 18, 2024</time>
+          </div>
+          <h2><a href="/articles/2024-09-18_lawmakers-challenge-sec-s-politicized-crypto-regulation-at-hearing-dd5d0296/">Lawmakers Challenge SEC’s “Politicized” Crypto Regulation at Hearing</a></h2>
+          <p class="news-card__summary">The SEC came under renewed congressional scrutiny over its approach to regulating the crypto industry.</p>
+          <div class="news-card__foot">
+            <span>William M. Peaster</span>
+            <span>Editor · Brandon Christophe Porter</span>
+            <a class="digest-topic" href="/topics/policy/">Policy</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Robinhood Brings Solana Support to its Wallet" data-topics="Solana Exchanges Robinhood Wallet SEC SOL trading Spot SOL ETFs USDC transfers" data-tags="solana exchanges">
+          <a class="news-card__media" tabindex="-1" href="/articles/2024-08-27_robinhood-adds-solana-support-to-its-wallet-43110b8c/" aria-label="Read Robinhood Adds Solana Support to Its Wallet">
+            <img src="/assets/img/articles/2024-08-27_robinhood-adds-solana-support-to-its-wallet-43110b8c/preview-04734ec111e5.webp" alt="Robinhood Adds Solana Support to Its Wallet" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2024-08-27">August 27, 2024</time>
+          </div>
+          <h2><a href="/articles/2024-08-27_robinhood-adds-solana-support-to-its-wallet-43110b8c/">Robinhood Adds Solana Support to Its Wallet</a></h2>
+          <p class="news-card__summary">Robinhood users still cannot buy SOL on the exchange, but they can send it through the Robinhood Wallet app.</p>
+          <div class="news-card__foot">
+            <span>Jack Inabinet</span>
+            <span>Editor · Presence Editorial</span>
+            <a class="digest-topic" href="/topics/solana/">Solana</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Wall Street Wakes Up" data-topics="Markets Bitcoin Bitcoin ETFs Blast Coinbase outage DeFi fee switches ETHDenver Uniswap governance" data-tags="markets bitcoin">
+          <a class="news-card__media" tabindex="-1" href="/articles/2024-03-02_wall-street-returns-to-the-crypto-market-c78c2bb6/" aria-label="Read Wall Street Returns to the Crypto Market">
+            <img src="/assets/img/articles/2024-03-02_wall-street-returns-to-the-crypto-market-c78c2bb6/preview-47154e6a49a3.webp" alt="Wall Street Returns to the Crypto Market" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2024-03-02">March 2, 2024</time>
+          </div>
+          <h2><a href="/articles/2024-03-02_wall-street-returns-to-the-crypto-market-c78c2bb6/">Wall Street Returns to the Crypto Market</a></h2>
+          <p class="news-card__summary">Weekly recap: BTC surges as Blast launches</p>
+          <div class="news-card__foot">
+            <span>David Christopher</span>
+            <span>Editor · Ren Wu</span>
+            <a class="digest-topic" href="/topics/markets/">Markets</a><span>3 min read</span>
           </div>
         </article>
         <article class="news-card news-card--crypto news-card--with-image" data-previous-urls="/articles/2022-02-18_missing-link-web2-web3-custody-wallets/" data-source-title="The Missing Link Between Web2 and Web3: Custody" data-topics="" data-tags="">
@@ -237,8 +751,8 @@
   </div>
 </footer>
 
-<script src="/assets/js/search-terms.js?v=1abf871ed623ef23"></script>
-<script src="/assets/js/site.js?v=95003f9db7ef3c12"></script>
-<script src="/assets/js/news.js?v=f8619a59797c4a9b"></script>
+<script src="/assets/js/search-terms.js?v=be38342d702f579b"></script>
+<script src="/assets/js/site.js?v=78979fa2d6bf5b0a"></script>
+<script src="/assets/js/news.js?v=b1c8d110ce274470"></script>
 </body>
 </html>

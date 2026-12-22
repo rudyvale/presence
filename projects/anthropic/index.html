@@ -10,7 +10,7 @@
 <link rel="icon" href="/assets/img/presence-icon.png" type="image/png">
 <script src="/assets/js/theme.js?v=6e6d87c6d2ac2486"></script>
 <link rel="stylesheet" href="/assets/css/fonts.css?v=cada80bc581fd7fe">
-<link rel="stylesheet" href="/assets/css/site.css?v=1678e60aae3a89db">
+<link rel="stylesheet" href="/assets/css/site.css?v=38af5cf964d57785">
 <template data-presence-slot="SEO:START"></template>
 <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -128,10 +128,31 @@
   </header>
   <section class="project-coverage" aria-labelledby="project-heading">
     <div class="project-tools">
-      <h2 id="project-heading">Related articles <span>1</span></h2>
-
+      <h2 id="project-heading">Related articles <span>11</span></h2>
+      <div class="project-filter">
+        <label class="visually-hidden" for="news-search">Search articles about Anthropic</label>
+        <input type="search" id="news-search" data-news-search autocomplete="off" placeholder="Search these articles">
+        <span class="visually-hidden" data-news-results aria-live="polite"></span>
+      </div>
     </div>
     <div class="news-grid is-filtered" id="news-grid">
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Report: AI Labs Found a Non-Quantum Weakness in Elliptic Curve Cryptography" data-topics="AI AI research Bitcoin security cryptography elliptic curve cryptography quantum computing" data-tags="ai">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-12-08_report-ai-labs-identify-a-non-quantum-weakness-in-elliptic-curve-cryptography-79fbf388/" aria-label="Read Report: AI Labs Identify a Non-Quantum Weakness in Elliptic Curve Cryptography">
+            <img src="/assets/img/articles/2026-12-08_report-ai-labs-identify-a-non-quantum-weakness-in-elliptic-curve-cryptography-79fbf388/preview-be2409b68e65.webp" alt="Report: AI Labs Identify a Non-Quantum Weakness in Elliptic Curve Cryptography" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2026-12-08">December 8, 2026</time>
+          </div>
+          <h2><a href="/articles/2026-12-08_report-ai-labs-identify-a-non-quantum-weakness-in-elliptic-curve-cryptography-79fbf388/">Report: AI Labs Identify a Non-Quantum Weakness in Elliptic Curve Cryptography</a></h2>
+          <p class="news-card__summary">Sources cited by the New York Times say the attack is not theoretical and requires no quantum computer, but may affect only “a weaker version of E.C.C.”</p>
+          <div class="news-card__foot">
+            <span>David Christopher</span>
+            <span>Editor · Ren Wu</span>
+            <a class="digest-topic" href="/topics/ai/">AI</a><span>2 min read</span>
+          </div>
+        </article>
         <article class="news-card news-card--crypto news-card--with-image" data-topics="OpenAI Bitcoin Ethereum Security AI" data-tags="openai bitcoin ethereum security ai">
           <a class="news-card__media" tabindex="-1" href="/articles/2026-12-04_openai-halts-crypto-research-amid-quantum-threat-fears-abc44633bc/" aria-label="Read OpenAI Halts Crypto Research Amid Quantum Threat Fears">
             <img src="/assets/img/articles/2026-12-04_openai-halts-crypto-research-amid-quantum-threat-fears-abc44633bc/preview-97252a1c43a9.webp" alt="A researcher faces a glowing atom held still between two vertical bars." width="1280" height="720" decoding="async" loading="lazy">
@@ -146,6 +167,159 @@
           <div class="news-card__foot">
             <span>Presence Editorial</span>
             <a class="digest-topic" href="/topics/openai/">OpenAI</a><span>4 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--technology news-card--with-image" data-source-title="21 Cryptographers Launch Group Amid Lattice Rumors" data-topics="cryptographic security cryptography incident response lattice cryptography post-quantum cryptography quantum computing" data-tags="">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-11-30_21-cryptographers-form-group-as-lattice-cryptography-rumors-spread-1b2fa905/" aria-label="Read 21 Cryptographers Form Group as Lattice-Cryptography Rumors Spread">
+            <img src="/assets/img/articles/2026-11-30_21-cryptographers-form-group-as-lattice-cryptography-rumors-spread-1b2fa905/preview-5ccf5f9b38c7.webp" alt="21 Cryptographers Form Group as Lattice-Cryptography Rumors Spread" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Technology</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2026-11-30">November 30, 2026</time>
+          </div>
+          <h2><a href="/articles/2026-11-30_21-cryptographers-form-group-as-lattice-cryptography-rumors-spread-1b2fa905/">21 Cryptographers Form Group as Lattice-Cryptography Rumors Spread</a></h2>
+          <p class="news-card__summary">The new Cryptography Incident Review Group will advise on disclosing cryptographic breaks as speculation grows that lattice-based post-quantum encryption may be weaker than previously believed.</p>
+          <div class="news-card__foot">
+            <span>David Christopher</span>
+            <span>Editor · Presence Editorial</span>
+            <span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--technology news-card--with-image" data-source-title="Anthropic Releases Its Long-Rumored Lattice Attack" data-topics="Anthropic cryptography standards Ethereum security lattice cryptography post-quantum cryptography quantum algorithms" data-tags="">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-11-30_anthropic-publishes-long-anticipated-lattice-attack-research-648cf6c3/" aria-label="Read Anthropic Publishes Long-Anticipated Lattice Attack Research">
+            <img src="/assets/img/articles/2026-11-30_anthropic-publishes-long-anticipated-lattice-attack-research-648cf6c3/preview-9559842fdd1e.webp" alt="Anthropic Publishes Long-Anticipated Lattice Attack Research" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Technology</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2026-11-30">November 30, 2026</time>
+          </div>
+          <h2><a href="/articles/2026-11-30_anthropic-publishes-long-anticipated-lattice-attack-research-648cf6c3/">Anthropic Publishes Long-Anticipated Lattice Attack Research</a></h2>
+          <p class="news-card__summary">Anthropic and an independent group of cryptographers say a quantum attack on structured lattices is not practical against current post-quantum standards.</p>
+          <div class="news-card__foot">
+            <span>William M. Peaster</span>
+            <span>Editor · Ren Wu</span>
+            <span>2 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--technology news-card--with-image" data-source-title="Model Proofs Aren&#x27;t Ready Yet" data-topics="AI AI model verification AI security cryptographic proofs inference markets model fingerprinting open-weight inference" data-tags="ai">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-11-25_model-verification-proofs-still-fall-short-1fa89eb0/" aria-label="Read Model Verification Proofs Still Fall Short">
+            <img src="/assets/img/articles/2026-11-25_model-verification-proofs-still-fall-short-1fa89eb0/preview-32549137f473.webp" alt="Model Verification Proofs Still Fall Short" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Technology</span>
+            <span class="news-card__type">ANALYSIS</span>
+            <time class="news-card__date" datetime="2026-11-25">November 25, 2026</time>
+          </div>
+          <h2><a href="/articles/2026-11-25_model-verification-proofs-still-fall-short-1fa89eb0/">Model Verification Proofs Still Fall Short</a></h2>
+          <p class="news-card__summary">Cryptography can establish which model answered a short question, but it cannot yet verify the work people actually ask AI to do.</p>
+          <div class="news-card__foot">
+            <span>David Christopher</span>
+            <span>Editor · Ren Wu</span>
+            <a class="digest-topic" href="/topics/ai/">AI</a><span>6 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Derive Lists Options on Anthropic, Oil, and the S&amp;P 500" data-topics="Exchanges decentralized finance Derive Onchain options Open interest real-world assets" data-tags="exchanges">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-11-23_derive-adds-options-on-anthropic-oil-and-the-s-p-500-5ec7ab29/" aria-label="Read Derive Adds Options on Anthropic, Oil, and the S&amp;P 500">
+            <img src="/assets/img/articles/2026-11-23_derive-adds-options-on-anthropic-oil-and-the-s-p-500-5ec7ab29/preview-fb2d47b59e51.webp" alt="Derive Adds Options on Anthropic, Oil, and the S&amp;P 500" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2026-11-23">November 23, 2026</time>
+          </div>
+          <h2><a href="/articles/2026-11-23_derive-adds-options-on-anthropic-oil-and-the-s-p-500-5ec7ab29/">Derive Adds Options on Anthropic, Oil, and the S&amp;P 500</a></h2>
+          <p class="news-card__summary">The onchain options exchange has added Anthropic, WTI crude, and two major stock indexes, although initial open interest remains modest.</p>
+          <div class="news-card__foot">
+            <span>William M. Peaster</span>
+            <span>Editor · Presence Editorial</span>
+            <a class="digest-topic" href="/topics/exchanges/">Exchanges</a><span>2 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="The Rise of Onchain Inference Markets" data-topics="Markets AI AI agents AI inference crypto infrastructure decentralized networks Onchain marketplaces token economics" data-tags="markets ai">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-10-26_onchain-inference-markets-are-taking-shape-377a2bd3/" aria-label="Read Onchain Inference Markets Are Taking Shape">
+            <img src="/assets/img/articles/2026-10-26_onchain-inference-markets-are-taking-shape-377a2bd3/preview-a0d9c4b3054d.webp" alt="Onchain Inference Markets Are Taking Shape" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">ANALYSIS</span>
+            <time class="news-card__date" datetime="2026-10-26">October 26, 2026</time>
+          </div>
+          <h2><a href="/articles/2026-10-26_onchain-inference-markets-are-taking-shape-377a2bd3/">Onchain Inference Markets Are Taking Shape</a></h2>
+          <p class="news-card__summary">Orbio, Surplus Intelligence, and Antseed are each working to lower the cost of AI inference onchain, but they do so in different ways.</p>
+          <div class="news-card__foot">
+            <span>David Christopher</span>
+            <span>Editor · Ren Wu</span>
+            <a class="digest-topic" href="/topics/markets/">Markets</a><span>5 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--companies news-card--with-image" data-source-title="Report: OpenAI Interested in Acquiring Trail of Bits" data-topics="OpenAI Security AI acquisitions crypto security cybersecurity Smart contract auditing Trail of Bits" data-tags="openai security ai">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-10-14_report-openai-weighs-buying-trail-of-bits-8c706156/" aria-label="Read Report: OpenAI Weighs Buying Trail of Bits">
+            <img src="/assets/img/articles/2026-10-14_report-openai-weighs-buying-trail-of-bits-8c706156/preview-b9407ac17a0b.webp" alt="Report: OpenAI Weighs Buying Trail of Bits" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Companies</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2026-10-14">October 14, 2026</time>
+          </div>
+          <h2><a href="/articles/2026-10-14_report-openai-weighs-buying-trail-of-bits-8c706156/">Report: OpenAI Weighs Buying Trail of Bits</a></h2>
+          <p class="news-card__summary">OpenAI and Trail of Bits are already working together on Patch the Planet. Now, the AI company is reportedly considering acquiring the crypto security firm.</p>
+          <div class="news-card__foot">
+            <span>William M. Peaster</span>
+            <span>Editor · Adrian Keller</span>
+            <a class="digest-topic" href="/topics/openai/">OpenAI</a><span>2 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--companies news-card--with-image" data-source-title="Anthropic Signs Huge Data Center Deal With Bitcoin Miner Riot Platforms" data-topics="Bitcoin AI infrastructure Anthropic Bitcoin mining data centers Quarterly earnings Riot Platforms" data-tags="bitcoin">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-08-11_anthropic-strikes-major-data-center-deal-with-bitcoin-miner-riot-platforms-072d3b90/" aria-label="Read Anthropic Strikes Major Data Center Deal With Bitcoin Miner Riot Platforms">
+            <img src="/assets/img/articles/2026-08-11_anthropic-strikes-major-data-center-deal-with-bitcoin-miner-riot-platforms-072d3b90/preview-b139761ff1a0.webp" alt="Anthropic Strikes Major Data Center Deal With Bitcoin Miner Riot Platforms" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Companies</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2026-08-11">August 11, 2026</time>
+          </div>
+          <h2><a href="/articles/2026-08-11_anthropic-strikes-major-data-center-deal-with-bitcoin-miner-riot-platforms-072d3b90/">Anthropic Strikes Major Data Center Deal With Bitcoin Miner Riot Platforms</a></h2>
+          <p class="news-card__summary">A major data center lease sent Riot Platforms shares sharply higher after Bloomberg identified Anthropic as the previously undisclosed tenant.</p>
+          <div class="news-card__foot">
+            <span>Bankless</span>
+            <span>Editor · Presence Editorial</span>
+            <a class="digest-topic" href="/topics/bitcoin/">Bitcoin</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="The Ethereum Community Foundation Gets to Work" data-topics="Ethereum decentralized file hosting Ethereum blobspace Ethereum Community Foundation onchain analytics peer-to-peer token trading" data-tags="ethereum">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-03-27_ethereum-community-foundation-new-tools-for-the-ecosystem-2bfa542c/" aria-label="Read Ethereum Community Foundation: New Tools for the Ecosystem">
+            <img src="/assets/img/articles/2026-03-27_ethereum-community-foundation-new-tools-for-the-ecosystem-2bfa542c/preview-e41d0b1a6392.webp" alt="Ethereum Community Foundation: New Tools for the Ecosystem" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">GUIDE</span>
+            <time class="news-card__date" datetime="2026-03-27">March 27, 2026</time>
+          </div>
+          <h2><a href="/articles/2026-03-27_ethereum-community-foundation-new-tools-for-the-ecosystem-2bfa542c/">Ethereum Community Foundation: New Tools for the Ecosystem</a></h2>
+          <p class="news-card__summary">No tokens, venture funding, or roadmap theater: a look at three practical Ethereum tools developed by the ECF.</p>
+          <div class="news-card__foot">
+            <span>William M. Peaster</span>
+            <span>Editor · Ren Wu</span>
+            <a class="digest-topic" href="/topics/ethereum/">Ethereum</a><span>3 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--companies news-card--with-image" data-source-title="OpenAI Guarantees 17.5% Minimum Returns to Private Market Investors: Reuters" data-topics="OpenAI Markets enterprise AI investment returns joint ventures private equity" data-tags="openai markets">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-03-23_openai-guarantees-private-market-investors-a-17-5-minimum-return-reuters-66e9e225/" aria-label="Read OpenAI Guarantees Private-Market Investors a 17.5% Minimum Return: Reuters">
+            <img src="/assets/img/articles/2026-03-23_openai-guarantees-private-market-investors-a-17-5-minimum-return-reuters-66e9e225/preview-42e8ea8211aa.webp" alt="OpenAI Guarantees Private-Market Investors a 17.5% Minimum Return: Reuters" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Companies</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2026-03-23">March 23, 2026</time>
+          </div>
+          <h2><a href="/articles/2026-03-23_openai-guarantees-private-market-investors-a-17-5-minimum-return-reuters-66e9e225/">OpenAI Guarantees Private-Market Investors a 17.5% Minimum Return: Reuters</a></h2>
+          <p class="news-card__summary">OpenAI is raising the stakes in its effort to secure private-equity co-investments, offering guaranteed returns of 17.5% and preferential access to its newest models.</p>
+          <div class="news-card__foot">
+            <span>Jack Inabinet</span>
+            <span>Editor · Presence Editorial</span>
+            <a class="digest-topic" href="/topics/openai/">OpenAI</a><span>1 min read</span>
           </div>
         </article>
     </div>
@@ -221,8 +395,8 @@
   </div>
 </footer>
 
-<script src="/assets/js/search-terms.js?v=1abf871ed623ef23"></script>
-<script src="/assets/js/site.js?v=95003f9db7ef3c12"></script>
-<script src="/assets/js/news.js?v=f8619a59797c4a9b"></script>
+<script src="/assets/js/search-terms.js?v=be38342d702f579b"></script>
+<script src="/assets/js/site.js?v=78979fa2d6bf5b0a"></script>
+<script src="/assets/js/news.js?v=b1c8d110ce274470"></script>
 </body>
 </html>

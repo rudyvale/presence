@@ -10,7 +10,7 @@
 <link rel="icon" href="/assets/img/presence-icon.png" type="image/png">
 <script src="/assets/js/theme.js?v=6e6d87c6d2ac2486"></script>
 <link rel="stylesheet" href="/assets/css/fonts.css?v=cada80bc581fd7fe">
-<link rel="stylesheet" href="/assets/css/site.css?v=1678e60aae3a89db">
+<link rel="stylesheet" href="/assets/css/site.css?v=38af5cf964d57785">
 <template data-presence-slot="SEO:START"></template>
 <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -128,8 +128,12 @@
   </header>
   <section class="project-coverage" aria-labelledby="project-heading">
     <div class="project-tools">
-      <h2 id="project-heading">Related articles <span>6</span></h2>
-
+      <h2 id="project-heading">Related articles <span>63</span></h2>
+      <div class="project-filter">
+        <label class="visually-hidden" for="news-search">Search articles about Tether</label>
+        <input type="search" id="news-search" data-news-search autocomplete="off" placeholder="Search these articles">
+        <span class="visually-hidden" data-news-results aria-live="polite"></span>
+      </div>
     </div>
     <div class="news-grid is-filtered" id="news-grid">
         <article class="news-card news-card--crypto news-card--with-image" data-topics="Tether Stablecoins DeFi Governance" data-tags="tether stablecoins defi governance">
@@ -180,6 +184,23 @@
             <a class="digest-topic" href="/topics/bitcoin/">Bitcoin</a><span>4 min read</span>
           </div>
         </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="DOJ Moves to Forfeit Over $1.1B in USDC From the Binance Hack" data-topics="Binance Security Stablecoins Binance hack Circle Crypto asset recovery North Korea U.S. Justice Department USDC forfeiture" data-tags="binance security stablecoins">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-11-23_doj-seeks-forfeiture-of-more-than-1-1b-in-usdc-tied-to-binance-hack-27420b02/" aria-label="Read DOJ Seeks Forfeiture of More Than $1.1B in USDC Tied to Binance Hack">
+            <img src="/assets/img/articles/2026-11-23_doj-seeks-forfeiture-of-more-than-1-1b-in-usdc-tied-to-binance-hack-27420b02/preview-d6a56e9a8fe7.webp" alt="DOJ Seeks Forfeiture of More Than $1.1B in USDC Tied to Binance Hack" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2026-11-23">November 23, 2026</time>
+          </div>
+          <h2><a href="/articles/2026-11-23_doj-seeks-forfeiture-of-more-than-1-1b-in-usdc-tied-to-binance-hack-27420b02/">DOJ Seeks Forfeiture of More Than $1.1B in USDC Tied to Binance Hack</a></h2>
+          <p class="news-card__summary">Circle cannot move the frozen coins, so it has agreed to issue replacement USDC to the U.S. if a judge approves the forfeiture.</p>
+          <div class="news-card__foot">
+            <span>William M. Peaster</span>
+            <span>Editor · Presence Editorial</span>
+            <a class="digest-topic" href="/topics/security/">Security</a><span>2 min read</span>
+          </div>
+        </article>
         <article class="news-card news-card--crypto news-card--with-image" data-topics="DeFi Tether Stablecoins" data-tags="defi tether stablecoins">
           <a class="news-card__media" tabindex="-1" href="/articles/2026-11-10_tron-hits-413-million-accounts-amid-mixed-defi-performance-58641e5f0d/" aria-label="Read TRON Hits 413 Million Accounts Amid Mixed DeFi Performance">
             <img src="/assets/img/articles/2026-11-10_tron-hits-413-million-accounts-amid-mixed-defi-performance-58641e5f0d/preview-d73eecfb69f7.webp" alt="A web of illuminated spheres connects distant points in the dark." width="1280" height="720" decoding="async" loading="lazy">
@@ -212,6 +233,23 @@
             <a class="digest-topic" href="/topics/tether/">Tether</a><span>4 min read</span>
           </div>
         </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Binance Just Suffered the Biggest Hack in Crypto History. What Now?" data-topics="Binance Security Asset recovery Binance security breach Crypto exchange security Market confidence North Korea cybercrime Withdrawal systems" data-tags="binance security">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-10-30_binance-has-suffered-crypto-s-biggest-hack-what-comes-next-c4554ada/" aria-label="Read Binance Has Suffered Crypto’s Biggest Hack. What Comes Next?">
+            <img src="/assets/img/articles/2026-10-30_binance-has-suffered-crypto-s-biggest-hack-what-comes-next-c4554ada/preview-631cf18b6323.webp" alt="Binance Has Suffered Crypto’s Biggest Hack. What Comes Next?" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">ANALYSIS</span>
+            <time class="news-card__date" datetime="2026-10-30">October 30, 2026</time>
+          </div>
+          <h2><a href="/articles/2026-10-30_binance-has-suffered-crypto-s-biggest-hack-what-comes-next-c4554ada/">Binance Has Suffered Crypto’s Biggest Hack. What Comes Next?</a></h2>
+          <p class="news-card__summary">Binance says it will cover the $6.3 billion loss. Here is what is known about the attack and what to watch for before withdrawals resume.</p>
+          <div class="news-card__foot">
+            <span>David Christopher</span>
+            <span>Editor · Brandon Christophe Porter</span>
+            <a class="digest-topic" href="/topics/binance/">Binance</a><span>5 min read</span>
+          </div>
+        </article>
         <article class="news-card news-card--crypto news-card--with-image" data-topics="Bitcoin Tether" data-tags="bitcoin tether">
           <a class="news-card__media" tabindex="-1" href="/articles/2026-10-25_tether-secures-15-partners-for-open-source-bitcoin-mining-automat-4b28a8b559/" aria-label="Read Tether Secures 15 Partners for Open-Source Bitcoin Mining Automation">
             <img src="/assets/img/articles/2026-10-25_tether-secures-15-partners-for-open-source-bitcoin-mining-automat-4b28a8b559/preview-f7710a71abf0.webp" alt="A luminous chip hovers above a patterned field." width="1280" height="720" decoding="async" loading="lazy">
@@ -226,6 +264,940 @@
           <div class="news-card__foot">
             <span>Presence Editorial</span>
             <a class="digest-topic" href="/topics/bitcoin/">Bitcoin</a><span>5 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="White House Crypto Adviser Patrick Witt Steps Down" data-topics="Tether Bo Hines CLARITY Act GENIUS Act Patrick Witt White House crypto policy" data-tags="tether">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-10-15_white-house-crypto-adviser-patrick-witt-resigns-022ded74/" aria-label="Read White House Crypto Adviser Patrick Witt Resigns">
+            <img src="/assets/img/articles/2026-10-15_white-house-crypto-adviser-patrick-witt-resigns-022ded74/preview-5718fdddeda3.webp" alt="White House Crypto Adviser Patrick Witt Resigns" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2026-10-15">October 15, 2026</time>
+          </div>
+          <h2><a href="/articles/2026-10-15_white-house-crypto-adviser-patrick-witt-resigns-022ded74/">White House Crypto Adviser Patrick Witt Resigns</a></h2>
+          <p class="news-card__summary">Patrick Witt is leaving his post as executive director of the President’s Council of Advisors for Digital Assets. He is the second person to depart the role, after his predecessor, Bo Hines, left for Tether.</p>
+          <div class="news-card__foot">
+            <span>David Christopher</span>
+            <span>Editor · Presence Editorial</span>
+            <a class="digest-topic" href="/topics/tether/">Tether</a><span>2 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Galaxy Debuts GOFR to Pipe Institutions Into DeFi Credit" data-topics="DeFi Borrowing rates Crypto collateral DeFi lending Galaxy institutional crypto onchain credit" data-tags="defi">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-07-14_galaxy-launches-gofr-to-give-institutions-access-to-defi-credit-e6ad0756/" aria-label="Read Galaxy Launches GOFR to Give Institutions Access to DeFi Credit">
+            <img src="/assets/img/articles/2026-07-14_galaxy-launches-gofr-to-give-institutions-access-to-defi-credit-e6ad0756/preview-41688f65bafc.webp" alt="Galaxy Launches GOFR to Give Institutions Access to DeFi Credit" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2026-07-14">July 14, 2026</time>
+          </div>
+          <h2><a href="/articles/2026-07-14_galaxy-launches-gofr-to-give-institutions-access-to-defi-credit-e6ad0756/">Galaxy Launches GOFR to Give Institutions Access to DeFi Credit</a></h2>
+          <p class="news-card__summary">Galaxy&#x27;s managed lending program offers institutions a blended DeFi borrowing rate without requiring them to interact directly with crypto wallets.</p>
+          <div class="news-card__foot">
+            <span>Bankless</span>
+            <span>Editor · Ren Wu</span>
+            <a class="digest-topic" href="/topics/defi/">DeFi</a><span>2 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="USDC Extends Lead Over USDT to 70% of Volume in 2026" data-topics="Tether Stablecoins Circle Institutional adoption OpenUSD Stablecoin volume USDC USDT" data-tags="tether stablecoins">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-07-06_usdc-reaches-70-of-stablecoin-volume-widening-lead-over-usdt-in-2026-826f82b4/" aria-label="Read USDC Reaches 70% of Stablecoin Volume, Widening Lead Over USDT in 2026">
+            <img src="/assets/img/articles/2026-07-06_usdc-reaches-70-of-stablecoin-volume-widening-lead-over-usdt-in-2026-826f82b4/preview-41cbd87ad449.webp" alt="USDC Reaches 70% of Stablecoin Volume, Widening Lead Over USDT in 2026" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2026-07-06">July 6, 2026</time>
+          </div>
+          <h2><a href="/articles/2026-07-06_usdc-reaches-70-of-stablecoin-volume-widening-lead-over-usdt-in-2026-826f82b4/">USDC Reaches 70% of Stablecoin Volume, Widening Lead Over USDT in 2026</a></h2>
+          <p class="news-card__summary">USDC now accounts for 70% of adjusted stablecoin transaction volume, as banks including Standard Chartered and BNY build services on Circle&#x27;s network.</p>
+          <div class="news-card__foot">
+            <span>David Christopher</span>
+            <span>Editor · Presence Editorial</span>
+            <a class="digest-topic" href="/topics/stablecoins/">Stablecoins</a><span>2 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Open USD Is Coming for Circle&#x27;s Margins" data-topics="Stablecoins Circle distribution partnerships Open USD reserve economics USDC" data-tags="stablecoins">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-07-01_open-usd-could-squeeze-circle-s-margins-a93b09ca/" aria-label="Read Open USD Could Squeeze Circle’s Margins">
+            <img src="/assets/img/articles/2026-07-01_open-usd-could-squeeze-circle-s-margins-a93b09ca/preview-10616cb862f2.webp" alt="Open USD Could Squeeze Circle’s Margins" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">ANALYSIS</span>
+            <time class="news-card__date" datetime="2026-07-01">July 1, 2026</time>
+          </div>
+          <h2><a href="/articles/2026-07-01_open-usd-could-squeeze-circle-s-margins-a93b09ca/">Open USD Could Squeeze Circle’s Margins</a></h2>
+          <p class="news-card__summary">A new stablecoin consortium is pitching businesses a better deal than Circle. The question is whether that will unsettle the incumbent.</p>
+          <div class="news-card__foot">
+            <span>David Christopher</span>
+            <span>Editor · Ren Wu</span>
+            <a class="digest-topic" href="/topics/stablecoins/">Stablecoins</a><span>4 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Spark Unveils Stablecoin FX Layer on Uniswap v4" data-topics="Stablecoins DeFi liquidity Spark Uniswap v4 Yield vaults" data-tags="stablecoins">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-06-25_spark-introduces-stablecoin-fx-layer-on-uniswap-v4-a90cecee/" aria-label="Read Spark Introduces Stablecoin FX Layer on Uniswap v4">
+            <img src="/assets/img/articles/2026-06-25_spark-introduces-stablecoin-fx-layer-on-uniswap-v4-a90cecee/preview-b3aeb68dd460.webp" alt="Spark Introduces Stablecoin FX Layer on Uniswap v4" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2026-06-25">June 25, 2026</time>
+          </div>
+          <h2><a href="/articles/2026-06-25_spark-introduces-stablecoin-fx-layer-on-uniswap-v4-a90cecee/">Spark Introduces Stablecoin FX Layer on Uniswap v4</a></h2>
+          <p class="news-card__summary">Spark has announced DualPool, a new hook developed in collaboration with Uniswap to keep idle liquidity-provider (LP) capital earning yield.</p>
+          <div class="news-card__foot">
+            <span>Bankless</span>
+            <span>Editor · Presence Editorial</span>
+            <a class="digest-topic" href="/topics/stablecoins/">Stablecoins</a><span>2 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--technology news-card--with-image" data-source-title="Tether Ships TurboQuant to Bring Long-Context AI Local" data-topics="Tether AI artificial intelligence Edge computing local AI Memory compression Open-source software" data-tags="tether ai">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-06-01_tether-releases-turboquant-to-run-long-context-ai-locally-6124f968/" aria-label="Read Tether Releases TurboQuant to Run Long-Context AI Locally">
+            <img src="/assets/img/articles/2026-06-01_tether-releases-turboquant-to-run-long-context-ai-locally-6124f968/preview-19ccb5f533be.webp" alt="Tether Releases TurboQuant to Run Long-Context AI Locally" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Technology</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2026-06-01">June 1, 2026</time>
+          </div>
+          <h2><a href="/articles/2026-06-01_tether-releases-turboquant-to-run-long-context-ai-locally-6124f968/">Tether Releases TurboQuant to Run Long-Context AI Locally</a></h2>
+          <p class="news-card__summary">Tether’s TurboQuant compresses AI working memory by up to 5x, helping laptops and phones process long documents and codebases without relying on cloud computing.</p>
+          <div class="news-card__foot">
+            <span>Editor · Ren Wu</span>
+            <a class="digest-topic" href="/topics/tether/">Tether</a><span>2 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Sky Ecosystem, Plasma Co-Lead $13.5M Raise for Yield Platform &#x27;Osero&#x27;" data-topics="Stablecoins DeFi Onchain finance real-world asset lending seed funding Stablecoin yield" data-tags="stablecoins">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-05-12_sky-ecosystem-and-plasma-co-lead-13-5-million-funding-round-for-yield-platform-o-643f6dcd/" aria-label="Read Sky Ecosystem and Plasma Co-Lead $13.5 Million Funding Round for Yield Platform Osero">
+            <img src="/assets/img/articles/2026-05-12_sky-ecosystem-and-plasma-co-lead-13-5-million-funding-round-for-yield-platform-o-643f6dcd/preview-da8d9b231840.webp" alt="Sky Ecosystem and Plasma Co-Lead $13.5 Million Funding Round for Yield Platform Osero" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2026-05-12">May 12, 2026</time>
+          </div>
+          <h2><a href="/articles/2026-05-12_sky-ecosystem-and-plasma-co-lead-13-5-million-funding-round-for-yield-platform-o-643f6dcd/">Sky Ecosystem and Plasma Co-Lead $13.5 Million Funding Round for Yield Platform Osero</a></h2>
+          <p class="news-card__summary">Stablecoin-yield startup Osero is also launching with access to a $2.5 billion USDS credit facility provided by Sky Ecosystem.</p>
+          <div class="news-card__foot">
+            <span>Jack Inabinet</span>
+            <span>Editor · Presence Editorial</span>
+            <a class="digest-topic" href="/topics/stablecoins/">Stablecoins</a><span>2 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Tether Backs $SKY Treasury Company in $134M Private Sale" data-topics="Tether Stablecoins digital asset treasury Private placement SKY token Stablecoin Development Corporation Stock performance" data-tags="tether stablecoins">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-04-16_tether-discloses-participation-in-stablecoin-development-corporation-s-134m-priv-5582ecd5/" aria-label="Read Tether Discloses Participation in Stablecoin Development Corporation’s $134M Private Placement">
+            <img src="/assets/img/articles/2026-04-16_tether-discloses-participation-in-stablecoin-development-corporation-s-134m-priv-5582ecd5/preview-eb6c6518ca77.webp" alt="Tether Discloses Participation in Stablecoin Development Corporation’s $134M Private Placement" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2026-04-16">April 16, 2026</time>
+          </div>
+          <h2><a href="/articles/2026-04-16_tether-discloses-participation-in-stablecoin-development-corporation-s-134m-priv-5582ecd5/">Tether Discloses Participation in Stablecoin Development Corporation’s $134M Private Placement</a></h2>
+          <p class="news-card__summary">The digital asset issuer disclosed an investment made in January in Stablecoin Development Corporation (SDEV), a digital asset treasury company holding 2.15B SKY tokens.</p>
+          <div class="news-card__foot">
+            <span>Jack Inabinet</span>
+            <span>Editor · Presence Editorial</span>
+            <a class="digest-topic" href="/topics/stablecoins/">Stablecoins</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Tether Debuts &#x27;People’s Wallet,&#x27; Targeting Self-Custody at Scale" data-topics="Tether crypto wallets Multichain transactions self-custody USDT" data-tags="tether">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-04-14_tether-launches-people-s-wallet-with-multichain-self-custody-2a24b344/" aria-label="Read Tether Launches People’s Wallet With Multichain Self-Custody">
+            <img src="/assets/img/articles/2026-04-14_tether-launches-people-s-wallet-with-multichain-self-custody-2a24b344/preview-a5d155815461.webp" alt="Tether Launches People’s Wallet With Multichain Self-Custody" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2026-04-14">April 14, 2026</time>
+          </div>
+          <h2><a href="/articles/2026-04-14_tether-launches-people-s-wallet-with-multichain-self-custody-2a24b344/">Tether Launches People’s Wallet With Multichain Self-Custody</a></h2>
+          <p class="news-card__summary">Tether’s new self-custodial wallet lets users send its tokens across multiple blockchains without needing a separate gas token.</p>
+          <div class="news-card__foot">
+            <span>Jack Inabinet</span>
+            <span>Editor · Zanna Gusatsenko</span>
+            <a class="digest-topic" href="/topics/tether/">Tether</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Tether Begins First Ever Audit with &#x27;Big Four&#x27; Accounting Firm" data-topics="Tether financial audit GAAP stablecoin reserves USDT" data-tags="tether">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-03-24_tether-launches-first-audit-with-a-big-four-accounting-firm-324bc2e4/" aria-label="Read Tether Launches First Audit with a “Big Four” Accounting Firm">
+            <img src="/assets/img/articles/2026-03-24_tether-launches-first-audit-with-a-big-four-accounting-firm-324bc2e4/preview-b454432f91a3.webp" alt="Tether Launches First Audit with a “Big Four” Accounting Firm" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2026-03-24">March 24, 2026</time>
+          </div>
+          <h2><a href="/articles/2026-03-24_tether-launches-first-audit-with-a-big-four-accounting-firm-324bc2e4/">Tether Launches First Audit with a “Big Four” Accounting Firm</a></h2>
+          <p class="news-card__summary">As with any audit, the crucial details may lie in the footnotes.</p>
+          <div class="news-card__foot">
+            <span>Jack Inabinet</span>
+            <span>Editor · Presence Editorial</span>
+            <a class="digest-topic" href="/topics/tether/">Tether</a><span>2 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--companies news-card--with-image" data-source-title="Tether Chief Investment Officer Richard Heathcote Steps Down" data-topics="Tether Chief investment officer Executive transition investment portfolio Stablecoin issuer Tether leadership" data-tags="tether">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-03-13_tether-cio-richard-heathcote-to-step-down-2af64f3b/" aria-label="Read Tether CIO Richard Heathcote to Step Down">
+            <img src="/assets/img/articles/2026-03-13_tether-cio-richard-heathcote-to-step-down-2af64f3b/preview-07e438e38013.webp" alt="Tether CIO Richard Heathcote to Step Down" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Companies</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2026-03-13">March 13, 2026</time>
+          </div>
+          <h2><a href="/articles/2026-03-13_tether-cio-richard-heathcote-to-step-down-2af64f3b/">Tether CIO Richard Heathcote to Step Down</a></h2>
+          <p class="news-card__summary">Heathcote will relinquish day-to-day duties but remain involved with Tether as a non-executive adviser.</p>
+          <div class="news-card__foot">
+            <span>Jack Inabinet</span>
+            <span>Editor · Presence Editorial</span>
+            <a class="digest-topic" href="/topics/tether/">Tether</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--technology news-card--with-image" data-source-title="Tether Deploys PeerPass, Peer-to-Peer Password Management Service" data-topics="Tether cybersecurity encryption password management peer-to-peer privacy" data-tags="tether">
+          <a class="news-card__media" tabindex="-1" href="/articles/2025-12-17_tether-launches-peerpass-a-peer-to-peer-password-manager-86885d5b/" aria-label="Read Tether Launches PeerPass, a Peer-to-Peer Password Manager">
+            <img src="/assets/img/articles/2025-12-17_tether-launches-peerpass-a-peer-to-peer-password-manager-86885d5b/preview-7b9804075077.webp" alt="Tether Launches PeerPass, a Peer-to-Peer Password Manager" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Technology</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2025-12-17">December 17, 2025</time>
+          </div>
+          <h2><a href="/articles/2025-12-17_tether-launches-peerpass-a-peer-to-peer-password-manager-86885d5b/">Tether Launches PeerPass, a Peer-to-Peer Password Manager</a></h2>
+          <p class="news-card__summary">The password manager is designed to reduce risks from cloud breaches.</p>
+          <div class="news-card__foot">
+            <span>Jack Inabinet</span>
+            <span>Editor · Presence Editorial</span>
+            <a class="digest-topic" href="/topics/tether/">Tether</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--technology news-card--with-image" data-source-title="Tether Expands Beyond Crypto with Launch of AI Health Tracking Platform" data-topics="Tether AI Science Stablecoins artificial intelligence data privacy digital health fitness tracking" data-tags="tether ai science stablecoins">
+          <a class="news-card__media" tabindex="-1" href="/articles/2025-12-10_tether-moves-beyond-crypto-with-ai-health-tracking-platform-8c1bf275/" aria-label="Read Tether Moves Beyond Crypto with AI Health-Tracking Platform">
+            <img src="/assets/img/articles/2025-12-10_tether-moves-beyond-crypto-with-ai-health-tracking-platform-8c1bf275/preview-7804791ae92e.webp" alt="Tether Moves Beyond Crypto with AI Health-Tracking Platform" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Technology</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2025-12-10">December 10, 2025</time>
+          </div>
+          <h2><a href="/articles/2025-12-10_tether-moves-beyond-crypto-with-ai-health-tracking-platform-8c1bf275/">Tether Moves Beyond Crypto with AI Health-Tracking Platform</a></h2>
+          <p class="news-card__summary">The issuer of the crypto market’s largest stablecoin is expanding into AI-powered health technology.</p>
+          <div class="news-card__foot">
+            <span>Jack Inabinet</span>
+            <span>Editor · Presence Editorial</span>
+            <a class="digest-topic" href="/topics/tether/">Tether</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--companies news-card--with-image" data-source-title="Tether-Backed &#x27;Twenty One&#x27; Completes SPAC Merger with Cantor Equity Partners" data-topics="Tether Bitcoin treasury Cantor Fitzgerald Corporate Bitcoin holdings SPAC merger Twenty One" data-tags="tether">
+          <a class="news-card__media" tabindex="-1" href="/articles/2025-12-09_tether-backed-twenty-one-completes-spac-merger-with-cantor-equity-partners-0d49b24b/" aria-label="Read Tether-Backed Twenty One Completes SPAC Merger with Cantor Equity Partners">
+            <img src="/assets/img/articles/2025-12-09_tether-backed-twenty-one-completes-spac-merger-with-cantor-equity-partners-0d49b24b/preview-92fc42f1fe86.webp" alt="Tether-Backed Twenty One Completes SPAC Merger with Cantor Equity Partners" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Companies</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2025-12-09">December 9, 2025</time>
+          </div>
+          <h2><a href="/articles/2025-12-09_tether-backed-twenty-one-completes-spac-merger-with-cantor-equity-partners-0d49b24b/">Tether-Backed Twenty One Completes SPAC Merger with Cantor Equity Partners</a></h2>
+          <p class="news-card__summary">Twenty One’s shares fell by a quarter on its first day of trading.</p>
+          <div class="news-card__foot">
+            <span>Jack Inabinet</span>
+            <span>Editor · Adrian Keller</span>
+            <a class="digest-topic" href="/topics/tether/">Tether</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Revolut&#x27;s Polygon Integration Surpasses $690M in Volume" data-topics="crypto adoption network upgrades Polygon Revolut stablecoin payments" data-tags="">
+          <a class="news-card__media" tabindex="-1" href="/articles/2025-11-18_revolut-s-polygon-integration-tops-690m-in-transaction-volume-1f2fe3ae/" aria-label="Read Revolut’s Polygon Integration Tops $690M in Transaction Volume">
+            <img src="/assets/img/articles/2025-11-18_revolut-s-polygon-integration-tops-690m-in-transaction-volume-1f2fe3ae/preview-6b2f5d2d2ea9.webp" alt="Revolut’s Polygon Integration Tops $690M in Transaction Volume" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2025-11-18">November 18, 2025</time>
+          </div>
+          <h2><a href="/articles/2025-11-18_revolut-s-polygon-integration-tops-690m-in-transaction-volume-1f2fe3ae/">Revolut’s Polygon Integration Tops $690M in Transaction Volume</a></h2>
+          <p class="news-card__summary">More than 14 million registered accounts use Revolut’s crypto services.</p>
+          <div class="news-card__foot">
+            <span>Jack Inabinet</span>
+            <span>Editor · Zanna Gusatsenko</span>
+            <span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Revolut Banking Fintech Launches 1:1 Stablecoin Conversions" data-topics="Stablecoins Crypto exchange fintech Revolut USDC USDT" data-tags="stablecoins">
+          <a class="news-card__media" tabindex="-1" href="/articles/2025-10-30_revolut-introduces-1-1-stablecoin-conversions-57e45148/" aria-label="Read Revolut Introduces 1:1 Stablecoin Conversions">
+            <img src="/assets/img/articles/2025-10-30_revolut-introduces-1-1-stablecoin-conversions-57e45148/preview-b95822a9d3cf.webp" alt="Revolut Introduces 1:1 Stablecoin Conversions" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2025-10-30">October 30, 2025</time>
+          </div>
+          <h2><a href="/articles/2025-10-30_revolut-introduces-1-1-stablecoin-conversions-57e45148/">Revolut Introduces 1:1 Stablecoin Conversions</a></h2>
+          <p class="news-card__summary">Users can convert up to €500k every 30 days without fees or spreads.</p>
+          <div class="news-card__foot">
+            <span>Jack Inabinet</span>
+            <span>Editor · Brandon Christophe Porter</span>
+            <a class="digest-topic" href="/topics/stablecoins/">Stablecoins</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="&#x27;Stable&#x27; Blockchain Pre-Deposit Vault Hits $825M Cap in Minutes" data-topics="Networks Insider trading concerns Plasma Pre-deposit vault Stable blockchain stablecoin payments USDT" data-tags="networks">
+          <a class="news-card__media" tabindex="-1" href="/articles/2025-10-24_stable-blockchain-s-pre-deposit-vault-reaches-its-825m-cap-within-minutes-95c41cb0/" aria-label="Read Stable Blockchain’s Pre-Deposit Vault Reaches Its $825M Cap Within Minutes">
+            <img src="/assets/img/articles/2025-10-24_stable-blockchain-s-pre-deposit-vault-reaches-its-825m-cap-within-minutes-95c41cb0/preview-01bcffb1effa.webp" alt="Stable Blockchain’s Pre-Deposit Vault Reaches Its $825M Cap Within Minutes" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2025-10-24">October 24, 2025</time>
+          </div>
+          <h2><a href="/articles/2025-10-24_stable-blockchain-s-pre-deposit-vault-reaches-its-825m-cap-within-minutes-95c41cb0/">Stable Blockchain’s Pre-Deposit Vault Reaches Its $825M Cap Within Minutes</a></h2>
+          <p class="news-card__summary">Large deposits made before the vault was announced are drawing scrutiny.</p>
+          <div class="news-card__foot">
+            <span>Jack Inabinet</span>
+            <span>Editor · Zanna Gusatsenko</span>
+            <a class="digest-topic" href="/topics/networks/">Networks</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Tether USDT Hits 500 Million Users, CEO Says" data-topics="Tether Stablecoins fundraising Stablecoin market share U.S. regulation USDT" data-tags="tether stablecoins">
+          <a class="news-card__media" tabindex="-1" href="/articles/2025-10-21_tether-says-usdt-has-reached-500-million-users-a00d57aa/" aria-label="Read Tether Says USDT Has Reached 500 Million Users">
+            <img src="/assets/img/articles/2025-10-21_tether-says-usdt-has-reached-500-million-users-a00d57aa/preview-8f9f03576fc4.webp" alt="Tether Says USDT Has Reached 500 Million Users" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2025-10-21">October 21, 2025</time>
+          </div>
+          <h2><a href="/articles/2025-10-21_tether-says-usdt-has-reached-500-million-users-a00d57aa/">Tether Says USDT Has Reached 500 Million Users</a></h2>
+          <p class="news-card__summary">USDT now represents more than 60% of the stablecoin market.</p>
+          <div class="news-card__foot">
+            <span>Jack Inabinet</span>
+            <span>Editor · Adrian Keller</span>
+            <a class="digest-topic" href="/topics/stablecoins/">Stablecoins</a><span>2 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Tether Launches Open-Source Wallet Dev Kit" data-topics="Tether AI AI agents multi-chain wallets self-custody Stablecoins Wallet Development Kit" data-tags="tether ai">
+          <a class="news-card__media" tabindex="-1" href="/articles/2025-10-17_tether-introduces-open-source-wallet-development-kit-2b8cb125/" aria-label="Read Tether Introduces Open-Source Wallet Development Kit">
+            <img src="/assets/img/articles/2025-10-17_tether-introduces-open-source-wallet-development-kit-2b8cb125/preview-5de7421ce5cd.webp" alt="Tether Introduces Open-Source Wallet Development Kit" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2025-10-17">October 17, 2025</time>
+          </div>
+          <h2><a href="/articles/2025-10-17_tether-introduces-open-source-wallet-development-kit-2b8cb125/">Tether Introduces Open-Source Wallet Development Kit</a></h2>
+          <p class="news-card__summary">Tether says its new toolkit is designed to support financial autonomy for people and AI agents.</p>
+          <div class="news-card__foot">
+            <span>Jack Inabinet</span>
+            <span>Editor · Zanna Gusatsenko</span>
+            <a class="digest-topic" href="/topics/tether/">Tether</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Tether Pays $299.5M to Settle Celsius Bankruptcy Dispute" data-topics="Tether Bitcoin Payments Bankruptcy settlement Bitcoin liquidation Celsius bankruptcy Crypto litigation" data-tags="tether bitcoin payments">
+          <a class="news-card__media" tabindex="-1" href="/articles/2025-10-14_tether-settles-celsius-bankruptcy-dispute-for-299-5m-19c17c9d/" aria-label="Read Tether Settles Celsius Bankruptcy Dispute for $299.5M">
+            <img src="/assets/img/articles/2025-10-14_tether-settles-celsius-bankruptcy-dispute-for-299-5m-19c17c9d/preview-c74d66f58f3d.webp" alt="Tether Settles Celsius Bankruptcy Dispute for $299.5M" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2025-10-14">October 14, 2025</time>
+          </div>
+          <h2><a href="/articles/2025-10-14_tether-settles-celsius-bankruptcy-dispute-for-299-5m-19c17c9d/">Tether Settles Celsius Bankruptcy Dispute for $299.5M</a></h2>
+          <p class="news-card__summary">Tether&#x27;s payment brings a year-long legal dispute over bitcoin collateral liquidations to a close.</p>
+          <div class="news-card__foot">
+            <span>Bankless</span>
+            <span>Editor · Ren Wu</span>
+            <a class="digest-topic" href="/topics/tether/">Tether</a><span>2 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Antalpha Leads $150M Aurelion Financing Round to Establish Tether XAUT Gold Treasury" data-topics="Tether Antalpha Aurelion Treasury corporate treasury Gold prices Tether Gold Tokenized gold" data-tags="tether">
+          <a class="news-card__media" tabindex="-1" href="/articles/2025-10-10_antalpha-leads-150m-aurelion-financing-to-launch-tether-gold-treasury-d21b3225/" aria-label="Read Antalpha Leads $150M Aurelion Financing to Launch Tether Gold Treasury">
+            <img src="/assets/img/articles/2025-10-10_antalpha-leads-150m-aurelion-financing-to-launch-tether-gold-treasury-d21b3225/preview-b656cbb42156.webp" alt="Antalpha Leads $150M Aurelion Financing to Launch Tether Gold Treasury" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2025-10-10">October 10, 2025</time>
+          </div>
+          <h2><a href="/articles/2025-10-10_antalpha-leads-150m-aurelion-financing-to-launch-tether-gold-treasury-d21b3225/">Antalpha Leads $150M Aurelion Financing to Launch Tether Gold Treasury</a></h2>
+          <p class="news-card__summary">Aurelion Treasury is set to become the first Nasdaq-listed company backed by Tether Gold (XAUT).</p>
+          <div class="news-card__foot">
+            <span>Bankless</span>
+            <span>Editor · Presence Editorial</span>
+            <a class="digest-topic" href="/topics/tether/">Tether</a><span>2 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Global Banks Join Forces to Explore 1:1 Reserve-Backed Digital Currency" data-topics="Bank stablecoins G7 currencies GENIUS Act Public blockchains Stablecoin regulation" data-tags="">
+          <a class="news-card__media" tabindex="-1" href="/articles/2025-10-10_major-banks-explore-a-fully-reserve-backed-digital-currency-d3295960/" aria-label="Read Major Banks Explore a Fully Reserve-Backed Digital Currency">
+            <img src="/assets/img/articles/2025-10-10_major-banks-explore-a-fully-reserve-backed-digital-currency-d3295960/preview-e3828ff8654a.webp" alt="Major Banks Explore a Fully Reserve-Backed Digital Currency" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2025-10-10">October 10, 2025</time>
+          </div>
+          <h2><a href="/articles/2025-10-10_major-banks-explore-a-fully-reserve-backed-digital-currency-d3295960/">Major Banks Explore a Fully Reserve-Backed Digital Currency</a></h2>
+          <p class="news-card__summary">A coalition of major international banks is examining whether to issue a digital currency backed one-for-one by bank reserves and available on public blockchains.</p>
+          <div class="news-card__foot">
+            <span>Bankless</span>
+            <span>Editor · Presence Editorial</span>
+            <span>2 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--companies news-card--with-image" data-source-title="SoftBank and Ark Eye Stake in Tether at $500B Valuation: Bloomberg" data-topics="Tether Markets Ark Invest company valuation Private placement SoftBank Tether funding" data-tags="tether markets">
+          <a class="news-card__media" tabindex="-1" href="/articles/2025-09-26_softbank-and-ark-reportedly-consider-tether-stake-at-500b-valuation-e2116c92/" aria-label="Read SoftBank and Ark Reportedly Consider Tether Stake at $500B Valuation">
+            <img src="/assets/img/articles/2025-09-26_softbank-and-ark-reportedly-consider-tether-stake-at-500b-valuation-e2116c92/preview-327676ab2c8a.webp" alt="SoftBank and Ark Reportedly Consider Tether Stake at $500B Valuation" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Companies</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2025-09-26">September 26, 2025</time>
+          </div>
+          <h2><a href="/articles/2025-09-26_softbank-and-ark-reportedly-consider-tether-stake-at-500b-valuation-e2116c92/">SoftBank and Ark Reportedly Consider Tether Stake at $500B Valuation</a></h2>
+          <p class="news-card__summary">Tether is reportedly in talks with SoftBank and Ark Invest about a funding round that could value the company at $500B.</p>
+          <div class="news-card__foot">
+            <span>Bankless</span>
+            <span>Editor · Presence Editorial</span>
+            <a class="digest-topic" href="/topics/tether/">Tether</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="MetaMask Stablecoin Goes Live" data-topics="Stablecoins Bridge M0 MetaMask mUSD U.S. regulation" data-tags="stablecoins">
+          <a class="news-card__media" tabindex="-1" href="/articles/2025-09-15_metamasks-musd-stablecoin-launches-a1e4d1de/" aria-label="Read MetaMask’s mUSD Stablecoin Launches">
+            <img src="/assets/img/articles/2025-09-15_metamasks-musd-stablecoin-launches-a1e4d1de/preview-c6aedc605ed5.webp" alt="MetaMask’s mUSD Stablecoin Launches" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2025-09-15">September 15, 2025</time>
+          </div>
+          <h2><a href="/articles/2025-09-15_metamasks-musd-stablecoin-launches-a1e4d1de/">MetaMask’s mUSD Stablecoin Launches</a></h2>
+          <p class="news-card__summary">MetaMask is positioning mUSD as the default digital dollar throughout its ecosystem.</p>
+          <div class="news-card__foot">
+            <span>Bankless</span>
+            <span>Editor · Adrian Keller</span>
+            <a class="digest-topic" href="/topics/stablecoins/">Stablecoins</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Tether Debuts GENIUS-Compliant USAT Stablecoin" data-topics="Tether Stablecoins GENIUS Act U.S. crypto regulation USAT stablecoin" data-tags="tether stablecoins">
+          <a class="news-card__media" tabindex="-1" href="/articles/2025-09-12_tether-launches-genius-compliant-usat-stablecoin-f1b91fb0/" aria-label="Read Tether Launches GENIUS-Compliant USAT Stablecoin">
+            <img src="/assets/img/articles/2025-09-12_tether-launches-genius-compliant-usat-stablecoin-f1b91fb0/preview-02aaad1cbb63.webp" alt="Tether Launches GENIUS-Compliant USAT Stablecoin" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2025-09-12">September 12, 2025</time>
+          </div>
+          <h2><a href="/articles/2025-09-12_tether-launches-genius-compliant-usat-stablecoin-f1b91fb0/">Tether Launches GENIUS-Compliant USAT Stablecoin</a></h2>
+          <p class="news-card__summary">Tether’s U.S. business will be led by former White House crypto advisor Bo Hines.</p>
+          <div class="news-card__foot">
+            <span>Lucas Matney</span>
+            <span>Editor · Adrian Keller</span>
+            <a class="digest-topic" href="/topics/stablecoins/">Stablecoins</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Aave Expands Beyond EVM With Aptos Launch" data-topics="Networks Tether Stablecoins Aave Aptos DeFi lending Move language Multichain deployment smart contract security" data-tags="networks tether stablecoins">
+          <a class="news-card__media" tabindex="-1" href="/articles/2025-08-21_aave-extends-beyond-evm-networks-with-aptos-launch-6c5e60a7/" aria-label="Read Aave Extends Beyond EVM Networks With Aptos Launch">
+            <img src="/assets/img/articles/2025-08-21_aave-extends-beyond-evm-networks-with-aptos-launch-6c5e60a7/preview-8f5c865d92ad.webp" alt="Aave Extends Beyond EVM Networks With Aptos Launch" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2025-08-21">August 21, 2025</time>
+          </div>
+          <h2><a href="/articles/2025-08-21_aave-extends-beyond-evm-networks-with-aptos-launch-6c5e60a7/">Aave Extends Beyond EVM Networks With Aptos Launch</a></h2>
+          <p class="news-card__summary">Aave’s first deployment on a non-EVM blockchain supports USDC, USDT, APT, and sUSDe on Aptos.</p>
+          <div class="news-card__foot">
+            <span>Bankless</span>
+            <span>Editor · Presence Editorial</span>
+            <a class="digest-topic" href="/topics/networks/">Networks</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="MetaMask Set to Launch Stablecoin This Month: CoinDesk" data-topics="Stablecoins crypto wallets Ethereum MetaMask mUSD stablecoin reserves" data-tags="stablecoins">
+          <a class="news-card__media" tabindex="-1" href="/articles/2025-08-13_metamask-plans-stablecoin-launch-by-months-end-coindesk-reports-1b10c541/" aria-label="Read MetaMask Plans Stablecoin Launch by Month’s End, CoinDesk Reports">
+            <img src="/assets/img/articles/2025-08-13_metamask-plans-stablecoin-launch-by-months-end-coindesk-reports-1b10c541/preview-6677e461d4af.webp" alt="MetaMask Plans Stablecoin Launch by Month’s End, CoinDesk Reports" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2025-08-13">August 13, 2025</time>
+          </div>
+          <h2><a href="/articles/2025-08-13_metamask-plans-stablecoin-launch-by-months-end-coindesk-reports-1b10c541/">MetaMask Plans Stablecoin Launch by Month’s End, CoinDesk Reports</a></h2>
+          <p class="news-card__summary">The crypto wallet is reportedly joining forces with Stripe-owned Bridge, M^0 and Blackstone to issue a dollar-pegged token.</p>
+          <div class="news-card__foot">
+            <span>Jack Inabinet</span>
+            <span>Editor · Presence Editorial</span>
+            <a class="digest-topic" href="/topics/stablecoins/">Stablecoins</a><span>2 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Tether Reports $4.9 Billion Q2 Net Profit" data-topics="Tether Markets Stablecoins Quarterly earnings Reserves U.S. expansion U.S. Treasuries USDT" data-tags="tether markets stablecoins">
+          <a class="news-card__media" tabindex="-1" href="/articles/2025-07-31_tether-reports-4-9-billion-in-q2-net-profit-8c03e1d2/" aria-label="Read Tether Reports $4.9 Billion in Q2 Net Profit">
+            <img src="/assets/img/articles/2025-07-31_tether-reports-4-9-billion-in-q2-net-profit-8c03e1d2/preview-8300aaafe9f9.webp" alt="Tether Reports $4.9 Billion in Q2 Net Profit" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2025-07-31">July 31, 2025</time>
+          </div>
+          <h2><a href="/articles/2025-07-31_tether-reports-4-9-billion-in-q2-net-profit-8c03e1d2/">Tether Reports $4.9 Billion in Q2 Net Profit</a></h2>
+          <p class="news-card__summary">The stablecoin giant reported record-level profits as it prepares strategies for a U.S. market shaped by the GENIUS Act.</p>
+          <div class="news-card__foot">
+            <span>Bankless</span>
+            <span>Editor · Presence Editorial</span>
+            <a class="digest-topic" href="/topics/tether/">Tether</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Hackers Steal $140M from Brazilian Banks" data-topics="Security Bitcoin Brazilian banking Cryptocurrency laundering cybersecurity Ethereum Pix" data-tags="security">
+          <a class="news-card__media" tabindex="-1" href="/articles/2025-07-07_hackers-steal-140-million-from-brazilian-banks-01f52230/" aria-label="Read Hackers Steal $140 Million from Brazilian Banks">
+            <img src="/assets/img/articles/2025-07-07_hackers-steal-140-million-from-brazilian-banks-01f52230/preview-f0ebdfcc330b.webp" alt="Hackers Steal $140 Million from Brazilian Banks" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2025-07-07">July 7, 2025</time>
+          </div>
+          <h2><a href="/articles/2025-07-07_hackers-steal-140-million-from-brazilian-banks-01f52230/">Hackers Steal $140 Million from Brazilian Banks</a></h2>
+          <p class="news-card__summary">A record-setting digital bank heist targeted a startup providing banking infrastructure before draining reserve accounts.</p>
+          <div class="news-card__foot">
+            <span>Bankless</span>
+            <span>Editor · Presence Editorial</span>
+            <a class="digest-topic" href="/topics/security/">Security</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Plasma Quickly Fills $500M Stablecoin Vault Pre-Deposits" data-topics="Stablecoins Tether fundraising Plasma USDC USDT" data-tags="stablecoins tether">
+          <a class="news-card__media" tabindex="-1" href="/articles/2025-06-09_plasma-s-500m-stablecoin-vault-pre-deposits-fill-in-48-minutes-1e80e127/" aria-label="Read Plasma’s $500M Stablecoin Vault Pre-Deposits Fill in 48 Minutes">
+            <img src="/assets/img/articles/2025-06-09_plasma-s-500m-stablecoin-vault-pre-deposits-fill-in-48-minutes-1e80e127/preview-a0dc071ece7d.webp" alt="Plasma’s $500M Stablecoin Vault Pre-Deposits Fill in 48 Minutes" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2025-06-09">June 9, 2025</time>
+          </div>
+          <h2><a href="/articles/2025-06-09_plasma-s-500m-stablecoin-vault-pre-deposits-fill-in-48-minutes-1e80e127/">Plasma’s $500M Stablecoin Vault Pre-Deposits Fill in 48 Minutes</a></h2>
+          <p class="news-card__summary">The Tether-linked stablecoin firm drew significant interest, while also facing criticism over the high individual deposit caps.</p>
+          <div class="news-card__foot">
+            <span>Bankless</span>
+            <span>Editor · Presence Editorial</span>
+            <a class="digest-topic" href="/topics/stablecoins/">Stablecoins</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Wall Street&#x27;s Stablecoin Stunner" data-topics="Stablecoins Bitcoin sidechains Circle IPO memecoin token sale prediction markets Trump crypto ventures" data-tags="stablecoins">
+          <a class="news-card__media" tabindex="-1" href="/articles/2025-06-06_wall-street-s-stablecoin-surprise-9a2a100f/" aria-label="Read Wall Street’s Stablecoin Surprise">
+            <img src="/assets/img/articles/2025-06-06_wall-street-s-stablecoin-surprise-9a2a100f/preview-4d42c0379bf5.webp" alt="Wall Street’s Stablecoin Surprise" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2025-06-06">June 6, 2025</time>
+          </div>
+          <h2><a href="/articles/2025-06-06_wall-street-s-stablecoin-surprise-9a2a100f/">Wall Street’s Stablecoin Surprise</a></h2>
+          <p class="news-card__summary">Weekly recap: Circle exceeds expectations as Trump-linked crypto ventures turn adversarial.</p>
+          <div class="news-card__foot">
+            <span>Jack Inabinet &amp; David Christopher</span>
+            <span>Editor · Zanna Gusatsenko</span>
+            <a class="digest-topic" href="/topics/stablecoins/">Stablecoins</a><span>3 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Breaking Down the $4B Bitcoin Behemoth &#x27;Twenty One&#x27;" data-topics="Bitcoin Tether Bitcoin treasury companies Corporate bitcoin adoption Retail investor risk SoftBank SPACs" data-tags="bitcoin tether">
+          <a class="news-card__media" tabindex="-1" href="/articles/2025-04-25_breaking-down-twenty-one-the-4-billion-bitcoin-giant-8a59a14a/" aria-label="Read Breaking Down Twenty One, the $4 Billion Bitcoin Giant">
+            <img src="/assets/img/articles/2025-04-25_breaking-down-twenty-one-the-4-billion-bitcoin-giant-8a59a14a/preview-8bf01b24bc96.webp" alt="Breaking Down Twenty One, the $4 Billion Bitcoin Giant" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">ANALYSIS</span>
+            <time class="news-card__date" datetime="2025-04-25">April 25, 2025</time>
+          </div>
+          <h2><a href="/articles/2025-04-25_breaking-down-twenty-one-the-4-billion-bitcoin-giant-8a59a14a/">Breaking Down Twenty One, the $4 Billion Bitcoin Giant</a></h2>
+          <p class="news-card__summary">Tether, SoftBank, and Cantor Fitzgerald are partnering on a new company that says it will take the Strategy playbook a step further.</p>
+          <div class="news-card__foot">
+            <span>Jack Inabinet</span>
+            <span>Editor · Adrian Keller</span>
+            <a class="digest-topic" href="/topics/bitcoin/">Bitcoin</a><span>5 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Trump Official&#x27;s Son Planning $3B BTC Venture with Tether and SoftBank" data-topics="Bitcoin Tether 21 Capital Cantor Fitzgerald Institutional investment SoftBank" data-tags="bitcoin tether">
+          <a class="news-card__media" tabindex="-1" href="/articles/2025-04-23_trump-official-s-son-reportedly-plans-3b-bitcoin-venture-with-tether-and-softban-7ebd754b/" aria-label="Read Trump Official’s Son Reportedly Plans $3B Bitcoin Venture with Tether and SoftBank">
+            <img src="/assets/img/articles/2025-04-23_trump-official-s-son-reportedly-plans-3b-bitcoin-venture-with-tether-and-softban-7ebd754b/preview-9114c3dc9d3a.webp" alt="Trump Official’s Son Reportedly Plans $3B Bitcoin Venture with Tether and SoftBank" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2025-04-23">April 23, 2025</time>
+          </div>
+          <h2><a href="/articles/2025-04-23_trump-official-s-son-reportedly-plans-3b-bitcoin-venture-with-tether-and-softban-7ebd754b/">Trump Official’s Son Reportedly Plans $3B Bitcoin Venture with Tether and SoftBank</a></h2>
+          <p class="news-card__summary">Commerce Secretary Howard Lutnick’s son is reportedly pursuing a major Bitcoin deal through the brokerage firm that his father once led as CEO.</p>
+          <div class="news-card__foot">
+            <span>Bankless</span>
+            <span>Editor · Presence Editorial</span>
+            <a class="digest-topic" href="/topics/bitcoin/">Bitcoin</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="How Stablecoins Make the World Better" data-topics="Stablecoins Cross-border payments decentralized finance Digital savings Financial inclusion onchain credit" data-tags="stablecoins">
+          <a class="news-card__media" tabindex="-1" href="/articles/2025-04-03_how-stablecoins-can-improve-the-world-1130628a/" aria-label="Read How Stablecoins Can Improve the World">
+            <img src="/assets/img/articles/2025-04-03_how-stablecoins-can-improve-the-world-1130628a/preview-03d9bf85b82f.webp" alt="How Stablecoins Can Improve the World" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">ANALYSIS</span>
+            <time class="news-card__date" datetime="2025-04-03">April 3, 2025</time>
+          </div>
+          <h2><a href="/articles/2025-04-03_how-stablecoins-can-improve-the-world-1130628a/">How Stablecoins Can Improve the World</a></h2>
+          <p class="news-card__summary">This cycle, much of the crypto industry has focused on shaping the internet’s future by creating new tokens. Yet alongside the noise on Crypto Twitter, a quieter shift has been expanding access to financial services in parts of the world.</p>
+          <div class="news-card__foot">
+            <span>Nick Shaheen</span>
+            <span>Editor · Zanna Gusatsenko</span>
+            <a class="digest-topic" href="/topics/stablecoins/">Stablecoins</a><span>3 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="First Digital Eyeing Legal Action Following Justin Sun Allegations" data-topics="Exchanges depeg FDUSD First Digital Trust Justin Sun legal action Stablecoins" data-tags="exchanges">
+          <a class="news-card__media" tabindex="-1" href="/articles/2025-04-02_first-digital-considers-legal-action-after-justin-sun-s-allegations-b281024f/" aria-label="Read First Digital Considers Legal Action After Justin Sun’s Allegations">
+            <img src="/assets/img/articles/2025-04-02_first-digital-considers-legal-action-after-justin-sun-s-allegations-b281024f/preview-f3c60eba881d.webp" alt="First Digital Considers Legal Action After Justin Sun’s Allegations" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2025-04-02">April 2, 2025</time>
+          </div>
+          <h2><a href="/articles/2025-04-02_first-digital-considers-legal-action-after-justin-sun-s-allegations-b281024f/">First Digital Considers Legal Action After Justin Sun’s Allegations</a></h2>
+          <p class="news-card__summary">FDUSD fell below its dollar peg after Sun said the exchange was “effectively insolvent.”</p>
+          <div class="news-card__foot">
+            <span>Bankless</span>
+            <span>Editor · Presence Editorial</span>
+            <a class="digest-topic" href="/topics/exchanges/">Exchanges</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Tether Purchased 8,888 BTC in Q1" data-topics="Bitcoin Tether Stablecoins Bitcoin purchases Quarterly gains Reserve strategy USDT" data-tags="bitcoin tether stablecoins">
+          <a class="news-card__media" tabindex="-1" href="/articles/2025-04-01_tether-acquired-8-888-btc-during-q1-08f26a13/" aria-label="Read Tether Acquired 8,888 BTC During Q1">
+            <img src="/assets/img/articles/2025-04-01_tether-acquired-8-888-btc-during-q1-08f26a13/preview-e86744fe7123.webp" alt="Tether Acquired 8,888 BTC During Q1" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2025-04-01">April 1, 2025</time>
+          </div>
+          <h2><a href="/articles/2025-04-01_tether-acquired-8-888-btc-during-q1-08f26a13/">Tether Acquired 8,888 BTC During Q1</a></h2>
+          <p class="news-card__summary">The issuer of the USDT stablecoin added $735 million in bitcoin to its holdings over the past three months.</p>
+          <div class="news-card__foot">
+            <span>Bankless</span>
+            <span>Editor · Presence Editorial</span>
+            <a class="digest-topic" href="/topics/bitcoin/">Bitcoin</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Fidelity is Developing its Own Stablecoin: FT" data-topics="Stablecoins Ethereum Tokenization Fidelity Investments Money market funds Tokenized funds U.S. regulation" data-tags="stablecoins ethereum tokenization">
+          <a class="news-card__media" tabindex="-1" href="/articles/2025-03-26_fidelity-reportedly-developing-its-own-stablecoin-ft-reports-340c5977/" aria-label="Read Fidelity Reportedly Developing Its Own Stablecoin, FT Reports">
+            <img src="/assets/img/articles/2025-03-26_fidelity-reportedly-developing-its-own-stablecoin-ft-reports-340c5977/preview-49f74bf89d46.webp" alt="Fidelity Reportedly Developing Its Own Stablecoin, FT Reports" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2025-03-26">March 26, 2025</time>
+          </div>
+          <h2><a href="/articles/2025-03-26_fidelity-reportedly-developing-its-own-stablecoin-ft-reports-340c5977/">Fidelity Reportedly Developing Its Own Stablecoin, FT Reports</a></h2>
+          <p class="news-card__summary">The investment firm is expected to use the stablecoin in an Ethereum-based tokenized money market fund.</p>
+          <div class="news-card__foot">
+            <span>Bankless</span>
+            <span>Editor · Adrian Keller</span>
+            <a class="digest-topic" href="/topics/stablecoins/">Stablecoins</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Binance Delisting Tether &amp; Other Non-MiCA Compliant Stables from EU" data-topics="Binance Tether Stablecoins Exchanges European Economic Area MiCA regulation" data-tags="binance tether stablecoins exchanges">
+          <a class="news-card__media" tabindex="-1" href="/articles/2025-03-03_binance-to-delist-tether-and-other-non-mica-compliant-stablecoins-in-the-eea-8240d84e/" aria-label="Read Binance to Delist Tether and Other Non-MiCA-Compliant Stablecoins in the EEA">
+            <img src="/assets/img/articles/2025-03-03_binance-to-delist-tether-and-other-non-mica-compliant-stablecoins-in-the-eea-8240d84e/preview-19b053e9b1e0.webp" alt="Binance to Delist Tether and Other Non-MiCA-Compliant Stablecoins in the EEA" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2025-03-03">March 3, 2025</time>
+          </div>
+          <h2><a href="/articles/2025-03-03_binance-to-delist-tether-and-other-non-mica-compliant-stablecoins-in-the-eea-8240d84e/">Binance to Delist Tether and Other Non-MiCA-Compliant Stablecoins in the EEA</a></h2>
+          <p class="news-card__summary">USDT’s availability in the European Economic Area is set to end.</p>
+          <div class="news-card__foot">
+            <span>Bankless</span>
+            <span>Editor · Adrian Keller</span>
+            <a class="digest-topic" href="/topics/exchanges/">Exchanges</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Tether Faces Market Cap Drop Amid MiCA Hurdles" data-topics="Tether Markets Stablecoins Exchanges European regulation Market capitalization MiCA USDT" data-tags="tether markets stablecoins exchanges">
+          <a class="news-card__media" tabindex="-1" href="/articles/2025-01-02_tether-s-market-cap-falls-amid-mica-hurdles-270bfe4f/" aria-label="Read Tether’s Market Cap Falls Amid MiCA Hurdles">
+            <img src="/assets/img/articles/2025-01-02_tether-s-market-cap-falls-amid-mica-hurdles-270bfe4f/preview-e0cca9eeddd0.webp" alt="Tether’s Market Cap Falls Amid MiCA Hurdles" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2025-01-02">January 2, 2025</time>
+          </div>
+          <h2><a href="/articles/2025-01-02_tether-s-market-cap-falls-amid-mica-hurdles-270bfe4f/">Tether’s Market Cap Falls Amid MiCA Hurdles</a></h2>
+          <p class="news-card__summary">Delistings by European exchanges weighed on USDT’s market capitalization, although most trading volume continues to come from Asia.</p>
+          <div class="news-card__foot">
+            <span>David Christopher</span>
+            <span>Editor · Adrian Keller</span>
+            <a class="digest-topic" href="/topics/tether/">Tether</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Circle and Binance Partner to Boost USDC Adoption" data-topics="Binance Stablecoins Circle crypto adoption USDC" data-tags="binance stablecoins">
+          <a class="news-card__media" tabindex="-1" href="/articles/2024-12-11_circle-and-binance-join-forces-to-expand-usdc-adoption-72e83de5/" aria-label="Read Circle and Binance Join Forces to Expand USDC Adoption">
+            <img src="/assets/img/articles/2024-12-11_circle-and-binance-join-forces-to-expand-usdc-adoption-72e83de5/preview-4d949e1936e1.webp" alt="Circle and Binance Join Forces to Expand USDC Adoption" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2024-12-11">December 11, 2024</time>
+          </div>
+          <h2><a href="/articles/2024-12-11_circle-and-binance-join-forces-to-expand-usdc-adoption-72e83de5/">Circle and Binance Join Forces to Expand USDC Adoption</a></h2>
+          <p class="news-card__summary">The partnership gives USDC a significant vote of confidence.</p>
+          <div class="news-card__foot">
+            <span>Kazu Umemoto</span>
+            <span>Editor · Presence Editorial</span>
+            <a class="digest-topic" href="/topics/stablecoins/">Stablecoins</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Ripple’s RLUSD Gains Regulatory Approval" data-topics="Ripple Policy Stablecoins Ethereum NYDFS regulation RLUSD" data-tags="ripple policy stablecoins">
+          <a class="news-card__media" tabindex="-1" href="/articles/2024-12-11_ripple-s-rlusd-wins-regulatory-approval-f8f9b65f/" aria-label="Read Ripple’s RLUSD Wins Regulatory Approval">
+            <img src="/assets/img/articles/2024-12-11_ripple-s-rlusd-wins-regulatory-approval-f8f9b65f/preview-01b552aa7230.webp" alt="Ripple’s RLUSD Wins Regulatory Approval" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2024-12-11">December 11, 2024</time>
+          </div>
+          <h2><a href="/articles/2024-12-11_ripple-s-rlusd-wins-regulatory-approval-f8f9b65f/">Ripple’s RLUSD Wins Regulatory Approval</a></h2>
+          <p class="news-card__summary">Ripple’s stablecoin has received clearance from New York’s leading financial regulator.</p>
+          <div class="news-card__foot">
+            <span>Kazu Umemoto</span>
+            <span>Editor · Adrian Keller</span>
+            <a class="digest-topic" href="/topics/ripple/">Ripple</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Cantor Fitzgerald, Tether Prep  $2B Bitcoin Lending Collab" data-topics="Bitcoin Tether Bitcoin lending Cantor Fitzgerald Crypto finance U.S. policy" data-tags="bitcoin tether">
+          <a class="news-card__media" tabindex="-1" href="/articles/2024-11-25_cantor-fitzgerald-and-tether-plan-2-billion-bitcoin-lending-program-d488295e/" aria-label="Read Cantor Fitzgerald and Tether Plan $2 Billion Bitcoin Lending Program">
+            <img src="/assets/img/articles/2024-11-25_cantor-fitzgerald-and-tether-plan-2-billion-bitcoin-lending-program-d488295e/preview-fec265940c12.webp" alt="Cantor Fitzgerald and Tether Plan $2 Billion Bitcoin Lending Program" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2024-11-25">November 25, 2024</time>
+          </div>
+          <h2><a href="/articles/2024-11-25_cantor-fitzgerald-and-tether-plan-2-billion-bitcoin-lending-program-d488295e/">Cantor Fitzgerald and Tether Plan $2 Billion Bitcoin Lending Program</a></h2>
+          <p class="news-card__summary">Cantor Fitzgerald, the global investment firm, is joining forces with Tether to launch a $2 billion Bitcoin lending program.</p>
+          <div class="news-card__foot">
+            <span>Kazu Umemoto</span>
+            <span>Editor · Presence Editorial</span>
+            <a class="digest-topic" href="/topics/bitcoin/">Bitcoin</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Trump Makes Pro-Crypto Commerce Pick After Armstrong Meeting" data-topics="Coinbase Commerce Secretary crypto policy Howard Lutnick Stablecoins Trump administration" data-tags="coinbase">
+          <a class="news-card__media" tabindex="-1" href="/articles/2024-11-19_trump-names-crypto-supporter-howard-lutnick-as-commerce-secretary-pick-after-arm-8edefae7/" aria-label="Read Trump Names Crypto Supporter Howard Lutnick as Commerce Secretary Pick After Armstrong Meeting">
+            <img src="/assets/img/articles/2024-11-19_trump-names-crypto-supporter-howard-lutnick-as-commerce-secretary-pick-after-arm-8edefae7/preview-586e23004102.webp" alt="Trump Names Crypto Supporter Howard Lutnick as Commerce Secretary Pick After Armstrong Meeting" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2024-11-19">November 19, 2024</time>
+          </div>
+          <h2><a href="/articles/2024-11-19_trump-names-crypto-supporter-howard-lutnick-as-commerce-secretary-pick-after-arm-8edefae7/">Trump Names Crypto Supporter Howard Lutnick as Commerce Secretary Pick After Armstrong Meeting</a></h2>
+          <p class="news-card__summary">Following a meeting with Coinbase CEO Brian Armstrong, President-elect Donald Trump has selected a pro-crypto nominee for Commerce Secretary.</p>
+          <div class="news-card__foot">
+            <span>Kazu Umemoto</span>
+            <span>Editor · Presence Editorial</span>
+            <a class="digest-topic" href="/topics/coinbase/">Coinbase</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="How Ethena Fee Switch Could Shake Up DeFi" data-topics="DeFi DeFi yields Ethena fee switches funding rates Stablecoins token incentives" data-tags="defi">
+          <a class="news-card__media" tabindex="-1" href="/articles/2024-11-14_how-ethena-s-fee-switch-could-reshape-defi-083f9dc3/" aria-label="Read How Ethena’s Fee Switch Could Reshape DeFi">
+            <img src="/assets/img/articles/2024-11-14_how-ethena-s-fee-switch-could-reshape-defi-083f9dc3/preview-0550d2a433ef.webp" alt="How Ethena’s Fee Switch Could Reshape DeFi" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">ANALYSIS</span>
+            <time class="news-card__date" datetime="2024-11-14">November 14, 2024</time>
+          </div>
+          <h2><a href="/articles/2024-11-14_how-ethena-s-fee-switch-could-reshape-defi-083f9dc3/">How Ethena’s Fee Switch Could Reshape DeFi</a></h2>
+          <p class="news-card__summary">Crypto investors are increasingly looking to activate fee switches for prominent tokens such as ENA.</p>
+          <div class="news-card__foot">
+            <span>Kazu Umemoto</span>
+            <span>Editor · Ren Wu</span>
+            <a class="digest-topic" href="/topics/defi/">DeFi</a><span>4 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Tether Posts $2.5B Profit in Q3 2024" data-topics="Tether Markets Stablecoins Q3 2024 earnings Reserves U.S. Treasuries USDT" data-tags="tether markets stablecoins">
+          <a class="news-card__media" tabindex="-1" href="/articles/2024-11-01_tether-reports-2-5-billion-in-q3-2024-profit-becf5a7a/" aria-label="Read Tether Reports $2.5 Billion in Q3 2024 Profit">
+            <img src="/assets/img/articles/2024-11-01_tether-reports-2-5-billion-in-q3-2024-profit-becf5a7a/preview-78e4bc354d08.webp" alt="Tether Reports $2.5 Billion in Q3 2024 Profit" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2024-11-01">November 1, 2024</time>
+          </div>
+          <h2><a href="/articles/2024-11-01_tether-reports-2-5-billion-in-q3-2024-profit-becf5a7a/">Tether Reports $2.5 Billion in Q3 2024 Profit</a></h2>
+          <p class="news-card__summary">Tether posted substantial profits last quarter as demand for stablecoins continued to rise.</p>
+          <div class="news-card__foot">
+            <span>William M. Peaster</span>
+            <span>Editor · Presence Editorial</span>
+            <a class="digest-topic" href="/topics/tether/">Tether</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="EU Regulators Force Coinbase Removal of &#x27;Non-Compliant&#x27; Stablecoins" data-topics="Coinbase Stablecoins Tether Policy EU crypto regulation MiCA regulation Tether USDT" data-tags="coinbase stablecoins tether policy">
+          <a class="news-card__media" tabindex="-1" href="/articles/2024-10-04_eu-rules-prompt-coinbase-to-remove-stablecoins-that-do-not-comply-with-mica-ff748bae/" aria-label="Read EU Rules Prompt Coinbase to Remove Stablecoins That Do Not Comply With MiCA">
+            <img src="/assets/img/articles/2024-10-04_eu-rules-prompt-coinbase-to-remove-stablecoins-that-do-not-comply-with-mica-ff748bae/preview-c0486081a96b.webp" alt="EU Rules Prompt Coinbase to Remove Stablecoins That Do Not Comply With MiCA" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2024-10-04">October 4, 2024</time>
+          </div>
+          <h2><a href="/articles/2024-10-04_eu-rules-prompt-coinbase-to-remove-stablecoins-that-do-not-comply-with-mica-ff748bae/">EU Rules Prompt Coinbase to Remove Stablecoins That Do Not Comply With MiCA</a></h2>
+          <p class="news-card__summary">Tether’s USDT could soon be delisted by Coinbase as the EU’s Markets in Crypto-Assets Regulation (MiCA) takes full effect.</p>
+          <div class="news-card__foot">
+            <span>David Christopher</span>
+            <span>Editor · Adrian Keller</span>
+            <a class="digest-topic" href="/topics/stablecoins/">Stablecoins</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Fintech Giant Revolut Planning Stablecoin Launch" data-topics="Stablecoins crypto adoption fintech regulation Revolut" data-tags="stablecoins">
+          <a class="news-card__media" tabindex="-1" href="/articles/2024-09-18_revolut-reportedly-plans-to-launch-a-stablecoin-1d1956cf/" aria-label="Read Revolut Reportedly Plans to Launch a Stablecoin">
+            <img src="/assets/img/articles/2024-09-18_revolut-reportedly-plans-to-launch-a-stablecoin-1d1956cf/preview-95faabcb2e95.webp" alt="Revolut Reportedly Plans to Launch a Stablecoin" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2024-09-18">September 18, 2024</time>
+          </div>
+          <h2><a href="/articles/2024-09-18_revolut-reportedly-plans-to-launch-a-stablecoin-1d1956cf/">Revolut Reportedly Plans to Launch a Stablecoin</a></h2>
+          <p class="news-card__summary">The London-based fintech is reportedly preparing to expand its crypto business.</p>
+          <div class="news-card__foot">
+            <span>David Christopher</span>
+            <span>Editor · Brandon Christophe Porter</span>
+            <a class="digest-topic" href="/topics/stablecoins/">Stablecoins</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Crypto&#x27;s Bankrupt Blow-Ups Attempt Clawbacks" data-topics="Celsius clawback lawsuits crypto bankruptcy Terraform Labs Tether Three Arrows Capital" data-tags="">
+          <a class="news-card__media" tabindex="-1" href="/articles/2024-08-13_bankrupt-crypto-firms-pursue-clawbacks-in-new-lawsuits-0ff62621/" aria-label="Read Bankrupt Crypto Firms Pursue Clawbacks in New Lawsuits">
+            <img src="/assets/img/articles/2024-08-13_bankrupt-crypto-firms-pursue-clawbacks-in-new-lawsuits-0ff62621/preview-c7443bc9f71a.webp" alt="Bankrupt Crypto Firms Pursue Clawbacks in New Lawsuits" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2024-08-13">August 13, 2024</time>
+          </div>
+          <h2><a href="/articles/2024-08-13_bankrupt-crypto-firms-pursue-clawbacks-in-new-lawsuits-0ff62621/">Bankrupt Crypto Firms Pursue Clawbacks in New Lawsuits</a></h2>
+          <p class="news-card__summary">Three Arrows Capital and Celsius have filed lawsuits seeking to recover funds.</p>
+          <div class="news-card__foot">
+            <span>David Christopher</span>
+            <span>Editor · Presence Editorial</span>
+            <span>2 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Ripple Begins Testing RLUSD Stablecoin on Ethereum &amp; XRP" data-topics="Ethereum XRP Ripple Stablecoins Policy Regulatory approval RLUSD XRP Ledger" data-tags="ethereum xrp ripple stablecoins policy">
+          <a class="news-card__media" tabindex="-1" href="/articles/2024-08-09_ripple-begins-testing-its-rlusd-stablecoin-on-ethereum-and-xrp-ledger-bcf9fdd9/" aria-label="Read Ripple Begins Testing Its RLUSD Stablecoin on Ethereum and XRP Ledger">
+            <img src="/assets/img/articles/2024-08-09_ripple-begins-testing-its-rlusd-stablecoin-on-ethereum-and-xrp-ledger-bcf9fdd9/preview-a040d00af313.webp" alt="Ripple Begins Testing Its RLUSD Stablecoin on Ethereum and XRP Ledger" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2024-08-09">August 9, 2024</time>
+          </div>
+          <h2><a href="/articles/2024-08-09_ripple-begins-testing-its-rlusd-stablecoin-on-ethereum-and-xrp-ledger-bcf9fdd9/">Ripple Begins Testing Its RLUSD Stablecoin on Ethereum and XRP Ledger</a></h2>
+          <p class="news-card__summary">After resolving its lawsuit with the SEC, Ripple has begun beta testing its Ripple USD stablecoin.</p>
+          <div class="news-card__foot">
+            <span>David Christopher</span>
+            <span>Editor · Presence Editorial</span>
+            <a class="digest-topic" href="/topics/ethereum/">Ethereum</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Circle Gets MiCA Stablecoin Issuer License" data-topics="Stablecoins Policy Circle European crypto regulation MiCA regulation Tether USDC" data-tags="stablecoins policy">
+          <a class="news-card__media" tabindex="-1" href="/articles/2024-07-01_circle-secures-mica-license-to-issue-stablecoins-136cc129/" aria-label="Read Circle Secures MiCA License to Issue Stablecoins">
+            <img src="/assets/img/articles/2024-07-01_circle-secures-mica-license-to-issue-stablecoins-136cc129/preview-18a070b57dd7.webp" alt="Circle Secures MiCA License to Issue Stablecoins" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2024-07-01">July 1, 2024</time>
+          </div>
+          <h2><a href="/articles/2024-07-01_circle-secures-mica-license-to-issue-stablecoins-136cc129/">Circle Secures MiCA License to Issue Stablecoins</a></h2>
+          <p class="news-card__summary">Circle will issue USDC and EURC in compliance with Europe’s new regulatory framework.</p>
+          <div class="news-card__foot">
+            <span>David Christopher</span>
+            <span>Editor · Adrian Keller</span>
+            <a class="digest-topic" href="/topics/stablecoins/">Stablecoins</a><span>2 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Pantera Doubles Down on TON" data-topics="Markets crypto investment Pantera Capital Telegram mini-apps The Open Network TON growth" data-tags="markets">
+          <a class="news-card__media" tabindex="-1" href="/articles/2024-06-21_pantera-expands-its-ton-investment-with-a-second-fund-4efc27d5/" aria-label="Read Pantera Expands Its TON Investment With a Second Fund">
+            <img src="/assets/img/articles/2024-06-21_pantera-expands-its-ton-investment-with-a-second-fund-4efc27d5/preview-a0071dfed7bd.webp" alt="Pantera Expands Its TON Investment With a Second Fund" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2024-06-21">June 21, 2024</time>
+          </div>
+          <h2><a href="/articles/2024-06-21_pantera-expands-its-ton-investment-with-a-second-fund-4efc27d5/">Pantera Expands Its TON Investment With a Second Fund</a></h2>
+          <p class="news-card__summary">Pantera is raising capital for another dedicated fund focused on The Open Network.</p>
+          <div class="news-card__foot">
+            <span>David Christopher</span>
+            <span>Editor · Presence Editorial</span>
+            <a class="digest-topic" href="/topics/markets/">Markets</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Tether Enters the Gold Game" data-topics="Tether Stablecoins aUSDT Collateralized borrowing Gold-backed stablecoins tokenization" data-tags="tether stablecoins">
+          <a class="news-card__media" tabindex="-1" href="/articles/2024-06-17_tether-debuts-a-gold-backed-stablecoin-df060a51/" aria-label="Read Tether Debuts a Gold-Backed Stablecoin">
+            <img src="/assets/img/articles/2024-06-17_tether-debuts-a-gold-backed-stablecoin-df060a51/preview-deded30ccd1f.webp" alt="Tether Debuts a Gold-Backed Stablecoin" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2024-06-17">June 17, 2024</time>
+          </div>
+          <h2><a href="/articles/2024-06-17_tether-debuts-a-gold-backed-stablecoin-df060a51/">Tether Debuts a Gold-Backed Stablecoin</a></h2>
+          <p class="news-card__summary">The issuer of USDT has introduced a stablecoin backed by gold.</p>
+          <div class="news-card__foot">
+            <span>Jack Inabinet</span>
+            <span>Editor · Brandon Christophe Porter</span>
+            <a class="digest-topic" href="/topics/stablecoins/">Stablecoins</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Tether Enters $150M Deal with Crypto Miner Bitdeer" data-topics="Bitcoin Tether AI computing Bitcoin halving Bitcoin mining Bitdeer" data-tags="bitcoin tether">
+          <a class="news-card__media" tabindex="-1" href="/articles/2024-05-31_tether-strikes-150m-deal-with-bitcoin-miner-bitdeer-d975b1fa/" aria-label="Read Tether Strikes $150M Deal with Bitcoin Miner Bitdeer">
+            <img src="/assets/img/articles/2024-05-31_tether-strikes-150m-deal-with-bitcoin-miner-bitdeer-d975b1fa/preview-fffa35c3e62e.webp" alt="Tether Strikes $150M Deal with Bitcoin Miner Bitdeer" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2024-05-31">May 31, 2024</time>
+          </div>
+          <h2><a href="/articles/2024-05-31_tether-strikes-150m-deal-with-bitcoin-miner-bitdeer-d975b1fa/">Tether Strikes $150M Deal with Bitcoin Miner Bitdeer</a></h2>
+          <p class="news-card__summary">Bitcoin mining is consolidating as major players choose which companies to back.</p>
+          <div class="news-card__foot">
+            <span>David Christopher</span>
+            <span>Editor · Presence Editorial</span>
+            <a class="digest-topic" href="/topics/bitcoin/">Bitcoin</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="The Bankless Guide to Circle USDC" data-topics="Stablecoins central bank digital currencies crypto exchanges DeFi Stablecoin risks USDC" data-tags="stablecoins">
+          <a class="news-card__media" tabindex="-1" href="/articles/2023-07-21_a-guide-to-circle-s-usdc-93e7c238/" aria-label="Read A Guide to Circle’s USDC">
+            <img src="/assets/img/articles/2023-07-21_a-guide-to-circle-s-usdc-93e7c238/preview-8038283199a3.webp" alt="A Guide to Circle’s USDC" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">GUIDE</span>
+            <time class="news-card__date" datetime="2023-07-21">July 21, 2023</time>
+          </div>
+          <h2><a href="/articles/2023-07-21_a-guide-to-circle-s-usdc-93e7c238/">A Guide to Circle’s USDC</a></h2>
+          <p class="news-card__summary">Updated September 2023</p>
+          <div class="news-card__foot">
+            <span>Bankless</span>
+            <span>Editor · Ren Wu</span>
+            <a class="digest-topic" href="/topics/stablecoins/">Stablecoins</a><span>3 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="The New Stablecoin" data-topics="Stablecoins DeFi Aave GHO Curve crvUSD DeFi credit DeFi stablecoins Governance incentives Stablecoin liquidity" data-tags="stablecoins defi">
+          <a class="news-card__media" tabindex="-1" href="/articles/2023-03-01_the-new-stablecoin-5489040c/" aria-label="Read The New Stablecoin">
+            <img src="/assets/img/articles/2023-03-01_the-new-stablecoin-5489040c/preview-5b43d442d3f6.webp" alt="The New Stablecoin" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">ANALYSIS</span>
+            <time class="news-card__date" datetime="2023-03-01">March 1, 2023</time>
+          </div>
+          <h2><a href="/articles/2023-03-01_the-new-stablecoin-5489040c/">The New Stablecoin</a></h2>
+          <p class="news-card__summary">App-specific stablecoins could provide DeFi with a new source of growth and revenue.</p>
+          <div class="news-card__foot">
+            <span>Ben Giove</span>
+            <span>Editor · Ren Wu</span>
+            <a class="digest-topic" href="/topics/stablecoins/">Stablecoins</a><span>7 min read</span>
           </div>
         </article>
     </div>
@@ -301,8 +1273,8 @@
   </div>
 </footer>
 
-<script src="/assets/js/search-terms.js?v=1abf871ed623ef23"></script>
-<script src="/assets/js/site.js?v=95003f9db7ef3c12"></script>
-<script src="/assets/js/news.js?v=f8619a59797c4a9b"></script>
+<script src="/assets/js/search-terms.js?v=be38342d702f579b"></script>
+<script src="/assets/js/site.js?v=78979fa2d6bf5b0a"></script>
+<script src="/assets/js/news.js?v=b1c8d110ce274470"></script>
 </body>
 </html>

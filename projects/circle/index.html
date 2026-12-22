@@ -10,7 +10,7 @@
 <link rel="icon" href="/assets/img/presence-icon.png" type="image/png">
 <script src="/assets/js/theme.js?v=6e6d87c6d2ac2486"></script>
 <link rel="stylesheet" href="/assets/css/fonts.css?v=cada80bc581fd7fe">
-<link rel="stylesheet" href="/assets/css/site.css?v=1678e60aae3a89db">
+<link rel="stylesheet" href="/assets/css/site.css?v=38af5cf964d57785">
 <template data-presence-slot="SEO:START"></template>
 <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -128,8 +128,12 @@
   </header>
   <section class="project-coverage" aria-labelledby="project-heading">
     <div class="project-tools">
-      <h2 id="project-heading">Related articles <span>2</span></h2>
-
+      <h2 id="project-heading">Related articles <span>97</span></h2>
+      <div class="project-filter">
+        <label class="visually-hidden" for="news-search">Search articles about Circle</label>
+        <input type="search" id="news-search" data-news-search autocomplete="off" placeholder="Search these articles">
+        <span class="visually-hidden" data-news-results aria-live="polite"></span>
+      </div>
     </div>
     <div class="news-grid is-filtered" id="news-grid">
         <article class="news-card news-card--crypto news-card--with-image" data-topics="Networks" data-tags="networks">
@@ -148,6 +152,40 @@
             <a class="digest-topic" href="/topics/networks/">Networks</a><span>4 min read</span>
           </div>
         </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="NYSE Owner&#x27;s Futures Exchange Moves to Allow USDC as Margin" data-topics="Stablecoins Exchanges CFTC crypto futures ICE Futures U.S. margin collateral USDC" data-tags="stablecoins exchanges">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-12-07_nyse-parent-s-futures-exchange-plans-to-accept-usdc-as-margin-7e9c59ca/" aria-label="Read NYSE Parent’s Futures Exchange Plans to Accept USDC as Margin">
+            <img src="/assets/img/articles/2026-12-07_nyse-parent-s-futures-exchange-plans-to-accept-usdc-as-margin-7e9c59ca/preview-9a522159cfff.webp" alt="NYSE Parent’s Futures Exchange Plans to Accept USDC as Margin" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2026-12-07">December 7, 2026</time>
+          </div>
+          <h2><a href="/articles/2026-12-07_nyse-parent-s-futures-exchange-plans-to-accept-usdc-as-margin-7e9c59ca/">NYSE Parent’s Futures Exchange Plans to Accept USDC as Margin</a></h2>
+          <p class="news-card__summary">Brokers at ICE Futures U.S. may be able to use Circle’s stablecoin as margin for selected crypto futures beginning Dec. 21.</p>
+          <div class="news-card__foot">
+            <span>William M. Peaster</span>
+            <span>Editor · Brandon Christophe Porter</span>
+            <a class="digest-topic" href="/topics/exchanges/">Exchanges</a><span>2 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--companies news-card--with-image" data-source-title="Kraken Parent Payward Wins Conditional OCC Nod for National Trust Bank" data-topics="bank charter crypto regulation Digital asset custody Kraken OCC Payward" data-tags="">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-12-07_payward-wins-conditional-occ-approval-for-national-trust-bank-99fd110e/" aria-label="Read Payward Wins Conditional OCC Approval for National Trust Bank">
+            <img src="/assets/img/articles/2026-12-07_payward-wins-conditional-occ-approval-for-national-trust-bank-99fd110e/preview-e12959946b2b.webp" alt="Payward Wins Conditional OCC Approval for National Trust Bank" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Companies</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2026-12-07">December 7, 2026</time>
+          </div>
+          <h2><a href="/articles/2026-12-07_payward-wins-conditional-occ-approval-for-national-trust-bank-99fd110e/">Payward Wins Conditional OCC Approval for National Trust Bank</a></h2>
+          <p class="news-card__summary">Payward National Trust Company would add federally chartered digital asset custody to Kraken’s banking operations.</p>
+          <div class="news-card__foot">
+            <span>William M. Peaster</span>
+            <span>Editor · Adrian Keller</span>
+            <span>2 min read</span>
+          </div>
+        </article>
         <article class="news-card news-card--crypto news-card--with-image" data-topics="Payments Networks Coinbase Stablecoins" data-tags="payments networks coinbase stablecoins">
           <a class="news-card__media" tabindex="-1" href="/articles/2026-12-04_polygon-labs-integrates-base-network-into-open-money-stack-for-cr-9237798a5e/" aria-label="Read Polygon Labs Integrates Base Network into Open Money Stack for Cross-Border Settlements">
             <img src="/assets/img/articles/2026-12-04_polygon-labs-integrates-base-network-into-open-money-stack-for-cr-9237798a5e/preview-988ddcc40377.webp" alt="Two suspended spans connect opposite shores as a bright coin crosses the water." width="1280" height="720" decoding="async" loading="lazy">
@@ -162,6 +200,1587 @@
           <div class="news-card__foot">
             <span>Presence Editorial</span>
             <a class="digest-topic" href="/topics/payments/">Payments</a><span>4 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="DOJ Moves to Forfeit Over $1.1B in USDC From the Binance Hack" data-topics="Binance Security Stablecoins Binance hack Circle Crypto asset recovery North Korea U.S. Justice Department USDC forfeiture" data-tags="binance security stablecoins">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-11-23_doj-seeks-forfeiture-of-more-than-1-1b-in-usdc-tied-to-binance-hack-27420b02/" aria-label="Read DOJ Seeks Forfeiture of More Than $1.1B in USDC Tied to Binance Hack">
+            <img src="/assets/img/articles/2026-11-23_doj-seeks-forfeiture-of-more-than-1-1b-in-usdc-tied-to-binance-hack-27420b02/preview-d6a56e9a8fe7.webp" alt="DOJ Seeks Forfeiture of More Than $1.1B in USDC Tied to Binance Hack" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2026-11-23">November 23, 2026</time>
+          </div>
+          <h2><a href="/articles/2026-11-23_doj-seeks-forfeiture-of-more-than-1-1b-in-usdc-tied-to-binance-hack-27420b02/">DOJ Seeks Forfeiture of More Than $1.1B in USDC Tied to Binance Hack</a></h2>
+          <p class="news-card__summary">Circle cannot move the frozen coins, so it has agreed to issue replacement USDC to the U.S. if a judge approves the forfeiture.</p>
+          <div class="news-card__foot">
+            <span>William M. Peaster</span>
+            <span>Editor · Presence Editorial</span>
+            <a class="digest-topic" href="/topics/security/">Security</a><span>2 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--companies news-card--with-image" data-source-title="Coinbase Secures Final OCC Approval for Its National Trust Bank" data-topics="Coinbase Banking regulation crypto custody OCC charter Stablecoins Trust banks" data-tags="coinbase">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-11-09_coinbase-wins-final-occ-approval-for-national-trust-bank-f565fc3d/" aria-label="Read Coinbase Wins Final OCC Approval for National Trust Bank">
+            <img src="/assets/img/articles/2026-11-09_coinbase-wins-final-occ-approval-for-national-trust-bank-f565fc3d/preview-43993ee4d615.webp" alt="Coinbase Wins Final OCC Approval for National Trust Bank" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Companies</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2026-11-09">November 9, 2026</time>
+          </div>
+          <h2><a href="/articles/2026-11-09_coinbase-wins-final-occ-approval-for-national-trust-bank-f565fc3d/">Coinbase Wins Final OCC Approval for National Trust Bank</a></h2>
+          <p class="news-card__summary">Coinbase’s new federal trust bank is designed for institutional custody rather than deposits, and will take over the company’s New York custody business over three years.</p>
+          <div class="news-card__foot">
+            <span>William M. Peaster</span>
+            <span>Editor · Adrian Keller</span>
+            <a class="digest-topic" href="/topics/coinbase/">Coinbase</a><span>2 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Circle Beats Q3 Estimates on Arc Token Sale, Cuts 5% of Staff" data-topics="Stablecoins Arc blockchain ARC token Circle Q3 earnings USDC workforce reduction" data-tags="stablecoins">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-11-04_circle-tops-q3-forecasts-as-arc-presale-raises-182m-cuts-5-of-workforce-76e5c757/" aria-label="Read Circle Tops Q3 Forecasts as ARC Presale Raises $182M, Cuts 5% of Workforce">
+            <img src="/assets/img/articles/2026-11-04_circle-tops-q3-forecasts-as-arc-presale-raises-182m-cuts-5-of-workforce-76e5c757/preview-abce2ecf5074.webp" alt="Circle Tops Q3 Forecasts as ARC Presale Raises $182M, Cuts 5% of Workforce" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2026-11-04">November 4, 2026</time>
+          </div>
+          <h2><a href="/articles/2026-11-04_circle-tops-q3-forecasts-as-arc-presale-raises-182m-cuts-5-of-workforce-76e5c757/">Circle Tops Q3 Forecasts as ARC Presale Raises $182M, Cuts 5% of Workforce</a></h2>
+          <p class="news-card__summary">Circle&#x27;s revenue climbed 17% to $865 million, including $182 million from a presale of its ARC token, while interest income on USDC reserves declined.</p>
+          <div class="news-card__foot">
+            <span>David Christopher</span>
+            <span>Editor · Presence Editorial</span>
+            <a class="digest-topic" href="/topics/stablecoins/">Stablecoins</a><span>2 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Binance Just Suffered the Biggest Hack in Crypto History. What Now?" data-topics="Binance Security Asset recovery Binance security breach Crypto exchange security Market confidence North Korea cybercrime Withdrawal systems" data-tags="binance security">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-10-30_binance-has-suffered-crypto-s-biggest-hack-what-comes-next-c4554ada/" aria-label="Read Binance Has Suffered Crypto’s Biggest Hack. What Comes Next?">
+            <img src="/assets/img/articles/2026-10-30_binance-has-suffered-crypto-s-biggest-hack-what-comes-next-c4554ada/preview-631cf18b6323.webp" alt="Binance Has Suffered Crypto’s Biggest Hack. What Comes Next?" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">ANALYSIS</span>
+            <time class="news-card__date" datetime="2026-10-30">October 30, 2026</time>
+          </div>
+          <h2><a href="/articles/2026-10-30_binance-has-suffered-crypto-s-biggest-hack-what-comes-next-c4554ada/">Binance Has Suffered Crypto’s Biggest Hack. What Comes Next?</a></h2>
+          <p class="news-card__summary">Binance says it will cover the $6.3 billion loss. Here is what is known about the attack and what to watch for before withdrawals resume.</p>
+          <div class="news-card__foot">
+            <span>David Christopher</span>
+            <span>Editor · Brandon Christophe Porter</span>
+            <a class="digest-topic" href="/topics/binance/">Binance</a><span>5 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Miden Opens Its Invite-Only Partner Mainnet, Privacy Guardrails Included" data-topics="Networks crypto wallet Ethereum Mainnet launch Miden privacy blockchain zero-knowledge proofs" data-tags="networks">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-10-26_miden-opens-its-invite-only-partner-mainnet-with-privacy-guardrails-450aa6ef/" aria-label="Read Miden Opens Its Invite-Only Partner Mainnet With Privacy Guardrails">
+            <img src="/assets/img/articles/2026-10-26_miden-opens-its-invite-only-partner-mainnet-with-privacy-guardrails-450aa6ef/preview-0ec740adaf63.webp" alt="Miden Opens Its Invite-Only Partner Mainnet With Privacy Guardrails" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2026-10-26">October 26, 2026</time>
+          </div>
+          <h2><a href="/articles/2026-10-26_miden-opens-its-invite-only-partner-mainnet-with-privacy-guardrails-450aa6ef/">Miden Opens Its Invite-Only Partner Mainnet With Privacy Guardrails</a></h2>
+          <p class="news-card__summary">Invited users can now transact with real funds on the Polygon spin-off’s privacy-focused chain, although validators can still see private inputs.</p>
+          <div class="news-card__foot">
+            <span>William M. Peaster</span>
+            <span>Editor · Ren Wu</span>
+            <a class="digest-topic" href="/topics/networks/">Networks</a><span>2 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Ethereum Foundation Launches zkAPI for Private AI Payments" data-topics="Ethereum Payments AI AI payments API services privacy USDC zero-knowledge proofs" data-tags="ethereum payments ai">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-10-02_ethereum-foundation-introduces-zkapi-for-private-ai-payments-9c9337e0/" aria-label="Read Ethereum Foundation Introduces zkAPI for Private AI Payments">
+            <img src="/assets/img/articles/2026-10-02_ethereum-foundation-introduces-zkapi-for-private-ai-payments-9c9337e0/preview-c4ec27eb3dab.webp" alt="Ethereum Foundation Introduces zkAPI for Private AI Payments" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2026-10-02">October 2, 2026</time>
+          </div>
+          <h2><a href="/articles/2026-10-02_ethereum-foundation-introduces-zkapi-for-private-ai-payments-9c9337e0/">Ethereum Foundation Introduces zkAPI for Private AI Payments</a></h2>
+          <p class="news-card__summary">The Ethereum Foundation and Open Anonymity Project’s zkAPI lets users prepay for AI and other API services on Ethereum, then use zero-knowledge proofs to make payments without directly linking their usage to their identity.</p>
+          <div class="news-card__foot">
+            <span>William M. Peaster</span>
+            <span>Editor · Zanna Gusatsenko</span>
+            <a class="digest-topic" href="/topics/payments/">Payments</a><span>2 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--companies news-card--with-image" data-source-title="Coinbase Completes U.S. Derivatives Stack With CFTC Approval" data-topics="Coinbase Policy CFTC Clearinghouses crypto regulation U.S. derivatives USDC" data-tags="coinbase policy">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-09-29_coinbase-completes-its-u-s-derivatives-stack-with-cftc-approval-21d6bc0a/" aria-label="Read Coinbase Completes Its U.S. Derivatives Stack With CFTC Approval">
+            <img src="/assets/img/articles/2026-09-29_coinbase-completes-its-u-s-derivatives-stack-with-cftc-approval-21d6bc0a/preview-60367ee1f5df.webp" alt="Coinbase Completes Its U.S. Derivatives Stack With CFTC Approval" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Companies</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2026-09-29">September 29, 2026</time>
+          </div>
+          <h2><a href="/articles/2026-09-29_coinbase-completes-its-u-s-derivatives-stack-with-cftc-approval-21d6bc0a/">Coinbase Completes Its U.S. Derivatives Stack With CFTC Approval</a></h2>
+          <p class="news-card__summary">CFTC approval gives Coinbase a clearinghouse of its own, allowing it to bring more of its regulated U.S. derivatives business in-house.</p>
+          <div class="news-card__foot">
+            <span>David Christopher</span>
+            <span>Editor · Adrian Keller</span>
+            <a class="digest-topic" href="/topics/coinbase/">Coinbase</a><span>2 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Coinbase Rolls Out Fixed-Rate Bitcoin Loans via Morpho Midnight" data-topics="Bitcoin Coinbase Stablecoins Bitcoin-backed loans DeFi lending fixed-rate borrowing Morpho USDC" data-tags="bitcoin coinbase stablecoins">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-09-22_coinbase-introduces-fixed-rate-bitcoin-loans-through-morpho-midnight-a10b9bcf/" aria-label="Read Coinbase Introduces Fixed-Rate Bitcoin Loans Through Morpho Midnight">
+            <img src="/assets/img/articles/2026-09-22_coinbase-introduces-fixed-rate-bitcoin-loans-through-morpho-midnight-a10b9bcf/preview-b266348788c7.webp" alt="Coinbase Introduces Fixed-Rate Bitcoin Loans Through Morpho Midnight" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2026-09-22">September 22, 2026</time>
+          </div>
+          <h2><a href="/articles/2026-09-22_coinbase-introduces-fixed-rate-bitcoin-loans-through-morpho-midnight-a10b9bcf/">Coinbase Introduces Fixed-Rate Bitcoin Loans Through Morpho Midnight</a></h2>
+          <p class="news-card__summary">Coinbase has launched fixed-rate, bitcoin-backed USDC loans powered by Morpho Midnight on Base.</p>
+          <div class="news-card__foot">
+            <span>William M. Peaster</span>
+            <span>Editor · Presence Editorial</span>
+            <a class="digest-topic" href="/topics/bitcoin/">Bitcoin</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--technology news-card--with-image" data-source-title="Ramp Adds x402 Payments for AI Agents" data-topics="Payments AI Agentic payments AI agents Corporate finance Solana USDC x402" data-tags="payments ai">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-08-20_ramp-brings-x402-payments-to-ai-agents-f31c980f/" aria-label="Read Ramp Brings x402 Payments to AI Agents">
+            <img src="/assets/img/articles/2026-08-20_ramp-brings-x402-payments-to-ai-agents-f31c980f/preview-e81532d54ee4.webp" alt="Ramp Brings x402 Payments to AI Agents" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Technology</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2026-08-20">August 20, 2026</time>
+          </div>
+          <h2><a href="/articles/2026-08-20_ramp-brings-x402-payments-to-ai-agents-f31c980f/">Ramp Brings x402 Payments to AI Agents</a></h2>
+          <p class="news-card__summary">Ramp has introduced an alpha that lets AI agents make x402 payments, extending the company’s effort to provide agents with controlled financial capabilities as AWS and Stripe move into agentic payments.</p>
+          <div class="news-card__foot">
+            <span>David Christopher</span>
+            <span>Editor · Zanna Gusatsenko</span>
+            <a class="digest-topic" href="/topics/payments/">Payments</a><span>2 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="X Explores Stablecoin Payments for Creators" data-topics="Stablecoins Creators Payments creator payments Digital payments Social media USDC" data-tags="stablecoins creators payments">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-08-20_x-weighs-stablecoin-payouts-for-creators-56230673/" aria-label="Read X Weighs Stablecoin Payouts for Creators">
+            <img src="/assets/img/articles/2026-08-20_x-weighs-stablecoin-payouts-for-creators-56230673/preview-283543447587.webp" alt="X Weighs Stablecoin Payouts for Creators" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2026-08-20">August 20, 2026</time>
+          </div>
+          <h2><a href="/articles/2026-08-20_x-weighs-stablecoin-payouts-for-creators-56230673/">X Weighs Stablecoin Payouts for Creators</a></h2>
+          <p class="news-card__summary">X is considering stablecoin payments to creators as social platforms expand into payments and adopt crypto-based rails.</p>
+          <div class="news-card__foot">
+            <span>David Christopher</span>
+            <span>Editor · Zanna Gusatsenko</span>
+            <a class="digest-topic" href="/topics/stablecoins/">Stablecoins</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Base App Unveils Hyperliquid-Powered Perps" data-topics="DeFi Base app Coinbase Hyperliquid leveraged trading Perpetual futures tokenized assets" data-tags="defi">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-08-19_base-app-adds-hyperliquid-powered-perpetual-futures-b76e9c69/" aria-label="Read Base App Adds Hyperliquid-Powered Perpetual Futures">
+            <img src="/assets/img/articles/2026-08-19_base-app-adds-hyperliquid-powered-perpetual-futures-b76e9c69/preview-9217b725aa5f.webp" alt="Base App Adds Hyperliquid-Powered Perpetual Futures" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2026-08-19">August 19, 2026</time>
+          </div>
+          <h2><a href="/articles/2026-08-19_base-app-adds-hyperliquid-powered-perpetual-futures-b76e9c69/">Base App Adds Hyperliquid-Powered Perpetual Futures</a></h2>
+          <p class="news-card__summary">Base App users can now trade perpetual futures with up to 50x leverage through Hyperliquid.</p>
+          <div class="news-card__foot">
+            <span>Bankless</span>
+            <span>Editor · Presence Editorial</span>
+            <a class="digest-topic" href="/topics/defi/">DeFi</a><span>2 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Treasury Proposes Rules for How GENIUS Act Stablecoin Licensing Works" data-topics="Stablecoins Policy Exchanges GENIUS Act Licensing Treasury U.S. regulation" data-tags="stablecoins policy exchanges">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-08-17_treasury-outlines-proposed-genius-act-stablecoin-licensing-rules-49765310/" aria-label="Read Treasury Outlines Proposed GENIUS Act Stablecoin Licensing Rules">
+            <img src="/assets/img/articles/2026-08-17_treasury-outlines-proposed-genius-act-stablecoin-licensing-rules-49765310/preview-4a3868739207.webp" alt="Treasury Outlines Proposed GENIUS Act Stablecoin Licensing Rules" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2026-08-17">August 17, 2026</time>
+          </div>
+          <h2><a href="/articles/2026-08-17_treasury-outlines-proposed-genius-act-stablecoin-licensing-rules-49765310/">Treasury Outlines Proposed GENIUS Act Stablecoin Licensing Rules</a></h2>
+          <p class="news-card__summary">A new Treasury proposal would require exchanges listing stablecoins to conduct due diligence.</p>
+          <div class="news-card__foot">
+            <span>Bankless</span>
+            <span>Editor · Adrian Keller</span>
+            <a class="digest-topic" href="/topics/stablecoins/">Stablecoins</a><span>2 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Mastercard and Visa Continue Advancing Their Stablecoin Ambitions" data-topics="Stablecoins Compliance Cross-border payments crypto infrastructure payment networks payments" data-tags="stablecoins">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-08-05_mastercard-and-visa-push-ahead-with-stablecoin-plans-de5832fa/" aria-label="Read Mastercard and Visa Push Ahead With Stablecoin Plans">
+            <img src="/assets/img/articles/2026-08-05_mastercard-and-visa-push-ahead-with-stablecoin-plans-de5832fa/preview-21b09d8cae28.webp" alt="Mastercard and Visa Push Ahead With Stablecoin Plans" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2026-08-05">August 5, 2026</time>
+          </div>
+          <h2><a href="/articles/2026-08-05_mastercard-and-visa-push-ahead-with-stablecoin-plans-de5832fa/">Mastercard and Visa Push Ahead With Stablecoin Plans</a></h2>
+          <p class="news-card__summary">The two largest card networks are pursuing different routes toward the same objective: gaining influence over the infrastructure that supports stablecoins.</p>
+          <div class="news-card__foot">
+            <span>Bankless</span>
+            <span>Editor · Zanna Gusatsenko</span>
+            <a class="digest-topic" href="/topics/stablecoins/">Stablecoins</a><span>2 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="While Some Crypto Firms Collapse, Others Are Buying" data-topics="crypto acquisitions crypto exchanges Market competition onchain infrastructure Stablecoins" data-tags="">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-07-27_as-some-crypto-firms-collapse-others-buy-infrastructure-407f5943/" aria-label="Read As Some Crypto Firms Collapse, Others Buy Infrastructure">
+            <img src="/assets/img/articles/2026-07-27_as-some-crypto-firms-collapse-others-buy-infrastructure-407f5943/preview-2c887f731de9.webp" alt="As Some Crypto Firms Collapse, Others Buy Infrastructure" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">ANALYSIS</span>
+            <time class="news-card__date" datetime="2026-07-27">July 27, 2026</time>
+          </div>
+          <h2><a href="/articles/2026-07-27_as-some-crypto-firms-collapse-others-buy-infrastructure-407f5943/">As Some Crypto Firms Collapse, Others Buy Infrastructure</a></h2>
+          <p class="news-card__summary">MoonPay, Circle, and Kraken all acquired infrastructure this month, but each did so for a different reason.</p>
+          <div class="news-card__foot">
+            <span>David Christopher</span>
+            <span>Editor · Brandon Christophe Porter</span>
+            <span>5 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="The Stablecoin Logic of Stripe&#x27;s PayPal Bid" data-topics="Stablecoins fintech acquisition Payments infrastructure PayPal Stripe Tempo" data-tags="stablecoins">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-07-16_the-stablecoin-rationale-behind-stripe-s-paypal-bid-4207476c/" aria-label="Read The Stablecoin Rationale Behind Stripe’s PayPal Bid">
+            <img src="/assets/img/articles/2026-07-16_the-stablecoin-rationale-behind-stripe-s-paypal-bid-4207476c/preview-a96484f410d4.webp" alt="The Stablecoin Rationale Behind Stripe’s PayPal Bid" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">ANALYSIS</span>
+            <time class="news-card__date" datetime="2026-07-16">July 16, 2026</time>
+          </div>
+          <h2><a href="/articles/2026-07-16_the-stablecoin-rationale-behind-stripe-s-paypal-bid-4207476c/">The Stablecoin Rationale Behind Stripe’s PayPal Bid</a></h2>
+          <p class="news-card__summary">Could PayPal face consumers while Tempo works behind the scenes?</p>
+          <div class="news-card__foot">
+            <span>William M. Peaster</span>
+            <span>Editor · Zanna Gusatsenko</span>
+            <a class="digest-topic" href="/topics/stablecoins/">Stablecoins</a><span>4 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Galaxy Debuts GOFR to Pipe Institutions Into DeFi Credit" data-topics="DeFi Borrowing rates Crypto collateral DeFi lending Galaxy institutional crypto onchain credit" data-tags="defi">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-07-14_galaxy-launches-gofr-to-give-institutions-access-to-defi-credit-e6ad0756/" aria-label="Read Galaxy Launches GOFR to Give Institutions Access to DeFi Credit">
+            <img src="/assets/img/articles/2026-07-14_galaxy-launches-gofr-to-give-institutions-access-to-defi-credit-e6ad0756/preview-41688f65bafc.webp" alt="Galaxy Launches GOFR to Give Institutions Access to DeFi Credit" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2026-07-14">July 14, 2026</time>
+          </div>
+          <h2><a href="/articles/2026-07-14_galaxy-launches-gofr-to-give-institutions-access-to-defi-credit-e6ad0756/">Galaxy Launches GOFR to Give Institutions Access to DeFi Credit</a></h2>
+          <p class="news-card__summary">Galaxy&#x27;s managed lending program offers institutions a blended DeFi borrowing rate without requiring them to interact directly with crypto wallets.</p>
+          <div class="news-card__foot">
+            <span>Bankless</span>
+            <span>Editor · Ren Wu</span>
+            <a class="digest-topic" href="/topics/defi/">DeFi</a><span>2 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Circle Wins OCC Approval for National Trust Bank" data-topics="Stablecoins Policy Circle Circle stock OCC approval OpenUSD USDC" data-tags="stablecoins policy">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-07-10_circle-wins-occ-approval-for-a-national-trust-bank-470bc8cc/" aria-label="Read Circle Wins OCC Approval for a National Trust Bank">
+            <img src="/assets/img/articles/2026-07-10_circle-wins-occ-approval-for-a-national-trust-bank-470bc8cc/preview-77953c2f7cda.webp" alt="Circle Wins OCC Approval for a National Trust Bank" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2026-07-10">July 10, 2026</time>
+          </div>
+          <h2><a href="/articles/2026-07-10_circle-wins-occ-approval-for-a-national-trust-bank-470bc8cc/">Circle Wins OCC Approval for a National Trust Bank</a></h2>
+          <p class="news-card__summary">Circle’s new OCC-chartered trust bank gives USDC federally regulated custody support. CRCL rose more than 10% as the stock recovered some of its losses following OpenUSD’s launch.</p>
+          <div class="news-card__foot">
+            <span>David Christopher</span>
+            <span>Editor · Presence Editorial</span>
+            <a class="digest-topic" href="/topics/stablecoins/">Stablecoins</a><span>2 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="USDC Extends Lead Over USDT to 70% of Volume in 2026" data-topics="Tether Stablecoins Circle Institutional adoption OpenUSD Stablecoin volume USDC USDT" data-tags="tether stablecoins">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-07-06_usdc-reaches-70-of-stablecoin-volume-widening-lead-over-usdt-in-2026-826f82b4/" aria-label="Read USDC Reaches 70% of Stablecoin Volume, Widening Lead Over USDT in 2026">
+            <img src="/assets/img/articles/2026-07-06_usdc-reaches-70-of-stablecoin-volume-widening-lead-over-usdt-in-2026-826f82b4/preview-41cbd87ad449.webp" alt="USDC Reaches 70% of Stablecoin Volume, Widening Lead Over USDT in 2026" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2026-07-06">July 6, 2026</time>
+          </div>
+          <h2><a href="/articles/2026-07-06_usdc-reaches-70-of-stablecoin-volume-widening-lead-over-usdt-in-2026-826f82b4/">USDC Reaches 70% of Stablecoin Volume, Widening Lead Over USDT in 2026</a></h2>
+          <p class="news-card__summary">USDC now accounts for 70% of adjusted stablecoin transaction volume, as banks including Standard Chartered and BNY build services on Circle&#x27;s network.</p>
+          <div class="news-card__foot">
+            <span>David Christopher</span>
+            <span>Editor · Presence Editorial</span>
+            <a class="digest-topic" href="/topics/stablecoins/">Stablecoins</a><span>2 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Open USD Is Coming for Circle&#x27;s Margins" data-topics="Stablecoins Circle distribution partnerships Open USD reserve economics USDC" data-tags="stablecoins">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-07-01_open-usd-could-squeeze-circle-s-margins-a93b09ca/" aria-label="Read Open USD Could Squeeze Circle’s Margins">
+            <img src="/assets/img/articles/2026-07-01_open-usd-could-squeeze-circle-s-margins-a93b09ca/preview-10616cb862f2.webp" alt="Open USD Could Squeeze Circle’s Margins" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">ANALYSIS</span>
+            <time class="news-card__date" datetime="2026-07-01">July 1, 2026</time>
+          </div>
+          <h2><a href="/articles/2026-07-01_open-usd-could-squeeze-circle-s-margins-a93b09ca/">Open USD Could Squeeze Circle’s Margins</a></h2>
+          <p class="news-card__summary">A new stablecoin consortium is pitching businesses a better deal than Circle. The question is whether that will unsettle the incumbent.</p>
+          <div class="news-card__foot">
+            <span>David Christopher</span>
+            <span>Editor · Ren Wu</span>
+            <a class="digest-topic" href="/topics/stablecoins/">Stablecoins</a><span>4 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Hyperliquid Passes AQA v2 to Fund More HYPE Buybacks" data-topics="DeFi Markets Stablecoins AQA v2 HYPE buybacks Hyperliquid Stablecoin TVL USDC reserve yield" data-tags="defi markets stablecoins">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-06-12_hyperliquid-approves-aqa-v2-to-expand-hype-buybacks-e0fef059/" aria-label="Read Hyperliquid Approves AQA v2 to Expand HYPE Buybacks">
+            <img src="/assets/img/articles/2026-06-12_hyperliquid-approves-aqa-v2-to-expand-hype-buybacks-e0fef059/preview-45b880846693.webp" alt="Hyperliquid Approves AQA v2 to Expand HYPE Buybacks" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2026-06-12">June 12, 2026</time>
+          </div>
+          <h2><a href="/articles/2026-06-12_hyperliquid-approves-aqa-v2-to-expand-hype-buybacks-e0fef059/">Hyperliquid Approves AQA v2 to Expand HYPE Buybacks</a></h2>
+          <p class="news-card__summary">Beginning October 3, 90% of USDC yield on Hyperliquid will support HYPE buybacks, creating a revenue stream that grows with the platform&#x27;s USDC total value locked (TVL).</p>
+          <div class="news-card__foot">
+            <span>David Christopher</span>
+            <span>Editor · Presence Editorial</span>
+            <a class="digest-topic" href="/topics/defi/">DeFi</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Mastercard Adds Stablecoin Settlement for 24/7 Card Payments" data-topics="Payments Stablecoins Policy Blockchain networks Card settlement Mastercard payments" data-tags="payments stablecoins policy">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-06-03_mastercard-expands-stablecoin-settlement-for-24-7-card-payments-04d0c5d1/" aria-label="Read Mastercard Expands Stablecoin Settlement for 24/7 Card Payments">
+            <img src="/assets/img/articles/2026-06-03_mastercard-expands-stablecoin-settlement-for-24-7-card-payments-04d0c5d1/preview-d958bf77e8a8.webp" alt="Mastercard Expands Stablecoin Settlement for 24/7 Card Payments" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2026-06-03">June 3, 2026</time>
+          </div>
+          <h2><a href="/articles/2026-06-03_mastercard-expands-stablecoin-settlement-for-24-7-card-payments-04d0c5d1/">Mastercard Expands Stablecoin Settlement for 24/7 Card Payments</a></h2>
+          <p class="news-card__summary">Mastercard is adding regulated stablecoins to support card settlement throughout the day, including weekends and holidays. USDC, PYUSD, RLUSD, and other stablecoins are expected to be supported across eight networks.</p>
+          <div class="news-card__foot">
+            <span>David Christopher</span>
+            <span>Editor · Ren Wu</span>
+            <a class="digest-topic" href="/topics/payments/">Payments</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--companies news-card--with-image" data-source-title="Circle Co-Founder Raise $30M to Build Banks for Agents" data-topics="AI Startups Policy Agentic payments AI agents Banking infrastructure Stablecoins Trust bank charter Venture funding" data-tags="ai startups policy">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-05-20_circle-co-founder-s-startup-raises-30m-to-build-banks-for-ai-agents-2161d6fd/" aria-label="Read Circle Co-Founder’s Startup Raises $30M to Build Banks for AI Agents">
+            <img src="/assets/img/articles/2026-05-20_circle-co-founder-s-startup-raises-30m-to-build-banks-for-ai-agents-2161d6fd/preview-c8040954f8f4.webp" alt="Circle Co-Founder’s Startup Raises $30M to Build Banks for AI Agents" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Companies</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2026-05-20">May 20, 2026</time>
+          </div>
+          <h2><a href="/articles/2026-05-20_circle-co-founder-s-startup-raises-30m-to-build-banks-for-ai-agents-2161d6fd/">Circle Co-Founder’s Startup Raises $30M to Build Banks for AI Agents</a></h2>
+          <p class="news-card__summary">Catena Labs raised $30 million to develop regulated banking infrastructure for AI agents and filed for a national trust bank charter with the OCC.</p>
+          <div class="news-card__foot">
+            <span>David Christopher</span>
+            <span>Editor · Zanna Gusatsenko</span>
+            <a class="digest-topic" href="/topics/ai/">AI</a><span>3 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Wintermute Launches &#x27;Armitage&#x27; USDC Vault Solution on Morpho" data-topics="Stablecoins DeFi vaults Lending risk Morpho USDC vault curation Wintermute" data-tags="stablecoins">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-05-19_wintermute-introduces-armitage-usdc-vaults-on-morpho-f0f3dae6/" aria-label="Read Wintermute Introduces Armitage USDC Vaults on Morpho">
+            <img src="/assets/img/articles/2026-05-19_wintermute-introduces-armitage-usdc-vaults-on-morpho-f0f3dae6/preview-9f5cd0fee35f.webp" alt="Wintermute Introduces Armitage USDC Vaults on Morpho" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2026-05-19">May 19, 2026</time>
+          </div>
+          <h2><a href="/articles/2026-05-19_wintermute-introduces-armitage-usdc-vaults-on-morpho-f0f3dae6/">Wintermute Introduces Armitage USDC Vaults on Morpho</a></h2>
+          <p class="news-card__summary">The trading firm&#x27;s vaults accept collateral assets that other curators may not support.</p>
+          <div class="news-card__foot">
+            <span>Jack Inabinet</span>
+            <span>Editor · Presence Editorial</span>
+            <a class="digest-topic" href="/topics/stablecoins/">Stablecoins</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Circle Raises $222M for Arc Institutional Blockchain" data-topics="Networks BlackRock Exchanges AI agents Arc blockchain Circle institutional finance Token presale USDC" data-tags="networks blackrock exchanges">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-05-11_circle-raises-222-million-for-arc-institutional-blockchain-4c6b5151/" aria-label="Read Circle Raises $222 Million for Arc Institutional Blockchain">
+            <img src="/assets/img/articles/2026-05-11_circle-raises-222-million-for-arc-institutional-blockchain-4c6b5151/preview-62b258c060f9.webp" alt="Circle Raises $222 Million for Arc Institutional Blockchain" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2026-05-11">May 11, 2026</time>
+          </div>
+          <h2><a href="/articles/2026-05-11_circle-raises-222-million-for-arc-institutional-blockchain-4c6b5151/">Circle Raises $222 Million for Arc Institutional Blockchain</a></h2>
+          <p class="news-card__summary">Circle has raised $222 million in a presale for Arc , its not-yet-launched Layer 1 blockchain, at a $3 billion fully diluted valuation. Investors include a16z crypto, BlackRock, Apollo, and Intercontinental Exchange.</p>
+          <div class="news-card__foot">
+            <span>David Christopher</span>
+            <span>Editor · Brandon Christophe Porter</span>
+            <a class="digest-topic" href="/topics/networks/">Networks</a><span>2 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="The Bankless Guide to MetaMask" data-topics="Crypto trading MetaMask self-custody wallets Stablecoins staking wallet security" data-tags="">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-04-27_a-guide-to-metamask-in-2026-2e4044da/" aria-label="Read A Guide to MetaMask in 2026">
+            <img src="/assets/img/articles/2026-04-27_a-guide-to-metamask-in-2026-2e4044da/preview-b05f4a9ee34a.webp" alt="A Guide to MetaMask in 2026" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">GUIDE</span>
+            <time class="news-card__date" datetime="2026-04-27">April 27, 2026</time>
+          </div>
+          <h2><a href="/articles/2026-04-27_a-guide-to-metamask-in-2026-2e4044da/">A Guide to MetaMask in 2026</a></h2>
+          <p class="news-card__summary">MetaMask has grown from a basic browser wallet into a broad financial suite. Here is an overview of its features in 2026. Updated: April 2026</p>
+          <div class="news-card__foot">
+            <span>Bankless</span>
+            <span>Editor · Zanna Gusatsenko</span>
+            <span>5 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Circle Unveils Dedicated Cross-Chain &#x27;USDC Bridge&#x27;" data-topics="Stablecoins Bridge security CCTP Circle Cross-chain transfers USDC" data-tags="stablecoins">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-04-17_circle-launches-dedicated-cross-chain-usdc-bridge-c8bea70a/" aria-label="Read Circle Launches Dedicated Cross-Chain USDC Bridge">
+            <img src="/assets/img/articles/2026-04-17_circle-launches-dedicated-cross-chain-usdc-bridge-c8bea70a/preview-a3de38762d87.webp" alt="Circle Launches Dedicated Cross-Chain USDC Bridge" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2026-04-17">April 17, 2026</time>
+          </div>
+          <h2><a href="/articles/2026-04-17_circle-launches-dedicated-cross-chain-usdc-bridge-c8bea70a/">Circle Launches Dedicated Cross-Chain USDC Bridge</a></h2>
+          <p class="news-card__summary">USDC Bridge is Circle’s official native solution for moving USDC across chains, powered by its Cross-Chain Transfer Protocol (CCTP).</p>
+          <div class="news-card__foot">
+            <span>Jack Inabinet</span>
+            <span>Editor · Presence Editorial</span>
+            <a class="digest-topic" href="/topics/stablecoins/">Stablecoins</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Circle Annonces Impending Launch of Wrapped Bitcoin Product, cirBTC" data-topics="Bitcoin crosschain institutional crypto Stablecoins tokenization wrapped Bitcoin" data-tags="bitcoin">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-04-02_circle-announces-upcoming-launch-of-wrapped-bitcoin-product-cirbtc-2f908c7c/" aria-label="Read Circle Announces Upcoming Launch of Wrapped Bitcoin Product, cirBTC">
+            <img src="/assets/img/articles/2026-04-02_circle-announces-upcoming-launch-of-wrapped-bitcoin-product-cirbtc-2f908c7c/preview-d9f24c414890.webp" alt="Circle Announces Upcoming Launch of Wrapped Bitcoin Product, cirBTC" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2026-04-02">April 2, 2026</time>
+          </div>
+          <h2><a href="/articles/2026-04-02_circle-announces-upcoming-launch-of-wrapped-bitcoin-product-cirbtc-2f908c7c/">Circle Announces Upcoming Launch of Wrapped Bitcoin Product, cirBTC</a></h2>
+          <p class="news-card__summary">Circle&#x27;s latest offering will be backed 1:1 by BTC, with reserves designed to be independently verifiable onchain.</p>
+          <div class="news-card__foot">
+            <span>Jack Inabinet</span>
+            <span>Editor · Brandon Christophe Porter</span>
+            <a class="digest-topic" href="/topics/bitcoin/">Bitcoin</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Kraken Embraces DeFi, Advertises 8% APY Earn App" data-topics="DeFi crypto risk DeFi yield Kraken managed vaults onchain lending USDC" data-tags="defi">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-01-26_kraken-brings-defi-yield-to-its-app-with-earn-vault-offering-up-to-8-apy-1eaec927/" aria-label="Read Kraken Brings DeFi Yield to Its App with Earn Vault Offering Up to 8% APY">
+            <img src="/assets/img/articles/2026-01-26_kraken-brings-defi-yield-to-its-app-with-earn-vault-offering-up-to-8-apy-1eaec927/preview-281caebf1b92.webp" alt="Kraken Brings DeFi Yield to Its App with Earn Vault Offering Up to 8% APY" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2026-01-26">January 26, 2026</time>
+          </div>
+          <h2><a href="/articles/2026-01-26_kraken-brings-defi-yield-to-its-app-with-earn-vault-offering-up-to-8-apy-1eaec927/">Kraken Brings DeFi Yield to Its App with Earn Vault Offering Up to 8% APY</a></h2>
+          <p class="news-card__summary">DeFi yield is now available directly through Kraken.</p>
+          <div class="news-card__foot">
+            <span>Jack Inabinet</span>
+            <span>Editor · Presence Editorial</span>
+            <a class="digest-topic" href="/topics/defi/">DeFi</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Crypto Stocks Get Thrashed Amid Red Day for Broader Token Markets" data-topics="Markets BitMine Circle Coinbase crypto regulation crypto stocks token markets" data-tags="markets">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-01-15_crypto-stocks-slide-as-token-markets-post-a-broadly-negative-day-2b2ea1bc/" aria-label="Read Crypto Stocks Slide as Token Markets Post a Broadly Negative Day">
+            <img src="/assets/img/articles/2026-01-15_crypto-stocks-slide-as-token-markets-post-a-broadly-negative-day-2b2ea1bc/preview-d65a3662c193.webp" alt="Crypto Stocks Slide as Token Markets Post a Broadly Negative Day" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2026-01-15">January 15, 2026</time>
+          </div>
+          <h2><a href="/articles/2026-01-15_crypto-stocks-slide-as-token-markets-post-a-broadly-negative-day-2b2ea1bc/">Crypto Stocks Slide as Token Markets Post a Broadly Negative Day</a></h2>
+          <p class="news-card__summary">Tokens saw modest declines, while many crypto-related stocks fell sharply.</p>
+          <div class="news-card__foot">
+            <span>Jack Inabinet</span>
+            <span>Editor · Adrian Keller</span>
+            <a class="digest-topic" href="/topics/markets/">Markets</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Circle Acquihires Axelar&#x27;s Labs Team &amp; IP" data-topics="Software Axelar Circle acquisition cross-chain infrastructure Crypto markets Interop Labs token price" data-tags="software">
+          <a class="news-card__media" tabindex="-1" href="/articles/2025-12-15_circle-acquires-axelar-developer-interop-labs-team-and-intellectual-property-7eb33d36/" aria-label="Read Circle Acquires Axelar Developer Interop Labs’ Team and Intellectual Property">
+            <img src="/assets/img/articles/2025-12-15_circle-acquires-axelar-developer-interop-labs-team-and-intellectual-property-7eb33d36/preview-3f83b1029f6c.webp" alt="Circle Acquires Axelar Developer Interop Labs’ Team and Intellectual Property" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2025-12-15">December 15, 2025</time>
+          </div>
+          <h2><a href="/articles/2025-12-15_circle-acquires-axelar-developer-interop-labs-team-and-intellectual-property-7eb33d36/">Circle Acquires Axelar Developer Interop Labs’ Team and Intellectual Property</a></h2>
+          <p class="news-card__summary">Axelar’s AXL token has fallen nearly 25% from its high today, disappointing token holders.</p>
+          <div class="news-card__foot">
+            <span>Jack Inabinet</span>
+            <span>Editor · Presence Editorial</span>
+            <a class="digest-topic" href="/topics/software/">Software</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="U.S. National Banking Regulator Grants Trust Charters to Five Crypto Banks" data-topics="Policy Ripple crypto banking Digital asset custody OCC Trust charters U.S. regulation" data-tags="policy ripple">
+          <a class="news-card__media" tabindex="-1" href="/articles/2025-12-12_u-s-banking-regulator-grants-trust-charters-to-five-crypto-firms-19857afa/" aria-label="Read U.S. Banking Regulator Grants Trust Charters to Five Crypto Firms">
+            <img src="/assets/img/articles/2025-12-12_u-s-banking-regulator-grants-trust-charters-to-five-crypto-firms-19857afa/preview-d922d44adff2.webp" alt="U.S. Banking Regulator Grants Trust Charters to Five Crypto Firms" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2025-12-12">December 12, 2025</time>
+          </div>
+          <h2><a href="/articles/2025-12-12_u-s-banking-regulator-grants-trust-charters-to-five-crypto-firms-19857afa/">U.S. Banking Regulator Grants Trust Charters to Five Crypto Firms</a></h2>
+          <p class="news-card__summary">BitGo, Circle, Fidelity, Paxos, and Ripple have each received conditional approval for a national trust bank charter.</p>
+          <div class="news-card__foot">
+            <span>Jack Inabinet</span>
+            <span>Editor · Adrian Keller</span>
+            <a class="digest-topic" href="/topics/policy/">Policy</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Coinbase Killing USDC Rewards Program for Free Users" data-topics="Coinbase Stablecoins Circle Coinbase One Subscription services USDC rewards" data-tags="coinbase stablecoins">
+          <a class="news-card__media" tabindex="-1" href="/articles/2025-12-11_coinbase-ends-usdc-rewards-for-free-users-00d1678e/" aria-label="Read Coinbase Ends USDC Rewards for Free Users">
+            <img src="/assets/img/articles/2025-12-11_coinbase-ends-usdc-rewards-for-free-users-00d1678e/preview-e4a0604ecd88.webp" alt="Coinbase Ends USDC Rewards for Free Users" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2025-12-11">December 11, 2025</time>
+          </div>
+          <h2><a href="/articles/2025-12-11_coinbase-ends-usdc-rewards-for-free-users-00d1678e/">Coinbase Ends USDC Rewards for Free Users</a></h2>
+          <p class="news-card__summary">Starting December 15, USDC rewards will be available only to paying Coinbase subscribers.</p>
+          <div class="news-card__foot">
+            <span>Jack Inabinet</span>
+            <span>Editor · Presence Editorial</span>
+            <a class="digest-topic" href="/topics/stablecoins/">Stablecoins</a><span>2 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="How to Start Banking with World App" data-topics="crypto neobanks Farcaster onchain payments USDC virtual bank accounts World App" data-tags="">
+          <a class="news-card__media" tabindex="-1" href="/articles/2025-11-25_how-to-set-up-banking-in-world-app-801cdf21/" aria-label="Read How to Set Up Banking in World App">
+            <img src="/assets/img/articles/2025-11-25_how-to-set-up-banking-in-world-app-801cdf21/preview-3f80a5caa8c6.webp" alt="How to Set Up Banking in World App" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">GUIDE</span>
+            <time class="news-card__date" datetime="2025-11-25">November 25, 2025</time>
+          </div>
+          <h2><a href="/articles/2025-11-25_how-to-set-up-banking-in-world-app-801cdf21/">How to Set Up Banking in World App</a></h2>
+          <p class="news-card__summary">Create a virtual bank account and have your paychecks deposited onchain.</p>
+          <div class="news-card__foot">
+            <span>David Christopher</span>
+            <span>Editor · Zanna Gusatsenko</span>
+            <span>3 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="MegaETH Teases &#x27;Pre-Deposit&#x27; Mainnet Bridge with Airdrop Points Consideration" data-topics="Networks airdrop points Ethereum MegaETH pre-deposit bridge token rewards USDC" data-tags="networks">
+          <a class="news-card__media" tabindex="-1" href="/articles/2025-11-20_megaeth-signals-pre-deposit-mainnet-bridge-and-possible-airdrop-points-0f9b5c05/" aria-label="Read MegaETH Signals Pre-Deposit Mainnet Bridge and Possible Airdrop Points">
+            <img src="/assets/img/articles/2025-11-20_megaeth-signals-pre-deposit-mainnet-bridge-and-possible-airdrop-points-0f9b5c05/preview-c60d9c3aa2f0.webp" alt="MegaETH Signals Pre-Deposit Mainnet Bridge and Possible Airdrop Points" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2025-11-20">November 20, 2025</time>
+          </div>
+          <h2><a href="/articles/2025-11-20_megaeth-signals-pre-deposit-mainnet-bridge-and-possible-airdrop-points-0f9b5c05/">MegaETH Signals Pre-Deposit Mainnet Bridge and Possible Airdrop Points</a></h2>
+          <p class="news-card__summary">The pre-deposit bridge is scheduled to open on Tuesday, November 25.</p>
+          <div class="news-card__foot">
+            <span>Jack Inabinet</span>
+            <span>Editor · Presence Editorial</span>
+            <a class="digest-topic" href="/topics/networks/">Networks</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Revolut&#x27;s Polygon Integration Surpasses $690M in Volume" data-topics="crypto adoption network upgrades Polygon Revolut stablecoin payments" data-tags="">
+          <a class="news-card__media" tabindex="-1" href="/articles/2025-11-18_revolut-s-polygon-integration-tops-690m-in-transaction-volume-1f2fe3ae/" aria-label="Read Revolut’s Polygon Integration Tops $690M in Transaction Volume">
+            <img src="/assets/img/articles/2025-11-18_revolut-s-polygon-integration-tops-690m-in-transaction-volume-1f2fe3ae/preview-6b2f5d2d2ea9.webp" alt="Revolut’s Polygon Integration Tops $690M in Transaction Volume" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2025-11-18">November 18, 2025</time>
+          </div>
+          <h2><a href="/articles/2025-11-18_revolut-s-polygon-integration-tops-690m-in-transaction-volume-1f2fe3ae/">Revolut’s Polygon Integration Tops $690M in Transaction Volume</a></h2>
+          <p class="news-card__summary">More than 14 million registered accounts use Revolut’s crypto services.</p>
+          <div class="news-card__foot">
+            <span>Jack Inabinet</span>
+            <span>Editor · Zanna Gusatsenko</span>
+            <span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Revolut Banking Fintech Launches 1:1 Stablecoin Conversions" data-topics="Stablecoins Crypto exchange fintech Revolut USDC USDT" data-tags="stablecoins">
+          <a class="news-card__media" tabindex="-1" href="/articles/2025-10-30_revolut-introduces-1-1-stablecoin-conversions-57e45148/" aria-label="Read Revolut Introduces 1:1 Stablecoin Conversions">
+            <img src="/assets/img/articles/2025-10-30_revolut-introduces-1-1-stablecoin-conversions-57e45148/preview-b95822a9d3cf.webp" alt="Revolut Introduces 1:1 Stablecoin Conversions" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2025-10-30">October 30, 2025</time>
+          </div>
+          <h2><a href="/articles/2025-10-30_revolut-introduces-1-1-stablecoin-conversions-57e45148/">Revolut Introduces 1:1 Stablecoin Conversions</a></h2>
+          <p class="news-card__summary">Users can convert up to €500k every 30 days without fees or spreads.</p>
+          <div class="news-card__foot">
+            <span>Jack Inabinet</span>
+            <span>Editor · Brandon Christophe Porter</span>
+            <a class="digest-topic" href="/topics/stablecoins/">Stablecoins</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="A Closer Look at Coinbase DEX" data-topics="Coinbase Base Coinbase DEX Decentralized exchanges DeFi self-custody wallets token trading" data-tags="coinbase">
+          <a class="news-card__media" tabindex="-1" href="/articles/2025-10-17_a-closer-look-at-coinbase-dex-75150d68/" aria-label="Read A Closer Look at Coinbase DEX">
+            <img src="/assets/img/articles/2025-10-17_a-closer-look-at-coinbase-dex-75150d68/preview-075615854a72.webp" alt="A Closer Look at Coinbase DEX" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">GUIDE</span>
+            <time class="news-card__date" datetime="2025-10-17">October 17, 2025</time>
+          </div>
+          <h2><a href="/articles/2025-10-17_a-closer-look-at-coinbase-dex-75150d68/">A Closer Look at Coinbase DEX</a></h2>
+          <p class="news-card__summary">Coinbase DEX enables U.S. users to trade Base tokens onchain from within the app. Here’s how to use it.</p>
+          <div class="news-card__foot">
+            <span>William M. Peaster</span>
+            <span>Editor · Ren Wu</span>
+            <a class="digest-topic" href="/topics/coinbase/">Coinbase</a><span>3 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="YZi Labs Backs Temple Digital Group, Creator of Canton’s First Native Exchange" data-topics="Exchanges Networks Canton Network institutional blockchain real-world assets Temple Digital Group tokenized assets YZi Labs" data-tags="exchanges networks">
+          <a class="news-card__media" tabindex="-1" href="/articles/2025-10-16_yzi-labs-invests-in-temple-digital-group-canton-network-s-first-native-exchange-720540b5/" aria-label="Read YZi Labs Invests in Temple Digital Group, Canton Network’s First Native Exchange">
+            <img src="/assets/img/articles/2025-10-16_yzi-labs-invests-in-temple-digital-group-canton-network-s-first-native-exchange-720540b5/preview-62c3af24d6db.webp" alt="YZi Labs Invests in Temple Digital Group, Canton Network’s First Native Exchange" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2025-10-16">October 16, 2025</time>
+          </div>
+          <h2><a href="/articles/2025-10-16_yzi-labs-invests-in-temple-digital-group-canton-network-s-first-native-exchange-720540b5/">YZi Labs Invests in Temple Digital Group, Canton Network’s First Native Exchange</a></h2>
+          <p class="news-card__summary">CZ’s YZi Labs is backing a privacy-focused trading platform on the real-world asset network Canton.</p>
+          <div class="news-card__foot">
+            <span>Jack Inabinet</span>
+            <span>Editor · Presence Editorial</span>
+            <a class="digest-topic" href="/topics/exchanges/">Exchanges</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Stripe Adds Stablecoin Support for Recurring Subscription Payments" data-topics="Payments Stablecoins Base Polygon Recurring subscriptions stablecoin payments Stripe USDC" data-tags="payments stablecoins">
+          <a class="news-card__media" tabindex="-1" href="/articles/2025-10-14_stripe-brings-stablecoin-payments-to-recurring-subscriptions-efd31d21/" aria-label="Read Stripe Brings Stablecoin Payments to Recurring Subscriptions">
+            <img src="/assets/img/articles/2025-10-14_stripe-brings-stablecoin-payments-to-recurring-subscriptions-efd31d21/preview-d59672f00717.webp" alt="Stripe Brings Stablecoin Payments to Recurring Subscriptions" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2025-10-14">October 14, 2025</time>
+          </div>
+          <h2><a href="/articles/2025-10-14_stripe-brings-stablecoin-payments-to-recurring-subscriptions-efd31d21/">Stripe Brings Stablecoin Payments to Recurring Subscriptions</a></h2>
+          <p class="news-card__summary">Stripe is extending its crypto payment services with USDC subscriptions on Base and Polygon.</p>
+          <div class="news-card__foot">
+            <span>Bankless</span>
+            <span>Editor · Zanna Gusatsenko</span>
+            <a class="digest-topic" href="/topics/payments/">Payments</a><span>2 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Global Banks Join Forces to Explore 1:1 Reserve-Backed Digital Currency" data-topics="Bank stablecoins G7 currencies GENIUS Act Public blockchains Stablecoin regulation" data-tags="">
+          <a class="news-card__media" tabindex="-1" href="/articles/2025-10-10_major-banks-explore-a-fully-reserve-backed-digital-currency-d3295960/" aria-label="Read Major Banks Explore a Fully Reserve-Backed Digital Currency">
+            <img src="/assets/img/articles/2025-10-10_major-banks-explore-a-fully-reserve-backed-digital-currency-d3295960/preview-e3828ff8654a.webp" alt="Major Banks Explore a Fully Reserve-Backed Digital Currency" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2025-10-10">October 10, 2025</time>
+          </div>
+          <h2><a href="/articles/2025-10-10_major-banks-explore-a-fully-reserve-backed-digital-currency-d3295960/">Major Banks Explore a Fully Reserve-Backed Digital Currency</a></h2>
+          <p class="news-card__summary">A coalition of major international banks is examining whether to issue a digital currency backed one-for-one by bank reserves and available on public blockchains.</p>
+          <div class="news-card__foot">
+            <span>Bankless</span>
+            <span>Editor · Presence Editorial</span>
+            <span>2 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Circle Launches Native USDC on Hyperliquid’s HyperEVM" data-topics="Stablecoins DeFi Governance Cross-chain transfers Hyperliquid USDC" data-tags="stablecoins defi governance">
+          <a class="news-card__media" tabindex="-1" href="/articles/2025-09-17_circle-brings-native-usdc-to-hyperliquid-s-hyperevm-83d25f14/" aria-label="Read Circle Brings Native USDC to Hyperliquid’s HyperEVM">
+            <img src="/assets/img/articles/2025-09-17_circle-brings-native-usdc-to-hyperliquid-s-hyperevm-83d25f14/preview-f64e3460ecf6.webp" alt="Circle Brings Native USDC to Hyperliquid’s HyperEVM" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2025-09-17">September 17, 2025</time>
+          </div>
+          <h2><a href="/articles/2025-09-17_circle-brings-native-usdc-to-hyperliquid-s-hyperevm-83d25f14/">Circle Brings Native USDC to Hyperliquid’s HyperEVM</a></h2>
+          <p class="news-card__summary">The stablecoin issuer is deepening its integration with Hyperliquid through a token investment, cross-chain tools and incentives for the ecosystem.</p>
+          <div class="news-card__foot">
+            <span>Bankless</span>
+            <span>Editor · Presence Editorial</span>
+            <a class="digest-topic" href="/topics/stablecoins/">Stablecoins</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Tether Debuts GENIUS-Compliant USAT Stablecoin" data-topics="Tether Stablecoins GENIUS Act U.S. crypto regulation USAT stablecoin" data-tags="tether stablecoins">
+          <a class="news-card__media" tabindex="-1" href="/articles/2025-09-12_tether-launches-genius-compliant-usat-stablecoin-f1b91fb0/" aria-label="Read Tether Launches GENIUS-Compliant USAT Stablecoin">
+            <img src="/assets/img/articles/2025-09-12_tether-launches-genius-compliant-usat-stablecoin-f1b91fb0/preview-02aaad1cbb63.webp" alt="Tether Launches GENIUS-Compliant USAT Stablecoin" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2025-09-12">September 12, 2025</time>
+          </div>
+          <h2><a href="/articles/2025-09-12_tether-launches-genius-compliant-usat-stablecoin-f1b91fb0/">Tether Launches GENIUS-Compliant USAT Stablecoin</a></h2>
+          <p class="news-card__summary">Tether’s U.S. business will be led by former White House crypto advisor Bo Hines.</p>
+          <div class="news-card__foot">
+            <span>Lucas Matney</span>
+            <span>Editor · Adrian Keller</span>
+            <a class="digest-topic" href="/topics/stablecoins/">Stablecoins</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Aave Labs Debuts Horizon Platform with Major Partnerships" data-topics="Stablecoins Tokenization Aave Institutional DeFi Stablecoin lending tokenized real-world assets U.S. Treasurys" data-tags="stablecoins tokenization">
+          <a class="news-card__media" tabindex="-1" href="/articles/2025-08-27_aave-labs-launches-horizon-for-institutional-stablecoin-loans-5ec2963b/" aria-label="Read Aave Labs Launches Horizon for Institutional Stablecoin Loans">
+            <img src="/assets/img/articles/2025-08-27_aave-labs-launches-horizon-for-institutional-stablecoin-loans-5ec2963b/preview-08d185d5f24e.webp" alt="Aave Labs Launches Horizon for Institutional Stablecoin Loans" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2025-08-27">August 27, 2025</time>
+          </div>
+          <h2><a href="/articles/2025-08-27_aave-labs-launches-horizon-for-institutional-stablecoin-loans-5ec2963b/">Aave Labs Launches Horizon for Institutional Stablecoin Loans</a></h2>
+          <p class="news-card__summary">Horizon enables institutions to borrow stablecoins against tokenized U.S. Treasurys, with Circle, VanEck, and Chainlink among its launch partners.</p>
+          <div class="news-card__foot">
+            <span>Bankless</span>
+            <span>Editor · Presence Editorial</span>
+            <a class="digest-topic" href="/topics/stablecoins/">Stablecoins</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Aave Expands Beyond EVM With Aptos Launch" data-topics="Networks Tether Stablecoins Aave Aptos DeFi lending Move language Multichain deployment smart contract security" data-tags="networks tether stablecoins">
+          <a class="news-card__media" tabindex="-1" href="/articles/2025-08-21_aave-extends-beyond-evm-networks-with-aptos-launch-6c5e60a7/" aria-label="Read Aave Extends Beyond EVM Networks With Aptos Launch">
+            <img src="/assets/img/articles/2025-08-21_aave-extends-beyond-evm-networks-with-aptos-launch-6c5e60a7/preview-8f5c865d92ad.webp" alt="Aave Extends Beyond EVM Networks With Aptos Launch" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2025-08-21">August 21, 2025</time>
+          </div>
+          <h2><a href="/articles/2025-08-21_aave-extends-beyond-evm-networks-with-aptos-launch-6c5e60a7/">Aave Extends Beyond EVM Networks With Aptos Launch</a></h2>
+          <p class="news-card__summary">Aave’s first deployment on a non-EVM blockchain supports USDC, USDT, APT, and sUSDe on Aptos.</p>
+          <div class="news-card__foot">
+            <span>Bankless</span>
+            <span>Editor · Presence Editorial</span>
+            <a class="digest-topic" href="/topics/networks/">Networks</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--companies news-card--with-image" data-source-title="Bullish&#x27;s BLSH Stock Surges as Crypto Exchange Raises $1.1B in IPO" data-topics="Markets Exchanges Bullish IPO crypto companies Crypto exchange Institutional investment Public markets" data-tags="markets exchanges">
+          <a class="news-card__media" tabindex="-1" href="/articles/2025-08-13_bullish-shares-surge-after-1-1-billion-ipo-e9f108dc/" aria-label="Read Bullish Shares Surge After $1.1 Billion IPO">
+            <img src="/assets/img/articles/2025-08-13_bullish-shares-surge-after-1-1-billion-ipo-e9f108dc/preview-e8bf6d5e0c6a.webp" alt="Bullish Shares Surge After $1.1 Billion IPO" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Companies</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2025-08-13">August 13, 2025</time>
+          </div>
+          <h2><a href="/articles/2025-08-13_bullish-shares-surge-after-1-1-billion-ipo-e9f108dc/">Bullish Shares Surge After $1.1 Billion IPO</a></h2>
+          <p class="news-card__summary">Bullish’s stock, listed under the ticker BLSH , rose sharply after the crypto exchange raised more than expected in its upsized public offering.</p>
+          <div class="news-card__foot">
+            <span>Jack Inabinet</span>
+            <span>Editor · Adrian Keller</span>
+            <a class="digest-topic" href="/topics/markets/">Markets</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Stripe Names Paradigm&#x27;s Matt Huang as CEO of New &#x27;Tempo&#x27; Blockchain: Fortune" data-topics="Networks Payments Bridge Matt Huang Paradigm Stablecoins Stripe Tempo blockchain" data-tags="networks payments">
+          <a class="news-card__media" tabindex="-1" href="/articles/2025-08-13_fortune-stripe-names-paradigm-s-matt-huang-ceo-of-new-tempo-blockchain-f0706c7b/" aria-label="Read Fortune: Stripe Names Paradigm’s Matt Huang CEO of New Tempo Blockchain">
+            <img src="/assets/img/articles/2025-08-13_fortune-stripe-names-paradigm-s-matt-huang-ceo-of-new-tempo-blockchain-f0706c7b/preview-5f0eb0b4c916.webp" alt="Fortune: Stripe Names Paradigm’s Matt Huang CEO of New Tempo Blockchain" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2025-08-13">August 13, 2025</time>
+          </div>
+          <h2><a href="/articles/2025-08-13_fortune-stripe-names-paradigm-s-matt-huang-ceo-of-new-tempo-blockchain-f0706c7b/">Fortune: Stripe Names Paradigm’s Matt Huang CEO of New Tempo Blockchain</a></h2>
+          <p class="news-card__summary">The payments giant is reportedly bringing on the crypto veteran to lead development of its EVM-compatible Layer 1.</p>
+          <div class="news-card__foot">
+            <span>Jack Inabinet</span>
+            <span>Editor · Presence Editorial</span>
+            <a class="digest-topic" href="/topics/networks/">Networks</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="MetaMask Set to Launch Stablecoin This Month: CoinDesk" data-topics="Stablecoins crypto wallets Ethereum MetaMask mUSD stablecoin reserves" data-tags="stablecoins">
+          <a class="news-card__media" tabindex="-1" href="/articles/2025-08-13_metamask-plans-stablecoin-launch-by-months-end-coindesk-reports-1b10c541/" aria-label="Read MetaMask Plans Stablecoin Launch by Month’s End, CoinDesk Reports">
+            <img src="/assets/img/articles/2025-08-13_metamask-plans-stablecoin-launch-by-months-end-coindesk-reports-1b10c541/preview-6677e461d4af.webp" alt="MetaMask Plans Stablecoin Launch by Month’s End, CoinDesk Reports" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2025-08-13">August 13, 2025</time>
+          </div>
+          <h2><a href="/articles/2025-08-13_metamask-plans-stablecoin-launch-by-months-end-coindesk-reports-1b10c541/">MetaMask Plans Stablecoin Launch by Month’s End, CoinDesk Reports</a></h2>
+          <p class="news-card__summary">The crypto wallet is reportedly joining forces with Stripe-owned Bridge, M^0 and Blackstone to issue a dollar-pegged token.</p>
+          <div class="news-card__foot">
+            <span>Jack Inabinet</span>
+            <span>Editor · Presence Editorial</span>
+            <a class="digest-topic" href="/topics/stablecoins/">Stablecoins</a><span>2 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Circle Unveils Arc, Its EVM-Compatible L1 Blockchain" data-topics="Networks Stablecoins Arc blockchain Circle Digital payments Layer 1 networks USDC" data-tags="networks stablecoins">
+          <a class="news-card__media" tabindex="-1" href="/articles/2025-08-12_circle-introduces-arc-an-evm-compatible-layer-1-blockchain-f11c1c15/" aria-label="Read Circle Introduces Arc, an EVM-Compatible Layer-1 Blockchain">
+            <img src="/assets/img/articles/2025-08-12_circle-introduces-arc-an-evm-compatible-layer-1-blockchain-f11c1c15/preview-a303db6f4abe.webp" alt="Circle Introduces Arc, an EVM-Compatible Layer-1 Blockchain" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2025-08-12">August 12, 2025</time>
+          </div>
+          <h2><a href="/articles/2025-08-12_circle-introduces-arc-an-evm-compatible-layer-1-blockchain-f11c1c15/">Circle Introduces Arc, an EVM-Compatible Layer-1 Blockchain</a></h2>
+          <p class="news-card__summary">The stablecoin issuer has launched a blockchain designed to support transactions using USDC.</p>
+          <div class="news-card__foot">
+            <span>Bankless</span>
+            <span>Editor · Zanna Gusatsenko</span>
+            <a class="digest-topic" href="/topics/networks/">Networks</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Ryan Sean Adams: The Intranet &amp; The EVM" data-topics="corporate blockchains Ethereum EVM Internet history Layer 1 networks" data-tags="">
+          <a class="news-card__media" tabindex="-1" href="/articles/2025-08-12_ryan-sean-adams-the-intranet-midcurve-and-the-evm-ef0f0761/" aria-label="Read Ryan Sean Adams: The Intranet Midcurve and the EVM">
+            <img src="/assets/img/articles/2025-08-12_ryan-sean-adams-the-intranet-midcurve-and-the-evm-ef0f0761/preview-4d4cdf28ace6.webp" alt="Ryan Sean Adams: The Intranet Midcurve and the EVM" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">OPINION</span>
+            <time class="news-card__date" datetime="2025-08-12">August 12, 2025</time>
+          </div>
+          <h2><a href="/articles/2025-08-12_ryan-sean-adams-the-intranet-midcurve-and-the-evm-ef0f0761/">Ryan Sean Adams: The Intranet Midcurve and the EVM</a></h2>
+          <p class="news-card__summary">A corporate ledger will never become the world’s ledger.</p>
+          <div class="news-card__foot">
+            <span>Ryan Sean Adams</span>
+            <span>Editor · Adrian Keller</span>
+            <span>2 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="The Next Era of Art Blocks" data-topics="Stablecoins NFTs Cryptoart lending digital collectibles Ethereum generative art" data-tags="stablecoins nfts">
+          <a class="news-card__media" tabindex="-1" href="/articles/2025-08-08_art-blocks-enters-a-new-era-4a12ab6a/" aria-label="Read Art Blocks Enters a New Era">
+            <img src="/assets/img/articles/2025-08-08_art-blocks-enters-a-new-era-4a12ab6a/preview-f2d282b6621c.webp" alt="Art Blocks Enters a New Era" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2025-08-08">August 8, 2025</time>
+          </div>
+          <h2><a href="/articles/2025-08-08_art-blocks-enters-a-new-era-4a12ab6a/">Art Blocks Enters a New Era</a></h2>
+          <p class="news-card__summary">A weekly recap of Art Blocks 500, GONDI’s $1 million USDC loan, and other developments in cryptoart and NFTs.</p>
+          <div class="news-card__foot">
+            <span>William M. Peaster</span>
+            <span>Editor · Brandon Christophe Porter</span>
+            <a class="digest-topic" href="/topics/stablecoins/">Stablecoins</a><span>2 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--companies news-card--with-image" data-source-title="ETF Giant Grayscale Confidentially Files for IPO" data-topics="Markets Exchanges Bitcoin ETF crypto asset management Crypto equities Grayscale IPO SEC filing" data-tags="markets exchanges">
+          <a class="news-card__media" tabindex="-1" href="/articles/2025-07-14_grayscale-a-crypto-etf-giant-confidentially-files-for-an-ipo-86cccf44/" aria-label="Read Grayscale, a Crypto ETF Giant, Confidentially Files for an IPO">
+            <img src="/assets/img/articles/2025-07-14_grayscale-a-crypto-etf-giant-confidentially-files-for-an-ipo-86cccf44/preview-b53a7f49998a.webp" alt="Grayscale, a Crypto ETF Giant, Confidentially Files for an IPO" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Companies</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2025-07-14">July 14, 2025</time>
+          </div>
+          <h2><a href="/articles/2025-07-14_grayscale-a-crypto-etf-giant-confidentially-files-for-an-ipo-86cccf44/">Grayscale, a Crypto ETF Giant, Confidentially Files for an IPO</a></h2>
+          <p class="news-card__summary">The established crypto asset manager has quietly filed to go public amid a wave of listings.</p>
+          <div class="news-card__foot">
+            <span>Bankless</span>
+            <span>Editor · Presence Editorial</span>
+            <a class="digest-topic" href="/topics/markets/">Markets</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Ripple’s RLUSD Stablecoin Surges Past $500M Supply" data-topics="Ripple Stablecoins Banking regulation RLUSD XRP Ledger" data-tags="ripple stablecoins">
+          <a class="news-card__media" tabindex="-1" href="/articles/2025-07-09_ripple-s-rlusd-stablecoin-tops-500m-in-supply-8da28782/" aria-label="Read Ripple’s RLUSD Stablecoin Tops $500M in Supply">
+            <img src="/assets/img/articles/2025-07-09_ripple-s-rlusd-stablecoin-tops-500m-in-supply-8da28782/preview-3dd11e9cc5e7.webp" alt="Ripple’s RLUSD Stablecoin Tops $500M in Supply" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2025-07-09">July 9, 2025</time>
+          </div>
+          <h2><a href="/articles/2025-07-09_ripple-s-rlusd-stablecoin-tops-500m-in-supply-8da28782/">Ripple’s RLUSD Stablecoin Tops $500M in Supply</a></h2>
+          <p class="news-card__summary">Ripple’s dollar-pegged token has reached a significant milestone as the company advances its bid for a U.S. banking charter.</p>
+          <div class="news-card__foot">
+            <span>Bankless</span>
+            <span>Editor · Adrian Keller</span>
+            <a class="digest-topic" href="/topics/stablecoins/">Stablecoins</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Catching Up on ENS Namechain: What to Know" data-topics="Crosschain resolution ENSv2 Ethereum Name Service Layer 2 Namechain stablecoin payments" data-tags="">
+          <a class="news-card__media" tabindex="-1" href="/articles/2025-07-02_what-to-know-about-ens-namechain-64b9c265/" aria-label="Read What to Know About ENS Namechain">
+            <img src="/assets/img/articles/2025-07-02_what-to-know-about-ens-namechain-64b9c265/preview-4845ddac8e1f.webp" alt="What to Know About ENS Namechain" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">ANALYSIS</span>
+            <time class="news-card__date" datetime="2025-07-02">July 2, 2025</time>
+          </div>
+          <h2><a href="/articles/2025-07-02_what-to-know-about-ens-namechain-64b9c265/">What to Know About ENS Namechain</a></h2>
+          <p class="news-card__summary">ENSv2 and Namechain could significantly change the experience of using onchain identity.</p>
+          <div class="news-card__foot">
+            <span>William M. Peaster</span>
+            <span>Editor · Ren Wu</span>
+            <span>4 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--companies news-card--with-image" data-source-title="Circle Wants a Bank Charter" data-topics="Stablecoins Policy Circle GENIUS Act OCC Stablecoin regulation Trust bank charter USDC" data-tags="stablecoins policy">
+          <a class="news-card__media" tabindex="-1" href="/articles/2025-07-01_circle-seeks-national-trust-bank-charter-869dd507/" aria-label="Read Circle Seeks National Trust Bank Charter">
+            <img src="/assets/img/articles/2025-07-01_circle-seeks-national-trust-bank-charter-869dd507/preview-e9c8eb064b1c.webp" alt="Circle Seeks National Trust Bank Charter" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Companies</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2025-07-01">July 1, 2025</time>
+          </div>
+          <h2><a href="/articles/2025-07-01_circle-seeks-national-trust-bank-charter-869dd507/">Circle Seeks National Trust Bank Charter</a></h2>
+          <p class="news-card__summary">Circle, the issuer of USDC, has applied for a U.S. trust bank license that would allow it to hold custody of its own reserves.</p>
+          <div class="news-card__foot">
+            <span>Bankless</span>
+            <span>Editor · Adrian Keller</span>
+            <a class="digest-topic" href="/topics/stablecoins/">Stablecoins</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--companies news-card--with-image" data-source-title="Circle Stock Continues Surge, Briefly Surpassing Coinbase Market Cap" data-topics="Coinbase Markets Stablecoins Circle IPO CRCL stock GENIUS Act USDC" data-tags="coinbase markets stablecoins">
+          <a class="news-card__media" tabindex="-1" href="/articles/2025-06-23_circle-shares-surge-briefly-outpacing-coinbase-s-market-capitalization-a3ff2985/" aria-label="Read Circle Shares Surge, Briefly Outpacing Coinbase’s Market Capitalization">
+            <img src="/assets/img/articles/2025-06-23_circle-shares-surge-briefly-outpacing-coinbase-s-market-capitalization-a3ff2985/preview-f939426854b8.webp" alt="Circle Shares Surge, Briefly Outpacing Coinbase’s Market Capitalization" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Companies</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2025-06-23">June 23, 2025</time>
+          </div>
+          <h2><a href="/articles/2025-06-23_circle-shares-surge-briefly-outpacing-coinbase-s-market-capitalization-a3ff2985/">Circle Shares Surge, Briefly Outpacing Coinbase’s Market Capitalization</a></h2>
+          <p class="news-card__summary">Circle stock reached as high as $298 on Monday, putting the stablecoin issuer’s valuation at $77 billion.</p>
+          <div class="news-card__foot">
+            <span>Bankless</span>
+            <span>Editor · Presence Editorial</span>
+            <a class="digest-topic" href="/topics/coinbase/">Coinbase</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Plasma Quickly Fills $500M Stablecoin Vault Pre-Deposits" data-topics="Stablecoins Tether fundraising Plasma USDC USDT" data-tags="stablecoins tether">
+          <a class="news-card__media" tabindex="-1" href="/articles/2025-06-09_plasma-s-500m-stablecoin-vault-pre-deposits-fill-in-48-minutes-1e80e127/" aria-label="Read Plasma’s $500M Stablecoin Vault Pre-Deposits Fill in 48 Minutes">
+            <img src="/assets/img/articles/2025-06-09_plasma-s-500m-stablecoin-vault-pre-deposits-fill-in-48-minutes-1e80e127/preview-a0dc071ece7d.webp" alt="Plasma’s $500M Stablecoin Vault Pre-Deposits Fill in 48 Minutes" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2025-06-09">June 9, 2025</time>
+          </div>
+          <h2><a href="/articles/2025-06-09_plasma-s-500m-stablecoin-vault-pre-deposits-fill-in-48-minutes-1e80e127/">Plasma’s $500M Stablecoin Vault Pre-Deposits Fill in 48 Minutes</a></h2>
+          <p class="news-card__summary">The Tether-linked stablecoin firm drew significant interest, while also facing criticism over the high individual deposit caps.</p>
+          <div class="news-card__foot">
+            <span>Bankless</span>
+            <span>Editor · Presence Editorial</span>
+            <a class="digest-topic" href="/topics/stablecoins/">Stablecoins</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--companies news-card--with-image" data-source-title="Gemini Crypto Exchange Confidentially Files for IPO" data-topics="Markets Exchanges Crypto exchange Gemini Institutional investment IPO SEC filing" data-tags="markets exchanges">
+          <a class="news-card__media" tabindex="-1" href="/articles/2025-06-06_gemini-confidentially-files-for-ipo-c5182606/" aria-label="Read Gemini Confidentially Files for IPO">
+            <img src="/assets/img/articles/2025-06-06_gemini-confidentially-files-for-ipo-c5182606/preview-122254e3f1bd.webp" alt="Gemini Confidentially Files for IPO" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Companies</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2025-06-06">June 6, 2025</time>
+          </div>
+          <h2><a href="/articles/2025-06-06_gemini-confidentially-files-for-ipo-c5182606/">Gemini Confidentially Files for IPO</a></h2>
+          <p class="news-card__summary">The Winklevoss-founded crypto exchange’s filing follows Circle’s blockbuster debut.</p>
+          <div class="news-card__foot">
+            <span>Bankless</span>
+            <span>Editor · Adrian Keller</span>
+            <a class="digest-topic" href="/topics/markets/">Markets</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Wall Street&#x27;s Stablecoin Stunner" data-topics="Stablecoins Bitcoin sidechains Circle IPO memecoin token sale prediction markets Trump crypto ventures" data-tags="stablecoins">
+          <a class="news-card__media" tabindex="-1" href="/articles/2025-06-06_wall-street-s-stablecoin-surprise-9a2a100f/" aria-label="Read Wall Street’s Stablecoin Surprise">
+            <img src="/assets/img/articles/2025-06-06_wall-street-s-stablecoin-surprise-9a2a100f/preview-4d42c0379bf5.webp" alt="Wall Street’s Stablecoin Surprise" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2025-06-06">June 6, 2025</time>
+          </div>
+          <h2><a href="/articles/2025-06-06_wall-street-s-stablecoin-surprise-9a2a100f/">Wall Street’s Stablecoin Surprise</a></h2>
+          <p class="news-card__summary">Weekly recap: Circle exceeds expectations as Trump-linked crypto ventures turn adversarial.</p>
+          <div class="news-card__foot">
+            <span>Jack Inabinet &amp; David Christopher</span>
+            <span>Editor · Zanna Gusatsenko</span>
+            <a class="digest-topic" href="/topics/stablecoins/">Stablecoins</a><span>3 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--companies news-card--with-image" data-source-title="Circle Shares Surge in Monster Public Debut" data-topics="Markets Circle IPO Digital assets Public markets regulation Stablecoins USDC" data-tags="markets">
+          <a class="news-card__media" tabindex="-1" href="/articles/2025-06-05_circle-stock-jumps-in-blockbuster-ipo-debut-9d10ee8b/" aria-label="Read Circle Stock Jumps in Blockbuster IPO Debut">
+            <img src="/assets/img/articles/2025-06-05_circle-stock-jumps-in-blockbuster-ipo-debut-9d10ee8b/preview-f732d0fab756.webp" alt="Circle Stock Jumps in Blockbuster IPO Debut" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Companies</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2025-06-05">June 5, 2025</time>
+          </div>
+          <h2><a href="/articles/2025-06-05_circle-stock-jumps-in-blockbuster-ipo-debut-9d10ee8b/">Circle Stock Jumps in Blockbuster IPO Debut</a></h2>
+          <p class="news-card__summary">Circle shares rose 200% in early trading, lifting the company’s market capitalization above $18 billion.</p>
+          <div class="news-card__foot">
+            <span>Bankless</span>
+            <span>Editor · Adrian Keller</span>
+            <a class="digest-topic" href="/topics/markets/">Markets</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--companies news-card--with-image" data-source-title="Circle Seeking $7.2B Valuation in IPO" data-topics="Markets Stablecoins Circle IPO company valuation Public offerings" data-tags="markets stablecoins">
+          <a class="news-card__media" tabindex="-1" href="/articles/2025-06-02_circle-targets-7-2-billion-valuation-in-ipo-bc18974f/" aria-label="Read Circle Targets $7.2 Billion Valuation in IPO">
+            <img src="/assets/img/articles/2025-06-02_circle-targets-7-2-billion-valuation-in-ipo-bc18974f/preview-843d46e21d87.webp" alt="Circle Targets $7.2 Billion Valuation in IPO" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Companies</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2025-06-02">June 2, 2025</time>
+          </div>
+          <h2><a href="/articles/2025-06-02_circle-targets-7-2-billion-valuation-in-ipo-bc18974f/">Circle Targets $7.2 Billion Valuation in IPO</a></h2>
+          <p class="news-card__summary">The stablecoin issuer has raised its ambitions for the public offering and hopes to raise nearly $900 million.</p>
+          <div class="news-card__foot">
+            <span>Bankless</span>
+            <span>Editor · Presence Editorial</span>
+            <a class="digest-topic" href="/topics/markets/">Markets</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Sui&#x27;s Cetus Decentralized Exchange Hit in $260M Exploit" data-topics="Security Cetus crypto exploit decentralized exchange Sui token prices" data-tags="security">
+          <a class="news-card__media" tabindex="-1" href="/articles/2025-05-22_cetus-dex-on-sui-hit-by-260m-exploit-7c9b38b6/" aria-label="Read Cetus DEX on Sui Hit by $260M Exploit">
+            <img src="/assets/img/articles/2025-05-22_cetus-dex-on-sui-hit-by-260m-exploit-7c9b38b6/preview-3a2595e7d1f1.webp" alt="Cetus DEX on Sui Hit by $260M Exploit" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2025-05-22">May 22, 2025</time>
+          </div>
+          <h2><a href="/articles/2025-05-22_cetus-dex-on-sui-hit-by-260m-exploit-7c9b38b6/">Cetus DEX on Sui Hit by $260M Exploit</a></h2>
+          <p class="news-card__summary">The apparent exploit sent the prices of several leading Sui ecosystem tokens tumbling.</p>
+          <div class="news-card__foot">
+            <span>Bankless</span>
+            <span>Editor · Brandon Christophe Porter</span>
+            <a class="digest-topic" href="/topics/security/">Security</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Circle Reportedly in Acquisition Talks with Coinbase" data-topics="Coinbase Ripple Stablecoins acquisitions Circle IPOs USDC" data-tags="coinbase ripple stablecoins">
+          <a class="news-card__media" tabindex="-1" href="/articles/2025-05-19_circle-reportedly-weighs-acquisition-offers-from-coinbase-and-ripple-c6c9d4b9/" aria-label="Read Circle Reportedly Weighs Acquisition Offers from Coinbase and Ripple">
+            <img src="/assets/img/articles/2025-05-19_circle-reportedly-weighs-acquisition-offers-from-coinbase-and-ripple-c6c9d4b9/preview-6d2ffc62c27e.webp" alt="Circle Reportedly Weighs Acquisition Offers from Coinbase and Ripple" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2025-05-19">May 19, 2025</time>
+          </div>
+          <h2><a href="/articles/2025-05-19_circle-reportedly-weighs-acquisition-offers-from-coinbase-and-ripple-c6c9d4b9/">Circle Reportedly Weighs Acquisition Offers from Coinbase and Ripple</a></h2>
+          <p class="news-card__summary">Fortune reports that stablecoin issuer Circle is receiving offers from Coinbase and Ripple as it continues to pursue a planned initial public offering.</p>
+          <div class="news-card__foot">
+            <span>Bankless</span>
+            <span>Editor · Presence Editorial</span>
+            <a class="digest-topic" href="/topics/coinbase/">Coinbase</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Ethereum Stablecoin Volume Hits New Record" data-topics="Ethereum Stablecoins Ethereum stablecoin volume Institutional adoption onchain data USDC" data-tags="ethereum stablecoins">
+          <a class="news-card__media" tabindex="-1" href="/articles/2025-05-16_ethereum-stablecoin-transactions-reach-a-new-monthly-high-247d3edb/" aria-label="Read Ethereum Stablecoin Transactions Reach a New Monthly High">
+            <img src="/assets/img/articles/2025-05-16_ethereum-stablecoin-transactions-reach-a-new-monthly-high-247d3edb/preview-2a29dbf303ce.webp" alt="Ethereum Stablecoin Transactions Reach a New Monthly High" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2025-05-16">May 16, 2025</time>
+          </div>
+          <h2><a href="/articles/2025-05-16_ethereum-stablecoin-transactions-reach-a-new-monthly-high-247d3edb/">Ethereum Stablecoin Transactions Reach a New Monthly High</a></h2>
+          <p class="news-card__summary">Ethereum recorded $908 billion in stablecoin volume in April, according to onchain data.</p>
+          <div class="news-card__foot">
+            <span>Bankless</span>
+            <span>Editor · Presence Editorial</span>
+            <a class="digest-topic" href="/topics/ethereum/">Ethereum</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--companies news-card--with-image" data-source-title="Ripple Reportedly Offered $5B to Acquire Circle" data-topics="Ripple acquisitions Circle RLUSD Stablecoins USDC" data-tags="ripple">
+          <a class="news-card__media" tabindex="-1" href="/articles/2025-05-01_ripple-reportedly-bid-5-billion-for-circle-388da135/" aria-label="Read Ripple Reportedly Bid $5 Billion for Circle">
+            <img src="/assets/img/articles/2025-05-01_ripple-reportedly-bid-5-billion-for-circle-388da135/preview-15894271e585.webp" alt="Ripple Reportedly Bid $5 Billion for Circle" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Companies</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2025-05-01">May 1, 2025</time>
+          </div>
+          <h2><a href="/articles/2025-05-01_ripple-reportedly-bid-5-billion-for-circle-388da135/">Ripple Reportedly Bid $5 Billion for Circle</a></h2>
+          <p class="news-card__summary">Circle turned down the offer as too low, though Ripple is reportedly still considering an acquisition.</p>
+          <div class="news-card__foot">
+            <span>Bankless</span>
+            <span>Editor · Presence Editorial</span>
+            <a class="digest-topic" href="/topics/ripple/">Ripple</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--companies news-card--with-image" data-source-title="Circle Launching New Payments Network for Banks" data-topics="Payments Networks Circle Cross-border remittances fintech Money transfers Payments network Stablecoins" data-tags="payments networks">
+          <a class="news-card__media" tabindex="-1" href="/articles/2025-04-21_circle-introduces-payments-network-for-banks-8feabcdf/" aria-label="Read Circle Introduces Payments Network for Banks">
+            <img src="/assets/img/articles/2025-04-21_circle-introduces-payments-network-for-banks-8feabcdf/preview-37a33be129ca.webp" alt="Circle Introduces Payments Network for Banks" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Companies</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2025-04-21">April 21, 2025</time>
+          </div>
+          <h2><a href="/articles/2025-04-21_circle-introduces-payments-network-for-banks-8feabcdf/">Circle Introduces Payments Network for Banks</a></h2>
+          <p class="news-card__summary">Circle has unveiled a new product for payments and cross-border remittances.</p>
+          <div class="news-card__foot">
+            <span>Bankless</span>
+            <span>Editor · Zanna Gusatsenko</span>
+            <a class="digest-topic" href="/topics/payments/">Payments</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="The Trade War Arrives" data-topics="Markets Bitcoin treasury Circle IPO Crypto markets SEC nomination Stablecoins Tariffs" data-tags="markets">
+          <a class="news-card__media" tabindex="-1" href="/articles/2025-04-05_trade-war-shocks-markets-as-circle-prepares-for-ipo-4757ca76/" aria-label="Read Trade War Shocks Markets as Circle Prepares for IPO">
+            <img src="/assets/img/articles/2025-04-05_trade-war-shocks-markets-as-circle-prepares-for-ipo-4757ca76/preview-78bceec9c7db.webp" alt="Trade War Shocks Markets as Circle Prepares for IPO" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2025-04-05">April 5, 2025</time>
+          </div>
+          <h2><a href="/articles/2025-04-05_trade-war-shocks-markets-as-circle-prepares-for-ipo-4757ca76/">Trade War Shocks Markets as Circle Prepares for IPO</a></h2>
+          <p class="news-card__summary">Weekly recap: Tariff shock rattles markets, while Circle takes a step toward going public.</p>
+          <div class="news-card__foot">
+            <span>William M. Peaster</span>
+            <span>Editor · Presence Editorial</span>
+            <a class="digest-topic" href="/topics/markets/">Markets</a><span>3 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="First Digital Eyeing Legal Action Following Justin Sun Allegations" data-topics="Exchanges depeg FDUSD First Digital Trust Justin Sun legal action Stablecoins" data-tags="exchanges">
+          <a class="news-card__media" tabindex="-1" href="/articles/2025-04-02_first-digital-considers-legal-action-after-justin-sun-s-allegations-b281024f/" aria-label="Read First Digital Considers Legal Action After Justin Sun’s Allegations">
+            <img src="/assets/img/articles/2025-04-02_first-digital-considers-legal-action-after-justin-sun-s-allegations-b281024f/preview-f3c60eba881d.webp" alt="First Digital Considers Legal Action After Justin Sun’s Allegations" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2025-04-02">April 2, 2025</time>
+          </div>
+          <h2><a href="/articles/2025-04-02_first-digital-considers-legal-action-after-justin-sun-s-allegations-b281024f/">First Digital Considers Legal Action After Justin Sun’s Allegations</a></h2>
+          <p class="news-card__summary">FDUSD fell below its dollar peg after Sun said the exchange was “effectively insolvent.”</p>
+          <div class="news-card__foot">
+            <span>Bankless</span>
+            <span>Editor · Presence Editorial</span>
+            <a class="digest-topic" href="/topics/exchanges/">Exchanges</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--companies news-card--with-image" data-source-title="Stablecoin Giant Circle Files for IPO" data-topics="Exchanges Markets Stablecoins Circle IPO Public markets SEC filing USDC" data-tags="exchanges markets stablecoins">
+          <a class="news-card__media" tabindex="-1" href="/articles/2025-04-01_circle-files-to-go-public-on-the-new-york-stock-exchange-40abb67f/" aria-label="Read Circle Files to Go Public on the New York Stock Exchange">
+            <img src="/assets/img/articles/2025-04-01_circle-files-to-go-public-on-the-new-york-stock-exchange-40abb67f/preview-d9c11b0c0147.webp" alt="Circle Files to Go Public on the New York Stock Exchange" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Companies</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2025-04-01">April 1, 2025</time>
+          </div>
+          <h2><a href="/articles/2025-04-01_circle-files-to-go-public-on-the-new-york-stock-exchange-40abb67f/">Circle Files to Go Public on the New York Stock Exchange</a></h2>
+          <p class="news-card__summary">Stablecoin issuer Circle has filed for an initial public offering (IPO) on the New York Stock Exchange (NYSE), where its shares are expected to trade under the ticker CRCL.</p>
+          <div class="news-card__foot">
+            <span>Bankless</span>
+            <span>Editor · Presence Editorial</span>
+            <a class="digest-topic" href="/topics/exchanges/">Exchanges</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--companies news-card--with-image" data-source-title="Circle Hires IPO Bankers, Could File Next Month: Fortune" data-topics="Markets Stablecoins Circle IPO Cryptocurrency Public markets SPAC merger underwriters USDC" data-tags="markets stablecoins">
+          <a class="news-card__media" tabindex="-1" href="/articles/2025-03-31_circle-taps-ipo-bankers-could-file-next-month-fortune-reports-c7343b63/" aria-label="Read Circle Taps IPO Bankers, Could File Next Month, Fortune Reports">
+            <img src="/assets/img/articles/2025-03-31_circle-taps-ipo-bankers-could-file-next-month-fortune-reports-c7343b63/preview-02a4425a18bd.webp" alt="Circle Taps IPO Bankers, Could File Next Month, Fortune Reports" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Companies</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2025-03-31">March 31, 2025</time>
+          </div>
+          <h2><a href="/articles/2025-03-31_circle-taps-ipo-bankers-could-file-next-month-fortune-reports-c7343b63/">Circle Taps IPO Bankers, Could File Next Month, Fortune Reports</a></h2>
+          <p class="news-card__summary">USDC issuer Circle is moving closer to filing publicly for an initial public offering.</p>
+          <div class="news-card__foot">
+            <span>Bankless</span>
+            <span>Editor · Presence Editorial</span>
+            <a class="digest-topic" href="/topics/markets/">Markets</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Fidelity is Developing its Own Stablecoin: FT" data-topics="Stablecoins Ethereum Tokenization Fidelity Investments Money market funds Tokenized funds U.S. regulation" data-tags="stablecoins ethereum tokenization">
+          <a class="news-card__media" tabindex="-1" href="/articles/2025-03-26_fidelity-reportedly-developing-its-own-stablecoin-ft-reports-340c5977/" aria-label="Read Fidelity Reportedly Developing Its Own Stablecoin, FT Reports">
+            <img src="/assets/img/articles/2025-03-26_fidelity-reportedly-developing-its-own-stablecoin-ft-reports-340c5977/preview-49f74bf89d46.webp" alt="Fidelity Reportedly Developing Its Own Stablecoin, FT Reports" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2025-03-26">March 26, 2025</time>
+          </div>
+          <h2><a href="/articles/2025-03-26_fidelity-reportedly-developing-its-own-stablecoin-ft-reports-340c5977/">Fidelity Reportedly Developing Its Own Stablecoin, FT Reports</a></h2>
+          <p class="news-card__summary">The investment firm is expected to use the stablecoin in an Ethereum-based tokenized money market fund.</p>
+          <div class="news-card__foot">
+            <span>Bankless</span>
+            <span>Editor · Adrian Keller</span>
+            <a class="digest-topic" href="/topics/stablecoins/">Stablecoins</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Moving Money Privately with Fluidkey" data-topics="Base fiat on-ramps Fluidkey onchain privacy Stealth addresses USDC transfers" data-tags="">
+          <a class="news-card__media" tabindex="-1" href="/articles/2025-03-04_moving-funds-privately-with-fluidkey-aae955f7/" aria-label="Read Moving Funds Privately with Fluidkey">
+            <img src="/assets/img/articles/2025-03-04_moving-funds-privately-with-fluidkey-aae955f7/preview-115e5da2de2b.webp" alt="Moving Funds Privately with Fluidkey" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">GUIDE</span>
+            <time class="news-card__date" datetime="2025-03-04">March 4, 2025</time>
+          </div>
+          <h2><a href="/articles/2025-03-04_moving-funds-privately-with-fluidkey-aae955f7/">Moving Funds Privately with Fluidkey</a></h2>
+          <p class="news-card__summary">Fluidkey, a privacy app on Base, has introduced support for convenient fiat on- and off-ramps.</p>
+          <div class="news-card__foot">
+            <span>William M. Peaster</span>
+            <span>Editor · Zanna Gusatsenko</span>
+            <span>3 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Circle Donates $1M in USDC to Trump’s Inaugural Committee" data-topics="Stablecoins Coinbase Ripple Circle Crypto industry Fairshake PAC Trump inaugural committee USDC donation" data-tags="stablecoins coinbase ripple">
+          <a class="news-card__media" tabindex="-1" href="/articles/2025-01-09_circle-gives-1-million-in-usdc-to-trump-inaugural-committee-fea60cca/" aria-label="Read Circle Gives $1 Million in USDC to Trump Inaugural Committee">
+            <img src="/assets/img/articles/2025-01-09_circle-gives-1-million-in-usdc-to-trump-inaugural-committee-fea60cca/preview-ac99c78a7b86.webp" alt="Circle Gives $1 Million in USDC to Trump Inaugural Committee" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2025-01-09">January 9, 2025</time>
+          </div>
+          <h2><a href="/articles/2025-01-09_circle-gives-1-million-in-usdc-to-trump-inaugural-committee-fea60cca/">Circle Gives $1 Million in USDC to Trump Inaugural Committee</a></h2>
+          <p class="news-card__summary">Circle, the stablecoin issuer, has joined Ripple and Coinbase in donating to the committee.</p>
+          <div class="news-card__foot">
+            <span>Kazu Umemoto</span>
+            <span>Editor · Presence Editorial</span>
+            <a class="digest-topic" href="/topics/stablecoins/">Stablecoins</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Tether Faces Market Cap Drop Amid MiCA Hurdles" data-topics="Tether Markets Stablecoins Exchanges European regulation Market capitalization MiCA USDT" data-tags="tether markets stablecoins exchanges">
+          <a class="news-card__media" tabindex="-1" href="/articles/2025-01-02_tether-s-market-cap-falls-amid-mica-hurdles-270bfe4f/" aria-label="Read Tether’s Market Cap Falls Amid MiCA Hurdles">
+            <img src="/assets/img/articles/2025-01-02_tether-s-market-cap-falls-amid-mica-hurdles-270bfe4f/preview-e0cca9eeddd0.webp" alt="Tether’s Market Cap Falls Amid MiCA Hurdles" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2025-01-02">January 2, 2025</time>
+          </div>
+          <h2><a href="/articles/2025-01-02_tether-s-market-cap-falls-amid-mica-hurdles-270bfe4f/">Tether’s Market Cap Falls Amid MiCA Hurdles</a></h2>
+          <p class="news-card__summary">Delistings by European exchanges weighed on USDT’s market capitalization, although most trading volume continues to come from Asia.</p>
+          <div class="news-card__foot">
+            <span>David Christopher</span>
+            <span>Editor · Adrian Keller</span>
+            <a class="digest-topic" href="/topics/tether/">Tether</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Circle and Binance Partner to Boost USDC Adoption" data-topics="Binance Stablecoins Circle crypto adoption USDC" data-tags="binance stablecoins">
+          <a class="news-card__media" tabindex="-1" href="/articles/2024-12-11_circle-and-binance-join-forces-to-expand-usdc-adoption-72e83de5/" aria-label="Read Circle and Binance Join Forces to Expand USDC Adoption">
+            <img src="/assets/img/articles/2024-12-11_circle-and-binance-join-forces-to-expand-usdc-adoption-72e83de5/preview-4d949e1936e1.webp" alt="Circle and Binance Join Forces to Expand USDC Adoption" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2024-12-11">December 11, 2024</time>
+          </div>
+          <h2><a href="/articles/2024-12-11_circle-and-binance-join-forces-to-expand-usdc-adoption-72e83de5/">Circle and Binance Join Forces to Expand USDC Adoption</a></h2>
+          <p class="news-card__summary">The partnership gives USDC a significant vote of confidence.</p>
+          <div class="news-card__foot">
+            <span>Kazu Umemoto</span>
+            <span>Editor · Presence Editorial</span>
+            <a class="digest-topic" href="/topics/stablecoins/">Stablecoins</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Ripple’s RLUSD Gains Regulatory Approval" data-topics="Ripple Policy Stablecoins Ethereum NYDFS regulation RLUSD" data-tags="ripple policy stablecoins">
+          <a class="news-card__media" tabindex="-1" href="/articles/2024-12-11_ripple-s-rlusd-wins-regulatory-approval-f8f9b65f/" aria-label="Read Ripple’s RLUSD Wins Regulatory Approval">
+            <img src="/assets/img/articles/2024-12-11_ripple-s-rlusd-wins-regulatory-approval-f8f9b65f/preview-01b552aa7230.webp" alt="Ripple’s RLUSD Wins Regulatory Approval" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2024-12-11">December 11, 2024</time>
+          </div>
+          <h2><a href="/articles/2024-12-11_ripple-s-rlusd-wins-regulatory-approval-f8f9b65f/">Ripple’s RLUSD Wins Regulatory Approval</a></h2>
+          <p class="news-card__summary">Ripple’s stablecoin has received clearance from New York’s leading financial regulator.</p>
+          <div class="news-card__foot">
+            <span>Kazu Umemoto</span>
+            <span>Editor · Adrian Keller</span>
+            <a class="digest-topic" href="/topics/ripple/">Ripple</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="How to Earn on Stablecoins with Fluid Lending" data-topics="Stablecoins DeFi Ethereum Fluid Stablecoin lending wallets Yield" data-tags="stablecoins">
+          <a class="news-card__media" tabindex="-1" href="/articles/2024-12-09_how-to-earn-yield-on-stablecoins-through-fluid-lending-69efef29/" aria-label="Read How to Earn Yield on Stablecoins Through Fluid Lending">
+            <img src="/assets/img/articles/2024-12-09_how-to-earn-yield-on-stablecoins-through-fluid-lending-69efef29/preview-44d73e0f6f91.webp" alt="How to Earn Yield on Stablecoins Through Fluid Lending" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">GUIDE</span>
+            <time class="news-card__date" datetime="2024-12-09">December 9, 2024</time>
+          </div>
+          <h2><a href="/articles/2024-12-09_how-to-earn-yield-on-stablecoins-through-fluid-lending-69efef29/">How to Earn Yield on Stablecoins Through Fluid Lending</a></h2>
+          <p class="news-card__summary">Instadapp’s Fluid protocol offers opportunities to earn yield by lending stablecoins.</p>
+          <div class="news-card__foot">
+            <span>William M. Peaster</span>
+            <span>Editor · Ren Wu</span>
+            <a class="digest-topic" href="/topics/stablecoins/">Stablecoins</a><span>2 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Coinbase Adds Apple Pay Onramping Support" data-topics="Coinbase Apple Pay Coinbase Onramp Fiat-to-crypto KYC USDC" data-tags="coinbase">
+          <a class="news-card__media" tabindex="-1" href="/articles/2024-12-02_coinbase-adds-apple-pay-as-an-onramp-option-636677d5/" aria-label="Read Coinbase Adds Apple Pay as an Onramp Option">
+            <img src="/assets/img/articles/2024-12-02_coinbase-adds-apple-pay-as-an-onramp-option-636677d5/preview-c47c091fb32b.webp" alt="Coinbase Adds Apple Pay as an Onramp Option" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2024-12-02">December 2, 2024</time>
+          </div>
+          <h2><a href="/articles/2024-12-02_coinbase-adds-apple-pay-as-an-onramp-option-636677d5/">Coinbase Adds Apple Pay as an Onramp Option</a></h2>
+          <p class="news-card__summary">Coinbase is expanding its fiat onramp options.</p>
+          <div class="news-card__foot">
+            <span>Kazu Umemoto</span>
+            <span>Editor · Presence Editorial</span>
+            <a class="digest-topic" href="/topics/coinbase/">Coinbase</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="How Ethena Fee Switch Could Shake Up DeFi" data-topics="DeFi DeFi yields Ethena fee switches funding rates Stablecoins token incentives" data-tags="defi">
+          <a class="news-card__media" tabindex="-1" href="/articles/2024-11-14_how-ethena-s-fee-switch-could-reshape-defi-083f9dc3/" aria-label="Read How Ethena’s Fee Switch Could Reshape DeFi">
+            <img src="/assets/img/articles/2024-11-14_how-ethena-s-fee-switch-could-reshape-defi-083f9dc3/preview-0550d2a433ef.webp" alt="How Ethena’s Fee Switch Could Reshape DeFi" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">ANALYSIS</span>
+            <time class="news-card__date" datetime="2024-11-14">November 14, 2024</time>
+          </div>
+          <h2><a href="/articles/2024-11-14_how-ethena-s-fee-switch-could-reshape-defi-083f9dc3/">How Ethena’s Fee Switch Could Reshape DeFi</a></h2>
+          <p class="news-card__summary">Crypto investors are increasingly looking to activate fee switches for prominent tokens such as ENA.</p>
+          <div class="news-card__foot">
+            <span>Kazu Umemoto</span>
+            <span>Editor · Ren Wu</span>
+            <a class="digest-topic" href="/topics/defi/">DeFi</a><span>4 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="EU Regulators Force Coinbase Removal of &#x27;Non-Compliant&#x27; Stablecoins" data-topics="Coinbase Stablecoins Tether Policy EU crypto regulation MiCA regulation Tether USDT" data-tags="coinbase stablecoins tether policy">
+          <a class="news-card__media" tabindex="-1" href="/articles/2024-10-04_eu-rules-prompt-coinbase-to-remove-stablecoins-that-do-not-comply-with-mica-ff748bae/" aria-label="Read EU Rules Prompt Coinbase to Remove Stablecoins That Do Not Comply With MiCA">
+            <img src="/assets/img/articles/2024-10-04_eu-rules-prompt-coinbase-to-remove-stablecoins-that-do-not-comply-with-mica-ff748bae/preview-c0486081a96b.webp" alt="EU Rules Prompt Coinbase to Remove Stablecoins That Do Not Comply With MiCA" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2024-10-04">October 4, 2024</time>
+          </div>
+          <h2><a href="/articles/2024-10-04_eu-rules-prompt-coinbase-to-remove-stablecoins-that-do-not-comply-with-mica-ff748bae/">EU Rules Prompt Coinbase to Remove Stablecoins That Do Not Comply With MiCA</a></h2>
+          <p class="news-card__summary">Tether’s USDT could soon be delisted by Coinbase as the EU’s Markets in Crypto-Assets Regulation (MiCA) takes full effect.</p>
+          <div class="news-card__foot">
+            <span>David Christopher</span>
+            <span>Editor · Adrian Keller</span>
+            <a class="digest-topic" href="/topics/stablecoins/">Stablecoins</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Visa Launching Tokenized Asset Platform for Banks" data-topics="Tokenization banking CBDCs Ethereum Stablecoins tokenization Visa" data-tags="tokenization">
+          <a class="news-card__media" tabindex="-1" href="/articles/2024-09-25_visa-to-launch-tokenized-asset-platform-for-banks-3f01fb63/" aria-label="Read Visa to Launch Tokenized Asset Platform for Banks">
+            <img src="/assets/img/articles/2024-09-25_visa-to-launch-tokenized-asset-platform-for-banks-3f01fb63/preview-8217db6e2eda.webp" alt="Visa to Launch Tokenized Asset Platform for Banks" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2024-09-25">September 25, 2024</time>
+          </div>
+          <h2><a href="/articles/2024-09-25_visa-to-launch-tokenized-asset-platform-for-banks-3f01fb63/">Visa to Launch Tokenized Asset Platform for Banks</a></h2>
+          <p class="news-card__summary">Visa’s Tokenized Asset Platform will enable banks to issue fiat-backed tokens using smart contracts.</p>
+          <div class="news-card__foot">
+            <span>David Christopher</span>
+            <span>Editor · Brandon Christophe Porter</span>
+            <a class="digest-topic" href="/topics/tokenization/">Tokenization</a><span>2 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Robinhood Brings Solana Support to its Wallet" data-topics="Solana Exchanges Robinhood Wallet SEC SOL trading Spot SOL ETFs USDC transfers" data-tags="solana exchanges">
+          <a class="news-card__media" tabindex="-1" href="/articles/2024-08-27_robinhood-adds-solana-support-to-its-wallet-43110b8c/" aria-label="Read Robinhood Adds Solana Support to Its Wallet">
+            <img src="/assets/img/articles/2024-08-27_robinhood-adds-solana-support-to-its-wallet-43110b8c/preview-04734ec111e5.webp" alt="Robinhood Adds Solana Support to Its Wallet" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2024-08-27">August 27, 2024</time>
+          </div>
+          <h2><a href="/articles/2024-08-27_robinhood-adds-solana-support-to-its-wallet-43110b8c/">Robinhood Adds Solana Support to Its Wallet</a></h2>
+          <p class="news-card__summary">Robinhood users still cannot buy SOL on the exchange, but they can send it through the Robinhood Wallet app.</p>
+          <div class="news-card__foot">
+            <span>Jack Inabinet</span>
+            <span>Editor · Presence Editorial</span>
+            <a class="digest-topic" href="/topics/solana/">Solana</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="New Apple Feature Will Enable Tap-to-Pay Crypto Payments" data-topics="Stablecoins Apple NFC access Crypto payments mobile payments USDC" data-tags="stablecoins">
+          <a class="news-card__media" tabindex="-1" href="/articles/2024-08-14_apple-s-new-feature-could-enable-tap-to-pay-crypto-transactions-5f5defd2/" aria-label="Read Apple’s New Feature Could Enable Tap-to-Pay Crypto Transactions">
+            <img src="/assets/img/articles/2024-08-14_apple-s-new-feature-could-enable-tap-to-pay-crypto-transactions-5f5defd2/preview-f511ef61f478.webp" alt="Apple’s New Feature Could Enable Tap-to-Pay Crypto Transactions" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2024-08-14">August 14, 2024</time>
+          </div>
+          <h2><a href="/articles/2024-08-14_apple-s-new-feature-could-enable-tap-to-pay-crypto-transactions-5f5defd2/">Apple’s New Feature Could Enable Tap-to-Pay Crypto Transactions</a></h2>
+          <p class="news-card__summary">Soon, iPhone users may be able to pay with USDC through their device’s NFC features.</p>
+          <div class="news-card__foot">
+            <span>Jack Inabinet</span>
+            <span>Editor · Zanna Gusatsenko</span>
+            <a class="digest-topic" href="/topics/stablecoins/">Stablecoins</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Ripple Begins Testing RLUSD Stablecoin on Ethereum &amp; XRP" data-topics="Ethereum XRP Ripple Stablecoins Policy Regulatory approval RLUSD XRP Ledger" data-tags="ethereum xrp ripple stablecoins policy">
+          <a class="news-card__media" tabindex="-1" href="/articles/2024-08-09_ripple-begins-testing-its-rlusd-stablecoin-on-ethereum-and-xrp-ledger-bcf9fdd9/" aria-label="Read Ripple Begins Testing Its RLUSD Stablecoin on Ethereum and XRP Ledger">
+            <img src="/assets/img/articles/2024-08-09_ripple-begins-testing-its-rlusd-stablecoin-on-ethereum-and-xrp-ledger-bcf9fdd9/preview-a040d00af313.webp" alt="Ripple Begins Testing Its RLUSD Stablecoin on Ethereum and XRP Ledger" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2024-08-09">August 9, 2024</time>
+          </div>
+          <h2><a href="/articles/2024-08-09_ripple-begins-testing-its-rlusd-stablecoin-on-ethereum-and-xrp-ledger-bcf9fdd9/">Ripple Begins Testing Its RLUSD Stablecoin on Ethereum and XRP Ledger</a></h2>
+          <p class="news-card__summary">After resolving its lawsuit with the SEC, Ripple has begun beta testing its Ripple USD stablecoin.</p>
+          <div class="news-card__foot">
+            <span>David Christopher</span>
+            <span>Editor · Presence Editorial</span>
+            <a class="digest-topic" href="/topics/ethereum/">Ethereum</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="L2 Tokens Get Rekt" data-topics="Bitcoin crypto banking Layer 2 tokens MiCA regulation Mt. Gox repayments Restaking" data-tags="">
+          <a class="news-card__media" tabindex="-1" href="/articles/2024-07-06_l2-tokens-face-a-reckoning-2d17b3dc/" aria-label="Read L2 Tokens Face a Reckoning">
+            <img src="/assets/img/articles/2024-07-06_l2-tokens-face-a-reckoning-2d17b3dc/preview-67f73e8d880b.webp" alt="L2 Tokens Face a Reckoning" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2024-07-06">July 6, 2024</time>
+          </div>
+          <h2><a href="/articles/2024-07-06_l2-tokens-face-a-reckoning-2d17b3dc/">L2 Tokens Face a Reckoning</a></h2>
+          <p class="news-card__summary">Weekly recap: L2 tokens slump as Mt. Gox creditors prepare for repayment</p>
+          <div class="news-card__foot">
+            <span>Bankless</span>
+            <span>Editor · Adrian Keller</span>
+            <span>2 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Circle Gets MiCA Stablecoin Issuer License" data-topics="Stablecoins Policy Circle European crypto regulation MiCA regulation Tether USDC" data-tags="stablecoins policy">
+          <a class="news-card__media" tabindex="-1" href="/articles/2024-07-01_circle-secures-mica-license-to-issue-stablecoins-136cc129/" aria-label="Read Circle Secures MiCA License to Issue Stablecoins">
+            <img src="/assets/img/articles/2024-07-01_circle-secures-mica-license-to-issue-stablecoins-136cc129/preview-18a070b57dd7.webp" alt="Circle Secures MiCA License to Issue Stablecoins" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2024-07-01">July 1, 2024</time>
+          </div>
+          <h2><a href="/articles/2024-07-01_circle-secures-mica-license-to-issue-stablecoins-136cc129/">Circle Secures MiCA License to Issue Stablecoins</a></h2>
+          <p class="news-card__summary">Circle will issue USDC and EURC in compliance with Europe’s new regulatory framework.</p>
+          <div class="news-card__foot">
+            <span>David Christopher</span>
+            <span>Editor · Adrian Keller</span>
+            <a class="digest-topic" href="/topics/stablecoins/">Stablecoins</a><span>2 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Coinbase Partners with Stripe" data-topics="Coinbase Payments Base Crypto payments Fiat-to-crypto Stripe USDC" data-tags="coinbase payments">
+          <a class="news-card__media" tabindex="-1" href="/articles/2024-06-28_coinbase-and-stripe-form-crypto-payments-partnership-d6c51d10/" aria-label="Read Coinbase and Stripe Form Crypto Payments Partnership">
+            <img src="/assets/img/articles/2024-06-28_coinbase-and-stripe-form-crypto-payments-partnership-d6c51d10/preview-09ddbdf27a44.webp" alt="Coinbase and Stripe Form Crypto Payments Partnership" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2024-06-28">June 28, 2024</time>
+          </div>
+          <h2><a href="/articles/2024-06-28_coinbase-and-stripe-form-crypto-payments-partnership-d6c51d10/">Coinbase and Stripe Form Crypto Payments Partnership</a></h2>
+          <p class="news-card__summary">The deal brings Base support to Stripe and Stripe support to Coinbase Wallet.</p>
+          <div class="news-card__foot">
+            <span>David Christopher</span>
+            <span>Editor · Zanna Gusatsenko</span>
+            <a class="digest-topic" href="/topics/payments/">Payments</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Game Developer Animoca Reportedly Eyeing Overseas IPO" data-topics="Markets Software Animoca Brands crypto gaming Hong Kong IPO Middle East Private-market valuations" data-tags="markets software">
+          <a class="news-card__media" tabindex="-1" href="/articles/2024-06-26_animoca-brands-reportedly-weighs-overseas-ipo-f67b53ca/" aria-label="Read Animoca Brands Reportedly Weighs Overseas IPO">
+            <img src="/assets/img/articles/2024-06-26_animoca-brands-reportedly-weighs-overseas-ipo-f67b53ca/preview-4f6336faa7a6.webp" alt="Animoca Brands Reportedly Weighs Overseas IPO" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2024-06-26">June 26, 2024</time>
+          </div>
+          <h2><a href="/articles/2024-06-26_animoca-brands-reportedly-weighs-overseas-ipo-f67b53ca/">Animoca Brands Reportedly Weighs Overseas IPO</a></h2>
+          <p class="news-card__summary">The game developer could go public as early as 2025, potentially in Hong Kong or the Middle East.</p>
+          <div class="news-card__foot">
+            <span>David Christopher</span>
+            <span>Editor · Brandon Christophe Porter</span>
+            <a class="digest-topic" href="/topics/markets/">Markets</a><span>2 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="The Bull Market is Back" data-topics="Markets Ethereum Bitcoin ETFs Circle IPO Crypto market rally Ethereum ETFs Polygon Stablecoin regulation" data-tags="markets ethereum">
+          <a class="news-card__media" tabindex="-1" href="/articles/2023-11-11_the-bull-market-is-back-9522d756/" aria-label="Read The Bull Market Is Back">
+            <img src="/assets/img/articles/2023-11-11_the-bull-market-is-back-9522d756/preview-f9744cc3efd3.webp" alt="The Bull Market Is Back" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2023-11-11">November 11, 2023</time>
+          </div>
+          <h2><a href="/articles/2023-11-11_the-bull-market-is-back-9522d756/">The Bull Market Is Back</a></h2>
+          <p class="news-card__summary">Weekly recap: Tokens rally as ETH approaches its institutional moment</p>
+          <div class="news-card__foot">
+            <span>Bankless</span>
+            <span>Editor · Adrian Keller</span>
+            <a class="digest-topic" href="/topics/markets/">Markets</a><span>3 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="A Magic Bullet for DeFi UX" data-topics="DeFi Cross-chain swaps Intents MEV Solvers User experience" data-tags="defi">
+          <a class="news-card__media" tabindex="-1" href="/articles/2023-11-07_a-simpler-path-to-better-defi-ux-9b3d0a9a/" aria-label="Read A Simpler Path to Better DeFi UX">
+            <img src="/assets/img/articles/2023-11-07_a-simpler-path-to-better-defi-ux-9b3d0a9a/preview-280e2dc52056.webp" alt="A Simpler Path to Better DeFi UX" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">ANALYSIS</span>
+            <time class="news-card__date" datetime="2023-11-07">November 7, 2023</time>
+          </div>
+          <h2><a href="/articles/2023-11-07_a-simpler-path-to-better-defi-ux-9b3d0a9a/">A Simpler Path to Better DeFi UX</a></h2>
+          <p class="news-card__summary">DeFi’s user experience remains difficult, but intent-based systems could make it easier to use.</p>
+          <div class="news-card__foot">
+            <span>Bankless</span>
+            <span>Editor · Ren Wu</span>
+            <a class="digest-topic" href="/topics/defi/">DeFi</a><span>3 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="The Bankless Guide to Circle USDC" data-topics="Stablecoins central bank digital currencies crypto exchanges DeFi Stablecoin risks USDC" data-tags="stablecoins">
+          <a class="news-card__media" tabindex="-1" href="/articles/2023-07-21_a-guide-to-circle-s-usdc-93e7c238/" aria-label="Read A Guide to Circle’s USDC">
+            <img src="/assets/img/articles/2023-07-21_a-guide-to-circle-s-usdc-93e7c238/preview-8038283199a3.webp" alt="A Guide to Circle’s USDC" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">GUIDE</span>
+            <time class="news-card__date" datetime="2023-07-21">July 21, 2023</time>
+          </div>
+          <h2><a href="/articles/2023-07-21_a-guide-to-circle-s-usdc-93e7c238/">A Guide to Circle’s USDC</a></h2>
+          <p class="news-card__summary">Updated September 2023</p>
+          <div class="news-card__foot">
+            <span>Bankless</span>
+            <span>Editor · Ren Wu</span>
+            <a class="digest-topic" href="/topics/stablecoins/">Stablecoins</a><span>3 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="The New Stablecoin" data-topics="Stablecoins DeFi Aave GHO Curve crvUSD DeFi credit DeFi stablecoins Governance incentives Stablecoin liquidity" data-tags="stablecoins defi">
+          <a class="news-card__media" tabindex="-1" href="/articles/2023-03-01_the-new-stablecoin-5489040c/" aria-label="Read The New Stablecoin">
+            <img src="/assets/img/articles/2023-03-01_the-new-stablecoin-5489040c/preview-5b43d442d3f6.webp" alt="The New Stablecoin" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">ANALYSIS</span>
+            <time class="news-card__date" datetime="2023-03-01">March 1, 2023</time>
+          </div>
+          <h2><a href="/articles/2023-03-01_the-new-stablecoin-5489040c/">The New Stablecoin</a></h2>
+          <p class="news-card__summary">App-specific stablecoins could provide DeFi with a new source of growth and revenue.</p>
+          <div class="news-card__foot">
+            <span>Ben Giove</span>
+            <span>Editor · Ren Wu</span>
+            <a class="digest-topic" href="/topics/stablecoins/">Stablecoins</a><span>7 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Why DAOs need to diversify" data-topics="Governance DAO governance DAO treasury management DeFi lending Stablecoins token sales Treasury diversification" data-tags="governance">
+          <a class="news-card__media" tabindex="-1" href="/articles/2022-02-09_why-daos-need-to-diversify-their-treasuries-60dee435/" aria-label="Read Why DAOs need to diversify their treasuries">
+            <img src="/assets/img/articles/2022-02-09_why-daos-need-to-diversify-their-treasuries-60dee435/preview-a7cd3a7491da.webp" alt="Why DAOs need to diversify their treasuries" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">ANALYSIS</span>
+            <time class="news-card__date" datetime="2022-02-09">February 9, 2022</time>
+          </div>
+          <h2><a href="/articles/2022-02-09_why-daos-need-to-diversify-their-treasuries-60dee435/">Why DAOs need to diversify their treasuries</a></h2>
+          <p class="news-card__summary">DAO treasuries are worth billions .</p>
+          <div class="news-card__foot">
+            <span>Bankless</span>
+            <span>Editor · Ren Wu</span>
+            <a class="digest-topic" href="/topics/governance/">Governance</a><span>9 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="How to Appraise NFTs on Upshot" data-topics="NFTs Crowdsourced appraisals DeFi NFT infrastructure NFT valuation Peer prediction Upshot" data-tags="nfts">
+          <a class="news-card__media" tabindex="-1" href="/articles/2021-05-11_how-to-appraise-nfts-on-upshot-04ba5597/" aria-label="Read How to Appraise NFTs on Upshot">
+            <img src="/assets/img/articles/2021-05-11_how-to-appraise-nfts-on-upshot-04ba5597/preview-304e4adf2261.webp" alt="How to Appraise NFTs on Upshot" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">GUIDE</span>
+            <time class="news-card__date" datetime="2021-05-11">May 11, 2021</time>
+          </div>
+          <h2><a href="/articles/2021-05-11_how-to-appraise-nfts-on-upshot-04ba5597/">How to Appraise NFTs on Upshot</a></h2>
+          <p class="news-card__summary">Upshot CEO Nick Emmons outlines how people can earn rewards for appraising NFTs.</p>
+          <div class="news-card__foot">
+            <span>Bankless &amp; Nick Emmons</span>
+            <span>Editor · Ren Wu</span>
+            <a class="digest-topic" href="/topics/nfts/">NFTs</a><span>4 min read</span>
           </div>
         </article>
     </div>
@@ -237,8 +1856,8 @@
   </div>
 </footer>
 
-<script src="/assets/js/search-terms.js?v=1abf871ed623ef23"></script>
-<script src="/assets/js/site.js?v=95003f9db7ef3c12"></script>
-<script src="/assets/js/news.js?v=f8619a59797c4a9b"></script>
+<script src="/assets/js/search-terms.js?v=be38342d702f579b"></script>
+<script src="/assets/js/site.js?v=78979fa2d6bf5b0a"></script>
+<script src="/assets/js/news.js?v=b1c8d110ce274470"></script>
 </body>
 </html>

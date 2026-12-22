@@ -10,7 +10,7 @@
 <link rel="icon" href="/assets/img/presence-icon.png" type="image/png">
 <script src="/assets/js/theme.js?v=6e6d87c6d2ac2486"></script>
 <link rel="stylesheet" href="/assets/css/fonts.css?v=cada80bc581fd7fe">
-<link rel="stylesheet" href="/assets/css/site.css?v=1678e60aae3a89db">
+<link rel="stylesheet" href="/assets/css/site.css?v=38af5cf964d57785">
 <template data-presence-slot="SEO:START"></template>
 <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -128,10 +128,31 @@
   </header>
   <section class="project-coverage" aria-labelledby="project-heading">
     <div class="project-tools">
-      <h2 id="project-heading">Related articles <span>2</span></h2>
-
+      <h2 id="project-heading">Related articles <span>12</span></h2>
+      <div class="project-filter">
+        <label class="visually-hidden" for="news-search">Search articles about Fidelity</label>
+        <input type="search" id="news-search" data-news-search autocomplete="off" placeholder="Search these articles">
+        <span class="visually-hidden" data-news-results aria-live="polite"></span>
+      </div>
     </div>
     <div class="news-grid is-filtered" id="news-grid">
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Fidelity Files for a Spot Chainlink ETF" data-topics="Markets Chainlink Digital asset regulation ETF filings Fidelity Spot crypto ETFs" data-tags="markets">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-11-25_fidelity-seeks-approval-for-a-spot-chainlink-etf-58aef49b/" aria-label="Read Fidelity Seeks Approval for a Spot Chainlink ETF">
+            <img src="/assets/img/articles/2026-11-25_fidelity-seeks-approval-for-a-spot-chainlink-etf-58aef49b/preview-79dcded996bc.webp" alt="Fidelity Seeks Approval for a Spot Chainlink ETF" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2026-11-25">November 25, 2026</time>
+          </div>
+          <h2><a href="/articles/2026-11-25_fidelity-seeks-approval-for-a-spot-chainlink-etf-58aef49b/">Fidelity Seeks Approval for a Spot Chainlink ETF</a></h2>
+          <p class="news-card__summary">The proposed FLNK fund would hold LINK directly, forgo staking, and trade on Nasdaq.</p>
+          <div class="news-card__foot">
+            <span>William M. Peaster</span>
+            <span>Editor · Adrian Keller</span>
+            <a class="digest-topic" href="/topics/markets/">Markets</a><span>2 min read</span>
+          </div>
+        </article>
         <article class="news-card news-card--crypto news-card--with-image" data-topics="Bitcoin Markets BlackRock" data-tags="bitcoin markets blackrock">
           <a class="news-card__media" tabindex="-1" href="/articles/2026-11-13_jane-street-swaps-bitcoin-etfs-as-holdings-surge-9557fa6b6a/" aria-label="Read Jane Street Swaps Bitcoin ETFs as Holdings Surge">
             <img src="/assets/img/articles/2026-11-13_jane-street-swaps-bitcoin-etfs-as-holdings-surge-9557fa6b6a/preview-fbcff26aa934.webp" alt="Colored spheres roll along parallel tracks, changing direction as they fall." width="1280" height="720" decoding="async" loading="lazy">
@@ -162,6 +183,159 @@
           <div class="news-card__foot">
             <span>Presence Editorial</span>
             <a class="digest-topic" href="/topics/bitcoin/">Bitcoin</a><span>4 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Spot ETH ETFs See First-Ever $1B Day of Net Inflows" data-topics="Ethereum Markets BlackRock Bitcoin ETFs ETF inflows Ether price Fidelity spot Ether ETFs" data-tags="ethereum markets blackrock">
+          <a class="news-card__media" tabindex="-1" href="/articles/2025-08-12_spot-ether-etfs-record-first-ever-1b-net-inflow-day-4114ec69/" aria-label="Read Spot Ether ETFs Record First-Ever $1B Net-Inflow Day">
+            <img src="/assets/img/articles/2025-08-12_spot-ether-etfs-record-first-ever-1b-net-inflow-day-4114ec69/preview-77d0f034975e.webp" alt="Spot Ether ETFs Record First-Ever $1B Net-Inflow Day" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2025-08-12">August 12, 2025</time>
+          </div>
+          <h2><a href="/articles/2025-08-12_spot-ether-etfs-record-first-ever-1b-net-inflow-day-4114ec69/">Spot Ether ETFs Record First-Ever $1B Net-Inflow Day</a></h2>
+          <p class="news-card__summary">BlackRock and Fidelity funds led the surge, pushing cumulative net inflows above $10 billion.</p>
+          <div class="news-card__foot">
+            <span>Bankless</span>
+            <span>Editor · Presence Editorial</span>
+            <a class="digest-topic" href="/topics/ethereum/">Ethereum</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="BlackRock’s ETH ETF Hits $10 Billion" data-topics="Ethereum BlackRock Markets DeFi ETF inflows ETH staking Ethereum ETFs Institutional investment" data-tags="ethereum blackrock markets">
+          <a class="news-card__media" tabindex="-1" href="/articles/2025-07-24_blackrock-s-eth-etf-surpasses-10-billion-f4e87daf/" aria-label="Read BlackRock’s ETH ETF Surpasses $10 Billion">
+            <img src="/assets/img/articles/2025-07-24_blackrock-s-eth-etf-surpasses-10-billion-f4e87daf/preview-7dd76e4347bc.webp" alt="BlackRock’s ETH ETF Surpasses $10 Billion" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2025-07-24">July 24, 2025</time>
+          </div>
+          <h2><a href="/articles/2025-07-24_blackrock-s-eth-etf-surpasses-10-billion-f4e87daf/">BlackRock’s ETH ETF Surpasses $10 Billion</a></h2>
+          <p class="news-card__summary">Institutional interest in ETH is accelerating adoption of Ethereum ETFs.</p>
+          <div class="news-card__foot">
+            <span>Bankless</span>
+            <span>Editor · Ren Wu</span>
+            <a class="digest-topic" href="/topics/ethereum/">Ethereum</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Top Market Maker Citadel to Enter Crypto: Bloomberg" data-topics="Markets Exchanges Policy Citadel Securities crypto market making Institutional crypto trading Market liquidity U.S. regulation" data-tags="markets exchanges policy">
+          <a class="news-card__media" tabindex="-1" href="/articles/2025-02-24_citadel-securities-plans-crypto-market-making-entry-bloomberg-reports-db2f78fb/" aria-label="Read Citadel Securities Plans Crypto Market-Making Entry, Bloomberg Reports">
+            <img src="/assets/img/articles/2025-02-24_citadel-securities-plans-crypto-market-making-entry-bloomberg-reports-db2f78fb/preview-cb36f6f827f3.webp" alt="Citadel Securities Plans Crypto Market-Making Entry, Bloomberg Reports" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2025-02-24">February 24, 2025</time>
+          </div>
+          <h2><a href="/articles/2025-02-24_citadel-securities-plans-crypto-market-making-entry-bloomberg-reports-db2f78fb/">Citadel Securities Plans Crypto Market-Making Entry, Bloomberg Reports</a></h2>
+          <p class="news-card__summary">The firm aims to provide liquidity on major exchanges by building teams overseas, amid expectations of a more favorable regulatory climate under Trump.</p>
+          <div class="news-card__foot">
+            <span>Bankless</span>
+            <span>Editor · Adrian Keller</span>
+            <a class="digest-topic" href="/topics/markets/">Markets</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Bitcoin ETFs See First Outflows in Days as BTC Pulls Back" data-topics="Bitcoin Markets Bitcoin ETFs ETF flows Institutional investment market sentiment" data-tags="bitcoin markets">
+          <a class="news-card__media" tabindex="-1" href="/articles/2024-11-26_bitcoin-etfs-record-first-outflows-in-days-as-btc-retreats-6de36756/" aria-label="Read Bitcoin ETFs Record First Outflows in Days as BTC Retreats">
+            <img src="/assets/img/articles/2024-11-26_bitcoin-etfs-record-first-outflows-in-days-as-btc-retreats-6de36756/preview-b01b01bf5bd7.webp" alt="Bitcoin ETFs Record First Outflows in Days as BTC Retreats" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2024-11-26">November 26, 2024</time>
+          </div>
+          <h2><a href="/articles/2024-11-26_bitcoin-etfs-record-first-outflows-in-days-as-btc-retreats-6de36756/">Bitcoin ETFs Record First Outflows in Days as BTC Retreats</a></h2>
+          <p class="news-card__summary">After a surge of inflows, U.S. spot Bitcoin ETFs recorded $438 million in outflows on November 25.</p>
+          <div class="news-card__foot">
+            <span>Kazu Umemoto</span>
+            <span>Editor · Presence Editorial</span>
+            <a class="digest-topic" href="/topics/bitcoin/">Bitcoin</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Morgan Stanley Advisors Soon Can Offer BTC ETFs to Clients" data-topics="Bitcoin Markets Bitcoin ETFs Client eligibility Financial advisors Institutional adoption Morgan Stanley" data-tags="bitcoin markets">
+          <a class="news-card__media" tabindex="-1" href="/articles/2024-08-02_morgan-stanley-advisors-can-soon-offer-bitcoin-etfs-to-clients-9eb7ced9/" aria-label="Read Morgan Stanley Advisors Can Soon Offer Bitcoin ETFs to Clients">
+            <img src="/assets/img/articles/2024-08-02_morgan-stanley-advisors-can-soon-offer-bitcoin-etfs-to-clients-9eb7ced9/preview-697ed9663a3f.webp" alt="Morgan Stanley Advisors Can Soon Offer Bitcoin ETFs to Clients" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2024-08-02">August 2, 2024</time>
+          </div>
+          <h2><a href="/articles/2024-08-02_morgan-stanley-advisors-can-soon-offer-bitcoin-etfs-to-clients-9eb7ced9/">Morgan Stanley Advisors Can Soon Offer Bitcoin ETFs to Clients</a></h2>
+          <p class="news-card__summary">The financial firm’s advisors will be able to offer spot Bitcoin ETFs to clients with net worths exceeding $1.5 million.</p>
+          <div class="news-card__foot">
+            <span>Jack Inabinet</span>
+            <span>Editor · Presence Editorial</span>
+            <a class="digest-topic" href="/topics/bitcoin/">Bitcoin</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="SEC Approves First Spot ETH ETFs" data-topics="Ethereum Policy Markets crypto policy Ethereum ETFs Institutional investment SEC regulation" data-tags="ethereum policy markets">
+          <a class="news-card__media" tabindex="-1" href="/articles/2024-05-23_sec-approves-first-spot-eth-etfs-f47fa0a3/" aria-label="Read SEC Approves First Spot ETH ETFs">
+            <img src="/assets/img/articles/2024-05-23_sec-approves-first-spot-eth-etfs-f47fa0a3/preview-c3457e301179.webp" alt="SEC Approves First Spot ETH ETFs" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2024-05-23">May 23, 2024</time>
+          </div>
+          <h2><a href="/articles/2024-05-23_sec-approves-first-spot-eth-etfs-f47fa0a3/">SEC Approves First Spot ETH ETFs</a></h2>
+          <p class="news-card__summary">The SEC has approved the first spot ETH ETFs.</p>
+          <div class="news-card__foot">
+            <span>William M. Peaster</span>
+            <span>Editor · Adrian Keller</span>
+            <a class="digest-topic" href="/topics/ethereum/">Ethereum</a><span>2 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Crypto&#x27;s ETF Hype Slowing Down?" data-topics="Markets Bitcoin Bitcoin ETFs Bitcoin price projections ETF outflows Hong Kong crypto ETFs Institutional adoption" data-tags="markets bitcoin">
+          <a class="news-card__media" tabindex="-1" href="/articles/2024-05-02_is-crypto-s-etf-momentum-fading-55be9663/" aria-label="Read Is Crypto’s ETF Momentum Fading?">
+            <img src="/assets/img/articles/2024-05-02_is-crypto-s-etf-momentum-fading-55be9663/preview-20a7afe7f2bd.webp" alt="Is Crypto’s ETF Momentum Fading?" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">MARKET UPDATE</span>
+            <time class="news-card__date" datetime="2024-05-02">May 2, 2024</time>
+          </div>
+          <h2><a href="/articles/2024-05-02_is-crypto-s-etf-momentum-fading-55be9663/">Is Crypto’s ETF Momentum Fading?</a></h2>
+          <p class="news-card__summary">BTC ETFs have recorded their worst day so far.</p>
+          <div class="news-card__foot">
+            <span>Jack Inabinet</span>
+            <span>Editor · Brandon Christophe Porter</span>
+            <a class="digest-topic" href="/topics/markets/">Markets</a><span>2 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Big Finance Eager for ETH ($)" data-topics="Ethereum OpenAI crypto exchanges Ether ETF Institutional investment Layer 2 networks Plasma Worldcoin" data-tags="ethereum openai">
+          <a class="news-card__media" tabindex="-1" href="/articles/2023-11-18_institutional-appetite-for-eth-grows-6e5fa7ae/" aria-label="Read Institutional Appetite for ETH Grows">
+            <img src="/assets/img/articles/2023-11-18_institutional-appetite-for-eth-grows-6e5fa7ae/preview-ab1ef58cda4d.webp" alt="Institutional Appetite for ETH Grows" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2023-11-18">November 18, 2023</time>
+          </div>
+          <h2><a href="/articles/2023-11-18_institutional-appetite-for-eth-grows-6e5fa7ae/">Institutional Appetite for ETH Grows</a></h2>
+          <p class="news-card__summary">Weekly recap: Fidelity’s interest in an Ether ETF and Sam Altman’s upheaval at OpenAI.</p>
+          <div class="news-card__foot">
+            <span>Bankless</span>
+            <span>Editor · Adrian Keller</span>
+            <a class="digest-topic" href="/topics/ethereum/">Ethereum</a><span>3 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Wall Street Wants Bitcoin" data-topics="Bitcoin Bitcoin ETF Crypto markets Institutional crypto adoption Operation Choke Point 2.0 SEC regulation" data-tags="bitcoin">
+          <a class="news-card__media" tabindex="-1" href="/articles/2023-06-23_wall-street-is-moving-toward-bitcoin-4281be64/" aria-label="Read Wall Street Is Moving Toward Bitcoin">
+            <img src="/assets/img/articles/2023-06-23_wall-street-is-moving-toward-bitcoin-4281be64/preview-f8bbbf9db159.webp" alt="Wall Street Is Moving Toward Bitcoin" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">ANALYSIS</span>
+            <time class="news-card__date" datetime="2023-06-23">June 23, 2023</time>
+          </div>
+          <h2><a href="/articles/2023-06-23_wall-street-is-moving-toward-bitcoin-4281be64/">Wall Street Is Moving Toward Bitcoin</a></h2>
+          <p class="news-card__summary">After a crackdown on altcoins, major institutions are preparing to place their bets on Bitcoin.</p>
+          <div class="news-card__foot">
+            <span>Jack Inabinet</span>
+            <span>Editor · Adrian Keller</span>
+            <a class="digest-topic" href="/topics/bitcoin/">Bitcoin</a><span>5 min read</span>
           </div>
         </article>
     </div>
@@ -237,8 +411,8 @@
   </div>
 </footer>
 
-<script src="/assets/js/search-terms.js?v=1abf871ed623ef23"></script>
-<script src="/assets/js/site.js?v=95003f9db7ef3c12"></script>
-<script src="/assets/js/news.js?v=f8619a59797c4a9b"></script>
+<script src="/assets/js/search-terms.js?v=be38342d702f579b"></script>
+<script src="/assets/js/site.js?v=78979fa2d6bf5b0a"></script>
+<script src="/assets/js/news.js?v=b1c8d110ce274470"></script>
 </body>
 </html>

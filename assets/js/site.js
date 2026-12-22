@@ -1658,6 +1658,7 @@
     meta.append(" ");
     const credit = appendText(meta, "span", "", "");
     if (item.authors) appendText(credit, "span", "", item.authors + " ");
+    if (item.editor) appendText(credit, "span", "", "Editor · " + item.editor + " ");
     appendText(credit, "span", "story-duration", item.readingTime);
 
     row.append(makeBookmark(item.localUrl, item.title));
@@ -1710,18 +1711,58 @@
     projectResults.parentElement.hidden = !projectResults.childElementCount;
   };
 
+  // Keep the text of archived articles off the initial page load.
+  const articleTextUrl = document.querySelector("script[data-article-text]")?.dataset.articleText;
+  const fullText = new Map();
+  let textRequested = false;
+  let loadingText = false;
+  const searchArticleText = (terms, matches, key) =>
+    terms.length > 0 && !archiveState.author && !matches.some(project => project.keys.includes(key));
+  const loadArticleText = async () => {
+    if (!articleTextUrl || textRequested) return;
+    textRequested = true;
+    loadingText = true;
+    archiveRoot.setAttribute("aria-busy", "true");
+    try {
+      const response = await fetch(articleTextUrl);
+      if (!response.ok) throw new Error("Article index unavailable");
+      const texts = await response.json();
+      for (const item of archiveState.items) {
+        const body = texts[item.localUrl];
+        if (typeof body === "string" && body) {
+          fullText.set(item.localUrl, {searchText: item.searchText + " " + normalizeSearch(body)});
+        }
+      }
+    } catch {
+      // Keep local metadata searchable while offline.
+      window.addEventListener("online", () => {
+        textRequested = false;
+        const key = projectKey(archiveSearch.value);
+        if (searchArticleText(searchTerms(archiveSearch.value), findProjects(key), key)) loadArticleText();
+      }, { once: true });
+    } finally {
+      loadingText = false;
+      archiveRoot.removeAttribute("aria-busy");
+    }
+    const key = projectKey(archiveSearch.value);
+    if (searchArticleText(searchTerms(archiveSearch.value), findProjects(key), key)) renderArchive();
+  };
+
   const filteredArchiveItems = (terms, matches, key) => {
     const category = archiveState.category;
     const exactProjects = matches.filter(project => project.keys.includes(key));
     const projectSlugs = new Set(exactProjects.map(project => project.slug));
     const isTicker = exactProjects.some(project => projectKey(project.ticker) === key);
+    const searchBody = searchArticleText(terms, matches, key);
+    if (searchBody) loadArticleText();
     return archiveState.items.filter((item) => {
       const matchesCategory = category === "all" || item.category === category;
       if (!terms.length && category === "all" && !archiveState.author && inEdition.has(item.localUrl)) return false;
-      if (archiveState.author) return matchesCategory && byAuthor(item.authors, archiveState.author);
+      if (archiveState.author) return matchesCategory && (byAuthor(item.authors, archiveState.author) ||
+        normalize(item.editor) === archiveState.author);
       // Short tickers must not pick up substrings (HYPE in Hypergraph, for example).
       return matchesCategory && (item.projects.some(slug => projectSlugs.has(slug)) ||
-        (!isTicker && matchesTerms(item, terms)));
+        (!isTicker && matchesTerms(searchBody && fullText.get(item.localUrl) || item, terms)));
     });
   };
 
@@ -1841,6 +1882,10 @@
       archiveStatus.hidden = true;
       return;
     }
+    if (loadingText && searchArticleText(terms, projectMatches, key)) {
+      message.textContent = "Searching articles…";
+      return;
+    }
     const hint = keywordHint(terms);
     if (hint) {
       message.textContent = hint;
@@ -1907,6 +1952,7 @@
     searchText: storySearchText(story),
     title: story.title,
     authors: story.author,
+    editor: story.editor,
     date: story.date,
     republishedDate: story.republishedDate,
     archiveSource: story.archiveSource,

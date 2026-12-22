@@ -31,7 +31,8 @@
   const cards = Array.from(grid.querySelectorAll(".news-card"), (element) => {
     const category = normalize(element.querySelector(".news-card__category").textContent);
     const title = element.querySelector("h2").textContent;
-    const authors = element.querySelector(".news-card__foot > span:not(:last-child)")?.textContent || "";
+    const authors = Array.from(element.querySelectorAll(".news-card__foot > span:not(:last-child)"),
+      node => node.textContent).join(" ");
     const summary = element.querySelector(".news-card__summary").textContent;
     const type = element.querySelector(".news-card__type")?.textContent || "";
     const topic = element.dataset.topics || element.querySelector(".digest-topic")?.textContent || "";

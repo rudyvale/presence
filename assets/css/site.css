@@ -1241,6 +1241,7 @@ html .nav-search-link::after {
 }
 
 .article__byline a,
+.archive-editor a,
 .article__source a {
   text-decoration: underline;
   text-decoration-color: var(--muted);
@@ -1248,6 +1249,7 @@ html .nav-search-link::after {
 }
 
 .article__byline a:hover,
+.archive-editor a:is(:hover, :focus-visible),
 .article__source a:is(:hover, :focus-visible) {
   color: var(--cyan);
   text-decoration-color: currentColor;
@@ -1257,6 +1259,20 @@ html .nav-search-link::after {
   flex-basis: 100%;
   margin-top: .25em;
 }
+
+.archive-entry .presence-footer {
+  --ink: var(--text);
+  --accent: var(--cyan);
+  --rule: var(--line);
+  --display-font: var(--heading);
+  --editorial-font: var(--font-editorial);
+  --meta-font: var(--font-meta);
+  color: var(--text);
+}
+.archive-entry .presence-footer a { color: inherit; }
+.archive-entry .presence-footer a:is(:hover, :focus-visible) { color: var(--cyan); }
+.archive-entry .table-scroll { overflow-x: auto; }
+.archive-entry .table-scroll table { display: table; }
 
 .article__source svg {
   display: inline-block;

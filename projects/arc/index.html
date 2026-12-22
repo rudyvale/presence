@@ -10,7 +10,7 @@
 <link rel="icon" href="/assets/img/presence-icon.png" type="image/png">
 <script src="/assets/js/theme.js?v=6e6d87c6d2ac2486"></script>
 <link rel="stylesheet" href="/assets/css/fonts.css?v=cada80bc581fd7fe">
-<link rel="stylesheet" href="/assets/css/site.css?v=1678e60aae3a89db">
+<link rel="stylesheet" href="/assets/css/site.css?v=38af5cf964d57785">
 <template data-presence-slot="SEO:START"></template>
 <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -128,8 +128,12 @@
   </header>
   <section class="project-coverage" aria-labelledby="project-heading">
     <div class="project-tools">
-      <h2 id="project-heading">Related articles <span>1</span></h2>
-
+      <h2 id="project-heading">Related articles <span>10</span></h2>
+      <div class="project-filter">
+        <label class="visually-hidden" for="news-search">Search articles about Arc</label>
+        <input type="search" id="news-search" data-news-search autocomplete="off" placeholder="Search these articles">
+        <span class="visually-hidden" data-news-results aria-live="polite"></span>
+      </div>
     </div>
     <div class="news-grid is-filtered" id="news-grid">
         <article class="news-card news-card--crypto news-card--with-image" data-topics="Networks" data-tags="networks">
@@ -146,6 +150,159 @@
           <div class="news-card__foot">
             <span>Presence Editorial</span>
             <a class="digest-topic" href="/topics/networks/">Networks</a><span>4 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="DOJ Moves to Forfeit Over $1.1B in USDC From the Binance Hack" data-topics="Binance Security Stablecoins Binance hack Circle Crypto asset recovery North Korea U.S. Justice Department USDC forfeiture" data-tags="binance security stablecoins">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-11-23_doj-seeks-forfeiture-of-more-than-1-1b-in-usdc-tied-to-binance-hack-27420b02/" aria-label="Read DOJ Seeks Forfeiture of More Than $1.1B in USDC Tied to Binance Hack">
+            <img src="/assets/img/articles/2026-11-23_doj-seeks-forfeiture-of-more-than-1-1b-in-usdc-tied-to-binance-hack-27420b02/preview-d6a56e9a8fe7.webp" alt="DOJ Seeks Forfeiture of More Than $1.1B in USDC Tied to Binance Hack" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2026-11-23">November 23, 2026</time>
+          </div>
+          <h2><a href="/articles/2026-11-23_doj-seeks-forfeiture-of-more-than-1-1b-in-usdc-tied-to-binance-hack-27420b02/">DOJ Seeks Forfeiture of More Than $1.1B in USDC Tied to Binance Hack</a></h2>
+          <p class="news-card__summary">Circle cannot move the frozen coins, so it has agreed to issue replacement USDC to the U.S. if a judge approves the forfeiture.</p>
+          <div class="news-card__foot">
+            <span>William M. Peaster</span>
+            <span>Editor · Presence Editorial</span>
+            <a class="digest-topic" href="/topics/security/">Security</a><span>2 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Circle Beats Q3 Estimates on Arc Token Sale, Cuts 5% of Staff" data-topics="Stablecoins Arc blockchain ARC token Circle Q3 earnings USDC workforce reduction" data-tags="stablecoins">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-11-04_circle-tops-q3-forecasts-as-arc-presale-raises-182m-cuts-5-of-workforce-76e5c757/" aria-label="Read Circle Tops Q3 Forecasts as ARC Presale Raises $182M, Cuts 5% of Workforce">
+            <img src="/assets/img/articles/2026-11-04_circle-tops-q3-forecasts-as-arc-presale-raises-182m-cuts-5-of-workforce-76e5c757/preview-abce2ecf5074.webp" alt="Circle Tops Q3 Forecasts as ARC Presale Raises $182M, Cuts 5% of Workforce" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2026-11-04">November 4, 2026</time>
+          </div>
+          <h2><a href="/articles/2026-11-04_circle-tops-q3-forecasts-as-arc-presale-raises-182m-cuts-5-of-workforce-76e5c757/">Circle Tops Q3 Forecasts as ARC Presale Raises $182M, Cuts 5% of Workforce</a></h2>
+          <p class="news-card__summary">Circle&#x27;s revenue climbed 17% to $865 million, including $182 million from a presale of its ARC token, while interest income on USDC reserves declined.</p>
+          <div class="news-card__foot">
+            <span>David Christopher</span>
+            <span>Editor · Presence Editorial</span>
+            <a class="digest-topic" href="/topics/stablecoins/">Stablecoins</a><span>2 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Mastercard and Visa Continue Advancing Their Stablecoin Ambitions" data-topics="Stablecoins Compliance Cross-border payments crypto infrastructure payment networks payments" data-tags="stablecoins">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-08-05_mastercard-and-visa-push-ahead-with-stablecoin-plans-de5832fa/" aria-label="Read Mastercard and Visa Push Ahead With Stablecoin Plans">
+            <img src="/assets/img/articles/2026-08-05_mastercard-and-visa-push-ahead-with-stablecoin-plans-de5832fa/preview-21b09d8cae28.webp" alt="Mastercard and Visa Push Ahead With Stablecoin Plans" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2026-08-05">August 5, 2026</time>
+          </div>
+          <h2><a href="/articles/2026-08-05_mastercard-and-visa-push-ahead-with-stablecoin-plans-de5832fa/">Mastercard and Visa Push Ahead With Stablecoin Plans</a></h2>
+          <p class="news-card__summary">The two largest card networks are pursuing different routes toward the same objective: gaining influence over the infrastructure that supports stablecoins.</p>
+          <div class="news-card__foot">
+            <span>Bankless</span>
+            <span>Editor · Zanna Gusatsenko</span>
+            <a class="digest-topic" href="/topics/stablecoins/">Stablecoins</a><span>2 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="The Stablecoin Logic of Stripe&#x27;s PayPal Bid" data-topics="Stablecoins fintech acquisition Payments infrastructure PayPal Stripe Tempo" data-tags="stablecoins">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-07-16_the-stablecoin-rationale-behind-stripe-s-paypal-bid-4207476c/" aria-label="Read The Stablecoin Rationale Behind Stripe’s PayPal Bid">
+            <img src="/assets/img/articles/2026-07-16_the-stablecoin-rationale-behind-stripe-s-paypal-bid-4207476c/preview-a96484f410d4.webp" alt="The Stablecoin Rationale Behind Stripe’s PayPal Bid" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">ANALYSIS</span>
+            <time class="news-card__date" datetime="2026-07-16">July 16, 2026</time>
+          </div>
+          <h2><a href="/articles/2026-07-16_the-stablecoin-rationale-behind-stripe-s-paypal-bid-4207476c/">The Stablecoin Rationale Behind Stripe’s PayPal Bid</a></h2>
+          <p class="news-card__summary">Could PayPal face consumers while Tempo works behind the scenes?</p>
+          <div class="news-card__foot">
+            <span>William M. Peaster</span>
+            <span>Editor · Zanna Gusatsenko</span>
+            <a class="digest-topic" href="/topics/stablecoins/">Stablecoins</a><span>4 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--companies news-card--with-image" data-source-title="Circle Co-Founder Raise $30M to Build Banks for Agents" data-topics="AI Startups Policy Agentic payments AI agents Banking infrastructure Stablecoins Trust bank charter Venture funding" data-tags="ai startups policy">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-05-20_circle-co-founder-s-startup-raises-30m-to-build-banks-for-ai-agents-2161d6fd/" aria-label="Read Circle Co-Founder’s Startup Raises $30M to Build Banks for AI Agents">
+            <img src="/assets/img/articles/2026-05-20_circle-co-founder-s-startup-raises-30m-to-build-banks-for-ai-agents-2161d6fd/preview-c8040954f8f4.webp" alt="Circle Co-Founder’s Startup Raises $30M to Build Banks for AI Agents" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Companies</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2026-05-20">May 20, 2026</time>
+          </div>
+          <h2><a href="/articles/2026-05-20_circle-co-founder-s-startup-raises-30m-to-build-banks-for-ai-agents-2161d6fd/">Circle Co-Founder’s Startup Raises $30M to Build Banks for AI Agents</a></h2>
+          <p class="news-card__summary">Catena Labs raised $30 million to develop regulated banking infrastructure for AI agents and filed for a national trust bank charter with the OCC.</p>
+          <div class="news-card__foot">
+            <span>David Christopher</span>
+            <span>Editor · Zanna Gusatsenko</span>
+            <a class="digest-topic" href="/topics/ai/">AI</a><span>3 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Circle Raises $222M for Arc Institutional Blockchain" data-topics="Networks BlackRock Exchanges AI agents Arc blockchain Circle institutional finance Token presale USDC" data-tags="networks blackrock exchanges">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-05-11_circle-raises-222-million-for-arc-institutional-blockchain-4c6b5151/" aria-label="Read Circle Raises $222 Million for Arc Institutional Blockchain">
+            <img src="/assets/img/articles/2026-05-11_circle-raises-222-million-for-arc-institutional-blockchain-4c6b5151/preview-62b258c060f9.webp" alt="Circle Raises $222 Million for Arc Institutional Blockchain" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2026-05-11">May 11, 2026</time>
+          </div>
+          <h2><a href="/articles/2026-05-11_circle-raises-222-million-for-arc-institutional-blockchain-4c6b5151/">Circle Raises $222 Million for Arc Institutional Blockchain</a></h2>
+          <p class="news-card__summary">Circle has raised $222 million in a presale for Arc , its not-yet-launched Layer 1 blockchain, at a $3 billion fully diluted valuation. Investors include a16z crypto, BlackRock, Apollo, and Intercontinental Exchange.</p>
+          <div class="news-card__foot">
+            <span>David Christopher</span>
+            <span>Editor · Brandon Christophe Porter</span>
+            <a class="digest-topic" href="/topics/networks/">Networks</a><span>2 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Circle Annonces Impending Launch of Wrapped Bitcoin Product, cirBTC" data-topics="Bitcoin crosschain institutional crypto Stablecoins tokenization wrapped Bitcoin" data-tags="bitcoin">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-04-02_circle-announces-upcoming-launch-of-wrapped-bitcoin-product-cirbtc-2f908c7c/" aria-label="Read Circle Announces Upcoming Launch of Wrapped Bitcoin Product, cirBTC">
+            <img src="/assets/img/articles/2026-04-02_circle-announces-upcoming-launch-of-wrapped-bitcoin-product-cirbtc-2f908c7c/preview-d9f24c414890.webp" alt="Circle Announces Upcoming Launch of Wrapped Bitcoin Product, cirBTC" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2026-04-02">April 2, 2026</time>
+          </div>
+          <h2><a href="/articles/2026-04-02_circle-announces-upcoming-launch-of-wrapped-bitcoin-product-cirbtc-2f908c7c/">Circle Announces Upcoming Launch of Wrapped Bitcoin Product, cirBTC</a></h2>
+          <p class="news-card__summary">Circle&#x27;s latest offering will be backed 1:1 by BTC, with reserves designed to be independently verifiable onchain.</p>
+          <div class="news-card__foot">
+            <span>Jack Inabinet</span>
+            <span>Editor · Brandon Christophe Porter</span>
+            <a class="digest-topic" href="/topics/bitcoin/">Bitcoin</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Circle Acquihires Axelar&#x27;s Labs Team &amp; IP" data-topics="Software Axelar Circle acquisition cross-chain infrastructure Crypto markets Interop Labs token price" data-tags="software">
+          <a class="news-card__media" tabindex="-1" href="/articles/2025-12-15_circle-acquires-axelar-developer-interop-labs-team-and-intellectual-property-7eb33d36/" aria-label="Read Circle Acquires Axelar Developer Interop Labs’ Team and Intellectual Property">
+            <img src="/assets/img/articles/2025-12-15_circle-acquires-axelar-developer-interop-labs-team-and-intellectual-property-7eb33d36/preview-3f83b1029f6c.webp" alt="Circle Acquires Axelar Developer Interop Labs’ Team and Intellectual Property" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2025-12-15">December 15, 2025</time>
+          </div>
+          <h2><a href="/articles/2025-12-15_circle-acquires-axelar-developer-interop-labs-team-and-intellectual-property-7eb33d36/">Circle Acquires Axelar Developer Interop Labs’ Team and Intellectual Property</a></h2>
+          <p class="news-card__summary">Axelar’s AXL token has fallen nearly 25% from its high today, disappointing token holders.</p>
+          <div class="news-card__foot">
+            <span>Jack Inabinet</span>
+            <span>Editor · Presence Editorial</span>
+            <a class="digest-topic" href="/topics/software/">Software</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Circle Unveils Arc, Its EVM-Compatible L1 Blockchain" data-topics="Networks Stablecoins Arc blockchain Circle Digital payments Layer 1 networks USDC" data-tags="networks stablecoins">
+          <a class="news-card__media" tabindex="-1" href="/articles/2025-08-12_circle-introduces-arc-an-evm-compatible-layer-1-blockchain-f11c1c15/" aria-label="Read Circle Introduces Arc, an EVM-Compatible Layer-1 Blockchain">
+            <img src="/assets/img/articles/2025-08-12_circle-introduces-arc-an-evm-compatible-layer-1-blockchain-f11c1c15/preview-a303db6f4abe.webp" alt="Circle Introduces Arc, an EVM-Compatible Layer-1 Blockchain" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2025-08-12">August 12, 2025</time>
+          </div>
+          <h2><a href="/articles/2025-08-12_circle-introduces-arc-an-evm-compatible-layer-1-blockchain-f11c1c15/">Circle Introduces Arc, an EVM-Compatible Layer-1 Blockchain</a></h2>
+          <p class="news-card__summary">The stablecoin issuer has launched a blockchain designed to support transactions using USDC.</p>
+          <div class="news-card__foot">
+            <span>Bankless</span>
+            <span>Editor · Zanna Gusatsenko</span>
+            <a class="digest-topic" href="/topics/networks/">Networks</a><span>1 min read</span>
           </div>
         </article>
     </div>
@@ -221,8 +378,8 @@
   </div>
 </footer>
 
-<script src="/assets/js/search-terms.js?v=1abf871ed623ef23"></script>
-<script src="/assets/js/site.js?v=95003f9db7ef3c12"></script>
-<script src="/assets/js/news.js?v=f8619a59797c4a9b"></script>
+<script src="/assets/js/search-terms.js?v=be38342d702f579b"></script>
+<script src="/assets/js/site.js?v=78979fa2d6bf5b0a"></script>
+<script src="/assets/js/news.js?v=b1c8d110ce274470"></script>
 </body>
 </html>

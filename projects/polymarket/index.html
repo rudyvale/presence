@@ -10,7 +10,7 @@
 <link rel="icon" href="/assets/img/presence-icon.png" type="image/png">
 <script src="/assets/js/theme.js?v=6e6d87c6d2ac2486"></script>
 <link rel="stylesheet" href="/assets/css/fonts.css?v=cada80bc581fd7fe">
-<link rel="stylesheet" href="/assets/css/site.css?v=1678e60aae3a89db">
+<link rel="stylesheet" href="/assets/css/site.css?v=38af5cf964d57785">
 <template data-presence-slot="SEO:START"></template>
 <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -128,8 +128,12 @@
   </header>
   <section class="project-coverage" aria-labelledby="project-heading">
     <div class="project-tools">
-      <h2 id="project-heading">Related articles <span>2</span></h2>
-
+      <h2 id="project-heading">Related articles <span>54</span></h2>
+      <div class="project-filter">
+        <label class="visually-hidden" for="news-search">Search articles about Polymarket</label>
+        <input type="search" id="news-search" data-news-search autocomplete="off" placeholder="Search these articles">
+        <span class="visually-hidden" data-news-results aria-live="polite"></span>
+      </div>
     </div>
     <div class="news-grid is-filtered" id="news-grid">
         <article class="news-card news-card--crypto news-card--with-image" data-topics="Prediction markets Markets Policy" data-tags="prediction-markets markets policy">
@@ -148,6 +152,40 @@
             <a class="digest-topic" href="/topics/prediction-markets/">Prediction markets</a><span>4 min read</span>
           </div>
         </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Crypto After the Midterms: Investigations, Not Legislation?" data-topics="Policy Security congressional investigations crypto regulation geopolitical market risk prediction markets tokenized stocks U.S. midterm elections" data-tags="policy security">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-11-03_crypto-after-the-midterms-investigations-not-legislation-72d14bdb/" aria-label="Read Crypto After the Midterms: Investigations, Not Legislation?">
+            <img src="/assets/img/articles/2026-11-03_crypto-after-the-midterms-investigations-not-legislation-72d14bdb/preview-52bd74f21fb4.webp" alt="Crypto After the Midterms: Investigations, Not Legislation?" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">ANALYSIS</span>
+            <time class="news-card__date" datetime="2026-11-03">November 3, 2026</time>
+          </div>
+          <h2><a href="/articles/2026-11-03_crypto-after-the-midterms-investigations-not-legislation-72d14bdb/">Crypto After the Midterms: Investigations, Not Legislation?</a></h2>
+          <p class="news-card__summary">Crypto approaches Election Day after enduring the largest hack in its history, with another major source of uncertainty hanging over markets.</p>
+          <div class="news-card__foot">
+            <span>David Christopher</span>
+            <span>Editor · Adrian Keller</span>
+            <a class="digest-topic" href="/topics/policy/">Policy</a><span>5 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Polymarket Sends $3.9M Back to Traders After Vendor Script Drain" data-topics="Prediction markets Markets Security frontend security Polymarket reimbursements script injection security breach wallet theft" data-tags="prediction-markets markets security">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-10-30_polymarket-to-repay-traders-3-9m-after-third-party-script-drain-0b0ed469/" aria-label="Read Polymarket to Repay Traders $3.9M After Third-Party Script Drain">
+            <img src="/assets/img/articles/2026-10-30_polymarket-to-repay-traders-3-9m-after-third-party-script-drain-0b0ed469/preview-e9e9cfef5c4a.webp" alt="Polymarket to Repay Traders $3.9M After Third-Party Script Drain" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2026-10-30">October 30, 2026</time>
+          </div>
+          <h2><a href="/articles/2026-10-30_polymarket-to-repay-traders-3-9m-after-third-party-script-drain-0b0ed469/">Polymarket to Repay Traders $3.9M After Third-Party Script Drain</a></h2>
+          <p class="news-card__summary">A compromised page-speed script drained $2.7 million from 726 wallets. Polymarket is also covering $1.19 million in losses associated with its trading pause.</p>
+          <div class="news-card__foot">
+            <span>William M. Peaster</span>
+            <span>Editor · Zanna Gusatsenko</span>
+            <a class="digest-topic" href="/topics/prediction-markets/">Prediction markets</a><span>2 min read</span>
+          </div>
+        </article>
         <article class="news-card news-card--crypto news-card--with-image" data-topics="Prediction markets Policy Markets" data-tags="prediction-markets policy markets">
           <a class="news-card__media" tabindex="-1" href="/articles/2026-10-24_cftc-monitors-prediction-markets-ahead-of-2026-midterms-56418a1a9a/" aria-label="Read CFTC Monitors Prediction Markets Ahead of 2026 Midterms">
             <img src="/assets/img/articles/2026-10-24_cftc-monitors-prediction-markets-ahead-of-2026-midterms-56418a1a9a/thumbnail-d3ed210d2fd6.webp" alt="A figure on the shore watches a lighthouse beam sweep across the water at sunset." width="1280" height="720" decoding="async" loading="lazy">
@@ -162,6 +200,856 @@
           <div class="news-card__foot">
             <span>Presence Editorial</span>
             <a class="digest-topic" href="/topics/prediction-markets/">Prediction markets</a><span>5 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="CME-Backed Group Pushes Back on Kalshi as Phantom Rolls Out Prediction Markets" data-topics="Prediction markets Markets Policy CFTC regulation Commodity derivatives Kalshi Phantom Polymarket prediction markets" data-tags="prediction-markets markets policy">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-10-23_cme-backed-trade-group-challenges-kalshi-as-phantom-launches-prediction-markets-528523b1/" aria-label="Read CME-Backed Trade Group Challenges Kalshi as Phantom Launches Prediction Markets">
+            <img src="/assets/img/articles/2026-10-23_cme-backed-trade-group-challenges-kalshi-as-phantom-launches-prediction-markets-528523b1/preview-3f66848476f0.webp" alt="CME-Backed Trade Group Challenges Kalshi as Phantom Launches Prediction Markets" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2026-10-23">October 23, 2026</time>
+          </div>
+          <h2><a href="/articles/2026-10-23_cme-backed-trade-group-challenges-kalshi-as-phantom-launches-prediction-markets-528523b1/">CME-Backed Trade Group Challenges Kalshi as Phantom Launches Prediction Markets</a></h2>
+          <p class="news-card__summary">The Commodity Markets Council is asking the CFTC to block Kalshi’s first oil perpetual contract. The push comes as Kalshi’s October trading volume reaches $55.33 billion and Phantom starts offering Kalshi prediction markets to U.S. users.</p>
+          <div class="news-card__foot">
+            <span>David Christopher</span>
+            <span>Editor · Presence Editorial</span>
+            <a class="digest-topic" href="/topics/prediction-markets/">Prediction markets</a><span>2 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="NFL Joins States in Fight Against Prediction Markets" data-topics="Prediction markets Markets CFTC NBA NFL prediction markets sports betting regulation Supreme Court" data-tags="prediction-markets markets">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-10-08_nfl-sides-with-states-in-supreme-court-fight-over-prediction-markets-2aab1198/" aria-label="Read NFL Sides With States in Supreme Court Fight Over Prediction Markets">
+            <img src="/assets/img/articles/2026-10-08_nfl-sides-with-states-in-supreme-court-fight-over-prediction-markets-2aab1198/preview-0bb6c926575e.webp" alt="NFL Sides With States in Supreme Court Fight Over Prediction Markets" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">ANALYSIS</span>
+            <time class="news-card__date" datetime="2026-10-08">October 8, 2026</time>
+          </div>
+          <h2><a href="/articles/2026-10-08_nfl-sides-with-states-in-supreme-court-fight-over-prediction-markets-2aab1198/">NFL Sides With States in Supreme Court Fight Over Prediction Markets</a></h2>
+          <p class="news-card__summary">After months of unsuccessful partnership talks, the NFL is supporting states in their legal battle with Kalshi, while the NBA considers its next move.</p>
+          <div class="news-card__foot">
+            <span>David Christopher</span>
+            <span>Editor · Adrian Keller</span>
+            <a class="digest-topic" href="/topics/prediction-markets/">Prediction markets</a><span>5 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Lighter Set to Add Binary Options Support to Its ZK Prover" data-topics="binary options perpetuals DEXs prediction markets real-world assets USDC ZK proofs" data-tags="">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-09-21_lighter-s-zk-prover-repository-shows-work-on-binary-options-e0a0dcd1/" aria-label="Read Lighter’s ZK Prover Repository Shows Work on Binary Options">
+            <img src="/assets/img/articles/2026-09-21_lighter-s-zk-prover-repository-shows-work-on-binary-options-e0a0dcd1/preview-e5419cafb18b.webp" alt="Lighter’s ZK Prover Repository Shows Work on Binary Options" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2026-09-21">September 21, 2026</time>
+          </div>
+          <h2><a href="/articles/2026-09-21_lighter-s-zk-prover-repository-shows-work-on-binary-options-e0a0dcd1/">Lighter’s ZK Prover Repository Shows Work on Binary Options</a></h2>
+          <p class="news-card__summary">Lighter’s prover repository now includes a commit titled “Binary options support.”</p>
+          <div class="news-card__foot">
+            <span>William M. Peaster</span>
+            <span>Editor · Presence Editorial</span>
+            <span>2 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Kaito Launches Pulse Social Layer for X" data-topics="Markets browser extensions Kaito onchain activity Reputation systems social trading X" data-tags="markets">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-08-18_kaito-brings-pulse-s-trading-data-to-x-ac946fad/" aria-label="Read Kaito Brings Pulse’s Trading Data to X">
+            <img src="/assets/img/articles/2026-08-18_kaito-brings-pulse-s-trading-data-to-x-ac946fad/preview-cdb5e17d9146.webp" alt="Kaito Brings Pulse’s Trading Data to X" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2026-08-18">August 18, 2026</time>
+          </div>
+          <h2><a href="/articles/2026-08-18_kaito-brings-pulse-s-trading-data-to-x-ac946fad/">Kaito Brings Pulse’s Trading Data to X</a></h2>
+          <p class="news-card__summary">Kaito has launched Pulse and Aura, pairing public trading activity with a reputation layer to support “social trading” through X’s timeline.</p>
+          <div class="news-card__foot">
+            <span>David Christopher</span>
+            <span>Editor · Presence Editorial</span>
+            <a class="digest-topic" href="/topics/markets/">Markets</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="South Korea Blocks Polymarket Over Gambling Concerns" data-topics="Prediction markets Gambling regulation Market access Polymarket prediction markets South Korea" data-tags="prediction-markets">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-08-18_south-korea-restricts-polymarket-over-illegal-gambling-concerns-742429df/" aria-label="Read South Korea Restricts Polymarket Over Illegal Gambling Concerns">
+            <img src="/assets/img/articles/2026-08-18_south-korea-restricts-polymarket-over-illegal-gambling-concerns-742429df/preview-56a2aec84731.webp" alt="South Korea Restricts Polymarket Over Illegal Gambling Concerns" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2026-08-18">August 18, 2026</time>
+          </div>
+          <h2><a href="/articles/2026-08-18_south-korea-restricts-polymarket-over-illegal-gambling-concerns-742429df/">South Korea Restricts Polymarket Over Illegal Gambling Concerns</a></h2>
+          <p class="news-card__summary">South Korea has blocked access to Polymarket over concerns about illegal gambling, becoming one of more than 30 jurisdictions to restrict the prediction market.</p>
+          <div class="news-card__foot">
+            <span>David Christopher</span>
+            <span>Editor · Adrian Keller</span>
+            <a class="digest-topic" href="/topics/prediction-markets/">Prediction markets</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="JPMorgan Dropped Polymarket Banking Over Regulatory Risk" data-topics="Prediction markets Policy banking relationships prediction markets regulatory risk U.S. market access Wall Street investment" data-tags="prediction-markets policy">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-08-14_jpmorgan-ended-polymarket-s-primary-banking-relationship-amid-regulatory-concern-3663fbdb/" aria-label="Read JPMorgan Ended Polymarket’s Primary Banking Relationship Amid Regulatory Concerns">
+            <img src="/assets/img/articles/2026-08-14_jpmorgan-ended-polymarket-s-primary-banking-relationship-amid-regulatory-concern-3663fbdb/preview-42bf806466ea.webp" alt="JPMorgan Ended Polymarket’s Primary Banking Relationship Amid Regulatory Concerns" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2026-08-14">August 14, 2026</time>
+          </div>
+          <h2><a href="/articles/2026-08-14_jpmorgan-ended-polymarket-s-primary-banking-relationship-amid-regulatory-concern-3663fbdb/">JPMorgan Ended Polymarket’s Primary Banking Relationship Amid Regulatory Concerns</a></h2>
+          <p class="news-card__summary">Last October, JPMorgan ended Polymarket’s primary banking relationship over regulatory concerns, while continuing to maintain significant ties with the platform.</p>
+          <div class="news-card__foot">
+            <span>David Christopher</span>
+            <span>Editor · Brandon Christophe Porter</span>
+            <a class="digest-topic" href="/topics/prediction-markets/">Prediction markets</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--companies news-card--with-image" data-source-title="Kalshi Eyes $40B Valuation in Yet Another New Raise" data-topics="Prediction markets Markets company valuation IPO Kalshi fundraising Polymarket prediction markets Venture capital" data-tags="prediction-markets markets">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-08-14_kalshi-reportedly-seeks-750m-at-a-40b-valuation-5ed2cf87/" aria-label="Read Kalshi Reportedly Seeks $750M+ at a $40B Valuation">
+            <img src="/assets/img/articles/2026-08-14_kalshi-reportedly-seeks-750m-at-a-40b-valuation-5ed2cf87/preview-2669cef1c50a.webp" alt="Kalshi Reportedly Seeks $750M+ at a $40B Valuation" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Companies</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2026-08-14">August 14, 2026</time>
+          </div>
+          <h2><a href="/articles/2026-08-14_kalshi-reportedly-seeks-750m-at-a-40b-valuation-5ed2cf87/">Kalshi Reportedly Seeks $750M+ at a $40B Valuation</a></h2>
+          <p class="news-card__summary">Kalshi’s valuation may have increased twentyfold in a year as the prediction-market company considers a potential 2027 IPO.</p>
+          <div class="news-card__foot">
+            <span>David Christopher</span>
+            <span>Editor · Adrian Keller</span>
+            <a class="digest-topic" href="/topics/prediction-markets/">Prediction markets</a><span>2 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Polymarket Acquihires Turf&#x27;s Sports Prediction Team" data-topics="Prediction markets acquihire NFL Polymarket prediction apps sports prediction markets Turf" data-tags="prediction-markets">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-08-13_polymarket-brings-turf-s-sports-prediction-team-in-house-e05d80e7/" aria-label="Read Polymarket Brings Turf’s Sports Prediction Team In-House">
+            <img src="/assets/img/articles/2026-08-13_polymarket-brings-turf-s-sports-prediction-team-in-house-e05d80e7/preview-ed7b7da0da95.webp" alt="Polymarket Brings Turf’s Sports Prediction Team In-House" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2026-08-13">August 13, 2026</time>
+          </div>
+          <h2><a href="/articles/2026-08-13_polymarket-brings-turf-s-sports-prediction-team-in-house-e05d80e7/">Polymarket Brings Turf’s Sports Prediction Team In-House</a></h2>
+          <p class="news-card__summary">Several months after beginning their partnership, Polymarket has brought the entire Turf team into the company.</p>
+          <div class="news-card__foot">
+            <span>Bankless</span>
+            <span>Editor · Presence Editorial</span>
+            <a class="digest-topic" href="/topics/prediction-markets/">Prediction markets</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="CFTC Walks the Prediction Market Tightrope" data-topics="Prediction markets Policy Markets Advertising practices CFTC regulation Insider trading Kalshi market surveillance prediction markets" data-tags="prediction-markets policy markets">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-08-13_the-cftc-s-balancing-act-in-prediction-markets-230edd99/" aria-label="Read The CFTC’s Balancing Act in Prediction Markets">
+            <img src="/assets/img/articles/2026-08-13_the-cftc-s-balancing-act-in-prediction-markets-230edd99/preview-3511b2f2c518.webp" alt="The CFTC’s Balancing Act in Prediction Markets" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">ANALYSIS</span>
+            <time class="news-card__date" datetime="2026-08-13">August 13, 2026</time>
+          </div>
+          <h2><a href="/articles/2026-08-13_the-cftc-s-balancing-act-in-prediction-markets-230edd99/">The CFTC’s Balancing Act in Prediction Markets</a></h2>
+          <p class="news-card__summary">This week, the CFTC defended prediction markets against state intervention while sharpening oversight as the sector grows.</p>
+          <div class="news-card__foot">
+            <span>David Christopher</span>
+            <span>Editor · Adrian Keller</span>
+            <a class="digest-topic" href="/topics/prediction-markets/">Prediction markets</a><span>4 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="HIP-4 Must Get Ready for the Midterms" data-topics="Policy Networks DeFi HIP-4 Hyperliquid permissionless deployment prediction markets sports markets U.S. midterms" data-tags="policy networks defi">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-08-03_hip-4-needs-to-reach-mainnet-before-the-midterms-28464f66/" aria-label="Read HIP-4 Needs to Reach Mainnet Before the Midterms">
+            <img src="/assets/img/articles/2026-08-03_hip-4-needs-to-reach-mainnet-before-the-midterms-28464f66/preview-8712e30ec328.webp" alt="HIP-4 Needs to Reach Mainnet Before the Midterms" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">ANALYSIS</span>
+            <time class="news-card__date" datetime="2026-08-03">August 3, 2026</time>
+          </div>
+          <h2><a href="/articles/2026-08-03_hip-4-needs-to-reach-mainnet-before-the-midterms-28464f66/">HIP-4 Needs to Reach Mainnet Before the Midterms</a></h2>
+          <p class="news-card__summary">Permissionless HIP-4 deployments are now live on testnet. Hyperliquid should aim to bring them to mainnet before the U.S. midterms.</p>
+          <div class="news-card__foot">
+            <span>David Christopher</span>
+            <span>Editor · Ren Wu</span>
+            <a class="digest-topic" href="/topics/policy/">Policy</a><span>4 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Judge Blocks Minnesota&#x27;s Prediction Market Ban" data-topics="Prediction markets Markets CFTC federal courts Kalshi Polymarket prediction markets U.S. regulation" data-tags="prediction-markets markets">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-07-28_federal-judge-blocks-minnesota-s-prediction-market-ban-0855187d/" aria-label="Read Federal Judge Blocks Minnesota&#x27;s Prediction Market Ban">
+            <img src="/assets/img/articles/2026-07-28_federal-judge-blocks-minnesota-s-prediction-market-ban-0855187d/preview-e7b89cc32aa3.webp" alt="Federal Judge Blocks Minnesota&#x27;s Prediction Market Ban" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2026-07-28">July 28, 2026</time>
+          </div>
+          <h2><a href="/articles/2026-07-28_federal-judge-blocks-minnesota-s-prediction-market-ban-0855187d/">Federal Judge Blocks Minnesota&#x27;s Prediction Market Ban</a></h2>
+          <p class="news-card__summary">A federal judge has blocked Minnesota from enforcing its prediction market ban, ruling that federal law preempts the state measure. The decision came hours after Kalshi lost a separate motion in New York.</p>
+          <div class="news-card__foot">
+            <span>David Christopher</span>
+            <span>Editor · Adrian Keller</span>
+            <a class="digest-topic" href="/topics/prediction-markets/">Prediction markets</a><span>2 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--companies news-card--with-image" data-source-title="eToro Leads $12.5M Round for Onchain Perps Platform Extended" data-topics="DeFi Digital wallets eToro Extended Perpetual futures" data-tags="">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-07-02_etoro-leads-12-5m-funding-round-for-onchain-perpetuals-platform-extended-a10a90a6/" aria-label="Read eToro Leads $12.5M Funding Round for Onchain Perpetuals Platform Extended">
+            <img src="/assets/img/articles/2026-07-02_etoro-leads-12-5m-funding-round-for-onchain-perpetuals-platform-extended-a10a90a6/preview-100922c6ba3c.webp" alt="eToro Leads $12.5M Funding Round for Onchain Perpetuals Platform Extended" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Companies</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2026-07-02">July 2, 2026</time>
+          </div>
+          <h2><a href="/articles/2026-07-02_etoro-leads-12-5m-funding-round-for-onchain-perpetuals-platform-extended-a10a90a6/">eToro Leads $12.5M Funding Round for Onchain Perpetuals Platform Extended</a></h2>
+          <p class="news-card__summary">Retail broker eToro led a $12.5 million funding round for Extended, an onchain perpetual futures platform founded by former Revolut employees. eToro plans to integrate the platform into Zengo, the self-custodial wallet it acquired in April.</p>
+          <div class="news-card__foot">
+            <span>David Christopher</span>
+            <span>Editor · Presence Editorial</span>
+            <span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--companies news-card--with-image" data-source-title="Zuckerberg Directs Meta to Build a Prediction Markets App" data-topics="Prediction markets Markets Arena Kalshi Meta Polymarket prediction markets standalone apps" data-tags="prediction-markets markets">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-06-23_zuckerberg-tasks-meta-with-developing-a-prediction-markets-app-9fcad6cd/" aria-label="Read Zuckerberg Tasks Meta With Developing a Prediction Markets App">
+            <img src="/assets/img/articles/2026-06-23_zuckerberg-tasks-meta-with-developing-a-prediction-markets-app-9fcad6cd/preview-58679fdaf0f4.webp" alt="Zuckerberg Tasks Meta With Developing a Prediction Markets App" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Companies</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2026-06-23">June 23, 2026</time>
+          </div>
+          <h2><a href="/articles/2026-06-23_zuckerberg-tasks-meta-with-developing-a-prediction-markets-app-9fcad6cd/">Zuckerberg Tasks Meta With Developing a Prediction Markets App</a></h2>
+          <p class="news-card__summary">Meta is developing Arena, a prediction markets app intended to compete with Polymarket and Kalshi. It may launch with a points-based system rather than real-money betting.</p>
+          <div class="news-card__foot">
+            <span>David Christopher</span>
+            <span>Editor · Presence Editorial</span>
+            <a class="digest-topic" href="/topics/prediction-markets/">Prediction markets</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Polymarket Partners with Nasdaq to Resolve Pre-IPO Prediction Contracts" data-topics="Prediction markets Markets IPO contracts Market data Nasdaq Private Market prediction markets Private companies" data-tags="prediction-markets markets">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-05-19_polymarket-and-nasdaq-partner-on-pre-ipo-prediction-contracts-aa98ece0/" aria-label="Read Polymarket and Nasdaq Partner on Pre-IPO Prediction Contracts">
+            <img src="/assets/img/articles/2026-05-19_polymarket-and-nasdaq-partner-on-pre-ipo-prediction-contracts-aa98ece0/preview-c78796f76c27.webp" alt="Polymarket and Nasdaq Partner on Pre-IPO Prediction Contracts" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2026-05-19">May 19, 2026</time>
+          </div>
+          <h2><a href="/articles/2026-05-19_polymarket-and-nasdaq-partner-on-pre-ipo-prediction-contracts-aa98ece0/">Polymarket and Nasdaq Partner on Pre-IPO Prediction Contracts</a></h2>
+          <p class="news-card__summary">Nasdaq Private Market will provide the resolution data for Polymarket event contracts tied to privately held companies.</p>
+          <div class="news-card__foot">
+            <span>Jack Inabinet</span>
+            <span>Editor · Brandon Christophe Porter</span>
+            <a class="digest-topic" href="/topics/prediction-markets/">Prediction markets</a><span>2 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Wisconsin Sues Kalshi, Robinhood, Coinbase, Polymarket, Crypto.com For Violating Gambling Ban" data-topics="Coinbase Prediction markets CFTC oversight crypto regulation prediction markets sports betting Wisconsin" data-tags="coinbase prediction-markets">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-04-24_wisconsin-sues-kalshi-robinhood-coinbase-polymarket-and-crypto-com-over-gambling-a883c2d5/" aria-label="Read Wisconsin Sues Kalshi, Robinhood, Coinbase, Polymarket and Crypto.com Over Gambling Ban">
+            <img src="/assets/img/articles/2026-04-24_wisconsin-sues-kalshi-robinhood-coinbase-polymarket-and-crypto-com-over-gambling-a883c2d5/preview-3ec699177854.webp" alt="Wisconsin Sues Kalshi, Robinhood, Coinbase, Polymarket and Crypto.com Over Gambling Ban" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2026-04-24">April 24, 2026</time>
+          </div>
+          <h2><a href="/articles/2026-04-24_wisconsin-sues-kalshi-robinhood-coinbase-polymarket-and-crypto-com-over-gambling-a883c2d5/">Wisconsin Sues Kalshi, Robinhood, Coinbase, Polymarket and Crypto.com Over Gambling Ban</a></h2>
+          <p class="news-card__summary">Wisconsin’s Department of Justice has sued five prediction market operators, arguing that their sports-related “event contracts” amount to illegal gambling.</p>
+          <div class="news-card__foot">
+            <span>Jack Inabinet</span>
+            <span>Editor · Adrian Keller</span>
+            <a class="digest-topic" href="/topics/prediction-markets/">Prediction markets</a><span>2 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Intercontinental Exchange Details $1.6B Polymarket Investment" data-topics="Prediction markets Exchanges Markets Intercontinental Exchange Polymarket prediction markets strategic investment" data-tags="prediction-markets exchanges markets">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-03-27_intercontinental-exchange-completes-1-6b-polymarket-investment-d804d87e/" aria-label="Read Intercontinental Exchange Completes $1.6B Polymarket Investment">
+            <img src="/assets/img/articles/2026-03-27_intercontinental-exchange-completes-1-6b-polymarket-investment-d804d87e/preview-f0327fbe8aaf.webp" alt="Intercontinental Exchange Completes $1.6B Polymarket Investment" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2026-03-27">March 27, 2026</time>
+          </div>
+          <h2><a href="/articles/2026-03-27_intercontinental-exchange-completes-1-6b-polymarket-investment-d804d87e/">Intercontinental Exchange Completes $1.6B Polymarket Investment</a></h2>
+          <p class="news-card__summary">The parent company of the New York Stock Exchange had previously announced plans to invest up to $2 billion in the prediction market last October.</p>
+          <div class="news-card__foot">
+            <span>Jack Inabinet</span>
+            <span>Editor · Brandon Christophe Porter</span>
+            <a class="digest-topic" href="/topics/prediction-markets/">Prediction markets</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="New Bipartisan Senate Bill Would Ban Sports Bets on Prediction Markets" data-topics="Prediction markets Policy Markets CFTC Kalshi Polymarket prediction markets sports betting U.S. regulation" data-tags="prediction-markets policy markets">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-03-23_bipartisan-senate-bill-seeks-to-bar-sports-bets-on-prediction-markets-82ae375a/" aria-label="Read Bipartisan Senate Bill Seeks to Bar Sports Bets on Prediction Markets">
+            <img src="/assets/img/articles/2026-03-23_bipartisan-senate-bill-seeks-to-bar-sports-bets-on-prediction-markets-82ae375a/preview-9379106b8eb8.webp" alt="Bipartisan Senate Bill Seeks to Bar Sports Bets on Prediction Markets" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2026-03-23">March 23, 2026</time>
+          </div>
+          <h2><a href="/articles/2026-03-23_bipartisan-senate-bill-seeks-to-bar-sports-bets-on-prediction-markets-82ae375a/">Bipartisan Senate Bill Seeks to Bar Sports Bets on Prediction Markets</a></h2>
+          <p class="news-card__summary">The proposal now faces the question of whether it can advance to the House of Representatives.</p>
+          <div class="news-card__foot">
+            <span>Bankless</span>
+            <span>Editor · Adrian Keller</span>
+            <a class="digest-topic" href="/topics/prediction-markets/">Prediction markets</a><span>2 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Polymarket Enlists Artificial Intelligence to Police Prediction Market Integrity" data-topics="Prediction markets AI Markets artificial intelligence Compliance Insider trading market surveillance prediction markets" data-tags="prediction-markets ai markets">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-03-10_polymarket-turns-to-ai-to-protect-prediction-market-integrity-96ac26c6/" aria-label="Read Polymarket Turns to AI to Protect Prediction Market Integrity">
+            <img src="/assets/img/articles/2026-03-10_polymarket-turns-to-ai-to-protect-prediction-market-integrity-96ac26c6/preview-7d46a6665305.webp" alt="Polymarket Turns to AI to Protect Prediction Market Integrity" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2026-03-10">March 10, 2026</time>
+          </div>
+          <h2><a href="/articles/2026-03-10_polymarket-turns-to-ai-to-protect-prediction-market-integrity-96ac26c6/">Polymarket Turns to AI to Protect Prediction Market Integrity</a></h2>
+          <p class="news-card__summary">Palantir and TWG AI have developed tools to help Polymarket prevent, detect, and report suspicious trading activity.</p>
+          <div class="news-card__foot">
+            <span>Jack Inabinet</span>
+            <span>Editor · Brandon Christophe Porter</span>
+            <a class="digest-topic" href="/topics/prediction-markets/">Prediction markets</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Polymarket Snaps Up Prediction Market API Startup Dome" data-topics="Prediction markets Markets Startups acquisitions API infrastructure developer ecosystem Polymarket prediction markets" data-tags="prediction-markets markets startups">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-02-19_polymarket-acquires-prediction-market-api-startup-dome-fd5f14b1/" aria-label="Read Polymarket Acquires Prediction-Market API Startup Dome">
+            <img src="/assets/img/articles/2026-02-19_polymarket-acquires-prediction-market-api-startup-dome-fd5f14b1/preview-fb6e23813d9e.webp" alt="Polymarket Acquires Prediction-Market API Startup Dome" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2026-02-19">February 19, 2026</time>
+          </div>
+          <h2><a href="/articles/2026-02-19_polymarket-acquires-prediction-market-api-startup-dome-fd5f14b1/">Polymarket Acquires Prediction-Market API Startup Dome</a></h2>
+          <p class="news-card__summary">The acquisition points to Polymarket’s ambition to become a core infrastructure provider for the prediction-market industry.</p>
+          <div class="news-card__foot">
+            <span>William M. Peaster</span>
+            <span>Editor · Presence Editorial</span>
+            <a class="digest-topic" href="/topics/prediction-markets/">Prediction markets</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Vitalik Buterin Reveals His $70k Winning Prediction Market Strategy" data-topics="Markets Prediction markets Ethereum Oracle risk Polymarket prediction markets Vitalik Buterin" data-tags="markets prediction-markets">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-01-28_vitalik-buterin-describes-his-70-000-prediction-market-strategy-ad678662/" aria-label="Read Vitalik Buterin Describes His $70,000 Prediction-Market Strategy">
+            <img src="/assets/img/articles/2026-01-28_vitalik-buterin-describes-his-70-000-prediction-market-strategy-ad678662/preview-25eaa41f799c.webp" alt="Vitalik Buterin Describes His $70,000 Prediction-Market Strategy" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2026-01-28">January 28, 2026</time>
+          </div>
+          <h2><a href="/articles/2026-01-28_vitalik-buterin-describes-his-70-000-prediction-market-strategy-ad678662/">Vitalik Buterin Describes His $70,000 Prediction-Market Strategy</a></h2>
+          <p class="news-card__summary">Vitalik Buterin says he earned about $70,000 on Polymarket in 2025, a return of roughly 16%.</p>
+          <div class="news-card__foot">
+            <span>Jack Inabinet</span>
+            <span>Editor · Presence Editorial</span>
+            <a class="digest-topic" href="/topics/markets/">Markets</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Portugal Gambling Regulator Orders Polymarket Shutdown" data-topics="Prediction markets Policy Gambling regulation Polymarket Portugal prediction markets presidential election betting" data-tags="prediction-markets policy">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-01-20_portugal-s-gambling-regulator-orders-polymarket-to-shut-down-6b658206/" aria-label="Read Portugal’s Gambling Regulator Orders Polymarket to Shut Down">
+            <img src="/assets/img/articles/2026-01-20_portugal-s-gambling-regulator-orders-polymarket-to-shut-down-6b658206/preview-566a0293af38.webp" alt="Portugal’s Gambling Regulator Orders Polymarket to Shut Down" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2026-01-20">January 20, 2026</time>
+          </div>
+          <h2><a href="/articles/2026-01-20_portugal-s-gambling-regulator-orders-polymarket-to-shut-down-6b658206/">Portugal’s Gambling Regulator Orders Polymarket to Shut Down</a></h2>
+          <p class="news-card__summary">Authorities moved to block the prediction-market platform after a surge in election-related betting.</p>
+          <div class="news-card__foot">
+            <span>Bankless</span>
+            <span>Editor · Adrian Keller</span>
+            <a class="digest-topic" href="/topics/prediction-markets/">Prediction markets</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="6 NFT Predictions for 2026" data-topics="NFTs Bitcoin Ordinals Ethereum art NFT intellectual property NFTs as software x402 payments" data-tags="nfts">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-01-06_six-nft-predictions-for-2026-e727828e/" aria-label="Read Six NFT Predictions for 2026">
+            <img src="/assets/img/articles/2026-01-06_six-nft-predictions-for-2026-e727828e/preview-56ea36a174d2.webp" alt="Six NFT Predictions for 2026" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">ANALYSIS</span>
+            <time class="news-card__date" datetime="2026-01-06">January 6, 2026</time>
+          </div>
+          <h2><a href="/articles/2026-01-06_six-nft-predictions-for-2026-e727828e/">Six NFT Predictions for 2026</a></h2>
+          <p class="news-card__summary">Which developments could shape NFTs next? Here are six predictions for 2026.</p>
+          <div class="news-card__foot">
+            <span>William M. Peaster</span>
+            <span>Editor · Ren Wu</span>
+            <a class="digest-topic" href="/topics/nfts/">NFTs</a><span>3 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Predictive AI Takes on Prediction Markets" data-topics="Prediction markets AI Markets Governance Bittensor subnets CRPS Decentralized AI Forecasting Polymarket prediction markets" data-tags="prediction-markets ai markets governance">
+          <a class="news-card__media" tabindex="-1" href="/articles/2025-12-26_predictive-ai-enters-prediction-markets-0e28355b/" aria-label="Read Predictive AI Enters Prediction Markets">
+            <img src="/assets/img/articles/2025-12-26_predictive-ai-enters-prediction-markets-0e28355b/preview-3788d23eba1f.webp" alt="Predictive AI Enters Prediction Markets" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">ANALYSIS</span>
+            <time class="news-card__date" datetime="2025-12-26">December 26, 2025</time>
+          </div>
+          <h2><a href="/articles/2025-12-26_predictive-ai-enters-prediction-markets-0e28355b/">Predictive AI Enters Prediction Markets</a></h2>
+          <p class="news-card__summary">Synthdata’s decentralized financial AI network is putting its forecasts to work on Polymarket.</p>
+          <div class="news-card__foot">
+            <span>David Christopher</span>
+            <span>Editor · Ren Wu</span>
+            <a class="digest-topic" href="/topics/prediction-markets/">Prediction markets</a><span>4 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Kalshi Signs CNBC and CNN Partnerships" data-topics="Prediction markets Policy elections Kalshi media partnerships Polymarket prediction markets" data-tags="prediction-markets policy">
+          <a class="news-card__media" tabindex="-1" href="/articles/2025-12-04_kalshi-secures-partnerships-with-cnbc-and-cnn-bab647ac/" aria-label="Read Kalshi Secures Partnerships With CNBC and CNN">
+            <img src="/assets/img/articles/2025-12-04_kalshi-secures-partnerships-with-cnbc-and-cnn-bab647ac/preview-91a51104b584.webp" alt="Kalshi Secures Partnerships With CNBC and CNN" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2025-12-04">December 4, 2025</time>
+          </div>
+          <h2><a href="/articles/2025-12-04_kalshi-secures-partnerships-with-cnbc-and-cnn-bab647ac/">Kalshi Secures Partnerships With CNBC and CNN</a></h2>
+          <p class="news-card__summary">The agreements come as mainstream media prepares for the midterm elections.</p>
+          <div class="news-card__foot">
+            <span>David Christopher</span>
+            <span>Editor · Presence Editorial</span>
+            <a class="digest-topic" href="/topics/prediction-markets/">Prediction markets</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Polymarket Begins U.S. Launch for Waitlisted Users" data-topics="Prediction markets CFTC approval Partnerships Polymarket U.S. launch prediction markets sports betting trading volume" data-tags="prediction-markets">
+          <a class="news-card__media" tabindex="-1" href="/articles/2025-12-03_polymarket-starts-u-s-rollout-for-waitlisted-users-8ee4d1b7/" aria-label="Read Polymarket Starts U.S. Rollout for Waitlisted Users">
+            <img src="/assets/img/articles/2025-12-03_polymarket-starts-u-s-rollout-for-waitlisted-users-8ee4d1b7/preview-247c51c1b73e.webp" alt="Polymarket Starts U.S. Rollout for Waitlisted Users" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2025-12-03">December 3, 2025</time>
+          </div>
+          <h2><a href="/articles/2025-12-03_polymarket-starts-u-s-rollout-for-waitlisted-users-8ee4d1b7/">Polymarket Starts U.S. Rollout for Waitlisted Users</a></h2>
+          <p class="news-card__summary">The prediction-market leader is opening with sports betting markets.</p>
+          <div class="news-card__foot">
+            <span>David Christopher</span>
+            <span>Editor · Presence Editorial</span>
+            <a class="digest-topic" href="/topics/prediction-markets/">Prediction markets</a><span>2 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Kalshi Launches Tokenized Prediction Market Shares on Solana" data-topics="Solana Prediction markets Tokenization Markets DeFi event contracts Kalshi prediction markets tokenization" data-tags="solana prediction-markets tokenization markets">
+          <a class="news-card__media" tabindex="-1" href="/articles/2025-12-01_kalshi-brings-tokenized-prediction-market-shares-to-solana-ac69dd00/" aria-label="Read Kalshi Brings Tokenized Prediction Market Shares to Solana">
+            <img src="/assets/img/articles/2025-12-01_kalshi-brings-tokenized-prediction-market-shares-to-solana-ac69dd00/preview-4682a9fa30bf.webp" alt="Kalshi Brings Tokenized Prediction Market Shares to Solana" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2025-12-01">December 1, 2025</time>
+          </div>
+          <h2><a href="/articles/2025-12-01_kalshi-brings-tokenized-prediction-market-shares-to-solana-ac69dd00/">Kalshi Brings Tokenized Prediction Market Shares to Solana</a></h2>
+          <p class="news-card__summary">Kalshi event-contract shares are now available onchain.</p>
+          <div class="news-card__foot">
+            <span>Jack Inabinet</span>
+            <span>Editor · Brandon Christophe Porter</span>
+            <a class="digest-topic" href="/topics/prediction-markets/">Prediction markets</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Polymarket Gets Green Light from CFTC to Reenter U.S. Market" data-topics="Prediction markets Policy Markets CFTC approval Kalshi market volume Polymarket prediction markets U.S. regulation" data-tags="prediction-markets policy markets">
+          <a class="news-card__media" tabindex="-1" href="/articles/2025-11-25_cftc-clears-polymarket-to-return-to-the-u-s-market-e88292e1/" aria-label="Read CFTC Clears Polymarket to Return to the U.S. Market">
+            <img src="/assets/img/articles/2025-11-25_cftc-clears-polymarket-to-return-to-the-u-s-market-e88292e1/preview-96e1ce9af6fb.webp" alt="CFTC Clears Polymarket to Return to the U.S. Market" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2025-11-25">November 25, 2025</time>
+          </div>
+          <h2><a href="/articles/2025-11-25_cftc-clears-polymarket-to-return-to-the-u-s-market-e88292e1/">CFTC Clears Polymarket to Return to the U.S. Market</a></h2>
+          <p class="news-card__summary">Polymarket had already paved the way for its return by acquiring designated contract market QCX this summer.</p>
+          <div class="news-card__foot">
+            <span>Bankless</span>
+            <span>Editor · Adrian Keller</span>
+            <a class="digest-topic" href="/topics/prediction-markets/">Prediction markets</a><span>2 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Polymarket Gains Full CFTC Approval as U.S. Exchange" data-topics="Prediction markets Exchanges Policy CFTC approval Exchange compliance Kalshi Polymarket prediction markets U.S. regulation" data-tags="prediction-markets exchanges policy">
+          <a class="news-card__media" tabindex="-1" href="/articles/2025-11-25_polymarket-secures-full-cftc-approval-to-operate-as-a-u-s-exchange-135662b6/" aria-label="Read Polymarket Secures Full CFTC Approval to Operate as a U.S. Exchange">
+            <img src="/assets/img/articles/2025-11-25_polymarket-secures-full-cftc-approval-to-operate-as-a-u-s-exchange-135662b6/preview-adfb1d7c817b.webp" alt="Polymarket Secures Full CFTC Approval to Operate as a U.S. Exchange" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2025-11-25">November 25, 2025</time>
+          </div>
+          <h2><a href="/articles/2025-11-25_polymarket-secures-full-cftc-approval-to-operate-as-a-u-s-exchange-135662b6/">Polymarket Secures Full CFTC Approval to Operate as a U.S. Exchange</a></h2>
+          <p class="news-card__summary">An amended CFTC designation allows Polymarket to run a regulated U.S. exchange, opening access to brokerages and direct customer trading under full oversight.</p>
+          <div class="news-card__foot">
+            <span>David Christopher</span>
+            <span>Editor · Brandon Christophe Porter</span>
+            <a class="digest-topic" href="/topics/prediction-markets/">Prediction markets</a><span>2 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Polymarket Seeking Funding at Valuation Up to $15B: Bloomberg" data-topics="Prediction markets funding rounds Kalshi Polymarket prediction markets sports betting Trading volumes" data-tags="prediction-markets">
+          <a class="news-card__media" tabindex="-1" href="/articles/2025-10-23_polymarket-and-kalshi-pursue-funding-at-valuations-above-10b-0aa6d4a6/" aria-label="Read Polymarket and Kalshi Pursue Funding at Valuations Above $10B">
+            <img src="/assets/img/articles/2025-10-23_polymarket-and-kalshi-pursue-funding-at-valuations-above-10b-0aa6d4a6/preview-04e2948ed1b1.webp" alt="Polymarket and Kalshi Pursue Funding at Valuations Above $10B" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2025-10-23">October 23, 2025</time>
+          </div>
+          <h2><a href="/articles/2025-10-23_polymarket-and-kalshi-pursue-funding-at-valuations-above-10b-0aa6d4a6/">Polymarket and Kalshi Pursue Funding at Valuations Above $10B</a></h2>
+          <p class="news-card__summary">Polymarket and Kalshi are seeking new investment as interest in prediction markets grows, with sports betting deals and U.S. expansion plans contributing to their momentum.</p>
+          <div class="news-card__foot">
+            <span>David Christopher</span>
+            <span>Editor · Brandon Christophe Porter</span>
+            <a class="digest-topic" href="/topics/prediction-markets/">Prediction markets</a><span>2 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="MetaMask Expands Trading With Hyperliquid, Polymarket Integrations" data-topics="Prediction markets DeFi Markets Crypto trading MetaMask Perpetual futures prediction markets self-custody token incentives" data-tags="prediction-markets defi markets">
+          <a class="news-card__media" tabindex="-1" href="/articles/2025-10-08_metamask-adds-hyperliquid-and-polymarket-trading-integrations-1103bbad/" aria-label="Read MetaMask Adds Hyperliquid and Polymarket Trading Integrations">
+            <img src="/assets/img/articles/2025-10-08_metamask-adds-hyperliquid-and-polymarket-trading-integrations-1103bbad/preview-3d9cc78eae34.webp" alt="MetaMask Adds Hyperliquid and Polymarket Trading Integrations" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2025-10-08">October 8, 2025</time>
+          </div>
+          <h2><a href="/articles/2025-10-08_metamask-adds-hyperliquid-and-polymarket-trading-integrations-1103bbad/">MetaMask Adds Hyperliquid and Polymarket Trading Integrations</a></h2>
+          <p class="news-card__summary">Hyperliquid perpetuals are now live in MetaMask, MetaMask Rewards is expected later this month, and an exclusive Polymarket integration is planned for later this year.</p>
+          <div class="news-card__foot">
+            <span>Bankless</span>
+            <span>Editor · Presence Editorial</span>
+            <a class="digest-topic" href="/topics/prediction-markets/">Prediction markets</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="ICE Invests $2B in Polymarket to Bring Prediction Markets to Wall Street" data-topics="Prediction markets Markets Exchanges Institutional investment Intercontinental Exchange Polymarket prediction markets tokenization" data-tags="prediction-markets markets exchanges">
+          <a class="news-card__media" tabindex="-1" href="/articles/2025-10-07_ice-to-invest-2b-in-polymarket-bringing-prediction-markets-to-wall-street-9be4ae16/" aria-label="Read ICE to Invest $2B in Polymarket, Bringing Prediction Markets to Wall Street">
+            <img src="/assets/img/articles/2025-10-07_ice-to-invest-2b-in-polymarket-bringing-prediction-markets-to-wall-street-9be4ae16/preview-8491d37f1ecf.webp" alt="ICE to Invest $2B in Polymarket, Bringing Prediction Markets to Wall Street" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2025-10-07">October 7, 2025</time>
+          </div>
+          <h2><a href="/articles/2025-10-07_ice-to-invest-2b-in-polymarket-bringing-prediction-markets-to-wall-street-9be4ae16/">ICE to Invest $2B in Polymarket, Bringing Prediction Markets to Wall Street</a></h2>
+          <p class="news-card__summary">Intercontinental Exchange (ICE), the parent company of the New York Stock Exchange, announced a $2 billion investment in prediction-market platform Polymarket.</p>
+          <div class="news-card__foot">
+            <span>Bankless</span>
+            <span>Editor · Brandon Christophe Porter</span>
+            <a class="digest-topic" href="/topics/prediction-markets/">Prediction markets</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Polymarket Integrates Chainlink to Automate Resolutions" data-topics="Prediction markets Markets Payments Chainlink market resolution oracles Polygon prediction markets" data-tags="prediction-markets markets payments">
+          <a class="news-card__media" tabindex="-1" href="/articles/2025-09-12_polymarket-adds-chainlink-to-automate-market-resolutions-4a40c8e8/" aria-label="Read Polymarket Adds Chainlink to Automate Market Resolutions">
+            <img src="/assets/img/articles/2025-09-12_polymarket-adds-chainlink-to-automate-market-resolutions-4a40c8e8/preview-a1d6444c4cc0.webp" alt="Polymarket Adds Chainlink to Automate Market Resolutions" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2025-09-12">September 12, 2025</time>
+          </div>
+          <h2><a href="/articles/2025-09-12_polymarket-adds-chainlink-to-automate-market-resolutions-4a40c8e8/">Polymarket Adds Chainlink to Automate Market Resolutions</a></h2>
+          <p class="news-card__summary">A new oracle setup is designed to reduce settlement delays and disputes while building trust.</p>
+          <div class="news-card__foot">
+            <span>Bankless</span>
+            <span>Editor · Brandon Christophe Porter</span>
+            <a class="digest-topic" href="/topics/prediction-markets/">Prediction markets</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Trump Jr. Joins Polymarket Advisory Board" data-topics="Prediction markets 1789 Capital Donald Trump Jr. Kalshi Polymarket prediction markets U.S. regulation" data-tags="prediction-markets">
+          <a class="news-card__media" tabindex="-1" href="/articles/2025-08-26_trump-jr-takes-advisory-role-at-polymarket-744b62b3/" aria-label="Read Trump Jr. Takes Advisory Role at Polymarket">
+            <img src="/assets/img/articles/2025-08-26_trump-jr-takes-advisory-role-at-polymarket-744b62b3/preview-e3d165fb0e75.webp" alt="Trump Jr. Takes Advisory Role at Polymarket" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2025-08-26">August 26, 2025</time>
+          </div>
+          <h2><a href="/articles/2025-08-26_trump-jr-takes-advisory-role-at-polymarket-744b62b3/">Trump Jr. Takes Advisory Role at Polymarket</a></h2>
+          <p class="news-card__summary">Donald Trump Jr. is investing in Polymarket through his venture firm, 1789 Capital. He already serves as an advisor to Kalshi, a competing prediction market.</p>
+          <div class="news-card__foot">
+            <span>Bankless</span>
+            <span>Editor · Adrian Keller</span>
+            <a class="digest-topic" href="/topics/prediction-markets/">Prediction markets</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Owning Your URL Onchain with 3DNS" data-topics="NFTs Domain security NFT composability NFT infrastructure Onchain identity Optimism Tokenized domains" data-tags="nfts">
+          <a class="news-card__media" tabindex="-1" href="/articles/2025-07-14_putting-your-url-onchain-with-3dns-07d3c22e/" aria-label="Read Putting Your URL Onchain with 3DNS">
+            <img src="/assets/img/articles/2025-07-14_putting-your-url-onchain-with-3dns-07d3c22e/preview-79a645dc65a7.webp" alt="Putting Your URL Onchain with 3DNS" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">ANALYSIS</span>
+            <time class="news-card__date" datetime="2025-07-14">July 14, 2025</time>
+          </div>
+          <h2><a href="/articles/2025-07-14_putting-your-url-onchain-with-3dns-07d3c22e/">Putting Your URL Onchain with 3DNS</a></h2>
+          <p class="news-card__summary">How 3DNS turns traditional .com domains into liquid NFT assets.</p>
+          <div class="news-card__foot">
+            <span>William M. Peaster</span>
+            <span>Editor · Ren Wu</span>
+            <a class="digest-topic" href="/topics/nfts/">NFTs</a><span>3 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Polymarket Launches Partnership with Musk&#x27;s xAI" data-topics="Prediction markets Grok partnership Polymarket prediction markets X xAI" data-tags="prediction-markets">
+          <a class="news-card__media" tabindex="-1" href="/articles/2025-06-06_polymarket-partners-with-elon-musk-s-xai-ff89232f/" aria-label="Read Polymarket Partners with Elon Musk’s xAI">
+            <img src="/assets/img/articles/2025-06-06_polymarket-partners-with-elon-musk-s-xai-ff89232f/preview-34fc3385ece7.webp" alt="Polymarket Partners with Elon Musk’s xAI" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2025-06-06">June 6, 2025</time>
+          </div>
+          <h2><a href="/articles/2025-06-06_polymarket-partners-with-elon-musk-s-xai-ff89232f/">Polymarket Partners with Elon Musk’s xAI</a></h2>
+          <p class="news-card__summary">The crypto-enabled platform will integrate Grok and serve as xAI’s official prediction market partner.</p>
+          <div class="news-card__foot">
+            <span>Bankless</span>
+            <span>Editor · Presence Editorial</span>
+            <a class="digest-topic" href="/topics/prediction-markets/">Prediction markets</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Wall Street&#x27;s Stablecoin Stunner" data-topics="Stablecoins Bitcoin sidechains Circle IPO memecoin token sale prediction markets Trump crypto ventures" data-tags="stablecoins">
+          <a class="news-card__media" tabindex="-1" href="/articles/2025-06-06_wall-street-s-stablecoin-surprise-9a2a100f/" aria-label="Read Wall Street’s Stablecoin Surprise">
+            <img src="/assets/img/articles/2025-06-06_wall-street-s-stablecoin-surprise-9a2a100f/preview-4d42c0379bf5.webp" alt="Wall Street’s Stablecoin Surprise" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2025-06-06">June 6, 2025</time>
+          </div>
+          <h2><a href="/articles/2025-06-06_wall-street-s-stablecoin-surprise-9a2a100f/">Wall Street’s Stablecoin Surprise</a></h2>
+          <p class="news-card__summary">Weekly recap: Circle exceeds expectations as Trump-linked crypto ventures turn adversarial.</p>
+          <div class="news-card__foot">
+            <span>Jack Inabinet &amp; David Christopher</span>
+            <span>Editor · Zanna Gusatsenko</span>
+            <a class="digest-topic" href="/topics/stablecoins/">Stablecoins</a><span>3 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="The Trade War Arrives" data-topics="Markets Bitcoin treasury Circle IPO Crypto markets SEC nomination Stablecoins Tariffs" data-tags="markets">
+          <a class="news-card__media" tabindex="-1" href="/articles/2025-04-05_trade-war-shocks-markets-as-circle-prepares-for-ipo-4757ca76/" aria-label="Read Trade War Shocks Markets as Circle Prepares for IPO">
+            <img src="/assets/img/articles/2025-04-05_trade-war-shocks-markets-as-circle-prepares-for-ipo-4757ca76/preview-78bceec9c7db.webp" alt="Trade War Shocks Markets as Circle Prepares for IPO" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2025-04-05">April 5, 2025</time>
+          </div>
+          <h2><a href="/articles/2025-04-05_trade-war-shocks-markets-as-circle-prepares-for-ipo-4757ca76/">Trade War Shocks Markets as Circle Prepares for IPO</a></h2>
+          <p class="news-card__summary">Weekly recap: Tariff shock rattles markets, while Circle takes a step toward going public.</p>
+          <div class="news-card__foot">
+            <span>William M. Peaster</span>
+            <span>Editor · Presence Editorial</span>
+            <a class="digest-topic" href="/topics/markets/">Markets</a><span>3 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Trump Win Spurs Up-Only" data-topics="Policy Markets Bitcoin Coinbase crypto policy Ethereum Polymarket U.S. elections" data-tags="policy markets bitcoin coinbase">
+          <a class="news-card__media" tabindex="-1" href="/articles/2024-11-08_trump-s-election-win-fuels-a-broad-crypto-rally-2a11d2d0/" aria-label="Read Trump’s Election Win Fuels a Broad Crypto Rally">
+            <img src="/assets/img/articles/2024-11-08_trump-s-election-win-fuels-a-broad-crypto-rally-2a11d2d0/preview-88cb7e3b5635.webp" alt="Trump’s Election Win Fuels a Broad Crypto Rally" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">MARKET UPDATE</span>
+            <time class="news-card__date" datetime="2024-11-08">November 8, 2024</time>
+          </div>
+          <h2><a href="/articles/2024-11-08_trump-s-election-win-fuels-a-broad-crypto-rally-2a11d2d0/">Trump’s Election Win Fuels a Broad Crypto Rally</a></h2>
+          <p class="news-card__summary">Weekly Recap: Bitcoin reaches new all-time highs as Coinbase stages a sharp rebound.</p>
+          <div class="news-card__foot">
+            <span>David Christopher</span>
+            <span>Editor · Brandon Christophe Porter</span>
+            <a class="digest-topic" href="/topics/policy/">Policy</a><span>3 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Polymarket&#x27;s Big Night" data-topics="Prediction markets Policy crypto infrastructure Polymarket prediction markets trading volume U.S. election" data-tags="prediction-markets policy">
+          <a class="news-card__media" tabindex="-1" href="/articles/2024-11-06_polymarket-s-election-night-breakthrough-9ff71954/" aria-label="Read Polymarket’s Election Night Breakthrough">
+            <img src="/assets/img/articles/2024-11-06_polymarket-s-election-night-breakthrough-9ff71954/preview-7270948fab50.webp" alt="Polymarket’s Election Night Breakthrough" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2024-11-06">November 6, 2024</time>
+          </div>
+          <h2><a href="/articles/2024-11-06_polymarket-s-election-night-breakthrough-9ff71954/">Polymarket’s Election Night Breakthrough</a></h2>
+          <p class="news-card__summary">The prediction market became an important resource for users tracking election results.</p>
+          <div class="news-card__foot">
+            <span>Kazu Umemoto</span>
+            <span>Editor · Presence Editorial</span>
+            <a class="digest-topic" href="/topics/prediction-markets/">Prediction markets</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Kalshi &amp; Polymarket Gain Traction in Apple’s App Store" data-topics="Prediction markets App Store rankings Election betting Polymarket volume prediction markets UMA infrastructure Web3 adoption" data-tags="prediction-markets">
+          <a class="news-card__media" tabindex="-1" href="/articles/2024-11-05_kalshi-and-polymarket-climb-apple-s-app-store-rankings-ee4db156/" aria-label="Read Kalshi and Polymarket Climb Apple’s App Store Rankings">
+            <img src="/assets/img/articles/2024-11-05_kalshi-and-polymarket-climb-apple-s-app-store-rankings-ee4db156/preview-6a3927b15ff5.webp" alt="Kalshi and Polymarket Climb Apple’s App Store Rankings" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2024-11-05">November 5, 2024</time>
+          </div>
+          <h2><a href="/articles/2024-11-05_kalshi-and-polymarket-climb-apple-s-app-store-rankings-ee4db156/">Kalshi and Polymarket Climb Apple’s App Store Rankings</a></h2>
+          <p class="news-card__summary">Leading prediction-market betting apps are reaching new download highs on the App Store.</p>
+          <div class="news-card__foot">
+            <span>Kazu Umemoto</span>
+            <span>Editor · Presence Editorial</span>
+            <a class="digest-topic" href="/topics/prediction-markets/">Prediction markets</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Wintermute to Launch New U.S. Election Prediction Market" data-topics="Prediction markets Policy Markets DeFi Ethereum oracles prediction markets Solana U.S. election" data-tags="prediction-markets policy markets">
+          <a class="news-card__media" tabindex="-1" href="/articles/2024-09-17_wintermute-to-launch-u-s-election-prediction-market-299fe889/" aria-label="Read Wintermute to Launch U.S. Election Prediction Market">
+            <img src="/assets/img/articles/2024-09-17_wintermute-to-launch-u-s-election-prediction-market-299fe889/preview-d9273cc92d21.webp" alt="Wintermute to Launch U.S. Election Prediction Market" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2024-09-17">September 17, 2024</time>
+          </div>
+          <h2><a href="/articles/2024-09-17_wintermute-to-launch-u-s-election-prediction-market-299fe889/">Wintermute to Launch U.S. Election Prediction Market</a></h2>
+          <p class="news-card__summary">The trading firm is entering competition with Polymarket and plans to use Chaos Labs’ Edge Proofs Oracle to support data accuracy.</p>
+          <div class="news-card__foot">
+            <span>David Christopher</span>
+            <span>Editor · Ren Wu</span>
+            <a class="digest-topic" href="/topics/prediction-markets/">Prediction markets</a><span>2 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Judge Says CFTC Can&#x27;t Kill Election Event Contracts" data-topics="Policy Prediction markets CFTC regulation Commodity Exchange Act Election contracts Kalshi prediction markets" data-tags="policy prediction-markets">
+          <a class="news-card__media" tabindex="-1" href="/articles/2024-09-12_judge-rules-cftc-cannot-block-election-event-contracts-1c35c7cd/" aria-label="Read Judge Rules CFTC Cannot Block Election Event Contracts">
+            <img src="/assets/img/articles/2024-09-12_judge-rules-cftc-cannot-block-election-event-contracts-1c35c7cd/preview-8102a6160fc7.webp" alt="Judge Rules CFTC Cannot Block Election Event Contracts" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2024-09-12">September 12, 2024</time>
+          </div>
+          <h2><a href="/articles/2024-09-12_judge-rules-cftc-cannot-block-election-event-contracts-1c35c7cd/">Judge Rules CFTC Cannot Block Election Event Contracts</a></h2>
+          <p class="news-card__summary">The CFTC’s effort to regulate prediction markets such as Polymarket is facing a legal setback.</p>
+          <div class="news-card__foot">
+            <span>Jack Inabinet</span>
+            <span>Editor · Brandon Christophe Porter</span>
+            <a class="digest-topic" href="/topics/policy/">Policy</a><span>2 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Harris-Trump Debate and New CPI Data Bring Market Volatility" data-topics="Markets Bitcoin price volatility CPI inflation Federal Reserve rate cuts Polymarket election odds U.S. presidential election" data-tags="markets">
+          <a class="news-card__media" tabindex="-1" href="/articles/2024-09-11_harris-trump-debate-and-fresh-cpi-data-stir-market-volatility-1dd55db8/" aria-label="Read Harris-Trump Debate and Fresh CPI Data Stir Market Volatility">
+            <img src="/assets/img/articles/2024-09-11_harris-trump-debate-and-fresh-cpi-data-stir-market-volatility-1dd55db8/preview-9297f5ebe668.webp" alt="Harris-Trump Debate and Fresh CPI Data Stir Market Volatility" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2024-09-11">September 11, 2024</time>
+          </div>
+          <h2><a href="/articles/2024-09-11_harris-trump-debate-and-fresh-cpi-data-stir-market-volatility-1dd55db8/">Harris-Trump Debate and Fresh CPI Data Stir Market Volatility</a></h2>
+          <p class="news-card__summary">Crypto and traditional financial markets swung sharply on Wednesday.</p>
+          <div class="news-card__foot">
+            <span>David Christopher</span>
+            <span>Editor · Presence Editorial</span>
+            <a class="digest-topic" href="/topics/markets/">Markets</a><span>2 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Solana&#x27;s Polymarket Challenger" data-topics="Solana Prediction markets BET Crypto trading Drift Protocol Polymarket prediction markets" data-tags="solana prediction-markets">
+          <a class="news-card__media" tabindex="-1" href="/articles/2024-08-26_can-drift-s-bet-challenge-polymarket-on-solana-d339547d/" aria-label="Read Can Drift’s BET Challenge Polymarket on Solana?">
+            <img src="/assets/img/articles/2024-08-26_can-drift-s-bet-challenge-polymarket-on-solana-d339547d/preview-d8625701862b.webp" alt="Can Drift’s BET Challenge Polymarket on Solana?" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">GUIDE</span>
+            <time class="news-card__date" datetime="2024-08-26">August 26, 2024</time>
+          </div>
+          <h2><a href="/articles/2024-08-26_can-drift-s-bet-challenge-polymarket-on-solana-d339547d/">Can Drift’s BET Challenge Polymarket on Solana?</a></h2>
+          <p class="news-card__summary">Drift’s BET brings prediction markets to Solana, with a broad range of supported tokens and a straightforward trading interface.</p>
+          <div class="news-card__foot">
+            <span>William M. Peaster</span>
+            <span>Editor · Zanna Gusatsenko</span>
+            <a class="digest-topic" href="/topics/solana/">Solana</a><span>3 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Harris Chooses Minnesota Gov. Tim Walz as VP" data-topics="Policy Campaign outreach crypto regulation Kamala Harris Tim Walz U.S. presidential election" data-tags="policy">
+          <a class="news-card__media" tabindex="-1" href="/articles/2024-08-06_harris-picks-minnesota-governor-tim-walz-as-her-running-mate-e7b2e79b/" aria-label="Read Harris Picks Minnesota Governor Tim Walz as Her Running Mate">
+            <img src="/assets/img/articles/2024-08-06_harris-picks-minnesota-governor-tim-walz-as-her-running-mate-e7b2e79b/preview-5c6a9dbeaa44.webp" alt="Harris Picks Minnesota Governor Tim Walz as Her Running Mate" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2024-08-06">August 6, 2024</time>
+          </div>
+          <h2><a href="/articles/2024-08-06_harris-picks-minnesota-governor-tim-walz-as-her-running-mate-e7b2e79b/">Harris Picks Minnesota Governor Tim Walz as Her Running Mate</a></h2>
+          <p class="news-card__summary">The governor has not publicly addressed crypto regulation, though Minnesota has taken limited steps during his tenure.</p>
+          <div class="news-card__foot">
+            <span>David Christopher</span>
+            <span>Editor · Presence Editorial</span>
+            <a class="digest-topic" href="/topics/policy/">Policy</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Sen. Warren Pushes CFTC to Finalize Ban on Political Betting" data-topics="Policy Prediction markets CFTC regulation Political event contracts political prediction markets Polymarket U.S. elections" data-tags="policy prediction-markets">
+          <a class="news-card__media" tabindex="-1" href="/articles/2024-08-05_warren-urges-cftc-to-finalize-ban-on-political-betting-dd9e29ba/" aria-label="Read Warren Urges CFTC to Finalize Ban on Political Betting">
+            <img src="/assets/img/articles/2024-08-05_warren-urges-cftc-to-finalize-ban-on-political-betting-dd9e29ba/preview-0aa922657730.webp" alt="Warren Urges CFTC to Finalize Ban on Political Betting" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2024-08-05">August 5, 2024</time>
+          </div>
+          <h2><a href="/articles/2024-08-05_warren-urges-cftc-to-finalize-ban-on-political-betting-dd9e29ba/">Warren Urges CFTC to Finalize Ban on Political Betting</a></h2>
+          <p class="news-card__summary">The longtime crypto critic is targeting Polymarket and other prediction markets.</p>
+          <div class="news-card__foot">
+            <span>William M. Peaster</span>
+            <span>Editor · Presence Editorial</span>
+            <a class="digest-topic" href="/topics/policy/">Policy</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Polymarket Surpasses $1B in Total Trading Volume" data-topics="Prediction markets Markets Policy CFTC regulation Polymarket prediction markets trading volume U.S. presidential election" data-tags="prediction-markets markets policy">
+          <a class="news-card__media" tabindex="-1" href="/articles/2024-08-02_polymarket-tops-1-billion-in-cumulative-trading-volume-34640c1d/" aria-label="Read Polymarket Tops $1 Billion in Cumulative Trading Volume">
+            <img src="/assets/img/articles/2024-08-02_polymarket-tops-1-billion-in-cumulative-trading-volume-34640c1d/preview-10d21b7c5926.webp" alt="Polymarket Tops $1 Billion in Cumulative Trading Volume" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2024-08-02">August 2, 2024</time>
+          </div>
+          <h2><a href="/articles/2024-08-02_polymarket-tops-1-billion-in-cumulative-trading-volume-34640c1d/">Polymarket Tops $1 Billion in Cumulative Trading Volume</a></h2>
+          <p class="news-card__summary">The popular prediction market recorded its strongest month yet in July, drawing increased attention amid the U.S. election.</p>
+          <div class="news-card__foot">
+            <span>Jack Inabinet</span>
+            <span>Editor · Adrian Keller</span>
+            <a class="digest-topic" href="/topics/prediction-markets/">Prediction markets</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="As Joe Biden Ends Run, Crypto Reacts Onchain" data-topics="Markets Prediction markets onchain activity political memecoins Polymarket prediction markets U.S. election" data-tags="markets prediction-markets">
+          <a class="news-card__media" tabindex="-1" href="/articles/2024-07-22_biden-ends-reelection-bid-as-crypto-markets-react-onchain-c6504dd4/" aria-label="Read Biden Ends Reelection Bid as Crypto Markets React Onchain">
+            <img src="/assets/img/articles/2024-07-22_biden-ends-reelection-bid-as-crypto-markets-react-onchain-c6504dd4/preview-8157e00623b9.webp" alt="Biden Ends Reelection Bid as Crypto Markets React Onchain" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2024-07-22">July 22, 2024</time>
+          </div>
+          <h2><a href="/articles/2024-07-22_biden-ends-reelection-bid-as-crypto-markets-react-onchain-c6504dd4/">Biden Ends Reelection Bid as Crypto Markets React Onchain</a></h2>
+          <p class="news-card__summary">Polymarket contracts and political memecoins responded sharply to the latest upheaval in the U.S. presidential race.</p>
+          <div class="news-card__foot">
+            <span>David Christopher</span>
+            <span>Editor · Presence Editorial</span>
+            <a class="digest-topic" href="/topics/markets/">Markets</a><span>2 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="The Prediction Market Pickle" data-topics="Prediction markets Markets crypto infrastructure Election betting market accuracy Market liquidity Polymarket prediction markets" data-tags="prediction-markets markets">
+          <a class="news-card__media" tabindex="-1" href="/articles/2024-07-09_prediction-markets-liquidity-challenge-93b5ffc7/" aria-label="Read Prediction Markets’ Liquidity Challenge">
+            <img src="/assets/img/articles/2024-07-09_prediction-markets-liquidity-challenge-93b5ffc7/preview-3cdf421aa09b.webp" alt="Prediction Markets’ Liquidity Challenge" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">ANALYSIS</span>
+            <time class="news-card__date" datetime="2024-07-09">July 9, 2024</time>
+          </div>
+          <h2><a href="/articles/2024-07-09_prediction-markets-liquidity-challenge-93b5ffc7/">Prediction Markets’ Liquidity Challenge</a></h2>
+          <p class="news-card__summary">Polymarket users are betting on the next U.S. president—but can the platform become a broader market for truth?</p>
+          <div class="news-card__foot">
+            <span>Jack Inabinet</span>
+            <span>Editor · Brandon Christophe Porter</span>
+            <a class="digest-topic" href="/topics/prediction-markets/">Prediction markets</a><span>3 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--companies news-card--with-image" data-source-title="Polymarket Raises $45M in Series B Funding" data-topics="Prediction markets Polymarket prediction markets regulation Series B funding U.S. election Venture capital" data-tags="prediction-markets">
+          <a class="news-card__media" tabindex="-1" href="/articles/2024-05-14_polymarket-secures-45m-in-series-b-funding-1d3576b1/" aria-label="Read Polymarket Secures $45M in Series B Funding">
+            <img src="/assets/img/articles/2024-05-14_polymarket-secures-45m-in-series-b-funding-1d3576b1/preview-2da177561d9a.webp" alt="Polymarket Secures $45M in Series B Funding" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Companies</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2024-05-14">May 14, 2024</time>
+          </div>
+          <h2><a href="/articles/2024-05-14_polymarket-secures-45m-in-series-b-funding-1d3576b1/">Polymarket Secures $45M in Series B Funding</a></h2>
+          <p class="news-card__summary">The prediction market raised capital from Peter Thiel’s Founders Fund and Vitalik Buterin.</p>
+          <div class="news-card__foot">
+            <span>David Christopher</span>
+            <span>Editor · Adrian Keller</span>
+            <a class="digest-topic" href="/topics/prediction-markets/">Prediction markets</a><span>2 min read</span>
           </div>
         </article>
     </div>
@@ -237,8 +1125,8 @@
   </div>
 </footer>
 
-<script src="/assets/js/search-terms.js?v=1abf871ed623ef23"></script>
-<script src="/assets/js/site.js?v=95003f9db7ef3c12"></script>
-<script src="/assets/js/news.js?v=f8619a59797c4a9b"></script>
+<script src="/assets/js/search-terms.js?v=be38342d702f579b"></script>
+<script src="/assets/js/site.js?v=78979fa2d6bf5b0a"></script>
+<script src="/assets/js/news.js?v=b1c8d110ce274470"></script>
 </body>
 </html>

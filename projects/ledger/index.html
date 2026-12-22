@@ -10,7 +10,7 @@
 <link rel="icon" href="/assets/img/presence-icon.png" type="image/png">
 <script src="/assets/js/theme.js?v=6e6d87c6d2ac2486"></script>
 <link rel="stylesheet" href="/assets/css/fonts.css?v=cada80bc581fd7fe">
-<link rel="stylesheet" href="/assets/css/site.css?v=1678e60aae3a89db">
+<link rel="stylesheet" href="/assets/css/site.css?v=38af5cf964d57785">
 <template data-presence-slot="SEO:START"></template>
 <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -128,8 +128,12 @@
   </header>
   <section class="project-coverage" aria-labelledby="project-heading">
     <div class="project-tools">
-      <h2 id="project-heading">Related articles <span>2</span></h2>
-
+      <h2 id="project-heading">Related articles <span>13</span></h2>
+      <div class="project-filter">
+        <label class="visually-hidden" for="news-search">Search articles about Ledger</label>
+        <input type="search" id="news-search" data-news-search autocomplete="off" placeholder="Search these articles">
+        <span class="visually-hidden" data-news-results aria-live="polite"></span>
+      </div>
     </div>
     <div class="news-grid is-filtered" id="news-grid">
         <article class="news-card news-card--crypto news-card--with-image" data-topics="Security" data-tags="security">
@@ -148,6 +152,23 @@
             <a class="digest-topic" href="/topics/security/">Security</a><span>4 min read</span>
           </div>
         </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Ledger Confirms Bitcoin App Flaw, Tells Taproot Users to Move Funds Today" data-topics="Bitcoin Security Bitcoin security cryptocurrency wallets Ledger nonce generation Taproot" data-tags="bitcoin security">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-12-11_ledger-confirms-bitcoin-app-vulnerability-and-urges-taproot-users-to-move-funds-7a5fdb77/" aria-label="Read Ledger Confirms Bitcoin App Vulnerability and Urges Taproot Users to Move Funds">
+            <img src="/assets/img/articles/2026-12-11_ledger-confirms-bitcoin-app-vulnerability-and-urges-taproot-users-to-move-funds-7a5fdb77/preview-80ef92506222.webp" alt="Ledger Confirms Bitcoin App Vulnerability and Urges Taproot Users to Move Funds" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2026-12-11">December 11, 2026</time>
+          </div>
+          <h2><a href="/articles/2026-12-11_ledger-confirms-bitcoin-app-vulnerability-and-urges-taproot-users-to-move-funds-7a5fdb77/">Ledger Confirms Bitcoin App Vulnerability and Urges Taproot Users to Move Funds</a></h2>
+          <p class="news-card__summary">Galaxy Research estimates that roughly 1,200 BTC are held in heavily reused Taproot addresses that could be vulnerable.</p>
+          <div class="news-card__foot">
+            <span>David Christopher</span>
+            <span>Editor · Ren Wu</span>
+            <a class="digest-topic" href="/topics/security/">Security</a><span>2 min read</span>
+          </div>
+        </article>
         <article class="news-card news-card--crypto news-card--with-image" data-topics="Security" data-tags="security">
           <a class="news-card__media" tabindex="-1" href="/articles/2026-12-08_docsend-phishing-campaign-targets-ledger-and-trezor-users-c9814c7d61/" aria-label="Read DocSend Phishing Campaign Targets Ledger and Trezor Users">
             <img src="/assets/img/articles/2026-12-08_docsend-phishing-campaign-targets-ledger-and-trezor-users-c9814c7d61/preview-a39433d08dc5.webp" alt="A wide-eyed figure studies a glowing phone." width="1280" height="720" decoding="async" loading="lazy">
@@ -162,6 +183,176 @@
           <div class="news-card__foot">
             <span>Presence Editorial</span>
             <a class="digest-topic" href="/topics/security/">Security</a><span>4 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--technology news-card--with-image" data-source-title="Keystone Breach Widens as Attacker Grabs Its Device Authentication Key" data-topics="Security customer data data breach device authentication hardware wallets phishing supply-chain security" data-tags="security">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-10-26_keystone-breach-deepens-after-attacker-steals-device-authentication-key-9c34418b/" aria-label="Read Keystone Breach Deepens After Attacker Steals Device Authentication Key">
+            <img src="/assets/img/articles/2026-10-26_keystone-breach-deepens-after-attacker-steals-device-authentication-key-9c34418b/preview-e07ce6992149.webp" alt="Keystone Breach Deepens After Attacker Steals Device Authentication Key" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Technology</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2026-10-26">October 26, 2026</time>
+          </div>
+          <h2><a href="/articles/2026-10-26_keystone-breach-deepens-after-attacker-steals-device-authentication-key-9c34418b/">Keystone Breach Deepens After Attacker Steals Device Authentication Key</a></h2>
+          <p class="news-card__summary">The hardware wallet maker plans to destroy 18,835 older devices and says it cannot entirely rule out counterfeits among units received after Oct. 20.</p>
+          <div class="news-card__foot">
+            <span>William M. Peaster</span>
+            <span>Editor · Ren Wu</span>
+            <a class="digest-topic" href="/topics/security/">Security</a><span>3 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--technology news-card--with-image" data-source-title="Ledger Officially Responds to Hardware Wallet Attack" data-topics="Security Cryptocurrency theft hardware wallet security Ledger recovery phrases supply chain attack" data-tags="security">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-10-15_ledger-responds-to-attack-on-hardware-wallets-4fc49a78/" aria-label="Read Ledger Responds to Attack on Hardware Wallets">
+            <img src="/assets/img/articles/2026-10-15_ledger-responds-to-attack-on-hardware-wallets-4fc49a78/preview-0979437ab52c.webp" alt="Ledger Responds to Attack on Hardware Wallets" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Technology</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2026-10-15">October 15, 2026</time>
+          </div>
+          <h2><a href="/articles/2026-10-15_ledger-responds-to-attack-on-hardware-wallets-4fc49a78/">Ledger Responds to Attack on Hardware Wallets</a></h2>
+          <p class="news-card__summary">The company is introducing new reseller security measures after criminals reportedly modified hardware wallets to steal recovery phrases.</p>
+          <div class="news-card__foot">
+            <span>David Christopher</span>
+            <span>Editor · Zanna Gusatsenko</span>
+            <a class="digest-topic" href="/topics/security/">Security</a><span>2 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--companies news-card--with-image" data-source-title="Crypto Hardware Wallet Maker Ledger Targets 2026 IPO: FT" data-topics="Markets crypto IPO digital asset companies funding rounds Ledger Public listings" data-tags="markets">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-01-23_ledger-crypto-hardware-wallet-maker-eyes-2026-ipo-ft-9010799b/" aria-label="Read Ledger, Crypto Hardware Wallet Maker, Eyes 2026 IPO: FT">
+            <img src="/assets/img/articles/2026-01-23_ledger-crypto-hardware-wallet-maker-eyes-2026-ipo-ft-9010799b/preview-5df2e19e5d28.webp" alt="Ledger, Crypto Hardware Wallet Maker, Eyes 2026 IPO: FT" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Companies</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2026-01-23">January 23, 2026</time>
+          </div>
+          <h2><a href="/articles/2026-01-23_ledger-crypto-hardware-wallet-maker-eyes-2026-ipo-ft-9010799b/">Ledger, Crypto Hardware Wallet Maker, Eyes 2026 IPO: FT</a></h2>
+          <p class="news-card__summary">Ledger&#x27;s potential $4 billion crypto IPO would add to a broader wave of public offerings by crypto companies.</p>
+          <div class="news-card__foot">
+            <span>Jack Inabinet</span>
+            <span>Editor · Presence Editorial</span>
+            <a class="digest-topic" href="/topics/markets/">Markets</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Ledger Customers Hit by Third-Party Data Exposure" data-topics="Security Payments Software customer data data breach Global-e hardware wallets Ledger" data-tags="security payments software">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-01-05_ledger-customers-affected-by-third-party-data-exposure-50466f69/" aria-label="Read Ledger Customers Affected by Third-Party Data Exposure">
+            <img src="/assets/img/articles/2026-01-05_ledger-customers-affected-by-third-party-data-exposure-50466f69/preview-18d1f98d1abb.webp" alt="Ledger Customers Affected by Third-Party Data Exposure" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2026-01-05">January 5, 2026</time>
+          </div>
+          <h2><a href="/articles/2026-01-05_ledger-customers-affected-by-third-party-data-exposure-50466f69/">Ledger Customers Affected by Third-Party Data Exposure</a></h2>
+          <p class="news-card__summary">Contact information for some Ledger customers held by a payment-processing partner was exposed in a newly disclosed breach. Ledger said its hardware wallets and software were not compromised.</p>
+          <div class="news-card__foot">
+            <span>Bankless</span>
+            <span>Editor · Presence Editorial</span>
+            <a class="digest-topic" href="/topics/security/">Security</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Ledger Courts Critiques Over Killing Nano S Software Support" data-topics="Software crypto security hardware wallet Ledger Nano S software support" data-tags="software">
+          <a class="news-card__media" tabindex="-1" href="/articles/2025-06-27_ledger-faces-criticism-for-ending-nano-s-software-support-2541b378/" aria-label="Read Ledger Faces Criticism for Ending Nano S Software Support">
+            <img src="/assets/img/articles/2025-06-27_ledger-faces-criticism-for-ending-nano-s-software-support-2541b378/preview-d2c5ad85b2de.webp" alt="Ledger Faces Criticism for Ending Nano S Software Support" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2025-06-27">June 27, 2025</time>
+          </div>
+          <h2><a href="/articles/2025-06-27_ledger-faces-criticism-for-ending-nano-s-software-support-2541b378/">Ledger Faces Criticism for Ending Nano S Software Support</a></h2>
+          <p class="news-card__summary">The hardware wallet, discontinued in 2022, will no longer receive essential software updates.</p>
+          <div class="news-card__foot">
+            <span>Bankless</span>
+            <span>Editor · Zanna Gusatsenko</span>
+            <a class="digest-topic" href="/topics/software/">Software</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--technology news-card--with-image" data-source-title="Ledger Debuts Physical Recovery Key for its Hardware Wallets" data-topics="crypto security hardware wallets Ledger NFC recovery keys" data-tags="">
+          <a class="news-card__media" tabindex="-1" href="/articles/2025-06-24_ledger-introduces-a-physical-recovery-key-for-its-hardware-wallets-c22eac9f/" aria-label="Read Ledger Introduces a Physical Recovery Key for Its Hardware Wallets">
+            <img src="/assets/img/articles/2025-06-24_ledger-introduces-a-physical-recovery-key-for-its-hardware-wallets-c22eac9f/preview-540aaea635ca.webp" alt="Ledger Introduces a Physical Recovery Key for Its Hardware Wallets" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Technology</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2025-06-24">June 24, 2025</time>
+          </div>
+          <h2><a href="/articles/2025-06-24_ledger-introduces-a-physical-recovery-key-for-its-hardware-wallets-c22eac9f/">Ledger Introduces a Physical Recovery Key for Its Hardware Wallets</a></h2>
+          <p class="news-card__summary">The NFC-equipped card lets users restore access to assets on Ledger’s newer hardware devices.</p>
+          <div class="news-card__foot">
+            <span>Bankless</span>
+            <span>Editor · Presence Editorial</span>
+            <span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Ledger Co-Founder Safe Following Kidnapping" data-topics="Startups France kidnapping Ledger personal security ransom" data-tags="startups">
+          <a class="news-card__media" tabindex="-1" href="/articles/2025-01-23_ledger-co-founder-released-after-kidnapping-630a5669/" aria-label="Read Ledger Co-Founder Released After Kidnapping">
+            <img src="/assets/img/articles/2025-01-23_ledger-co-founder-released-after-kidnapping-630a5669/preview-4fb5af4cb229.webp" alt="Ledger Co-Founder Released After Kidnapping" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2025-01-23">January 23, 2025</time>
+          </div>
+          <h2><a href="/articles/2025-01-23_ledger-co-founder-released-after-kidnapping-630a5669/">Ledger Co-Founder Released After Kidnapping</a></h2>
+          <p class="news-card__summary">Ledger co-founder David Balland was abducted from his home in France on Tuesday and released the following day.</p>
+          <div class="news-card__foot">
+            <span>Kazu Umemoto</span>
+            <span>Editor · Presence Editorial</span>
+            <a class="digest-topic" href="/topics/startups/">Startups</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--technology news-card--with-image" data-source-title="Ledger Unveils New Ledger Flex Hardware Wallet" data-topics="Security crypto security hardware wallets Ledger touchscreen devices" data-tags="security">
+          <a class="news-card__media" tabindex="-1" href="/articles/2024-07-26_ledger-introduces-the-flex-a-new-hardware-wallet-338e4c05/" aria-label="Read Ledger Introduces the Flex, a New Hardware Wallet">
+            <img src="/assets/img/articles/2024-07-26_ledger-introduces-the-flex-a-new-hardware-wallet-338e4c05/preview-8b2e4b537bff.webp" alt="Ledger Introduces the Flex, a New Hardware Wallet" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Technology</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2024-07-26">July 26, 2024</time>
+          </div>
+          <h2><a href="/articles/2024-07-26_ledger-introduces-the-flex-a-new-hardware-wallet-338e4c05/">Ledger Introduces the Flex, a New Hardware Wallet</a></h2>
+          <p class="news-card__summary">Ledger has launched the Ledger Flex , a mid-range hardware wallet priced at $249 and designed to provide enhanced security.</p>
+          <div class="news-card__foot">
+            <span>William M. Peaster</span>
+            <span>Editor · Presence Editorial</span>
+            <a class="digest-topic" href="/topics/security/">Security</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Will Ledger... Recover?" data-topics="AI regulation CBDC policy Dogecoin DRC-20 hardware wallet security Ledger Recover Worldcoin" data-tags="">
+          <a class="news-card__media" tabindex="-1" href="/articles/2023-05-20_can-ledger-recover-from-the-backlash-18ef8f99/" aria-label="Read Can Ledger Recover from the Backlash?">
+            <img src="/assets/img/articles/2023-05-20_can-ledger-recover-from-the-backlash-18ef8f99/preview-5e96a1aa018d.webp" alt="Can Ledger Recover from the Backlash?" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2023-05-20">May 20, 2023</time>
+          </div>
+          <h2><a href="/articles/2023-05-20_can-ledger-recover-from-the-backlash-18ef8f99/">Can Ledger Recover from the Backlash?</a></h2>
+          <p class="news-card__summary">Ledger endured a damaging week, leaving open the question of whether users will move past the controversy.</p>
+          <div class="news-card__foot">
+            <span>Donovan Choy</span>
+            <span>Editor · Adrian Keller</span>
+            <span>4 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="The Bankless Guide to Ledger" data-topics="crypto security hardware wallets Ledger Ledger Live NFTs Private keys" data-tags="">
+          <a class="news-card__media" tabindex="-1" href="/articles/2023-04-28_a-guide-to-ledger-hardware-wallets-d5e78066/" aria-label="Read A Guide to Ledger Hardware Wallets">
+            <img src="/assets/img/articles/2023-04-28_a-guide-to-ledger-hardware-wallets-d5e78066/preview-35555d36f6e1.webp" alt="A Guide to Ledger Hardware Wallets" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">GUIDE</span>
+            <time class="news-card__date" datetime="2023-04-28">April 28, 2023</time>
+          </div>
+          <h2><a href="/articles/2023-04-28_a-guide-to-ledger-hardware-wallets-d5e78066/">A Guide to Ledger Hardware Wallets</a></h2>
+          <p class="news-card__summary">Updated September 2023</p>
+          <div class="news-card__foot">
+            <span>Bankless</span>
+            <span>Editor · Zanna Gusatsenko</span>
+            <span>3 min read</span>
           </div>
         </article>
     </div>
@@ -237,8 +428,8 @@
   </div>
 </footer>
 
-<script src="/assets/js/search-terms.js?v=1abf871ed623ef23"></script>
-<script src="/assets/js/site.js?v=95003f9db7ef3c12"></script>
-<script src="/assets/js/news.js?v=f8619a59797c4a9b"></script>
+<script src="/assets/js/search-terms.js?v=be38342d702f579b"></script>
+<script src="/assets/js/site.js?v=78979fa2d6bf5b0a"></script>
+<script src="/assets/js/news.js?v=b1c8d110ce274470"></script>
 </body>
 </html>

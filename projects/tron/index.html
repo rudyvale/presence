@@ -10,7 +10,7 @@
 <link rel="icon" href="/assets/img/presence-icon.png" type="image/png">
 <script src="/assets/js/theme.js?v=6e6d87c6d2ac2486"></script>
 <link rel="stylesheet" href="/assets/css/fonts.css?v=cada80bc581fd7fe">
-<link rel="stylesheet" href="/assets/css/site.css?v=1678e60aae3a89db">
+<link rel="stylesheet" href="/assets/css/site.css?v=38af5cf964d57785">
 <template data-presence-slot="SEO:START"></template>
 <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -128,10 +128,31 @@
   </header>
   <section class="project-coverage" aria-labelledby="project-heading">
     <div class="project-tools">
-      <h2 id="project-heading">Related articles <span>1</span></h2>
-
+      <h2 id="project-heading">Related articles <span>8</span></h2>
+      <div class="project-filter">
+        <label class="visually-hidden" for="news-search">Search articles about TRON</label>
+        <input type="search" id="news-search" data-news-search autocomplete="off" placeholder="Search these articles">
+        <span class="visually-hidden" data-news-results aria-live="polite"></span>
+      </div>
     </div>
     <div class="news-grid is-filtered" id="news-grid">
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Aave Takes Its Savings App to Android and TRON" data-topics="Tether Stablecoins Aave App Android early access Stablecoin yield TRON USDT deposits" data-tags="tether stablecoins">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-11-17_aave-savings-app-expands-to-android-and-tron-a4acec15/" aria-label="Read Aave Savings App Expands to Android and TRON">
+            <img src="/assets/img/articles/2026-11-17_aave-savings-app-expands-to-android-and-tron-a4acec15/preview-a09852661c8b.webp" alt="Aave Savings App Expands to Android and TRON" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2026-11-17">November 17, 2026</time>
+          </div>
+          <h2><a href="/articles/2026-11-17_aave-savings-app-expands-to-android-and-tron-a4acec15/">Aave Savings App Expands to Android and TRON</a></h2>
+          <p class="news-card__summary">Aave App has entered early access on Android and now accepts USDT deposits on TRON, targeting users who already save in dollars on their phones.</p>
+          <div class="news-card__foot">
+            <span>William M. Peaster</span>
+            <span>Editor · Presence Editorial</span>
+            <a class="digest-topic" href="/topics/tether/">Tether</a><span>2 min read</span>
+          </div>
+        </article>
         <article class="news-card news-card--crypto news-card--with-image" data-topics="DeFi Tether Stablecoins" data-tags="defi tether stablecoins">
           <a class="news-card__media" tabindex="-1" href="/articles/2026-11-10_tron-hits-413-million-accounts-amid-mixed-defi-performance-58641e5f0d/" aria-label="Read TRON Hits 413 Million Accounts Amid Mixed DeFi Performance">
             <img src="/assets/img/articles/2026-11-10_tron-hits-413-million-accounts-amid-mixed-defi-performance-58641e5f0d/preview-d73eecfb69f7.webp" alt="A web of illuminated spheres connects distant points in the dark." width="1280" height="720" decoding="async" loading="lazy">
@@ -146,6 +167,108 @@
           <div class="news-card__foot">
             <span>Presence Editorial</span>
             <a class="digest-topic" href="/topics/defi/">DeFi</a><span>4 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Binance Reopens Withdrawals as FBI Pins $6B Hack on North Korea" data-topics="Binance Security crypto laundering cybersecurity North Korea Proof of reserves withdrawals" data-tags="binance security">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-11-02_binance-restores-withdrawals-as-fbi-attributes-6b-hack-to-north-korea-60eb4969/" aria-label="Read Binance Restores Withdrawals as FBI Attributes $6B Hack to North Korea">
+            <img src="/assets/img/articles/2026-11-02_binance-restores-withdrawals-as-fbi-attributes-6b-hack-to-north-korea-60eb4969/preview-6c9fb4785d35.webp" alt="Binance Restores Withdrawals as FBI Attributes $6B Hack to North Korea" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2026-11-02">November 2, 2026</time>
+          </div>
+          <h2><a href="/articles/2026-11-02_binance-restores-withdrawals-as-fbi-attributes-6b-hack-to-north-korea-60eb4969/">Binance Restores Withdrawals as FBI Attributes $6B Hack to North Korea</a></h2>
+          <p class="news-card__summary">Users withdrew a net $3.64B during the first hours after services resumed. Binance’s latest proof-of-reserves report says 10 major tokens are fully backed.</p>
+          <div class="news-card__foot">
+            <span>David Christopher</span>
+            <span>Editor · Presence Editorial</span>
+            <a class="digest-topic" href="/topics/security/">Security</a><span>2 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Kraken Expands xStocks to European Customers" data-topics="Tokenization DeFi European markets Kraken real-world assets tokenized equities xStocks" data-tags="tokenization">
+          <a class="news-card__media" tabindex="-1" href="/articles/2025-09-10_kraken-brings-xstocks-to-european-customers-a56b64de/" aria-label="Read Kraken Brings xStocks to European Customers">
+            <img src="/assets/img/articles/2025-09-10_kraken-brings-xstocks-to-european-customers-a56b64de/preview-6416cb2db9e8.webp" alt="Kraken Brings xStocks to European Customers" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2025-09-10">September 10, 2025</time>
+          </div>
+          <h2><a href="/articles/2025-09-10_kraken-brings-xstocks-to-european-customers-a56b64de/">Kraken Brings xStocks to European Customers</a></h2>
+          <p class="news-card__summary">Kraken’s tokenized equities product has exceeded $3.8 billion in trading volume since launch.</p>
+          <div class="news-card__foot">
+            <span>Bankless</span>
+            <span>Editor · Presence Editorial</span>
+            <a class="digest-topic" href="/topics/tokenization/">Tokenization</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Kraken Expands Tokenized Stocks to Tron" data-topics="Tokenization Markets blockchain expansion Kraken tokenized equities TRON xStocks" data-tags="tokenization markets">
+          <a class="news-card__media" tabindex="-1" href="/articles/2025-08-20_kraken-brings-tokenized-stocks-to-tron-67be495d/" aria-label="Read Kraken Brings Tokenized Stocks to Tron">
+            <img src="/assets/img/articles/2025-08-20_kraken-brings-tokenized-stocks-to-tron-67be495d/preview-514846a321e9.webp" alt="Kraken Brings Tokenized Stocks to Tron" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2025-08-20">August 20, 2025</time>
+          </div>
+          <h2><a href="/articles/2025-08-20_kraken-brings-tokenized-stocks-to-tron-67be495d/">Kraken Brings Tokenized Stocks to Tron</a></h2>
+          <p class="news-card__summary">xStocks has added a third blockchain integration as demand for tokenized equities continues to grow.</p>
+          <div class="news-card__foot">
+            <span>Bankless</span>
+            <span>Editor · Presence Editorial</span>
+            <a class="digest-topic" href="/topics/tokenization/">Tokenization</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Tracking Trump&#x27;s Growing Crypto Empire" data-topics="Conflicts of interest Crypto treasury companies digital collectibles Memecoins Stablecoins Trump family crypto ventures" data-tags="">
+          <a class="news-card__media" tabindex="-1" href="/articles/2025-07-21_a-closer-look-at-trump-s-expanding-crypto-empire-014c565c/" aria-label="Read A Closer Look at Trump’s Expanding Crypto Empire">
+            <img src="/assets/img/articles/2025-07-21_a-closer-look-at-trump-s-expanding-crypto-empire-014c565c/preview-b187a051d826.webp" alt="A Closer Look at Trump’s Expanding Crypto Empire" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">ANALYSIS</span>
+            <time class="news-card__date" datetime="2025-07-21">July 21, 2025</time>
+          </div>
+          <h2><a href="/articles/2025-07-21_a-closer-look-at-trump-s-expanding-crypto-empire-014c565c/">A Closer Look at Trump’s Expanding Crypto Empire</a></h2>
+          <p class="news-card__summary">Six months into his presidency, Donald Trump has reshaped his fortune through his promotion of crypto.</p>
+          <div class="news-card__foot">
+            <span>Jack Inabinet</span>
+            <span>Editor · Ren Wu</span>
+            <span>7 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Justin Sun-Linked TRX Treasury Play Planning Public Debut" data-topics="Eric Trump Public markets Reverse merger SEC investigation TRON TRX treasury" data-tags="">
+          <a class="news-card__media" tabindex="-1" href="/articles/2025-06-16_tron-inc-plans-public-debut-with-trx-treasury-strategy-3a2dcb32/" aria-label="Read Tron, Inc. Plans Public Debut With TRX Treasury Strategy">
+            <img src="/assets/img/articles/2025-06-16_tron-inc-plans-public-debut-with-trx-treasury-strategy-3a2dcb32/preview-86c4b0959b5c.webp" alt="Tron, Inc. Plans Public Debut With TRX Treasury Strategy" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2025-06-16">June 16, 2025</time>
+          </div>
+          <h2><a href="/articles/2025-06-16_tron-inc-plans-public-debut-with-trx-treasury-strategy-3a2dcb32/">Tron, Inc. Plans Public Debut With TRX Treasury Strategy</a></h2>
+          <p class="news-card__summary">The firm linked to Justin Sun is working closely with Eric Trump, who is expected to take a senior leadership role.</p>
+          <div class="news-card__foot">
+            <span>Bankless</span>
+            <span>Editor · Presence Editorial</span>
+            <span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="How Stablecoins Make the World Better" data-topics="Stablecoins Cross-border payments decentralized finance Digital savings Financial inclusion onchain credit" data-tags="stablecoins">
+          <a class="news-card__media" tabindex="-1" href="/articles/2025-04-03_how-stablecoins-can-improve-the-world-1130628a/" aria-label="Read How Stablecoins Can Improve the World">
+            <img src="/assets/img/articles/2025-04-03_how-stablecoins-can-improve-the-world-1130628a/preview-03d9bf85b82f.webp" alt="How Stablecoins Can Improve the World" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">ANALYSIS</span>
+            <time class="news-card__date" datetime="2025-04-03">April 3, 2025</time>
+          </div>
+          <h2><a href="/articles/2025-04-03_how-stablecoins-can-improve-the-world-1130628a/">How Stablecoins Can Improve the World</a></h2>
+          <p class="news-card__summary">This cycle, much of the crypto industry has focused on shaping the internet’s future by creating new tokens. Yet alongside the noise on Crypto Twitter, a quieter shift has been expanding access to financial services in parts of the world.</p>
+          <div class="news-card__foot">
+            <span>Nick Shaheen</span>
+            <span>Editor · Zanna Gusatsenko</span>
+            <a class="digest-topic" href="/topics/stablecoins/">Stablecoins</a><span>3 min read</span>
           </div>
         </article>
     </div>
@@ -221,8 +344,8 @@
   </div>
 </footer>
 
-<script src="/assets/js/search-terms.js?v=1abf871ed623ef23"></script>
-<script src="/assets/js/site.js?v=95003f9db7ef3c12"></script>
-<script src="/assets/js/news.js?v=f8619a59797c4a9b"></script>
+<script src="/assets/js/search-terms.js?v=be38342d702f579b"></script>
+<script src="/assets/js/site.js?v=78979fa2d6bf5b0a"></script>
+<script src="/assets/js/news.js?v=b1c8d110ce274470"></script>
 </body>
 </html>
