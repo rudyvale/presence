@@ -10,7 +10,7 @@
 <link rel="icon" href="/assets/img/presence-icon.png" type="image/png">
 <script src="/assets/js/theme.js?v=6e6d87c6d2ac2486"></script>
 <link rel="stylesheet" href="/assets/css/fonts.css?v=cada80bc581fd7fe">
-<link rel="stylesheet" href="/assets/css/site.css?v=38af5cf964d57785">
+<link rel="stylesheet" href="/assets/css/site.css?v=6f4218097a43988c">
 <template data-presence-slot="SEO:START"></template>
 <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -128,8 +128,12 @@
   </header>
   <section class="project-coverage" aria-labelledby="project-heading">
     <div class="project-tools">
-      <h2 id="project-heading">Related articles <span>6</span></h2>
-
+      <h2 id="project-heading">Related articles <span>23</span></h2>
+      <div class="project-filter">
+        <label class="visually-hidden" for="news-search">Search articles about Chainalysis</label>
+        <input type="search" id="news-search" data-news-search autocomplete="off" placeholder="Search these articles">
+        <span class="visually-hidden" data-news-results aria-live="polite"></span>
+      </div>
     </div>
     <div class="news-grid is-filtered" id="news-grid">
         <article class="news-card news-card--crypto news-card--with-image" data-source-title="Binance Reopens Withdrawals as FBI Pins $6B Hack on North Korea" data-topics="Binance Security crypto laundering cybersecurity North Korea Proof of reserves withdrawals" data-tags="binance security">
@@ -199,6 +203,38 @@
             <span>2 min read</span>
           </div>
         </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Crypto&#x27;s New Defense Protocol" data-topics="Networks Governance DeFi hacks Safe SAFE token staking Safenet transaction security validator networks" data-tags="networks governance">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-04-03_crypto-s-new-defense-protocol-7cc5b452/" aria-label="Read Crypto’s New Defense Protocol">
+            <img src="/assets/img/articles/2026-04-03_crypto-s-new-defense-protocol-7cc5b452/preview-82f33a5587f3.webp" alt="Crypto’s New Defense Protocol" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">ANALYSIS</span>
+            <time class="news-card__date" datetime="2026-04-03">April 3, 2026</time>
+          </div>
+          <h2><a href="/articles/2026-04-03_crypto-s-new-defense-protocol-7cc5b452/">Crypto’s New Defense Protocol</a></h2>
+          <p class="news-card__summary">Safe has launched a decentralized validator network designed to stop malicious transactions before they execute.</p>
+          <div class="news-card__foot">
+            <span>Bankless</span>
+            <a class="digest-topic" href="/topics/networks/">Networks</a><span>4 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Safenet: The Security Layer Crypto Has Been Missing" data-topics="Security Governance Bybit hack crypto security Safe SAFE staking Safenet validator networks" data-tags="security governance">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-04-03_safenet-the-missing-security-layer-for-crypto-020179f9/" aria-label="Read Safenet: The Missing Security Layer for Crypto">
+            <img src="/assets/img/articles/2026-04-03_safenet-the-missing-security-layer-for-crypto-020179f9/preview-d2b1c7e70a17.webp" alt="Safenet: The Missing Security Layer for Crypto" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">ANALYSIS</span>
+            <time class="news-card__date" datetime="2026-04-03">April 3, 2026</time>
+          </div>
+          <h2><a href="/articles/2026-04-03_safenet-the-missing-security-layer-for-crypto-020179f9/">Safenet: The Missing Security Layer for Crypto</a></h2>
+          <p class="news-card__summary">Safe has launched a decentralized validator network designed to stop malicious transactions before they execute. Here’s how it works—and why it matters.</p>
+          <div class="news-card__foot">
+            <span>Jean-Paul Faraj</span>
+            <a class="digest-topic" href="/topics/security/">Security</a><span>4 min read</span>
+          </div>
+        </article>
         <article class="news-card news-card--crypto news-card--with-image" data-source-title="Chainalysis Estimate Pegs Iran&#x27;s Crypto Ecosystem at $7.8B Last Year" data-topics="Chainalysis crypto inflows geopolitical risk Iran cryptocurrency Islamic Revolutionary Guard Corps" data-tags="">
           <a class="news-card__media" tabindex="-1" href="/articles/2026-01-16_chainalysis-puts-iran-s-crypto-ecosystem-above-7-8-billion-in-2025-0a2dad45/" aria-label="Read Chainalysis Puts Iran’s Crypto Ecosystem Above $7.8 Billion in 2025">
             <img src="/assets/img/articles/2026-01-16_chainalysis-puts-iran-s-crypto-ecosystem-above-7-8-billion-in-2025-0a2dad45/preview-65bbd9416ac0.webp" alt="Chainalysis Puts Iran’s Crypto Ecosystem Above $7.8 Billion in 2025" width="1280" height="720" decoding="async" loading="lazy">
@@ -216,6 +252,22 @@
             <span>1 min read</span>
           </div>
         </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Russia Set to Trial Cross-Border Crypto Payments" data-topics="Payments Policy Blockchain traceability Cross-border payments Russia crypto policy Sanctions evasion" data-tags="payments policy">
+          <a class="news-card__media" tabindex="-1" href="/articles/2024-08-30_russia-to-test-cross-border-crypto-payments-eb24beb2/" aria-label="Read Russia to Test Cross-Border Crypto Payments">
+            <img src="/assets/img/articles/2024-08-30_russia-to-test-cross-border-crypto-payments-eb24beb2/preview-0bc1eb2bb562.webp" alt="Russia to Test Cross-Border Crypto Payments" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2024-08-30">August 30, 2024</time>
+          </div>
+          <h2><a href="/articles/2024-08-30_russia-to-test-cross-border-crypto-payments-eb24beb2/">Russia to Test Cross-Border Crypto Payments</a></h2>
+          <p class="news-card__summary">Putin signs legislation permitting crypto payments for international trade.</p>
+          <div class="news-card__foot">
+            <span>David Christopher</span>
+            <a class="digest-topic" href="/topics/payments/">Payments</a><span>1 min read</span>
+          </div>
+        </article>
         <article class="news-card news-card--crypto news-card--with-image" data-source-title="Sonne Finance Suffers $20 Million Hack" data-topics="Security crypto theft DeFi exploit Optimism smart contract security Sonne Finance token markets" data-tags="security">
           <a class="news-card__media" tabindex="-1" href="/articles/2024-05-15_sonne-finance-hit-by-20-million-exploit-5411d5c3/" aria-label="Read Sonne Finance Hit by $20 Million Exploit">
             <img src="/assets/img/articles/2024-05-15_sonne-finance-hit-by-20-million-exploit-5411d5c3/preview-9b53eb262d4f.webp" alt="Sonne Finance Hit by $20 Million Exploit" width="1280" height="720" decoding="async" loading="lazy">
@@ -231,6 +283,229 @@
             <span>David Christopher</span>
             <span>Editor · Presence Editorial</span>
             <a class="digest-topic" href="/topics/security/">Security</a><span>2 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Crypto&#x27;s Future is Asia" data-topics="Policy Asian crypto adoption China and blockchain policy crypto regulation Hong Kong crypto ETFs Regional Web3 hubs Stablecoins and payments" data-tags="policy">
+          <a class="news-card__media" tabindex="-1" href="/articles/2024-04-30_asia-could-be-crypto-s-next-growth-engine-11c89752/" aria-label="Read Asia Could Be Crypto’s Next Growth Engine">
+            <img src="/assets/img/articles/2024-04-30_asia-could-be-crypto-s-next-growth-engine-11c89752/preview-3be383a0c4b8.webp" alt="Asia Could Be Crypto’s Next Growth Engine" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">ANALYSIS</span>
+            <time class="news-card__date" datetime="2024-04-30">April 30, 2024</time>
+          </div>
+          <h2><a href="/articles/2024-04-30_asia-could-be-crypto-s-next-growth-engine-11c89752/">Asia Could Be Crypto’s Next Growth Engine</a></h2>
+          <p class="news-card__summary">With U.S. regulators increasing pressure on the industry, Asia may become a major source of growth this cycle.</p>
+          <div class="news-card__foot">
+            <span>David Christopher</span>
+            <a class="digest-topic" href="/topics/policy/">Policy</a><span>6 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Warren&#x27;s Anti-Crypto Crusade" data-topics="Bitcoin ETF speculation Elizabeth Warren Reddit Community Points Ripple and SEC Uniswap fees US crypto regulation" data-tags="">
+          <a class="news-card__media" tabindex="-1" href="/articles/2023-10-21_warren-s-campaign-against-crypto-0cfebafb/" aria-label="Read Warren’s Campaign Against Crypto">
+            <img src="/assets/img/articles/2023-10-21_warren-s-campaign-against-crypto-0cfebafb/preview-bf3616cc37fc.webp" alt="Warren’s Campaign Against Crypto" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2023-10-21">October 21, 2023</time>
+          </div>
+          <h2><a href="/articles/2023-10-21_warren-s-campaign-against-crypto-0cfebafb/">Warren’s Campaign Against Crypto</a></h2>
+          <p class="news-card__summary">Weekly recap: Warren’s push against digital assets and Uniswap’s new fee</p>
+          <div class="news-card__foot">
+            <span>Bankless</span>
+            <span>3 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Warren&#x27;s Anti-Crypto Crusade" data-topics="Policy Bitcoin ETF crypto regulation Elizabeth Warren Reddit Community Points Terrorism financing Uniswap fees" data-tags="policy">
+          <a class="news-card__media" tabindex="-1" href="/articles/2023-10-21_warren-s-campaign-against-crypto-cca9f669/" aria-label="Read Warren’s Campaign Against Crypto">
+            <img src="/assets/img/articles/2023-10-21_warren-s-campaign-against-crypto-cca9f669/preview-bf3616cc37fc.webp" alt="Warren’s Campaign Against Crypto" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2023-10-21">October 21, 2023</time>
+          </div>
+          <h2><a href="/articles/2023-10-21_warren-s-campaign-against-crypto-cca9f669/">Warren’s Campaign Against Crypto</a></h2>
+          <p class="news-card__summary">US Senator Elizabeth Warren is intensifying opposition to crypto in Washington through a multi-pronged effort to regulate the industry in the United States.</p>
+          <div class="news-card__foot">
+            <span>Bankless</span>
+            <a class="digest-topic" href="/topics/policy/">Policy</a><span>3 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="America Attacks!" data-topics="Policy Exchanges Arbitrum sequencer exchange withdrawals SEC lawsuits Token delistings U.S. crypto regulation wallet security" data-tags="policy exchanges">
+          <a class="news-card__media" tabindex="-1" href="/articles/2023-06-10_regulatory-pressure-mounts-on-crypto-in-the-u-s-597ea460/" aria-label="Read Regulatory Pressure Mounts on Crypto in the U.S.">
+            <img src="/assets/img/articles/2023-06-10_regulatory-pressure-mounts-on-crypto-in-the-u-s-597ea460/preview-5f9ede81f12a.webp" alt="Regulatory Pressure Mounts on Crypto in the U.S." width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2023-06-10">June 10, 2023</time>
+          </div>
+          <h2><a href="/articles/2023-06-10_regulatory-pressure-mounts-on-crypto-in-the-u-s-597ea460/">Regulatory Pressure Mounts on Crypto in the U.S.</a></h2>
+          <p class="news-card__summary">Weekly recap: SEC lawsuits hit exchanges as altcoins slide</p>
+          <div class="news-card__foot">
+            <a class="digest-topic" href="/topics/policy/">Policy</a><span>3 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="America Attacks!" data-topics="Policy Crypto exchange lawsuits crypto theft Layer-2 centralization Mixed-reality headsets SEC crypto enforcement Token delistings" data-tags="policy">
+          <a class="news-card__media" tabindex="-1" href="/articles/2023-06-10_u-s-regulators-target-crypto-6a9af208/" aria-label="Read U.S. Regulators Target Crypto">
+            <img src="/assets/img/articles/2023-06-10_u-s-regulators-target-crypto-6a9af208/preview-5f9ede81f12a.webp" alt="U.S. Regulators Target Crypto" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">EDITORIAL</span>
+            <time class="news-card__date" datetime="2023-06-10">June 10, 2023</time>
+          </div>
+          <h2><a href="/articles/2023-06-10_u-s-regulators-target-crypto-6a9af208/">U.S. Regulators Target Crypto</a></h2>
+          <p class="news-card__summary">Weekly recap: SEC lawsuits trigger a sharp decline in altcoins</p>
+          <div class="news-card__foot">
+            <span>Bankless</span>
+            <a class="digest-topic" href="/topics/policy/">Policy</a><span>3 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="The Political Minefield of CBDCs" data-topics="central bank digital currencies crypto regulation Digital payments financial privacy Stablecoins U.S. politics" data-tags="">
+          <a class="news-card__media" tabindex="-1" href="/articles/2023-05-22_the-political-minefield-of-cbdcs-90f6f2a8/" aria-label="Read The Political Minefield of CBDCs">
+            <img src="/assets/img/articles/2023-05-22_the-political-minefield-of-cbdcs-90f6f2a8/preview-d068fd1554d8.webp" alt="The Political Minefield of CBDCs" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">EDITORIAL</span>
+            <time class="news-card__date" datetime="2023-05-22">May 22, 2023</time>
+          </div>
+          <h2><a href="/articles/2023-05-22_the-political-minefield-of-cbdcs-90f6f2a8/">The Political Minefield of CBDCs</a></h2>
+          <p class="news-card__summary">A “digital dollar” may sound harmless, but adopting a central bank digital currency (CBDC) could have far-reaching consequences—and politicians may soon be talking about it more often.</p>
+          <div class="news-card__foot">
+            <span>Bankless &amp; Donovan Choy</span>
+            <span>5 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="The Political Minefield of CBDCs" data-topics="central bank digital currencies cryptocurrency policy Digital payments financial privacy Stablecoins U.S. politics" data-tags="">
+          <a class="news-card__media" tabindex="-1" href="/articles/2023-05-22_the-political-risks-of-cbdcs-2476de5d/" aria-label="Read The Political Risks of CBDCs">
+            <img src="/assets/img/articles/2023-05-22_the-political-risks-of-cbdcs-2476de5d/preview-d068fd1554d8.webp" alt="The Political Risks of CBDCs" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">ANALYSIS</span>
+            <time class="news-card__date" datetime="2023-05-22">May 22, 2023</time>
+          </div>
+          <h2><a href="/articles/2023-05-22_the-political-risks-of-cbdcs-2476de5d/">The Political Risks of CBDCs</a></h2>
+          <p class="news-card__summary">A “digital dollar” may sound harmless, but introducing a central bank digital currency (CBDC) could have far-reaching consequences. The issue is already drawing attention from politicians across the country.</p>
+          <div class="news-card__foot">
+            <span>Donovan Choy</span>
+            <span>5 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="What Regulators Still Don&#x27;t Get About Crypto" data-topics="Policy Bitcoin energy use Consumer protection crypto regulation financial access financial innovation Money laundering" data-tags="policy">
+          <a class="news-card__media" tabindex="-1" href="/articles/2023-04-05_what-regulators-still-misunderstand-about-crypto-b4f96438/" aria-label="Read What Regulators Still Misunderstand About Crypto">
+            <img src="/assets/img/articles/2023-04-05_what-regulators-still-misunderstand-about-crypto-b4f96438/preview-1611bba54210.webp" alt="What Regulators Still Misunderstand About Crypto" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">OPINION</span>
+            <time class="news-card__date" datetime="2023-04-05">April 5, 2023</time>
+          </div>
+          <h2><a href="/articles/2023-04-05_what-regulators-still-misunderstand-about-crypto-b4f96438/">What Regulators Still Misunderstand About Crypto</a></h2>
+          <p class="news-card__summary">Five familiar criticisms of crypto—and why they fall short.</p>
+          <div class="news-card__foot">
+            <span>Donovan Choy</span>
+            <a class="digest-topic" href="/topics/policy/">Policy</a><span>8 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Bank Run Speedruns" data-topics="Arbitrum airdrop banking crisis crypto industry updates DeFi exploit Ethereum Stablecoins" data-tags="">
+          <a class="news-card__media" tabindex="-1" href="/articles/2023-03-18_bank-run-speedruns-a7e12fb6/" aria-label="Read Bank Run Speedruns">
+            <img src="/assets/img/articles/2023-03-18_bank-run-speedruns-a7e12fb6/preview-2e9b59398c62.webp" alt="Bank Run Speedruns" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2023-03-18">March 18, 2023</time>
+          </div>
+          <h2><a href="/articles/2023-03-18_bank-run-speedruns-a7e12fb6/">Bank Run Speedruns</a></h2>
+          <p class="news-card__summary">It was a turbulent week for finance and crypto. Traditional finance came under pressure, while crypto markets climbed, though the sector also faced several major shocks.</p>
+          <div class="news-card__foot">
+            <span>Bankless</span>
+            <span>4 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Bank Run Speedruns" data-topics="Arbitrum airdrop Bank runs crypto ecosystem updates DeFi security Euler Finance exploit Stablecoins" data-tags="">
+          <a class="news-card__media" tabindex="-1" href="/articles/2023-03-18_bank-runs-at-speed-a-week-of-financial-turmoil-885d6633/" aria-label="Read Bank Runs at Speed: A Week of Financial Turmoil">
+            <img src="/assets/img/articles/2023-03-18_bank-runs-at-speed-a-week-of-financial-turmoil-885d6633/preview-2e9b59398c62.webp" alt="Bank Runs at Speed: A Week of Financial Turmoil" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2023-03-18">March 18, 2023</time>
+          </div>
+          <h2><a href="/articles/2023-03-18_bank-runs-at-speed-a-week-of-financial-turmoil-885d6633/">Bank Runs at Speed: A Week of Financial Turmoil</a></h2>
+          <p class="news-card__summary">It was a turbulent week for finance and crypto. Traditional finance faced mounting pressure, while crypto markets rallied alongside several significant scares.</p>
+          <div class="news-card__foot">
+            <span>Donovan Choy</span>
+            <span>5 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="The Tornado Cash Chilling Effect" data-topics="chilling effect crypto privacy DeFi censorship First Amendment OFAC regulation Tornado Cash sanctions" data-tags="">
+          <a class="news-card__media" tabindex="-1" href="/articles/2022-08-15_tornado-cash-and-the-chilling-effect-c3147f31/" aria-label="Read Tornado Cash and the Chilling Effect">
+            <img src="/assets/img/articles/2022-08-15_tornado-cash-and-the-chilling-effect-c3147f31/preview-079d3c939c84.webp" alt="Tornado Cash and the Chilling Effect" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">OPINION</span>
+            <time class="news-card__date" datetime="2022-08-15">August 15, 2022</time>
+          </div>
+          <h2><a href="/articles/2022-08-15_tornado-cash-and-the-chilling-effect-c3147f31/">Tornado Cash and the Chilling Effect</a></h2>
+          <p class="news-card__summary">The U.S. Treasury has sanctioned a crypto privacy mixer. The response should be measured, not panicked.</p>
+          <div class="news-card__foot">
+            <span>David Hoffman</span>
+            <span>5 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="US Treasury Sanctions Tornado Cash 🌪️" data-topics="Policy Solana DeFi Arbitrum Nova crypto regulation Ethereum Merge Goerli testnet Solana TVL Tornado Cash sanctions" data-tags="policy solana defi">
+          <a class="news-card__media" tabindex="-1" href="/articles/2022-08-13_us-treasury-sanctions-tornado-cash-cbea9e4e/" aria-label="Read US Treasury Sanctions Tornado Cash 🌪️">
+            <img src="/assets/img/articles/2022-08-13_us-treasury-sanctions-tornado-cash-cbea9e4e/preview-c1e5e6370a33.webp" alt="US Treasury Sanctions Tornado Cash 🌪️" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2022-08-13">August 13, 2022</time>
+          </div>
+          <h2><a href="/articles/2022-08-13_us-treasury-sanctions-tornado-cash-cbea9e4e/">US Treasury Sanctions Tornado Cash 🌪️</a></h2>
+          <p class="news-card__summary">Goerli Merge | Tornado Cash Ban | Fake Solana DeFi?</p>
+          <div class="news-card__foot">
+            <span>Donovan Choy</span>
+            <a class="digest-topic" href="/topics/policy/">Policy</a><span>5 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Analyzing the Ronin bridge hack" data-topics="Security NFTs Bridge security crypto theft Laundering Multi-signature compromise Ronin bridge hack validator networks" data-tags="security nfts">
+          <a class="news-card__media" tabindex="-1" href="/articles/2022-03-29_examining-the-ronin-bridge-hack-56cffe3f/" aria-label="Read Examining the Ronin Bridge Hack">
+            <img src="/assets/img/articles/2022-03-29_examining-the-ronin-bridge-hack-56cffe3f/preview-dcea4497a85c.webp" alt="Examining the Ronin Bridge Hack" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">ANALYSIS</span>
+            <time class="news-card__date" datetime="2022-03-29">March 29, 2022</time>
+          </div>
+          <h2><a href="/articles/2022-03-29_examining-the-ronin-bridge-hack-56cffe3f/">Examining the Ronin Bridge Hack</a></h2>
+          <p class="news-card__summary">Sky Mavis, the creator of the leading NFT game Axie Infinity, was blindsided by a major hack.</p>
+          <div class="news-card__foot">
+            <span>William M. Peaster</span>
+            <a class="digest-topic" href="/topics/security/">Security</a><span>4 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="The World Needs Crypto" data-topics="Markets crypto adoption decentralized finance emerging markets Latin America Small businesses Stablecoins" data-tags="markets">
+          <a class="news-card__media" tabindex="-1" href="/articles/2021-09-15_why-emerging-markets-need-crypto-77b9de51/" aria-label="Read Why Emerging Markets Need Crypto">
+            <img src="/assets/img/articles/2021-09-15_why-emerging-markets-need-crypto-77b9de51/preview-bf783b813f0f.webp" alt="Why Emerging Markets Need Crypto" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">EDITORIAL</span>
+            <time class="news-card__date" datetime="2021-09-15">September 15, 2021</time>
+          </div>
+          <h2><a href="/articles/2021-09-15_why-emerging-markets-need-crypto-77b9de51/">Why Emerging Markets Need Crypto</a></h2>
+          <p class="news-card__summary">How crypto could support growth in emerging economies</p>
+          <div class="news-card__foot">
+            <span>Ryan Sean Adams</span>
+            <a class="digest-topic" href="/topics/markets/">Markets</a><span>7 min read</span>
           </div>
         </article>
     </div>
@@ -307,7 +582,7 @@
 </footer>
 
 <script src="/assets/js/search-terms.js?v=be38342d702f579b"></script>
-<script src="/assets/js/site.js?v=78979fa2d6bf5b0a"></script>
+<script src="/assets/js/site.js?v=258f2d6cc51ee4b9"></script>
 <script src="/assets/js/news.js?v=b1c8d110ce274470"></script>
 </body>
 </html>

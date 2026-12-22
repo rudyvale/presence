@@ -1,0 +1,321 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; connect-src 'self'; font-src 'self'; form-action https://api.follow.it/subscription-form/V2w0UFFkM1RLNnc4YjRxR2FId1NSZnJkdWpTQjNHVnlWY0lBdzhJMmtCcytNMmFEaXN5WGR3WkpWUGpaZUpMQWYrcitCTXF1U3p4VGJMU2FMR1lHNDV3VG5tU2RvZUd5VGkxd20wSW5vcVp2MExYZm8vTUtlZzd2REFpV0JDamJ8aUFYRDNXQ0xLd3VXeDhCendaQVhaNDNvZDZIY2ZNd2NWdVBNWW92eTJVaz0=/8 https://follow.it; frame-src 'none'; img-src 'self'; manifest-src 'none'; media-src 'none'; object-src 'none'; script-src 'self'; style-src 'self'; worker-src 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="no-referrer">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>How Optimistic Ethereum Works — PRESENCE</title>
+<meta name="description" content="High gas fees are becoming increasingly frustrating. Sending ETH can cost $10, trading on Uniswap $50, and deploying a DAO or performing another complex computation hundreds of dollars.">
+<link rel="icon" href="/assets/img/presence-icon.png" type="image/png">
+<script src="/assets/js/theme.js?v=6e6d87c6d2ac2486"></script>
+<link rel="stylesheet" href="/assets/css/fonts.css?v=cada80bc581fd7fe">
+<link rel="stylesheet" href="/assets/css/site.css?v=6f4218097a43988c">
+<template data-presence-slot="SEO:START"></template>
+<link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="canonical" href="https://presence.news/articles/2021-02-03_how-optimistic-ethereum-works-c505bfa1/">
+<link rel="alternate" type="application/rss+xml" title="PRESENCE RSS" href="https://presence.news/feed.xml">
+<meta name="robots" content="max-image-preview:large">
+<meta property="og:url" content="https://presence.news/articles/2021-02-03_how-optimistic-ethereum-works-c505bfa1/">
+<meta property="og:image" content="https://presence.news/assets/img/presence-banner-82e5cd328f.png">
+<meta property="og:image:secure_url" content="https://presence.news/assets/img/presence-banner-82e5cd328f.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1500">
+<meta property="og:image:height" content="500">
+<meta property="og:image:alt" content="Presence — crypto, technology, and the people behind it.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://presence.news/assets/img/presence-banner-82e5cd328f.png">
+<meta name="twitter:image:alt" content="Presence — crypto, technology, and the people behind it.">
+<link rel="preload" href="/assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<meta property="article:published_time" content="2021-02-03">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="PRESENCE">
+<meta property="og:title" content="How Optimistic Ethereum Works">
+<meta property="og:description" content="High gas fees are becoming increasingly frustrating. Sending ETH can cost $10, trading on Uniswap $50, and deploying a DAO or performing another complex computation hundreds of dollars.">
+<meta name="twitter:title" content="How Optimistic Ethereum Works">
+<meta name="twitter:description" content="High gas fees are becoming increasingly frustrating. Sending ETH can cost $10, trading on Uniswap $50, and deploying a DAO or performing another complex computation hundreds of dollars.">
+<meta name="twitter:site" content="@PresenceWeb3">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://presence.news/#organization",
+      "name": "PRESENCE",
+      "url": "https://presence.news/",
+      "logo": "https://presence.news/assets/img/presence-icon.png",
+      "sameAs": [
+        "https://t.me/presencemedia",
+        "https://x.com/PresenceWeb3"
+      ]
+    },
+    {
+      "@type": "Article",
+      "@id": "https://presence.news/articles/2021-02-03_how-optimistic-ethereum-works-c505bfa1/#article",
+      "headline": "How Optimistic Ethereum Works",
+      "description": "High gas fees are becoming increasingly frustrating. Sending ETH can cost $10, trading on Uniswap $50, and deploying a DAO or performing another complex computation hundreds of dollars.",
+      "mainEntityOfPage": "https://presence.news/articles/2021-02-03_how-optimistic-ethereum-works-c505bfa1/",
+      "image": [
+        "https://presence.news/assets/img/presence-banner-82e5cd328f.png"
+      ],
+      "thumbnailUrl": "https://presence.news/assets/img/presence-banner-82e5cd328f.png",
+      "author": {
+        "@type": "Person",
+        "name": "Ryan Sean Adams"
+      },
+      "publisher": {
+        "@id": "https://presence.news/#organization"
+      },
+      "datePublished": "2021-02-03",
+      "isBasedOn": {
+        "@type": "Article",
+        "url": "https://www.bankless.com/whats-up-with-optimistic-ethereum",
+        "name": "What's up with Optimistic Ethereum",
+        "datePublished": "2021-02-03",
+        "publisher": {
+          "@type": "Organization",
+          "name": "Bankless"
+        }
+      },
+      "articleSection": "Analysis / Crypto",
+      "about": [
+        {
+          "@type": "Thing",
+          "@id": "https://presence.news/projects/ethereum/#project",
+          "name": "Ethereum",
+          "url": "https://presence.news/projects/ethereum/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<template data-presence-slot="SEO:END"></template>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav">
+  <div class="wrap nav__inner">
+    <a class="brand" href="/" aria-label="Presence home">
+      <img class="brand__mark" src="/assets/img/presence-logo.webp" alt="" decoding="async">
+      <span class="brand__word">PRESENCE</span>
+    </a>
+    <nav class="nav__links" id="nav-menu" aria-label="Primary navigation">
+      <a href="/news/" aria-current="page">News</a>
+      <a href="/crypto/">Crypto</a>
+      <a href="/technology/">Technology</a>
+      <a href="/companies/">Companies</a>
+      <a href="/mcp/">MCP</a>
+
+      <a href="/about/">About</a>
+      <a href="/contact/">Contact</a>
+      <a class="nav-premium" href="/premium/">Premium</a>
+    </nav>
+    <div class="nav__cta">
+      <a class="nav-search-link" href="/search/">Search</a>
+      <a class="nav-saved" href="/saved/" title="Saved stories and reading progress" aria-label="Saved"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v17l-7-5-7 5z"></path></svg><span>Saved</span></a>
+      <a class="nav-account-link" href="/account/" aria-label="Create an account or sign in"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 8a4 4 0 1 1-8 0 4 4 0 1 1 8 0M4.5 21a7.5 6 0 0 1 15 0"/></svg>Account</a>
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Menu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main" class="wrap article-layout">
+  <article class="article--news archive-entry">
+    <span class="article__cat">Analysis / Crypto</span>
+    <h1 class="article__title">How Optimistic Ethereum Works</h1>
+    <nav class="article-projects" aria-label="Related projects"><a href="/projects/ethereum/"><img class="project-mark" src="/assets/img/projects/ethereum.svg" alt="" width="80" height="80"><span>Ethereum</span></a></nav>
+    <p class="article__meta"><span class="article__byline"><a href="/search/?author=Ryan%20Sean%20Adams">Ryan Sean Adams</a></span> <span class="article__info"><span class="article__source">From <a href="https://www.bankless.com/whats-up-with-optimistic-ethereum" rel="external">Bankless<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13 13 3M4 3h9v9"></path></svg></a> · <time datetime="2021-02-03">February 3, 2021</time></span> <span class="article__duration"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 1 0 18 9 9 0 1 1 0-18M12 7v5l3 2"></path></svg>9 min read</span></span></p>
+
+    <figure class="article__hero-media">
+      <img src="/assets/img/articles/2021-02-03_how-optimistic-ethereum-works-c505bfa1/cover-ba808c68c5dd.webp" alt="How Optimistic Ethereum Works" width="500" height="600" decoding="async" fetchpriority="high">
+    </figure>
+    <div class="article-tools"></div>
+    <div class="article__body">
+<h2>An overview of Layer 2 rollup architecture</h2>
+<p>High gas fees are becoming increasingly frustrating. Sending ETH can cost $10, trading on Uniswap $50, and deploying a DAO or performing another complex computation hundreds of dollars. That falls short of the goal of democratizing access to finance by lowering transaction costs for everyone.</p>
+<p>High fees can also signal strong demand for Ethereum and valuable block space: users are willing to pay to use the network. But those costs remain a barrier for people with fewer resources.</p>
+<p><strong>Ethereum needs to scale its trustless transaction capacity.</strong> Eth2 is making progress, but scaling solutions are needed now.</p>
+<p>Layer 2 is widely seen as a leading option. After years of exploring different approaches—including state channels and Plasma—the industry has increasingly turned to rollups. Each model comes with trade-offs. Vitalik Buterin outlines them in <a href="https://vitalik.ca/general/2021/01/05/rollup.html" target="_blank" rel="noopener noreferrer">his explanation of rollups</a> and its accompanying <a href="https://www.youtube.com/watch?v=wcCHlqgGSH4" target="_blank" rel="noopener noreferrer">video</a>.</p>
+<h3>Layer 2 rollups, explained simply</h3>
+<h4>State channels</h4>
+<p>State channels work like a bar tab. Two parties can conduct many transactions between themselves, then settle the tab on Ethereum with a single transaction. More participants can be added, but scaling state channels to large groups becomes difficult.</p>
+<p>Adding complex logic to these transactions also creates challenges. State channels work well for transfers, but become difficult to use for more involved activity.</p>
+<h4>Plasma</h4>
+<p>Plasma aims to make the bar-tab model more flexible, enabling transfers among many parties rather than just one-to-one or one-to-few. Some versions also support more complex transaction logic and smart contracts. Like state channels, Plasma operates separately from Ethereum Layer 1 (L1), allowing a very high theoretical throughput—potentially millions of transactions per second (TPS).</p>
+<p>That separation creates a data-availability problem. Plasma’s independence allows it to scale, but also raises game-theoretic challenges when the Plasma chain and Ethereum need to agree on the state of the system.</p>
+<p>Ethereum cannot directly know the state of a Plasma chain, so it cannot extend its security guarantees to that chain. A user could cheat on Plasma without Ethereum necessarily detecting it.</p>
+<h4>Rollups</h4>
+<p>Rollups have become a leading Layer 2 scaling approach because they offer capabilities similar to Plasma while addressing data availability. They support many-to-many transactions and smart contracts while reducing the amount of Layer 1 block space required.</p>
+<p>Rollups offer less raw throughput than Plasma, but can extend Ethereum’s security guarantees to Layer 2. Rather than Plasma’s potential millions of TPS, rollups can provide around 5,000 TPS—a lower ceiling, but one that is sufficient for many Ethereum use cases.</p>
+<p>Rollups periodically post transaction data to the Ethereum mainnet, updating it about activity on the Layer 2 chain. Transactions are grouped into a state root containing the information needed to validate activity on Layer 2. The process also relies on cryptographic techniques, as described in this article on cryptography.</p>
+<p>These regular updates allow Ethereum consensus to extend to rollups. Fraudulent activity on Layer 2 can be challenged through the rollup’s mechanisms, anchoring the security of Optimistic and zero-knowledge (ZK) rollups to Ethereum. This preserves Ethereum’s trustlessness and extends its security model to scaling layers. For a comparison of Optimistic and ZK rollups, see <a href="https://www.youtube.com/watch?v=wcCHlqgGSH4" target="_blank" rel="noopener noreferrer">Vitalik Buterin’s video</a>.</p>
+<p>That combination of scaling and security makes rollups promising for the network.</p>
+<hr>
+<h2>Optimism’s launch and Synthetix’s move to Layer 2</h2>
+<p>Optimism is an optimistic rollup protocol for Ethereum designed to help scale decentralized finance (DeFi). It had recently <a href="https://www.theblock.co/linked/91524/optimisms-ethereum-based-scaling-solution-has-soft-launched-on-mainnet" target="_blank" rel="noopener noreferrer">soft-launched on mainnet</a> with Synthetix.</p>
+<p>Synthetix, a DeFi protocol with substantial computational demands, was among the first major projects to commit to Optimism as a scaling path. Actions such as minting, claiming and trading could cost hundreds of dollars per week—or even per action—to complete.</p>
+<p>Those gas costs and computational requirements had made staking SNX, an important part of expanding the protocol’s capacity to support synthetic assets, increasingly expensive.</p>
+<p>Synthetix was therefore moving these functions to Optimism. To explain the transition, Synthetix community contributor Garth Travers discussed the team’s progress, its reasons for choosing Optimism and its next steps. The following first-person responses are attributed to Travers.</p>
+<p>Layer 2 systems were still developing, but the transition was underway.</p>
+<hr>
+<p><em>Guest contribution by Garth Travers, who worked in community communications at Synthetix.</em></p>
+<h4>What guided decisions about which functions to move to Layer 2?</h4>
+<p>Migrating a protocol to a new Layer 2 solution was always going to be a major undertaking, so minimizing risk was essential.</p>
+<p>Vitalik Buterin wrote, “I expect that a lot of the work will be done by the major defi projects, who have a large incentive to economize on fees and to make sure that their systems continue to be easy to use; we can do a lot by leaning on them as highly motivated early adopters.” As a major DeFi project with significant computational demands, Synthetix was a natural partner for the Optimism team in developing this next stage of scaling.</p>
+<p>The transition to Optimistic Ethereum (OΞ) needed to proceed in the right sequence. The intended end state was for SNX staking to take place only on Layer 2, while Synth exchanges would remain available on both Layer 2 and Layer 1. Synth exchanges were considered more important to the wider DeFi ecosystem than staking, and it was unclear how long it would take for other DeFi projects to join Synthetix on Layer 2. Once Layer 2 was fully functional and Layer 1 staking had ended, Synths would be able to move between layers.</p>
+<h4>Why keep some functions on Layer 1?</h4>
+<p>The transition was designed to happen in stages, reducing the risk that users would be affected by potential problems. In the first phase, SNX holders could choose to move their tokens to Layer 2, stake them there and mint L2 sUSD, <strong>although the L2 sUSD had no utility at the time</strong>. The synthetixDAO was funding an incentive for Layer 2 stakers for at least the first month. This was separate from the weekly inflationary staking rewards for Layer 1 SNX stakers.</p>
+<p>The incentive was intended to encourage smaller SNX holders to migrate. Although Layer 2 rewards were lower than those on Layer 1, gas costs were then subsidized, addressing a particular obstacle for smaller holders. This optional migration period gave larger holders the opportunity to follow once the Layer 2 environment matured and the migration and staking experience improved. It also allowed Synths’ existing deep liquidity to remain central to DeFi on Layer 1 during the transition.</p>
+<h4>How much gas could the Layer 2 transition save?</h4>
+<p>As of Monday, February 1, 2,761 token transfers had gone through the <a href="https://etherscan.io/address/0x045e507925d2e05d114534d0810a1abd94aca8d6" target="_blank" rel="noopener noreferrer">Layer 2 bridge contract</a>. The reported gas costs for several functions in the Layer 1 Synthetix contracts were:</p>
+<ul>
+<li><code>burnSynths</code>: 469,628 ETH</li>
+<li><code>issueMaxSynths</code>: 442,780 ETH</li>
+<li><code>claimFees</code>: 415,251 ETH</li>
+</ul>
+<p>If an SNX holder typically burned Synths once, minted Synths once and claimed rewards once each week, then at a gas price of 50 GWEI the estimated saving was 0.06638295 ETH per person per week. At an ETH price of $1,550, that amounted to $102.</p>
+<p>Across 2,761 SNX holders, the estimate was 183.28 ETH, or almost $275,000 for one week.</p>
+<p>During this transition phase, the Optimism team was subsidizing all Layer 2 gas costs. Some gas costs were expected in the future, though they were projected to be much lower than on Layer 1—approximately 99% lower.</p>
+<h4>Which factors guided the transition?</h4>
+<p>Synthetix’s community needed to consider the two groups the protocol serves: SNX stakers and Synth traders. As Synthetix became more integrated into DeFi, including through <a href="https://resources.curve.fi/guides/cross-asset-swaps" target="_blank" rel="noopener noreferrer">Curve’s cross-asset swaps</a>, more users depended on the protocol working without interruption.</p>
+<p>Another consideration was how to stage the transfer of some weekly inflationary SNX staking rewards from Layer 1 to Layer 2. That change would need to proceed through Synthetix governance as a Synthetix Improvement Proposal (<a href="https://sips.synthetix.io/all-sip" target="_blank" rel="noopener noreferrer">SIP</a>), voted on by the <a href="https://blog.synthetix.io/the-spartan-council-has-now-been-elected/" target="_blank" rel="noopener noreferrer">Spartan Council</a>. For a proposal to gain the Council’s support, the team expected SNX staking and Synth exchanges to be running smoothly on Layer 2 before any Layer 1 rewards were redirected.</p>
+<h4>Why choose Optimism over other Layer 2 solutions?</h4>
+<p>Two main factors informed the choice. First, Synthetix’s smart-contract suite is complex. A solution that required contracts to be rewritten in another programming language was not viable, because the team wanted to avoid maintaining multiple codebases.</p>
+<p>The decision was also social, not just technical. Agreeing on a Layer 2 solution for Ethereum would require substantial coordination across the ecosystem, if the community reached agreement at all. The Optimism team’s track record and prominence in the community helped persuade Synthetix contributors that it could lead DeFi’s shift to a scalable solution.</p>
+<p>Synthetix founder Kain Warwick provided a detailed discussion of the decision in an article on the Synthetix blog, <a href="https://blog.synthetix.io/why-optimism/" target="_blank" rel="noopener noreferrer">explaining why the project chose Optimism</a>.</p>
+<h4>What improvements beyond gas savings could Layer 2 bring to Synthetix?</h4>
+<p>Lower gas costs can have several downstream effects. They may allow more SNX stakers to provide collateral, increasing the amount of collateral available and, consequently, the number of Synths the system can support. A larger pool of stakers could also make the network more distributed. Lower costs may reduce a barrier to trading through Synthetix: when traders have to account for exchange fees and gas, centralized exchanges may seem more attractive, even to those who value decentralized trading.</p>
+<p>Faster Layer 2 transactions are another benefit. SNX staking involves recurring steps such as burning, minting and claiming rewards, as well as vesting. Some tasks can be combined—for example, minting Synths against staking rewards just claimed. Layer 2 was expected to speed up these processes, making interactions with the protocol smoother and reducing time spent in Synthetix’s decentralized applications.</p>
+<h4>How would the interface distinguish Layer 1 from Layer 2?</h4>
+<p>At the time, Layer 1 staking was available through the <a href="https://staking.synthetix.io/" target="_blank" rel="noopener noreferrer">Staking dApp</a>, while Layer 2 staking was available through an <a href="https://l2.mintr.synthetix.io/" target="_blank" rel="noopener noreferrer">L2 version of Mintr</a>, an earlier staking application. The Layer 2 version was already working after testnet trials with Optimism the previous year. Keeping the layers separate was also useful because MetaMask was then the only wallet supporting Layer 2, while Layer 1 staking worked with a wider range of wallets.</p>
+<p>Layer 2 functionality was expected to be added to Staking over time. The visual presentation had not yet been decided, but the community responded positively during the <a href="https://blog.synthetix.io/synthetix-exchange-l2-demo/" target="_blank" rel="noopener noreferrer">first testnet trial</a> to designers’ use of a different color palette to indicate that users were testing the future system.</p>
+<h4>Further reading on Synthetix and Optimistic Ethereum</h4>
+<p>Kain Warwick published several articles on the Synthetix blog about Optimistic Ethereum, including <a href="https://blog.synthetix.io/the-optimistic-ethereum-transition/" target="_blank" rel="noopener noreferrer">his transition plan</a> and his discussion of <a href="https://blog.synthetix.io/why-optimism/" target="_blank" rel="noopener noreferrer">why Synthetix chose Optimism</a> over other Layer 2 solutions.</p>
+<hr>
+<h3>Further reading and resources</h3>
+<ul>
+<li>Learn more about <a href="https://vitalik.ca/general/2021/01/05/rollup.html" target="_blank" rel="noopener noreferrer">Ethereum Layer 2 solutions</a>.</li>
+<li>Read <a href="https://blog.synthetix.io/why-optimism/" target="_blank" rel="noopener noreferrer">why Synthetix chose Optimism</a>.</li>
+<li>Watch Vitalik Buterin explain <a href="https://www.youtube.com/watch?v=wcCHlqgGSH4" target="_blank" rel="noopener noreferrer">Layer 2 scaling and optimistic rollups</a>.</li>
+</ul>
+<h3>About the contributor</h3>
+<p><a href="https://twitter.com/garthtravers" target="_blank" rel="noopener noreferrer">Garth Travers</a> led communications at Synthetix, a role he had held since 2017, when the project was known as Havven. He can be found in the <a href="https://discord.com/invite/AEdUHzt" target="_blank" rel="noopener noreferrer">Synthetix Discord</a> and on <a href="https://twitter.com/garthtravers" target="_blank" rel="noopener noreferrer">Twitter</a>.</p>
+
+    </div>
+
+    <aside class="article-disclaimer" aria-label="Disclaimer">
+      <p>Views expressed in “posts” (including articles, podcasts, videos, and social media) are those of the individuals quoted therein and are not necessarily the views of AH Presence Media, L.L.C. (“Presence”) or its respective affiliates. Certain information contained in here has been obtained from third-party sources, including from portfolio companies of funds managed by Presence. While taken from sources believed to be reliable, Presence has not independently verified such information and makes no representations about the enduring accuracy of the information or its appropriateness for a given situation.</p>
+      <p>This content is provided for informational purposes only, and should not be relied upon as legal, business, investment, or tax advice. You should consult your own advisers as to those matters. References to any securities or digital assets are for illustrative purposes only, and do not constitute an investment recommendation or offer to provide investment advisory services.</p>
+      <p>Charts and graphs provided within are for informational purposes solely and should not be relied upon when making any investment decision. Past performance is not indicative of future results. The content speaks only as of the date indicated. Any projections, estimates, forecasts, targets, prospects, and/or opinions expressed in these materials are subject to change without notice and may differ or be contrary to opinions expressed by others.</p>
+    </aside>
+
+    <template data-presence-slot="FOLLOW:START"></template>
+
+    <template data-presence-slot="FOLLOW:END"></template>
+
+  </article>
+
+  <aside class="sidebar article-sidebar" aria-label="Related coverage">
+    <nav class="article-related" aria-labelledby="more-from-presence">
+      <h2 id="more-from-presence">More from Presence</h2>
+      <ul>
+        <li><a href="/articles/2023-04-26_where-ethereum-still-falls-short-on-decentralization-7028be84/">Where Ethereum Still Falls Short on Decentralization</a></li>
+        <li><a href="/articles/2023-05-08_why-ethereum-developers-want-to-burn-more-eth-c9c779d4/">Why Ethereum Developers Want to Burn More ETH</a></li>
+        <li><a href="/articles/2023-05-08_why-ethereum-developers-want-to-burn-more-eth-f9e51eea/">Why Ethereum Developers Want to Burn More ETH</a></li>
+      </ul><div class="article-topics"><a href="/topics/ethereum/">Ethereum</a><a href="/topics/governance/">Governance</a></div>
+    </nav></aside>
+</main>
+
+<footer class="footer">
+  <div class="catalog-wrap footer__inner">
+    <div class="footer__brand">
+      <a class="brand" href="/">
+        <img class="brand__mark" src="/assets/img/presence-logo.webp" width="32" height="32" alt="" loading="lazy" decoding="async">
+        <span class="brand__word">PRESENCE</span>
+      </a>
+      <p>Independent reporting on crypto markets, technology and the companies behind them.</p>
+      <p class="footer__disclosure">Market coverage is for general information. Investment decisions are the reader’s own.</p>
+    </div>
+    <nav aria-label="Footer sections">
+      <ul>
+        <li><a href="/news/">News</a></li>
+        <li><a href="/crypto/">Crypto</a></li>
+        <li><a href="/technology/">Technology</a></li>
+        <li><a href="/companies/">Companies</a></li>
+      </ul>
+    </nav>
+    <nav aria-label="About and contact">
+      <ul>
+        <li><a href="/about/">About Presence</a></li>
+        <li><a href="/contact/">Tips &amp; corrections</a></li>
+        <li><a href="/contact/?reason=advertising#contact-form">Advertise with us</a></li>
+      </ul>
+    </nav>
+    <nav aria-label="Reader resources">
+      <ul>
+        <li><a href="/premium/">Presence Premium</a></li>
+        <li><a href="/search/">Search the archive</a></li>
+        <li><a href="/newsletter/feed.xml">Daily digest RSS</a></li>
+        <li><a href="/mcp/">MCP server</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="catalog-wrap footer__legal">
+    <span>&copy; <span data-year>2026</span> PRESENCE | All Rights Reserved.</span>
+    <nav class="footer__updates" aria-label="Publication updates">
+      <a href="/newsletter/">Newsletter</a>
+    </nav>
+    <nav class="footer__social" aria-label="Follow Presence">
+      <ul>
+        <li>
+          <a href="https://x.com/PresenceWeb3" target="_blank" rel="noopener noreferrer" aria-label="Presence on X" title="X">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+              <path d="M14.234 10.162 22.977 0h-2.072l-7.591 8.824L7.251 0H.258l9.168 13.343L.258 24H2.33l8.016-9.318L16.749 24h6.993zm-2.837 3.299-.929-1.329L3.076 1.56h3.182l5.965 8.532.929 1.329 7.754 11.09h-3.182z"/>
+            </svg>
+          </a>
+        </li>
+        <li>
+          <a href="https://t.me/presencemedia" target="_blank" rel="noopener noreferrer" aria-label="Presence on Telegram" title="Telegram">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+              <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+            </svg>
+          </a>
+        </li>
+        <li>
+          <a href="/feed.xml" aria-label="Presence RSS feed" title="RSS">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true" focusable="false">
+              <circle cx="5" cy="19" r="2" fill="currentColor" stroke="none"/>
+              <path d="M4 11a9 9 0 0 1 9 9M4 4a16 16 0 0 1 16 16"/>
+            </svg>
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </div>
+  <template data-newsletter-invite>
+    <aside class="newsletter-invite" aria-label="Presence newsletter">
+      <p class="newsletter-invite__intro">Get new stories by email.</p>
+      <a class="newsletter-invite__cta" href="/newsletter/#subscribe">Subscribe</a>
+      <button class="newsletter-invite__dismiss" type="button" aria-label="Dismiss newsletter invitation"><span aria-hidden="true">&times;</span></button>
+      <form data-newsletter-subscribe hidden method="post" action="https://api.follow.it/subscription-form/V2w0UFFkM1RLNnc4YjRxR2FId1NSZnJkdWpTQjNHVnlWY0lBdzhJMmtCcytNMmFEaXN5WGR3WkpWUGpaZUpMQWYrcitCTXF1U3p4VGJMU2FMR1lHNDV3VG5tU2RvZUd5VGkxd20wSW5vcVp2MExYZm8vTUtlZzd2REFpV0JDamJ8aUFYRDNXQ0xLd3VXeDhCendaQVhaNDNvZDZIY2ZNd2NWdVBNWW92eTJVaz0=/8">
+        <label for="invite-newsletter-email">Email address</label>
+        <div class="newsletter-form-row">
+          <input type="email" name="email" id="invite-newsletter-email" placeholder="you@example.com" autocomplete="email" maxlength="254" required>
+          <button type="submit" class="btn btn--grad">Subscribe</button>
+        </div>
+        <p>Email delivery by follow.it. Unsubscribe in any email.</p>
+      </form>
+    </aside>
+  </template>
+</footer>
+
+<script src="/assets/js/reading.js?v=44d087d93b1461bc"></script>
+<script src="/assets/js/site.js?v=258f2d6cc51ee4b9"></script>
+</body>
+</html>

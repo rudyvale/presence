@@ -1,0 +1,370 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; connect-src 'self'; font-src 'self'; form-action https://api.follow.it/subscription-form/V2w0UFFkM1RLNnc4YjRxR2FId1NSZnJkdWpTQjNHVnlWY0lBdzhJMmtCcytNMmFEaXN5WGR3WkpWUGpaZUpMQWYrcitCTXF1U3p4VGJMU2FMR1lHNDV3VG5tU2RvZUd5VGkxd20wSW5vcVp2MExYZm8vTUtlZzd2REFpV0JDamJ8aUFYRDNXQ0xLd3VXeDhCendaQVhaNDNvZDZIY2ZNd2NWdVBNWW92eTJVaz0=/8 https://follow.it; frame-src 'none'; img-src 'self'; manifest-src 'none'; media-src 'none'; object-src 'none'; script-src 'self'; style-src 'self'; worker-src 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="no-referrer">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Strategies for Defending DeFi Protocols Against Forks — PRESENCE</title>
+<meta name="description" content="How DeFi projects can respond to vampire attacks and fast-follower forks">
+<link rel="icon" href="/assets/img/presence-icon.png" type="image/png">
+<script src="/assets/js/theme.js?v=6e6d87c6d2ac2486"></script>
+<link rel="stylesheet" href="/assets/css/presence-footers.css?v=44eca407f267c67a">
+<link rel="stylesheet" href="/assets/css/fonts.css?v=cada80bc581fd7fe">
+<link rel="stylesheet" href="/assets/css/site.css?v=6f4218097a43988c">
+<template data-presence-slot="SEO:START"></template>
+<link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="canonical" href="https://presence.news/articles/2020-09-16_strategies-for-defending-defi-protocols-against-forks-0e8793f6/">
+<link rel="alternate" type="application/rss+xml" title="PRESENCE RSS" href="https://presence.news/feed.xml">
+<meta name="robots" content="max-image-preview:large">
+<meta property="og:url" content="https://presence.news/articles/2020-09-16_strategies-for-defending-defi-protocols-against-forks-0e8793f6/">
+<meta property="og:image" content="https://presence.news/assets/img/presence-banner-82e5cd328f.png">
+<meta property="og:image:secure_url" content="https://presence.news/assets/img/presence-banner-82e5cd328f.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1500">
+<meta property="og:image:height" content="500">
+<meta property="og:image:alt" content="Presence — crypto, technology, and the people behind it.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://presence.news/assets/img/presence-banner-82e5cd328f.png">
+<meta name="twitter:image:alt" content="Presence — crypto, technology, and the people behind it.">
+<link rel="preload" href="/assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<meta property="article:published_time" content="2020-09-16">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="PRESENCE">
+<meta property="og:title" content="Strategies for Defending DeFi Protocols Against Forks">
+<meta property="og:description" content="How DeFi projects can respond to vampire attacks and fast-follower forks">
+<meta name="twitter:title" content="Strategies for Defending DeFi Protocols Against Forks">
+<meta name="twitter:description" content="How DeFi projects can respond to vampire attacks and fast-follower forks">
+<meta name="twitter:site" content="@PresenceWeb3">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://presence.news/#organization",
+      "name": "PRESENCE",
+      "url": "https://presence.news/",
+      "logo": "https://presence.news/assets/img/presence-icon.png",
+      "sameAs": [
+        "https://t.me/presencemedia",
+        "https://x.com/PresenceWeb3"
+      ]
+    },
+    {
+      "@type": "Article",
+      "@id": "https://presence.news/articles/2020-09-16_strategies-for-defending-defi-protocols-against-forks-0e8793f6/#article",
+      "headline": "Strategies for Defending DeFi Protocols Against Forks",
+      "description": "How DeFi projects can respond to vampire attacks and fast-follower forks",
+      "mainEntityOfPage": "https://presence.news/articles/2020-09-16_strategies-for-defending-defi-protocols-against-forks-0e8793f6/",
+      "image": [
+        "https://presence.news/assets/img/presence-banner-82e5cd328f.png"
+      ],
+      "thumbnailUrl": "https://presence.news/assets/img/presence-banner-82e5cd328f.png",
+      "author": [
+        {
+          "@type": "Organization",
+          "name": "Bankless"
+        },
+        {
+          "@type": "Person",
+          "name": "Ian Lee"
+        }
+      ],
+      "publisher": {
+        "@id": "https://presence.news/#organization"
+      },
+      "datePublished": "2020-09-16",
+      "isBasedOn": {
+        "@type": "Article",
+        "url": "https://www.bankless.com/fork-defense-strategies-in-defi",
+        "name": "Fork Defense Strategies in DeFi",
+        "datePublished": "2020-09-16",
+        "publisher": {
+          "@type": "Organization",
+          "name": "Bankless"
+        }
+      },
+      "articleSection": "Analysis / Crypto",
+      "about": [
+        {
+          "@type": "Thing",
+          "@id": "https://presence.news/projects/near/#project",
+          "name": "NEAR Protocol",
+          "url": "https://presence.news/projects/near/"
+        },
+        {
+          "@type": "Thing",
+          "@id": "https://presence.news/projects/tron/#project",
+          "name": "TRON",
+          "url": "https://presence.news/projects/tron/"
+        },
+        {
+          "@type": "Thing",
+          "@id": "https://presence.news/projects/uniswap/#project",
+          "name": "Uniswap",
+          "url": "https://presence.news/projects/uniswap/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<template data-presence-slot="SEO:END"></template>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav">
+  <div class="wrap nav__inner">
+    <a class="brand" href="/" aria-label="Presence home">
+      <img class="brand__mark" src="/assets/img/presence-logo.webp" alt="" decoding="async">
+      <span class="brand__word">PRESENCE</span>
+    </a>
+    <nav class="nav__links" id="nav-menu" aria-label="Primary navigation">
+      <a href="/news/" aria-current="page">News</a>
+      <a href="/crypto/">Crypto</a>
+      <a href="/technology/">Technology</a>
+      <a href="/companies/">Companies</a>
+      <a href="/mcp/">MCP</a>
+
+      <a href="/about/">About</a>
+      <a href="/contact/">Contact</a>
+      <a class="nav-premium" href="/premium/">Premium</a>
+    </nav>
+    <div class="nav__cta">
+      <a class="nav-search-link" href="/search/">Search</a>
+      <a class="nav-saved" href="/saved/" title="Saved stories and reading progress" aria-label="Saved"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v17l-7-5-7 5z"></path></svg><span>Saved</span></a>
+      <a class="nav-account-link" href="/account/" aria-label="Create an account or sign in"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 8a4 4 0 1 1-8 0 4 4 0 1 1 8 0M4.5 21a7.5 6 0 0 1 15 0"/></svg>Account</a>
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Menu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main" class="wrap article-layout">
+  <article class="article--news archive-entry">
+    <span class="article__cat">Analysis / Crypto</span>
+    <h1 class="article__title">Strategies for Defending DeFi Protocols Against Forks</h1>
+    <nav class="article-projects" aria-label="Related projects"><a href="/projects/near/"><img class="project-mark" src="/assets/img/projects/near.svg" alt="" width="80" height="80"><span>NEAR Protocol</span></a><a href="/projects/tron/"><img class="project-mark" src="/assets/img/projects/tron.svg" alt="" width="80" height="80"><span>TRON</span></a><a href="/projects/uniswap/"><img class="project-mark" src="/assets/img/projects/uniswap.svg" alt="" width="80" height="80"><span>Uniswap</span></a></nav>
+    <p class="article__meta"><span class="article__byline"><a href="/search/?author=Bankless">Bankless</a> &amp; <a href="/search/?author=Ian%20Lee">Ian Lee</a></span> <span class="article__info"><span class="article__source"><a href="https://www.bankless.com/fork-defense-strategies-in-defi" rel="external">Original<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13 13 3M4 3h9v9"></path></svg></a> · <time datetime="2020-09-16">September 16, 2020</time></span> <span class="article__duration"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 1 0 18 9 9 0 1 1 0-18M12 7v5l3 2"></path></svg>10 min read</span></span></p>
+
+    <figure class="article__hero-media">
+      <img src="/assets/img/articles/2020-09-16_strategies-for-defending-defi-protocols-against-forks-0e8793f6/cover-d0544d04b662.webp" alt="Strategies for Defending DeFi Protocols Against Forks" width="960" height="480" decoding="async" fetchpriority="high">
+    </figure>
+    <div class="article-tools"></div>
+    <div class="article__body">
+<p>How DeFi projects can respond to vampire attacks and fast-follower forks</p>
+<p>The protocol wars have arrived.</p>
+<p>Uniswap versus SushiSwap, YFI versus YFII, Swerve versus Curve—it is becoming difficult to keep track.</p>
+<p>Forks copy a parent protocol’s code and redeploy it, sometimes with modifications. A fork may introduce a token, pursue a different market, or revise investor allocations. In some cases, it is simply an effort to profit from someone else’s work.</p>
+<p>Liquidity, however, has proved less durable as a moat than some expected. Yield-seeking farmers move capital toward the highest-returning opportunity, with little attachment to any one protocol.</p>
+<p>Protocols therefore need to compete for community, trust, and real-world adoption—factors that can generate lasting value. Founders must also accept that their protocols will face repeated forks.</p>
+<p>The question is how a protocol can prepare for them.</p>
+<p>Ian Lee outlines several possible strategies.</p>
+<h3>Guest contributor: Ian Lee</h3>
+<p><em>Ian Lee, Managing Director at IDEO CoLab Ventures</em></p>
+<p>Since publishing <a href="https://twitter.com/ianjohnlee/status/1300773189786636288?s=20" target="_blank" rel="noopener noreferrer">“Fast Follower Forks in DeFi”</a> a few weeks ago, I have spoken with many founders and investors about the implications of forks and how to design protocols that resist or embrace them. More teams are preparing to launch fast-follower forks, while projects that have yet to launch a token are discussing changes to their token cap tables in pursuit of greater fairness—and, they hope, greater resilience to forks.</p>
+<p><strong>The protocol wars are underway, ushering in a period when competitive positioning and strategy matter as much as composability and collaboration.</strong></p>
+<p>My background as a consultant focused on competitive strategy makes these developments feel familiar and intellectually engaging. But the issue is more than an interesting strategic puzzle: competition now matters to crypto founders seeking to build valuable, defensible, and lasting projects.</p>
+<h3>Forks come in different forms</h3>
+<p>Teams should begin by recognizing that forks have different goals, methods, and strategies. Since SushiSwap’s “vampire attack” on Uniswap two weeks ago, several types have appeared—some anticipated, others new.</p>
+<p><em>From “Fast Follower Forks in DeFi”:</em></p>
+<ul>
+<li><strong>Pump-and-dump forks:</strong> These aim to generate large profits for a small group, leave many participants with losses, and then move on. Recent examples include forks of YFI, SushiSwap (itself a Uniswap fork), and YAM.</li>
+<li><strong>Fast-follower forks:</strong> These seek to displace an original protocol or improve on an element such as token distribution, incentive design, or functionality. Vampire attacks that target an original protocol’s liquidity fit this category. Examples include YAM (AMPL), YFII (YFI), SushiSwap (Uniswap), Hotdog (Uniswap), Kimchi (SushiSwap), C.R.E.A.M. (Compound), and Swerve (Curve).</li>
+<li><strong>Homologated forks:</strong> These adapt a protocol, interface, brand, and messaging for a particular geography, customer, or market segment. Their aim is to benefit from closer knowledge of local users. For example, YFII (YFI) offers translations in Chinese, Japanese, Korean, and Thai to connect with users in those markets.</li>
+<li><strong>Large-protocol forks:</strong> These build on established protocols to expand their capabilities or offerings for existing users. None had emerged at the time, but they were expected.</li>
+</ul>
+<p><em>Emerging fork categories:</em></p>
+<ul>
+<li><strong>Governance forks:</strong> These seek governance power across one or more networks by introducing a meta-governance token. Examples include Unipool (Uniswap) and PowerPool Concentrated Voting Power (Compound, Synthetix, Curve, YFI, and others).</li>
+<li><strong>Interface forks:</strong> These adapt widely used interfaces with new features, integrations, or experiences intended to persuade users to leave the original. Aggregators, dashboards, and wallets are potential examples. Once they gain traction, they may replace some of the underlying protocols.</li>
+<li><strong>Cross-chain forks:</strong> These bring an existing Ethereum-based DeFi protocol to another chain or across chains. I expect many on Layer 1 networks such as NEAR, Polkadot, Cosmos, Tezos, and Tron. Layer 1 teams may create some of them to help build their DeFi ecosystems.</li>
+<li><strong>New-application forks:</strong> These reuse an existing protocol or primitive to build an application for different users. Rather than competing for the same users or markets, they may create a new market, use case, and user base.</li>
+</ul>
+<p>Distinguishing among these categories helps teams focus on the forks that pose the greatest risk. Some pursue the same users with similar products; others seek new users with different offerings.</p>
+<p>The competitive dynamics and appropriate defenses vary by category. A single approach will not work for every fork, and protocols will likely need several strategies.</p>
+<h3>Accept that forks are inevitable</h3>
+<p>Whether welcomed or not, repeated forks by increasingly capable teams are an inevitable consequence of open-source software.</p>
+<p>If protocols assume that forks of every kind will emerge, <strong>what can DeFi founders do to make their projects more resilient and defensible?</strong></p>
+<p><strong>Can protocols turn forks from a zero-sum contest into one that benefits both the fork and the original project?</strong></p>
+<h3>1. Fast forks: strengthen the moat and keep innovating</h3>
+<p>Fast forks are common in part because they are relatively easy to launch. Yet defenses against them remain poorly understood. SushiSwap, Swerve, and other projects have shown that liquidity by itself is not a moat: liquidity providers move their capital between protocols in search of higher returns.</p>
+<p>To counter fast forks from both new teams and established protocols, projects should build advantages beyond liquidity and organize themselves to keep innovating ahead of current and future competitors.</p>
+<h4>Strong economic defenses</h4>
+<p>Limit venture-capital ownership and potential token overhang to increase the share distributed to users, making fair-launch forks less appealing while preserving flexibility. Build incentives that retain or grow liquidity, and consider disincentives for liquidity migration or rewards for returning liquidity to deter or counter future forks. In 2018, Simon de la Rouviere <a href="https://t.co/koB8UEZBfH" target="_blank" rel="noopener noreferrer">outlined several designs</a>.</p>
+<h4>User experience</h4>
+<p>Deliver a leading user experience, not just within the protocol but also across the other protocols it connects to. A strong experience can help attract and retain users. Offer features forks cannot easily reproduce, such as token-gated chat rooms through <a href="https://collab.land/" target="_blank" rel="noopener noreferrer">Collab.Land</a>, and build a cohesive experience across the interface, community communications, forums, and governance tools—for example, with platforms such as <a href="https://twitter.com/boardroom_info" target="_blank" rel="noopener noreferrer">Boardroom</a>.</p>
+<h4>Crypto social networks that are hard to replicate</h4>
+<p>Attract and retain high-quality users with high lifetime value. They might include crypto founders and investors, trusted institutions such as OTC desks and exchanges, or DeFi communities unlikely to leave for a higher-yielding fork. Surface on-chain connections and profiles through leaderboards, portable pseudonymous reputation systems such as 3Box, or social features such as token-gated chat rooms. These tools can help people <strong>see and feel</strong> the community built around a protocol.</p>
+<h4>Real-world adoption and integrations</h4>
+<p>Secure adoption and integration with non-crypto businesses and systems. This requires work that fork teams may find too demanding. Bring reputable institutions onto the protocol and make those relationships visible. This could become increasingly important as institutional and retail participants enter DeFi.</p>
+<h4>DeFi composability and integrations</h4>
+<p>Encourage leading DeFi protocols to adopt, integrate, and whitelist the project. Make its assets composable and usable as collateral in other major DeFi projects, building on—and contributing to—their network effects.</p>
+<h4>Resources for ongoing innovation</h4>
+<p>Ensure the protocol has enough capital, whether through a treasury, foundation, or venture funding, to innovate faster than future forks. The principle is “innovate or die.” Funding might come from venture capital or, in a fair launch, a reverse foundation. Distributing the entire network to short-term yield farmers may leave the protocol without the capacity to compete over the long term.</p>
+<h4>Trusted brand, team, and contracts</h4>
+<p>Build a recognized, respected, and trusted brand. Develop an aligned team with consistent communications and principled conduct, and <strong>plan for every scenario</strong>. Have contracts audited, but provide more detail than a statement such as “Audited by XYZ”: explain what was reviewed and which tests were run, and publish parts of the audit report when possible.</p>
+<h3>2. Meta forks: follow quickly and partner</h3>
+<p>Meta forks can be difficult to interpret: they may be intended to support or challenge an underlying protocol through governance or a user-interface abstraction. The first response should be to contact the team, assume good faith, and seek a collaborative relationship.</p>
+<p>If the project aims to support the protocol and its community, the parties may become effective partners. If it is instead a meta fork, two responses are worth considering.</p>
+<h4>Follow the forks quickly</h4>
+<p>Draw on the fast-fork playbook: use the protocol’s existing brand and user base to respond quickly. Recreate the fork’s new products or features within the existing experience or as a separate project. If the concern is a meta-governance token, create another one on top of it; if it is a new interface fork, quickly add its features. The fork’s research and development can help improve the original product or protocol.</p>
+<h4>Co-create with DeFi partners</h4>
+<p>Work with other DeFi protocols not only to respond quickly, but also to develop features, integrations, and experiences across projects that the meta fork does not offer. Collaboration can make more possible than any one protocol—or the fork—could achieve alone, while helping attract and retain users.</p>
+<h3>3. New-market forks: incentivize and aggregate</h3>
+<p>Forks that bring a protocol to new markets and users can be ignored or welcomed.</p>
+<p>A more promising option may be to embrace them by finding ways to incentivize and eventually aggregate homologated or cross-chain forks into the original protocol, creating value for both.</p>
+<h4>Aggregate fork tokens</h4>
+<p>Build mechanisms that use fork tokens, giving those forks a reason to bring their liquidity into the original network. For instance, tokens from a fork and the original protocol could be combined through bonding curves to create a new or rarer asset.</p>
+<h4>Provide collateral and bootstrap forks</h4>
+<p>Create mechanisms that encourage forks to use the original protocol’s token as collateral and to bootstrap their development. This can let forks benefit from and grow their liquidity while increasing demand for the original token. Further encourage integration so forks can draw on the original protocol’s users, tools, and experiences.</p>
+<h4>Incentivize integration</h4>
+<p>Reward forks for integrating with the original protocol, bringing their users, tools, and experiences into its ecosystem and vice versa. Protocols could also hire integration managers to support this work.</p>
+<h4>Share infrastructure</h4>
+<p>Develop infrastructure for the original protocol and make it available to forks, potentially in exchange for integration. This could include shared fiat on- and off-ramps, wallets, user profiles, social graphs, libraries, and documentation.</p>
+<h4>Establish a fund for the ecosystem</h4>
+<p>Set aside tokens through a treasury, foundation, or community-managed DAO to support the creation, growth, and integration of forks.</p>
+<h3>4. New-application forks: invest and integrate</h3>
+<p>When forks use a protocol or primitive to reach new applications and users, the original project should consider investing in and integrating them.</p>
+<p>Protocols may need an ecosystem or community-development fund to support these investments. Some DeFi founders are already pursuing this through angel investments.</p>
+<p>A more formal approach would be to establish an equivalent of a corporate venture-capital arm. Investing in new applications can also help a protocol identify markets, products, services, and projects beyond its core area—and potentially uncover substantial growth opportunities.</p>
+<h3>Forks can help DeFi do what it needs</h3>
+<p>These ideas are still early. We have seen only a small part of the range of forks that may emerge and the strategies available for responding to or embracing them.</p>
+<p>The frameworks above can help teams assess the different types of forks and possible responses, and consider how the crypto ecosystem might turn forks from zero-sum contests into positive-sum opportunities. By finding ways to make forks additive, protocols can use them to decentralize more rapidly and reach new markets, users, and applications.</p>
+<p>If you are building a fork or exploring ways to defend against or embrace forks, <a href="https://twitter.com/ianjohnlee" target="_blank" rel="noopener noreferrer">contact Ian Lee</a>.</p>
+<p><em>Ian Lee thanked founders Kevin Nielsen, Alexander Angel, Blake West, and James Duncan; Anil Lulla and Medio Demarco of Delphi Digital; and colleagues at IDEO for providing early feedback on the article.</em></p>
+<h3>Further reading</h3>
+<ul>
+<li>
+<p>Consider the different fork categories in DeFi and the strategies suited to each.</p>
+</li>
+<li>
+<p>Read Ian Lee’s earlier work on DeFi and protocol forks:</p>
+<ul>
+<li><a href="https://synthesis.substack.com/p/fast-follower-forks-in-defi" target="_blank" rel="noopener noreferrer">Fast Follower Forks in DeFi</a></li>
+<li><a href="https://thedefiant.substack.com/p/were-the-architects-of-a-more-open-cf2" target="_blank" rel="noopener noreferrer">The Future of Finance is Decentralized</a></li>
+</ul>
+</li>
+</ul>
+<h3>About Ian Lee</h3>
+<p>Ian Lee is Managing Director of IDEO CoLab Ventures, a crypto-focused venture firm backed by IDEO that invests in and helps incubate early-stage crypto projects and protocols. Before IDEO, he was a Director at Citi Ventures, Citigroup’s venture capital and venturing arm, where he led Citi’s network of R&amp;D Labs, an early-stage R&amp;D fund, and crypto work across the enterprise from 2014 to 2017.</p>
+
+    </div>
+
+    <aside class="article-disclaimer" aria-label="Disclaimer">
+      <p>Views expressed in “posts” (including articles, podcasts, videos, and social media) are those of the individuals quoted therein and are not necessarily the views of AH Presence Media, L.L.C. (“Presence”) or its respective affiliates. Certain information contained in here has been obtained from third-party sources, including from portfolio companies of funds managed by Presence. While taken from sources believed to be reliable, Presence has not independently verified such information and makes no representations about the enduring accuracy of the information or its appropriateness for a given situation.</p>
+      <p>This content is provided for informational purposes only, and should not be relied upon as legal, business, investment, or tax advice. You should consult your own advisers as to those matters. References to any securities or digital assets are for illustrative purposes only, and do not constitute an investment recommendation or offer to provide investment advisory services.</p>
+      <p>Charts and graphs provided within are for informational purposes solely and should not be relied upon when making any investment decision. Past performance is not indicative of future results. The content speaks only as of the date indicated. Any projections, estimates, forecasts, targets, prospects, and/or opinions expressed in these materials are subject to change without notice and may differ or be contrary to opinions expressed by others.</p>
+    </aside>
+
+    <template data-presence-slot="FOLLOW:START"></template>
+    <footer class="presence-footer presence-minimal" lang="en" data-footer-id="F03"><h2>More from Presence</h2>
+<p>Independent perspectives on crypto, technology and the digital economy.</p>
+<p><a href="https://presence.news/" target="_blank" rel="noopener noreferrer">Presence</a> · <a href="https://t.me/presencemedia" target="_blank" rel="noopener noreferrer">Telegram</a></p>
+</footer>
+    <template data-presence-slot="FOLLOW:END"></template>
+
+  </article>
+
+  <aside class="sidebar article-sidebar" aria-label="Related coverage">
+    <nav class="article-related" aria-labelledby="more-from-presence">
+      <h2 id="more-from-presence">More from Presence</h2>
+      <ul>
+        <li><a href="/articles/2022-07-28_which-defi-protocols-are-profitable-bd2693f5/">Which DeFi Protocols Are Profitable?</a></li>
+        <li><a href="/articles/2022-02-22_getting-started-in-defi-a-guide-to-layer-2-6ec3bbdc/">Getting Started in DeFi: A Guide to Layer 2</a></li>
+        <li><a href="/articles/2026-11-09_hyperliquid-s-first-layer-2-goes-live-ab92e6ec/">Hyperliquid’s First Layer 2 Goes Live</a></li>
+      </ul><div class="article-topics"><a href="/topics/defi/">DeFi</a><a href="/topics/networks/">Networks</a></div>
+    </nav></aside>
+</main>
+
+<footer class="footer">
+  <div class="catalog-wrap footer__inner">
+    <div class="footer__brand">
+      <a class="brand" href="/">
+        <img class="brand__mark" src="/assets/img/presence-logo.webp" width="32" height="32" alt="" loading="lazy" decoding="async">
+        <span class="brand__word">PRESENCE</span>
+      </a>
+      <p>Independent reporting on crypto markets, technology and the companies behind them.</p>
+      <p class="footer__disclosure">Market coverage is for general information. Investment decisions are the reader’s own.</p>
+    </div>
+    <nav aria-label="Footer sections">
+      <ul>
+        <li><a href="/news/">News</a></li>
+        <li><a href="/crypto/">Crypto</a></li>
+        <li><a href="/technology/">Technology</a></li>
+        <li><a href="/companies/">Companies</a></li>
+      </ul>
+    </nav>
+    <nav aria-label="About and contact">
+      <ul>
+        <li><a href="/about/">About Presence</a></li>
+        <li><a href="/contact/">Tips &amp; corrections</a></li>
+        <li><a href="/contact/?reason=advertising#contact-form">Advertise with us</a></li>
+      </ul>
+    </nav>
+    <nav aria-label="Reader resources">
+      <ul>
+        <li><a href="/premium/">Presence Premium</a></li>
+        <li><a href="/search/">Search the archive</a></li>
+        <li><a href="/newsletter/feed.xml">Daily digest RSS</a></li>
+        <li><a href="/mcp/">MCP server</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="catalog-wrap footer__legal">
+    <span>&copy; <span data-year>2026</span> PRESENCE | All Rights Reserved.</span>
+    <nav class="footer__updates" aria-label="Publication updates">
+      <a href="/newsletter/">Newsletter</a>
+    </nav>
+    <nav class="footer__social" aria-label="Follow Presence">
+      <ul>
+        <li>
+          <a href="https://x.com/PresenceWeb3" target="_blank" rel="noopener noreferrer" aria-label="Presence on X" title="X">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+              <path d="M14.234 10.162 22.977 0h-2.072l-7.591 8.824L7.251 0H.258l9.168 13.343L.258 24H2.33l8.016-9.318L16.749 24h6.993zm-2.837 3.299-.929-1.329L3.076 1.56h3.182l5.965 8.532.929 1.329 7.754 11.09h-3.182z"/>
+            </svg>
+          </a>
+        </li>
+        <li>
+          <a href="https://t.me/presencemedia" target="_blank" rel="noopener noreferrer" aria-label="Presence on Telegram" title="Telegram">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+              <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+            </svg>
+          </a>
+        </li>
+        <li>
+          <a href="/feed.xml" aria-label="Presence RSS feed" title="RSS">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true" focusable="false">
+              <circle cx="5" cy="19" r="2" fill="currentColor" stroke="none"/>
+              <path d="M4 11a9 9 0 0 1 9 9M4 4a16 16 0 0 1 16 16"/>
+            </svg>
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </div>
+  <template data-newsletter-invite>
+    <aside class="newsletter-invite" aria-label="Presence newsletter">
+      <p class="newsletter-invite__intro">Get new stories by email.</p>
+      <a class="newsletter-invite__cta" href="/newsletter/#subscribe">Subscribe</a>
+      <button class="newsletter-invite__dismiss" type="button" aria-label="Dismiss newsletter invitation"><span aria-hidden="true">&times;</span></button>
+      <form data-newsletter-subscribe hidden method="post" action="https://api.follow.it/subscription-form/V2w0UFFkM1RLNnc4YjRxR2FId1NSZnJkdWpTQjNHVnlWY0lBdzhJMmtCcytNMmFEaXN5WGR3WkpWUGpaZUpMQWYrcitCTXF1U3p4VGJMU2FMR1lHNDV3VG5tU2RvZUd5VGkxd20wSW5vcVp2MExYZm8vTUtlZzd2REFpV0JDamJ8aUFYRDNXQ0xLd3VXeDhCendaQVhaNDNvZDZIY2ZNd2NWdVBNWW92eTJVaz0=/8">
+        <label for="invite-newsletter-email">Email address</label>
+        <div class="newsletter-form-row">
+          <input type="email" name="email" id="invite-newsletter-email" placeholder="you@example.com" autocomplete="email" maxlength="254" required>
+          <button type="submit" class="btn btn--grad">Subscribe</button>
+        </div>
+        <p>Email delivery by follow.it. Unsubscribe in any email.</p>
+      </form>
+    </aside>
+  </template>
+</footer>
+
+<script src="/assets/js/reading.js?v=44d087d93b1461bc"></script>
+<script src="/assets/js/site.js?v=258f2d6cc51ee4b9"></script>
+</body>
+</html>

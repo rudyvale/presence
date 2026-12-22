@@ -410,7 +410,8 @@
         ? story.featuredRank
         : null;
     if (!title || author === null || !summary || !category || !type || !date || !readingTime || !url) return null;
-    if (!["crypto", "technology", "companies"].includes(category)) return null;
+    if (!["crypto", "technology", "companies"].includes(category) &&
+        !(category === "archive" && story.archiveSource?.name === "Bankless")) return null;
     if (!type.toUpperCase().includes("PRESENCE") && !url.startsWith("/articles/")) return null;
     return Object.freeze({
       ...story,
@@ -440,6 +441,7 @@
     .replace(/\p{M}/gu, "").replace(/['’]/g, "").replace(/[^\p{L}\p{N}]+/gu, " ").trim();
   const byAuthor = (authors, name) => authors.split(" & ").some((author) => normalize(author) === name);
   const categoryLabel = (category) => ({
+    archive: "Archive",
     crypto: "Crypto",
     technology: "Technology",
     companies: "Companies"

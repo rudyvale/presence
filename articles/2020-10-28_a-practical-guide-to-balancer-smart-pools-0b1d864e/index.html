@@ -1,0 +1,424 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; connect-src 'self'; font-src 'self'; form-action https://api.follow.it/subscription-form/V2w0UFFkM1RLNnc4YjRxR2FId1NSZnJkdWpTQjNHVnlWY0lBdzhJMmtCcytNMmFEaXN5WGR3WkpWUGpaZUpMQWYrcitCTXF1U3p4VGJMU2FMR1lHNDV3VG5tU2RvZUd5VGkxd20wSW5vcVp2MExYZm8vTUtlZzd2REFpV0JDamJ8aUFYRDNXQ0xLd3VXeDhCendaQVhaNDNvZDZIY2ZNd2NWdVBNWW92eTJVaz0=/8 https://follow.it; frame-src 'none'; img-src 'self'; manifest-src 'none'; media-src 'none'; object-src 'none'; script-src 'self'; style-src 'self'; worker-src 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="no-referrer">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>A Practical Guide to Balancer Smart Pools — PRESENCE</title>
+<meta name="description" content="How Balancer’s flexible pool design can support new use cases, including the BAP0 relaunch">
+<link rel="icon" href="/assets/img/presence-icon.png" type="image/png">
+<script src="/assets/js/theme.js?v=6e6d87c6d2ac2486"></script>
+<link rel="stylesheet" href="/assets/css/presence-footers.css?v=44eca407f267c67a">
+<link rel="stylesheet" href="/assets/css/fonts.css?v=cada80bc581fd7fe">
+<link rel="stylesheet" href="/assets/css/site.css?v=6f4218097a43988c">
+<template data-presence-slot="SEO:START"></template>
+<link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="canonical" href="https://presence.news/articles/2020-10-28_a-practical-guide-to-balancer-smart-pools-0b1d864e/">
+<link rel="alternate" type="application/rss+xml" title="PRESENCE RSS" href="https://presence.news/feed.xml">
+<meta name="robots" content="max-image-preview:large">
+<meta property="og:url" content="https://presence.news/articles/2020-10-28_a-practical-guide-to-balancer-smart-pools-0b1d864e/">
+<meta property="og:image" content="https://presence.news/assets/img/presence-banner-82e5cd328f.png">
+<meta property="og:image:secure_url" content="https://presence.news/assets/img/presence-banner-82e5cd328f.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1500">
+<meta property="og:image:height" content="500">
+<meta property="og:image:alt" content="Presence — crypto, technology, and the people behind it.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://presence.news/assets/img/presence-banner-82e5cd328f.png">
+<meta name="twitter:image:alt" content="Presence — crypto, technology, and the people behind it.">
+<link rel="preload" href="/assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<meta property="article:published_time" content="2020-10-28">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="PRESENCE">
+<meta property="og:title" content="A Practical Guide to Balancer Smart Pools">
+<meta property="og:description" content="How Balancer’s flexible pool design can support new use cases, including the BAP0 relaunch">
+<meta name="twitter:title" content="A Practical Guide to Balancer Smart Pools">
+<meta name="twitter:description" content="How Balancer’s flexible pool design can support new use cases, including the BAP0 relaunch">
+<meta name="twitter:site" content="@PresenceWeb3">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://presence.news/#organization",
+      "name": "PRESENCE",
+      "url": "https://presence.news/",
+      "logo": "https://presence.news/assets/img/presence-icon.png",
+      "sameAs": [
+        "https://t.me/presencemedia",
+        "https://x.com/PresenceWeb3"
+      ]
+    },
+    {
+      "@type": "Article",
+      "@id": "https://presence.news/articles/2020-10-28_a-practical-guide-to-balancer-smart-pools-0b1d864e/#article",
+      "headline": "A Practical Guide to Balancer Smart Pools",
+      "description": "How Balancer’s flexible pool design can support new use cases, including the BAP0 relaunch",
+      "mainEntityOfPage": "https://presence.news/articles/2020-10-28_a-practical-guide-to-balancer-smart-pools-0b1d864e/",
+      "image": [
+        "https://presence.news/assets/img/presence-banner-82e5cd328f.png"
+      ],
+      "thumbnailUrl": "https://presence.news/assets/img/presence-banner-82e5cd328f.png",
+      "author": {
+        "@type": "Person",
+        "name": "David Hoffman"
+      },
+      "publisher": {
+        "@id": "https://presence.news/#organization"
+      },
+      "datePublished": "2020-10-28",
+      "isBasedOn": {
+        "@type": "Article",
+        "url": "https://www.bankless.com/the-ultimate-guide-to-balancer-smart",
+        "name": "The Ultimate Guide to Balancer Smart Pools",
+        "datePublished": "2020-10-28",
+        "publisher": {
+          "@type": "Organization",
+          "name": "Bankless"
+        }
+      },
+      "articleSection": "Guide / Crypto",
+      "about": [
+        {
+          "@type": "Thing",
+          "@id": "https://presence.news/projects/ethereum/#project",
+          "name": "Ethereum",
+          "url": "https://presence.news/projects/ethereum/"
+        },
+        {
+          "@type": "Thing",
+          "@id": "https://presence.news/projects/circle/#project",
+          "name": "Circle",
+          "url": "https://presence.news/projects/circle/"
+        },
+        {
+          "@type": "Thing",
+          "@id": "https://presence.news/projects/uniswap/#project",
+          "name": "Uniswap",
+          "url": "https://presence.news/projects/uniswap/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<template data-presence-slot="SEO:END"></template>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav">
+  <div class="wrap nav__inner">
+    <a class="brand" href="/" aria-label="Presence home">
+      <img class="brand__mark" src="/assets/img/presence-logo.webp" alt="" decoding="async">
+      <span class="brand__word">PRESENCE</span>
+    </a>
+    <nav class="nav__links" id="nav-menu" aria-label="Primary navigation">
+      <a href="/news/" aria-current="page">News</a>
+      <a href="/crypto/">Crypto</a>
+      <a href="/technology/">Technology</a>
+      <a href="/companies/">Companies</a>
+      <a href="/mcp/">MCP</a>
+
+      <a href="/about/">About</a>
+      <a href="/contact/">Contact</a>
+      <a class="nav-premium" href="/premium/">Premium</a>
+    </nav>
+    <div class="nav__cta">
+      <a class="nav-search-link" href="/search/">Search</a>
+      <a class="nav-saved" href="/saved/" title="Saved stories and reading progress" aria-label="Saved"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v17l-7-5-7 5z"></path></svg><span>Saved</span></a>
+      <a class="nav-account-link" href="/account/" aria-label="Create an account or sign in"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 8a4 4 0 1 1-8 0 4 4 0 1 1 8 0M4.5 21a7.5 6 0 0 1 15 0"/></svg>Account</a>
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Menu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main" class="wrap article-layout">
+  <article class="article--news archive-entry">
+    <span class="article__cat">Guide / Crypto</span>
+    <h1 class="article__title">A Practical Guide to Balancer Smart Pools</h1>
+    <nav class="article-projects" aria-label="Related projects"><a href="/projects/ethereum/"><img class="project-mark" src="/assets/img/projects/ethereum.svg" alt="" width="80" height="80"><span>Ethereum</span></a><a href="/projects/circle/"><img class="project-mark" src="/assets/img/projects/circle.svg" alt="" width="80" height="80"><span>Circle</span></a><a href="/projects/uniswap/"><img class="project-mark" src="/assets/img/projects/uniswap.svg" alt="" width="80" height="80"><span>Uniswap</span></a></nav>
+    <p class="article__meta"><span class="article__byline"><a href="/search/?author=David%20Hoffman">David Hoffman</a></span> <span class="article__info"><span class="article__source">From <a href="https://www.bankless.com/the-ultimate-guide-to-balancer-smart" rel="external">Bankless<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13 13 3M4 3h9v9"></path></svg></a> · <time datetime="2020-10-28">October 28, 2020</time></span> <span class="article__duration"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 1 0 18 9 9 0 1 1 0-18M12 7v5l3 2"></path></svg>12 min read</span></span></p>
+
+    <figure class="article__hero-media">
+      <img src="/assets/img/articles/2020-10-28_a-practical-guide-to-balancer-smart-pools-0b1d864e/cover-667a366e618b.webp" alt="A Practical Guide to Balancer Smart Pools" width="960" height="555" decoding="async" fetchpriority="high">
+    </figure>
+    <div class="article-tools"></div>
+    <div class="article__body">
+<p>How Balancer’s flexible pool design can support new use cases, including the BAP0 relaunch</p>
+<p>Balancer Smart Pools extend the capabilities of automated market makers (AMMs). Their parameters can be adjusted through code, creating room for a wide range of pool designs.</p>
+<p>Could a pool support surge pricing like Uber or Lyft? In principle, yes. Could it help bootstrap liquidity? It can do that, too.</p>
+<p>This detailed walkthrough explains how to create a pool for liquidity bootstrapping, along with the broader possibilities of Smart Pools.</p>
+<h3>Tactic 63: Creating a Balancer Smart Pool</h3>
+<p>This guide explains what Balancer Smart Pools can do and how to build one that changes token weights over time. As the weights shift, a token’s price can trend downward unless buying activity pushes it back up.</p>
+<p>The focus is on Smart Pools’ flexible construction and a worked example of creating one.</p>
+<ul>
+<li><strong>Goal:</strong> Understand Balancer Smart Pools and create one</li>
+<li><strong>Skill level:</strong> Advanced</li>
+<li><strong>Effort:</strong> One to two hours</li>
+<li><strong>Potential return:</strong> Unlimited, depending on the pool design</li>
+</ul>
+<h2>Why Smart Pools matter</h2>
+<p>Balancer previously offered pools at opposite ends of the trust spectrum. A <strong>public pool</strong> had fixed parameters, while a <strong>private pool</strong> gave its controller broad control. The latter restricted liquidity provision to the pool owner, because outside liquidity providers would face risks from those controls.</p>
+<p>Smart Pools open up possibilities between these two extremes. Their flexible parameters can support many different designs.</p>
+<h2>New possibilities for pool design</h2>
+<p>Smart Pools make pool parameters variable rather than permanently fixed. The six adjustable areas described here are:</p>
+<ul>
+<li><strong>Changing tokens</strong></li>
+<li><strong>Changing weights</strong></li>
+<li><strong>Changing swap fees</strong></li>
+<li><strong>Limiting liquidity providers (LPs)</strong></li>
+<li><strong>Capping deposited value</strong></li>
+<li><strong>Starting or stopping trading</strong></li>
+</ul>
+<p>The relative importance of these controls depends on the pool’s purpose. They can be combined to tailor a Balancer Pool to specific needs. This guide also considers examples of how Smart Pools might be used and how they have been used in practice.</p>
+<h2>Using a Smart Pool to relaunch BAP0</h2>
+<p>The source describes an earlier distribution of 50 BAP0 tokens, redeemable for T-shirts. After 16 tokens were sold on Uniswap, the price rose too high for the remaining tokens to reach interested buyers.</p>
+<p>The remaining 34 tokens were then moved to a Balancer Liquidity Bootstrapping Pool (LBP), a type of Smart Pool. The walkthrough explains how that pool was created and how a similar process can be followed.</p>
+<h2>1. Balancer Smart Pools: Expanding what Balancer can do</h2>
+<p>Balancer public pools are generally what people mean when they refer to a Balancer Pool. They have <strong>fixed parameters</strong>: their tokens cannot be added or removed, swap fees cannot change, and token weights—and therefore the targeted balances—remain fixed.</p>
+<p><strong>Public pools also remove other possible controls:</strong></p>
+<ul>
+<li>Capping the total value deposited</li>
+<li>Restricting which addresses may provide liquidity</li>
+<li>Pausing or enabling swaps</li>
+</ul>
+<p>Public, or <strong>finalized</strong>, pools remove these controls as a measure against rug pulls. Features that could enable a pool controller to exploit liquidity providers are stripped from public pools.</p>
+<p><strong>Private, or unfinalized, pools</strong> leave every parameter under the controller’s control. Because they are fully trusted, only the pool owner can add liquidity; otherwise, liquidity providers could be exposed to rug-pull risks.</p>
+<p>These designs sit at opposing ends of the trust spectrum. Smart Pools offer another option:</p>
+<p><strong>Can a pool occupy a middle ground between fully trusted and trustless designs?</strong></p>
+<p>Ethereum can support many different trust models. Valuable designs may exist at different points along the spectrum, and access to those different models could reveal possibilities unavailable at either extreme.</p>
+<p>It may also be possible to move promising designs toward the trustless end of the spectrum. The Protocol Sink Thesis argues that value peaks should be higher on that end.</p>
+<p>Balancer Smart Pools were designed to let pools retain flexible control over selected parameters while delegating that control to trustless, code-based mechanisms.</p>
+<h3>Balancer Smart Pool parameters</h3>
+<p>Some of the parameters available to a Smart Pool include:</p>
+<h4>Approve tokens</h4>
+<p>A Smart Pool can add or remove tokens even after it has been deployed.</p>
+<h4>Set weights</h4>
+<p>A Smart Pool can change its token weights after deployment.</p>
+<h4>Set the swap fee</h4>
+<p>The swap fee can be fixed or made adjustable by the pool controller. The controller can use <code>setSwapFee</code> to change the fee for a particular pool.</p>
+<p>One possibility is to assign control of the pool to a wrapper contract, allowing code rather than a person to manage <code>setSwapFee</code>. For instance, a contract could use data from oracles or other inputs to calculate a new swap fee.</p>
+<p><strong>Smart Pools could set swap fees to reflect prevailing market conditions.</strong></p>
+<h4>Limit liquidity providers</h4>
+<p>A Smart Pool can restrict who is allowed to provide liquidity. With this option enabled, the controller—the person who minted the pool—can initially whitelist Ethereum addresses. As with swap fees, external contract logic could also determine who qualifies.</p>
+<h4>Cap the pool</h4>
+<p>A Smart Pool can set a limit on the value deposited and adjust that cap according to chosen parameters.</p>
+<h3>Why are they “smart” pools?</h3>
+<p>A Smart Pool’s operating rules can be defined by external contracts. Under the Protocol Sink Thesis, those rules should be managed by code, though they could also be controlled by a human or centralized actor.</p>
+<p>In other words, <strong>a Balancer Pool can set its parameters according to logic deployed in an external contract.</strong></p>
+<p>This arrangement can preserve trustlessness while allowing broad flexibility in how the pool’s parameters are expressed.</p>
+<h2>Smart Pool use cases</h2>
+<h3>Surge pricing</h3>
+<p>One theoretical use for a Smart Pool is surge pricing.</p>
+<p>Anyone who has taken an Uber in a downtown area on a Friday night—before COVID—may have seen a notice that demand for drivers is high and the fare will be 2.5 times the usual price.</p>
+<p>Uber then compensates drivers above their typical rate for serving riders in that area. Surge pricing is a way to balance the supply of drivers with rider demand. Friday and Saturday nights from 8 p.m. to midnight can create unusual conditions for ridesharing services, and higher fares can encourage enough supply to meet demand.</p>
+<p><strong>A Smart Pool could approximate this model by using external logic to control its swap fee.</strong></p>
+<p>When trading volume rises, the pool’s swap fee could be adjusted to benefit buyers and sellers. For example, an external oracle could track volume and inform a fee increase or decrease.</p>
+<p>A fee that rises with pool activity could attract additional capital seeking higher fee revenue. That resembles surge pricing: increasing rewards on the supply side to help meet higher demand. A higher swap fee could incentivize more liquidity to become available to traders.</p>
+<h3>Liquidity bootstrapping</h3>
+<p>Some tokens have used Uniswap to establish initial liquidity. But its <strong>x*y=k</strong> pricing model can produce large price swings even at low trading volumes. That can make price discovery volatile and cause a newly issued token’s price to rise too quickly, before it reaches interested holders—as happened in the initial BAP0 distribution described here.</p>
+<p>Tokens often serve as coordination and governance tools. Uniswap’s fixed pricing algorithm can be a blunt mechanism for distributing them to people who want to hold them.</p>
+<p><strong>Balancer public pools</strong> do not solve this problem: their token pricing mechanism is also fixed.</p>
+<p><strong>Balancer Smart Pools</strong> can both price and distribute tokens through a Liquidity Bootstrapping Pool.</p>
+<p>Given the role of tokens in Ethereum, the source argues that LBPs could become a useful tool in the “Money Lego” toolkit.</p>
+<p>An LBP focuses on a Balancer Pool’s <strong>token weights</strong>. In the example described, the pool starts with an 80/20 split between a project token and DAI.</p>
+<p>Under the Smart Pool’s rules, the weights change over time: the project token’s weight falls as DAI’s rises. This creates a Dutch-auction effect, with the price starting high and declining until buyers begin purchasing the tokens.</p>
+<p>A weight-changing LBP combines a Dutch auction with an AMM pricing model. The quoted price declines as the Smart Pool adjusts the weights, but a purchase changes the AMM’s token balance and pushes the price back up. The price can then continue to move downward over time.</p>
+<p>The cycle continues until the tokens are sold and distributed. The source says this mechanism had already been tested with Perpetual Protocol and describes the result as a success.</p>
+<p>Perpetual Protocol was the first project mentioned as trying this approach. The original article says it adapted graphics from <a href="https://medium.com/@perpetualprotocol/why-we-chose-to-distribute-perp-using-a-balancer-liquidity-bootstrapping-pool-aac7f1ab6181" target="_blank" rel="noopener noreferrer">Perpetual Protocol’s blog post</a> and added commentary.</p>
+<p>The schedule began with PERP at 90% of the pool and USDC at 10%. The token distribution ran for 72 hours, with the weights scheduled to end at 30% PERP and 70% USDC.</p>
+<p>The projected price curve assumes that no buyers enter the pool during the changing-weight schedule. The actual PERP price chart during the sale, by contrast, showed buyers entering at different points throughout the 72-hour period.</p>
+<p>The source also describes the token as widely distributed, on the assumption that one address represented one person—a caveat it notes is usually a poor assumption, though it considered it reasonable in this case.</p>
+<h2>2. Building a Balancer Smart Pool</h2>
+<p>The source’s walkthrough directs users to create a <a href="https://beta.pools.balancer.exchange/#/pool/new" target="_blank" rel="noopener noreferrer">Balancer Smart Pool</a>.</p>
+<hr>
+<p>⚠️ <em>Warning: Balancer Smart Pools are in beta.</em></p>
+<hr>
+<p>Select <strong>Smart</strong> at the top center of the interface.</p>
+<p>The example creates a Balancer LBP for BAP0 tokens. The source says there were 50 shirts and 50 BAP0 tokens, initially seeded on Uniswap.</p>
+<p>Because of how Uniswap works, the source says only 16 tokens could be distributed before the price became prohibitively high. An LBP can address this for projects seeking to distribute tokens without the price rising too quickly: it gradually changes token weights so the price can fall and more participants can take part.</p>
+<p>Over time, the pool increases the weight of DAI—or whichever money token is being used—and decreases the weight of BAP0, the token being sold. This makes BAP0 cheaper unless buyers purchase faster than the price falls.</p>
+<p>When creating a Smart Pool, tokens can be selected from the menu that appears after choosing <strong>Add token</strong>, or by entering a contract address. In the example, the BAP0 address was entered and recognized by Balancer.</p>
+<p>The pool was supplied with 34.37 BAP0, the amount remaining after the initial Uniswap sale.</p>
+<p>After selecting the tokens, set their weights and the amounts to deposit. Any tokens that have not yet been unlocked must also be unlocked to interact with the Balancer deployer.</p>
+<p>To calculate suitable token amounts and weights, the source used <a href="https://docs.google.com/spreadsheets/d/1t6VsMJF8lh4xuH_rfPNdT5DM3nY4orF9KFOj2HdMmuY/edit?usp=sharing" target="_blank" rel="noopener noreferrer">a spreadsheet simulator</a>.</p>
+<p>The model represents the pool used in this walkthrough: TKN stands for BAP0, and USDC is actually DAI. It can estimate starting and ending prices based on the chosen inputs. The source says the spreadsheet also included a video tutorial.</p>
+<p>The goal was to start BAP0 at its highest price during the Uniswap sale, approximately 1,200 DAI. The simulator indicates the balances needed to reach chosen parameters. Although its interface may initially seem intimidating, experimenting with it and viewing the tutorial can make it easier to use.</p>
+<p>For the initial pool, the selected weights were:</p>
+<ul>
+<li><strong>DAI: 10%</strong></li>
+<li><strong>BAP0: 90%</strong></li>
+</ul>
+<p>A more extreme ratio, such as 2/98, is also possible. The 10/90 DAI-to-BAP0 ratio was selected for this example. <strong>These weights define the pool’s initial state; the changes over time are configured separately.</strong></p>
+<p>The remaining settings include:</p>
+<ul>
+<li><strong>Swap fee:</strong> The fee charged for a swap; 0.15% is the default.</li>
+<li><strong>Token symbol:</strong> The ticker for the LP token created by the pool.</li>
+<li><strong>Token name:</strong> The name of the resulting LP token. (The name and symbol can be chosen freely.)</li>
+<li><strong>Initial supply:</strong> The number of liquidity-provider tokens minted; this is also arbitrary.</li>
+<li><strong>Rights:</strong> Select the controls the Smart Pool will have. This example only needs weights to change over time, so other unnecessary features were unchecked to reduce the pool’s attack surface.</li>
+<li><strong>Minimum gradual update duration:</strong> The minimum interval between updates to the quoted price as weights change. The pool cannot update weights more frequently than the number of blocks entered here. The source recommends leaving it at 10 unless there is a reason to choose another value.</li>
+</ul>
+<p>With the settings complete, the example pool was ready to create.</p>
+<p>The <a href="https://etherscan.io/tx/0xb68630f7ac3554f5c939c76ebccc2b75ef0b615026d84bd6fcdaacf75f398003" target="_blank" rel="noopener noreferrer">transaction that minted the Balancer Pool</a> is linked here.</p>
+<p>After creation, the interface redirects to a pool page populated with the selected parameters. The source observed that the pool showed more than $40,000 in liquidity despite supplying only $4,000 in DAI. It presents this as a key feature of an LBP: substantial liquidity can be represented with less capital.</p>
+<p>The next step is to set how the pool’s weights will change. The example used these values:</p>
+<p><strong>DAI weight</strong></p>
+<ul>
+<li><strong>Start: 10%</strong></li>
+<li><strong>End: 90%</strong></li>
+</ul>
+<p><strong>BAP0 weight</strong></p>
+<ul>
+<li><strong>Start: 90%</strong></li>
+<li><strong>End: 10%</strong></li>
+</ul>
+<p><strong>The end block was 11338588</strong>, which the source estimated to be about 30 days away. The block can be calculated using <a href="https://docs.google.com/spreadsheets/d/1t6VsMJF8lh4xuH_rfPNdT5DM3nY4orF9KFOj2HdMmuY/edit?usp=sharing" target="_blank" rel="noopener noreferrer">the simulator</a>.</p>
+<p>Processing the transaction implements the changing weights. The source notes that its screenshot was taken after the transaction had been approved, while a loading indicator remained beside the cancel button.</p>
+<p>The <a href="https://beta.pools.balancer.exchange/#/pool/0xde028e868d9fee3168e3e3a525a75152017ae22f/about" target="_blank" rel="noopener noreferrer">BAP0 Smart Pool</a> page shows some of the selected parameters in its “About” section.</p>
+<h3>Accessing the pool</h3>
+<p>Once the pool is finalized and live, use the <a href="https://balancer.exchange/#/swap" target="_blank" rel="noopener noreferrer">Balancer Exchange</a> to look for BAP0.</p>
+<p>Select <strong>Token to Buy</strong> and paste the BAP0 token address: <code>0x705C71b262C511B66bAA4791cC2BE61B971bD784</code>.</p>
+<p>The source says the token should then appear, although its logo might take a few days to show up.</p>
+<p>In the example, one BAP0 cost approximately 1,220 DAI, close to the simulator’s estimate.</p>
+<p>The price does not change automatically just because time has passed. To make the scheduled decrease visible, the pool’s weights must be updated.</p>
+<p>Return to the <a href="https://beta.pools.balancer.exchange/#/pool/0x5c0f17b1cfb6225628204e2b8e44239a9cc0ef9f/actions" target="_blank" rel="noopener noreferrer">pool manager</a> and open the actions tab. The action to use is <strong>PokeWeight</strong>. The price shown in the Balancer interface must be updated to reflect the changing weights; Ethereum contract state does not update automatically with every block. Anyone can update a Smart Pool’s state by “poking” its weights.</p>
+<p>Select the action and process the transaction. The source says it should be inexpensive, although the cost increases for pools with more tokens. The weights will then update.</p>
+<p>Return to the Balancer interface to see the revised token price. It may be lower than before, or simply different, depending on the pool.</p>
+<hr>
+<h4>What this tactic covered</h4>
+<ol>
+<li>Which variables can be changed in a Balancer Smart Pool</li>
+<li>How to create a Smart Pool whose weights change over time</li>
+<li>How to buy BAP0 from an LBP, including updating the weights first</li>
+</ol>
+<p>The source’s example suggested that BAP0 could become cheaper over the following 30 days as its price approached $0, unless purchases outpaced the decline. An updated price requires poking the weights first.</p>
+<hr>
+<h3>Action steps</h3>
+<ul>
+<li>Explore what Balancer Smart Pools can do.</li>
+<li>Try creating a Smart Pool.</li>
+<li>Review the <a href="https://beta.pools.balancer.exchange/#/pool/0xde028e868d9fee3168e3e3a525a75152017ae22f/about" target="_blank" rel="noopener noreferrer">BAP0 pool</a>.</li>
+</ul>
+
+    </div>
+
+    <aside class="article-disclaimer" aria-label="Disclaimer">
+      <p>Views expressed in “posts” (including articles, podcasts, videos, and social media) are those of the individuals quoted therein and are not necessarily the views of AH Presence Media, L.L.C. (“Presence”) or its respective affiliates. Certain information contained in here has been obtained from third-party sources, including from portfolio companies of funds managed by Presence. While taken from sources believed to be reliable, Presence has not independently verified such information and makes no representations about the enduring accuracy of the information or its appropriateness for a given situation.</p>
+      <p>This content is provided for informational purposes only, and should not be relied upon as legal, business, investment, or tax advice. You should consult your own advisers as to those matters. References to any securities or digital assets are for illustrative purposes only, and do not constitute an investment recommendation or offer to provide investment advisory services.</p>
+      <p>Charts and graphs provided within are for informational purposes solely and should not be relied upon when making any investment decision. Past performance is not indicative of future results. The content speaks only as of the date indicated. Any projections, estimates, forecasts, targets, prospects, and/or opinions expressed in these materials are subject to change without notice and may differ or be contrary to opinions expressed by others.</p>
+    </aside>
+
+    <template data-presence-slot="FOLLOW:START"></template>
+    <footer class="presence-footer presence-minimal" lang="en" data-footer-id="F03"><h2>More from Presence</h2>
+<p>Independent perspectives on crypto, technology and the digital economy.</p>
+<p><a href="https://presence.news/" target="_blank" rel="noopener noreferrer">Presence</a> · <a href="https://t.me/presencemedia" target="_blank" rel="noopener noreferrer">Telegram</a></p>
+</footer>
+    <template data-presence-slot="FOLLOW:END"></template>
+
+  </article>
+
+  <aside class="sidebar article-sidebar" aria-label="Related coverage">
+    <nav class="article-related" aria-labelledby="more-from-presence">
+      <h2 id="more-from-presence">More from Presence</h2>
+      <ul>
+        <li><a href="/articles/2021-08-11_a-practical-guide-to-fixed-income-on-element-bc71e662/">A Practical Guide to Fixed Income on Element</a></li>
+        <li><a href="/articles/2021-09-09_a-practical-guide-to-arbitrum-dc1f40fa/">A Practical Guide to Arbitrum</a></li>
+        <li><a href="/articles/2021-09-29_a-practical-guide-to-trading-options-on-lyra-af0d0e51/">A Practical Guide to Trading Options on Lyra</a></li>
+      </ul>
+    </nav></aside>
+</main>
+
+<footer class="footer">
+  <div class="catalog-wrap footer__inner">
+    <div class="footer__brand">
+      <a class="brand" href="/">
+        <img class="brand__mark" src="/assets/img/presence-logo.webp" width="32" height="32" alt="" loading="lazy" decoding="async">
+        <span class="brand__word">PRESENCE</span>
+      </a>
+      <p>Independent reporting on crypto markets, technology and the companies behind them.</p>
+      <p class="footer__disclosure">Market coverage is for general information. Investment decisions are the reader’s own.</p>
+    </div>
+    <nav aria-label="Footer sections">
+      <ul>
+        <li><a href="/news/">News</a></li>
+        <li><a href="/crypto/">Crypto</a></li>
+        <li><a href="/technology/">Technology</a></li>
+        <li><a href="/companies/">Companies</a></li>
+      </ul>
+    </nav>
+    <nav aria-label="About and contact">
+      <ul>
+        <li><a href="/about/">About Presence</a></li>
+        <li><a href="/contact/">Tips &amp; corrections</a></li>
+        <li><a href="/contact/?reason=advertising#contact-form">Advertise with us</a></li>
+      </ul>
+    </nav>
+    <nav aria-label="Reader resources">
+      <ul>
+        <li><a href="/premium/">Presence Premium</a></li>
+        <li><a href="/search/">Search the archive</a></li>
+        <li><a href="/newsletter/feed.xml">Daily digest RSS</a></li>
+        <li><a href="/mcp/">MCP server</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="catalog-wrap footer__legal">
+    <span>&copy; <span data-year>2026</span> PRESENCE | All Rights Reserved.</span>
+    <nav class="footer__updates" aria-label="Publication updates">
+      <a href="/newsletter/">Newsletter</a>
+    </nav>
+    <nav class="footer__social" aria-label="Follow Presence">
+      <ul>
+        <li>
+          <a href="https://x.com/PresenceWeb3" target="_blank" rel="noopener noreferrer" aria-label="Presence on X" title="X">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+              <path d="M14.234 10.162 22.977 0h-2.072l-7.591 8.824L7.251 0H.258l9.168 13.343L.258 24H2.33l8.016-9.318L16.749 24h6.993zm-2.837 3.299-.929-1.329L3.076 1.56h3.182l5.965 8.532.929 1.329 7.754 11.09h-3.182z"/>
+            </svg>
+          </a>
+        </li>
+        <li>
+          <a href="https://t.me/presencemedia" target="_blank" rel="noopener noreferrer" aria-label="Presence on Telegram" title="Telegram">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+              <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+            </svg>
+          </a>
+        </li>
+        <li>
+          <a href="/feed.xml" aria-label="Presence RSS feed" title="RSS">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true" focusable="false">
+              <circle cx="5" cy="19" r="2" fill="currentColor" stroke="none"/>
+              <path d="M4 11a9 9 0 0 1 9 9M4 4a16 16 0 0 1 16 16"/>
+            </svg>
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </div>
+  <template data-newsletter-invite>
+    <aside class="newsletter-invite" aria-label="Presence newsletter">
+      <p class="newsletter-invite__intro">Get new stories by email.</p>
+      <a class="newsletter-invite__cta" href="/newsletter/#subscribe">Subscribe</a>
+      <button class="newsletter-invite__dismiss" type="button" aria-label="Dismiss newsletter invitation"><span aria-hidden="true">&times;</span></button>
+      <form data-newsletter-subscribe hidden method="post" action="https://api.follow.it/subscription-form/V2w0UFFkM1RLNnc4YjRxR2FId1NSZnJkdWpTQjNHVnlWY0lBdzhJMmtCcytNMmFEaXN5WGR3WkpWUGpaZUpMQWYrcitCTXF1U3p4VGJMU2FMR1lHNDV3VG5tU2RvZUd5VGkxd20wSW5vcVp2MExYZm8vTUtlZzd2REFpV0JDamJ8aUFYRDNXQ0xLd3VXeDhCendaQVhaNDNvZDZIY2ZNd2NWdVBNWW92eTJVaz0=/8">
+        <label for="invite-newsletter-email">Email address</label>
+        <div class="newsletter-form-row">
+          <input type="email" name="email" id="invite-newsletter-email" placeholder="you@example.com" autocomplete="email" maxlength="254" required>
+          <button type="submit" class="btn btn--grad">Subscribe</button>
+        </div>
+        <p>Email delivery by follow.it. Unsubscribe in any email.</p>
+      </form>
+    </aside>
+  </template>
+</footer>
+
+<script src="/assets/js/reading.js?v=44d087d93b1461bc"></script>
+<script src="/assets/js/site.js?v=258f2d6cc51ee4b9"></script>
+</body>
+</html>

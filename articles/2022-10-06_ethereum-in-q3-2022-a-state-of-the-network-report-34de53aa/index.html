@@ -1,0 +1,387 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; connect-src 'self'; font-src 'self'; form-action https://api.follow.it/subscription-form/V2w0UFFkM1RLNnc4YjRxR2FId1NSZnJkdWpTQjNHVnlWY0lBdzhJMmtCcytNMmFEaXN5WGR3WkpWUGpaZUpMQWYrcitCTXF1U3p4VGJMU2FMR1lHNDV3VG5tU2RvZUd5VGkxd20wSW5vcVp2MExYZm8vTUtlZzd2REFpV0JDamJ8aUFYRDNXQ0xLd3VXeDhCendaQVhaNDNvZDZIY2ZNd2NWdVBNWW92eTJVaz0=/8 https://follow.it; frame-src 'none'; img-src 'self'; manifest-src 'none'; media-src 'none'; object-src 'none'; script-src 'self'; style-src 'self'; worker-src 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="no-referrer">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ethereum in Q3 2022: A State-of-the-Network Report — PRESENCE</title>
+<meta name="description" content="A review of protocol metrics, DeFi, NFTs, Layer 2 networks, and ecosystem developments.">
+<link rel="icon" href="/assets/img/presence-icon.png" type="image/png">
+<script src="/assets/js/theme.js?v=6e6d87c6d2ac2486"></script>
+<link rel="stylesheet" href="/assets/css/presence-footers.css?v=44eca407f267c67a">
+<link rel="stylesheet" href="/assets/css/fonts.css?v=cada80bc581fd7fe">
+<link rel="stylesheet" href="/assets/css/site.css?v=6f4218097a43988c">
+<template data-presence-slot="SEO:START"></template>
+<link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="canonical" href="https://presence.news/articles/2022-10-06_ethereum-in-q3-2022-a-state-of-the-network-report-34de53aa/">
+<link rel="alternate" type="application/rss+xml" title="PRESENCE RSS" href="https://presence.news/feed.xml">
+<meta name="robots" content="max-image-preview:large">
+<meta property="og:url" content="https://presence.news/articles/2022-10-06_ethereum-in-q3-2022-a-state-of-the-network-report-34de53aa/">
+<meta property="og:image" content="https://presence.news/assets/img/presence-banner-82e5cd328f.png">
+<meta property="og:image:secure_url" content="https://presence.news/assets/img/presence-banner-82e5cd328f.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1500">
+<meta property="og:image:height" content="500">
+<meta property="og:image:alt" content="Presence — crypto, technology, and the people behind it.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://presence.news/assets/img/presence-banner-82e5cd328f.png">
+<meta name="twitter:image:alt" content="Presence — crypto, technology, and the people behind it.">
+<link rel="preload" href="/assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<meta property="article:published_time" content="2022-10-06">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="PRESENCE">
+<meta property="og:title" content="Ethereum in Q3 2022: A State-of-the-Network Report">
+<meta property="og:description" content="A review of protocol metrics, DeFi, NFTs, Layer 2 networks, and ecosystem developments.">
+<meta name="twitter:title" content="Ethereum in Q3 2022: A State-of-the-Network Report">
+<meta name="twitter:description" content="A review of protocol metrics, DeFi, NFTs, Layer 2 networks, and ecosystem developments.">
+<meta name="twitter:site" content="@PresenceWeb3">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://presence.news/#organization",
+      "name": "PRESENCE",
+      "url": "https://presence.news/",
+      "logo": "https://presence.news/assets/img/presence-icon.png",
+      "sameAs": [
+        "https://t.me/presencemedia",
+        "https://x.com/PresenceWeb3"
+      ]
+    },
+    {
+      "@type": "Article",
+      "@id": "https://presence.news/articles/2022-10-06_ethereum-in-q3-2022-a-state-of-the-network-report-34de53aa/#article",
+      "headline": "Ethereum in Q3 2022: A State-of-the-Network Report",
+      "description": "A review of protocol metrics, DeFi, NFTs, Layer 2 networks, and ecosystem developments.",
+      "mainEntityOfPage": "https://presence.news/articles/2022-10-06_ethereum-in-q3-2022-a-state-of-the-network-report-34de53aa/",
+      "image": [
+        "https://presence.news/assets/img/presence-banner-82e5cd328f.png"
+      ],
+      "thumbnailUrl": "https://presence.news/assets/img/presence-banner-82e5cd328f.png",
+      "author": {
+        "@type": "Person",
+        "name": "Ben Giove"
+      },
+      "publisher": {
+        "@id": "https://presence.news/#organization"
+      },
+      "datePublished": "2022-10-06",
+      "isBasedOn": {
+        "@type": "Article",
+        "url": "https://www.bankless.com/state-of-ethereum-report-q3-2022",
+        "name": "State of Ethereum Report — Q3 2022",
+        "datePublished": "2022-10-06",
+        "publisher": {
+          "@type": "Organization",
+          "name": "Bankless"
+        }
+      },
+      "articleSection": "Analysis / Crypto",
+      "about": [
+        {
+          "@type": "Thing",
+          "@id": "https://presence.news/projects/ethereum/#project",
+          "name": "Ethereum",
+          "url": "https://presence.news/projects/ethereum/"
+        },
+        {
+          "@type": "Thing",
+          "@id": "https://presence.news/projects/tether/#project",
+          "name": "Tether",
+          "url": "https://presence.news/projects/tether/"
+        },
+        {
+          "@type": "Thing",
+          "@id": "https://presence.news/projects/circle/#project",
+          "name": "Circle",
+          "url": "https://presence.news/projects/circle/"
+        },
+        {
+          "@type": "Thing",
+          "@id": "https://presence.news/projects/nansen/#project",
+          "name": "Nansen",
+          "url": "https://presence.news/projects/nansen/"
+        },
+        {
+          "@type": "Thing",
+          "@id": "https://presence.news/projects/arbitrum/#project",
+          "name": "Arbitrum",
+          "url": "https://presence.news/projects/arbitrum/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<template data-presence-slot="SEO:END"></template>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav">
+  <div class="wrap nav__inner">
+    <a class="brand" href="/" aria-label="Presence home">
+      <img class="brand__mark" src="/assets/img/presence-logo.webp" alt="" decoding="async">
+      <span class="brand__word">PRESENCE</span>
+    </a>
+    <nav class="nav__links" id="nav-menu" aria-label="Primary navigation">
+      <a href="/news/" aria-current="page">News</a>
+      <a href="/crypto/">Crypto</a>
+      <a href="/technology/">Technology</a>
+      <a href="/companies/">Companies</a>
+      <a href="/mcp/">MCP</a>
+
+      <a href="/about/">About</a>
+      <a href="/contact/">Contact</a>
+      <a class="nav-premium" href="/premium/">Premium</a>
+    </nav>
+    <div class="nav__cta">
+      <a class="nav-search-link" href="/search/">Search</a>
+      <a class="nav-saved" href="/saved/" title="Saved stories and reading progress" aria-label="Saved"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v17l-7-5-7 5z"></path></svg><span>Saved</span></a>
+      <a class="nav-account-link" href="/account/" aria-label="Create an account or sign in"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 8a4 4 0 1 1-8 0 4 4 0 1 1 8 0M4.5 21a7.5 6 0 0 1 15 0"/></svg>Account</a>
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Menu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main" class="wrap article-layout">
+  <article class="article--news archive-entry">
+    <span class="article__cat">Analysis / Crypto</span>
+    <h1 class="article__title">Ethereum in Q3 2022: A State-of-the-Network Report</h1>
+    <nav class="article-projects" aria-label="Related projects"><a href="/projects/ethereum/"><img class="project-mark" src="/assets/img/projects/ethereum.svg" alt="" width="80" height="80"><span>Ethereum</span></a><a href="/projects/tether/"><img class="project-mark" src="/assets/img/projects/tether.svg" alt="" width="80" height="80"><span>Tether</span></a><a href="/projects/circle/"><img class="project-mark" src="/assets/img/projects/circle.svg" alt="" width="80" height="80"><span>Circle</span></a><a href="/projects/nansen/"><span class="project-mark" aria-hidden="true">N</span><span>Nansen</span></a><a href="/projects/arbitrum/"><img class="project-mark" src="/assets/img/projects/arbitrum.svg" alt="" width="80" height="80"><span>Arbitrum</span></a></nav>
+    <p class="article__meta"><span class="article__byline"><a href="/search/?author=Ben%20Giove">Ben Giove</a></span> <span class="article__info"><span class="article__source">From <a href="https://www.bankless.com/state-of-ethereum-report-q3-2022" rel="external">Bankless<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13 13 3M4 3h9v9"></path></svg></a> · <time datetime="2022-10-06">October 6, 2022</time></span> <span class="article__duration"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 1 0 18 9 9 0 1 1 0-18M12 7v5l3 2"></path></svg>9 min read</span></span></p>
+
+    <figure class="article__hero-media">
+      <img src="/assets/img/articles/2022-10-06_ethereum-in-q3-2022-a-state-of-the-network-report-34de53aa/cover-22c43e99e530.webp" alt="Ethereum in Q3 2022: A State-of-the-Network Report" width="960" height="540" decoding="async" fetchpriority="high">
+    </figure>
+    <div class="article-tools"></div>
+    <div class="article__body">
+<p>A review of protocol metrics, DeFi, NFTs, Layer 2 networks, and ecosystem developments.</p>
+<p>Ethereum is the world’s leading smart-contract network—and a public good.</p>
+<p>What did network usage look like over the past three months? How many people continued to buy NFTs? And are Layer 2 networks scaling Ethereum successfully?</p>
+<p>The report reviews headline metrics for the third quarter of 2022 across four areas: the Ethereum protocol, DeFi, NFTs, and Layer 2. It then considers notable ecosystem developments and the outlook ahead.</p>
+<hr>
+<p><em>The figures compare Q3 2021 with Q3 2022.</em></p>
+<h2>🌐 <strong>Protocol</strong></h2>
+<h3>Network revenue fell 86.0%, from $1.96B to $274.12M.</h3>
+<p>This metric represents the dollar value of transaction fees paid by users during the quarter.</p>
+<p>The decrease in revenue reflects weaker on-chain activity amid broader market weakness. Against a bearish macroeconomic backdrop, demand for trading, speculation, and leverage fell substantially.</p>
+<p>Of the total, $200.15M (73%) was burned through the fee-burning mechanism introduced by EIP-1559.</p>
+<hr>
+<h3>The ETH inflation rate rose 7.7%, from 0.79% to 0.85%.</h3>
+<p>This metric tracks Ether supply growth over the quarter.</p>
+<p>Inflation likely increased as demand for blockspace declined. With fewer transactions, less ETH was burned—and permanently removed from circulating supply—through EIP-1559.</p>
+<hr>
+<h3>Average daily active addresses (DAA) increased 3.08%, from 491,271 to 506,384.</h3>
+<p>DAA measures the average number of unique wallet addresses interacting with the network each day during the quarter.</p>
+<p>Despite the fall in speculative activity, DAA rose modestly, likely in part because gas costs declined. Lower transaction costs, alongside reduced demand for blockspace, made it easier for new users, contracts, and bots to transact on Ethereum.</p>
+<hr>
+<h3>ETH staked increased 80.2%, from 7.81M to 14.08M.</h3>
+<p>This metric tracks the amount of ETH staked on the Beacon Chain.</p>
+<p>The increase reflected anticipation of the Merge and the growing use of liquid-staking services, which let users earn staking rewards while keeping their ETH holdings liquid. These protocols’ share of total Beacon Chain deposits rose from 35.3% to 46.3% year over year.</p>
+<hr>
+<h2><strong>🏦 DeFi ecosystem</strong></h2>
+<h3>DeFi TVL contracted 58.6%, from $76.27B to $31.55B.</h3>
+<p>This measures the value of tokens deposited in Ethereum-based DeFi protocols.</p>
+<p>The decline reflected bearish market conditions: much of DeFi’s TVL consists of volatile assets, including ETH and wBTC, whose prices fell. Liquidity outflows also likely contributed, as lower on-chain yields made deploying capital less attractive.</p>
+<hr>
+<h3>Spot DEX volume declined 31.6%, from $281.68B to $192.73B.</h3>
+<p>This metric tracks total trading volume on decentralized spot exchanges deployed on Ethereum.</p>
+<p>Weaker market conditions likely drove the decline. As noted above, bearish sentiment reduced speculative demand; because trading activity tends to correlate positively with price movements, volumes also fell.</p>
+<hr>
+<h3>Stablecoin circulating supply increased 20.9%, from $87.82B to $106.20B.</h3>
+<p>This measures the value of dollar-pegged stablecoins issued on or circulating on Ethereum.</p>
+<p>Growth reflected demand to hold stablecoins as cash, along with a combined $21.8B increase in the network supply of USDC, BUSD, DAI, and MIM. These gains offset a $3.6B decline in the circulating supply of USDT and other stablecoins.</p>
+<hr>
+<h3>Average outstanding money-market debt fell 67.0%, from $14.68B to $4.48B.</h3>
+<p>This metric tracks average outstanding debt on Ethereum-based money markets over the quarter.</p>
+<p>The decline reflects weaker demand for leverage amid market uncertainty. Borrowing appetite likely remained subdued even as ETH’s price rose, following the June deleveraging triggered by the collapse of hedge fund Three Arrows Capital.</p>
+<hr>
+<h2><strong>🎨 NFT ecosystem</strong></h2>
+<h3>NFT marketplace volume fell 75.0%, from $8.32B to $2.08B.</h3>
+<p>This measures trading volume on NFT marketplaces such as OpenSea, LooksRare, and others.</p>
+<p>The drop in trading activity reflected broader weakness in crypto markets and reduced speculation as NFT prices plunged. As with ERC-20 tokens, NFT trading volumes tend to move in the same direction as prices.</p>
+<hr>
+<h3>Average daily NFT traders increased 67.8%, from 13,861 to 23,254.</h3>
+<p>This metric measures the average number of users trading NFTs each day during the quarter.</p>
+<p>The increase likely reflects greater awareness of the ecosystem among retail users, as well as a more mature NFT market structure.</p>
+<p><strong>The Nansen Blue Chip-10 Index fell 15.5% in ETH terms.</strong></p>
+<p>The Blue Chip-10 is a market-cap-weighted index tracking the ten largest NFT collections.</p>
+<p>The decline may be explained in part by ETH’s 24.43% price increase during the quarter. Nearly all NFTs trade in ETH, and historically they have underperformed when Ether rises, as traders are less inclined to sell an asset that is appreciating.</p>
+<hr>
+<h2><strong>🔗 Layer 2 ecosystem</strong></h2>
+<h3>L2 TVL increased 97.1%, from $2.40B to $4.73B.</h3>
+<p>This measures the value transferred through native or third-party bridges to optimistic rollups, zero-knowledge rollups, and validiums that settle to Ethereum.</p>
+<p>The increase largely reflected liquidity flowing into general-purpose rollups such as Arbitrum and Optimism. Together, the two held approximately $3.9B, or 81.5% of the value on these networks.</p>
+<hr>
+<h3>Average monthly active addresses (MAA) on Arbitrum grew 468.5%, from 59,773 to 339,793. Optimism recorded average MAA of 175,700.</h3>
+<p>This metric measures the average number of wallets transacting on Arbitrum and Optimism each month during the quarter.</p>
+<p>Arbitrum’s growth was driven in large part by the popularity of protocols such as GMX, a perpetuals exchange. Its deployment on the network attracted $397.2M in TVL and facilitated $18.9B in trading volume.</p>
+<hr>
+<h3>Arbitrum network revenue fell 82.5%, from $2.54M to $443K. Optimism network revenue was $382K.</h3>
+<p>This measures transaction-fee revenue earned by the sequencers on Arbitrum and Optimism, respectively.</p>
+<p>Arbitrum’s revenue decline likely reflected reduced demand for blockspace. As on Ethereum, bearish market conditions and a sharp reduction in speculative activity contributed to the change.</p>
+<p><em>Note: Limited publicly available historical data for Optimism prevents year-over-year comparisons of average monthly active addresses and network revenue.</em></p>
+<hr>
+<h2><strong>🌐 Ecosystem highlights</strong></h2>
+<h3>The Merge</h3>
+<p>After years of development and anticipation, Ethereum successfully transitioned from proof of work (PoW) to proof of stake (PoS) in the Merge.</p>
+<p>Although the post-Merge period was still in its early stages, the effects of the network’s most significant upgrade were already becoming apparent.</p>
+<p>Ethereum’s energy consumption fell almost overnight, declining 99.98% from 77.77 TWH to 0.01 TWH. This reduced the network’s environmental impact and could make ETH more attractive to institutional traditional-finance investors with environmental, social, and governance (ESG) mandates.</p>
+<p>ETH issuance also dropped sharply, falling 95.7% from 3.76% to 0.17%. Even with the low on-chain activity noted above, there were already a few days of ultrasound Ether.</p>
+<p>The Merge also began to reshape the blockspace economy. The transition to PoS changed the dynamics of the MEV sector through the introduction of proposer-builder separation via MEV Boost. Developed by Flashbots, the software separates block building from block production. At the time of writing, roughly 47% of blocks were being produced using MEV Boost.</p>
+<p>The transition also affected staking. Staking yields rose from approximately 3.5% to 5–6% after the event, as issuance was supplemented by transaction-fee and MEV revenue. Deposits into liquid-staking protocols increased by 1.27%.</p>
+<p>These protocols may grow further after the Shanghai network upgrade, which was expected to enable withdrawals of staked ETH and go live within six to twelve months.</p>
+<h3>Layer 2 summer</h3>
+<p>Q3 brought the first iteration of Layer 2 summer, as Optimism and Arbitrum—the two largest optimistic rollups—recorded substantial increases in liquidity and community attention.</p>
+<p>Higher OP prices and the rollout of governance-fund incentives helped lift Optimism’s DeFi TVL by 234%, from $274.46M to $916.97M in Q3. The increase came as many other networks saw liquidity contract, and raised the rollup’s share of TVL across all L1s and L2s from 0.51% to 1.56% during the quarter.</p>
+<p>Arbitrum also gained share of total DeFi TVL, rising from 1.33% to 1.78%. Growth was fueled by new protocols such as perpetuals exchange GMX, which helped drive outperformance among Arbitrum ecosystem tokens. The network also shipped its Nitro upgrade in August, increasing transaction throughput and reducing costs for users. Notably, Arbitrum’s growth was entirely organic, with liquidity bootstrapped without explicit token incentives.</p>
+<p>Optimistic rollups were not the only L2s to make progress in Q3. zkSync, Polygon, and Scroll announced plans to launch their zkEVMs on testnet or mainnet by the end of 2022.</p>
+<p>The zkEVM is widely considered the holy grail of scaling: it combines the network effects and developer tools of the EVM with the higher transaction capacity of zkRollups. Its production performance remained uncertain, but the arrival of zkEVMs could reshape an increasingly competitive L2 landscape.</p>
+<hr>
+<h2><strong>📅 Outlook</strong></h2>
+<p>Several developments within the Ethereum ecosystem could strengthen the network’s long-term growth prospects.</p>
+<p>At the protocol level, a key near-term upgrade was EIP-4844, which would introduce proto-danksharding, the precursor to danksharding. The upgrade, which might be included in the previously mentioned Shanghai release, was set to introduce blob transactions—a new standard intended to expand Ethereum’s role as a data-availability layer by sharply reducing the cost of storing call data on-chain.</p>
+<p>Layer 2 networks stood to benefit most, as call-data storage is by far their largest cost. If implemented successfully, EIP-4844’s lower on-chain data-storage costs would reduce gas costs on these networks by orders of magnitude, supporting greater usage and liquidity migration to L2s.</p>
+<p>Another major infrastructure catalyst was the expected launch of Arbitrum’s token. Its distribution was likely to be announced after Arbitrum Odyssey, an event designed to encourage users to interact with protocols on the network. Odyssey was expected to resume soon after the Nitro upgrade’s completion. The token would likely be used in part for incentive programs run by various protocols, potentially catalyzing significant ecosystem inflows.</p>
+<p>Despite these positive catalysts, regulatory risks remained a major concern.</p>
+<p>Regulatory pressure on Ethereum increased after the Office of Foreign Assets Control (OFAC) sanctioned the mixer Tornado Cash. In response, various entities froze funds, blocked users, or censored transactions. The effects of this decision—and of other developments, including the Commodity Futures Trading Commission’s (CFTC) lawsuit against Ooki DAO tokenholders who participated in governance—on Ethereum’s decentralization and credible neutrality remained to be seen.</p>
+<hr>
+<h2><strong>Results tables</strong></h2>
+<h4><strong>Protocol</strong></h4>
+<h4><strong>DeFi ecosystem</strong></h4>
+<h4><strong>NFT ecosystem</strong></h4>
+<h4><strong>L2 ecosystem</strong></h4>
+<hr>
+<h3><strong>About Ethereum</strong></h3>
+<p>Ethereum is an open-source, decentralized blockchain network. It is a technology for digital money, global payments, and applications. Its community has built a thriving digital economy and new ways for creators to earn online. It is open to everyone with an internet connection. (<em>Adapted from the Ethereum.org website.</em>)</p>
+<h3><strong>About this report</strong></h3>
+<p>This report was not issued by Ethereum or the Ethereum Foundation.</p>
+<h3><strong>Author</strong></h3>
+
+    </div>
+
+    <aside class="article-disclosures" aria-label="Bankless disclosures"><p>Bankless team holds crypto assets and advise crypto projects. <a href="https://www.bankless.com/set-protocol" target="_blank" rel="noopener noreferrer">Set Protocol</a> is included in our disclosures. See our complete investment disclosures <a href="https://www.bankless.com/disclosures" target="_blank" rel="noopener noreferrer">here</a></p></aside>
+
+    <aside class="article-disclaimer" aria-label="Disclaimer">
+      <p>Views expressed in “posts” (including articles, podcasts, videos, and social media) are those of the individuals quoted therein and are not necessarily the views of AH Presence Media, L.L.C. (“Presence”) or its respective affiliates. Certain information contained in here has been obtained from third-party sources, including from portfolio companies of funds managed by Presence. While taken from sources believed to be reliable, Presence has not independently verified such information and makes no representations about the enduring accuracy of the information or its appropriateness for a given situation.</p>
+      <p>This content is provided for informational purposes only, and should not be relied upon as legal, business, investment, or tax advice. You should consult your own advisers as to those matters. References to any securities or digital assets are for illustrative purposes only, and do not constitute an investment recommendation or offer to provide investment advisory services.</p>
+      <p>Charts and graphs provided within are for informational purposes solely and should not be relied upon when making any investment decision. Past performance is not indicative of future results. The content speaks only as of the date indicated. Any projections, estimates, forecasts, targets, prospects, and/or opinions expressed in these materials are subject to change without notice and may differ or be contrary to opinions expressed by others.</p>
+    </aside>
+
+    <template data-presence-slot="FOLLOW:START"></template>
+    <footer class="presence-footer presence-editorial" lang="en" data-footer-id="F05"><h2>PRESENCE</h2>
+<p><em>Technology and what comes next.</em></p>
+<p>Independent coverage of crypto protocols, technological development and the broader digital economy.</p>
+<p><a href="https://presence.news/" target="_blank" rel="noopener noreferrer">Explore Presence</a></p>
+<p><a href="https://t.me/presencemedia" target="_blank" rel="noopener noreferrer">News and editorial updates on Telegram</a></p>
+<p><em>Technology &amp; Science · Crypto &amp; Protocols · Companies &amp; Power</em></p>
+</footer>
+    <template data-presence-slot="FOLLOW:END"></template>
+
+  </article>
+
+  <aside class="sidebar article-sidebar" aria-label="Related coverage">
+    <nav class="article-related" aria-labelledby="more-from-presence">
+      <h2 id="more-from-presence">More from Presence</h2>
+      <ul>
+        <li><a href="/articles/2022-07-07_ethereum-in-q2-2022-network-and-ecosystem-report-5d362841/">Ethereum in Q2 2022: Network and Ecosystem Report</a></li>
+        <li><a href="/articles/2023-01-18_ethereum-in-q4-2022-a-quarterly-performance-review-c48bbb4a/">Ethereum in Q4 2022: A Quarterly Performance Review</a></li>
+        <li><a href="/articles/2025-08-19_nfts-as-infrastructure-for-ethereum-s-future-a13b4a17/">NFTs as Infrastructure for Ethereum’s Future</a></li>
+      </ul><div class="article-topics"><a href="/topics/ethereum/">Ethereum</a><a href="/topics/networks/">Networks</a><a href="/topics/defi/">DeFi</a><a href="/topics/nfts/">NFTs</a></div>
+    </nav></aside>
+</main>
+
+<footer class="footer">
+  <div class="catalog-wrap footer__inner">
+    <div class="footer__brand">
+      <a class="brand" href="/">
+        <img class="brand__mark" src="/assets/img/presence-logo.webp" width="32" height="32" alt="" loading="lazy" decoding="async">
+        <span class="brand__word">PRESENCE</span>
+      </a>
+      <p>Independent reporting on crypto markets, technology and the companies behind them.</p>
+      <p class="footer__disclosure">Market coverage is for general information. Investment decisions are the reader’s own.</p>
+    </div>
+    <nav aria-label="Footer sections">
+      <ul>
+        <li><a href="/news/">News</a></li>
+        <li><a href="/crypto/">Crypto</a></li>
+        <li><a href="/technology/">Technology</a></li>
+        <li><a href="/companies/">Companies</a></li>
+      </ul>
+    </nav>
+    <nav aria-label="About and contact">
+      <ul>
+        <li><a href="/about/">About Presence</a></li>
+        <li><a href="/contact/">Tips &amp; corrections</a></li>
+        <li><a href="/contact/?reason=advertising#contact-form">Advertise with us</a></li>
+      </ul>
+    </nav>
+    <nav aria-label="Reader resources">
+      <ul>
+        <li><a href="/premium/">Presence Premium</a></li>
+        <li><a href="/search/">Search the archive</a></li>
+        <li><a href="/newsletter/feed.xml">Daily digest RSS</a></li>
+        <li><a href="/mcp/">MCP server</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="catalog-wrap footer__legal">
+    <span>&copy; <span data-year>2026</span> PRESENCE | All Rights Reserved.</span>
+    <nav class="footer__updates" aria-label="Publication updates">
+      <a href="/newsletter/">Newsletter</a>
+    </nav>
+    <nav class="footer__social" aria-label="Follow Presence">
+      <ul>
+        <li>
+          <a href="https://x.com/PresenceWeb3" target="_blank" rel="noopener noreferrer" aria-label="Presence on X" title="X">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+              <path d="M14.234 10.162 22.977 0h-2.072l-7.591 8.824L7.251 0H.258l9.168 13.343L.258 24H2.33l8.016-9.318L16.749 24h6.993zm-2.837 3.299-.929-1.329L3.076 1.56h3.182l5.965 8.532.929 1.329 7.754 11.09h-3.182z"/>
+            </svg>
+          </a>
+        </li>
+        <li>
+          <a href="https://t.me/presencemedia" target="_blank" rel="noopener noreferrer" aria-label="Presence on Telegram" title="Telegram">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+              <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+            </svg>
+          </a>
+        </li>
+        <li>
+          <a href="/feed.xml" aria-label="Presence RSS feed" title="RSS">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true" focusable="false">
+              <circle cx="5" cy="19" r="2" fill="currentColor" stroke="none"/>
+              <path d="M4 11a9 9 0 0 1 9 9M4 4a16 16 0 0 1 16 16"/>
+            </svg>
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </div>
+  <template data-newsletter-invite>
+    <aside class="newsletter-invite" aria-label="Presence newsletter">
+      <p class="newsletter-invite__intro">Get new stories by email.</p>
+      <a class="newsletter-invite__cta" href="/newsletter/#subscribe">Subscribe</a>
+      <button class="newsletter-invite__dismiss" type="button" aria-label="Dismiss newsletter invitation"><span aria-hidden="true">&times;</span></button>
+      <form data-newsletter-subscribe hidden method="post" action="https://api.follow.it/subscription-form/V2w0UFFkM1RLNnc4YjRxR2FId1NSZnJkdWpTQjNHVnlWY0lBdzhJMmtCcytNMmFEaXN5WGR3WkpWUGpaZUpMQWYrcitCTXF1U3p4VGJMU2FMR1lHNDV3VG5tU2RvZUd5VGkxd20wSW5vcVp2MExYZm8vTUtlZzd2REFpV0JDamJ8aUFYRDNXQ0xLd3VXeDhCendaQVhaNDNvZDZIY2ZNd2NWdVBNWW92eTJVaz0=/8">
+        <label for="invite-newsletter-email">Email address</label>
+        <div class="newsletter-form-row">
+          <input type="email" name="email" id="invite-newsletter-email" placeholder="you@example.com" autocomplete="email" maxlength="254" required>
+          <button type="submit" class="btn btn--grad">Subscribe</button>
+        </div>
+        <p>Email delivery by follow.it. Unsubscribe in any email.</p>
+      </form>
+    </aside>
+  </template>
+</footer>
+
+<script src="/assets/js/reading.js?v=44d087d93b1461bc"></script>
+<script src="/assets/js/site.js?v=258f2d6cc51ee4b9"></script>
+</body>
+</html>

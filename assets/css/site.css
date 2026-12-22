@@ -1260,7 +1260,7 @@ html .nav-search-link::after {
   margin-top: .25em;
 }
 
-.archive-entry .presence-footer {
+.archive-entry :is(.presence-footer, .vizor-sponsor) {
   --ink: var(--text);
   --accent: var(--cyan);
   --rule: var(--line);
@@ -1270,6 +1270,16 @@ html .nav-search-link::after {
   color: var(--text);
 }
 .archive-entry .presence-footer a { color: inherit; }
+.archive-entry .vizor-sponsor a { color: var(--cyan); }
+.archive-entry .article-disclosures {
+  margin-top: 2rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  overflow-wrap: anywhere;
+  font: 400 .925rem/1.6 var(--font-meta);
+}
+.archive-entry .article-disclosures a { color: var(--cyan); }
 .archive-entry .presence-footer a:is(:hover, :focus-visible) { color: var(--cyan); }
 .archive-entry .table-scroll { overflow-x: auto; }
 .archive-entry .table-scroll table { display: table; }

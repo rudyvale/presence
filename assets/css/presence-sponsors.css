@@ -1,0 +1,21 @@
+
+:root {
+  color-scheme: dark;
+  --paper: #0c0b10;
+  --ink: #f5f2ee;
+  --muted: #aaa7b1;
+  --rule: #ffffff24;
+  --link: #f08a4b;
+  --accent: #5ce1ff;
+  --editorial-font: "Newsreader", Georgia, serif;
+  --display-font: "Roboto Condensed", "Arial Narrow", sans-serif;
+  --meta-font: "Archivo", Arial, sans-serif;
+  --body-font: "Inter", "Segoe UI", sans-serif;
+  --gutter: clamp(20px, 4vw, 60px);
+}
+.vizor-sponsor { margin: 2rem 0; padding: 1.15rem 0; border-block: 1px solid var(--rule);
+                 color: var(--ink); font: inherit; overflow-wrap: anywhere; }
+.vizor-sponsor p { margin: 0 0 .7em; }
+.vizor-sponsor p:first-child { font: 650 .74em/1.45 var(--meta-font); letter-spacing: .11em; }
+.vizor-sponsor p:last-child { margin-bottom: 0; }
+.vizor-sponsor a { color: #72e7ff; }

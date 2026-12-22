@@ -1,0 +1,331 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; connect-src 'self'; font-src 'self'; form-action https://api.follow.it/subscription-form/V2w0UFFkM1RLNnc4YjRxR2FId1NSZnJkdWpTQjNHVnlWY0lBdzhJMmtCcytNMmFEaXN5WGR3WkpWUGpaZUpMQWYrcitCTXF1U3p4VGJMU2FMR1lHNDV3VG5tU2RvZUd5VGkxd20wSW5vcVp2MExYZm8vTUtlZzd2REFpV0JDamJ8aUFYRDNXQ0xLd3VXeDhCendaQVhaNDNvZDZIY2ZNd2NWdVBNWW92eTJVaz0=/8 https://follow.it; frame-src 'none'; img-src 'self'; manifest-src 'none'; media-src 'none'; object-src 'none'; script-src 'self'; style-src 'self'; worker-src 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="no-referrer">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ethereum Withdrawals: A One-Week Retrospective — PRESENCE</title>
+<meta name="description" content="A look at how the Ethereum ecosystem has handled the Shapella upgrade.">
+<link rel="icon" href="/assets/img/presence-icon.png" type="image/png">
+<script src="/assets/js/theme.js?v=6e6d87c6d2ac2486"></script>
+<link rel="stylesheet" href="/assets/css/fonts.css?v=cada80bc581fd7fe">
+<link rel="stylesheet" href="/assets/css/site.css?v=6f4218097a43988c">
+<template data-presence-slot="SEO:START"></template>
+<link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="canonical" href="https://presence.news/articles/2023-04-20_ethereum-withdrawals-a-one-week-retrospective-8cd9d731/">
+<link rel="alternate" type="application/rss+xml" title="PRESENCE RSS" href="https://presence.news/feed.xml">
+<meta name="robots" content="max-image-preview:large">
+<meta property="og:url" content="https://presence.news/articles/2023-04-20_ethereum-withdrawals-a-one-week-retrospective-8cd9d731/">
+<meta property="og:image" content="https://presence.news/assets/img/presence-banner-82e5cd328f.png">
+<meta property="og:image:secure_url" content="https://presence.news/assets/img/presence-banner-82e5cd328f.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1500">
+<meta property="og:image:height" content="500">
+<meta property="og:image:alt" content="Presence — crypto, technology, and the people behind it.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://presence.news/assets/img/presence-banner-82e5cd328f.png">
+<meta name="twitter:image:alt" content="Presence — crypto, technology, and the people behind it.">
+<link rel="preload" href="/assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<meta property="article:published_time" content="2023-04-20">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="PRESENCE">
+<meta property="og:title" content="Ethereum Withdrawals: A One-Week Retrospective">
+<meta property="og:description" content="A look at how the Ethereum ecosystem has handled the Shapella upgrade.">
+<meta name="twitter:title" content="Ethereum Withdrawals: A One-Week Retrospective">
+<meta name="twitter:description" content="A look at how the Ethereum ecosystem has handled the Shapella upgrade.">
+<meta name="twitter:site" content="@PresenceWeb3">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://presence.news/#organization",
+      "name": "PRESENCE",
+      "url": "https://presence.news/",
+      "logo": "https://presence.news/assets/img/presence-icon.png",
+      "sameAs": [
+        "https://t.me/presencemedia",
+        "https://x.com/PresenceWeb3"
+      ]
+    },
+    {
+      "@type": "Article",
+      "@id": "https://presence.news/articles/2023-04-20_ethereum-withdrawals-a-one-week-retrospective-8cd9d731/#article",
+      "headline": "Ethereum Withdrawals: A One-Week Retrospective",
+      "description": "A look at how the Ethereum ecosystem has handled the Shapella upgrade.",
+      "mainEntityOfPage": "https://presence.news/articles/2023-04-20_ethereum-withdrawals-a-one-week-retrospective-8cd9d731/",
+      "image": [
+        "https://presence.news/assets/img/presence-banner-82e5cd328f.png"
+      ],
+      "thumbnailUrl": "https://presence.news/assets/img/presence-banner-82e5cd328f.png",
+      "author": [
+        {
+          "@type": "Organization",
+          "name": "Bankless"
+        },
+        {
+          "@type": "Person",
+          "name": "Jack Inabinet"
+        }
+      ],
+      "publisher": {
+        "@id": "https://presence.news/#organization"
+      },
+      "datePublished": "2023-04-20",
+      "isBasedOn": {
+        "@type": "Article",
+        "url": "https://www.bankless.com/withdrawals-retrospective-ethereum",
+        "name": "ETH Withdrawals One Week Later",
+        "datePublished": "2023-04-20",
+        "publisher": {
+          "@type": "Organization",
+          "name": "Bankless"
+        }
+      },
+      "articleSection": "Analysis / Crypto",
+      "about": [
+        {
+          "@type": "Thing",
+          "@id": "https://presence.news/projects/ethereum/#project",
+          "name": "Ethereum",
+          "url": "https://presence.news/projects/ethereum/"
+        },
+        {
+          "@type": "Thing",
+          "@id": "https://presence.news/projects/binance/#project",
+          "name": "Binance",
+          "url": "https://presence.news/projects/binance/"
+        },
+        {
+          "@type": "Thing",
+          "@id": "https://presence.news/projects/coinbase/#project",
+          "name": "Coinbase",
+          "url": "https://presence.news/projects/coinbase/"
+        },
+        {
+          "@type": "Thing",
+          "@id": "https://presence.news/projects/lido/#project",
+          "name": "Lido",
+          "url": "https://presence.news/projects/lido/"
+        },
+        {
+          "@type": "Thing",
+          "@id": "https://presence.news/projects/aave/#project",
+          "name": "Aave",
+          "url": "https://presence.news/projects/aave/"
+        },
+        {
+          "@type": "Thing",
+          "@id": "https://presence.news/projects/compound/#project",
+          "name": "Compound Finance",
+          "url": "https://presence.news/projects/compound/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<template data-presence-slot="SEO:END"></template>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav">
+  <div class="wrap nav__inner">
+    <a class="brand" href="/" aria-label="Presence home">
+      <img class="brand__mark" src="/assets/img/presence-logo.webp" alt="" decoding="async">
+      <span class="brand__word">PRESENCE</span>
+    </a>
+    <nav class="nav__links" id="nav-menu" aria-label="Primary navigation">
+      <a href="/news/" aria-current="page">News</a>
+      <a href="/crypto/">Crypto</a>
+      <a href="/technology/">Technology</a>
+      <a href="/companies/">Companies</a>
+      <a href="/mcp/">MCP</a>
+
+      <a href="/about/">About</a>
+      <a href="/contact/">Contact</a>
+      <a class="nav-premium" href="/premium/">Premium</a>
+    </nav>
+    <div class="nav__cta">
+      <a class="nav-search-link" href="/search/">Search</a>
+      <a class="nav-saved" href="/saved/" title="Saved stories and reading progress" aria-label="Saved"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v17l-7-5-7 5z"></path></svg><span>Saved</span></a>
+      <a class="nav-account-link" href="/account/" aria-label="Create an account or sign in"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 8a4 4 0 1 1-8 0 4 4 0 1 1 8 0M4.5 21a7.5 6 0 0 1 15 0"/></svg>Account</a>
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Menu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main" class="wrap article-layout">
+  <article class="article--news archive-entry">
+    <span class="article__cat">Analysis / Crypto</span>
+    <h1 class="article__title">Ethereum Withdrawals: A One-Week Retrospective</h1>
+    <nav class="article-projects" aria-label="Related projects"><a href="/projects/ethereum/"><img class="project-mark" src="/assets/img/projects/ethereum.svg" alt="" width="80" height="80"><span>Ethereum</span></a><a href="/projects/binance/"><img class="project-mark" src="/assets/img/projects/binance.svg" alt="" width="80" height="80"><span>Binance</span></a><a href="/projects/coinbase/"><img class="project-mark" src="/assets/img/projects/coinbase.svg" alt="" width="80" height="80"><span>Coinbase</span></a><a href="/projects/lido/"><img class="project-mark" src="/assets/img/projects/lido.svg" alt="" width="80" height="80"><span>Lido</span></a><a href="/projects/aave/"><img class="project-mark" src="/assets/img/projects/aave.svg" alt="" width="80" height="80"><span>Aave</span></a><a href="/projects/compound/"><img class="project-mark" src="/assets/img/projects/compound.svg" alt="" width="80" height="80"><span>Compound Finance</span></a></nav>
+    <p class="article__meta"><span class="article__byline"><a href="/search/?author=Bankless">Bankless</a> &amp; <a href="/search/?author=Jack%20Inabinet">Jack Inabinet</a></span> <span class="article__info"><span class="article__source"><a href="https://www.bankless.com/withdrawals-retrospective-ethereum" rel="external">Original<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13 13 3M4 3h9v9"></path></svg></a> · <time datetime="2023-04-20">April 20, 2023</time></span> <span class="article__duration"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 1 0 18 9 9 0 1 1 0-18M12 7v5l3 2"></path></svg>7 min read</span></span></p>
+
+    <figure class="article__hero-media">
+      <img src="/assets/img/articles/2023-04-20_ethereum-withdrawals-a-one-week-retrospective-8cd9d731/cover-c1b02c2ebb44.webp" alt="Ethereum Withdrawals: A One-Week Retrospective" width="960" height="640" decoding="async" fetchpriority="high">
+    </figure>
+    <div class="article-tools"></div>
+    <div class="article__body">
+<p>A look at how the Ethereum ecosystem has handled the Shapella upgrade.</p>
+<p>One week ago, an initial update examined early market activity after Shapella. This retrospective takes a closer look at how Ethereum has managed withdrawals following the major upgrade.</p>
+<h2>Withdrawal Activity in Review</h2>
+<p><em>Originally written by Jack Inabinet.</em></p>
+<p>More than a week has now passed since Shapella.</p>
+<p>Ethereum’s latest hard fork gave stakers the ability to withdraw, unlocking liquidity from consensus-layer rewards that had previously been inaccessible, as well as from their initial 32 Ether node deposits.</p>
+<p>In the months before the upgrade, critics forecast a wave of full withdrawals lasting months, with pent-up selling pressure spilling out of the Beacon Chain.</p>
+<p>The outcome has been markedly more positive: the size and makeup of the exit queue remain encouraging, validator numbers are rising, and the liquid staking derivatives (LSD) market is holding up well.</p>
+<h3>📤 The Exit Queue</h3>
+<p>Anyone seeking to remove an entire 32 ETH node deposit from the Beacon Chain—a <em>full withdrawal</em>—must join the exit queue.</p>
+<p>Unlike a partial withdrawal of accrued staking rewards, a full withdrawal is not automatic and currently takes considerably longer. Under current network <a href="https://notes.ethereum.org/@launchpad/withdrawals-faq#Q-How-do-I-migrate-my-0x00-credential-to-0x01-" target="_blank" rel="noopener noreferrer">constraints</a>, the queue can process no more than about 1.8k full withdrawals per day.</p>
+<p>Binance, recently the subject of multiple U.S. regulatory inquiries and enforcement actions, has grown its share of the exit queue to 25.2%, overtaking Kraken at 23%. Kraken has been required by an SEC <a href="https://www.sec.gov/news/press-release/2023-25" target="_blank" rel="noopener noreferrer">settlement</a> to wind down its U.S. staking operations. Coinbase, one of the few LSD providers to offer redemptions, is third, with an 18.3% share.</p>
+<p>Centralized staking providers have been the clearest losers from withdrawals, for several reasons. The SEC appears intent on treating more centralized staking options—particularly pooled services—as securities. Some stakers may be withdrawing from these providers ahead of potential regulatory developments.</p>
+<p>There is also a straightforward financial incentive to leave high-fee intermediated staking. Coinbase, for instance, offers a 3.95% return on ETH staked through its custodial app. Moving to Frax, which yields 5.41%, offers a simple way to earn more from staking.</p>
+<p>Some stakers may have reasons beyond financial returns. Staking through centralized intermediaries raises concerns about network neutrality, particularly amid enforced OFAC-compliant block production. Choosing decentralized alternatives can help reduce sources of network centralization.</p>
+<p>With a backlog dating to December 2020, Kraken stakers left seeking alternatives, yield-focused stakers looking for better returns, and decentralization advocates moving their stake, the exit queue remains full.</p>
+<p>The queue has grown by only about 100 validators since the previous week, reaching 23.1k, while the network has processed 17.5k full validator exits over that period. The queue is expected to shrink over time, giving all types of stakers faster access to liquidity.</p>
+<p>Currently, all full withdrawals are <a href="https://www.rated.network/overview?network=mainnet&amp;timeWindow=all&amp;rewardsMetric=average" target="_blank" rel="noopener noreferrer">estimated</a> to take 17 days to process, including the mandatory minimum delay of 27 hours.</p>
+<h3>📈 Are Validator Numbers Only Going Up?</h3>
+<p>LSDs have previously provided liquidity for staked assets. But unresolved regulatory and tax questions, along with limited liquidity compared with the underlying assets, kept many ETH investors from staking this way.</p>
+<p>Staking on Ethereum’s Beacon Chain is now a two-way door. Shapella significantly reduced risk for many stakers. For the first time since the Beacon Chain launched, staking-as-a-service and solo staking are viable options for ETH holders seeking to keep their staked assets liquid.</p>
+<p>The data offers evidence beyond speculation. The amount of ETH locked on the Beacon Chain, including staking rewards, fell for five days after Shapella, then reversed course for two days starting April 17 before declining again on April 19.</p>
+<p>Because the exit queue operates with a clock-like process, earlier depositors receive priority. This concentrates withdrawals at the start of each withdrawal round, creating the intermittent spikes shown below. As of the morning this analysis was written, net flows had turned positive again. That trend was expected to continue until the current withdrawal round ended in just over four days, when another similar spike in withdrawals was anticipated.</p>
+<p>Partial withdrawals drove outflows sharply in the first days after Shapella, but that initial effect has largely passed. Most withdrawals are now full, or principal, withdrawals. Deposits have continued, and net flows are turning positive earlier in each withdrawal round—a sign of reduced staking risk and a declining number of expected exits.</p>
+<p>Staking pools have so far benefited most from these flows. Since April 10, their net cumulative share of ETH staked has risen by 30 basis points to 15.8%. Over the same period, LSD and centralized exchange (CEX) staking providers have lost 10 and 20 basis points, respectively.</p>
+<p>Solo stakers have not yet benefited from the decline in LSD and CEX dominance. But as withdrawals continue and more staking providers enable them, greater solo staking participation may become visible in the data.</p>
+<h3>🏋️ LSD Markets Show Strength</h3>
+<p>Many liquid staking providers have yet to enable withdrawals.</p>
+<p>Coinbase, the issuer of the cbETH staking derivative and a provider of retail and institutional staking services, is an exception. It enabled withdrawals within 24 hours of Shapella’s deployment to mainnet.</p>
+<p>Soon after withdrawals opened, cbETH redemptions surged, reaching 35.6k on April 13.</p>
+<p>Despite functioning as an exit from staking, net cbETH minting has been positive on several days. This resembles the net inflows into Ethereum staking more broadly. Growth in cbETH supply suggests ETH holders remain confident in staking and runs counter to claims of widespread withdrawal panic.</p>
+<p>Rocket Pool provides some liquidity to ETH stakers by fulfilling rETH withdrawal requests from accrued validator rewards. For most LSD protocols, however, staking derivatives cannot yet be redeemed for their underlying Ether. In some cases, the peg—not the circulating supply of derivatives—has come under pressure.</p>
+<p>Lido’s stETH faced substantial selling pressure, reaching a 0.26% discount to its underlying asset on April 12. Rocket Pool’s rETH remained above its peg but traded at a 0.02% premium, its lowest level since October 2022.</p>
+<p>Since those local lows, stETH has moved to within 4 basis points of its peg, while rETH is now trading at a quarter-point premium. As redemption becomes available, pegs should theoretically stabilize: holders will be able to exchange staked Ether derivatives and the underlying asset more freely.</p>
+<p>DeFi lending markets are also showing renewed supply and demand for LSDs.</p>
+<p>Utilization in Compound’s Ethereum borrowing market, where stETH and cbETH serve as collateral, was near 40% on April 4. Collateral supply and borrowing activity had also fallen sharply at the start of the month. Utilization is now 60%; supplied collateral has increased to 29.4k ETH and borrowed Ether to 24.1k ETH, up 17.1% and 38.7%, respectively, from their early-April lows.</p>
+<p>Aave, a decentralized crypto lending platform, has also seen lending activity recover. Lender yields on stETH have risen from 0.0% to 0.02%, while borrowing costs have doubled from 0.3% to 0.6% since withdrawals were enabled.</p>
+<h3>👷 A Busy Week</h3>
+<p>It is probably too early to declare the bull market’s return, but the worst fears about staking have not yet come to pass.</p>
+<p>Despite a week of data, there has been no rush for the exits and no surge in ETH selling pressure. The opposite has occurred: ETH briefly climbed above $2.1k before retreating, and net staking outflows have begun to reverse.</p>
+<p>The main sources of outflows are entities compelled by regulators to unstake and users leaving high-fee centralized providers. That shift is an encouraging development for the decentralization of network security. The trend may continue as more intermediary platforms add withdrawal options for their clients and protocol users.</p>
+<p>On-chain data indicates that LSD providers continue to benefit from net staking inflows. Demand for derivatives is also reflected in stETH returning to its peg, rETH trading at a premium, and lending-pool utilization increasing.</p>
+<p>The effects of Shapella are only beginning to emerge, but the hard fork appears to have succeeded in giving depositors liquidity and further decentralizing network security.</p>
+
+    </div>
+
+    <aside class="article-disclaimer" aria-label="Disclaimer">
+      <p>Views expressed in “posts” (including articles, podcasts, videos, and social media) are those of the individuals quoted therein and are not necessarily the views of AH Presence Media, L.L.C. (“Presence”) or its respective affiliates. Certain information contained in here has been obtained from third-party sources, including from portfolio companies of funds managed by Presence. While taken from sources believed to be reliable, Presence has not independently verified such information and makes no representations about the enduring accuracy of the information or its appropriateness for a given situation.</p>
+      <p>This content is provided for informational purposes only, and should not be relied upon as legal, business, investment, or tax advice. You should consult your own advisers as to those matters. References to any securities or digital assets are for illustrative purposes only, and do not constitute an investment recommendation or offer to provide investment advisory services.</p>
+      <p>Charts and graphs provided within are for informational purposes solely and should not be relied upon when making any investment decision. Past performance is not indicative of future results. The content speaks only as of the date indicated. Any projections, estimates, forecasts, targets, prospects, and/or opinions expressed in these materials are subject to change without notice and may differ or be contrary to opinions expressed by others.</p>
+    </aside>
+
+    <template data-presence-slot="FOLLOW:START"></template>
+
+    <template data-presence-slot="FOLLOW:END"></template>
+
+  </article>
+
+  <aside class="sidebar article-sidebar" aria-label="Related coverage">
+    <nav class="article-related" aria-labelledby="more-from-presence">
+      <h2 id="more-from-presence">More from Presence</h2>
+      <ul>
+        <li><a href="/articles/2024-03-20_ethereum-s-dencun-upgrade-one-week-on-008d3400/">Ethereum’s Dencun Upgrade: One Week On</a></li>
+        <li><a href="/articles/2023-04-14_ethereum-s-eventful-week-assessing-shapella-10441a78/">Ethereum’s Eventful Week: Assessing Shapella</a></li>
+        <li><a href="/articles/2023-03-08_ethereum-withdrawals-are-approaching-6ff2fffa/">Ethereum Withdrawals Are Approaching</a></li>
+      </ul><div class="article-topics"><a href="/topics/ethereum/">Ethereum</a></div>
+    </nav></aside>
+</main>
+
+<footer class="footer">
+  <div class="catalog-wrap footer__inner">
+    <div class="footer__brand">
+      <a class="brand" href="/">
+        <img class="brand__mark" src="/assets/img/presence-logo.webp" width="32" height="32" alt="" loading="lazy" decoding="async">
+        <span class="brand__word">PRESENCE</span>
+      </a>
+      <p>Independent reporting on crypto markets, technology and the companies behind them.</p>
+      <p class="footer__disclosure">Market coverage is for general information. Investment decisions are the reader’s own.</p>
+    </div>
+    <nav aria-label="Footer sections">
+      <ul>
+        <li><a href="/news/">News</a></li>
+        <li><a href="/crypto/">Crypto</a></li>
+        <li><a href="/technology/">Technology</a></li>
+        <li><a href="/companies/">Companies</a></li>
+      </ul>
+    </nav>
+    <nav aria-label="About and contact">
+      <ul>
+        <li><a href="/about/">About Presence</a></li>
+        <li><a href="/contact/">Tips &amp; corrections</a></li>
+        <li><a href="/contact/?reason=advertising#contact-form">Advertise with us</a></li>
+      </ul>
+    </nav>
+    <nav aria-label="Reader resources">
+      <ul>
+        <li><a href="/premium/">Presence Premium</a></li>
+        <li><a href="/search/">Search the archive</a></li>
+        <li><a href="/newsletter/feed.xml">Daily digest RSS</a></li>
+        <li><a href="/mcp/">MCP server</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="catalog-wrap footer__legal">
+    <span>&copy; <span data-year>2026</span> PRESENCE | All Rights Reserved.</span>
+    <nav class="footer__updates" aria-label="Publication updates">
+      <a href="/newsletter/">Newsletter</a>
+    </nav>
+    <nav class="footer__social" aria-label="Follow Presence">
+      <ul>
+        <li>
+          <a href="https://x.com/PresenceWeb3" target="_blank" rel="noopener noreferrer" aria-label="Presence on X" title="X">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+              <path d="M14.234 10.162 22.977 0h-2.072l-7.591 8.824L7.251 0H.258l9.168 13.343L.258 24H2.33l8.016-9.318L16.749 24h6.993zm-2.837 3.299-.929-1.329L3.076 1.56h3.182l5.965 8.532.929 1.329 7.754 11.09h-3.182z"/>
+            </svg>
+          </a>
+        </li>
+        <li>
+          <a href="https://t.me/presencemedia" target="_blank" rel="noopener noreferrer" aria-label="Presence on Telegram" title="Telegram">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+              <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+            </svg>
+          </a>
+        </li>
+        <li>
+          <a href="/feed.xml" aria-label="Presence RSS feed" title="RSS">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true" focusable="false">
+              <circle cx="5" cy="19" r="2" fill="currentColor" stroke="none"/>
+              <path d="M4 11a9 9 0 0 1 9 9M4 4a16 16 0 0 1 16 16"/>
+            </svg>
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </div>
+  <template data-newsletter-invite>
+    <aside class="newsletter-invite" aria-label="Presence newsletter">
+      <p class="newsletter-invite__intro">Get new stories by email.</p>
+      <a class="newsletter-invite__cta" href="/newsletter/#subscribe">Subscribe</a>
+      <button class="newsletter-invite__dismiss" type="button" aria-label="Dismiss newsletter invitation"><span aria-hidden="true">&times;</span></button>
+      <form data-newsletter-subscribe hidden method="post" action="https://api.follow.it/subscription-form/V2w0UFFkM1RLNnc4YjRxR2FId1NSZnJkdWpTQjNHVnlWY0lBdzhJMmtCcytNMmFEaXN5WGR3WkpWUGpaZUpMQWYrcitCTXF1U3p4VGJMU2FMR1lHNDV3VG5tU2RvZUd5VGkxd20wSW5vcVp2MExYZm8vTUtlZzd2REFpV0JDamJ8aUFYRDNXQ0xLd3VXeDhCendaQVhaNDNvZDZIY2ZNd2NWdVBNWW92eTJVaz0=/8">
+        <label for="invite-newsletter-email">Email address</label>
+        <div class="newsletter-form-row">
+          <input type="email" name="email" id="invite-newsletter-email" placeholder="you@example.com" autocomplete="email" maxlength="254" required>
+          <button type="submit" class="btn btn--grad">Subscribe</button>
+        </div>
+        <p>Email delivery by follow.it. Unsubscribe in any email.</p>
+      </form>
+    </aside>
+  </template>
+</footer>
+
+<script src="/assets/js/reading.js?v=44d087d93b1461bc"></script>
+<script src="/assets/js/site.js?v=258f2d6cc51ee4b9"></script>
+</body>
+</html>

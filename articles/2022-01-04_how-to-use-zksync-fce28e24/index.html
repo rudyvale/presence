@@ -1,0 +1,328 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; connect-src 'self'; font-src 'self'; form-action https://api.follow.it/subscription-form/V2w0UFFkM1RLNnc4YjRxR2FId1NSZnJkdWpTQjNHVnlWY0lBdzhJMmtCcytNMmFEaXN5WGR3WkpWUGpaZUpMQWYrcitCTXF1U3p4VGJMU2FMR1lHNDV3VG5tU2RvZUd5VGkxd20wSW5vcVp2MExYZm8vTUtlZzd2REFpV0JDamJ8aUFYRDNXQ0xLd3VXeDhCendaQVhaNDNvZDZIY2ZNd2NWdVBNWW92eTJVaz0=/8 https://follow.it; frame-src 'none'; img-src 'self'; manifest-src 'none'; media-src 'none'; object-src 'none'; script-src 'self'; style-src 'self'; worker-src 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="no-referrer">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>How to use zkSync — PRESENCE</title>
+<meta name="description" content="Five ways to explore the next generation of Layer 2 networks while avoiding high gas fees">
+<link rel="icon" href="/assets/img/presence-icon.png" type="image/png">
+<script src="/assets/js/theme.js?v=6e6d87c6d2ac2486"></script>
+<link rel="stylesheet" href="/assets/css/fonts.css?v=cada80bc581fd7fe">
+<link rel="stylesheet" href="/assets/css/site.css?v=6f4218097a43988c">
+<template data-presence-slot="SEO:START"></template>
+<link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="canonical" href="https://presence.news/articles/2022-01-04_how-to-use-zksync-fce28e24/">
+<link rel="alternate" type="application/rss+xml" title="PRESENCE RSS" href="https://presence.news/feed.xml">
+<meta name="robots" content="max-image-preview:large">
+<meta property="og:url" content="https://presence.news/articles/2022-01-04_how-to-use-zksync-fce28e24/">
+<meta property="og:image" content="https://presence.news/assets/img/presence-banner-82e5cd328f.png">
+<meta property="og:image:secure_url" content="https://presence.news/assets/img/presence-banner-82e5cd328f.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1500">
+<meta property="og:image:height" content="500">
+<meta property="og:image:alt" content="Presence — crypto, technology, and the people behind it.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://presence.news/assets/img/presence-banner-82e5cd328f.png">
+<meta name="twitter:image:alt" content="Presence — crypto, technology, and the people behind it.">
+<link rel="preload" href="/assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<meta property="article:published_time" content="2022-01-04">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="PRESENCE">
+<meta property="og:title" content="How to use zkSync">
+<meta property="og:description" content="Five ways to explore the next generation of Layer 2 networks while avoiding high gas fees">
+<meta name="twitter:title" content="How to use zkSync">
+<meta name="twitter:description" content="Five ways to explore the next generation of Layer 2 networks while avoiding high gas fees">
+<meta name="twitter:site" content="@PresenceWeb3">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://presence.news/#organization",
+      "name": "PRESENCE",
+      "url": "https://presence.news/",
+      "logo": "https://presence.news/assets/img/presence-icon.png",
+      "sameAs": [
+        "https://t.me/presencemedia",
+        "https://x.com/PresenceWeb3"
+      ]
+    },
+    {
+      "@type": "Article",
+      "@id": "https://presence.news/articles/2022-01-04_how-to-use-zksync-fce28e24/#article",
+      "headline": "How to use zkSync",
+      "description": "Five ways to explore the next generation of Layer 2 networks while avoiding high gas fees",
+      "mainEntityOfPage": "https://presence.news/articles/2022-01-04_how-to-use-zksync-fce28e24/",
+      "image": [
+        "https://presence.news/assets/img/presence-banner-82e5cd328f.png"
+      ],
+      "thumbnailUrl": "https://presence.news/assets/img/presence-banner-82e5cd328f.png",
+      "author": {
+        "@type": "Person",
+        "name": "William M. Peaster"
+      },
+      "publisher": {
+        "@id": "https://presence.news/#organization"
+      },
+      "datePublished": "2022-01-04",
+      "isBasedOn": {
+        "@type": "Article",
+        "url": "https://www.bankless.com/how-to-use-zksync",
+        "name": "How to use zkSync",
+        "datePublished": "2022-01-04",
+        "publisher": {
+          "@type": "Organization",
+          "name": "Bankless"
+        }
+      },
+      "articleSection": "Guide / Crypto",
+      "about": [
+        {
+          "@type": "Thing",
+          "@id": "https://presence.news/projects/ethereum/#project",
+          "name": "Ethereum",
+          "url": "https://presence.news/projects/ethereum/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<template data-presence-slot="SEO:END"></template>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav">
+  <div class="wrap nav__inner">
+    <a class="brand" href="/" aria-label="Presence home">
+      <img class="brand__mark" src="/assets/img/presence-logo.webp" alt="" decoding="async">
+      <span class="brand__word">PRESENCE</span>
+    </a>
+    <nav class="nav__links" id="nav-menu" aria-label="Primary navigation">
+      <a href="/news/" aria-current="page">News</a>
+      <a href="/crypto/">Crypto</a>
+      <a href="/technology/">Technology</a>
+      <a href="/companies/">Companies</a>
+      <a href="/mcp/">MCP</a>
+
+      <a href="/about/">About</a>
+      <a href="/contact/">Contact</a>
+      <a class="nav-premium" href="/premium/">Premium</a>
+    </nav>
+    <div class="nav__cta">
+      <a class="nav-search-link" href="/search/">Search</a>
+      <a class="nav-saved" href="/saved/" title="Saved stories and reading progress" aria-label="Saved"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v17l-7-5-7 5z"></path></svg><span>Saved</span></a>
+      <a class="nav-account-link" href="/account/" aria-label="Create an account or sign in"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 8a4 4 0 1 1-8 0 4 4 0 1 1 8 0M4.5 21a7.5 6 0 0 1 15 0"/></svg>Account</a>
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Menu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main" class="wrap article-layout">
+  <article class="article--news archive-entry">
+    <span class="article__cat">Guide / Crypto</span>
+    <h1 class="article__title">How to use zkSync</h1>
+    <nav class="article-projects" aria-label="Related projects"><a href="/projects/ethereum/"><img class="project-mark" src="/assets/img/projects/ethereum.svg" alt="" width="80" height="80"><span>Ethereum</span></a></nav>
+    <p class="article__meta"><span class="article__byline"><a href="/search/?author=William%20M.%20Peaster">William M. Peaster</a></span> <span class="article__info"><span class="article__source">From <a href="https://www.bankless.com/how-to-use-zksync" rel="external">Bankless<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13 13 3M4 3h9v9"></path></svg></a> · <time datetime="2022-01-04">January 4, 2022</time></span> <span class="article__duration"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 1 0 18 9 9 0 1 1 0-18M12 7v5l3 2"></path></svg>7 min read</span></span></p>
+
+    <figure class="article__hero-media">
+      <img src="/assets/img/articles/2022-01-04_how-to-use-zksync-fce28e24/cover-691e26412f00.webp" alt="How to use zkSync" width="938" height="527" decoding="async" fetchpriority="high">
+    </figure>
+    <div class="article-tools"></div>
+    <div class="article__body">
+<p>Five ways to explore the next generation of Layer 2 networks while avoiding high gas fees</p>
+<p>Modular blockchains are a promising approach to scaling <a href="https://www.youtube.com/watch?v=xjxyjgWiqLE" target="_blank" rel="noopener noreferrer">Ethereum</a> to millions of users without sacrificing low transaction costs. This thesis could become a major narrative this year.</p>
+<p>Layer 2 networks are central to modular blockchain design. Polygon, Immutable, StarkWare, Optimism, Arbitrum, Aztec, and others are likely to play important roles as the technology develops.</p>
+<p>L2s are also a major prediction for the year, dubbed “L2’22.”</p>
+<p>If 2022 does become the year of Layer 2, there may be a significant opportunity to get involved early.</p>
+<p>Among the most promising L2 approaches are zkRollups. Some industry leaders have called them the <a href="https://twitter.com/danrobinson/status/1354069739648278528" target="_blank" rel="noopener noreferrer">holy grail</a> of Ethereum scaling. Why?</p>
+<p>Their design has an interesting property: as more transactions are processed, costs can fall. This turns the blockchain trilemma on its head.</p>
+<p><a href="https://zksync.io/" target="_blank" rel="noopener noreferrer">zkSync</a> is among the leading zkRollup projects. At the time of writing, it was still in its early stages, with full mainnet production expected soon.</p>
+<p>A key part of the project’s plans is that zkSync will be community-owned.</p>
+<p>What that could mean is worth considering as the project develops.</p>
+<p>Now is a chance to get familiar with the technology. William M. Peaster outlines five ways to use it.</p>
+<hr>
+<p><strong>zkSync</strong> is one of Ethereum’s promising scaling solutions, built using zkRollup technology. With the crypto economy moving toward rollups and decentralized governance on zkSync’s roadmap, the network is worth exploring.</p>
+<p>This guide covers several applications that were available to try on zkSync at the time of writing.</p>
+<ul>
+<li><strong>Goal</strong>: Learn five ways to use zkSync</li>
+<li><strong>Skill</strong>: Intermediate</li>
+<li><strong>Effort</strong>: Varies</li>
+<li><strong>ROI</strong>: Build your crypto skills and potentially qualify for a future token airdrop</li>
+</ul>
+<hr>
+<p><strong>zkSync</strong> is a Layer 2 (L2) scaling solution designed to make Ethereum transactions inexpensive and near-instant.</p>
+<p>Built by Matter Labs, zkSync is a zkRollup. It uses zero-knowledge cryptographic proofs to batch and validate Ethereum transactions. zkSync executes transactions outside Ethereum’s base layer and posts batches of data on-chain to Ethereum.</p>
+<p>This design can produce a notable effect: through network effects, <strong>zkSync can become less expensive for users as activity on the network increases</strong>. That contrasts with traditional blockchains, where greater demand for blockspace tends to increase costs. This is one reason zkSync may help scale Ethereum.</p>
+<p>At the time of writing, zkSync ranked as the 10th-largest L2 by total value locked, with $71 million in TVL, according to <a href="https://l2beat.com/" target="_blank" rel="noopener noreferrer">L2BEAT</a>. That figure could rise as zkSync adds features and functionality and more users move to rollups for a better user experience and lower costs.</p>
+<p>A future zkSync token could also bring more liquidity and utility to the network. However, Matter Labs has said it plans to take a deliberate, measured approach to the token’s release, which could still be many months away.</p>
+<p>In the meantime, users can gain L2 experience and prepare for what comes next by exploring zkSync. These activities do not guarantee financial returns, though being an early user can be rewarding in other ways.</p>
+<p>Here are five opportunities to consider.</p>
+<hr>
+<h2><strong>1. <a href="https://www.argent.xyz/" target="_blank" rel="noopener noreferrer">Use Argent Wallet</a></strong></h2>
+<p><strong><a href="https://www.argent.xyz/" target="_blank" rel="noopener noreferrer">Argent</a></strong> is a social recovery wallet. Users can designate “guardians” who can help them replace a signing key and retain access to their wallet if they lose the original key.</p>
+<p>This approach can suit both newcomers and experienced crypto users, offering security and flexibility compared with traditional wallet options.</p>
+<p>Argent also offers a look at how crypto wallets may evolve by combining social recovery with fast, low-cost L2 transactions through zkSync.</p>
+<p>For anyone looking to explore zkSync, Argent provides a user-friendly starting point.</p>
+<h3><strong>How to create a zkSync wallet via Argent</strong></h3>
+<p>When you <a href="https://support.argent.xyz/hc/en-us/articles/360022512752-How-to-create-an-Argent-wallet" target="_blank" rel="noopener noreferrer">create an Argent wallet</a> or open an existing one, you’ll see both an L1 Ethereum account (the “Argent Vault”) and a zkSync account. The first step is to fund the zkSync account.</p>
+<p>You can go directly to L2 without first sending assets to L1 or paying an expensive L1 activation fee. Instead, you pay the $2.50 zkSync account setup fee. You can also create and prepare an L1 Argent Vault first, but depositing directly to zkSync could save more than $100 in fees.</p>
+<p>To fund the account, select “Receive” in your zkSync account. You can then buy crypto through Ramp or receive funds from another Ethereum or zkSync wallet. Follow the steps for your chosen method to add funds to your Argent zkSync account.</p>
+<p>Once funded, you can explore early in-app L2 investment and staking options, such as Yearn vaults or ETH staking through Lido.</p>
+<p>Select “Invest” to view the available options.</p>
+<h2><strong>2. <a href="https://info.zigzag.exchange/" target="_blank" rel="noopener noreferrer">Trade on ZigZag</a></strong></h2>
+<p><strong><a href="https://info.zigzag.exchange/" target="_blank" rel="noopener noreferrer">ZigZag Exchange</a></strong> is a decentralized order-book exchange and the first DEX to launch on zkSync. For early trading on the network, it was a central venue at the time of writing.</p>
+<p>⚠️ <em><strong>Warning! The exchange is unaudited. Proceed with caution.</strong></em></p>
+<p>The young exchange offers a native bridge interface, fast withdrawals to Ethereum, limit orders, and a fiat on-ramp through Banxa. The project was also <a href="https://twitter.com/ZigZagExchange/status/1477313770439561222" target="_blank" rel="noopener noreferrer">working on</a> permissionless trading-pair listings, an NFT marketplace, and other features.</p>
+<p>If the order-book interface feels daunting, you can try the exchange through its <a href="https://www.argent.xyz/blog/trading-is-now-live-on-l2/" target="_blank" rel="noopener noreferrer">Argent integration</a>.</p>
+<p>With a zkSync account in Argent, select “Trade” to use ZigZag through a streamlined interface. The supported assets included ETH, DAI, FRAX, USDC, USDT, and WBTC.</p>
+<h2><strong>3. <a href="https://gitcoin.co/" target="_blank" rel="noopener noreferrer">Donate on Gitcoin</a></strong></h2>
+<p>Each quarter, <strong><a href="https://gitcoin.co/" target="_blank" rel="noopener noreferrer">Gitcoin</a></strong> runs Gitcoin Grants, a donation program through which Ethereum community members fund open-source Web3 projects. Donations are matched using quadratic funding (QF).</p>
+<p>Gitcoin Grants have supported a wide range of public goods, and the program has accepted donations through zkSync since 2020—an early example of zkRollup support.</p>
+<p>You can donate to projects on Gitcoin at any time, rather than waiting for the next Grants round, although donations outside a round do not receive quadratic matching.</p>
+<p>Add your chosen projects to the cart, then select “Checkout with zkSync” and follow the on-screen instructions.</p>
+<p><em>✏️ To make L2 donations through Gitcoin, you first need to <a href="https://wallet.zksync.io/" target="_blank" rel="noopener noreferrer">set up a wallet</a> through the main zkSync website.</em></p>
+<h2><strong>4. <a href="https://zknft.xyz/#/" target="_blank" rel="noopener noreferrer">Mint an NFT with zkNFT</a></strong></h2>
+<p>After creating a wallet through the main zkSync website, you can also explore the NFT platform <strong><a href="https://zknft.xyz/#/" target="_blank" rel="noopener noreferrer">zkNFT</a></strong>.</p>
+<p>Created by Sudoswap founder 0xmons, <em><strong>zkNFT is a proof-of-concept alpha release, so treat it as an experiment</strong></em>. The platform also demonstrates how zkSync’s early <a href="https://zksync.io/api/sdk/js/nfts.html#connect-to-the-rinkeby-testnet" target="_blank" rel="noopener noreferrer">NFT API</a> works, offering an early view of the network’s NFT ecosystem.</p>
+<p>The platform lets users mint, manage, and trade zkSync NFTs at low cost. Use the <a href="https://zknft.xyz/#/mint" target="_blank" rel="noopener noreferrer">Mint dashboard</a> to finalize token metadata; the media is then pinned to IPFS through the <a href="https://nft.storage/" target="_blank" rel="noopener noreferrer">nft.storage</a> project.</p>
+<p>zkSync NFTs have particular quirks—for example, a token may not become “final” until hours after minting. 0xmons explains several of these details in this <a href="https://blog.0xmons.xyz/83014466310" target="_blank" rel="noopener noreferrer">zkNFT introduction</a>, which is useful background before using the platform.</p>
+<h2><strong>5. <a href="https://www.layerswap.io/" target="_blank" rel="noopener noreferrer">Bridge crypto with LayerSwap</a></strong></h2>
+<p><strong><a href="https://www.layerswap.io/" target="_blank" rel="noopener noreferrer">LayerSwap</a></strong> is a platform for transferring crypto from centralized exchanges (CEXes) to zkSync.</p>
+<p>LayerSwap takes advantage of the fact that transfers between accounts at many CEXes are free and immediate. After receiving a transfer into one of its accounts, the service uses L2 liquidity pools to credit funds to the user on zkSync quickly and at low cost.</p>
+<p>At the time of writing, the supported assets were ETH and USDT, and the supported exchanges included Binance, Coinbase, FTX, Huobi, KuCoin, and OKEx.</p>
+<p>LayerSwap’s liquidity could then handle transfers of up to 0.15 ETH. That limit was expected to increase over time, particularly if the project proceeded with its liquidity-mining plans.</p>
+<p>The crypto economy is moving toward zkRollups. They have significant potential and could eventually bring Ethereum-based transactions to millions or even billions of users.</p>
+<p>The zkRollup ecosystem remains at an early stage, but zkSync is already demonstrating what these systems can do in practice. The network is still developing, and much more change lies ahead.</p>
+<p>It is important to emphasize that zkSync is an experimental work in progress. Applications such as ZigZag and zkNFT are experimental too. The technology is very early, with <a href="https://l2beat.com/projects/zksync/" target="_blank" rel="noopener noreferrer">meaningful risks</a> and friction. Avoid committing significant sums at this stage.</p>
+<p>Still, it may be worthwhile to explore these projects carefully. zkSync is technology that aligns with crypto’s open principles and may be worth supporting for that reason. It can also help users build their crypto skills as the industry moves toward rollups. Experience with zkSync now may prove useful in the years ahead.</p>
+<p>A zkSync token was also anticipated at the time of writing, and the project’s creators had indicated that one was forthcoming. Becoming involved early could allow users to support the project and potentially participate in its future governance if governance tokens are issued.</p>
+<p>zkRollups may define the coming period for Ethereum L2s.</p>
+<hr>
+<h3><strong>Action steps</strong></h3>
+<ul>
+<li>Create a zkSync wallet.</li>
+<li>Explore zkSync applications.</li>
+</ul>
+
+    </div>
+
+    <aside class="article-disclosures" aria-label="Bankless disclosures"><p>Bankless team holds crypto assets and advise crypto projects. <a href="https://www.bankless.com/matter-labs" target="_blank" rel="noopener noreferrer">Matter Labs</a> is included in our disclosures. See our complete investment disclosures <a href="https://www.bankless.com/disclosures" target="_blank" rel="noopener noreferrer">here</a></p></aside>
+
+    <aside class="article-disclaimer" aria-label="Disclaimer">
+      <p>Views expressed in “posts” (including articles, podcasts, videos, and social media) are those of the individuals quoted therein and are not necessarily the views of AH Presence Media, L.L.C. (“Presence”) or its respective affiliates. Certain information contained in here has been obtained from third-party sources, including from portfolio companies of funds managed by Presence. While taken from sources believed to be reliable, Presence has not independently verified such information and makes no representations about the enduring accuracy of the information or its appropriateness for a given situation.</p>
+      <p>This content is provided for informational purposes only, and should not be relied upon as legal, business, investment, or tax advice. You should consult your own advisers as to those matters. References to any securities or digital assets are for illustrative purposes only, and do not constitute an investment recommendation or offer to provide investment advisory services.</p>
+      <p>Charts and graphs provided within are for informational purposes solely and should not be relied upon when making any investment decision. Past performance is not indicative of future results. The content speaks only as of the date indicated. Any projections, estimates, forecasts, targets, prospects, and/or opinions expressed in these materials are subject to change without notice and may differ or be contrary to opinions expressed by others.</p>
+    </aside>
+
+    <template data-presence-slot="FOLLOW:START"></template>
+
+    <template data-presence-slot="FOLLOW:END"></template>
+
+  </article>
+
+  <aside class="sidebar article-sidebar" aria-label="Related coverage">
+    <nav class="article-related" aria-labelledby="more-from-presence">
+      <h2 id="more-from-presence">More from Presence</h2>
+      <ul>
+        <li><a href="/articles/2021-10-05_how-to-use-defi-to-pay-off-student-loans-3cdf08c6/">How to use DeFi to pay off student loans</a></li>
+        <li><a href="/articles/2021-08-31_how-to-use-a-com-as-an-eth-address-8bfb8bc6/">How to Use a .com as an ETH Address</a></li>
+        <li><a href="/articles/2021-06-22_how-to-use-sushiswap-3cef7114/">How to use SushiSwap</a></li>
+      </ul>
+    </nav></aside>
+</main>
+
+<footer class="footer">
+  <div class="catalog-wrap footer__inner">
+    <div class="footer__brand">
+      <a class="brand" href="/">
+        <img class="brand__mark" src="/assets/img/presence-logo.webp" width="32" height="32" alt="" loading="lazy" decoding="async">
+        <span class="brand__word">PRESENCE</span>
+      </a>
+      <p>Independent reporting on crypto markets, technology and the companies behind them.</p>
+      <p class="footer__disclosure">Market coverage is for general information. Investment decisions are the reader’s own.</p>
+    </div>
+    <nav aria-label="Footer sections">
+      <ul>
+        <li><a href="/news/">News</a></li>
+        <li><a href="/crypto/">Crypto</a></li>
+        <li><a href="/technology/">Technology</a></li>
+        <li><a href="/companies/">Companies</a></li>
+      </ul>
+    </nav>
+    <nav aria-label="About and contact">
+      <ul>
+        <li><a href="/about/">About Presence</a></li>
+        <li><a href="/contact/">Tips &amp; corrections</a></li>
+        <li><a href="/contact/?reason=advertising#contact-form">Advertise with us</a></li>
+      </ul>
+    </nav>
+    <nav aria-label="Reader resources">
+      <ul>
+        <li><a href="/premium/">Presence Premium</a></li>
+        <li><a href="/search/">Search the archive</a></li>
+        <li><a href="/newsletter/feed.xml">Daily digest RSS</a></li>
+        <li><a href="/mcp/">MCP server</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="catalog-wrap footer__legal">
+    <span>&copy; <span data-year>2026</span> PRESENCE | All Rights Reserved.</span>
+    <nav class="footer__updates" aria-label="Publication updates">
+      <a href="/newsletter/">Newsletter</a>
+    </nav>
+    <nav class="footer__social" aria-label="Follow Presence">
+      <ul>
+        <li>
+          <a href="https://x.com/PresenceWeb3" target="_blank" rel="noopener noreferrer" aria-label="Presence on X" title="X">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+              <path d="M14.234 10.162 22.977 0h-2.072l-7.591 8.824L7.251 0H.258l9.168 13.343L.258 24H2.33l8.016-9.318L16.749 24h6.993zm-2.837 3.299-.929-1.329L3.076 1.56h3.182l5.965 8.532.929 1.329 7.754 11.09h-3.182z"/>
+            </svg>
+          </a>
+        </li>
+        <li>
+          <a href="https://t.me/presencemedia" target="_blank" rel="noopener noreferrer" aria-label="Presence on Telegram" title="Telegram">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+              <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+            </svg>
+          </a>
+        </li>
+        <li>
+          <a href="/feed.xml" aria-label="Presence RSS feed" title="RSS">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true" focusable="false">
+              <circle cx="5" cy="19" r="2" fill="currentColor" stroke="none"/>
+              <path d="M4 11a9 9 0 0 1 9 9M4 4a16 16 0 0 1 16 16"/>
+            </svg>
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </div>
+  <template data-newsletter-invite>
+    <aside class="newsletter-invite" aria-label="Presence newsletter">
+      <p class="newsletter-invite__intro">Get new stories by email.</p>
+      <a class="newsletter-invite__cta" href="/newsletter/#subscribe">Subscribe</a>
+      <button class="newsletter-invite__dismiss" type="button" aria-label="Dismiss newsletter invitation"><span aria-hidden="true">&times;</span></button>
+      <form data-newsletter-subscribe hidden method="post" action="https://api.follow.it/subscription-form/V2w0UFFkM1RLNnc4YjRxR2FId1NSZnJkdWpTQjNHVnlWY0lBdzhJMmtCcytNMmFEaXN5WGR3WkpWUGpaZUpMQWYrcitCTXF1U3p4VGJMU2FMR1lHNDV3VG5tU2RvZUd5VGkxd20wSW5vcVp2MExYZm8vTUtlZzd2REFpV0JDamJ8aUFYRDNXQ0xLd3VXeDhCendaQVhaNDNvZDZIY2ZNd2NWdVBNWW92eTJVaz0=/8">
+        <label for="invite-newsletter-email">Email address</label>
+        <div class="newsletter-form-row">
+          <input type="email" name="email" id="invite-newsletter-email" placeholder="you@example.com" autocomplete="email" maxlength="254" required>
+          <button type="submit" class="btn btn--grad">Subscribe</button>
+        </div>
+        <p>Email delivery by follow.it. Unsubscribe in any email.</p>
+      </form>
+    </aside>
+  </template>
+</footer>
+
+<script src="/assets/js/reading.js?v=44d087d93b1461bc"></script>
+<script src="/assets/js/site.js?v=258f2d6cc51ee4b9"></script>
+</body>
+</html>

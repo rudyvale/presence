@@ -1,0 +1,391 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; connect-src 'self'; font-src 'self'; form-action https://api.follow.it/subscription-form/V2w0UFFkM1RLNnc4YjRxR2FId1NSZnJkdWpTQjNHVnlWY0lBdzhJMmtCcytNMmFEaXN5WGR3WkpWUGpaZUpMQWYrcitCTXF1U3p4VGJMU2FMR1lHNDV3VG5tU2RvZUd5VGkxd20wSW5vcVp2MExYZm8vTUtlZzd2REFpV0JDamJ8aUFYRDNXQ0xLd3VXeDhCendaQVhaNDNvZDZIY2ZNd2NWdVBNWW92eTJVaz0=/8 https://follow.it; frame-src 'none'; img-src 'self'; manifest-src 'none'; media-src 'none'; object-src 'none'; script-src 'self'; style-src 'self'; worker-src 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="no-referrer">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Reading Onchain Data: Part 2 — PRESENCE</title>
+<meta name="description" content="We have more to cover in this two-part guide to onchain data. Last week’s first installment in the series introduced the subject. This second part continues the review.">
+<link rel="icon" href="/assets/img/presence-icon.png" type="image/png">
+<script src="/assets/js/theme.js?v=6e6d87c6d2ac2486"></script>
+<link rel="stylesheet" href="/assets/css/presence-footers.css?v=44eca407f267c67a">
+<link rel="stylesheet" href="/assets/css/fonts.css?v=cada80bc581fd7fe">
+<link rel="stylesheet" href="/assets/css/site.css?v=6f4218097a43988c">
+<template data-presence-slot="SEO:START"></template>
+<link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="canonical" href="https://presence.news/articles/2019-10-15_reading-onchain-data-part-2-e146c565/">
+<link rel="alternate" type="application/rss+xml" title="PRESENCE RSS" href="https://presence.news/feed.xml">
+<meta name="robots" content="max-image-preview:large">
+<meta property="og:url" content="https://presence.news/articles/2019-10-15_reading-onchain-data-part-2-e146c565/">
+<meta property="og:image" content="https://presence.news/assets/img/presence-banner-82e5cd328f.png">
+<meta property="og:image:secure_url" content="https://presence.news/assets/img/presence-banner-82e5cd328f.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1500">
+<meta property="og:image:height" content="500">
+<meta property="og:image:alt" content="Presence — crypto, technology, and the people behind it.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://presence.news/assets/img/presence-banner-82e5cd328f.png">
+<meta name="twitter:image:alt" content="Presence — crypto, technology, and the people behind it.">
+<link rel="preload" href="/assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<meta property="article:published_time" content="2019-10-15">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="PRESENCE">
+<meta property="og:title" content="Reading Onchain Data: Part 2">
+<meta property="og:description" content="We have more to cover in this two-part guide to onchain data. Last week’s first installment in the series introduced the subject. This second part continues the review.">
+<meta name="twitter:title" content="Reading Onchain Data: Part 2">
+<meta name="twitter:description" content="We have more to cover in this two-part guide to onchain data. Last week’s first installment in the series introduced the subject. This second part continues the review.">
+<meta name="twitter:site" content="@PresenceWeb3">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://presence.news/#organization",
+      "name": "PRESENCE",
+      "url": "https://presence.news/",
+      "logo": "https://presence.news/assets/img/presence-icon.png",
+      "sameAs": [
+        "https://t.me/presencemedia",
+        "https://x.com/PresenceWeb3"
+      ]
+    },
+    {
+      "@type": "Article",
+      "@id": "https://presence.news/articles/2019-10-15_reading-onchain-data-part-2-e146c565/#article",
+      "headline": "Reading Onchain Data: Part 2",
+      "description": "We have more to cover in this two-part guide to onchain data. Last week’s first installment in the series introduced the subject. This second part continues the review.",
+      "mainEntityOfPage": "https://presence.news/articles/2019-10-15_reading-onchain-data-part-2-e146c565/",
+      "image": [
+        "https://presence.news/assets/img/presence-banner-82e5cd328f.png"
+      ],
+      "thumbnailUrl": "https://presence.news/assets/img/presence-banner-82e5cd328f.png",
+      "author": {
+        "@type": "Person",
+        "name": "Ryan Sean Adams"
+      },
+      "publisher": {
+        "@id": "https://presence.news/#organization"
+      },
+      "datePublished": "2019-10-15",
+      "isBasedOn": {
+        "@type": "Article",
+        "url": "https://www.bankless.com/how-to-read-onchain-data-part-2",
+        "name": "How to read onchain data (part 2)",
+        "datePublished": "2019-10-15",
+        "publisher": {
+          "@type": "Organization",
+          "name": "Bankless"
+        }
+      },
+      "articleSection": "Guide / Crypto",
+      "about": [
+        {
+          "@type": "Thing",
+          "@id": "https://presence.news/projects/ethereum/#project",
+          "name": "Ethereum",
+          "url": "https://presence.news/projects/ethereum/"
+        },
+        {
+          "@type": "Thing",
+          "@id": "https://presence.news/projects/bitcoin/#project",
+          "name": "Bitcoin",
+          "url": "https://presence.news/projects/bitcoin/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<template data-presence-slot="SEO:END"></template>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav">
+  <div class="wrap nav__inner">
+    <a class="brand" href="/" aria-label="Presence home">
+      <img class="brand__mark" src="/assets/img/presence-logo.webp" alt="" decoding="async">
+      <span class="brand__word">PRESENCE</span>
+    </a>
+    <nav class="nav__links" id="nav-menu" aria-label="Primary navigation">
+      <a href="/news/" aria-current="page">News</a>
+      <a href="/crypto/">Crypto</a>
+      <a href="/technology/">Technology</a>
+      <a href="/companies/">Companies</a>
+      <a href="/mcp/">MCP</a>
+
+      <a href="/about/">About</a>
+      <a href="/contact/">Contact</a>
+      <a class="nav-premium" href="/premium/">Premium</a>
+    </nav>
+    <div class="nav__cta">
+      <a class="nav-search-link" href="/search/">Search</a>
+      <a class="nav-saved" href="/saved/" title="Saved stories and reading progress" aria-label="Saved"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v17l-7-5-7 5z"></path></svg><span>Saved</span></a>
+      <a class="nav-account-link" href="/account/" aria-label="Create an account or sign in"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 8a4 4 0 1 1-8 0 4 4 0 1 1 8 0M4.5 21a7.5 6 0 0 1 15 0"/></svg>Account</a>
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Menu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main" class="wrap article-layout">
+  <article class="article--news archive-entry">
+    <span class="article__cat">Guide / Crypto</span>
+    <h1 class="article__title">Reading Onchain Data: Part 2</h1>
+    <nav class="article-projects" aria-label="Related projects"><a href="/projects/ethereum/"><img class="project-mark" src="/assets/img/projects/ethereum.svg" alt="" width="80" height="80"><span>Ethereum</span></a><a href="/projects/bitcoin/"><img class="project-mark" src="/assets/img/projects/bitcoin.svg" alt="" width="80" height="80"><span>Bitcoin</span></a></nav>
+    <p class="article__meta"><span class="article__byline"><a href="/search/?author=Ryan%20Sean%20Adams">Ryan Sean Adams</a></span> <span class="article__info"><span class="article__source">From <a href="https://www.bankless.com/how-to-read-onchain-data-part-2" rel="external">Bankless<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13 13 3M4 3h9v9"></path></svg></a> · <time datetime="2019-10-15">October 15, 2019</time></span> <span class="article__duration"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 1 0 18 9 9 0 1 1 0-18M12 7v5l3 2"></path></svg>9 min read</span></span></p>
+
+    <figure class="article__hero-media">
+      <img src="/assets/img/articles/2019-10-15_reading-onchain-data-part-2-e146c565/cover-a5cdf2ae6302.webp" alt="Reading Onchain Data: Part 2" width="614" height="600" decoding="async" fetchpriority="high">
+    </figure>
+    <div class="article-tools"></div>
+    <div class="article__body">
+<h2>Part 2 of 2: Ten more key metrics for BTC and ETH</h2>
+<p>We have more to cover in this two-part guide to onchain data. Last week’s first installment in the series introduced the subject. This second part continues the review.</p>
+<p>The aim is to track the fundamentals of Bitcoin and Ethereum, the primary crypto assets considered here, while also watching for emerging assets that are beginning to show meaningful traction. After this installment, readers should understand the basics of interpreting fundamental onchain metrics.</p>
+<h2>Tactic: Reading Onchain Data, Part 2</h2>
+<p><em>Learn the basics of interpreting onchain data for ETH and BTC through key metrics from <a href="https://coinmetrics.io/" target="_blank" rel="noopener noreferrer">CoinMetrics</a>. Reviewing these figures regularly can help reassess the fundamentals of crypto assets.</em></p>
+<p><em>This guide has two parts. This is the second; read part one here.</em></p>
+<ul>
+<li>Goal: <em>Learn to interpret onchain data for ETH and BTC using CoinMetrics</em></li>
+<li>Skill level: <em>Intermediate</em></li>
+<li>Time required: <em>1 hour</em></li>
+<li>Potential value: <em>Make better-informed crypto asset decisions using fundamental metrics</em></li>
+</ul>
+<h3>Continuing the review</h3>
+<p>The earlier installment covered the first 11 metrics. This section takes up the remaining ten.</p>
+<h6><em>Seven-day data: September 30 to October 6, 2019</em></h6>
+<p>Before proceeding, open the chart in another browser window for reference.</p>
+<blockquote>
+<p><strong>A note on comparisons:</strong> Some metrics cannot be directly compared between Ethereum and Bitcoin. Hash rate, for example, is not meaningfully comparable because BTC and ETH use different proof-of-work algorithms. Other measures, such as annual issuance and daily fees, can be compared.</p>
+</blockquote>
+<h3>Security metrics</h3>
+<p>Security measures help describe the cost of attacking the Bitcoin and Ethereum networks.</p>
+<h4>Hash rate</h4>
+<p>Hash rate estimates the total computing power securing BTC and ETH.</p>
+<p>Proof-of-work networks are secured in part by specialized computers, or miners, competing to solve mathematical puzzles. Hash rate measures the combined computing power engaged in that mining.</p>
+<p>It also provides an indication of security. A <a href="https://thenextweb.com/hardfork/2018/05/30/heres-how-much-it-costs-to-launch-a-51-attack-on-pow-cryptocurrencies/" target="_blank" rel="noopener noreferrer">51% attack</a> can reverse transactions, while a high hash rate makes such an attack more difficult by increasing the mining power an attacker would need. In a healthy network, hash rate rises over time.</p>
+<ul>
+<li>BTC: 92.6 million terahashes per second, up 3.6% from the previous week</li>
+<li>ETH: 178.8 terahashes per second, down 2.3% from the previous week</li>
+</ul>
+<p>BTC and ETH hash rates should not be compared with each other because their underlying algorithms differ. Instead, compare each network’s rate with its own historical record.</p>
+<p>👉 <a href="https://www.blockchain.com/en/charts/hash-rate?daysAverageString=7&amp;timespan=2years" target="_blank" rel="noopener noreferrer">View Bitcoin’s historical hash rate</a></p>
+<p>👉 <a href="https://etherscan.io/chart/hashrate" target="_blank" rel="noopener noreferrer">View Ethereum’s historical hash rate</a></p>
+<p>Bitcoin’s hash rate is near its all-time high, while Ethereum’s remains below its 2018 levels. Ethereum’s decline could have several causes: falling prices, <a href="https://media.consensys.net/the-thirdening-what-you-need-to-know-df96599ad857" target="_blank" rel="noopener noreferrer">a recent reduction in ETH block rewards</a>, or miners’ reduced willingness to invest ahead of Ethereum’s planned transition to proof of stake.</p>
+<h4>Mining revenue</h4>
+<p>Mining revenue measures the total dollar value miners receive for securing Bitcoin and Ethereum.</p>
+<p>Miners earn block rewards and transaction fees for securing BTC and ETH. This revenue is the incentive for mining. Because hash rate tends to respond to economic incentives, mining revenue can offer a broader view of network security than hash rate alone. All else being equal, the network with greater mining revenue has the larger security budget.</p>
+<ul>
+<li>BTC: $15.2 million in weekly mining revenue, down 3% from the previous week</li>
+<li>ETH: $2.5 million in weekly mining revenue, down 4.3% from the previous week</li>
+</ul>
+<p>Mining revenue is more comparable across BTC and ETH than hash rate. On this measure, Bitcoin’s security budget is currently about six times Ethereum’s. The two networks were much closer for much of 2017 and part of 2018. More recently, Ethereum’s mining revenue has declined relative to Bitcoin’s, largely because ETH’s price fell further and its <a href="https://media.consensys.net/the-thirdening-what-you-need-to-know-df96599ad857" target="_blank" rel="noopener noreferrer">block reward was reduced by one third</a> in early 2019.</p>
+<p>The charts below show the components of mining revenue:</p>
+<p>👉 <a href="https://coinmetrics.io/charts/#assets=btc,eth_roll=7_left=IssContUSD_zoom=1471187232000,1571011200000" target="_blank" rel="noopener noreferrer">View historical BTC and ETH block reward revenue</a></p>
+<p>👉 <a href="https://coinmetrics.io/charts/#assets=btc,eth_roll=7_left=FeeTotUSD_zoom=1494473760000,1571011200000" target="_blank" rel="noopener noreferrer">View historical BTC and ETH transaction-fee revenue</a></p>
+<p><em>Mining revenue is the combined total of block reward revenue (issuance) and transaction-fee revenue shown in the two charts.</em></p>
+<p>Block rewards account for most miner revenue on both networks; transaction fees contribute less.</p>
+<p>The charts also show that Bitcoin’s block reward revenue exceeds Ethereum’s, while fee revenue is much closer. That suggests demand for blockspace is roughly comparable on the two networks. It also suggests that current speculative demand for ETH as an asset is below speculative demand for BTC.</p>
+<p><strong>Key insight:</strong> Demand for ETH and BTC as assets is distinct from demand for Ethereum and Bitcoin blockspace. These are separate markets—assets and blockspace—and both contribute to network security.</p>
+<hr>
+<p><strong>Further reading: What happens to Bitcoin as block rewards decline?</strong></p>
+<p>As Bitcoin’s block rewards shrink according to its halving schedule, the network may rely less on BTC’s market value and more on demand for Bitcoin blockspace to fund security. That shift could reduce network security. Hasu <a href="https://uncommoncore.co/research-paper-a-model-for-bitcoins-security-and-the-declining-block-subsidy/" target="_blank" rel="noopener noreferrer">examines this question in a research paper</a>.</p>
+<hr>
+<h4>Mean difficulty</h4>
+<p>Mean difficulty measures how hard it is to mine on the Bitcoin and Ethereum networks.</p>
+<p>Each protocol adjusts difficulty automatically in response to the mining power being deployed: more hash power leads to higher difficulty.</p>
+<ul>
+<li>BTC: 12.8 terahashes on average, up 3.9% from the previous week</li>
+<li>ETH: 2,409 terahashes on average, down 2.7% from the previous week</li>
+</ul>
+<p>Historical difficulty charts are available for <a href="https://coinmetrics.io/charts/#assets=btc_roll=7_left=DiffMean_zoom=1494473760000,1571011200000" target="_blank" rel="noopener noreferrer">BTC</a> and <a href="https://coinmetrics.io/charts/#assets=eth_roll=7_left=DiffMean_zoom=1494473760000,1571011200000" target="_blank" rel="noopener noreferrer">ETH</a>. This metric is not one I tend to examine closely.</p>
+<h3>Economics</h3>
+<p>Economic metrics describe the supply and value transferred through Bitcoin and Ethereum.</p>
+<h4>Annual issuance</h4>
+<p>Annual issuance is the rate at which new BTC and ETH enter circulation—in other words, supply inflation.</p>
+<p>Both networks create new coins to help fund their security, in the form of block rewards paid to miners.</p>
+<ul>
+<li>BTC: 3.7% annual issuance, unchanged from the previous week</li>
+<li>ETH: 4.6% annual issuance, unchanged from the previous week</li>
+</ul>
+<p>The networks currently have similar issuance rates. In the first half of the following year, Bitcoin’s issuance is scheduled to be <a href="https://www.bitcoinblockhalf.com/" target="_blank" rel="noopener noreferrer">cut in half</a>, to 1.85%. It is projected to halve roughly every four years thereafter, approaching zero annual issuance. Bitcoin has a fixed issuance schedule and therefore a defined block-reward budget for network security.</p>
+<p>Ethereum’s issuance is not fixed. Instead, issuance is intended to be the <a href="https://docs.ethhub.io/ethereum-basics/monetary-policy/" target="_blank" rel="noopener noreferrer">minimum needed</a> to secure the network. After ETH 2.0 launches, issuance is likely to fall to around 1%. Burn mechanisms could reduce it further, potentially below 1%, depending on network usage. Ethereum security is expected to remain funded primarily through block rewards.</p>
+<p>Each network’s issuance schedule involves tradeoffs.</p>
+<h4>Daily fees</h4>
+<p>This metric is the average daily transaction fees paid over the seven-day period.</p>
+<p>It indicates how much users pay for Bitcoin and Ethereum blockspace and how much daily fee revenue miners receive.</p>
+<ul>
+<li>BTC: $267,000 in transaction fees, down 1.7% from the previous week</li>
+<li>ETH: $100,000 in transaction fees, down 56.7% from the previous week</li>
+</ul>
+<p>Three points stand out.</p>
+<p>First, a 56.7% weekly decline in ETH fees is unusual. In this case, it followed the sudden end of a <a href="https://finance.yahoo.com/news/ethereum-developers-critical-vulnerabilities-ponzi-213235231.html" target="_blank" rel="noopener noreferrer">Ponzi scheme that consumed substantial gas</a>. Second, BTC and ETH were nearly the only networks users were paying to use at the time; the daily-fees chart across crypto networks illustrates the comparison. Third, the two networks are fairly close on daily fees, consistent with the earlier comparison of transaction-fee revenue and suggesting similar blockspace demand at the time.</p>
+<p>👉 <a href="https://coinmetrics.io/charts/#assets=btc,eth_roll=7_left=FeeTotUSD_zoom=1471187232000,1571011200000" target="_blank" rel="noopener noreferrer">View historical daily fees for BTC and ETH</a></p>
+<h4>Transfer value density and adjusted transfer value</h4>
+<p>These two related metrics are considered together.</p>
+<p>Adjusted transfer value is the dollar value of BTC or ETH sent from one address to another in a day, with noise removed. It estimates the economic value settled onchain.</p>
+<ul>
+<li>BTC: $1.5 billion in daily transfer value, down 28.3% from the previous week</li>
+<li>ETH: $224 million in daily transfer value, down 39.3% from the previous week</li>
+</ul>
+<p>This figure excludes ERC-20 tokens transferred on Ethereum and counts ETH alone. Because BTC and ETH are the trustless reserve assets of their respective networks, comparing their transfer values can still be useful.</p>
+<p>For a few days in late 2017 and early 2018, ETH’s transfer value exceeded BTC’s, but it has since fallen behind. That is consistent with the close relationship between transfer value and price. As <a href="https://twitter.com/RyanSAdams/status/1176852861382213633?s=20" target="_blank" rel="noopener noreferrer">Ryan Sean Adams noted, a lower price means lower economic bandwidth</a>. The metric gives a sense of how much trustless value is moving through these networks.</p>
+<p>👉 <a href="https://coinmetrics.io/charts/#assets=eth,btc_roll=7_left=TxTfrValAdjUSD_zoom=1494473760000,1571011200000" target="_blank" rel="noopener noreferrer">View historical adjusted transfer value for BTC and ETH</a></p>
+<p>Transfer value density measures how much BTC or ETH value is represented in each byte of blockspace.</p>
+<ul>
+<li>BTC: $10.3 per byte of blockspace, down 23.9% from the previous week</li>
+<li>ETH: $1.8 per byte of blockspace, down 40.7% from the previous week</li>
+</ul>
+<p>Block sizes differ across networks. Bitcoin’s block size has remained at 1 MB, while forks such as BCH have expanded capacity to 32 MB. This density metric is more useful for comparing similar networks, such as BTC and BCH, than for comparing BTC and ETH. <a href="https://coinmetrics.substack.com/p/a-comparative-analysis-of-bitcoin" target="_blank" rel="noopener noreferrer">This analysis compares Bitcoin networks</a>.</p>
+<h4>Adjusted velocity</h4>
+<p>Adjusted velocity measures how many times BTC and ETH change hands over the course of a year.</p>
+<ul>
+<li>Each BTC changed hands 5.4 times per year, unchanged from the previous week</li>
+<li>Each ETH changed hands 7.5 times per year, unchanged from the previous week</li>
+</ul>
+<p>Crypto-asset velocity has received <a href="https://medium.com/@cburniske/cryptoasset-valuations-ac83479ffca7" target="_blank" rel="noopener noreferrer">considerable attention</a>. Some argue that high velocity lowers value because less holding can mean a lower price. Others consider velocity a tautological variable in a formula that adds little new information.</p>
+<p>I tend to check velocity occasionally, <a href="https://fred.stlouisfed.org/series/M1V" target="_blank" rel="noopener noreferrer">compare it with the velocity of U.S. M1</a>, currently 5.6, consider briefly how much it matters, and then move to the next metric.</p>
+<h3>Distribution</h3>
+<p>Distribution metrics describe how assets are spread across Bitcoin and Ethereum.</p>
+<h4>Addresses with balances above $10</h4>
+<p>This metric counts BTC and ETH addresses holding more than $10 worth of the relevant asset.</p>
+<p>It may offer a view of wealth distribution in Bitcoin and Ethereum, but it excludes ERC-20 tokens. BTC and ETH are also not directly comparable here: Bitcoin uses UTXO addresses, while Ethereum is account-based.</p>
+<ul>
+<li>13.3 million BTC addresses held more than $10, unchanged from the previous week</li>
+<li>3.8 million ETH addresses held more than $10, unchanged from the previous week</li>
+</ul>
+<p>A single address could represent a whole crypto bank or one person, and an individual can control as many addresses as they choose. These limitations make it difficult to draw conclusions about wealth distribution. Still, a higher count may point to broader distribution.</p>
+<p>I track this metric, though I do not yet make much use of it.</p>
+<h4>UTXO count</h4>
+<p>This metric counts unspent Bitcoin transaction outputs.</p>
+<p>It is not a measure I follow often, and Ethereum does not have an equivalent. It can be skipped or explored in <a href="https://www.blockchain.com/en/charts/utxo-count" target="_blank" rel="noopener noreferrer">this chart</a>.</p>
+<h3>Final thoughts</h3>
+<p>Readers who have completed part one and this installment have now encountered 17 fundamental onchain metrics for BTC and ETH.</p>
+<p>The metrics can be reviewed weekly using data published by <a href="https://coinmetrics.substack.com/" target="_blank" rel="noopener noreferrer">CoinMetrics</a>. They provide a foundation for exploring more complex measures, including <a href="https://coinmetrics.io/nvt/" target="_blank" rel="noopener noreferrer">NVT</a> and <a href="https://charts.woobull.com/" target="_blank" rel="noopener noreferrer">MVRV ratios</a>, once the summary table is familiar.</p>
+<p>This is the sort of resource I wish I had when I was starting out. Use it carefully and keep learning.</p>
+<h3>Action steps</h3>
+<ul>
+<li>Review the CoinMetrics summary table covering all 17 metrics</li>
+<li><a href="https://coinmetrics.substack.com/" target="_blank" rel="noopener noreferrer">Subscribe to the CoinMetrics newsletter</a> to receive its updates.</li>
+</ul>
+
+    </div>
+
+    <aside class="article-disclaimer" aria-label="Disclaimer">
+      <p>Views expressed in “posts” (including articles, podcasts, videos, and social media) are those of the individuals quoted therein and are not necessarily the views of AH Presence Media, L.L.C. (“Presence”) or its respective affiliates. Certain information contained in here has been obtained from third-party sources, including from portfolio companies of funds managed by Presence. While taken from sources believed to be reliable, Presence has not independently verified such information and makes no representations about the enduring accuracy of the information or its appropriateness for a given situation.</p>
+      <p>This content is provided for informational purposes only, and should not be relied upon as legal, business, investment, or tax advice. You should consult your own advisers as to those matters. References to any securities or digital assets are for illustrative purposes only, and do not constitute an investment recommendation or offer to provide investment advisory services.</p>
+      <p>Charts and graphs provided within are for informational purposes solely and should not be relied upon when making any investment decision. Past performance is not indicative of future results. The content speaks only as of the date indicated. Any projections, estimates, forecasts, targets, prospects, and/or opinions expressed in these materials are subject to change without notice and may differ or be contrary to opinions expressed by others.</p>
+    </aside>
+
+    <template data-presence-slot="FOLLOW:START"></template>
+    <footer class="presence-footer presence-minimal" lang="en" data-footer-id="F01"><h2>PRESENCE</h2>
+<p>Independent journalism on crypto and technology.</p>
+<p><a href="https://presence.news/" target="_blank" rel="noopener noreferrer">Visit Presence</a></p>
+</footer>
+    <template data-presence-slot="FOLLOW:END"></template>
+
+  </article>
+
+  <aside class="sidebar article-sidebar" aria-label="Related coverage">
+    <nav class="article-related" aria-labelledby="more-from-presence">
+      <h2 id="more-from-presence">More from Presence</h2>
+      <ul>
+        <li><a href="/articles/2019-10-08_how-to-interpret-onchain-data-part-1-170de175/">How to Interpret Onchain Data: Part 1</a></li>
+        <li><a href="/articles/2021-12-09_valuing-defi-tokens-part-ii-is-crv-undervalued-700ecd00/">Valuing DeFi Tokens, Part II: Is CRV Undervalued?</a></li>
+        <li><a href="/articles/2023-06-20_ethscriptions-a-guide-to-ethereum-s-onchain-artifacts-b83377cf/">Ethscriptions: A Guide to Ethereum’s Onchain Artifacts ✒️</a></li>
+      </ul>
+    </nav></aside>
+</main>
+
+<footer class="footer">
+  <div class="catalog-wrap footer__inner">
+    <div class="footer__brand">
+      <a class="brand" href="/">
+        <img class="brand__mark" src="/assets/img/presence-logo.webp" width="32" height="32" alt="" loading="lazy" decoding="async">
+        <span class="brand__word">PRESENCE</span>
+      </a>
+      <p>Independent reporting on crypto markets, technology and the companies behind them.</p>
+      <p class="footer__disclosure">Market coverage is for general information. Investment decisions are the reader’s own.</p>
+    </div>
+    <nav aria-label="Footer sections">
+      <ul>
+        <li><a href="/news/">News</a></li>
+        <li><a href="/crypto/">Crypto</a></li>
+        <li><a href="/technology/">Technology</a></li>
+        <li><a href="/companies/">Companies</a></li>
+      </ul>
+    </nav>
+    <nav aria-label="About and contact">
+      <ul>
+        <li><a href="/about/">About Presence</a></li>
+        <li><a href="/contact/">Tips &amp; corrections</a></li>
+        <li><a href="/contact/?reason=advertising#contact-form">Advertise with us</a></li>
+      </ul>
+    </nav>
+    <nav aria-label="Reader resources">
+      <ul>
+        <li><a href="/premium/">Presence Premium</a></li>
+        <li><a href="/search/">Search the archive</a></li>
+        <li><a href="/newsletter/feed.xml">Daily digest RSS</a></li>
+        <li><a href="/mcp/">MCP server</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="catalog-wrap footer__legal">
+    <span>&copy; <span data-year>2026</span> PRESENCE | All Rights Reserved.</span>
+    <nav class="footer__updates" aria-label="Publication updates">
+      <a href="/newsletter/">Newsletter</a>
+    </nav>
+    <nav class="footer__social" aria-label="Follow Presence">
+      <ul>
+        <li>
+          <a href="https://x.com/PresenceWeb3" target="_blank" rel="noopener noreferrer" aria-label="Presence on X" title="X">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+              <path d="M14.234 10.162 22.977 0h-2.072l-7.591 8.824L7.251 0H.258l9.168 13.343L.258 24H2.33l8.016-9.318L16.749 24h6.993zm-2.837 3.299-.929-1.329L3.076 1.56h3.182l5.965 8.532.929 1.329 7.754 11.09h-3.182z"/>
+            </svg>
+          </a>
+        </li>
+        <li>
+          <a href="https://t.me/presencemedia" target="_blank" rel="noopener noreferrer" aria-label="Presence on Telegram" title="Telegram">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+              <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+            </svg>
+          </a>
+        </li>
+        <li>
+          <a href="/feed.xml" aria-label="Presence RSS feed" title="RSS">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true" focusable="false">
+              <circle cx="5" cy="19" r="2" fill="currentColor" stroke="none"/>
+              <path d="M4 11a9 9 0 0 1 9 9M4 4a16 16 0 0 1 16 16"/>
+            </svg>
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </div>
+  <template data-newsletter-invite>
+    <aside class="newsletter-invite" aria-label="Presence newsletter">
+      <p class="newsletter-invite__intro">Get new stories by email.</p>
+      <a class="newsletter-invite__cta" href="/newsletter/#subscribe">Subscribe</a>
+      <button class="newsletter-invite__dismiss" type="button" aria-label="Dismiss newsletter invitation"><span aria-hidden="true">&times;</span></button>
+      <form data-newsletter-subscribe hidden method="post" action="https://api.follow.it/subscription-form/V2w0UFFkM1RLNnc4YjRxR2FId1NSZnJkdWpTQjNHVnlWY0lBdzhJMmtCcytNMmFEaXN5WGR3WkpWUGpaZUpMQWYrcitCTXF1U3p4VGJMU2FMR1lHNDV3VG5tU2RvZUd5VGkxd20wSW5vcVp2MExYZm8vTUtlZzd2REFpV0JDamJ8aUFYRDNXQ0xLd3VXeDhCendaQVhaNDNvZDZIY2ZNd2NWdVBNWW92eTJVaz0=/8">
+        <label for="invite-newsletter-email">Email address</label>
+        <div class="newsletter-form-row">
+          <input type="email" name="email" id="invite-newsletter-email" placeholder="you@example.com" autocomplete="email" maxlength="254" required>
+          <button type="submit" class="btn btn--grad">Subscribe</button>
+        </div>
+        <p>Email delivery by follow.it. Unsubscribe in any email.</p>
+      </form>
+    </aside>
+  </template>
+</footer>
+
+<script src="/assets/js/reading.js?v=44d087d93b1461bc"></script>
+<script src="/assets/js/site.js?v=258f2d6cc51ee4b9"></script>
+</body>
+</html>

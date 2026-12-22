@@ -1,0 +1,326 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; connect-src 'self'; font-src 'self'; form-action https://api.follow.it/subscription-form/V2w0UFFkM1RLNnc4YjRxR2FId1NSZnJkdWpTQjNHVnlWY0lBdzhJMmtCcytNMmFEaXN5WGR3WkpWUGpaZUpMQWYrcitCTXF1U3p4VGJMU2FMR1lHNDV3VG5tU2RvZUd5VGkxd20wSW5vcVp2MExYZm8vTUtlZzd2REFpV0JDamJ8aUFYRDNXQ0xLd3VXeDhCendaQVhaNDNvZDZIY2ZNd2NWdVBNWW92eTJVaz0=/8 https://follow.it; frame-src 'none'; img-src 'self'; manifest-src 'none'; media-src 'none'; object-src 'none'; script-src 'self'; style-src 'self'; worker-src 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="no-referrer">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Understanding Dark Pools — PRESENCE</title>
+<meta name="description" content="Is crypto too transparent? The liquidation losses suffered by James Wynn have reignited debate over whether crypto needs innovations such as dark pools.">
+<link rel="icon" href="/assets/img/presence-icon.png" type="image/png">
+<script src="/assets/js/theme.js?v=6e6d87c6d2ac2486"></script>
+<link rel="stylesheet" href="/assets/css/presence-sponsors.css?v=0b3402d03f3ad1ed">
+<link rel="stylesheet" href="/assets/css/fonts.css?v=cada80bc581fd7fe">
+<link rel="stylesheet" href="/assets/css/site.css?v=6f4218097a43988c">
+<template data-presence-slot="SEO:START"></template>
+<link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="canonical" href="https://presence.news/articles/2025-06-03_understanding-dark-pools-a5977984/">
+<link rel="alternate" type="application/rss+xml" title="PRESENCE RSS" href="https://presence.news/feed.xml">
+<meta name="robots" content="max-image-preview:large">
+<meta property="og:url" content="https://presence.news/articles/2025-06-03_understanding-dark-pools-a5977984/">
+<meta property="og:image" content="https://presence.news/assets/img/presence-banner-82e5cd328f.png">
+<meta property="og:image:secure_url" content="https://presence.news/assets/img/presence-banner-82e5cd328f.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1500">
+<meta property="og:image:height" content="500">
+<meta property="og:image:alt" content="Presence — crypto, technology, and the people behind it.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://presence.news/assets/img/presence-banner-82e5cd328f.png">
+<meta name="twitter:image:alt" content="Presence — crypto, technology, and the people behind it.">
+<link rel="preload" href="/assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<meta property="article:published_time" content="2025-06-03">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="PRESENCE">
+<meta property="og:title" content="Understanding Dark Pools">
+<meta property="og:description" content="Is crypto too transparent? The liquidation losses suffered by James Wynn have reignited debate over whether crypto needs innovations such as dark pools.">
+<meta name="twitter:title" content="Understanding Dark Pools">
+<meta name="twitter:description" content="Is crypto too transparent? The liquidation losses suffered by James Wynn have reignited debate over whether crypto needs innovations such as dark pools.">
+<meta name="twitter:site" content="@PresenceWeb3">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://presence.news/#organization",
+      "name": "PRESENCE",
+      "url": "https://presence.news/",
+      "logo": "https://presence.news/assets/img/presence-icon.png",
+      "sameAs": [
+        "https://t.me/presencemedia",
+        "https://x.com/PresenceWeb3"
+      ]
+    },
+    {
+      "@type": "Article",
+      "@id": "https://presence.news/articles/2025-06-03_understanding-dark-pools-a5977984/#article",
+      "headline": "Understanding Dark Pools",
+      "description": "Is crypto too transparent? The liquidation losses suffered by James Wynn have reignited debate over whether crypto needs innovations such as dark pools.",
+      "mainEntityOfPage": "https://presence.news/articles/2025-06-03_understanding-dark-pools-a5977984/",
+      "image": [
+        "https://presence.news/assets/img/presence-banner-82e5cd328f.png"
+      ],
+      "thumbnailUrl": "https://presence.news/assets/img/presence-banner-82e5cd328f.png",
+      "author": [
+        {
+          "@type": "Organization",
+          "name": "Bankless"
+        },
+        {
+          "@type": "Person",
+          "name": "David C."
+        }
+      ],
+      "publisher": {
+        "@id": "https://presence.news/#organization"
+      },
+      "datePublished": "2025-06-03",
+      "isBasedOn": {
+        "@type": "Article",
+        "url": "https://www.bankless.com/read/demystifying-dark-pools",
+        "name": "Demystifying Dark Pools",
+        "datePublished": "2025-06-03",
+        "publisher": {
+          "@type": "Organization",
+          "name": "Bankless"
+        }
+      },
+      "articleSection": "Analysis / Crypto",
+      "about": [
+        {
+          "@type": "Thing",
+          "@id": "https://presence.news/projects/uniswap/#project",
+          "name": "Uniswap",
+          "url": "https://presence.news/projects/uniswap/"
+        },
+        {
+          "@type": "Thing",
+          "@id": "https://presence.news/projects/hyperliquid/#project",
+          "name": "Hyperliquid",
+          "url": "https://presence.news/projects/hyperliquid/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<template data-presence-slot="SEO:END"></template>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav">
+  <div class="wrap nav__inner">
+    <a class="brand" href="/" aria-label="Presence home">
+      <img class="brand__mark" src="/assets/img/presence-logo.webp" alt="" decoding="async">
+      <span class="brand__word">PRESENCE</span>
+    </a>
+    <nav class="nav__links" id="nav-menu" aria-label="Primary navigation">
+      <a href="/news/" aria-current="page">News</a>
+      <a href="/crypto/">Crypto</a>
+      <a href="/technology/">Technology</a>
+      <a href="/companies/">Companies</a>
+      <a href="/mcp/">MCP</a>
+
+      <a href="/about/">About</a>
+      <a href="/contact/">Contact</a>
+      <a class="nav-premium" href="/premium/">Premium</a>
+    </nav>
+    <div class="nav__cta">
+      <a class="nav-search-link" href="/search/">Search</a>
+      <a class="nav-saved" href="/saved/" title="Saved stories and reading progress" aria-label="Saved"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v17l-7-5-7 5z"></path></svg><span>Saved</span></a>
+      <a class="nav-account-link" href="/account/" aria-label="Create an account or sign in"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 8a4 4 0 1 1-8 0 4 4 0 1 1 8 0M4.5 21a7.5 6 0 0 1 15 0"/></svg>Account</a>
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Menu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main" class="wrap article-layout">
+  <article class="article--news archive-entry">
+    <span class="article__cat">Analysis / Crypto</span>
+    <h1 class="article__title">Understanding Dark Pools</h1>
+    <nav class="article-projects" aria-label="Related projects"><a href="/projects/uniswap/"><img class="project-mark" src="/assets/img/projects/uniswap.svg" alt="" width="80" height="80"><span>Uniswap</span></a><a href="/projects/hyperliquid/"><img class="project-mark" src="/assets/img/projects/hyperliquid.svg" alt="" width="80" height="80"><span>Hyperliquid</span></a></nav>
+    <p class="article__meta"><span class="article__byline"><a href="/search/?author=Bankless">Bankless</a> &amp; <a href="/search/?author=David%20C.">David C.</a></span> <span class="article__info"><span class="article__source"><a href="https://www.bankless.com/read/demystifying-dark-pools" rel="external">Original<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13 13 3M4 3h9v9"></path></svg></a> · <time datetime="2025-06-03">June 3, 2025</time></span> <span class="article__duration"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 1 0 18 9 9 0 1 1 0-18M12 7v5l3 2"></path></svg>6 min read</span></span></p>
+
+    <figure class="article__hero-media">
+      <img src="/assets/img/articles/2025-06-03_understanding-dark-pools-a5977984/cover-63bbe7f3d19c.webp" alt="Understanding Dark Pools" width="960" height="540" decoding="async" fetchpriority="high">
+    </figure>
+    <div class="article-tools"></div>
+    <div class="article__body">
+<p>Is crypto too transparent? The liquidation losses suffered by James Wynn have reignited debate over whether crypto needs innovations such as dark pools.</p>
+<h2>How Dark Pools Began</h2>
+<p>Dark pools are not new, and despite the name, they are not inherently nefarious.</p>
+<p>They emerged in traditional finance during the <a href="https://www.investopedia.com/articles/markets/050614/introduction-dark-pools.asp#citation-2" target="_blank" rel="noopener noreferrer">1980s as a solution</a> to a basic problem: how can large blocks of stock be traded without moving the market?</p>
+<aside class="vizor-sponsor" data-sponsor-id="V01" aria-label="Sponsored by Vizor"><p><strong>PARTNER &amp; SPONSOR: VIZOR</strong></p>
+<p>Privacy should feel effortless. Vizor is an open-source, non-custodial Zcash wallet with shielded transactions by default, available across desktop and mobile.</p>
+<p><strong>Your ZEC. Your privacy. Your control.</strong></p>
+<p><a href="https://vizor.cash/" target="_blank" rel="noopener noreferrer sponsored">Explore Vizor</a></p>
+</aside>
+<p>Consider a pension fund that needs to sell 10 million shares of Apple. Selling them on the open market could drive the price down before the sale is complete. Other traders might see the large order, react, and trade ahead of it, leaving the seller with a worse price.</p>
+<p>The SEC formally approved Alternative Trading Systems (ATS) in 1979. These private venues let institutions trade large blocks anonymously, matching buyers and sellers without revealing orders until after execution. In spring 2017, dark pools accounted for about 40% of U.S. stock trading, <a href="https://rpc.cfainstitute.org/policy/positions/dark-pools" target="_blank" rel="noopener noreferrer">up from about 16% in 2010</a>.</p>
+<p>Their basic features include:</p>
+<ul>
+<li>Hidden order books that match trades privately</li>
+<li>Execution at negotiated or midpoint prices</li>
+<li>Disclosure of results only after a trade is completed</li>
+<li>Access typically restricted to institutional traders</li>
+</ul>
+<h2>Why Crypto May Need Dark Pools</h2>
+<p>If dark pools have a role in traditional markets, they may be even more important in crypto. Blockchain transparency can become a liability when everyone can see every move in an increasingly competitive trading environment.</p>
+<p>In traditional finance, a broker does not normally broadcast a client's positions to the world. In DeFi, wallet activity is public. That visibility can enable several kinds of predatory behavior:</p>
+<ul>
+<li><strong>MEV (Maximum Extractable Value):</strong> Bots monitor pending transactions and trade ahead of them, capturing value that might otherwise go to users. It is like having someone look at your cards and then bet accordingly.</li>
+<li><strong>Copy trading:</strong> Instead of developing a strategy, traders can mirror successful wallets. This can reduce skilled traders' profits, although those traders have become increasingly adept at using followers as exit liquidity.</li>
+<li><strong>Liquidation hunting:</strong> As the Wynn episode illustrates, visible leveraged positions can become targets. Traders may identify liquidation prices and potentially coordinate to trigger them.</li>
+<li><strong>Quote fading:</strong> Market makers may withdraw liquidity when they see large incoming orders, widening spreads at the worst possible time.</li>
+</ul>
+<p>Crypto dark pools seek to address these vulnerabilities with privacy-preserving technologies:</p>
+<ul>
+<li><strong>Zero-knowledge proofs (ZKPs)</strong> allow someone to prove a trade is valid without disclosing its details.</li>
+<li><strong>Multi-party computation (MPC)</strong> enables order matching without any single participant seeing every order.</li>
+<li><strong>Trusted execution environments (TEEs)</strong> provide secure enclaves for executing trades. Unichain, Uniswap's new L2, uses TEEs to build blocks and shield transactions from extractive MEV bots, although it is not a dark pool. Its <a href="https://blog.uniswap.org/rollup-boost-is-live-on-unichain" target="_blank" rel="noopener noreferrer">Rollup-Boost system</a> keeps trades in encrypted mempools, providing privacy benefits to DeFi applications without making them dark pools.</li>
+</ul>
+<p>The goal is to make trades private yet verifiable, and anonymous yet auditable—protecting traders while maintaining the trustless properties of blockchain systems.</p>
+<h2>Dark Pools in Practice</h2>
+<p>Several projects already offer this functionality or are developing it:</p>
+<ul>
+<li>
+<p><a href="https://x.com/renegade_fi" target="_blank" rel="noopener noreferrer"><strong>Renegade</strong></a> is an MPC-based <a href="https://docs.renegade.fi/" target="_blank" rel="noopener noreferrer">onchain dark pool on Arbitrum</a> designed to provide privacy and eliminate slippage. It matches supported tokens directly between peers at Binance midpoint prices, aiming to prevent front-running and price manipulation. Large trades can therefore take place privately without affecting market prices.</p>
+</li>
+<li>
+<p><a href="https://x.com/silhouette_ex" target="_blank" rel="noopener noreferrer"><strong>Silhouette</strong></a> takes a different approach, adding privacy to trading on Hyperliquid. It combines <a href="https://mirror.xyz/0x5D2c2bD98F10616771D7B5124AD2090Ba72Aa43c/vPc2vR5UJmqVBffOsOcKjkZRUPKcEB7XR3uI-KPv3RY" target="_blank" rel="noopener noreferrer">hidden trade matching</a> with the exchange's <a href="https://mirror.xyz/0x5D2c2bD98F10616771D7B5124AD2090Ba72Aa43c/FWyzRuhLM36Vq47WK6kD_moC5GadPuLuQUt2kNaOIPw" target="_blank" rel="noopener noreferrer">deep liquidity and fast transactions</a>. The platform was still in development, with no firm launch timeline. It was designed to work without a special wallet, potentially making adoption easier while providing greater privacy.</p>
+</li>
+<li>
+<p><a href="https://x.com/penumbrazone" target="_blank" rel="noopener noreferrer"><strong>Penumbra</strong></a> provides spot-market dark pool functionality through a privacy-focused blockchain in the Cosmos ecosystem. It uses ZKPs to conceal transactions, balances, staking, and governance. Its DEX uses <a href="https://protocol.penumbra.zone/main/index.html" target="_blank" rel="noopener noreferrer">batch auctions</a> to protect trades against front-running, alongside encryption for privacy.</p>
+</li>
+<li>
+<p><a href="https://x.com/SFox" target="_blank" rel="noopener noreferrer"><strong>sFOX</strong></a>, a U.S.-based company serving large, primarily institutional crypto investors, offers a dark pool service <a href="https://www.sfox.com/" target="_blank" rel="noopener noreferrer">regulated by FinCEN and Wyoming</a>. It lets institutions execute large trades discreetly through hidden orders and liquidity from <a href="https://www.fintechnews.org/sfox-receives-approval-to-become-a-wyoming-trust/" target="_blank" rel="noopener noreferrer">more than 30 exchanges</a>.</p>
+</li>
+</ul>
+<h2>Why Aren't Dark Pools More Common?</h2>
+<p>Dark pools can help protect against MEV, liquidation hunting, and front-running. So why are they not widespread? Building them involves substantial technical and practical challenges, particularly for perpetual markets.</p>
+<p>The central challenge is combining privacy with verifiability. A system must demonstrate that trades are fair without disclosing their details. ZKPs, MPC, and TEEs all offer potential approaches, but implementation is complex: it is not enough to conceal data if other information can reveal it. A private automated market maker, for instance, is not truly private if anyone can query its price at any time.</p>
+<p>Dark pools also face a familiar liquidity deadlock. They need volume to function effectively, but traders may not join until sufficient liquidity is already available. The problem is especially acute in perpetual markets, where ongoing funding and liquidations depend on deep, active markets.</p>
+<p>There is also a trust paradox. The opacity that makes dark pools useful can invite suspicion. How can users know that prices are fair when they cannot see the trades? That concern is particularly salient in crypto, where “trust, but verify” is a guiding principle. Dark pools could potentially enable manipulation rather than prevent it. Removing volume from public markets, for example, might distort price discovery and create a two-tier system: institutions could receive better prices privately while retail traders face thinner, more volatile public markets.</p>
+<p>Traditional finance provides warnings. Barclays paid $70 million for misrepresenting its <a href="https://www.sec.gov/newsroom/press-releases/2016-16" target="_blank" rel="noopener noreferrer">dark pool operations</a>, while Credit Suisse and others faced similar penalties for giving some traders unfair advantages.</p>
+<p>Launching an onchain dark pool—especially for perpetuals—also presents significant regulatory challenges. Derivatives, privacy technology, and cross-border trading intersect in a regulatory landscape few projects have successfully navigated.</p>
+<hr>
+<p>The James Wynn incident, whether or not it was truly “predatory,” exposed a central tension in crypto: transparent systems designed to support trustlessness can also be used against traders.</p>
+<p>Dark pools offer a possible remedy, but one that requires careful balance. The challenge is to preserve crypto's commitment to verifiability and fairness while providing the privacy that can make some activities, including trading, fairer. Renegade demonstrates how cryptography can support private spot trading while providing proofs of honest execution. But the vision of a perpetual dark pool DEX proposed by CZ remains unrealized, with Silhouette among the projects pursuing it.</p>
+<p>As crypto develops and institutional capital moves onchain, infrastructure will need to protect large participants without pushing smaller traders aside. The technical barriers are significant but potentially solvable. Dark pools are not without drawbacks, but they are looking increasingly necessary.</p>
+
+    </div>
+
+    <aside class="article-disclaimer" aria-label="Disclaimer">
+      <p>Views expressed in “posts” (including articles, podcasts, videos, and social media) are those of the individuals quoted therein and are not necessarily the views of AH Presence Media, L.L.C. (“Presence”) or its respective affiliates. Certain information contained in here has been obtained from third-party sources, including from portfolio companies of funds managed by Presence. While taken from sources believed to be reliable, Presence has not independently verified such information and makes no representations about the enduring accuracy of the information or its appropriateness for a given situation.</p>
+      <p>This content is provided for informational purposes only, and should not be relied upon as legal, business, investment, or tax advice. You should consult your own advisers as to those matters. References to any securities or digital assets are for illustrative purposes only, and do not constitute an investment recommendation or offer to provide investment advisory services.</p>
+      <p>Charts and graphs provided within are for informational purposes solely and should not be relied upon when making any investment decision. Past performance is not indicative of future results. The content speaks only as of the date indicated. Any projections, estimates, forecasts, targets, prospects, and/or opinions expressed in these materials are subject to change without notice and may differ or be contrary to opinions expressed by others.</p>
+    </aside>
+
+    <template data-presence-slot="FOLLOW:START"></template>
+
+    <template data-presence-slot="FOLLOW:END"></template>
+
+  </article>
+
+  <aside class="sidebar article-sidebar" aria-label="Related coverage">
+    <nav class="article-related" aria-labelledby="more-from-presence">
+      <h2 id="more-from-presence">More from Presence</h2>
+      <ul>
+        <li><a href="/articles/2025-06-03_understanding-crypto-dark-pools-59f92c2c/">Understanding Crypto “Dark Pools”</a></li>
+        <li><a href="/articles/2024-11-07_understanding-wow-zora-s-new-memecoin-platform-c33f25a0/">Understanding Wow: Zora’s New Memecoin Platform</a></li>
+        <li><a href="/articles/2026-03-25_understanding-the-sec-s-crypto-token-categories-ebd0cebe/">Understanding the SEC’s Crypto Token Categories</a></li>
+      </ul>
+    </nav></aside>
+</main>
+
+<footer class="footer">
+  <div class="catalog-wrap footer__inner">
+    <div class="footer__brand">
+      <a class="brand" href="/">
+        <img class="brand__mark" src="/assets/img/presence-logo.webp" width="32" height="32" alt="" loading="lazy" decoding="async">
+        <span class="brand__word">PRESENCE</span>
+      </a>
+      <p>Independent reporting on crypto markets, technology and the companies behind them.</p>
+      <p class="footer__disclosure">Market coverage is for general information. Investment decisions are the reader’s own.</p>
+    </div>
+    <nav aria-label="Footer sections">
+      <ul>
+        <li><a href="/news/">News</a></li>
+        <li><a href="/crypto/">Crypto</a></li>
+        <li><a href="/technology/">Technology</a></li>
+        <li><a href="/companies/">Companies</a></li>
+      </ul>
+    </nav>
+    <nav aria-label="About and contact">
+      <ul>
+        <li><a href="/about/">About Presence</a></li>
+        <li><a href="/contact/">Tips &amp; corrections</a></li>
+        <li><a href="/contact/?reason=advertising#contact-form">Advertise with us</a></li>
+      </ul>
+    </nav>
+    <nav aria-label="Reader resources">
+      <ul>
+        <li><a href="/premium/">Presence Premium</a></li>
+        <li><a href="/search/">Search the archive</a></li>
+        <li><a href="/newsletter/feed.xml">Daily digest RSS</a></li>
+        <li><a href="/mcp/">MCP server</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="catalog-wrap footer__legal">
+    <span>&copy; <span data-year>2026</span> PRESENCE | All Rights Reserved.</span>
+    <nav class="footer__updates" aria-label="Publication updates">
+      <a href="/newsletter/">Newsletter</a>
+    </nav>
+    <nav class="footer__social" aria-label="Follow Presence">
+      <ul>
+        <li>
+          <a href="https://x.com/PresenceWeb3" target="_blank" rel="noopener noreferrer" aria-label="Presence on X" title="X">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+              <path d="M14.234 10.162 22.977 0h-2.072l-7.591 8.824L7.251 0H.258l9.168 13.343L.258 24H2.33l8.016-9.318L16.749 24h6.993zm-2.837 3.299-.929-1.329L3.076 1.56h3.182l5.965 8.532.929 1.329 7.754 11.09h-3.182z"/>
+            </svg>
+          </a>
+        </li>
+        <li>
+          <a href="https://t.me/presencemedia" target="_blank" rel="noopener noreferrer" aria-label="Presence on Telegram" title="Telegram">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+              <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+            </svg>
+          </a>
+        </li>
+        <li>
+          <a href="/feed.xml" aria-label="Presence RSS feed" title="RSS">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true" focusable="false">
+              <circle cx="5" cy="19" r="2" fill="currentColor" stroke="none"/>
+              <path d="M4 11a9 9 0 0 1 9 9M4 4a16 16 0 0 1 16 16"/>
+            </svg>
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </div>
+  <template data-newsletter-invite>
+    <aside class="newsletter-invite" aria-label="Presence newsletter">
+      <p class="newsletter-invite__intro">Get new stories by email.</p>
+      <a class="newsletter-invite__cta" href="/newsletter/#subscribe">Subscribe</a>
+      <button class="newsletter-invite__dismiss" type="button" aria-label="Dismiss newsletter invitation"><span aria-hidden="true">&times;</span></button>
+      <form data-newsletter-subscribe hidden method="post" action="https://api.follow.it/subscription-form/V2w0UFFkM1RLNnc4YjRxR2FId1NSZnJkdWpTQjNHVnlWY0lBdzhJMmtCcytNMmFEaXN5WGR3WkpWUGpaZUpMQWYrcitCTXF1U3p4VGJMU2FMR1lHNDV3VG5tU2RvZUd5VGkxd20wSW5vcVp2MExYZm8vTUtlZzd2REFpV0JDamJ8aUFYRDNXQ0xLd3VXeDhCendaQVhaNDNvZDZIY2ZNd2NWdVBNWW92eTJVaz0=/8">
+        <label for="invite-newsletter-email">Email address</label>
+        <div class="newsletter-form-row">
+          <input type="email" name="email" id="invite-newsletter-email" placeholder="you@example.com" autocomplete="email" maxlength="254" required>
+          <button type="submit" class="btn btn--grad">Subscribe</button>
+        </div>
+        <p>Email delivery by follow.it. Unsubscribe in any email.</p>
+      </form>
+    </aside>
+  </template>
+</footer>
+
+<script src="/assets/js/reading.js?v=44d087d93b1461bc"></script>
+<script src="/assets/js/site.js?v=258f2d6cc51ee4b9"></script>
+</body>
+</html>

@@ -1,0 +1,409 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; connect-src 'self'; font-src 'self'; form-action https://api.follow.it/subscription-form/V2w0UFFkM1RLNnc4YjRxR2FId1NSZnJkdWpTQjNHVnlWY0lBdzhJMmtCcytNMmFEaXN5WGR3WkpWUGpaZUpMQWYrcitCTXF1U3p4VGJMU2FMR1lHNDV3VG5tU2RvZUd5VGkxd20wSW5vcVp2MExYZm8vTUtlZzd2REFpV0JDamJ8aUFYRDNXQ0xLd3VXeDhCendaQVhaNDNvZDZIY2ZNd2NWdVBNWW92eTJVaz0=/8 https://follow.it; frame-src 'none'; img-src 'self'; manifest-src 'none'; media-src 'none'; object-src 'none'; script-src 'self'; style-src 'self'; worker-src 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="no-referrer">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>A Beginner’s Guide to Ethereum Censorship — PRESENCE</title>
+<meta name="description" content="Ethereum is not yet censorship-proof. Here is what developers are doing to change that.">
+<link rel="icon" href="/assets/img/presence-icon.png" type="image/png">
+<script src="/assets/js/theme.js?v=6e6d87c6d2ac2486"></script>
+<link rel="stylesheet" href="/assets/css/fonts.css?v=cada80bc581fd7fe">
+<link rel="stylesheet" href="/assets/css/site.css?v=6f4218097a43988c">
+<template data-presence-slot="SEO:START"></template>
+<link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="canonical" href="https://presence.news/articles/2022-10-27_a-beginner-s-guide-to-ethereum-censorship-9875afb9/">
+<link rel="alternate" type="application/rss+xml" title="PRESENCE RSS" href="https://presence.news/feed.xml">
+<meta name="robots" content="max-image-preview:large">
+<meta property="og:url" content="https://presence.news/articles/2022-10-27_a-beginner-s-guide-to-ethereum-censorship-9875afb9/">
+<meta property="og:image" content="https://presence.news/assets/img/presence-banner-82e5cd328f.png">
+<meta property="og:image:secure_url" content="https://presence.news/assets/img/presence-banner-82e5cd328f.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1500">
+<meta property="og:image:height" content="500">
+<meta property="og:image:alt" content="Presence — crypto, technology, and the people behind it.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://presence.news/assets/img/presence-banner-82e5cd328f.png">
+<meta name="twitter:image:alt" content="Presence — crypto, technology, and the people behind it.">
+<link rel="preload" href="/assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<meta property="article:published_time" content="2022-10-27">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="PRESENCE">
+<meta property="og:title" content="A Beginner’s Guide to Ethereum Censorship">
+<meta property="og:description" content="Ethereum is not yet censorship-proof. Here is what developers are doing to change that.">
+<meta name="twitter:title" content="A Beginner’s Guide to Ethereum Censorship">
+<meta name="twitter:description" content="Ethereum is not yet censorship-proof. Here is what developers are doing to change that.">
+<meta name="twitter:site" content="@PresenceWeb3">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://presence.news/#organization",
+      "name": "PRESENCE",
+      "url": "https://presence.news/",
+      "logo": "https://presence.news/assets/img/presence-icon.png",
+      "sameAs": [
+        "https://t.me/presencemedia",
+        "https://x.com/PresenceWeb3"
+      ]
+    },
+    {
+      "@type": "Article",
+      "@id": "https://presence.news/articles/2022-10-27_a-beginner-s-guide-to-ethereum-censorship-9875afb9/#article",
+      "headline": "A Beginner’s Guide to Ethereum Censorship",
+      "description": "Ethereum is not yet censorship-proof. Here is what developers are doing to change that.",
+      "mainEntityOfPage": "https://presence.news/articles/2022-10-27_a-beginner-s-guide-to-ethereum-censorship-9875afb9/",
+      "image": [
+        "https://presence.news/assets/img/presence-banner-82e5cd328f.png"
+      ],
+      "thumbnailUrl": "https://presence.news/assets/img/presence-banner-82e5cd328f.png",
+      "author": {
+        "@type": "Person",
+        "name": "Donovan Choy"
+      },
+      "publisher": {
+        "@id": "https://presence.news/#organization"
+      },
+      "datePublished": "2022-10-27",
+      "isBasedOn": {
+        "@type": "Article",
+        "url": "https://www.bankless.com/ethereum-censored-flashbots-centralization-lido",
+        "name": "A Beginner’s Guide to Ethereum Censorship",
+        "datePublished": "2022-10-27",
+        "publisher": {
+          "@type": "Organization",
+          "name": "Bankless"
+        }
+      },
+      "articleSection": "Analysis / Crypto",
+      "about": [
+        {
+          "@type": "Thing",
+          "@id": "https://presence.news/projects/ethereum/#project",
+          "name": "Ethereum",
+          "url": "https://presence.news/projects/ethereum/"
+        },
+        {
+          "@type": "Thing",
+          "@id": "https://presence.news/projects/ens/#project",
+          "name": "Ethereum Name Service",
+          "url": "https://presence.news/projects/ens/"
+        },
+        {
+          "@type": "Thing",
+          "@id": "https://presence.news/projects/coinbase/#project",
+          "name": "Coinbase",
+          "url": "https://presence.news/projects/coinbase/"
+        },
+        {
+          "@type": "Thing",
+          "@id": "https://presence.news/projects/lido/#project",
+          "name": "Lido",
+          "url": "https://presence.news/projects/lido/"
+        },
+        {
+          "@type": "Thing",
+          "@id": "https://presence.news/projects/uniswap/#project",
+          "name": "Uniswap",
+          "url": "https://presence.news/projects/uniswap/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<template data-presence-slot="SEO:END"></template>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav">
+  <div class="wrap nav__inner">
+    <a class="brand" href="/" aria-label="Presence home">
+      <img class="brand__mark" src="/assets/img/presence-logo.webp" alt="" decoding="async">
+      <span class="brand__word">PRESENCE</span>
+    </a>
+    <nav class="nav__links" id="nav-menu" aria-label="Primary navigation">
+      <a href="/news/" aria-current="page">News</a>
+      <a href="/crypto/">Crypto</a>
+      <a href="/technology/">Technology</a>
+      <a href="/companies/">Companies</a>
+      <a href="/mcp/">MCP</a>
+
+      <a href="/about/">About</a>
+      <a href="/contact/">Contact</a>
+      <a class="nav-premium" href="/premium/">Premium</a>
+    </nav>
+    <div class="nav__cta">
+      <a class="nav-search-link" href="/search/">Search</a>
+      <a class="nav-saved" href="/saved/" title="Saved stories and reading progress" aria-label="Saved"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v17l-7-5-7 5z"></path></svg><span>Saved</span></a>
+      <a class="nav-account-link" href="/account/" aria-label="Create an account or sign in"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 8a4 4 0 1 1-8 0 4 4 0 1 1 8 0M4.5 21a7.5 6 0 0 1 15 0"/></svg>Account</a>
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Menu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main" class="wrap article-layout">
+  <article class="article--news archive-entry">
+    <span class="article__cat">Analysis / Crypto</span>
+    <h1 class="article__title">A Beginner’s Guide to Ethereum Censorship</h1>
+    <nav class="article-projects" aria-label="Related projects"><a href="/projects/ethereum/"><img class="project-mark" src="/assets/img/projects/ethereum.svg" alt="" width="80" height="80"><span>Ethereum</span></a><a href="/projects/ens/"><img class="project-mark" src="/assets/img/projects/ens.svg" alt="" width="80" height="80"><span>Ethereum Name Service</span></a><a href="/projects/coinbase/"><img class="project-mark" src="/assets/img/projects/coinbase.svg" alt="" width="80" height="80"><span>Coinbase</span></a><a href="/projects/lido/"><img class="project-mark" src="/assets/img/projects/lido.svg" alt="" width="80" height="80"><span>Lido</span></a><a href="/projects/uniswap/"><img class="project-mark" src="/assets/img/projects/uniswap.svg" alt="" width="80" height="80"><span>Uniswap</span></a></nav>
+    <p class="article__meta"><span class="article__byline"><a href="/search/?author=Donovan%20Choy">Donovan Choy</a></span> <span class="article__info"><span class="article__source">From <a href="https://www.bankless.com/ethereum-censored-flashbots-centralization-lido" rel="external">Bankless<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13 13 3M4 3h9v9"></path></svg></a> · <time datetime="2022-10-27">October 27, 2022</time></span> <span class="article__duration"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 1 0 18 9 9 0 1 1 0-18M12 7v5l3 2"></path></svg>17 min read</span></span></p>
+
+    <figure class="article__hero-media">
+      <img src="/assets/img/articles/2022-10-27_a-beginner-s-guide-to-ethereum-censorship-9875afb9/cover-7b78ee0a121a.webp" alt="A Beginner’s Guide to Ethereum Censorship" width="960" height="540" decoding="async" fetchpriority="high">
+    </figure>
+    <div class="article-tools"></div>
+    <div class="article__body">
+<p>Ethereum is not yet censorship-proof. Here is what developers are doing to change that.</p>
+<p>Regulators are turning their attention to crypto. But is DeFi safe because it is <em>decentralized</em>?</p>
+<p>Not necessarily. Too many centralized chokepoints remain, and those are the points regulators are likely to target.</p>
+<p>To build an Ethereum that works as intended, we first need to understand DeFi’s vulnerabilities.</p>
+<p>A podcast featuring Justin Drake last month examined these issues. This article distills that discussion into a beginner’s guide to censorship across Ethereum.</p>
+<p>Donovan Choy summarizes the main centralized chokepoints and the work underway to move Ethereum toward greater censorship resistance.</p>
+<hr>
+<p>On August 8, 2022, the U.S. Treasury sanctioned Tornado Cash.</p>
+<p>Although regulators’ hostility toward crypto was well known, the sanctions took DeFi by surprise. They marked an unprecedented effort by U.S. regulators to formally target crypto.</p>
+<p>In one sense, the sanctions were a wake-up call. The shock reminded DeFi of its foundational principles and prompted scrutiny of centralized chokepoints across decentralized finance.</p>
+<p>The lesson is clear: <strong>decentralization matters</strong>.</p>
+<p>Shortcuts that introduce centralization can ultimately be turned against the system.</p>
+<p>Censorship is a difficult topic to follow. Understanding concerns about Ethereum’s centralization requires technical knowledge, while the jargon can be hard to navigate.</p>
+<p>This article aims to make recent concerns about censorship on Ethereum easier to understand. It outlines major centralization vectors in the protocol and briefly reviews the market-based and technical solutions being developed by entrepreneurs and developers.</p>
+<hr>
+<h2>⛓️ A brief overview of Ethereum’s transaction supply chain</h2>
+<p>In its simplest conception, Ethereum involved two actors: a user running a node sends transactions over a peer-to-peer network to validators, who build blocks and include those transactions.</p>
+<p>Blockchain validators—called miners under proof of work (PoW) and stakers under proof of stake (PoS)—were intended to participate neutrally in block validation.</p>
+<p>In practice, the process is more complicated. Validators face incentives to sell block space to searchers running arbitrage bots. This can raise costs and increase congestion for ordinary users, a phenomenon known as maximal extractable value (MEV). Over the past two years, MEV on Ethereum has amounted to <a href="https://explore.flashbots.net/" target="_blank" rel="noopener noreferrer">$675 million</a>, compared with an <em>estimated</em> <a href="https://medium.com/@skip_protocol/announcing-mev-satellite-the-first-cosmos-ecosystem-mev-dashboard-9c1445e29e22" target="_blank" rel="noopener noreferrer">$6.7 million</a> on Cosmos.</p>
+<p>After the Merge, a typical Ethereum transaction follows this sequence:</p>
+<ol>
+<li>Users create transactions in a wallet through a dapp’s frontend and send them to the mempool.</li>
+<li><strong>Searchers</strong> scan the mempool for arbitrage opportunities and bundle transactions.</li>
+<li>Bundles go to <strong>block builders</strong>, who attach fee bids.</li>
+<li>If builders and validators use a relay, a <strong>relayer</strong> helps conceal the bundled block before it is offered for auction.</li>
+<li><strong>Validators</strong> (also known as block proposers) select fee bids and propose a block.
+<ol>
+<li>Attestors then attest to the block before it is added to the chain.</li>
+</ol>
+</li>
+</ol>
+<p>⚠️ <em>This article uses “validators” and “proposers” interchangeably.</em></p>
+<p>Centralization risks can arise at every stage of this process. The following sections examine them in order, starting with the frontend.</p>
+<hr>
+<h3><strong>💁‍♂️ 1. Frontend interfaces</strong></h3>
+<p>Suppose you want to buy ETH. You visit uniswap.com and find a polished pink-and-white interface to guide you through the trade. You connect MetaMask, choose a liquidity pool, and click “send.” It is easy to take this process for granted, but intermediaries already introduce several centralization risks.</p>
+<h4><strong>⚠️🛑 The censorship threat</strong></h4>
+<p>Many dapp frontends are centralized. Web3’s short history has shown that DeFi services may respond when regulators apply pressure. For example, <a href="https://decrypt.co/37140/blacklisted-yfi-copycat-spurs-defi-soul-searching" target="_blank" rel="noopener noreferrer">Balancer</a> hid a $20 million liquidity pool from its frontend, while <a href="https://uniswap.org/blog/token-access-app" target="_blank" rel="noopener noreferrer">Uniswap Labs</a> delisted dozens of synthetic derivative tokens from its frontend amid concerns about SEC scrutiny. <a href="https://cryptobriefing.com/infura-alchemy-block-tornado-cash-following-treasury-ban/" target="_blank" rel="noopener noreferrer">MetaMask and Infura</a> also blocked wallet addresses in response to the Tornado Cash sanctions.</p>
+<p>Frontend control is only the beginning. Dapps rely on RPC nodes—servers that communicate users’ instructions to the blockchain. Nodes function like APIs: they retrieve information, relay communications, and execute transactions.</p>
+<p>Ideally, everyone would run their own nodes. But, as Signal founder <a href="https://twitter.com/moxie/status/1479567493215637506" target="_blank" rel="noopener noreferrer">Moxie Marlinspike</a> argued in a critique of Web3, most people do not. That creates dependence on centralized node providers such as Infura and Alchemy. These services make DeFi easier to use, but they bring tradeoffs. Many dapps, including Uniswap and MetaMask, depend on Infura to run nodes, creating a significant centralization risk.</p>
+<p>If regulators targeted a centralized provider such as Infura, Ethereum could face major disruption. Infura did ban Iranian IP addresses to comply with U.S. political sanctions in March. Centralized node providers also pose technical risks. In <a href="https://cryptobriefing.com/infura-outage-sparks-debate-over-ethereums-decentralization/" target="_blank" rel="noopener noreferrer">November 2020</a>, Infura’s mainnet API went down because its Geth client was not up to date, leaving many dapps unusable.</p>
+<p>Nodes also need to be hosted. Many Ethereum nodes run on centralized cloud services such as AWS, Hetzner, and Google Cloud. The same concern applies to <a href="https://twitter.com/Old_Samster/status/1563194657802047490" target="_blank" rel="noopener noreferrer">Solana</a> and <a href="https://bitnodes.io/dashboard/#asns" target="_blank" rel="noopener noreferrer">Bitcoin</a>. Cloud providers can suspend server operations. In August, <a href="https://www.coindesk.com/business/2022/08/26/ethereum-could-get-kicked-off-cloud-host-that-powers-10-of-crypto-network/" target="_blank" rel="noopener noreferrer">Hetzner clarified</a> that running Ethereum nodes on its servers violated its terms of service.</p>
+<p>These are several centralization risks—and the mempool has not yet entered the picture.</p>
+<h4><strong>💡 Solution #1</strong></h4>
+<p>Frontend centralization is a concern, but a relatively limited one. A growing DeFi middleware ecosystem allows users to reach dapps through alternative routes when a frontend is censored. These options include portfolio trackers such as Zapper and Zerion, wallets with built-in swapping, and aggregators such as 1inch and Paraswap. They provide ways to access dapps without visiting their sites directly. Many dapps, including Uniswap, have also committed to open-sourcing their frontend code, enabling individuals or specialized DAOs to recreate those interfaces.</p>
+<p>Decentralized storage providers such as IPFS can host static frontend content. For dynamic services such as social media, decentralized indexing protocols such as The Graph query data across blockchains and dapps through a unified language. Decentralized domain services such as ENS can also provide a more censorship-resistant way to host domains using Ethereum smart contracts. This differs from most websites, which rely on centralized DNS servers and can therefore be exposed to domain seizures or IP blocks.</p>
+<p>Together, these protocols provide foundational infrastructure for a more decentralized Web3 economy and its DeFi frontends.</p>
+<h4><strong>💡 Solution #2</strong></h4>
+<p>Light clients are a key technical response to node centralization. Ethereum’s Altair hard fork laid the groundwork for them. These lightweight clients let users run a native version of Ethereum on a computer, phone, or web browser and send transactions or requests to any full node that accepts light-client queries. Dapps can then facilitate transactions without relying on a centralized RPC endpoint such as Infura or Alchemy.</p>
+<p>Light clients do not download the entire Beacon Chain or validator set, which would require substantial computing resources. Instead, they synchronize block headers by connecting to peer nodes. Randomly assigned validator groups, known as sync committees, make this process trustless. Proof-of-stake Beacon Chain light clients are also much simpler to build than proof-of-work light clients. With a small number of non-censoring full nodes responding to queries, the risks associated with node concentration can be reduced. For more on light clients, <a href="https://twitter.com/SalomonCrypto/status/1579283196708941824" target="_blank" rel="noopener noreferrer">see this explanation</a>.</p>
+<h4><strong>💡 Solution #3</strong></h4>
+<p>Decentralized alternatives such as Pocket Network and Ankr can reduce reliance on Infura and other external node providers.</p>
+<p>The underlying issue is that people lack incentives to run their own nodes. RPC providers create economic incentives for doing so. For example, Pocket Network providers stake POKT to operate blockchain nodes and relay data between chains, serving dapps that request on-chain information. In this permissionless market, providers earn POKT rewards for serving more relays. On the demand side, users and dapps also stake POKT to request relays. These projects have their own centralization risks, but their roadmaps aim to address them.</p>
+<h4><strong>💡 Solution #4</strong></h4>
+<p>Node hosting is a centralization risk that requires ongoing attention, but the cost of leaving a provider is relatively low. If AWS restricted node hosting, operators could move to another cloud provider without being locked in. The Merge has also made running a node at home easier, using DIY hardware such as a Raspberry Pi or plug-and-play options such as Avado.</p>
+<hr>
+<h3><strong>📡 2. Searchers</strong></h3>
+<p>After users submit transactions, those transactions enter the mempool, short for “memory pool.” It is a database of pending transactions and is sometimes called Ethereum’s “dark forest 🌳.” This is where MEV activity begins.</p>
+<p>Searchers scan the mempool for profitable opportunities. They are often large institutions or proprietary trading desks running arbitrage bots, though individuals participate as well. Searchers may pay high gas fees to persuade validators to accept their transaction ordering rather than rely on the public pool.</p>
+<p>MEV is not always harmful. A DeFi protocol that needs to liquidate a borrower’s collateral quickly during volatile price movements may be willing to pay a high gas fee to ensure the transaction is processed. A strictly first-come, first-served system could create serious inefficiencies in DeFi. Searchers can help address those inefficiencies and assemble more efficient blocks.</p>
+<p>Searchers are not, in themselves, a centralization risk. However, they can enable a major centralization vector when they collude with block builders. At this stage of the protocol, their role is to bundle transactions and pass them to builders further along the process.</p>
+<hr>
+<h3><strong>🏗️ 3. Block builders and validators/proposers</strong></h3>
+<h4><em><strong>Before proposer-builder separation (PBS)</strong></em></h4>
+<p>Before the Merge, miners were responsible for constructing blocks. This gave them the ability to capture value from decentralized exchange arbitrage and liquidations by choosing which mempool transactions to include.</p>
+<p>Over time, searchers and miners began cooperating in an informal market to select transactions that maximized their MEV returns. This raised the fixed costs of mining: large mining pools with the capital to run complex algorithms gained an advantage over smaller operators. This dynamic gave rise to the MEV market. Total MEV extracted on Ethereum over the past two years reached approximately <a href="https://explore.flashbots.net/" target="_blank" rel="noopener noreferrer">$675 million</a>.</p>
+<p>This creates two centralization concerns. First, Ethereum users may wait longer or pay more for transactions. Second, well-funded validators may be better positioned to censor transactions under political pressure.</p>
+<p>Ethereum developers are working on an in-protocol solution called <strong>proposer-builder separation</strong> (PBS). As the name suggests, PBS divides the validator role into two separate roles:</p>
+<ol>
+<li>Proposers: validators that stake 32 ETH and propose blocks.</li>
+<li>Block builders.</li>
+</ol>
+<p>Under PBS, builders compete to assemble ordered transaction lists from searchers. They optimize bundles to maximize their MEV returns, then pass the resulting fee bids to proposers. Proposers are incentivized to choose the most profitable bids when creating blocks for the network.</p>
+<p>PBS is intended to limit proposers’ ability to censor because <strong>the person building a block is not the same person selecting the transactions it contains</strong>. As Vitalik explains in <a href="https://vitalik.ca/general/2021/12/06/endgame.html" target="_blank" rel="noopener noreferrer">“Endgame”</a>, PBS aims to maximize validator decentralization.</p>
+<p>PBS is technically complex and was not expected to be ready for several years—perhaps <a href="https://collective.flashbots.net/t/toward-an-open-research-and-development-process-for-mev-boost/464/2" target="_blank" rel="noopener noreferrer">two to eight years away</a>. In the meantime, interim measures have emerged to address validator centralization.</p>
+<p>Under proof of stake, validators are randomly selected to propose blocks for each slot. This differs from pre-Merge proof of work, where miners competed to solve mathematical puzzles. Once one of Ethereum’s approximately 420,000 validators is randomly selected to propose a block, a separate committee is randomly chosen to attest to its validity. This additional layer of random selection helps limit validator concentration and makes it harder for an attacker to censor or disrupt the network.</p>
+<p>A second interim measure is software from companies such as Flashbots 🤖, which creates a form of PBS. Flashbots built MEV-Geth for proof-of-work Ethereum and MEV-Boost for proof-of-stake Ethereum. Validators can add the software to their consensus clients and run it on their nodes. In effect, they outsource block construction to a specialized builder.</p>
+<p>Validators use Flashbots because it can increase their staking returns. Its software distributes MEV between proposers and builders rather than leaving it to large mining pools and searchers. Flashbots also aims to replace the insider market between searchers and miners with a transparent, open market for price discovery. <a href="https://twitter.com/hasufl/status/1571864292571357184" target="_blank" rel="noopener noreferrer">Hasu reported</a> that MEV-Boost increased post-Merge staking rewards for validators by 135%.</p>
+<p>MEV-Boost is optional: validators can still build blocks themselves using their execution clients.</p>
+<h4><em>In the PBS era</em></h4>
+<p>PBS is designed to reduce the centralizing power of large validators, but it will not eliminate centralization. Even after PBS is implemented, risks will remain, though they may be mitigated. This section reviews several censorship threats and proposed responses.</p>
+<h4><strong>⚠️🛑 Censorship threat #1</strong></h4>
+<p>PBS may also introduce new centralization risks at the builder level. Specialized builders could gain greater power to censor transactions by bidding aggressively for blocks and excluding particular transactions.</p>
+<h4><strong>💡 Solution #1</strong></h4>
+<p>One proposal is a <a href="https://notes.ethereum.org/@fradamt/H1ZqdtrBF" target="_blank" rel="noopener noreferrer">censorship-resistance list (crList)</a>, also known as <a href="https://notes.ethereum.org/@vbuterin/pbs_censorship_resistance" target="_blank" rel="noopener noreferrer">“hybrid PBS”</a>. If builders appear to be censoring transactions, one sign could be that their proposed blocks are not full while eligible transactions remain in the mempool.</p>
+<p>A crList would let proposers require builders to use available block space, <strong>without allowing proposers to dictate the precise order of transactions</strong>. In effect, the proposer tells builders to fill an otherwise empty block or the proposer’s selected transactions will be included.</p>
+<p>If a builder continues censoring and ignores a proposer’s crList, attestors could reject its block. Attestors are randomly selected validators who vote on the head of the canonical chain after a block is proposed. In this way, crLists could help proposers constrain a centralized block-building market without undermining PBS’s goal of decentralizing proposers.</p>
+<h4><strong>💡 Solution #2</strong></h4>
+<p>But what if proposers collude with builders and ask them to exclude transactions? A second proposal, <a href="https://ethresear.ch/t/committee-driven-mev-smoothing/10408" target="_blank" rel="noopener noreferrer">MEV smoothing</a>, seeks to limit proposers’ discretion, just as crLists are intended to constrain builders.</p>
+<p>The idea is for attestors to monitor the block-building market, especially the fee bids attached to blocks, and attest only to the highest-bidding blocks submitted by proposers. If a proposer does not select the most profitable block available, attestors could question whether the proposer is trying to censor.</p>
+<p>MEV smoothing is intended to equalize MEV profits among proposers and create a more efficient market, reducing the incentive to censor selectively.</p>
+<h4><strong>💡 Solution #3</strong></h4>
+<p>Encrypted mempools are a third proposal. While crLists address builders and MEV smoothing targets proposers, encrypted mempools are intended to address both. They encrypt the contents of a transaction, including the sending and receiving addresses, before it enters the mempool; the information is decrypted only once the transaction is on-chain. This can make censorship and MEV techniques such as frontrunning more difficult, potentially reducing the need for private mempools such as Flashbots Protect. Developers in Cosmos, at <a href="https://blockworks.co/flashbots-has-a-new-plan-make-tradfi-look-embarrassing/" target="_blank" rel="noopener noreferrer">Flashbots</a>, and on privacy-focused chains such as Aztec are also experimenting with this technology.</p>
+<h4><strong>💡 Solution #4</strong></h4>
+<p>The fourth and least reliable option is altruistic self-building: proposers choose to build their own blocks rather than outsource that work. Ethereum could continue operating even if a small minority—around 10%—of builders acted altruistically.</p>
+<p>The drawback is that self-building runs counter to economic incentives. Validators use MEV-Boost because it can generate higher fees. For that reason, a culture that values censorship resistance and decentralization remains important.</p>
+<h4><strong>⚠️🛑 Censorship threat #2</strong></h4>
+<p>Ethereum validators must stake 32 ETH in a deposit contract and run two software clients: an execution client, which processes transactions, and a consensus client, which helps reach agreement on new blocks. One current concern is that too many validators use the same execution client, Geth.</p>
+<p>Concentration creates a greater risk of a network outage if a client contains a bug or is attacked. This is not merely theoretical: during the <a href="https://www.youtube.com/watch?v=nhr5nlMNvRQ" target="_blank" rel="noopener noreferrer">2016 Shanghai DOS attack</a>, attackers caused the Geth client to process transactions more slowly. After the Merge, Ethereum requires a supermajority of two-thirds of staked ETH for transaction finality. If a dominant client failed, the network could temporarily stall or even split. No single client should therefore run on more than two-thirds of validator nodes.</p>
+<p>The concentration problem is serious enough that even leading client developers, including <a href="https://medium.com/prysmatic-labs/prysmatic-labs-statement-on-client-diversity-c0e3c2f05671" target="_blank" rel="noopener noreferrer">Prysmatic Labs</a>, have recommended that validators “use their competitors.” A network failure would harm everyone.</p>
+<h4><strong>💡 The solution</strong></h4>
+<p>These risks apply not only to solo stakers but also to centralized node providers such as Infura and Alchemy and decentralized providers such as Pocket Network. Ethereum developers have introduced measures including penalties that reduce the stake of inactive validators, such as the Inactivity Leak Mechanism. The Beacon Chain also has anti-correlation penalties that more heavily penalize validators when many using the same client fail together. These measures encourage client diversity and prompt validators to weigh both technical risks and economic incentives when choosing a client.</p>
+<h4><strong>⚠️🛑 Censorship threat #3</strong></h4>
+<p>Another frequently discussed risk at the validator layer is the concentration of ETH among staking services. Liquid-staking protocols control about 37% of all staked ETH, while centralized exchanges control around 31%. This is a serious concern because an entity holding more than 33% of all ETH could conduct a double-spending attack.</p>
+<h4><strong>💡 The solution</strong></h4>
+<p>There are no easy solutions, but some factors offer reason for optimism. Lido controls a disproportionately large <a href="https://dune.com/queries/991483/1716887" target="_blank" rel="noopener noreferrer">30%</a> of staked ETH, yet it is not a single operator and does not directly control block building. Lido distributes its ETH among <a href="https://operators.lido.fi/" target="_blank" rel="noopener noreferrer">28</a> node operators, who stake it across tens of thousands of nodes. This makes a unilateral attack on the network more difficult.</p>
+<p>Twenty-eight operators may still seem far too few given the importance of Ethereum. One potential technical response to ETH concentration is distributed validator technology (DVT), also known as secret-shared validator technology. The Ethereum Foundation has researched this area since 2019. RockX, an institutional blockchain node provider and one of Lido’s 28 node operators, is leading DVT development.</p>
+<p>DVT is an open-source protocol that distributes node operations across multiple validators rather than assigning them to a single validator. It uses multiparty computation (MPC) to allow several validators to operate a node together using “shared” private keys. No single participant has full access to the key required to sign messages. DVT can also allow validators to stand in for one another if infrastructure fails.</p>
+<p>Although the concentration of ETH in liquid-staking protocols is a serious concern, it is also worth considering what might happen if Lido DAO did not exist. ETH could instead be staked with more politically vulnerable entities such as Coinbase and Kraken, which already hold substantial amounts of ETH. That outcome could be worse than the current situation.</p>
+<hr>
+<h3>🔌 4. Relayers</h3>
+<p>In the MEV-Boost model, relayers act as intermediaries—or “brokers”—between proposers and builders. Anyone can set one up. Relayers are a distinct centralization risk that emerged as part of Flashbots’ effort to address MEV. Understanding the risk requires looking first at why the model uses relayers.</p>
+<p>PBS separates the validator role into proposer and builder to reduce validators’ power to censor. The goal is to avoid a situation where one entity, such as Coinbase or Lido, holds a large share of staked ETH and can decide unilaterally what gets included on-chain.</p>
+<p>For PBS to work, proposers must not know the contents of the blocks they receive from builders. Otherwise, they could select blocks based on which transactions they want on-chain, returning the system to its pre-PBS state.</p>
+<p>Relayers play that role in Flashbots’ MEV-Boost model. Builders submit assembled blocks and fee bids to a relayer. The relayer sends the block to a hidden escrow and reveals only the bid to proposers that have accepted payloads from that relay.</p>
+<p>The block contents are revealed only after a proposer commits to signing the block header and accepting the bid. A proposer seeking to censor Tornado Cash transactions would then have to continue proposing the block, having already committed to it, or risk being slashed for proposing two blocks at once.</p>
+<h4><strong>⚠️🛑 The censorship threat</strong></h4>
+<p>But what if a relayer chooses to censor? That is the centralization risk at the relayer level. At the time of the article, 58% of relayed Ethereum blocks censored Tornado Cash transactions—in other words, they were OFAC-compliant. Flashbots’ relay accounted for 80% of that 58% share.</p>
+<p>Many other validators continued to accept blocks containing Tornado Cash transactions, so this amounted to “soft” censorship: a delay of a few minutes rather than outright exclusion. As long as non-censoring relayers remain available, the effect is more likely to be an inconvenience than what is traditionally understood as censorship. The issue nevertheless prompted widespread concern about censorship on Ethereum in recent months (as discussed in a related analysis of Ethereum censorship).</p>
+<h4><strong>💡 The solution</strong></h4>
+<p>The most direct response is to encourage a wider range of relayers. Validators generally connect to several relays at once. Of the seven relays identified in the article, three—including BloXroute and Manifold—did not censor Tornado Cash transactions. Relays are permissionless, so anyone can launch one; Flashbots has also open-sourced its relay. Because the barriers to creating a non-censoring relay are low, this centralization risk is less severe than it would be at the validator level, where deterring dishonest or misbehaving actors would be much more costly.</p>
+<p>Over the longer term, relayers are expected to be a temporary censorship vector. <a href="https://notes.ethereum.org/@vbuterin/pbs_censorship_resistance" target="_blank" rel="noopener noreferrer">Once PBS is formally built into the protocol</a>, builders will connect directly to proposers and relayers will no longer be needed.</p>
+<hr>
+<h2>In closing</h2>
+<p>The Ethereum MEV supply chain includes multiple potential censorship points, along with measures intended to address them.</p>
+<p>This article covers only soft censorship, which generally delays block inclusion by seconds or minutes.</p>
+<p>The overview is not exhaustive. Other middleware protocols, including oracles, sidechains, and rollups, have their own centralization risks. Hard forms of censorship, such as 51% attacks, and the technical and social measures for addressing them are outside its scope.</p>
+<hr>
+<h3>Further reading</h3>
+<ul>
+<li>David’s “The Ethereum Watershed” on how MEV operates on Ethereum</li>
+<li><a href="https://joncharbonneau.substack.com/p/censorship-wat-do" target="_blank" rel="noopener noreferrer">Jon Charbonneau’s article on addressing Ethereum censorship</a></li>
+</ul>
+
+    </div>
+
+    <aside class="article-disclaimer" aria-label="Disclaimer">
+      <p>Views expressed in “posts” (including articles, podcasts, videos, and social media) are those of the individuals quoted therein and are not necessarily the views of AH Presence Media, L.L.C. (“Presence”) or its respective affiliates. Certain information contained in here has been obtained from third-party sources, including from portfolio companies of funds managed by Presence. While taken from sources believed to be reliable, Presence has not independently verified such information and makes no representations about the enduring accuracy of the information or its appropriateness for a given situation.</p>
+      <p>This content is provided for informational purposes only, and should not be relied upon as legal, business, investment, or tax advice. You should consult your own advisers as to those matters. References to any securities or digital assets are for illustrative purposes only, and do not constitute an investment recommendation or offer to provide investment advisory services.</p>
+      <p>Charts and graphs provided within are for informational purposes solely and should not be relied upon when making any investment decision. Past performance is not indicative of future results. The content speaks only as of the date indicated. Any projections, estimates, forecasts, targets, prospects, and/or opinions expressed in these materials are subject to change without notice and may differ or be contrary to opinions expressed by others.</p>
+    </aside>
+
+    <template data-presence-slot="FOLLOW:START"></template>
+
+    <template data-presence-slot="FOLLOW:END"></template>
+
+  </article>
+
+  <aside class="sidebar article-sidebar" aria-label="Related coverage">
+    <nav class="article-related" aria-labelledby="more-from-presence">
+      <h2 id="more-from-presence">More from Presence</h2>
+      <ul>
+        <li><a href="/articles/2022-12-05_apple-s-app-store-rules-could-undermine-ethereum-66147c7d/">Apple’s App Store Rules Could Undermine Ethereum</a></li>
+        <li><a href="/articles/2023-05-08_why-ethereum-developers-want-to-burn-more-eth-c9c779d4/">Why Ethereum Developers Want to Burn More ETH</a></li>
+        <li><a href="/articles/2023-05-08_why-ethereum-developers-want-to-burn-more-eth-f9e51eea/">Why Ethereum Developers Want to Burn More ETH</a></li>
+      </ul><div class="article-topics"><a href="/topics/ethereum/">Ethereum</a><a href="/topics/software/">Software</a></div>
+    </nav></aside>
+</main>
+
+<footer class="footer">
+  <div class="catalog-wrap footer__inner">
+    <div class="footer__brand">
+      <a class="brand" href="/">
+        <img class="brand__mark" src="/assets/img/presence-logo.webp" width="32" height="32" alt="" loading="lazy" decoding="async">
+        <span class="brand__word">PRESENCE</span>
+      </a>
+      <p>Independent reporting on crypto markets, technology and the companies behind them.</p>
+      <p class="footer__disclosure">Market coverage is for general information. Investment decisions are the reader’s own.</p>
+    </div>
+    <nav aria-label="Footer sections">
+      <ul>
+        <li><a href="/news/">News</a></li>
+        <li><a href="/crypto/">Crypto</a></li>
+        <li><a href="/technology/">Technology</a></li>
+        <li><a href="/companies/">Companies</a></li>
+      </ul>
+    </nav>
+    <nav aria-label="About and contact">
+      <ul>
+        <li><a href="/about/">About Presence</a></li>
+        <li><a href="/contact/">Tips &amp; corrections</a></li>
+        <li><a href="/contact/?reason=advertising#contact-form">Advertise with us</a></li>
+      </ul>
+    </nav>
+    <nav aria-label="Reader resources">
+      <ul>
+        <li><a href="/premium/">Presence Premium</a></li>
+        <li><a href="/search/">Search the archive</a></li>
+        <li><a href="/newsletter/feed.xml">Daily digest RSS</a></li>
+        <li><a href="/mcp/">MCP server</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="catalog-wrap footer__legal">
+    <span>&copy; <span data-year>2026</span> PRESENCE | All Rights Reserved.</span>
+    <nav class="footer__updates" aria-label="Publication updates">
+      <a href="/newsletter/">Newsletter</a>
+    </nav>
+    <nav class="footer__social" aria-label="Follow Presence">
+      <ul>
+        <li>
+          <a href="https://x.com/PresenceWeb3" target="_blank" rel="noopener noreferrer" aria-label="Presence on X" title="X">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+              <path d="M14.234 10.162 22.977 0h-2.072l-7.591 8.824L7.251 0H.258l9.168 13.343L.258 24H2.33l8.016-9.318L16.749 24h6.993zm-2.837 3.299-.929-1.329L3.076 1.56h3.182l5.965 8.532.929 1.329 7.754 11.09h-3.182z"/>
+            </svg>
+          </a>
+        </li>
+        <li>
+          <a href="https://t.me/presencemedia" target="_blank" rel="noopener noreferrer" aria-label="Presence on Telegram" title="Telegram">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+              <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+            </svg>
+          </a>
+        </li>
+        <li>
+          <a href="/feed.xml" aria-label="Presence RSS feed" title="RSS">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true" focusable="false">
+              <circle cx="5" cy="19" r="2" fill="currentColor" stroke="none"/>
+              <path d="M4 11a9 9 0 0 1 9 9M4 4a16 16 0 0 1 16 16"/>
+            </svg>
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </div>
+  <template data-newsletter-invite>
+    <aside class="newsletter-invite" aria-label="Presence newsletter">
+      <p class="newsletter-invite__intro">Get new stories by email.</p>
+      <a class="newsletter-invite__cta" href="/newsletter/#subscribe">Subscribe</a>
+      <button class="newsletter-invite__dismiss" type="button" aria-label="Dismiss newsletter invitation"><span aria-hidden="true">&times;</span></button>
+      <form data-newsletter-subscribe hidden method="post" action="https://api.follow.it/subscription-form/V2w0UFFkM1RLNnc4YjRxR2FId1NSZnJkdWpTQjNHVnlWY0lBdzhJMmtCcytNMmFEaXN5WGR3WkpWUGpaZUpMQWYrcitCTXF1U3p4VGJMU2FMR1lHNDV3VG5tU2RvZUd5VGkxd20wSW5vcVp2MExYZm8vTUtlZzd2REFpV0JDamJ8aUFYRDNXQ0xLd3VXeDhCendaQVhaNDNvZDZIY2ZNd2NWdVBNWW92eTJVaz0=/8">
+        <label for="invite-newsletter-email">Email address</label>
+        <div class="newsletter-form-row">
+          <input type="email" name="email" id="invite-newsletter-email" placeholder="you@example.com" autocomplete="email" maxlength="254" required>
+          <button type="submit" class="btn btn--grad">Subscribe</button>
+        </div>
+        <p>Email delivery by follow.it. Unsubscribe in any email.</p>
+      </form>
+    </aside>
+  </template>
+</footer>
+
+<script src="/assets/js/reading.js?v=44d087d93b1461bc"></script>
+<script src="/assets/js/site.js?v=258f2d6cc51ee4b9"></script>
+</body>
+</html>

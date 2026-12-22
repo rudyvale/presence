@@ -10,7 +10,7 @@
 <link rel="icon" href="/assets/img/presence-icon.png" type="image/png">
 <script src="/assets/js/theme.js?v=6e6d87c6d2ac2486"></script>
 <link rel="stylesheet" href="/assets/css/fonts.css?v=cada80bc581fd7fe">
-<link rel="stylesheet" href="/assets/css/site.css?v=38af5cf964d57785">
+<link rel="stylesheet" href="/assets/css/site.css?v=6f4218097a43988c">
 <template data-presence-slot="SEO:START"></template>
 <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -128,8 +128,12 @@
   </header>
   <section class="project-coverage" aria-labelledby="project-heading">
     <div class="project-tools">
-      <h2 id="project-heading">Related articles <span>2</span></h2>
-
+      <h2 id="project-heading">Related articles <span>8</span></h2>
+      <div class="project-filter">
+        <label class="visually-hidden" for="news-search">Search articles about ApeChain</label>
+        <input type="search" id="news-search" data-news-search autocomplete="off" placeholder="Search these articles">
+        <span class="visually-hidden" data-news-results aria-live="polite"></span>
+      </div>
     </div>
     <div class="news-grid is-filtered" id="news-grid">
         <article class="news-card news-card--crypto news-card--with-image" data-topics="Security Networks Ethereum" data-tags="security networks ethereum">
@@ -148,6 +152,38 @@
             <a class="digest-topic" href="/topics/security/">Security</a><span>4 min read</span>
           </div>
         </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Opening Pokémon Slabs Onchain" data-topics="ApeChain Base Monad NFTs Pokémon cards tokenized collectibles" data-tags="">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-03-12_opening-pokemon-cards-onchain-with-slab-564670c3/" aria-label="Read Opening Pokémon Cards Onchain With Slab">
+            <img src="/assets/img/articles/2026-03-12_opening-pokemon-cards-onchain-with-slab-564670c3/preview-347123c776fb.webp" alt="Opening Pokémon Cards Onchain With Slab" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">EDITORIAL</span>
+            <time class="news-card__date" datetime="2026-03-12">March 12, 2026</time>
+          </div>
+          <h2><a href="/articles/2026-03-12_opening-pokemon-cards-onchain-with-slab-564670c3/">Opening Pokémon Cards Onchain With Slab</a></h2>
+          <p class="news-card__summary">Slab is a new app for trading Pokémon cards on Base, ApeChain, and Monad. Here’s a brief look at how it works.</p>
+          <div class="news-card__foot">
+            <span>Bankless &amp; William Peaster</span>
+            <span>2 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Tool Tip: Opening Pokémon Cards Onchain with Slab" data-topics="Base EVM networks NFTs NostalgiaFi Pokémon cards tokenized collectibles" data-tags="">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-03-12_tool-tip-opening-pokemon-cards-onchain-with-slab-0a4bb574/" aria-label="Read Tool Tip: Opening Pokémon Cards Onchain with Slab">
+            <img src="/assets/img/articles/2026-03-12_tool-tip-opening-pokemon-cards-onchain-with-slab-0a4bb574/preview-347123c776fb.webp" alt="Tool Tip: Opening Pokémon Cards Onchain with Slab" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">ANALYSIS</span>
+            <time class="news-card__date" datetime="2026-03-12">March 12, 2026</time>
+          </div>
+          <h2><a href="/articles/2026-03-12_tool-tip-opening-pokemon-cards-onchain-with-slab-0a4bb574/">Tool Tip: Opening Pokémon Cards Onchain with Slab</a></h2>
+          <p class="news-card__summary">A look at Slab, an app for collecting and trading Pokémon cards on Base, ApeChain, and Monad.</p>
+          <div class="news-card__foot">
+            <span>William M. Peaster</span>
+            <span>2 min read</span>
+          </div>
+        </article>
         <article class="news-card news-card--crypto news-card--with-image" data-source-title="lzRead and Shadow NFTs: A New Interoperability Approach" data-topics="NFTs Blockchain Query Language Crosschain interoperability LayerZero lzRead NFT governance Shadow NFTs" data-tags="nfts">
           <a class="news-card__media" tabindex="-1" href="/articles/2025-03-12_lzread-and-shadow-nfts-a-new-model-for-interoperability-ee9db672/" aria-label="Read lzRead and Shadow NFTs: A New Model for Interoperability">
             <img src="/assets/img/articles/2025-03-12_lzread-and-shadow-nfts-a-new-model-for-interoperability-ee9db672/preview-ec0ea3cae439.webp" alt="lzRead and Shadow NFTs: A New Model for Interoperability" width="1280" height="720" decoding="async" loading="lazy">
@@ -163,6 +199,70 @@
             <span>William M. Peaster</span>
             <span>Editor · Ren Wu</span>
             <a class="digest-topic" href="/topics/nfts/">NFTs</a><span>3 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Shadow NFTs" data-topics="NFTs Blockchain Query Language Crosschain data DAO governance LayerZero lzRead NFT gaming NFT interoperability" data-tags="nfts">
+          <a class="news-card__media" tabindex="-1" href="/articles/2025-03-12_shadow-nfts-a-new-approach-to-nft-interoperability-85a39e10/" aria-label="Read Shadow NFTs: A New Approach to NFT Interoperability">
+            <img src="/assets/img/articles/2025-03-12_shadow-nfts-a-new-approach-to-nft-interoperability-85a39e10/preview-ec0ea3cae439.webp" alt="Shadow NFTs: A New Approach to NFT Interoperability" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">ANALYSIS</span>
+            <time class="news-card__date" datetime="2025-03-12">March 12, 2025</time>
+          </div>
+          <h2><a href="/articles/2025-03-12_shadow-nfts-a-new-approach-to-nft-interoperability-85a39e10/">Shadow NFTs: A New Approach to NFT Interoperability</a></h2>
+          <p class="news-card__summary">Shadow NFTs offer a new way to make NFTs interoperable across chains. Here’s how LayerZero’s lzRead primitive enables the approach.</p>
+          <div class="news-card__foot">
+            <span>Bankless &amp; William M. Peaster</span>
+            <a class="digest-topic" href="/topics/nfts/">NFTs</a><span>3 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Do Appchains Make Sense?" data-topics="ApeChain Appchains Ethereum scaling NFT market rollups Unichain" data-tags="">
+          <a class="news-card__media" tabindex="-1" href="/articles/2024-10-22_when-do-appchains-make-sense-7032fa1c/" aria-label="Read When Do Appchains Make Sense?">
+            <img src="/assets/img/articles/2024-10-22_when-do-appchains-make-sense-7032fa1c/preview-31941044fafd.webp" alt="When Do Appchains Make Sense?" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">ANALYSIS</span>
+            <time class="news-card__date" datetime="2024-10-22">October 22, 2024</time>
+          </div>
+          <h2><a href="/articles/2024-10-22_when-do-appchains-make-sense-7032fa1c/">When Do Appchains Make Sense?</a></h2>
+          <p class="news-card__summary">The crypto community is still discussing Uniswap’s major announcement earlier this month. Could more applications soon launch their own chains?</p>
+          <div class="news-card__foot">
+            <span>Bankless &amp; Jack Inabinet</span>
+            <span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Ask the Crypto Professor" data-topics="crypto hacks Crypto markets crypto regulation Ethereum and Solana Fuel Layer 2" data-tags="">
+          <a class="news-card__media" tabindex="-1" href="/articles/2024-10-21_ask-the-crypto-professor-b77b1ab7/" aria-label="Read Ask the Crypto Professor">
+            <img src="/assets/img/articles/2024-10-21_ask-the-crypto-professor-b77b1ab7/preview-1fd93d8293c7.webp" alt="Ask the Crypto Professor" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">OTHER</span>
+            <time class="news-card__date" datetime="2024-10-21">October 21, 2024</time>
+          </div>
+          <h2><a href="/articles/2024-10-21_ask-the-crypto-professor-b77b1ab7/">Ask the Crypto Professor</a></h2>
+          <p class="news-card__summary">📸 Daily market snapshot: Crypto’s October rally has coincided with increasingly favorable polling numbers for Donald Trump.</p>
+          <div class="news-card__foot">
+            <span>Bankless &amp; William Peaster</span>
+            <span>2 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Are Layer 3s the Future?" data-topics="Ethereum Appchains Blockchain gaming Ethereum scaling Layer 2 Layer 3 rollups" data-tags="ethereum">
+          <a class="news-card__media" tabindex="-1" href="/articles/2024-04-05_are-layer-3s-the-future-of-ethereum-scaling-a1eb4aac/" aria-label="Read Are Layer 3s the Future of Ethereum Scaling?">
+            <img src="/assets/img/articles/2024-04-05_are-layer-3s-the-future-of-ethereum-scaling-a1eb4aac/preview-8144966c4d00.webp" alt="Are Layer 3s the Future of Ethereum Scaling?" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">ANALYSIS</span>
+            <time class="news-card__date" datetime="2024-04-05">April 5, 2024</time>
+          </div>
+          <h2><a href="/articles/2024-04-05_are-layer-3s-the-future-of-ethereum-scaling-a1eb4aac/">Are Layer 3s the Future of Ethereum Scaling?</a></h2>
+          <p class="news-card__summary">Does Ethereum’s growing stack of layers create more complexity, or can L3s open up new possibilities?</p>
+          <div class="news-card__foot">
+            <span>David Christopher</span>
+            <a class="digest-topic" href="/topics/ethereum/">Ethereum</a><span>6 min read</span>
           </div>
         </article>
     </div>
@@ -239,7 +339,7 @@
 </footer>
 
 <script src="/assets/js/search-terms.js?v=be38342d702f579b"></script>
-<script src="/assets/js/site.js?v=78979fa2d6bf5b0a"></script>
+<script src="/assets/js/site.js?v=258f2d6cc51ee4b9"></script>
 <script src="/assets/js/news.js?v=b1c8d110ce274470"></script>
 </body>
 </html>

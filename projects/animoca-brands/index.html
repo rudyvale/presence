@@ -10,7 +10,7 @@
 <link rel="icon" href="/assets/img/presence-icon.png" type="image/png">
 <script src="/assets/js/theme.js?v=6e6d87c6d2ac2486"></script>
 <link rel="stylesheet" href="/assets/css/fonts.css?v=cada80bc581fd7fe">
-<link rel="stylesheet" href="/assets/css/site.css?v=38af5cf964d57785">
+<link rel="stylesheet" href="/assets/css/site.css?v=6f4218097a43988c">
 <template data-presence-slot="SEO:START"></template>
 <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -128,10 +128,46 @@
   </header>
   <section class="project-coverage" aria-labelledby="project-heading">
     <div class="project-tools">
-      <h2 id="project-heading">Related articles <span>5</span></h2>
-
+      <h2 id="project-heading">Related articles <span>8</span></h2>
+      <div class="project-filter">
+        <label class="visually-hidden" for="news-search">Search articles about Animoca Brands</label>
+        <input type="search" id="news-search" data-news-search autocomplete="off" placeholder="Search these articles">
+        <span class="visually-hidden" data-news-results aria-live="polite"></span>
+      </div>
     </div>
     <div class="news-grid is-filtered" id="news-grid">
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Hong Kong Monetary Authority Grants First Batch of Stablecoin Licenses" data-topics="Stablecoins Policy AML/CTF compliance Anchorpoint Financial Fiat-backed stablecoins Hong Kong stablecoin regulation HSBC Stablecoin licenses" data-tags="stablecoins policy">
+          <a class="news-card__media" tabindex="-1" href="/articles/2026-04-10_hong-kong-monetary-authority-issues-first-stablecoin-licenses-dfcbbe7c/" aria-label="Read Hong Kong Monetary Authority Issues First Stablecoin Licenses">
+            <img src="/assets/img/articles/2026-04-10_hong-kong-monetary-authority-issues-first-stablecoin-licenses-dfcbbe7c/preview-a31a6f423404.webp" alt="Hong Kong Monetary Authority Issues First Stablecoin Licenses" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2026-04-10">April 10, 2026</time>
+          </div>
+          <h2><a href="/articles/2026-04-10_hong-kong-monetary-authority-issues-first-stablecoin-licenses-dfcbbe7c/">Hong Kong Monetary Authority Issues First Stablecoin Licenses</a></h2>
+          <p class="news-card__summary">Hong Kong’s central bank has granted its first licenses to HSBC and a Standard Chartered-backed joint venture.</p>
+          <div class="news-card__foot">
+            <span>Jack Inabinet</span>
+            <a class="digest-topic" href="/topics/stablecoins/">Stablecoins</a><span>1 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Nasdaq Warns TON Strategy Over +$550M Crypto Stock Sale" data-topics="Markets crypto company listings Nasdaq PIPE financing shareholder approval TON Strategy Toncoin" data-tags="markets">
+          <a class="news-card__media" tabindex="-1" href="/articles/2025-11-03_nasdaq-warns-ton-strategy-after-558m-crypto-stock-sale-21e08f23/" aria-label="Read Nasdaq Warns TON Strategy After $558M Crypto Stock Sale">
+            <img src="/assets/img/articles/2025-11-03_nasdaq-warns-ton-strategy-after-558m-crypto-stock-sale-21e08f23/preview-cf9d6175a5fc.webp" alt="Nasdaq Warns TON Strategy After $558M Crypto Stock Sale" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">NEWS</span>
+            <time class="news-card__date" datetime="2025-11-03">November 3, 2025</time>
+          </div>
+          <h2><a href="/articles/2025-11-03_nasdaq-warns-ton-strategy-after-558m-crypto-stock-sale-21e08f23/">Nasdaq Warns TON Strategy After $558M Crypto Stock Sale</a></h2>
+          <p class="news-card__summary">Nasdaq has warned TON Strategy after the company raised $558 million in a private stock sale to buy Toncoin without shareholder approval.</p>
+          <div class="news-card__foot">
+            <span>William M. Peaster</span>
+            <a class="digest-topic" href="/topics/markets/">Markets</a><span>2 min read</span>
+          </div>
+        </article>
         <article class="news-card news-card--crypto news-card--with-image" data-source-title="Arthur Hayes Leads $6.9M Raise for BIO Protocol" data-topics="Networks Science artificial intelligence Biotechnology Crypto venture capital Decentralized science seed funding" data-tags="networks science">
           <a class="news-card__media" tabindex="-1" href="/articles/2025-09-17_arthur-hayes-leads-6-9m-seed-raise-for-bio-protocol-05827d1f/" aria-label="Read Arthur Hayes Leads $6.9M Seed Raise for Bio Protocol">
             <img src="/assets/img/articles/2025-09-17_arthur-hayes-leads-6-9m-seed-raise-for-bio-protocol-05827d1f/preview-40251b6e9d90.webp" alt="Arthur Hayes Leads $6.9M Seed Raise for Bio Protocol" width="1280" height="720" decoding="async" loading="lazy">
@@ -197,6 +233,22 @@
           <div class="news-card__foot">
             <span>Yat Siu</span>
             <span>15 min read</span>
+          </div>
+        </article>
+        <article class="news-card news-card--crypto news-card--with-image" data-source-title="Bored Apes + CryptoPunks: the big ideas" data-topics="NFTs Bored Ape Yacht Club CryptoPunks Meebits NFT acquisitions NFT marketplaces Yuga Labs" data-tags="nfts">
+          <a class="news-card__media" tabindex="-1" href="/articles/2022-03-15_bored-apes-and-cryptopunks-what-the-deal-could-mean-13bc9153/" aria-label="Read Bored Apes and CryptoPunks: What the Deal Could Mean">
+            <img src="/assets/img/articles/2022-03-15_bored-apes-and-cryptopunks-what-the-deal-could-mean-13bc9153/preview-79b8a575ba17.webp" alt="Bored Apes and CryptoPunks: What the Deal Could Mean" width="1280" height="720" decoding="async" loading="lazy">
+          </a>
+          <div class="news-card__meta">
+            <span class="news-card__category">Crypto</span>
+            <span class="news-card__type">ANALYSIS</span>
+            <time class="news-card__date" datetime="2022-03-15">March 15, 2022</time>
+          </div>
+          <h2><a href="/articles/2022-03-15_bored-apes-and-cryptopunks-what-the-deal-could-mean-13bc9153/">Bored Apes and CryptoPunks: What the Deal Could Mean</a></h2>
+          <p class="news-card__summary">A look at the largest deal in NFT history—and the questions it raises.</p>
+          <div class="news-card__foot">
+            <span>William M. Peaster</span>
+            <a class="digest-topic" href="/topics/nfts/">NFTs</a><span>4 min read</span>
           </div>
         </article>
         <article class="news-card news-card--crypto news-card--with-image" data-source-title="Axie Infinity Builders Raise $7.5M" data-topics="Axie Infinity NFT gaming play-to-earn Ronin sidechain Series A funding Sky Mavis" data-tags="">
@@ -290,7 +342,7 @@
 </footer>
 
 <script src="/assets/js/search-terms.js?v=be38342d702f579b"></script>
-<script src="/assets/js/site.js?v=78979fa2d6bf5b0a"></script>
+<script src="/assets/js/site.js?v=258f2d6cc51ee4b9"></script>
 <script src="/assets/js/news.js?v=b1c8d110ce274470"></script>
 </body>
 </html>
