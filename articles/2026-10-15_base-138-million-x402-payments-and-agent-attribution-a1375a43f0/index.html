@@ -10,7 +10,7 @@
 <link rel="icon" href="/assets/img/presence-icon.png" type="image/png">
 <script src="/assets/js/theme.js?v=6e6d87c6d2ac2486"></script>
 <link rel="stylesheet" href="/assets/css/fonts.css?v=cada80bc581fd7fe">
-<link rel="stylesheet" href="/assets/css/site.css?v=cd318bbfca0071d7">
+<link rel="stylesheet" href="/assets/css/site.css?v=1678e60aae3a89db">
 <template data-presence-slot="SEO:START"></template>
 <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -69,7 +69,27 @@
         "@id": "https://presence.news/#organization"
       },
       "datePublished": "2026-10-15",
-      "articleSection": "News / Crypto"
+      "articleSection": "News / Crypto",
+      "about": [
+        {
+          "@type": "Thing",
+          "@id": "https://presence.news/projects/base/#project",
+          "name": "Base",
+          "url": "https://presence.news/projects/base/"
+        },
+        {
+          "@type": "Thing",
+          "@id": "https://presence.news/projects/x402/#project",
+          "name": "x402",
+          "url": "https://presence.news/projects/x402/"
+        },
+        {
+          "@type": "Thing",
+          "@id": "https://presence.news/projects/chainalysis/#project",
+          "name": "Chainalysis",
+          "url": "https://presence.news/projects/chainalysis/"
+        }
+      ]
     }
   ]
 }
@@ -112,6 +132,7 @@
   <article class="article--news">
     <span class="article__cat">News / Crypto</span>
     <h1 class="article__title">Base Logs Over 138 Million x402 Payments as Agent Attribution Remains Unclear</h1>
+    <nav class="article-projects" aria-label="Related projects"><a href="/projects/base/"><img class="project-mark" src="/assets/img/projects/base.svg" alt="" width="80" height="80"><span>Base</span></a><a href="/projects/x402/"><span class="project-mark" aria-hidden="true">X</span><span>x402</span></a><a href="/projects/chainalysis/"><span class="project-mark" aria-hidden="true">C</span><span>Chainalysis</span></a></nav>
     <p class="article__meta"><span class="article__byline"><a href="/search/?author=Presence%20Editorial">Presence Editorial</a></span> <span class="article__info"><time datetime="2026-10-15">October 15, 2026</time> <span class="article__duration"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 1 0 18 9 9 0 1 1 0-18M12 7v5l3 2"></path></svg>2 min read</span></span></p>
 
     <figure class="article__hero-media">
@@ -265,6 +286,6 @@
 </footer>
 
 <script src="/assets/js/reading.js?v=44d087d93b1461bc"></script>
-<script src="/assets/js/site.js?v=21b89612e90d0282"></script>
+<script src="/assets/js/site.js?v=95003f9db7ef3c12"></script>
 </body>
 </html>

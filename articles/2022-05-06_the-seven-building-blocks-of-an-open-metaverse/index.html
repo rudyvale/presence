@@ -16,7 +16,7 @@
 <link rel="icon" href="/assets/img/presence-icon.png" type="image/png">
 <script src="/assets/js/theme.js?v=6e6d87c6d2ac2486"></script>
 <link rel="stylesheet" href="/assets/css/fonts.css?v=cada80bc581fd7fe">
-<link rel="stylesheet" href="/assets/css/site.css?v=cd318bbfca0071d7">
+<link rel="stylesheet" href="/assets/css/site.css?v=1678e60aae3a89db">
 <template data-presence-slot="SEO:START"></template>
 <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -89,7 +89,21 @@
           "name": "Future"
         }
       },
-      "articleSection": "Crypto"
+      "articleSection": "Crypto",
+      "about": [
+        {
+          "@type": "Thing",
+          "@id": "https://presence.news/projects/ethereum/#project",
+          "name": "Ethereum",
+          "url": "https://presence.news/projects/ethereum/"
+        },
+        {
+          "@type": "Thing",
+          "@id": "https://presence.news/projects/ens/#project",
+          "name": "Ethereum Name Service",
+          "url": "https://presence.news/projects/ens/"
+        }
+      ]
     }
   ]
 }
@@ -132,6 +146,7 @@
   <article data-previous-urls="/articles/2022-05-06_7-essential-ingredients-of-a-metaverse/">
     <span class="article__cat">Crypto</span>
     <h1 class="article__title">The Seven Building Blocks of an Open Metaverse</h1>
+    <nav class="article-projects" aria-label="Related projects"><a href="/projects/ethereum/"><img class="project-mark" src="/assets/img/projects/ethereum.svg" alt="" width="80" height="80"><span>Ethereum</span></a><a href="/projects/ens/"><img class="project-mark" src="/assets/img/projects/ens.svg" alt="" width="80" height="80"><span>Ethereum Name Service</span></a></nav>
     <p class="article__meta"><span class="article__byline"><a href="#author-1">Liz Harkavy</a> &amp; <a href="#author-2">Eddy Lazzarin</a> &amp; <a href="#author-3">Arianna Simpson</a></span> <span class="article__info"><span class="article__source">From <a href="https://future.com/7-essential-ingredients-of-a-metaverse/" rel="external">Future<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13 13 3M4 3h9v9"></path></svg></a> · <time datetime="2022-05-06">May 6, 2022</time></span> <span class="article__duration"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 1 0 18 9 9 0 1 1 0-18M12 7v5l3 2"></path></svg>10 min read</span></span></p>
 
     <figure class="article__hero-media">
@@ -329,6 +344,6 @@
 </footer>
 
 <script src="/assets/js/reading.js?v=44d087d93b1461bc"></script>
-<script src="/assets/js/site.js?v=21b89612e90d0282"></script>
+<script src="/assets/js/site.js?v=95003f9db7ef3c12"></script>
 </body>
 </html>

@@ -1664,13 +1664,64 @@
     return row;
   };
 
-  const filteredArchiveItems = (terms) => {
+  const projectResults = document.querySelector("[data-search-projects]");
+  const projectIndex = document.getElementById("project-directory")?.content.textContent;
+  const projectKey = value => normalizeSearch(value).replaceAll(" ", "");
+  const projects = new Map();
+  for (const project of JSON.parse(projectIndex || "[]")) {
+    const labels = [project.name, project.ticker, ...project.aliases].filter(Boolean);
+    projects.set(project.slug, { ...project, keys: labels.map(projectKey) });
+  }
+
+  const findProjects = (key) => {
+    if (archiveState.author || !key) return [];
+    const exact = [], partial = [];
+    for (const project of projects.values()) {
+      if (project.keys.includes(key)) exact.push(project);
+      else if (key.length >= 2 && project.keys.some(value => value.startsWith(key))) partial.push(project);
+    }
+    // A ticker such as ETH should lead straight to its project, even if
+    // other names start with the same letters.
+    return (exact.length ? exact : partial).sort((a, b) => b.count - a.count || a.name.localeCompare(b.name));
+  };
+
+  const renderProjects = (matches) => {
+    if (!projectResults) return;
+    projectResults.replaceChildren();
+    for (const project of matches.slice(0, 4)) {
+      const link = appendText(projectResults, "a", "project-hit", "");
+      link.href = `/projects/${project.slug}/`;
+      if (project.initials) {
+        appendText(link, "span", "project-mark", project.initials).setAttribute("aria-hidden", "true");
+      } else {
+        const image = appendText(link, "img", "project-mark", "");
+        image.alt = "";
+        image.src = `/assets/img/projects/${project.slug}.svg`;
+      }
+      const copy = appendText(link, "span", "project-hit__copy", "");
+      const label = appendText(copy, "strong", "", project.name);
+      if (project.ticker && project.ticker !== project.name) {
+        label.append(" ");
+        appendText(label, "span", "project-ticker", project.ticker);
+      }
+      appendText(copy, "small", "", project.kind);
+      appendText(link, "span", "project-hit__count", `${project.count} ${project.count === 1 ? "article" : "articles"}`);
+    }
+    projectResults.parentElement.hidden = !projectResults.childElementCount;
+  };
+
+  const filteredArchiveItems = (terms, matches, key) => {
     const category = archiveState.category;
+    const exactProjects = matches.filter(project => project.keys.includes(key));
+    const projectSlugs = new Set(exactProjects.map(project => project.slug));
+    const isTicker = exactProjects.some(project => projectKey(project.ticker) === key);
     return archiveState.items.filter((item) => {
       const matchesCategory = category === "all" || item.category === category;
       if (!terms.length && category === "all" && !archiveState.author && inEdition.has(item.localUrl)) return false;
       if (archiveState.author) return matchesCategory && byAuthor(item.authors, archiveState.author);
-      return matchesCategory && matchesTerms(item, terms);
+      // Short tickers must not pick up substrings (HYPE in Hypergraph, for example).
+      return matchesCategory && (item.projects.some(slug => projectSlugs.has(slug)) ||
+        (!isTicker && matchesTerms(item, terms)));
     });
   };
 
@@ -1740,6 +1791,9 @@
 
   const renderArchive = ({ append = false, focusNew = false } = {}) => {
     const terms = searchTerms(archiveSearch.value);
+    const key = projectKey(archiveSearch.value);
+    const projectMatches = findProjects(key);
+    if (!append) renderProjects(archiveState.category === "all" ? projectMatches : []);
     if (!append) renderAuthor();
     if (clearSearch) clearSearch.hidden = !archiveSearch.value;
     renderMatchingPages(terms);
@@ -1755,7 +1809,7 @@
         return;
       }
     }
-    const filtered = filteredArchiveItems(terms);
+    const filtered = filteredArchiveItems(terms, projectMatches, key);
     const visible = filtered.slice(0, archiveState.visible);
     const previousCount = append ? archiveRoot.children.length : 0;
     const rows = visible.slice(previousCount).map(makeArchiveRow);
@@ -1769,14 +1823,21 @@
     archiveStatus.replaceChildren(message);
     if (filtered.length) {
       const prefix = visible.length < filtered.length ? `Showing ${visible.length} of ` : "";
-      message.textContent = `${prefix}${filtered.length} ${filtered.length === 1 ? "article" : "articles"}${section}`;
+      const sameCoverage = !prefix && !section && projectMatches.length === 1 &&
+        projectMatches[0].keys.includes(key) && projectMatches[0].count === filtered.length;
+      if (sameCoverage) {
+        message.className = "project-list-label";
+        message.textContent = "Articles";
+      } else {
+        message.textContent = `${prefix}${filtered.length} ${filtered.length === 1 ? "article" : "articles"}${section}`;
+      }
       if (inEdition.size && !terms.length && !archiveState.author && archiveState.category === "all") {
         message.textContent += " beyond today’s front page";
       }
       offerAllSections();
       return;
     }
-    if (pageResults?.childElementCount) {
+    if (pageResults?.childElementCount || projectResults?.childElementCount) {
       archiveStatus.hidden = true;
       return;
     }
@@ -1842,6 +1903,7 @@
 
   const localArchiveItems = publishedStories.map((story) => Object.freeze({
     key: `story:${story.url}`,
+    projects: Array.isArray(story.projects) ? story.projects : [],
     searchText: storySearchText(story),
     title: story.title,
     authors: story.author,

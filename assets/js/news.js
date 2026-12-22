@@ -3,6 +3,7 @@
   const listing = document.querySelector("[data-listing]");
   const articleCategory = listing?.dataset.category;
   const newsPage = listing?.dataset.listing === "news";
+  const projectPage = listing?.dataset.listing === "project";
 
   const redirectLegacyCategory = () => {
     const category = window.location.hash.slice(1).toLowerCase();
@@ -22,7 +23,8 @@
   const empty = document.getElementById("news-empty");
   const search = document.querySelector("[data-news-search]");
   const results = document.querySelector("[data-news-results]");
-  if (!listing || !grid || !empty || !(search instanceof HTMLInputElement)) return;
+  const projectCount = listing?.querySelector("#project-heading span");
+  if (!listing || !grid || !empty || (!projectPage && !(search instanceof HTMLInputElement))) return;
 
   const { normalize, normalizeSearch, searchTerms, matchesTerms, keywordHint, suggestedQuery, saveSearchState } = window.PresenceSearch;
   const digest = newsPage || listing.dataset.listing === "topic";
@@ -42,6 +44,12 @@
     return { element, category, title, authors, url, date, tags, searchText: normalizeSearch([title, summary, authors, category, type, topic, element.dataset.sourceTitle].join(" ")) };
   });
 
+  // Short project lists still support bookmarks and reading progress.
+  if (!search) {
+    window.PresenceReader.syncSaved();
+    window.PresenceReader.showRead(grid);
+    return;
+  }
   // Preserve the server-rendered rows and their image boxes while filtering.
   const groups = Array.from(grid.querySelectorAll(".digest-day"));
   const filterNotice = document.createElement("p");
@@ -231,6 +239,7 @@
     const query = search.value.trim();
     const terms = searchTerms(query);
     const visibleStories = categoryStories.filter((card) => matchesTerms(card, terms));
+    if (projectCount) projectCount.textContent = String(visibleStories.length);
 
     filterNotice.hidden = !newsPage || category === "all";
     if (!filterNotice.hidden) {
@@ -240,7 +249,7 @@
       filterNotice.replaceChildren(category[0].toUpperCase() + category.slice(1) + " news", clear);
     }
 
-    grid.classList.toggle("is-filtered", terms.length > 0);
+    grid.classList.toggle("is-filtered", projectPage || terms.length > 0);
     const visible = new Set(visibleStories);
     for (const card of cards) card.element.hidden = !visible.has(card);
     for (const group of groups) group.hidden = !group.querySelector(".news-card:not([hidden])");

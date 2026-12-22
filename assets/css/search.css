@@ -64,6 +64,11 @@
   color: var(--muted);
 }
 
+@container (width < 10rem) {
+  .search-bar input { font-size: max(16px, .8rem); }
+  .search-bar input::placeholder { font-size: min(1em, 8cqi); }
+}
+
 .search-clear:hover {
   color: var(--text);
 }

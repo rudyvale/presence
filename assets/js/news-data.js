@@ -16,7 +16,11 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2026-12-22_binance-tightens-leverage-caps-on-altcoin-futures-amid-margin-rul-eebca2a1a2/preview-b0694900051a.webp",
     "previewAlt": "A bright crescent emerges above a small figure at dusk.",
     "publishedAt": 1797951631,
-    "searchTopics": "Binance"
+    "searchTopics": "Binance",
+    "projects": [
+      "binance",
+      "hyperliquid"
+    ]
   },
   {
     "category": "crypto",
@@ -35,7 +39,10 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2026-12-22_jpmorgan-secures-first-japanese-client-for-blockchain-deposit-ser-911e7fd342/preview-9ba1789de2a4.webp",
     "previewAlt": "A ribbon of light links two distant towers.",
     "publishedAt": 1797922935,
-    "searchTopics": "Networks"
+    "searchTopics": "Networks",
+    "projects": [
+      "jpmorgan"
+    ]
   },
   {
     "category": "crypto",
@@ -54,7 +61,11 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2026-12-21_slowmist-warns-crypto-stealing-exploits-spread-to-everyday-apps-1e2e44b05d/preview-ec133eb4f52a.webp",
     "previewAlt": "A luminous chip hovers above a patterned field.",
     "publishedAt": 1797866706,
-    "searchTopics": "Security"
+    "searchTopics": "Security",
+    "projects": [
+      "slowmist",
+      "confiant"
+    ]
   },
   {
     "category": "crypto",
@@ -73,7 +84,10 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2026-12-21_ethereum-developers-schedule-key-retirement-proposals-for-hegot-u-bb1e4e57e3/preview-aff7720edd7c.webp",
     "previewAlt": "Bright bodies orbit a sphere on intersecting paths.",
     "publishedAt": 1797836447,
-    "searchTopics": "Ethereum Networks Software"
+    "searchTopics": "Ethereum Networks Software",
+    "projects": [
+      "ethereum"
+    ]
   },
   {
     "category": "crypto",
@@ -111,7 +125,10 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2026-12-20_1password-traces-us-data-leak-to-fake-job-interview-05edaad721/preview-c27c23b8066a.webp",
     "previewAlt": "An illuminated constellation extends from a face in profile.",
     "publishedAt": 1797755397,
-    "searchTopics": "Security"
+    "searchTopics": "Security",
+    "projects": [
+      "1password"
+    ]
   },
   {
     "category": "crypto",
@@ -130,7 +147,12 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2026-12-19_circle-launches-quantum-resistant-key-registry-without-fund-recov-a9c2a98156/preview-0180745043ca.webp",
     "previewAlt": "A lone figure shelters falling luminous droplets under an umbrella.",
     "publishedAt": 1797695511,
-    "searchTopics": "Networks"
+    "searchTopics": "Networks",
+    "projects": [
+      "circle",
+      "ethereum",
+      "arc"
+    ]
   },
   {
     "category": "crypto",
@@ -149,7 +171,11 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2026-12-19_constellation-network-announces-shutdown-of-hypergraph-blockchain-e4aa61fd22/preview-88f29b57e1e7.webp",
     "previewAlt": "Luminous doorways recede into the distance in front of a traveler.",
     "publishedAt": 1797666678,
-    "searchTopics": "Networks"
+    "searchTopics": "Networks",
+    "projects": [
+      "constellation",
+      "base"
+    ]
   },
   {
     "category": "crypto",
@@ -168,7 +194,11 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2026-12-18_scallop-launches-perpetual-trading-beta-on-sui-with-nvidia-and-sp-24f1592380/preview-3d88563960eb.webp",
     "previewAlt": "A small sailboat crosses rolling waves under a luminous sky.",
     "publishedAt": 1797607461,
-    "searchTopics": "Markets Tokenization DeFi Governance"
+    "searchTopics": "Markets Tokenization DeFi Governance",
+    "projects": [
+      "scallop",
+      "sui"
+    ]
   },
   {
     "category": "crypto",
@@ -187,7 +217,11 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2026-12-18_vitalik-buterin-warns-satoshi-s-bitcoin-may-lack-recovery-path-in-386bdbe0a0/preview-8ddde9a3603e.webp",
     "previewAlt": "A figure balances on a tilted beam resting on a sphere.",
     "publishedAt": 1797577281,
-    "searchTopics": "Bitcoin Ethereum"
+    "searchTopics": "Bitcoin Ethereum",
+    "projects": [
+      "bitcoin",
+      "ethereum"
+    ]
   },
   {
     "category": "crypto",
@@ -225,7 +259,10 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2026-12-17_sturne-automates-crypto-payments-and-stablecoin-conversion-for-me-a77c4a341d/preview-8f70ce535b0f.webp",
     "previewAlt": "A strip of paper curls from a checkout terminal as a coin passes through it.",
     "publishedAt": 1797490961,
-    "searchTopics": "Payments Stablecoins Exchanges"
+    "searchTopics": "Payments Stablecoins Exchanges",
+    "projects": [
+      "sturne"
+    ]
   },
   {
     "category": "crypto",
@@ -244,7 +281,10 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2026-12-16_perak-police-discard-1-855-seized-bitcoin-rigs-after-legal-proces-8e0c03aa66/preview-db451ec33cbd.webp",
     "previewAlt": "Two cooling fans on an unplugged mining rig against a sunset.",
     "publishedAt": 1797433302,
-    "searchTopics": "Bitcoin"
+    "searchTopics": "Bitcoin",
+    "projects": [
+      "bitcoin"
+    ]
   },
   {
     "category": "crypto",
@@ -263,7 +303,10 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2026-12-16_polygon-chain-scales-capacity-and-launches-fast-confirmations-2d8c66be9b/preview-f00704e31c3c.webp",
     "previewAlt": "A folded paper plane leaves trails of light over a dark mountain range.",
     "publishedAt": 1797404663,
-    "searchTopics": "Payments Stablecoins"
+    "searchTopics": "Payments Stablecoins",
+    "projects": [
+      "polygon"
+    ]
   },
   {
     "category": "crypto",
@@ -301,7 +344,10 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2026-12-15_ethereum-launches-hegot-devnet-to-test-quantum-resistant-security-e3b75f6606/preview-652880602348.webp",
     "previewAlt": "A suspended padlock sits at the center of three intersecting orbital rings.",
     "publishedAt": 1797318112,
-    "searchTopics": "Ethereum Security Networks"
+    "searchTopics": "Ethereum Security Networks",
+    "projects": [
+      "ethereum"
+    ]
   },
   {
     "category": "crypto",
@@ -320,7 +366,11 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2026-12-14_coinbase-delists-mog-coin-amid-listing-standards-review-8698f26061/preview-870ad928339d.webp",
     "previewAlt": "An oversized eye watches a field of shifting parallel stripes.",
     "publishedAt": 1797261438,
-    "searchTopics": "Coinbase Exchanges"
+    "searchTopics": "Coinbase Exchanges",
+    "projects": [
+      "coinbase",
+      "mog-coin"
+    ]
   },
   {
     "category": "crypto",
@@ -339,7 +389,10 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2026-12-14_binance-pay-launches-qr-code-payments-for-tourists-in-indonesia-5d8462d6ef/preview-04dd3c8241fb.webp",
     "previewAlt": "A phone scans a payment code above the rooftops at sunset.",
     "publishedAt": 1797252421,
-    "searchTopics": "Binance Payments"
+    "searchTopics": "Binance Payments",
+    "projects": [
+      "binance"
+    ]
   },
   {
     "category": "crypto",
@@ -358,7 +411,13 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2026-12-13_yu-xian-criticizes-ledger-over-shen-yu-s-recovery-of-37-2-million-bbc6ba1146/preview-262497d832da.webp",
     "previewAlt": "A pool of light falls across an open vault door.",
     "publishedAt": 1797178744,
-    "searchTopics": "Security"
+    "searchTopics": "Security",
+    "projects": [
+      "ledger",
+      "slowmist",
+      "bitcoin",
+      "kaspa"
+    ]
   },
   {
     "category": "crypto",
@@ -377,7 +436,10 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2026-12-13_bitcoin-dips-below-47k-as-fed-hikes-rates-and-sec-proposes-custod-d2de33966a/preview-c3aec454af32.webp",
     "previewAlt": "A red sphere slips through a crack between two opposing cliffs.",
     "publishedAt": 1797145231,
-    "searchTopics": "Bitcoin Policy"
+    "searchTopics": "Bitcoin Policy",
+    "projects": [
+      "bitcoin"
+    ]
   },
   {
     "category": "crypto",
@@ -396,7 +458,11 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2026-12-12_tangem-executes-first-quantum-safe-ethereum-transfer-without-bloc-2c633f0587/preview-dd5e5e940049.webp",
     "previewAlt": "A figure crosses a narrow bridge between two steep cliffs.",
     "publishedAt": 1797088551,
-    "searchTopics": "Ethereum Networks"
+    "searchTopics": "Ethereum Networks",
+    "projects": [
+      "tangem",
+      "ethereum"
+    ]
   },
   {
     "category": "crypto",
@@ -415,7 +481,10 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2026-12-12_figure-technology-solutions-launches-first-aaa-rated-on-chain-bon-5ba30515fd/preview-c80927e8412e.webp",
     "previewAlt": "An embossed seal with two long ribbons fastens a pair of bond certificates.",
     "publishedAt": 1797058907,
-    "searchTopics": "Tokenization"
+    "searchTopics": "Tokenization",
+    "projects": [
+      "figure"
+    ]
   },
   {
     "category": "crypto",
@@ -434,7 +503,10 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2026-12-11_bnb-chain-resets-devnet-3-ahead-of-new-layer-1-rollout-35900583c1/preview-70cbc10e2b9b.webp",
     "previewAlt": "A luminous chip hovers above a patterned field.",
     "publishedAt": 1797001243,
-    "searchTopics": "BNB Chain Networks"
+    "searchTopics": "BNB Chain Networks",
+    "projects": [
+      "bnb-chain"
+    ]
   },
   {
     "category": "crypto",
@@ -453,7 +525,11 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2026-12-11_remixpoint-authorizes-500-million-bitcoin-buy-amid-lending-strate-89750c6f2f/preview-94694e65782c.webp",
     "previewAlt": "A figure climbs a staircase of coins against the setting sun.",
     "publishedAt": 1796972436,
-    "searchTopics": "Bitcoin Remixpoint"
+    "searchTopics": "Bitcoin Remixpoint",
+    "projects": [
+      "remixpoint",
+      "bitcoin"
+    ]
   },
   {
     "category": "crypto",
@@ -491,7 +567,10 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2026-12-10_sui-mainnet-activates-quantum-resistant-signatures-without-fund-m-ace6ee2d42/preview-ae4a054070d7.webp",
     "previewAlt": "A fountain pen draws a glowing signature below a crescent of light.",
     "publishedAt": 1796886094,
-    "searchTopics": "Networks"
+    "searchTopics": "Networks",
+    "projects": [
+      "sui"
+    ]
   },
   {
     "category": "crypto",
@@ -510,7 +589,11 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2026-12-09_tether-to-invest-in-ethena-labs-for-stablecoin-expansion-7e4250748e/preview-0fbb20594c01.webp",
     "previewAlt": "A bright seed floats between two outstretched hands.",
     "publishedAt": 1796828425,
-    "searchTopics": "Tether Stablecoins DeFi Governance"
+    "searchTopics": "Tether Stablecoins DeFi Governance",
+    "projects": [
+      "tether",
+      "ethena"
+    ]
   },
   {
     "category": "crypto",
@@ -529,7 +612,11 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2026-12-09_argentine-trader-demands-refund-after-crypto-exchange-liquidates-60c425df7a/preview-b17fafcf8590.webp",
     "previewAlt": "A figure looks at a coin circled by a return arrow.",
     "publishedAt": 1796799603,
-    "searchTopics": "Payments Exchanges Markets Bitcoin Tether Stablecoins"
+    "searchTopics": "Payments Exchanges Markets Bitcoin Tether Stablecoins",
+    "projects": [
+      "lbank",
+      "bitcoin"
+    ]
   },
   {
     "category": "crypto",
@@ -548,7 +635,11 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2026-12-08_remixpoint-shifts-strategy-bitcoin-sales-opened-warrants-rejected-66e45c74ec/preview-6c1377612f1a.webp",
     "previewAlt": "A traveler at a fork in the road faces two paths that lead to different suns.",
     "publishedAt": 1796744506,
-    "searchTopics": "Bitcoin Remixpoint"
+    "searchTopics": "Bitcoin Remixpoint",
+    "projects": [
+      "remixpoint",
+      "bitcoin"
+    ]
   },
   {
     "category": "crypto",
@@ -567,7 +658,12 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2026-12-08_docsend-phishing-campaign-targets-ledger-and-trezor-users-c9814c7d61/preview-a39433d08dc5.webp",
     "previewAlt": "A wide-eyed figure studies a glowing phone.",
     "publishedAt": 1796713279,
-    "searchTopics": "Security"
+    "searchTopics": "Security",
+    "projects": [
+      "ledger",
+      "trezor",
+      "slowmist"
+    ]
   },
   {
     "category": "crypto",
@@ -586,7 +682,11 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2026-12-07_bitmine-approaches-5-ethereum-supply-target-amid-market-volatilit-dccc55056d/preview-d348b5f3d6f5.webp",
     "previewAlt": "A beam of light rises from a series of stepped towers.",
     "publishedAt": 1796657165,
-    "searchTopics": "Ethereum Markets"
+    "searchTopics": "Ethereum Markets",
+    "projects": [
+      "bitmine",
+      "ethereum"
+    ]
   },
   {
     "category": "crypto",
@@ -605,7 +705,11 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2026-12-07_wall-street-crypto-assets-face-massive-paper-losses-amid-security-74176e67cc/preview-ef78698c801b.webp",
     "previewAlt": "A crack divides a luminous sphere into two halves.",
     "publishedAt": 1796626979,
-    "searchTopics": "Security Bitcoin"
+    "searchTopics": "Security Bitcoin",
+    "projects": [
+      "bitcoin",
+      "grayscale"
+    ]
   },
   {
     "category": "crypto",
@@ -624,7 +728,11 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2026-12-06_bitcoin-cash-out-rankings-wyoming-tops-index-as-california-lags-0e827a3478/preview-673e35c4cfe8.webp",
     "previewAlt": "A traveler stands at the opening between tall geometric walls.",
     "publishedAt": 1796569281,
-    "searchTopics": "Bitcoin Policy"
+    "searchTopics": "Bitcoin Policy",
+    "projects": [
+      "bitcoin",
+      "arch-lending"
+    ]
   },
   {
     "category": "crypto",
@@ -643,7 +751,11 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2026-12-06_quantum-fears-shake-crypto-markets-more-than-banks-41eb8bf767/preview-ef9886791c52.webp",
     "previewAlt": "A bright crescent emerges above a small figure at dusk.",
     "publishedAt": 1796540472,
-    "searchTopics": "Markets Bitcoin Security"
+    "searchTopics": "Markets Bitcoin Security",
+    "projects": [
+      "bitcoin",
+      "ledn"
+    ]
   },
   {
     "category": "crypto",
@@ -662,7 +774,10 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2026-12-05_mark-cuban-trims-crypto-stakes-amid-utility-critique-0cce69b0cf/preview-6c322e6c3e82.webp",
     "previewAlt": "An hourglass releases a thin stream of light.",
     "publishedAt": 1796482998,
-    "searchTopics": "Markets"
+    "searchTopics": "Markets",
+    "projects": [
+      "bitcoin"
+    ]
   },
   {
     "category": "crypto",
@@ -681,7 +796,12 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2026-12-05_maverick-protocol-hit-by-suspected-180k-exploit-across-ethereum-a-7407e8a966/preview-ec9026a37479.webp",
     "previewAlt": "A floating mask hangs in front of a faceless silhouette.",
     "publishedAt": 1796454136,
-    "searchTopics": "Ethereum BNB Chain Security Networks DeFi Governance"
+    "searchTopics": "Ethereum BNB Chain Security Networks DeFi Governance",
+    "projects": [
+      "maverick",
+      "ethereum",
+      "bnb-chain"
+    ]
   },
   {
     "category": "crypto",
@@ -700,7 +820,12 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2026-12-04_polygon-labs-integrates-base-network-into-open-money-stack-for-cr-9237798a5e/preview-988ddcc40377.webp",
     "previewAlt": "Two suspended spans connect opposite shores as a bright coin crosses the water.",
     "publishedAt": 1796396491,
-    "searchTopics": "Payments Networks Coinbase Stablecoins"
+    "searchTopics": "Payments Networks Coinbase Stablecoins",
+    "projects": [
+      "polygon",
+      "base",
+      "circle"
+    ]
   },
   {
     "category": "crypto",
@@ -719,7 +844,12 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2026-12-04_openai-halts-crypto-research-amid-quantum-threat-fears-abc44633bc/preview-97252a1c43a9.webp",
     "previewAlt": "A researcher faces a glowing atom held still between two vertical bars.",
     "publishedAt": 1796367651,
-    "searchTopics": "OpenAI Bitcoin Ethereum Security AI"
+    "searchTopics": "OpenAI Bitcoin Ethereum Security AI",
+    "projects": [
+      "openai",
+      "bitcoin",
+      "anthropic"
+    ]
   },
   {
     "category": "crypto",
@@ -738,7 +868,11 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2026-12-03_apechain-network-halted-following-massive-yield-mechanism-exploit-eb612d11a2/preview-3b0eae0775a0.webp",
     "previewAlt": "An illuminated sphere waits at a barrier between massive pillars.",
     "publishedAt": 1796310166,
-    "searchTopics": "Security Networks Ethereum"
+    "searchTopics": "Security Networks Ethereum",
+    "projects": [
+      "apechain",
+      "ethereum"
+    ]
   },
   {
     "category": "crypto",
@@ -776,7 +910,11 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2026-12-02_binance-lists-monad-with-marketing-fund-and-seed-tag-restrictions-da66596e29/preview-5dc26217ee18.webp",
     "previewAlt": "A green shoot unfurls between colorful hills.",
     "publishedAt": 1796223636,
-    "searchTopics": "Binance Exchanges"
+    "searchTopics": "Binance Exchanges",
+    "projects": [
+      "binance",
+      "monad"
+    ]
   },
   {
     "category": "crypto",
@@ -814,7 +952,12 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2026-12-01_sberbank-launches-regulated-crypto-pilot-in-russia-173f9c6b97/preview-14604467faf1.webp",
     "previewAlt": "Luminous doorways recede into the distance in front of a traveler.",
     "publishedAt": 1796137296,
-    "searchTopics": "Policy Bitcoin Ethereum Exchanges"
+    "searchTopics": "Policy Bitcoin Ethereum Exchanges",
+    "projects": [
+      "sberbank",
+      "bitcoin",
+      "ethereum"
+    ]
   },
   {
     "category": "crypto",
@@ -833,7 +976,10 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2026-12-01_bitcoin-traders-seek-stability-above-62-200-amid-record-etf-outfl-3aeca330c3/preview-a34911d3ae94.webp",
     "previewAlt": "A figure balances on a tilted beam resting on a sphere.",
     "publishedAt": 1796108485,
-    "searchTopics": "Bitcoin Markets"
+    "searchTopics": "Bitcoin Markets",
+    "projects": [
+      "bitcoin"
+    ]
   },
   {
     "category": "crypto",
@@ -852,7 +998,11 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2026-11-30_hyperliquid-rally-etf-inclusion-and-buybacks-drive-price-surge-17660dabcb/preview-efb56bdfc9ad.webp",
     "previewAlt": "A lone figure climbs a suspended staircase toward a bright sun.",
     "publishedAt": 1796050829,
-    "searchTopics": "DeFi Markets"
+    "searchTopics": "DeFi Markets",
+    "projects": [
+      "hyperliquid",
+      "franklin-templeton"
+    ]
   },
   {
     "category": "crypto",
@@ -871,7 +1021,12 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2026-11-30_atoshi-bridge-drained-of-201m-tokens-following-developer-phishing-18675c267b/preview-a1a73c43e196.webp",
     "previewAlt": "A red sphere slips through a crack between two opposing cliffs.",
     "publishedAt": 1796022175,
-    "searchTopics": "Security Software"
+    "searchTopics": "Security Software",
+    "projects": [
+      "atoshi",
+      "blockaid",
+      "ethereum"
+    ]
   },
   {
     "category": "crypto",
@@ -890,7 +1045,12 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2026-11-29_tether-increases-bitdeer-stake-amid-revenue-surge-and-share-price-34bfcadfd8/preview-6534fc559906.webp",
     "previewAlt": "A ribbon of light links two distant towers.",
     "publishedAt": 1795964518,
-    "searchTopics": "Tether Markets"
+    "searchTopics": "Tether Markets",
+    "projects": [
+      "tether",
+      "bitdeer",
+      "bitcoin"
+    ]
   },
   {
     "category": "crypto",
@@ -928,7 +1088,12 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2026-11-28_bitcoin-etfs-hit-record-outflows-as-borrowers-slash-debt-6cad785c4f/preview-504f49656f21.webp",
     "previewAlt": "An hourglass releases a thin stream of light.",
     "publishedAt": 1795878193,
-    "searchTopics": "Bitcoin Markets"
+    "searchTopics": "Bitcoin Markets",
+    "projects": [
+      "bitcoin",
+      "ethereum",
+      "aave"
+    ]
   },
   {
     "category": "crypto",
@@ -947,7 +1112,11 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2026-11-28_bitcoin-recovery-threatened-by-stablecoin-liquidity-drop-3fb2186b31/preview-2e7c799d984b.webp",
     "previewAlt": "A small sailboat crosses rolling waves under a luminous sky.",
     "publishedAt": 1795849352,
-    "searchTopics": "Bitcoin Stablecoins"
+    "searchTopics": "Bitcoin Stablecoins",
+    "projects": [
+      "bitcoin",
+      "tether"
+    ]
   },
   {
     "category": "crypto",
@@ -966,7 +1135,10 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2026-11-27_binance-recruits-capital-markets-experts-for-on-chain-ipo-expansi-1790b6a3e1/preview-58e67dff6033.webp",
     "previewAlt": "Three silhouettes in contrasting colors look in the same direction.",
     "publishedAt": 1795815128,
-    "searchTopics": "Binance Markets Tokenization"
+    "searchTopics": "Binance Markets Tokenization",
+    "projects": [
+      "binance"
+    ]
   },
   {
     "category": "crypto",
@@ -985,7 +1157,10 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2026-11-27_binance-restarts-withdrawals-following-6-34-billion-hack-f8cd342589/preview-93c2e505c31f.webp",
     "previewAlt": "A pool of light falls across an open vault door.",
     "publishedAt": 1795808861,
-    "searchTopics": "Binance Security"
+    "searchTopics": "Binance Security",
+    "projects": [
+      "binance"
+    ]
   },
   {
     "category": "crypto",
@@ -1004,7 +1179,11 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2026-11-24_0g-foundation-faces-disclosure-scrutiny-after-upbit-warning-9c8dbaaa22/preview-32e1d91f1445.webp",
     "previewAlt": "A large lens reveals a small figure on the horizon.",
     "publishedAt": 1795532538,
-    "searchTopics": "Exchanges"
+    "searchTopics": "Exchanges",
+    "projects": [
+      "zero-gravity",
+      "upbit"
+    ]
   },
   {
     "category": "crypto",
@@ -1023,7 +1202,11 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2026-11-24_crypto-wallets-drained-trezor-and-exodus-victims-report-600k-thef-7115e3dfad/preview-a941812ce924.webp",
     "previewAlt": "A dandelion scatters luminous seeds across the sky.",
     "publishedAt": 1795503677,
-    "searchTopics": "Security"
+    "searchTopics": "Security",
+    "projects": [
+      "trezor",
+      "exodus"
+    ]
   },
   {
     "category": "crypto",
@@ -1042,7 +1225,10 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2026-11-23_clapp-crypto-card-enables-direct-stablecoin-spending-b9a4be6545/preview-bd7e94df333c.webp",
     "previewAlt": "A glowing card is offered by a stylized hand.",
     "publishedAt": 1795447088,
-    "searchTopics": "Payments Stablecoins Tether"
+    "searchTopics": "Payments Stablecoins Tether",
+    "projects": [
+      "clapp"
+    ]
   },
   {
     "category": "crypto",
@@ -1061,7 +1247,10 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2026-11-23_ecb-opens-appia-initiative-for-tokenized-deposit-and-securities-t-7b28fe0bbe/preview-dac804248eeb.webp",
     "previewAlt": "A figure crosses a narrow bridge between two steep cliffs.",
     "publishedAt": 1795417348,
-    "searchTopics": "Tokenization"
+    "searchTopics": "Tokenization",
+    "projects": [
+      "appia"
+    ]
   },
   {
     "category": "crypto",
@@ -1080,7 +1269,10 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2026-11-22_moldyroost-campaign-exploits-iphones-to-steal-crypto-wallets-acro-748ce36ee4/preview-3166cd376ff2.webp",
     "previewAlt": "Light pours through a giant keyhole in front of a small figure.",
     "publishedAt": 1795364531,
-    "searchTopics": "Security"
+    "searchTopics": "Security",
+    "projects": [
+      "confiant"
+    ]
   },
   {
     "category": "crypto",
@@ -1099,7 +1291,12 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2026-11-22_ethereum-surges-as-nft-market-hits-33m-weekly-high-c059ac5a33/preview-24beedeb32ab.webp",
     "previewAlt": "A dandelion scatters luminous seeds across the sky.",
     "publishedAt": 1795330914,
-    "searchTopics": "Ethereum NFTs Markets Bitcoin"
+    "searchTopics": "Ethereum NFTs Markets Bitcoin",
+    "projects": [
+      "ethereum",
+      "bitcoin",
+      "polygon"
+    ]
   },
   {
     "category": "crypto",
@@ -1137,7 +1334,10 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2026-11-21_solana-retreats-amid-etf-inflow-reversal-8443798358/preview-381ae49fe191.webp",
     "previewAlt": "A silhouette and its reflection meet over the surface of the water.",
     "publishedAt": 1795244592,
-    "searchTopics": "Solana Markets"
+    "searchTopics": "Solana Markets",
+    "projects": [
+      "solana"
+    ]
   },
   {
     "category": "crypto",
@@ -1156,7 +1356,11 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2026-11-20_deribit-restarts-trading-following-scheduled-patch-and-market-dis-b4e4472b3a/preview-a20f1b78b81c.webp",
     "previewAlt": "A luminous chip hovers above a patterned field.",
     "publishedAt": 1795201007,
-    "searchTopics": "Exchanges Markets Security"
+    "searchTopics": "Exchanges Markets Security",
+    "projects": [
+      "deribit",
+      "coinbase"
+    ]
   },
   {
     "category": "crypto",
@@ -1175,7 +1379,12 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2026-11-20_solana-tokenized-equities-surge-past-1-billion-mark-amid-institut-8fdee36847/preview-f8265e24dbcc.webp",
     "previewAlt": "A beam of light rises from a series of stepped towers.",
     "publishedAt": 1795158093,
-    "searchTopics": "Solana Tokenization Securitize"
+    "searchTopics": "Solana Tokenization Securitize",
+    "projects": [
+      "solana",
+      "ondo",
+      "securitize"
+    ]
   },
   {
     "category": "crypto",
@@ -1213,7 +1422,11 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2026-11-19_stablecoin-reserves-plummet-16-billion-amid-bitcoin-slump-c290609a62/preview-9249c26405bc.webp",
     "previewAlt": "A red sphere slips through a crack between two opposing cliffs.",
     "publishedAt": 1795071742,
-    "searchTopics": "Bitcoin Stablecoins"
+    "searchTopics": "Bitcoin Stablecoins",
+    "projects": [
+      "bitcoin",
+      "hyperliquid"
+    ]
   },
   {
     "category": "crypto",
@@ -1232,7 +1445,11 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2026-11-18_coinbase-unveils-chatgpt-trading-plugin-with-mandatory-user-appro-a8f2fcd0b0/preview-609fb5ca86bd.webp",
     "previewAlt": "An illuminated constellation extends from a face in profile.",
     "publishedAt": 1795014062,
-    "searchTopics": "Coinbase OpenAI AI Markets"
+    "searchTopics": "Coinbase OpenAI AI Markets",
+    "projects": [
+      "coinbase",
+      "openai"
+    ]
   },
   {
     "category": "crypto",
@@ -1251,7 +1468,10 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2026-11-18_monero-fcmp-upgrade-passes-zksecurity-audit-with-no-critical-flaw-436b36f7f2/preview-8fd244c5392e.webp",
     "previewAlt": "A pool of light falls across an open vault door.",
     "publishedAt": 1794985229,
-    "searchTopics": "Monero Networks Security"
+    "searchTopics": "Monero Networks Security",
+    "projects": [
+      "monero"
+    ]
   },
   {
     "category": "crypto",
@@ -1270,7 +1490,14 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2026-11-17_intesa-sanpaolo-shifts-crypto-strategy-boosting-xrp-and-solana-wh-26fd855619/preview-016658548682.webp",
     "previewAlt": "Colored spheres roll along parallel tracks, changing direction as they fall.",
     "publishedAt": 1794927777,
-    "searchTopics": "Bitcoin Solana XRP Ethereum"
+    "searchTopics": "Bitcoin Solana XRP Ethereum",
+    "projects": [
+      "intesa-sanpaolo",
+      "xrp-ledger",
+      "solana",
+      "bitcoin",
+      "hyperliquid"
+    ]
   },
   {
     "category": "crypto",
@@ -1289,7 +1516,11 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2026-11-17_solmate-unveils-ai-gpu-service-on-solana-amid-corporate-restructu-6a80316ceb/preview-c72ef3154a10.webp",
     "previewAlt": "A luminous chip hovers above a patterned field.",
     "publishedAt": 1794898922,
-    "searchTopics": "Solana AI Stablecoins"
+    "searchTopics": "Solana AI Stablecoins",
+    "projects": [
+      "solmate",
+      "solana"
+    ]
   },
   {
     "category": "crypto",
@@ -1327,7 +1558,10 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2026-11-16_ethereum-draft-introduces-shared-payment-model-for-batch-proofs-a506ff16c1/preview-966eed4294df.webp",
     "previewAlt": "Glowing transparent layers stack above a dark landscape.",
     "publishedAt": 1794812419,
-    "searchTopics": "Ethereum Payments"
+    "searchTopics": "Ethereum Payments",
+    "projects": [
+      "ethereum"
+    ]
   },
   {
     "category": "crypto",
@@ -1346,7 +1580,12 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2026-11-15_house-oversight-committee-pushes-for-ban-on-official-prediction-m-8f47cbb730/preview-7e1910e73a48.webp",
     "previewAlt": "Light falls between the pillars of a monumental building.",
     "publishedAt": 1794754925,
-    "searchTopics": "Prediction markets Markets Policy"
+    "searchTopics": "Prediction markets Markets Policy",
+    "projects": [
+      "kalshi",
+      "polymarket",
+      "hyperliquid"
+    ]
   },
   {
     "category": "crypto",
@@ -1365,7 +1604,14 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2026-11-15_crypto-etfs-face-1-53-billion-weekly-exodus-as-bitcoin-drains-lea-196f4f49e8/preview-4a6362874ad8.webp",
     "previewAlt": "An hourglass releases a thin stream of light.",
     "publishedAt": 1794726113,
-    "searchTopics": "Bitcoin Markets Ethereum Solana DeFi"
+    "searchTopics": "Bitcoin Markets Ethereum Solana DeFi",
+    "projects": [
+      "bitcoin",
+      "ethereum",
+      "solana",
+      "hyperliquid",
+      "zcash"
+    ]
   },
   {
     "category": "crypto",
@@ -1384,7 +1630,10 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2026-11-14_monero-miners-target-exposed-sql-servers-via-weak-credentials-5feb92dcd8/preview-a03094981fdb.webp",
     "previewAlt": "Light pours through a giant keyhole in front of a small figure.",
     "publishedAt": 1794668432,
-    "searchTopics": "Monero"
+    "searchTopics": "Monero",
+    "projects": [
+      "monero"
+    ]
   },
   {
     "category": "crypto",
@@ -1422,7 +1671,13 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2026-11-13_jane-street-swaps-bitcoin-etfs-as-holdings-surge-9557fa6b6a/preview-fbcff26aa934.webp",
     "previewAlt": "Colored spheres roll along parallel tracks, changing direction as they fall.",
     "publishedAt": 1794582139,
-    "searchTopics": "Bitcoin Markets BlackRock"
+    "searchTopics": "Bitcoin Markets BlackRock",
+    "projects": [
+      "jane-street",
+      "bitcoin",
+      "blackrock",
+      "fidelity"
+    ]
   },
   {
     "category": "crypto",
@@ -1441,7 +1696,12 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2026-11-13_securitize-and-ethena-launch-100m-liquidity-bridge-for-blackrock-a2df0819c8/preview-7eba73a448d9.webp",
     "previewAlt": "A figure crosses a narrow bridge between two steep cliffs.",
     "publishedAt": 1794553304,
-    "searchTopics": "BlackRock Securitize Stablecoins"
+    "searchTopics": "BlackRock Securitize Stablecoins",
+    "projects": [
+      "securitize",
+      "ethena",
+      "blackrock"
+    ]
   },
   {
     "category": "crypto",
@@ -1460,7 +1720,11 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2026-11-12_israel-discount-bank-launches-crypto-trading-ahead-of-rivals-ca4c410a8c/preview-119b0267ea72.webp",
     "previewAlt": "Light falls between the pillars of a monumental building.",
     "publishedAt": 1794495649,
-    "searchTopics": "Markets Bitcoin Ethereum Policy"
+    "searchTopics": "Markets Bitcoin Ethereum Policy",
+    "projects": [
+      "bitcoin",
+      "ethereum"
+    ]
   },
   {
     "category": "crypto",
@@ -1479,7 +1743,10 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2026-11-12_binance-executive-yi-he-promises-legal-shield-for-women-targeted-d7732bd5c5/preview-fe1f331cde42.webp",
     "previewAlt": "A lone figure shelters falling luminous droplets under an umbrella.",
     "publishedAt": 1794466973,
-    "searchTopics": "Binance"
+    "searchTopics": "Binance",
+    "projects": [
+      "binance"
+    ]
   },
   {
     "category": "crypto",
@@ -1517,7 +1784,10 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2026-11-11_crypto-debit-cards-leave-brands-exposed-to-upstream-failures-a6be3eee04/preview-ef977371ad32.webp",
     "previewAlt": "A glowing card is offered by a stylized hand.",
     "publishedAt": 1794380487,
-    "searchTopics": "Payments Security"
+    "searchTopics": "Payments Security",
+    "projects": [
+      "rain"
+    ]
   },
   {
     "category": "crypto",
@@ -1536,7 +1806,12 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2026-11-10_memecoin-laundering-and-frozen-assets-in-the-binance-hack-2e751374e9/preview-1f8ae4ee9ab1.webp",
     "previewAlt": "A pool of light falls across an open vault door.",
     "publishedAt": 1794322823,
-    "searchTopics": "Binance Security"
+    "searchTopics": "Binance Security",
+    "projects": [
+      "binance",
+      "elliptic",
+      "near"
+    ]
   },
   {
     "category": "crypto",
@@ -1555,7 +1830,11 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2026-11-10_tron-hits-413-million-accounts-amid-mixed-defi-performance-58641e5f0d/preview-d73eecfb69f7.webp",
     "previewAlt": "A web of illuminated spheres connects distant points in the dark.",
     "publishedAt": 1794311036,
-    "searchTopics": "DeFi Tether Stablecoins"
+    "searchTopics": "DeFi Tether Stablecoins",
+    "projects": [
+      "tron",
+      "tether"
+    ]
   },
   {
     "category": "crypto",
@@ -1574,7 +1853,10 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2026-11-09_binance-dismisses-shinyhunters-data-breach-claims-as-likely-scam-4d8de9e3be/preview-b8868b81fe69.webp",
     "previewAlt": "An oversized eye watches a field of shifting parallel stripes.",
     "publishedAt": 1794242479,
-    "searchTopics": "Binance Security"
+    "searchTopics": "Binance Security",
+    "projects": [
+      "binance"
+    ]
   },
   {
     "category": "crypto",
@@ -1593,7 +1875,10 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2026-11-09_bitcoin-struggles-near-76k-as-etf-outflows-mount-037761e0e1/preview-2af33f983daf.webp",
     "previewAlt": "A small sailboat crosses rolling waves under a luminous sky.",
     "publishedAt": 1794207690,
-    "searchTopics": "Bitcoin Markets"
+    "searchTopics": "Bitcoin Markets",
+    "projects": [
+      "bitcoin"
+    ]
   },
   {
     "category": "crypto",
@@ -1612,7 +1897,10 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2026-11-08_kalshi-midterm-volume-surges-amid-high-prediction-accuracy-3470a90329/preview-2235f8fef0ab.webp",
     "previewAlt": "A large lens reveals a small figure on the horizon.",
     "publishedAt": 1794150040,
-    "searchTopics": "Prediction markets Policy"
+    "searchTopics": "Prediction markets Policy",
+    "projects": [
+      "kalshi"
+    ]
   },
   {
     "category": "crypto",
@@ -1631,7 +1919,11 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2026-11-08_blockworks-staff-exodus-coincides-with-strategic-pivot-to-ai-prod-72385361fc/preview-80bbd5eb2bcf.webp",
     "previewAlt": "Three silhouettes in contrasting colors look in the same direction.",
     "publishedAt": 1794122112,
-    "searchTopics": "AI"
+    "searchTopics": "AI",
+    "projects": [
+      "blockworks",
+      "messari"
+    ]
   },
   {
     "category": "crypto",
@@ -1650,7 +1942,12 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2026-11-07_nft-market-slips-as-courtyard-dominates-sales-despite-platform-sh-9141e1beda/preview-a8e28f4c7fec.webp",
     "previewAlt": "A collector carries a bag of colorful spheres down a slope.",
     "publishedAt": 1794063732,
-    "searchTopics": "NFTs Markets Ethereum"
+    "searchTopics": "NFTs Markets Ethereum",
+    "projects": [
+      "courtyard",
+      "ethereum",
+      "polygon"
+    ]
   },
   {
     "category": "crypto",
@@ -1669,7 +1966,11 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2026-11-07_crypto-etfs-retreat-530m-amid-shift-to-hedging-strategies-61458e28af/preview-9de998f49a30.webp",
     "previewAlt": "A lone figure shelters falling luminous droplets under an umbrella.",
     "publishedAt": 1794034899,
-    "searchTopics": "Markets"
+    "searchTopics": "Markets",
+    "projects": [
+      "bitcoin",
+      "ethereum"
+    ]
   },
   {
     "category": "crypto",
@@ -1688,7 +1989,11 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2026-11-06_binance-initiates-lengthy-arbitrum-governance-vote-to-recover-sto-62f2c2e449/preview-0cf63335162a.webp",
     "previewAlt": "Small figures stand on opposite sides of a giant voting box.",
     "publishedAt": 1793977246,
-    "searchTopics": "Arbitrum Binance Security Governance Ethereum"
+    "searchTopics": "Arbitrum Binance Security Governance Ethereum",
+    "projects": [
+      "binance",
+      "arbitrum"
+    ]
   },
   {
     "category": "crypto",
@@ -1707,7 +2012,10 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2026-11-06_bitcoin-dips-below-80k-as-robust-us-jobs-data-complicates-fed-rat-f30a2e82f9/preview-150784f16101.webp",
     "previewAlt": "A bright crescent emerges above a small figure at dusk.",
     "publishedAt": 1793948407,
-    "searchTopics": "Bitcoin"
+    "searchTopics": "Bitcoin",
+    "projects": [
+      "bitcoin"
+    ]
   },
   {
     "category": "crypto",
@@ -1726,7 +2034,11 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2026-11-05_coinbase-reassures-clients-amid-binance-hack-fallout-20019a7030/preview-9f2d513aaeec.webp",
     "previewAlt": "Radiating waves pass between figures on distant hilltops.",
     "publishedAt": 1793890925,
-    "searchTopics": "Binance Coinbase Security"
+    "searchTopics": "Binance Coinbase Security",
+    "projects": [
+      "coinbase",
+      "binance"
+    ]
   },
   {
     "category": "crypto",
@@ -1764,7 +2076,11 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2026-11-04_cftc-clears-first-us-equity-perpetual-futures-amid-regulatory-deb-4016420364/preview-13948884fdb8.webp",
     "previewAlt": "Light falls between the pillars of a monumental building.",
     "publishedAt": 1793804431,
-    "searchTopics": "Policy Exchanges"
+    "searchTopics": "Policy Exchanges",
+    "projects": [
+      "kalshi",
+      "hyperliquid"
+    ]
   },
   {
     "category": "crypto",
@@ -1783,7 +2099,10 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2026-11-04_zcash-foundation-unveils-seven-security-patches-for-nu7-upgrade-64c019b0fb/preview-c5747e9aca03.webp",
     "previewAlt": "A luminous chip hovers above a patterned field.",
     "publishedAt": 1793775795,
-    "searchTopics": "Security Networks"
+    "searchTopics": "Security Networks",
+    "projects": [
+      "zcash"
+    ]
   },
   {
     "category": "crypto",
@@ -1802,7 +2121,11 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2026-11-03_xrp-ledger-patches-token-minting-flaw-ahead-of-nov-4-deadline-e6d14928a2/preview-102655b9d779.webp",
     "previewAlt": "A crack divides a luminous sphere into two halves.",
     "publishedAt": 1793721969,
-    "searchTopics": "XRP Security"
+    "searchTopics": "XRP Security",
+    "projects": [
+      "xrp-ledger",
+      "ripple"
+    ]
   },
   {
     "category": "crypto",
@@ -1821,7 +2144,11 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2026-11-03_blackrock-ethereum-fund-sees-major-outflows-as-competitors-strugg-e22dfca7db/preview-b432d26c6179.webp",
     "previewAlt": "Three figures in suits and a hand carrying a heavy bag.",
     "publishedAt": 1793689221,
-    "searchTopics": "Ethereum BlackRock Markets"
+    "searchTopics": "Ethereum BlackRock Markets",
+    "projects": [
+      "blackrock",
+      "ethereum"
+    ]
   },
   {
     "category": "crypto",
@@ -1840,7 +2167,10 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2026-11-02_cardano-advances-quantum-security-and-stablecoin-standards-in-nov-5c1f9881b2/preview-015960a52f41.webp",
     "previewAlt": "Bright bodies orbit a sphere on intersecting paths.",
     "publishedAt": 1793631740,
-    "searchTopics": "Security Stablecoins Policy Governance"
+    "searchTopics": "Security Stablecoins Policy Governance",
+    "projects": [
+      "cardano"
+    ]
   },
   {
     "category": "crypto",
@@ -1859,7 +2189,10 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2026-11-02_pi-network-unveils-developer-tools-ahead-of-november-summit-7d37e8f411/preview-82e8e1cbe3ed.webp",
     "previewAlt": "Glowing transparent layers stack above a dark landscape.",
     "publishedAt": 1793602899,
-    "searchTopics": "Networks Software AI"
+    "searchTopics": "Networks Software AI",
+    "projects": [
+      "pi-network"
+    ]
   },
   {
     "category": "crypto",
@@ -1878,7 +2211,11 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2026-11-01_bitcoin-etfs-net-440-8m-amid-binance-hack-fallout-1e42daf8e2/preview-9e32799a971a.webp",
     "previewAlt": "A beam of light rises from a series of stepped towers.",
     "publishedAt": 1793545253,
-    "searchTopics": "Bitcoin Binance Security Markets BlackRock"
+    "searchTopics": "Bitcoin Binance Security Markets BlackRock",
+    "projects": [
+      "bitcoin",
+      "binance"
+    ]
   },
   {
     "category": "crypto",
@@ -1897,7 +2234,10 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2026-11-01_bitcoin-tumbles-toward-77k-as-nasdaq-drops-2-9-and-gold-slides-b28c7fe68b/preview-c7ec0ef6a6bc.webp",
     "previewAlt": "A red sphere slips through a crack between two opposing cliffs.",
     "publishedAt": 1793516598,
-    "searchTopics": "Bitcoin"
+    "searchTopics": "Bitcoin",
+    "projects": [
+      "bitcoin"
+    ]
   },
   {
     "category": "crypto",
@@ -1916,7 +2256,12 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2026-10-31_bitcoin-etfs-face-largest-daily-outflow-since-june-66eb3059ba/preview-492aa6617e3d.webp",
     "previewAlt": "Colored spheres roll along parallel tracks, changing direction as they fall.",
     "publishedAt": 1793458954,
-    "searchTopics": "Bitcoin Markets"
+    "searchTopics": "Bitcoin Markets",
+    "projects": [
+      "bitcoin",
+      "blackrock",
+      "fidelity"
+    ]
   },
   {
     "category": "crypto",
@@ -1935,7 +2280,11 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2026-10-31_tether-q3-profit-surges-as-reserve-buffer-grows-nearly-twice-5f16c747c6/preview-8c35310ae3d7.webp",
     "previewAlt": "A green shoot unfurls between colorful hills.",
     "publishedAt": 1793430127,
-    "searchTopics": "Tether Markets"
+    "searchTopics": "Tether Markets",
+    "projects": [
+      "tether",
+      "bitcoin"
+    ]
   },
   {
     "category": "crypto",
@@ -1954,7 +2303,12 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2026-10-30_certik-joins-arbitrum-and-robinhood-crypto-to-secure-web3-startup-64ddda4c3c/preview-ad85b9ba6981.webp",
     "previewAlt": "A figure crosses a narrow bridge between two steep cliffs.",
     "publishedAt": 1793372465,
-    "searchTopics": "Arbitrum Startups Security"
+    "searchTopics": "Arbitrum Startups Security",
+    "projects": [
+      "certik",
+      "arbitrum",
+      "robinhood"
+    ]
   },
   {
     "category": "crypto",
@@ -1973,7 +2327,11 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2026-10-30_frontrun-offers-50k-to-acquire-struggling-blast-blockchain-949fd09d0f/preview-a45489784308.webp",
     "previewAlt": "A bright seed floats between two outstretched hands.",
     "publishedAt": 1793343644,
-    "searchTopics": "Networks"
+    "searchTopics": "Networks",
+    "projects": [
+      "blast",
+      "frontrun"
+    ]
   },
   {
     "category": "crypto",
@@ -1992,7 +2350,10 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2026-10-29_allium-security-breach-disrupts-services-for-major-financial-clie-75dbd2f393/preview-d37ed94017a7.webp",
     "previewAlt": "Light pours through a giant keyhole in front of a small figure.",
     "publishedAt": 1793286176,
-    "searchTopics": "Security"
+    "searchTopics": "Security",
+    "projects": [
+      "allium"
+    ]
   },
   {
     "category": "crypto",
@@ -2011,7 +2372,10 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2026-10-29_bitcoin-braces-for-potential-second-consecutive-downtober-amid-we-497b5e589a/preview-b34d8ccdbdc5.webp",
     "previewAlt": "A small sailboat crosses rolling waves under a luminous sky.",
     "publishedAt": 1793257229,
-    "searchTopics": "Bitcoin"
+    "searchTopics": "Bitcoin",
+    "projects": [
+      "bitcoin"
+    ]
   },
   {
     "category": "crypto",
@@ -2030,7 +2394,11 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2026-10-28_securitize-adds-stellar-as-17th-blockchain-for-institutional-toke-973e900214/preview-2c4c6f023c14.webp",
     "previewAlt": "A web of illuminated spheres connects distant points in the dark.",
     "publishedAt": 1793199688,
-    "searchTopics": "Securitize Tokenization Networks Policy"
+    "searchTopics": "Securitize Tokenization Networks Policy",
+    "projects": [
+      "securitize",
+      "stellar"
+    ]
   },
   {
     "category": "crypto",
@@ -2049,7 +2417,11 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2026-10-28_redotpay-eyes-year-end-us-ipo-filing-with-5b-valuation-talks-65afd4c1c1/preview-1314e2459a05.webp",
     "previewAlt": "Luminous doorways recede into the distance in front of a traveler.",
     "publishedAt": 1793170845,
-    "searchTopics": "Markets"
+    "searchTopics": "Markets",
+    "projects": [
+      "redotpay",
+      "binance"
+    ]
   },
   {
     "category": "crypto",
@@ -2068,7 +2440,12 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2026-10-27_cyber-extortion-group-demands-15m-bitcoin-from-gamdom-casino-f0cd9978de/preview-1ab182fa8c0b.webp",
     "previewAlt": "A floating mask hangs in front of a faceless silhouette.",
     "publishedAt": 1793059200,
-    "searchTopics": "Bitcoin Security"
+    "searchTopics": "Bitcoin Security",
+    "projects": [
+      "gamdom",
+      "bitcoin",
+      "hyperliquid"
+    ]
   },
   {
     "category": "crypto",
@@ -2087,7 +2464,10 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2026-10-27_crypto-industry-unveils-176m-midterm-push-via-fairshake-515451c0df/preview-032245f6c1cb.webp",
     "previewAlt": "Small figures stand on opposite sides of a giant voting box.",
     "publishedAt": 1793059200,
-    "searchTopics": "Policy"
+    "searchTopics": "Policy",
+    "projects": [
+      "fairshake"
+    ]
   },
   {
     "category": "crypto",
@@ -2106,7 +2486,12 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2026-10-26_fhenix-deploys-encrypted-computation-on-ethereum-and-arbitrum-9bdaafef7c/preview-d21221776d1f.webp",
     "previewAlt": "Cascades of glowing dots descend from a cloud.",
     "publishedAt": 1792972800,
-    "searchTopics": "Ethereum Arbitrum"
+    "searchTopics": "Ethereum Arbitrum",
+    "projects": [
+      "fhenix",
+      "ethereum",
+      "arbitrum"
+    ]
   },
   {
     "category": "crypto",
@@ -2125,7 +2510,11 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2026-10-26_strategy-halts-bitcoin-accumulation-as-strc-repurchases-continue-336a69adfc/preview-f4fddeef8a24.webp",
     "previewAlt": "A bright crescent emerges above a small figure at dusk.",
     "publishedAt": 1792972800,
-    "searchTopics": "Bitcoin"
+    "searchTopics": "Bitcoin",
+    "projects": [
+      "strategy",
+      "bitcoin"
+    ]
   },
   {
     "category": "crypto",
@@ -2144,7 +2533,10 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2026-10-25_uk-banks-face-complaints-on-crypto-payment-restrictions-amid-regu-699534cac7/preview-a5e1382f0714.webp",
     "previewAlt": "An illuminated sphere waits at a barrier between massive pillars.",
     "publishedAt": 1792886400,
-    "searchTopics": "Payments Policy"
+    "searchTopics": "Payments Policy",
+    "projects": [
+      "stand-with-crypto"
+    ]
   },
   {
     "category": "crypto",
@@ -2162,7 +2554,12 @@ window.PRESENCE_NEWS = [
     "backdrop": "/assets/img/articles/2026-10-24_cftc-monitors-prediction-markets-ahead-of-2026-midterms-56418a1a9a/backdrop-d3ed210d2fd6.webp",
     "motionThumbnail": "/assets/img/articles/2026-10-24_cftc-monitors-prediction-markets-ahead-of-2026-midterms-56418a1a9a/motion-thumb-d3ed210d2fd6.webp",
     "publishedAt": 1792800000,
-    "searchTopics": "Prediction markets Policy Markets"
+    "searchTopics": "Prediction markets Policy Markets",
+    "projects": [
+      "kalshi",
+      "polymarket",
+      "dune"
+    ]
   },
   {
     "category": "crypto",
@@ -2181,7 +2578,12 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2026-10-25_tether-secures-15-partners-for-open-source-bitcoin-mining-automat-4b28a8b559/preview-f7710a71abf0.webp",
     "previewAlt": "A luminous chip hovers above a patterned field.",
     "publishedAt": 1792886400,
-    "searchTopics": "Bitcoin Tether"
+    "searchTopics": "Bitcoin Tether",
+    "projects": [
+      "tether",
+      "bitcoin",
+      "bitdeer"
+    ]
   },
   {
     "category": "crypto",
@@ -2200,7 +2602,11 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2026-10-19_multicoin-capital-doubles-down-on-hype-amid-crypto-focus-88b2bc6a29/preview-0e2d548f2bd5.webp",
     "previewAlt": "A lone figure climbs a suspended staircase toward a bright sun.",
     "publishedAt": 1792368000,
-    "searchTopics": "Markets"
+    "searchTopics": "Markets",
+    "projects": [
+      "hyperliquid",
+      "multicoin-capital"
+    ]
   },
   {
     "category": "crypto",
@@ -2219,7 +2625,11 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2026-10-19_ripple-welcomes-new-xrp-account-on-x-with-a-nod-to-ledger-contrib-18e501f857/preview-231099fb904b.webp",
     "previewAlt": "A profile speaks through a cone of light.",
     "publishedAt": 1792368000,
-    "searchTopics": "XRP Ripple"
+    "searchTopics": "XRP Ripple",
+    "projects": [
+      "ripple",
+      "xrp-ledger"
+    ]
   },
   {
     "category": "crypto",
@@ -2238,7 +2648,10 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2026-10-17_dogecoin-price-drops-below-analyst-s-support-level-despite-whale-2fd0aaa8f0/preview-5be72c58e648.webp",
     "previewAlt": "A red sphere slips through a crack between two opposing cliffs.",
     "publishedAt": 1792195200,
-    "searchTopics": "Markets"
+    "searchTopics": "Markets",
+    "projects": [
+      "dogecoin"
+    ]
   },
   {
     "category": "crypto",
@@ -2257,7 +2670,12 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2026-10-16_tesla-crypto-futures-drop-after-roadster-presentation-d6e2d8f9d4/preview-8d9c8f4c4835.webp",
     "previewAlt": "A crack divides a luminous sphere into two halves.",
     "publishedAt": 1792108800,
-    "searchTopics": "DeFi"
+    "searchTopics": "DeFi",
+    "projects": [
+      "tesla",
+      "hyperliquid",
+      "binance"
+    ]
   },
   {
     "category": "crypto",
@@ -2276,7 +2694,10 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2026-10-15_curve-finance-sees-significant-loan-growth-amidst-sectoral-recove-8cc2734309/preview-5c0c7a3be189.webp",
     "previewAlt": "A beam of light rises from a series of stepped towers.",
     "publishedAt": 1792022400,
-    "searchTopics": "DeFi"
+    "searchTopics": "DeFi",
+    "projects": [
+      "curve"
+    ]
   },
   {
     "category": "crypto",
@@ -2298,6 +2719,11 @@ window.PRESENCE_NEWS = [
     "searchTopics": "Payments",
     "previousUrls": [
       "/articles/2026-10-15_ai-agents-make-billions-of-crypto-payments-a1375a43f0/"
+    ],
+    "projects": [
+      "base",
+      "x402",
+      "chainalysis"
     ]
   },
   {
@@ -2317,7 +2743,10 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2026-10-14_bitcoin-risks-another-leverage-shakeout-if-us-cpi-runs-hot-analys-5c48598ca4/preview-8caf07958b98.webp",
     "previewAlt": "A figure balances on a tilted beam resting on a sphere.",
     "publishedAt": 1791936000,
-    "searchTopics": "Bitcoin"
+    "searchTopics": "Bitcoin",
+    "projects": [
+      "bitcoin"
+    ]
   },
   {
     "category": "crypto",
@@ -2336,7 +2765,10 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2026-10-14_perpetuals-plans-tokenized-us-stocks-under-sec-innovation-exempti-4b583546d4/preview-efb2b161cc07.webp",
     "previewAlt": "Luminous doorways recede into the distance in front of a traveler.",
     "publishedAt": 1791936000,
-    "searchTopics": "Tokenization Policy Markets Exchanges"
+    "searchTopics": "Tokenization Policy Markets Exchanges",
+    "projects": [
+      "perpetuals"
+    ]
   },
   {
     "category": "crypto",
@@ -2355,7 +2787,11 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2026-10-14_ripple-meritz-korea-xrp/preview-2e6fb8190790.webp",
     "previewAlt": "A bright seed floats between two outstretched hands.",
     "publishedAt": 1791936000,
-    "searchTopics": "XRP Ripple Tokenization"
+    "searchTopics": "XRP Ripple Tokenization",
+    "projects": [
+      "ripple",
+      "xrp-ledger"
+    ]
   },
   {
     "category": "crypto",
@@ -2374,7 +2810,13 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2026-10-08_orca-loopscale-formation/preview-a6745ac57b54.webp",
     "previewAlt": "A figure crosses a narrow bridge between two steep cliffs.",
     "publishedAt": 1791417600,
-    "searchTopics": "Markets Solana"
+    "searchTopics": "Markets Solana",
+    "projects": [
+      "orca",
+      "loopscale",
+      "formation",
+      "solana"
+    ]
   },
   {
     "category": "crypto",
@@ -2393,7 +2835,13 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2026-10-06_ethereum-layer-2-shakeout/preview-3b9b1d22509b.webp",
     "previewAlt": "Glowing transparent layers stack above a dark landscape.",
     "publishedAt": 1791244800,
-    "searchTopics": "Ethereum Networks"
+    "searchTopics": "Ethereum Networks",
+    "projects": [
+      "abstract",
+      "blast",
+      "ethereum",
+      "pudgy-penguins"
+    ]
   },
   {
     "category": "crypto",
@@ -2413,7 +2861,11 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2026-10-11_joe-lubin-decentralization-ai-web3/preview-28e4e102f354.webp",
     "previewAlt": "Two profiles face one another across a constellation of connected lights.",
     "publishedAt": 1791676800,
-    "searchTopics": "AI Governance Ethereum Policy"
+    "searchTopics": "AI Governance Ethereum Policy",
+    "projects": [
+      "consensys",
+      "ethereum"
+    ]
   },
   {
     "category": "crypto",
@@ -2433,7 +2885,11 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2026-08-19_changpeng-zhao-bitcoin-outlook-2027/preview-ac1fe4040f8f.webp",
     "previewAlt": "A lone figure climbs a suspended staircase toward a bright sun.",
     "publishedAt": 1787130000,
-    "searchTopics": "Bitcoin Binance Exchanges"
+    "searchTopics": "Bitcoin Binance Exchanges",
+    "projects": [
+      "bitcoin",
+      "binance"
+    ]
   },
   {
     "category": "crypto",
@@ -2453,7 +2909,11 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2023-09-20_nansen-alex-svanevik-ai-asia-onchain-intelligence/preview-a2a5a2264a85.webp",
     "previewAlt": "A luminous eye watches a city skyline.",
     "publishedAt": 1695218400,
-    "searchTopics": "AI Exchanges"
+    "searchTopics": "AI Exchanges",
+    "projects": [
+      "nansen",
+      "ftx"
+    ]
   },
   {
     "category": "crypto",
@@ -2473,7 +2933,12 @@ window.PRESENCE_NEWS = [
     "preview": "/assets/img/articles/2023-09-20_yat-siu-ownership-economy-will-be-worth-trillions/preview-773f57af557b.webp",
     "previewAlt": "A one-eyed creature holds a card with a pixel heart.",
     "publishedAt": 1695218400,
-    "searchTopics": ""
+    "searchTopics": "",
+    "projects": [
+      "animoca-brands",
+      "atari",
+      "dapper-labs"
+    ]
   },
   {
     "category": "companies",
@@ -2500,6 +2965,9 @@ window.PRESENCE_NEWS = [
     },
     "previousUrls": [
       "/articles/2022-10-05_why-applying-machine-learning-to-biology-is-hard-but-worth-it/"
+    ],
+    "projects": [
+      "freenome"
     ]
   },
   {
@@ -2610,6 +3078,10 @@ window.PRESENCE_NEWS = [
     },
     "previousUrls": [
       "/articles/2022-08-31_grow-or-die-supergoals/"
+    ],
+    "projects": [
+      "anchor",
+      "spotify"
     ]
   },
   {
@@ -2664,6 +3136,9 @@ window.PRESENCE_NEWS = [
     },
     "previousUrls": [
       "/articles/2022-08-29_jason-fried-basecamp-hey-interview/"
+    ],
+    "projects": [
+      "basecamp"
     ]
   },
   {
@@ -2691,6 +3166,10 @@ window.PRESENCE_NEWS = [
     },
     "previousUrls": [
       "/articles/2022-08-26_thinking-through-cc0-and-ip-for-nfts/"
+    ],
+    "projects": [
+      "nouns",
+      "bored-ape-yacht-club"
     ]
   },
   {
@@ -2745,6 +3224,9 @@ window.PRESENCE_NEWS = [
     },
     "previousUrls": [
       "/articles/2022-08-18_how-to-build-gpt-3-for-science/"
+    ],
+    "projects": [
+      "openai"
     ]
   },
   {
@@ -2799,6 +3281,10 @@ window.PRESENCE_NEWS = [
     },
     "previousUrls": [
       "/articles/2022-08-12_unbundling-digital-identity-unlocks-new-ways-to-play-and-build/"
+    ],
+    "projects": [
+      "ens",
+      "roblox"
     ]
   },
   {
@@ -2826,6 +3312,9 @@ window.PRESENCE_NEWS = [
     },
     "previousUrls": [
       "/articles/2022-08-11_headless-commerce-change-how-we-buy/"
+    ],
+    "projects": [
+      "commercetools"
     ]
   },
   {
@@ -2880,6 +3369,9 @@ window.PRESENCE_NEWS = [
     },
     "previousUrls": [
       "/articles/2022-08-04_applications-ai-models-of-the-brain-aka-neuroai/"
+    ],
+    "projects": [
+      "openai"
     ]
   },
   {
@@ -2907,6 +3399,9 @@ window.PRESENCE_NEWS = [
     },
     "previousUrls": [
       "/articles/2022-08-03_will-gpt-3-ai-change-seo/"
+    ],
+    "projects": [
+      "openai"
     ]
   },
   {
@@ -2934,6 +3429,11 @@ window.PRESENCE_NEWS = [
     },
     "previousUrls": [
       "/articles/2022-08-02_planetscale-cloud-prem-engineering-management/"
+    ],
+    "projects": [
+      "planetscale",
+      "kubernetes",
+      "github"
     ]
   },
   {
@@ -2961,6 +3461,9 @@ window.PRESENCE_NEWS = [
     },
     "previousUrls": [
       "/articles/2022-07-27_how-the-merge-will-impact-future-ethereum-upgrades/"
+    ],
+    "projects": [
+      "ethereum"
     ]
   },
   {
@@ -2988,6 +3491,10 @@ window.PRESENCE_NEWS = [
     },
     "previousUrls": [
       "/articles/2022-07-27_what-the-merge-means-for-ethereum-with-danny-ryan/"
+    ],
+    "projects": [
+      "ethereum",
+      "lido"
     ]
   },
   {
@@ -3015,6 +3522,10 @@ window.PRESENCE_NEWS = [
     },
     "previousUrls": [
       "/articles/2022-07-26_kubernetes-networking-and-finding-the-vmware-of-cloud-native/"
+    ],
+    "projects": [
+      "cilium",
+      "kubernetes"
     ]
   },
   {
@@ -3042,6 +3553,9 @@ window.PRESENCE_NEWS = [
     },
     "previousUrls": [
       "/articles/2022-07-21_the-rise-of-domain-experts-in-deep-learning/"
+    ],
+    "projects": [
+      "openai"
     ]
   },
   {
@@ -3096,6 +3610,9 @@ window.PRESENCE_NEWS = [
     },
     "previousUrls": [
       "/articles/2022-07-15_info-diet-a16z-crypto-elena-burger/"
+    ],
+    "projects": [
+      "openai"
     ]
   },
   {
@@ -3150,6 +3667,10 @@ window.PRESENCE_NEWS = [
     },
     "previousUrls": [
       "/articles/2022-06-30_first-half-2022-web3-decentralized-science-desci/"
+    ],
+    "projects": [
+      "vitadao",
+      "molecule"
     ]
   },
   {
@@ -3177,6 +3698,9 @@ window.PRESENCE_NEWS = [
     },
     "previousUrls": [
       "/articles/2022-06-29_crypto-web3-so-far-in-2022/"
+    ],
+    "projects": [
+      "gitcoin"
     ]
   },
   {
@@ -3204,6 +3728,10 @@ window.PRESENCE_NEWS = [
     },
     "previousUrls": [
       "/articles/2022-06-27_the-year-in-ai-so-far-massive-models-and-how-to-use-them/"
+    ],
+    "projects": [
+      "deepmind",
+      "openai"
     ]
   },
   {
@@ -3258,6 +3786,10 @@ window.PRESENCE_NEWS = [
     },
     "previousUrls": [
       "/articles/2022-06-22_koller-insitro-drug-discovery-ai-alphafold/"
+    ],
+    "projects": [
+      "deepmind",
+      "insitro"
     ]
   },
   {
@@ -3285,6 +3817,9 @@ window.PRESENCE_NEWS = [
     },
     "previousUrls": [
       "/articles/2022-06-16_a-practical-guide-to-nft-memberships-for-creators/"
+    ],
+    "projects": [
+      "veefriends"
     ]
   },
   {
@@ -3312,6 +3847,9 @@ window.PRESENCE_NEWS = [
     },
     "previousUrls": [
       "/articles/2022-06-10_synbio-algae-carbon-neutral-biomanufacturing/"
+    ],
+    "projects": [
+      "provectus-algae"
     ]
   },
   {
@@ -3339,6 +3877,9 @@ window.PRESENCE_NEWS = [
     },
     "previousUrls": [
       "/articles/2022-06-09_securing-the-software-supply-chain/"
+    ],
+    "projects": [
+      "chainguard"
     ]
   },
   {
@@ -3366,6 +3907,9 @@ window.PRESENCE_NEWS = [
     },
     "previousUrls": [
       "/articles/2022-06-03_info-diet-peanut-ceo-michelle-kennedy/"
+    ],
+    "projects": [
+      "peanut"
     ]
   },
   {
@@ -3530,6 +4074,9 @@ window.PRESENCE_NEWS = [
     },
     "previousUrls": [
       "/articles/2022-05-16_hoppers-big-bet-all-travelers-worry-but-not-about-the-same-thing/"
+    ],
+    "projects": [
+      "hopper"
     ]
   },
   {
@@ -3611,6 +4158,10 @@ window.PRESENCE_NEWS = [
     },
     "previousUrls": [
       "/articles/2022-05-10_mongodb-cto-cloud-providers-southeast-asia/"
+    ],
+    "projects": [
+      "mongodb",
+      "grab"
     ]
   },
   {
@@ -3638,6 +4189,10 @@ window.PRESENCE_NEWS = [
     },
     "previousUrls": [
       "/articles/2022-05-06_7-essential-ingredients-of-a-metaverse/"
+    ],
+    "projects": [
+      "ethereum",
+      "ens"
     ]
   },
   {
@@ -3773,6 +4328,10 @@ window.PRESENCE_NEWS = [
     },
     "previousUrls": [
       "/articles/2022-04-21_a-guide-to-decentralized-biotech/"
+    ],
+    "projects": [
+      "molecule",
+      "vitadao"
     ]
   },
   {
@@ -3827,6 +4386,9 @@ window.PRESENCE_NEWS = [
     },
     "previousUrls": [
       "/articles/2022-04-14_marketplace-100/"
+    ],
+    "projects": [
+      "opensea"
     ]
   },
   {
@@ -3854,6 +4416,10 @@ window.PRESENCE_NEWS = [
     },
     "previousUrls": [
       "/articles/2022-04-12_drive-business-growth-by-fostering-community-gtc/"
+    ],
+    "projects": [
+      "hashicorp",
+      "notion"
     ]
   },
   {
@@ -3881,6 +4447,9 @@ window.PRESENCE_NEWS = [
     },
     "previousUrls": [
       "/articles/2022-04-07_web3-decentralization-models-framework-principles-how-to/"
+    ],
+    "projects": [
+      "ethereum"
     ]
   },
   {
@@ -3908,6 +4477,9 @@ window.PRESENCE_NEWS = [
     },
     "previousUrls": [
       "/articles/2022-04-04_can-community-composability-help-web2-users-make-the-jump-to-web3/"
+    ],
+    "projects": [
+      "bored-ape-yacht-club"
     ]
   },
   {
@@ -4016,6 +4588,9 @@ window.PRESENCE_NEWS = [
     },
     "previousUrls": [
       "/articles/2022-03-11_what-modern-fertility-founder-afton-vechery-reads/"
+    ],
+    "projects": [
+      "modern-fertility"
     ]
   },
   {
@@ -4043,6 +4618,9 @@ window.PRESENCE_NEWS = [
     },
     "previousUrls": [
       "/articles/2022-03-08_alphafold-gpt-3-and-how-to-augment-intelligence-with-ai-pt-2/"
+    ],
+    "projects": [
+      "openai"
     ]
   },
   {
@@ -4070,6 +4648,10 @@ window.PRESENCE_NEWS = [
     },
     "previousUrls": [
       "/articles/2022-03-07_alphafold-gpt-3-and-how-to-augment-intelligence-with-ai/"
+    ],
+    "projects": [
+      "deepmind",
+      "openai"
     ]
   },
   {
@@ -4125,6 +4707,9 @@ window.PRESENCE_NEWS = [
     "previousUrls": [
       "/articles/2022-02-23_announcing-search-new-host-the-a16z-podcast/",
       "/articles/2022-02-23_the-future-of-the-a16z-podcast/"
+    ],
+    "projects": [
+      "a16z"
     ]
   },
   {
@@ -4152,6 +4737,11 @@ window.PRESENCE_NEWS = [
     },
     "previousUrls": [
       "/articles/2022-02-18_missing-link-web2-web3-custody-wallets/"
+    ],
+    "projects": [
+      "coinbase",
+      "robinhood",
+      "metamask"
     ]
   },
   {
@@ -4179,6 +4769,9 @@ window.PRESENCE_NEWS = [
     },
     "previousUrls": [
       "/articles/2022-02-17_sql-needs-software-libraries/"
+    ],
+    "projects": [
+      "fivetran"
     ]
   },
   {
@@ -4206,6 +4799,9 @@ window.PRESENCE_NEWS = [
     },
     "previousUrls": [
       "/articles/2022-02-16_software-development-building-for-99-developers/"
+    ],
+    "projects": [
+      "graphql"
     ]
   },
   {
@@ -4233,6 +4829,9 @@ window.PRESENCE_NEWS = [
     },
     "previousUrls": [
       "/articles/2022-02-14_what-replit-ceo-amjad-massad-reads/"
+    ],
+    "projects": [
+      "replit"
     ]
   },
   {
@@ -4260,6 +4859,9 @@ window.PRESENCE_NEWS = [
     },
     "previousUrls": [
       "/articles/2022-02-11_ai-ml-foundation-models-for-the-rest-of-us/"
+    ],
+    "projects": [
+      "openai"
     ]
   },
   {
@@ -4287,6 +4889,10 @@ window.PRESENCE_NEWS = [
     },
     "previousUrls": [
       "/articles/2022-02-09_what-is-decentralized-science-aka-desci/"
+    ],
+    "projects": [
+      "molecule",
+      "vitadao"
     ]
   },
   {
@@ -4314,6 +4920,13 @@ window.PRESENCE_NEWS = [
     },
     "previousUrls": [
       "/articles/2022-02-04_go-to-market-in-web3/"
+    ],
+    "projects": [
+      "uniswap",
+      "makerdao",
+      "compound",
+      "ens",
+      "loot"
     ]
   },
   {
@@ -4395,6 +5008,9 @@ window.PRESENCE_NEWS = [
     },
     "previousUrls": [
       "/articles/2022-01-11_automated-design-apps-design-systems/"
+    ],
+    "projects": [
+      "figma"
     ]
   },
   {
@@ -4422,6 +5038,10 @@ window.PRESENCE_NEWS = [
     },
     "previousUrls": [
       "/articles/2021-12-17_the-future-of-work-daos-crypto-networks/"
+    ],
+    "projects": [
+      "axie-infinity",
+      "compound"
     ]
   },
   {
@@ -4449,6 +5069,10 @@ window.PRESENCE_NEWS = [
     },
     "previousUrls": [
       "/articles/2021-12-09_the-web3-playbook-using-token-incentives-to-bootstrap-new-networks/"
+    ],
+    "projects": [
+      "helium",
+      "arweave"
     ]
   },
   {
@@ -4503,6 +5127,9 @@ window.PRESENCE_NEWS = [
     },
     "previousUrls": [
       "/articles/2021-11-20_dao-canon/"
+    ],
+    "projects": [
+      "aragon"
     ]
   },
   {
@@ -4557,6 +5184,12 @@ window.PRESENCE_NEWS = [
     },
     "previousUrls": [
       "/articles/2021-11-16_blockchain-networks-and-the-human-factor-how-to-know-whether-theyre-accessible/"
+    ],
+    "projects": [
+      "ethereum",
+      "bitcoin",
+      "solana",
+      "dapper-labs"
     ]
   },
   {
@@ -4638,6 +5271,12 @@ window.PRESENCE_NEWS = [
     },
     "previousUrls": [
       "/articles/2021-11-03_building-and-running-a-dao-why-governance-matters/"
+    ],
+    "projects": [
+      "compound",
+      "uniswap",
+      "aave",
+      "yearn"
     ]
   },
   {
@@ -4800,6 +5439,9 @@ window.PRESENCE_NEWS = [
     },
     "previousUrls": [
       "/articles/2021-10-07_why-web3-matters/"
+    ],
+    "projects": [
+      "ethereum"
     ]
   },
   {
@@ -4827,6 +5469,9 @@ window.PRESENCE_NEWS = [
     },
     "previousUrls": [
       "/articles/2021-10-05_music-copyright-ugc/"
+    ],
+    "projects": [
+      "roblox"
     ]
   },
   {
@@ -4854,6 +5499,9 @@ window.PRESENCE_NEWS = [
     },
     "previousUrls": [
       "/articles/2021-09-30_reputation-based-systems/"
+    ],
+    "projects": [
+      "cryptopunks"
     ]
   },
   {
@@ -4989,6 +5637,11 @@ window.PRESENCE_NEWS = [
     },
     "previousUrls": [
       "/articles/2021-09-13_minimum-viable-participation-in-crypto-games-costs-accessibility/"
+    ],
+    "projects": [
+      "loot",
+      "ethereum",
+      "dapper-labs"
     ]
   },
   {
@@ -5151,6 +5804,9 @@ window.PRESENCE_NEWS = [
     },
     "previousUrls": [
       "/articles/2021-06-16_hybrid-anxiety-optimism-future-of-work/"
+    ],
+    "projects": [
+      "figma"
     ]
   },
   {
@@ -5286,6 +5942,12 @@ window.PRESENCE_NEWS = [
     },
     "previousUrls": [
       "/articles/2021-06-15_what-is-decentralized-finance/"
+    ],
+    "projects": [
+      "ethereum",
+      "uniswap",
+      "bitcoin",
+      "makerdao"
     ]
   },
   {
@@ -5369,6 +6031,10 @@ window.PRESENCE_NEWS = [
     },
     "previousUrls": [
       "/articles/2021-06-15_creator-tokens-and-community-tokens/"
+    ],
+    "projects": [
+      "ethereum",
+      "friends-with-benefits"
     ]
   },
   {
@@ -5396,6 +6062,9 @@ window.PRESENCE_NEWS = [
     },
     "previousUrls": [
       "/articles/2021-06-15_crypto-and-community-owned-characters/"
+    ],
+    "projects": [
+      "cryptopunks"
     ]
   },
   {
@@ -5423,6 +6092,9 @@ window.PRESENCE_NEWS = [
     },
     "previousUrls": [
       "/articles/2021-06-15_speculation-is-necessary-governments-can-help/"
+    ],
+    "projects": [
+      "tesla"
     ]
   },
   {
@@ -5479,6 +6151,12 @@ window.PRESENCE_NEWS = [
     },
     "previousUrls": [
       "/articles/2021-06-15_a-taxonomy-of-tokens-distinctions-with-a-difference/"
+    ],
+    "projects": [
+      "ethereum",
+      "uniswap",
+      "compound",
+      "friends-with-benefits"
     ]
   },
   {
@@ -5533,6 +6211,9 @@ window.PRESENCE_NEWS = [
     },
     "previousUrls": [
       "/articles/2021-06-15_what-we-learned-doing-fast-grants/"
+    ],
+    "projects": [
+      "fast-grants"
     ]
   },
   {
@@ -5641,6 +6322,12 @@ window.PRESENCE_NEWS = [
     },
     "previousUrls": [
       "/articles/2021-06-15_how-composability-unlocks-crypto-and-everything-else/"
+    ],
+    "projects": [
+      "ethereum",
+      "uniswap",
+      "compound",
+      "zora"
     ]
   },
   {
@@ -5803,6 +6490,10 @@ window.PRESENCE_NEWS = [
     },
     "previousUrls": [
       "/articles/2021-06-15_the-creator-economy-for-gaming/"
+    ],
+    "projects": [
+      "roblox",
+      "the-sandbox"
     ]
   },
   {
@@ -5830,6 +6521,11 @@ window.PRESENCE_NEWS = [
     },
     "previousUrls": [
       "/articles/2021-04-02_nft-canon/"
+    ],
+    "projects": [
+      "opensea",
+      "ethereum",
+      "cryptopunks"
     ]
   },
   {
@@ -5911,6 +6607,11 @@ window.PRESENCE_NEWS = [
     },
     "previousUrls": [
       "/articles/2020-12-28_state-crypto-builders-guide/"
+    ],
+    "projects": [
+      "bitcoin",
+      "ethereum",
+      "compound"
     ]
   },
   {
@@ -5938,6 +6639,12 @@ window.PRESENCE_NEWS = [
     },
     "previousUrls": [
       "/articles/2020-04-08_crypto-business-model/"
+    ],
+    "projects": [
+      "bitcoin",
+      "ethereum",
+      "uniswap",
+      "compound"
     ]
   },
   {
@@ -5966,6 +6673,10 @@ window.PRESENCE_NEWS = [
     "previousUrls": [
       "/articles/2020-01-03_credible-neutrality-guiding-principle/",
       "/articles/2026-09-09_credible-neutrality-guiding-principle/"
+    ],
+    "projects": [
+      "ethereum",
+      "bitcoin"
     ]
   },
   {
