@@ -252,7 +252,7 @@
   const makeStoryTime = (story) => {
     const time = makePublicationTime(listingDate(story));
     if (time && story.republishedDate) time.prepend("On Presence · ");
-    else if (time && story.archiveSource && story.date < "2019-01-01") time.prepend("Archive · ");
+    else if (time && (story.archiveSource || Array.isArray(story.archiveTopics)) && story.date < "2019-01-01") time.prepend("Archive · ");
     return time;
   };
 
@@ -411,7 +411,7 @@
         : null;
     if (!title || author === null || !summary || !category || !type || !date || !readingTime || !url) return null;
     if (!["crypto", "technology", "companies"].includes(category) &&
-        !(category === "archive" && story.archiveSource?.name === "Bankless")) return null;
+        !(category === "archive" && Array.isArray(story.archiveTopics))) return null;
     if (!type.toUpperCase().includes("PRESENCE") && !url.startsWith("/articles/")) return null;
     return Object.freeze({
       ...story,
@@ -1958,6 +1958,7 @@
     date: story.date,
     republishedDate: story.republishedDate,
     archiveSource: story.archiveSource,
+    archiveTopics: story.archiveTopics,
     readingTime: story.readingTime,
     category: story.category,
     image: story.thumbnail,

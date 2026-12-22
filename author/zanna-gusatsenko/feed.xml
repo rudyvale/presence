@@ -11,9 +11,7 @@
       <guid isPermaLink="false">presence:articles/2026-10-30_polymarket-to-repay-traders-3-9m-after-third-party-script-drain-0b0ed469</guid>
       <pubDate>Fri, 30 Oct 2026 00:00:00 GMT</pubDate>
       <description>A compromised page-speed script drained $2.7 million from 726 wallets. Polymarket is also covering $1.19 million in losses associated with its trading pause.</description>
-      <dc:creator>William M. Peaster</dc:creator>
       <dc:contributor>Zanna Gusatsenko</dc:contributor>
-      <dc:source>https://www.bankless.com/read/news/polymarket-sends-3-9m-back-to-traders-after-vendor-script-drain</dc:source>
     </item>
     <item>
       <title>Ledger Responds to Attack on Hardware Wallets</title>
@@ -21,9 +19,7 @@
       <guid isPermaLink="false">presence:articles/2026-10-15_ledger-responds-to-attack-on-hardware-wallets-4fc49a78</guid>
       <pubDate>Thu, 15 Oct 2026 00:00:00 GMT</pubDate>
       <description>The company is introducing new reseller security measures after criminals reportedly modified hardware wallets to steal recovery phrases.</description>
-      <dc:creator>David Christopher</dc:creator>
       <dc:contributor>Zanna Gusatsenko</dc:contributor>
-      <dc:source>https://www.bankless.com/read/news/ledger-officially-responds-to-hardware-wallet-attack</dc:source>
     </item>
     <item>
       <title>Vitalik Warns of AI Risks to Crypto, Urges Caution on Wallet Moves</title>
@@ -31,9 +27,7 @@
       <guid isPermaLink="false">presence:articles/2026-10-08_vitalik-warns-of-ai-risks-to-crypto-urges-caution-on-wallet-moves-379103bf</guid>
       <pubDate>Thu, 08 Oct 2026 00:00:00 GMT</pubDate>
       <description>Vitalik Buterin has joined Ethereum’s “bunker mode” debate, offering practical guidance on addresses and multisig wallets.</description>
-      <dc:creator>Bankless</dc:creator>
       <dc:contributor>Zanna Gusatsenko</dc:contributor>
-      <dc:source>https://www.bankless.com/read/news/vitalik-flags-ai-risk-to-crypto-warns-against-rushed-wallet-moves</dc:source>
     </item>
     <item>
       <title>Ethereum Foundation Introduces zkAPI for Private AI Payments</title>
@@ -41,9 +35,7 @@
       <guid isPermaLink="false">presence:articles/2026-10-02_ethereum-foundation-introduces-zkapi-for-private-ai-payments-9c9337e0</guid>
       <pubDate>Fri, 02 Oct 2026 00:00:00 GMT</pubDate>
       <description>The Ethereum Foundation and Open Anonymity Project’s zkAPI lets users prepay for AI and other API services on Ethereum, then use zero-knowledge proofs to make payments without directly linking their usage to their identity.</description>
-      <dc:creator>William M. Peaster</dc:creator>
       <dc:contributor>Zanna Gusatsenko</dc:contributor>
-      <dc:source>https://www.bankless.com/read/news/ethereum-foundation-launches-zkapi-for-private-ai-payments</dc:source>
     </item>
     <item>
       <title>Ethena Brings Neobank App to Avalanche</title>
@@ -51,9 +43,7 @@
       <guid isPermaLink="false">presence:articles/2026-09-01_ethena-brings-neobank-app-to-avalanche-fe26d7dd</guid>
       <pubDate>Tue, 01 Sep 2026 00:00:00 GMT</pubDate>
       <description>Ethena has launched Ethena Pay, an app offering USDe rewards, card spending, global transfers, and additional utility for ENA.</description>
-      <dc:creator>David Christopher</dc:creator>
       <dc:contributor>Zanna Gusatsenko</dc:contributor>
-      <dc:source>https://www.bankless.com/read/news/ethena-launches-neobank-app-on-avalanche</dc:source>
     </item>
     <item>
       <title>Phantom to End Sui Support in Second Recent Chain Exit</title>
@@ -61,9 +51,7 @@
       <guid isPermaLink="false">presence:articles/2026-08-24_phantom-to-end-sui-support-in-second-recent-chain-exit-506d33fb</guid>
       <pubDate>Mon, 24 Aug 2026 00:00:00 GMT</pubDate>
       <description>Phantom will discontinue Sui support on September 24, after recently ending support for Monad, as Sui’s total value locked (TVL) remains about 82% below its peak.</description>
-      <dc:creator>David Christopher</dc:creator>
       <dc:contributor>Zanna Gusatsenko</dc:contributor>
-      <dc:source>https://www.bankless.com/read/news/phantom-to-drop-sui-in-second-chain-exit</dc:source>
     </item>
     <item>
       <title>Ramp Brings x402 Payments to AI Agents</title>
@@ -71,9 +59,7 @@
       <guid isPermaLink="false">presence:articles/2026-08-20_ramp-brings-x402-payments-to-ai-agents-f31c980f</guid>
       <pubDate>Thu, 20 Aug 2026 00:00:00 GMT</pubDate>
       <description>Ramp has introduced an alpha that lets AI agents make x402 payments, extending the company’s effort to provide agents with controlled financial capabilities as AWS and Stripe move into agentic payments.</description>
-      <dc:creator>David Christopher</dc:creator>
       <dc:contributor>Zanna Gusatsenko</dc:contributor>
-      <dc:source>https://www.bankless.com/read/news/ramp-adds-x402-payments-for-ai-agents</dc:source>
     </item>
     <item>
       <title>X Weighs Stablecoin Payouts for Creators</title>
@@ -81,9 +67,7 @@
       <guid isPermaLink="false">presence:articles/2026-08-20_x-weighs-stablecoin-payouts-for-creators-56230673</guid>
       <pubDate>Thu, 20 Aug 2026 00:00:00 GMT</pubDate>
       <description>X is considering stablecoin payments to creators as social platforms expand into payments and adopt crypto-based rails.</description>
-      <dc:creator>David Christopher</dc:creator>
       <dc:contributor>Zanna Gusatsenko</dc:contributor>
-      <dc:source>https://www.bankless.com/read/news/x-explores-stablecoin-payments-for-creators</dc:source>
     </item>
     <item>
       <title>Ether.fi Overhauls Its Neobank With New Financial Tools</title>
@@ -91,9 +75,7 @@
       <guid isPermaLink="false">presence:articles/2026-08-13_ether-fi-overhauls-its-neobank-with-new-financial-tools-475e8e5c</guid>
       <pubDate>Thu, 13 Aug 2026 00:00:00 GMT</pubDate>
       <description>Ether.fi's latest neobank upgrade aims to replace users' bank accounts.</description>
-      <dc:creator>Bankless</dc:creator>
       <dc:contributor>Zanna Gusatsenko</dc:contributor>
-      <dc:source>https://www.bankless.com/read/news/etherfi-major-revamp-neobank</dc:source>
     </item>
     <item>
       <title>BitGo Introduces Public Bitcoin Quantum-Risk Checker</title>
@@ -101,9 +83,7 @@
       <guid isPermaLink="false">presence:articles/2026-08-12_bitgo-introduces-public-bitcoin-quantum-risk-checker-72334278</guid>
       <pubDate>Wed, 12 Aug 2026 00:00:00 GMT</pubDate>
       <description>BitGo has released a free tool that assesses Bitcoin addresses for quantum risk according to whether their public keys have been exposed.</description>
-      <dc:creator>David Christopher</dc:creator>
       <dc:contributor>Zanna Gusatsenko</dc:contributor>
-      <dc:source>https://www.bankless.com/bitgo-launches-public-bitcoin-quantum-risk-checker</dc:source>
     </item>
     <item>
       <title>MetaMask Introduces Agent Wallets</title>
@@ -111,9 +91,7 @@
       <guid isPermaLink="false">presence:articles/2026-08-06_metamask-introduces-agent-wallets-dcefcb95</guid>
       <pubDate>Thu, 06 Aug 2026 00:00:00 GMT</pubDate>
       <description>MetaMask has launched Agent Wallet, a self-custodial wallet that lets AI agents trade onchain subject to user-defined limits and security controls.</description>
-      <dc:creator>David Christopher</dc:creator>
       <dc:contributor>Zanna Gusatsenko</dc:contributor>
-      <dc:source>https://www.bankless.com/read/news/metamask-launches-agent-wallets</dc:source>
     </item>
     <item>
       <title>Mastercard and Visa Push Ahead With Stablecoin Plans</title>
@@ -121,9 +99,7 @@
       <guid isPermaLink="false">presence:articles/2026-08-05_mastercard-and-visa-push-ahead-with-stablecoin-plans-de5832fa</guid>
       <pubDate>Wed, 05 Aug 2026 00:00:00 GMT</pubDate>
       <description>The two largest card networks are pursuing different routes toward the same objective: gaining influence over the infrastructure that supports stablecoins.</description>
-      <dc:creator>Bankless</dc:creator>
       <dc:contributor>Zanna Gusatsenko</dc:contributor>
-      <dc:source>https://www.bankless.com/read/news/mastercard-and-visa-continue-advancing-their-stablecoin-ambitions</dc:source>
     </item>
     <item>
       <title>Cloudflare Introduces Programmable Wallets for AI Agents</title>
@@ -131,9 +107,7 @@
       <guid isPermaLink="false">presence:articles/2026-08-04_cloudflare-introduces-programmable-wallets-for-ai-agents-c1942e57</guid>
       <pubDate>Tue, 04 Aug 2026 00:00:00 GMT</pubDate>
       <description>Cloudflare is launching programmable wallets that allow AI agents to pay for APIs and online content with stablecoins via x402, using configurable spending controls.</description>
-      <dc:creator>David Christopher</dc:creator>
       <dc:contributor>Zanna Gusatsenko</dc:contributor>
-      <dc:source>https://www.bankless.com/read/news/cloudflare-launches-programmable-wallets-for-ai-agents</dc:source>
     </item>
     <item>
       <title>The Stablecoin Rationale Behind Stripe’s PayPal Bid</title>
@@ -141,9 +115,7 @@
       <guid isPermaLink="false">presence:articles/2026-07-16_the-stablecoin-rationale-behind-stripe-s-paypal-bid-4207476c</guid>
       <pubDate>Thu, 16 Jul 2026 00:00:00 GMT</pubDate>
       <description>Could PayPal face consumers while Tempo works behind the scenes?</description>
-      <dc:creator>William M. Peaster</dc:creator>
       <dc:contributor>Zanna Gusatsenko</dc:contributor>
-      <dc:source>https://www.bankless.com/read/the-stablecoin-logic-of-stripes-paypal-bid</dc:source>
     </item>
     <item>
       <title>Visa Introduces Stablecoin Platform Centered on OUSD</title>
@@ -151,9 +123,7 @@
       <guid isPermaLink="false">presence:articles/2026-07-16_visa-introduces-stablecoin-platform-centered-on-ousd-d085a0d7</guid>
       <pubDate>Thu, 16 Jul 2026 00:00:00 GMT</pubDate>
       <description>Visa's Stablecoin Platform combines access to OUSD, wallet infrastructure, and treasury integration for institutions moving into crypto.</description>
-      <dc:creator>Bankless</dc:creator>
       <dc:contributor>Zanna Gusatsenko</dc:contributor>
-      <dc:source>https://www.bankless.com/read/news/visa-unveils-stablecoin-platform-with-ousd-at-its-core</dc:source>
     </item>
     <item>
       <title>More Than 140 Companies Join Open USD as Launch Partners</title>
@@ -161,9 +131,7 @@
       <guid isPermaLink="false">presence:articles/2026-06-30_more-than-140-companies-join-open-usd-as-launch-partners-06b8a108</guid>
       <pubDate>Tue, 30 Jun 2026 00:00:00 GMT</pubDate>
       <description>Major players across finance and technology are lining up to support the Open USD stablecoin.</description>
-      <dc:creator>Bankless</dc:creator>
       <dc:contributor>Zanna Gusatsenko</dc:contributor>
-      <dc:source>https://www.bankless.com/read/news/dozens-of-major-companies-become-open-usd-launch-partners</dc:source>
     </item>
     <item>
       <title>Gnosis Pay Suffers Module Attack</title>
@@ -172,7 +140,6 @@
       <pubDate>Mon, 01 Jun 2026 00:00:00 GMT</pubDate>
       <description>Users will be reimbursed, though key questions about the attack vector remain.</description>
       <dc:contributor>Zanna Gusatsenko</dc:contributor>
-      <dc:source>https://www.bankless.com/gnosis-pay-hit-with-module-attack</dc:source>
     </item>
     <item>
       <title>Circle Co-Founder’s Startup Raises $30M to Build Banks for AI Agents</title>
@@ -180,9 +147,7 @@
       <guid isPermaLink="false">presence:articles/2026-05-20_circle-co-founder-s-startup-raises-30m-to-build-banks-for-ai-agents-2161d6fd</guid>
       <pubDate>Wed, 20 May 2026 00:00:00 GMT</pubDate>
       <description>Catena Labs raised $30 million to develop regulated banking infrastructure for AI agents and filed for a national trust bank charter with the OCC.</description>
-      <dc:creator>David Christopher</dc:creator>
       <dc:contributor>Zanna Gusatsenko</dc:contributor>
-      <dc:source>https://www.bankless.com/read/news/circle-co-founder-raise-30m-to-build-banks-for-agents</dc:source>
     </item>
     <item>
       <title>A Guide to MetaMask in 2026</title>
@@ -190,9 +155,7 @@
       <guid isPermaLink="false">presence:articles/2026-04-27_a-guide-to-metamask-in-2026-2e4044da</guid>
       <pubDate>Mon, 27 Apr 2026 00:00:00 GMT</pubDate>
       <description>MetaMask has grown from a basic browser wallet into a broad financial suite. Here is an overview of its features in 2026. Updated: April 2026</description>
-      <dc:creator>Bankless</dc:creator>
       <dc:contributor>Zanna Gusatsenko</dc:contributor>
-      <dc:source>https://www.bankless.com/read/the-bankless-guide-to-metamask</dc:source>
     </item>
     <item>
       <title>Western Union to Launch Stablecoin and Global Spending Card</title>
@@ -200,9 +163,7 @@
       <guid isPermaLink="false">presence:articles/2026-04-27_western-union-to-launch-stablecoin-and-global-spending-card-d26d4720</guid>
       <pubDate>Mon, 27 Apr 2026 00:00:00 GMT</pubDate>
       <description>Western Union’s USDPT stablecoin is set to launch on Solana next month as an internal alternative to SWIFT, with a global spending card planned for later and aimed at markets sensitive to inflation.</description>
-      <dc:creator>David Christopher</dc:creator>
       <dc:contributor>Zanna Gusatsenko</dc:contributor>
-      <dc:source>https://www.bankless.com/read/news/western-union-launching-stablecoin-and-global-spend-card</dc:source>
     </item>
     <item>
       <title>Tether Launches People’s Wallet With Multichain Self-Custody</title>
@@ -210,9 +171,7 @@
       <guid isPermaLink="false">presence:articles/2026-04-14_tether-launches-people-s-wallet-with-multichain-self-custody-2a24b344</guid>
       <pubDate>Tue, 14 Apr 2026 00:00:00 GMT</pubDate>
       <description>Tether’s new self-custodial wallet lets users send its tokens across multiple blockchains without needing a separate gas token.</description>
-      <dc:creator>Jack Inabinet</dc:creator>
       <dc:contributor>Zanna Gusatsenko</dc:contributor>
-      <dc:source>https://www.bankless.com/read/news/tether-debuts-peoples-wallet-targeting-self-custody-at-scale</dc:source>
     </item>
     <item>
       <title>Why Crypto Should Pay Attention to the Gamer Uprising</title>
@@ -220,9 +179,7 @@
       <guid isPermaLink="false">presence:articles/2026-04-14_why-crypto-should-pay-attention-to-the-gamer-uprising-c6e160f1</guid>
       <pubDate>Tue, 14 Apr 2026 00:00:00 GMT</pubDate>
       <description>AAA publishers are facing regulatory pressure to offer protections that indie onchain developers already build into their games.</description>
-      <dc:creator>William M. Peaster</dc:creator>
       <dc:contributor>Zanna Gusatsenko</dc:contributor>
-      <dc:source>https://www.bankless.com/read/the-gamer-uprising-that-crypto-should-pay-attention-to</dc:source>
     </item>
     <item>
       <title>Polygon Labs Reportedly Seeks $100M for Payments Business, The Information Reports</title>
@@ -230,9 +187,7 @@
       <guid isPermaLink="false">presence:articles/2026-04-08_polygon-labs-reportedly-seeks-100m-for-payments-business-the-information-reports-43e10fb9</guid>
       <pubDate>Wed, 08 Apr 2026 00:00:00 GMT</pubDate>
       <description>Polygon Labs is reportedly looking to expand real-world payment use cases on its EVM blockchain through a new stablecoin-focused venture.</description>
-      <dc:creator>Jack Inabinet</dc:creator>
       <dc:contributor>Zanna Gusatsenko</dc:contributor>
-      <dc:source>https://www.bankless.com/read/news/polygon-labs-raising-100m-for-payments-business-the-information</dc:source>
     </item>
     <item>
       <title>Hyperliquid Releases MVP Mobile Trading App on Google Play</title>
@@ -240,9 +195,7 @@
       <guid isPermaLink="false">presence:articles/2026-04-03_hyperliquid-releases-mvp-mobile-trading-app-on-google-play-baecbc82</guid>
       <pubDate>Fri, 03 Apr 2026 00:00:00 GMT</pubDate>
       <description>Hyperliquid has quietly released an Android mobile app. By the time of publication, it had been downloaded more than 500 times.</description>
-      <dc:creator>Jack Inabinet</dc:creator>
       <dc:contributor>Zanna Gusatsenko</dc:contributor>
-      <dc:source>https://www.bankless.com/read/news/hyperliquid-launches-mvp-mobile-trading-app-on-google-play-store</dc:source>
     </item>
     <item>
       <title>Takeover: A Contestable Onchain Market for Fees</title>
@@ -250,9 +203,7 @@
       <guid isPermaLink="false">presence:articles/2026-03-02_takeover-a-contestable-onchain-market-for-fees-54a7c615</guid>
       <pubDate>Mon, 02 Mar 2026 00:00:00 GMT</pubDate>
       <description>Takeover organizes Flaunch-generated ETH trading fees into a 100-tile grid in which every position can be bought at any time.</description>
-      <dc:creator>William M. Peaster</dc:creator>
       <dc:contributor>Zanna Gusatsenko</dc:contributor>
-      <dc:source>https://www.bankless.com/read/takeover-flaunch-fees-game</dc:source>
     </item>
     <item>
       <title>PayPal, MoonPay, and M0 Unify PYUSDx Stablecoin Issuance</title>
@@ -260,9 +211,7 @@
       <guid isPermaLink="false">presence:articles/2026-02-27_paypal-moonpay-and-m0-unify-pyusdx-stablecoin-issuance-5c5b2972</guid>
       <pubDate>Fri, 27 Feb 2026 00:00:00 GMT</pubDate>
       <description>The partnership aims to simplify how developers launch application-specific stablecoins using PYUSDx.</description>
-      <dc:creator>Jack Inabinet</dc:creator>
       <dc:contributor>Zanna Gusatsenko</dc:contributor>
-      <dc:source>https://www.bankless.com/read/news/paypal-moonpay-and-m0-align-on-unified-pyusdx-stablecoin-issuance-framework</dc:source>
     </item>
     <item>
       <title>Starkzap Brings Crypto Features to Any App</title>
@@ -270,9 +219,7 @@
       <guid isPermaLink="false">presence:articles/2026-02-27_starkzap-brings-crypto-features-to-any-app-0229d71c</guid>
       <pubDate>Fri, 27 Feb 2026 00:00:00 GMT</pubDate>
       <description>StarkWare’s new Starkzap SDK could cut the time needed to integrate crypto features from months to minutes.</description>
-      <dc:creator>William M. Peaster</dc:creator>
       <dc:contributor>Zanna Gusatsenko</dc:contributor>
-      <dc:source>https://www.bankless.com/read/starkzap-brings-crypto-powers-to-any-app</dc:source>
     </item>
     <item>
       <title>MetaMask Expands Crypto Card Access Across the U.S. Through Mastercard Partnership</title>
@@ -280,9 +227,7 @@
       <guid isPermaLink="false">presence:articles/2026-02-26_metamask-expands-crypto-card-access-across-the-u-s-through-mastercard-partnership-ed2de448</guid>
       <pubDate>Thu, 26 Feb 2026 00:00:00 GMT</pubDate>
       <description>The nationwide U.S. launch follows a successful year-long European pilot, first unveiled at ETHDenver 2025.</description>
-      <dc:creator>Jack Inabinet</dc:creator>
       <dc:contributor>Zanna Gusatsenko</dc:contributor>
-      <dc:source>https://www.bankless.com/read/news/metamask-brings-crypto-card-to-america-with-mastercard-partnership</dc:source>
     </item>
     <item>
       <title>Meta Reportedly Seeks Partners for Stablecoin Return, CoinDesk Reports</title>
@@ -290,9 +235,7 @@
       <guid isPermaLink="false">presence:articles/2026-02-24_meta-reportedly-seeks-partners-for-stablecoin-return-coindesk-reports-5e29e446</guid>
       <pubDate>Tue, 24 Feb 2026 00:00:00 GMT</pubDate>
       <description>Meta is reportedly reviving its stablecoin ambitions and aiming for a launch in the second half of 2026.</description>
-      <dc:creator>Jack Inabinet</dc:creator>
       <dc:contributor>Zanna Gusatsenko</dc:contributor>
-      <dc:source>https://www.bankless.com/read/news/zuckerbergs-meta-seeking-partners-for-stablecoin-revival-coindesk</dc:source>
     </item>
     <item>
       <title>Aave Labs Seeks $33M from DAO in Exchange for Product Revenue Rights</title>
@@ -300,9 +243,7 @@
       <guid isPermaLink="false">presence:articles/2026-02-12_aave-labs-seeks-33m-from-dao-in-exchange-for-product-revenue-rights-ce8e4564</guid>
       <pubDate>Thu, 12 Feb 2026 00:00:00 GMT</pubDate>
       <description>Aave Labs is seeking a quarter of the DAO’s cash reserves in exchange for rights to future product revenue.</description>
-      <dc:creator>Jack Inabinet</dc:creator>
       <dc:contributor>Zanna Gusatsenko</dc:contributor>
-      <dc:source>https://www.bankless.com/read/news/aave-labs-wants-33m-from-dao-for-product-revenue-rights</dc:source>
     </item>
     <item>
       <title>Coinbase Expands Toward an “Everything Exchange” With Stocks and Prediction Markets</title>
@@ -310,9 +251,7 @@
       <guid isPermaLink="false">presence:articles/2025-12-18_coinbase-expands-toward-an-everything-exchange-with-stocks-and-prediction-market-03f1935d</guid>
       <pubDate>Thu, 18 Dec 2025 00:00:00 GMT</pubDate>
       <description>The company also unveiled Solana DEX trading, derivatives and stablecoin tools as part of a broad product push.</description>
-      <dc:creator>Bankless</dc:creator>
       <dc:contributor>Zanna Gusatsenko</dc:contributor>
-      <dc:source>https://www.bankless.com/read/news/coinbase-rolls-out-stocks-prediction-markets-in-everything-exchange-push</dc:source>
     </item>
     <item>
       <title>Former Signature Bank Executives Launch Blockchain-Based Neobank N3XT</title>
@@ -320,9 +259,7 @@
       <guid isPermaLink="false">presence:articles/2025-12-04_former-signature-bank-executives-launch-blockchain-based-neobank-n3xt-28ebe7c6</guid>
       <pubDate>Thu, 04 Dec 2025 00:00:00 GMT</pubDate>
       <description>N3XT aims to modernize business-to-business payments.</description>
-      <dc:creator>Jack Inabinet</dc:creator>
       <dc:contributor>Zanna Gusatsenko</dc:contributor>
-      <dc:source>https://www.bankless.com/read/news/former-signature-bank-execs-launch-n3xt-blockchain-based-neobank</dc:source>
     </item>
     <item>
       <title>Towns Turns Group Chats Into Revenue Hubs</title>
@@ -330,9 +267,7 @@
       <guid isPermaLink="false">presence:articles/2025-12-01_towns-turns-group-chats-into-revenue-hubs-bd8fcaf6</guid>
       <pubDate>Mon, 01 Dec 2025 00:00:00 GMT</pubDate>
       <description>A beginner’s guide to Towns, a chat app on Base that lets communities earn, trade, tip, and run bots within their conversations.</description>
-      <dc:creator>William M. Peaster</dc:creator>
       <dc:contributor>Zanna Gusatsenko</dc:contributor>
-      <dc:source>https://www.bankless.com/read/towns-base-chat-app</dc:source>
     </item>
     <item>
       <title>How to Set Up Banking in World App</title>
@@ -340,9 +275,7 @@
       <guid isPermaLink="false">presence:articles/2025-11-25_how-to-set-up-banking-in-world-app-801cdf21</guid>
       <pubDate>Tue, 25 Nov 2025 00:00:00 GMT</pubDate>
       <description>Create a virtual bank account and have your paychecks deposited onchain.</description>
-      <dc:creator>David Christopher</dc:creator>
       <dc:contributor>Zanna Gusatsenko</dc:contributor>
-      <dc:source>https://www.bankless.com/read/how-to-start-banking-with-world-app</dc:source>
     </item>
     <item>
       <title>Klarna Launches Dollar-Backed Stablecoin on Stripe’s Tempo Testnet</title>
@@ -350,9 +283,7 @@
       <guid isPermaLink="false">presence:articles/2025-11-25_klarna-launches-dollar-backed-stablecoin-on-stripe-s-tempo-testnet-f166272b</guid>
       <pubDate>Tue, 25 Nov 2025 00:00:00 GMT</pubDate>
       <description>The fintech company has debuted KlarnaUSD on Tempo’s testnet.</description>
-      <dc:creator>Bankless</dc:creator>
       <dc:contributor>Zanna Gusatsenko</dc:contributor>
-      <dc:source>https://www.bankless.com/read/news/buy-now-pay-later-giant-klarna-prepping-stablecoin-on-stripes-tempo-chain</dc:source>
     </item>
     <item>
       <title>Samourai Wallet Founders Receive Prison Sentences</title>
@@ -360,9 +291,7 @@
       <guid isPermaLink="false">presence:articles/2025-11-20_samourai-wallet-founders-receive-prison-sentences-fb80756d</guid>
       <pubDate>Thu, 20 Nov 2025 00:00:00 GMT</pubDate>
       <description>The wallet’s chief executive and chief technology officer were sentenced to five and four years in prison, respectively.</description>
-      <dc:creator>Jack Inabinet</dc:creator>
       <dc:contributor>Zanna Gusatsenko</dc:contributor>
-      <dc:source>https://www.bankless.com/read/news/samourai-wallet-co-founders-sentenced-to-prison</dc:source>
     </item>
     <item>
       <title>Revolut’s Polygon Integration Tops $690M in Transaction Volume</title>
@@ -370,9 +299,7 @@
       <guid isPermaLink="false">presence:articles/2025-11-18_revolut-s-polygon-integration-tops-690m-in-transaction-volume-1f2fe3ae</guid>
       <pubDate>Tue, 18 Nov 2025 00:00:00 GMT</pubDate>
       <description>More than 14 million registered accounts use Revolut’s crypto services.</description>
-      <dc:creator>Jack Inabinet</dc:creator>
       <dc:contributor>Zanna Gusatsenko</dc:contributor>
-      <dc:source>https://www.bankless.com/read/news/revoluts-polygon-network-integration-surpasses-690m-in-volume</dc:source>
     </item>
     <item>
       <title>Jack Dorsey’s Block Enables Bitcoin Payments at 4 Million Square Merchants</title>
@@ -380,9 +307,7 @@
       <guid isPermaLink="false">presence:articles/2025-11-10_jack-dorsey-s-block-enables-bitcoin-payments-at-4-million-square-merchants-e9810250</guid>
       <pubDate>Mon, 10 Nov 2025 00:00:00 GMT</pubDate>
       <description>Every Square point-of-sale terminal now supports BTC transactions over the Lightning Network.</description>
-      <dc:creator>William M. Peaster</dc:creator>
       <dc:contributor>Zanna Gusatsenko</dc:contributor>
-      <dc:source>https://www.bankless.com/read/news/jack-dorseys-block-brings-bitcoin-payments-to-4-million-square-merchants</dc:source>
     </item>
     <item>
       <title>Samourai Wallet Co-Founder Receives Five-Year Prison Sentence</title>
@@ -390,9 +315,7 @@
       <guid isPermaLink="false">presence:articles/2025-11-06_samourai-wallet-co-founder-receives-five-year-prison-sentence-bb8729b3</guid>
       <pubDate>Thu, 06 Nov 2025 00:00:00 GMT</pubDate>
       <description>Prosecutors said the crypto wallet’s mixing feature was used to launder millions of dollars in illicit funds.</description>
-      <dc:creator>Bankless</dc:creator>
       <dc:contributor>Zanna Gusatsenko</dc:contributor>
-      <dc:source>https://www.bankless.com/read/news/samourai-wallet-co-founder-sentenced-to-five-years-in-prison</dc:source>
     </item>
     <item>
       <title>How to Make Private Swaps with the Zcash Zashi Wallet</title>
@@ -400,9 +323,7 @@
       <guid isPermaLink="false">presence:articles/2025-10-27_how-to-make-private-swaps-with-the-zcash-zashi-wallet-164688a4</guid>
       <pubDate>Mon, 27 Oct 2025 00:00:00 GMT</pubDate>
       <description>As Zcash rides a renewed wave of interest in crypto privacy, the Zashi wallet illustrates how private onchain transactions can be made easier to use.</description>
-      <dc:creator>William M. Peaster</dc:creator>
       <dc:contributor>Zanna Gusatsenko</dc:contributor>
-      <dc:source>https://www.bankless.com/read/zcash-zashi-privacy-wallet</dc:source>
     </item>
     <item>
       <title>Stable Blockchain’s Pre-Deposit Vault Reaches Its $825M Cap Within Minutes</title>
@@ -410,9 +331,7 @@
       <guid isPermaLink="false">presence:articles/2025-10-24_stable-blockchain-s-pre-deposit-vault-reaches-its-825m-cap-within-minutes-95c41cb0</guid>
       <pubDate>Fri, 24 Oct 2025 00:00:00 GMT</pubDate>
       <description>Large deposits made before the vault was announced are drawing scrutiny.</description>
-      <dc:creator>Jack Inabinet</dc:creator>
       <dc:contributor>Zanna Gusatsenko</dc:contributor>
-      <dc:source>https://www.bankless.com/read/news/stable</dc:source>
     </item>
     <item>
       <title>House of Doge Takes Majority Stake in Italian Professional Football Club</title>
@@ -420,9 +339,7 @@
       <guid isPermaLink="false">presence:articles/2025-10-20_house-of-doge-takes-majority-stake-in-italian-professional-football-club-99663bc5</guid>
       <pubDate>Mon, 20 Oct 2025 00:00:00 GMT</pubDate>
       <description>Dogecoin’s corporate arm is now the largest equity holder in U.S. Triestina Calcio 1918.</description>
-      <dc:creator>Jack Inabinet</dc:creator>
       <dc:contributor>Zanna Gusatsenko</dc:contributor>
-      <dc:source>https://www.bankless.com/read/news/house-of-doge-buys-italian-pro-football-club</dc:source>
     </item>
     <item>
       <title>Tether Introduces Open-Source Wallet Development Kit</title>
@@ -430,9 +347,7 @@
       <guid isPermaLink="false">presence:articles/2025-10-17_tether-introduces-open-source-wallet-development-kit-2b8cb125</guid>
       <pubDate>Fri, 17 Oct 2025 00:00:00 GMT</pubDate>
       <description>Tether says its new toolkit is designed to support financial autonomy for people and AI agents.</description>
-      <dc:creator>Jack Inabinet</dc:creator>
       <dc:contributor>Zanna Gusatsenko</dc:contributor>
-      <dc:source>https://www.bankless.com/read/news/tether-launches-open-source-wallet-development-kit</dc:source>
     </item>
     <item>
       <title>Stripe Brings Stablecoin Payments to Recurring Subscriptions</title>
@@ -440,9 +355,7 @@
       <guid isPermaLink="false">presence:articles/2025-10-14_stripe-brings-stablecoin-payments-to-recurring-subscriptions-efd31d21</guid>
       <pubDate>Tue, 14 Oct 2025 00:00:00 GMT</pubDate>
       <description>Stripe is extending its crypto payment services with USDC subscriptions on Base and Polygon.</description>
-      <dc:creator>Bankless</dc:creator>
       <dc:contributor>Zanna Gusatsenko</dc:contributor>
-      <dc:source>https://www.bankless.com/read/news/stripe-adds-stablecoin-support-for-recurring-subscription-payments</dc:source>
     </item>
     <item>
       <title>PayPay Takes 40% Stake in Binance Japan</title>
@@ -450,9 +363,7 @@
       <guid isPermaLink="false">presence:articles/2025-10-09_paypay-takes-40-stake-in-binance-japan-3c4cd810</guid>
       <pubDate>Thu, 09 Oct 2025 00:00:00 GMT</pubDate>
       <description>Binance Japan users will also be able to deposit and withdraw PayPay Money directly.</description>
-      <dc:creator>Bankless</dc:creator>
       <dc:contributor>Zanna Gusatsenko</dc:contributor>
-      <dc:source>https://www.bankless.com/read/news/softbanks-paypay-acquires-40-stake-in-binance-japan</dc:source>
     </item>
     <item>
       <title>Samsung and Coinbase Bring Crypto Access to More Than 75 Million Galaxy Users</title>
@@ -460,9 +371,7 @@
       <guid isPermaLink="false">presence:articles/2025-10-03_samsung-and-coinbase-bring-crypto-access-to-more-than-75-million-galaxy-users-c71d04e2</guid>
       <pubDate>Fri, 03 Oct 2025 00:00:00 GMT</pubDate>
       <description>Galaxy users in the U.S. will receive limited-time access to Coinbase One through Samsung Wallet.</description>
-      <dc:creator>Bankless</dc:creator>
       <dc:contributor>Zanna Gusatsenko</dc:contributor>
-      <dc:source>https://www.bankless.com/read/news/samsung-partners-with-coinbase-to-bring-crypto-to-75m-galaxy-users</dc:source>
     </item>
     <item>
       <title>Phantom Wallet Introduces CASH Stablecoin Payments Platform</title>
@@ -470,9 +379,7 @@
       <guid isPermaLink="false">presence:articles/2025-09-30_phantom-wallet-introduces-cash-stablecoin-payments-platform-0803eeed</guid>
       <pubDate>Tue, 30 Sep 2025 00:00:00 GMT</pubDate>
       <description>Phantom is launching Phantom Cash, a stablecoin-based payments service that brings banking features, debit cards, and peer-to-peer transfers into its crypto wallet.</description>
-      <dc:creator>Bankless</dc:creator>
       <dc:contributor>Zanna Gusatsenko</dc:contributor>
-      <dc:source>https://www.bankless.com/read/news/phantom-wallet-rolls-out-cash-stablecoin-platform</dc:source>
     </item>
     <item>
       <title>Swift Plans Blockchain Ledger for Global Cross-Border Payments</title>
@@ -480,9 +387,7 @@
       <guid isPermaLink="false">presence:articles/2025-09-29_swift-plans-blockchain-ledger-for-global-cross-border-payments-215d0194</guid>
       <pubDate>Mon, 29 Sep 2025 00:00:00 GMT</pubDate>
       <description>Swift plans to integrate a blockchain-based shared ledger into its global payments infrastructure.</description>
-      <dc:creator>Bankless</dc:creator>
       <dc:contributor>Zanna Gusatsenko</dc:contributor>
-      <dc:source>https://www.bankless.com/read/news/swift-to-develop-blockchain-ledger-for-global-cross-border-payments</dc:source>
     </item>
     <item>
       <title>Trump-backed World Liberty Financial plans debit card launch</title>
@@ -490,9 +395,7 @@
       <guid isPermaLink="false">presence:articles/2025-09-23_trump-backed-world-liberty-financial-plans-debit-card-launch-cb9a6060</guid>
       <pubDate>Tue, 23 Sep 2025 00:00:00 GMT</pubDate>
       <description>Co-founder Zak Folkman says the project is pursuing chain-agnostic growth as it develops a long-term stablecoin ecosystem.</description>
-      <dc:creator>Bankless</dc:creator>
       <dc:contributor>Zanna Gusatsenko</dc:contributor>
-      <dc:source>https://www.bankless.com/read/trumps-world-liberty-financial-to-launch-debit-card</dc:source>
     </item>
     <item>
       <title>Google and Coinbase Partner on Standards for AI-Agent Stablecoin Payments</title>
@@ -500,9 +403,7 @@
       <guid isPermaLink="false">presence:articles/2025-09-16_google-and-coinbase-partner-on-standards-for-ai-agent-stablecoin-payments-d60425b1</guid>
       <pubDate>Tue, 16 Sep 2025 00:00:00 GMT</pubDate>
       <description>The open-source standard adds card and crypto payment rails for transactions between AI agents.</description>
-      <dc:creator>Bankless</dc:creator>
       <dc:contributor>Zanna Gusatsenko</dc:contributor>
-      <dc:source>https://www.bankless.com/read/google-and-coinbase-collab-on-ai-agent-stablecoin-payments-standards</dc:source>
     </item>
     <item>
       <title>PayPal Introduces Crypto-Enabled Peer-to-Peer Payment Links</title>
@@ -510,9 +411,7 @@
       <guid isPermaLink="false">presence:articles/2025-09-15_paypal-introduces-crypto-enabled-peer-to-peer-payment-links-921093f0</guid>
       <pubDate>Mon, 15 Sep 2025 00:00:00 GMT</pubDate>
       <description>PayPal’s new “PayPal Links” feature will support Bitcoin, Ethereum, and PYUSD.</description>
-      <dc:creator>Bankless</dc:creator>
       <dc:contributor>Zanna Gusatsenko</dc:contributor>
-      <dc:source>https://www.bankless.com/read/paypal-debuts-crypto-friendly-peer-to-peer-payment-links-feature</dc:source>
     </item>
     <item>
       <title>Coinbase Brings Sensible Founders on Board</title>
@@ -520,9 +419,7 @@
       <guid isPermaLink="false">presence:articles/2025-09-09_coinbase-brings-sensible-founders-on-board-ef790353</guid>
       <pubDate>Tue, 09 Sep 2025 00:00:00 GMT</pubDate>
       <description>Sensible co-founders Jacob Frantz and Zachary Salmon will lead Coinbase’s onchain consumer efforts as their company winds down.</description>
-      <dc:creator>Bankless</dc:creator>
       <dc:contributor>Zanna Gusatsenko</dc:contributor>
-      <dc:source>https://www.bankless.com/read/coinbase-acquihires-sensible-founders</dc:source>
     </item>
     <item>
       <title>MetaMask Introduces Social Login for Wallet Creation</title>
@@ -530,9 +427,7 @@
       <guid isPermaLink="false">presence:articles/2025-08-27_metamask-introduces-social-login-for-wallet-creation-c36efc64</guid>
       <pubDate>Wed, 27 Aug 2025 00:00:00 GMT</pubDate>
       <description>The feature allows users to create, back up, and recover wallets through Google or Apple accounts.</description>
-      <dc:creator>Bankless</dc:creator>
       <dc:contributor>Zanna Gusatsenko</dc:contributor>
-      <dc:source>https://www.bankless.com/read/metamask-adds-social-login-for-wallet-creation</dc:source>
     </item>
     <item>
       <title>Robinhood Introduces Football Prediction Markets</title>
@@ -540,9 +435,7 @@
       <guid isPermaLink="false">presence:articles/2025-08-19_robinhood-introduces-football-prediction-markets-1f7af359</guid>
       <pubDate>Tue, 19 Aug 2025 00:00:00 GMT</pubDate>
       <description>Robinhood is entering football wagering through a partnership with Kalshi.</description>
-      <dc:creator>Bankless</dc:creator>
       <dc:contributor>Zanna Gusatsenko</dc:contributor>
-      <dc:source>https://www.bankless.com/read/robinhood-adds-football-prediction-markets</dc:source>
     </item>
     <item>
       <title>Circle Introduces Arc, an EVM-Compatible Layer-1 Blockchain</title>
@@ -550,9 +443,7 @@
       <guid isPermaLink="false">presence:articles/2025-08-12_circle-introduces-arc-an-evm-compatible-layer-1-blockchain-f11c1c15</guid>
       <pubDate>Tue, 12 Aug 2025 00:00:00 GMT</pubDate>
       <description>The stablecoin issuer has launched a blockchain designed to support transactions using USDC.</description>
-      <dc:creator>Bankless</dc:creator>
       <dc:contributor>Zanna Gusatsenko</dc:contributor>
-      <dc:source>https://www.bankless.com/read/circle-unveils-arc-its-evm-compatible-l1</dc:source>
     </item>
     <item>
       <title>Spark Aims to Make Bitcoin Spendable Again</title>
@@ -560,9 +451,7 @@
       <guid isPermaLink="false">presence:articles/2025-08-11_spark-aims-to-make-bitcoin-spendable-again-a2066fbe</guid>
       <pubDate>Mon, 11 Aug 2025 00:00:00 GMT</pubDate>
       <description>Spark is a Bitcoin “L2” that uses statechains to enable fast, inexpensive, self-custodial transactions.</description>
-      <dc:creator>William M. Peaster</dc:creator>
       <dc:contributor>Zanna Gusatsenko</dc:contributor>
-      <dc:source>https://www.bankless.com/read/bitcoin-spendable-spark</dc:source>
     </item>
     <item>
       <title>Base App Preview: A Crypto Wallet, Onchain Social, and More</title>
@@ -570,9 +459,7 @@
       <guid isPermaLink="false">presence:articles/2025-07-30_base-app-preview-a-crypto-wallet-onchain-social-and-more-94110145</guid>
       <pubDate>Wed, 30 Jul 2025 00:00:00 GMT</pubDate>
       <description>A look inside the new Base app, which brings Farcaster and Zora together in an onchain “everything app.”</description>
-      <dc:creator>William M. Peaster</dc:creator>
       <dc:contributor>Zanna Gusatsenko</dc:contributor>
-      <dc:source>https://www.bankless.com/read/base-app-preview-crypto-onchain</dc:source>
     </item>
     <item>
       <title>Coinbase Introduces Base as an “Everything” App</title>
@@ -580,9 +467,7 @@
       <guid isPermaLink="false">presence:articles/2025-07-17_coinbase-introduces-base-as-an-everything-app-f98a6eb0</guid>
       <pubDate>Thu, 17 Jul 2025 00:00:00 GMT</pubDate>
       <description>Coinbase’s rebranded mobile wallet brings together on-chain finance, social networking, and AI tools.</description>
-      <dc:creator>Bankless</dc:creator>
       <dc:contributor>Zanna Gusatsenko</dc:contributor>
-      <dc:source>https://www.bankless.com/coinbase-launches-base-everything-app</dc:source>
     </item>
     <item>
       <title>Pump.fun Buys Wallet-Tracking Platform Kolscan</title>
@@ -590,9 +475,7 @@
       <guid isPermaLink="false">presence:articles/2025-07-11_pump-fun-buys-wallet-tracking-platform-kolscan-19fec530</guid>
       <pubDate>Fri, 11 Jul 2025 00:00:00 GMT</pubDate>
       <description>The memecoin launchpad’s first acquisition expands its focus to wallet analytics and copy trading.</description>
-      <dc:creator>Bankless</dc:creator>
       <dc:contributor>Zanna Gusatsenko</dc:contributor>
-      <dc:source>https://www.bankless.com/read/pump-fun-acquires-a-wallet-tracker</dc:source>
     </item>
     <item>
       <title>Ledger Faces Criticism for Ending Nano S Software Support</title>
@@ -600,9 +483,7 @@
       <guid isPermaLink="false">presence:articles/2025-06-27_ledger-faces-criticism-for-ending-nano-s-software-support-2541b378</guid>
       <pubDate>Fri, 27 Jun 2025 00:00:00 GMT</pubDate>
       <description>The hardware wallet, discontinued in 2022, will no longer receive essential software updates.</description>
-      <dc:creator>Bankless</dc:creator>
       <dc:contributor>Zanna Gusatsenko</dc:contributor>
-      <dc:source>https://www.bankless.com/read/ledger-courts-critiques-over-killing-nano-s-software-support</dc:source>
     </item>
     <item>
       <title>Kraken Challenges Cash App with 'Krak'</title>
@@ -610,9 +491,7 @@
       <guid isPermaLink="false">presence:articles/2025-06-26_kraken-challenges-cash-app-with-krak-3a98de95</guid>
       <pubDate>Thu, 26 Jun 2025 00:00:00 GMT</pubDate>
       <description>The mobile payments app will let users send one another cash and a range of crypto tokens.</description>
-      <dc:creator>Bankless</dc:creator>
       <dc:contributor>Zanna Gusatsenko</dc:contributor>
-      <dc:source>https://www.bankless.com/read/kraken-takes-on-cash-app-with-krak</dc:source>
     </item>
     <item>
       <title>Mastercard Partners with Chainlink to Connect Card Payments and Blockchain</title>
@@ -620,9 +499,7 @@
       <guid isPermaLink="false">presence:articles/2025-06-24_mastercard-partners-with-chainlink-to-connect-card-payments-and-blockchain-df97af72</guid>
       <pubDate>Tue, 24 Jun 2025 00:00:00 GMT</pubDate>
       <description>The integration is designed to help cardholders convert fiat currency into cryptocurrency.</description>
-      <dc:creator>Bankless</dc:creator>
       <dc:contributor>Zanna Gusatsenko</dc:contributor>
-      <dc:source>https://www.bankless.com/read/mastercard-announces-partnership-with-chainlink</dc:source>
     </item>
     <item>
       <title>Amazon and Walmart Are “Exploring” Their Own Stablecoins, WSJ Reports</title>
@@ -630,9 +507,7 @@
       <guid isPermaLink="false">presence:articles/2025-06-13_amazon-and-walmart-are-exploring-their-own-stablecoins-wsj-reports-a617a9b9</guid>
       <pubDate>Fri, 13 Jun 2025 00:00:00 GMT</pubDate>
       <description>The Wall Street Journal reports that the retail giants are considering proprietary stablecoins as regulatory clarity increases.</description>
-      <dc:creator>Bankless</dc:creator>
       <dc:contributor>Zanna Gusatsenko</dc:contributor>
-      <dc:source>https://www.bankless.com/read/amazon-walmart-exploring-their-own-stablecoins-wsj</dc:source>
     </item>
     <item>
       <title>Stripe to Acquire Privy</title>
@@ -640,9 +515,7 @@
       <guid isPermaLink="false">presence:articles/2025-06-11_stripe-to-acquire-privy-13d8f06b</guid>
       <pubDate>Wed, 11 Jun 2025 00:00:00 GMT</pubDate>
       <description>The payments giant is buying the wallet infrastructure startup for an undisclosed amount.</description>
-      <dc:creator>Bankless</dc:creator>
       <dc:contributor>Zanna Gusatsenko</dc:contributor>
-      <dc:source>https://www.bankless.com/read/stripe-is-buying-privy</dc:source>
     </item>
     <item>
       <title>Wall Street’s Stablecoin Surprise</title>
@@ -650,10 +523,7 @@
       <guid isPermaLink="false">presence:articles/2025-06-06_wall-street-s-stablecoin-surprise-9a2a100f</guid>
       <pubDate>Fri, 06 Jun 2025 00:00:00 GMT</pubDate>
       <description>Weekly recap: Circle exceeds expectations as Trump-linked crypto ventures turn adversarial.</description>
-      <dc:creator>Jack Inabinet</dc:creator>
-      <dc:creator>David Christopher</dc:creator>
       <dc:contributor>Zanna Gusatsenko</dc:contributor>
-      <dc:source>https://www.bankless.com/read/wall-streets-stablecoin-stunner</dc:source>
     </item>
     <item>
       <title>Meta Considers a Return to Stablecoins</title>
@@ -661,9 +531,7 @@
       <guid isPermaLink="false">presence:articles/2025-05-09_meta-considers-a-return-to-stablecoins-b7756908</guid>
       <pubDate>Fri, 09 May 2025 00:00:00 GMT</pubDate>
       <description>Years after shutting down its Diem project, Meta CEO Mark Zuckerberg is considering stablecoin integrations to lower payment costs across the company’s platforms.</description>
-      <dc:creator>Bankless</dc:creator>
       <dc:contributor>Zanna Gusatsenko</dc:contributor>
-      <dc:source>https://www.bankless.com/read/meta-planning-to-re-enter-stablecoin-space</dc:source>
     </item>
     <item>
       <title>Stripe Introduces Accounts Powered by Stablecoins</title>
@@ -671,9 +539,7 @@
       <guid isPermaLink="false">presence:articles/2025-05-08_stripe-introduces-accounts-powered-by-stablecoins-14833e5a</guid>
       <pubDate>Thu, 08 May 2025 00:00:00 GMT</pubDate>
       <description>The payments giant completed its $1.1 billion acquisition of Bridge in February.</description>
-      <dc:creator>Bankless</dc:creator>
       <dc:contributor>Zanna Gusatsenko</dc:contributor>
-      <dc:source>https://www.bankless.com/read/stripe-launches-stablecoin-powered-accounts</dc:source>
     </item>
     <item>
       <title>Nike Sued for $5 Million Over RTFKT NFT Drop</title>
@@ -681,9 +547,7 @@
       <guid isPermaLink="false">presence:articles/2025-04-28_nike-sued-for-5-million-over-rtfkt-nft-drop-01942db0</guid>
       <pubDate>Mon, 28 Apr 2025 00:00:00 GMT</pubDate>
       <description>Nike is facing a $5 million lawsuit alleging securities violations related to its RTFKT NFT drop. Investors say the company’s withdrawal of support devalued the NFTs.</description>
-      <dc:creator>Bankless</dc:creator>
       <dc:contributor>Zanna Gusatsenko</dc:contributor>
-      <dc:source>https://www.bankless.com/read/nike-facing-class-action-suit-over-rtfkt-nft-drop</dc:source>
     </item>
     <item>
       <title>Coinbase and PayPal Expand Their Stablecoin Partnership</title>
@@ -691,9 +555,7 @@
       <guid isPermaLink="false">presence:articles/2025-04-24_coinbase-and-paypal-expand-their-stablecoin-partnership-e2e57f55</guid>
       <pubDate>Thu, 24 Apr 2025 00:00:00 GMT</pubDate>
       <description>Coinbase will let users redeem PYUSD directly for dollars without fees.</description>
-      <dc:creator>Bankless</dc:creator>
       <dc:contributor>Zanna Gusatsenko</dc:contributor>
-      <dc:source>https://www.bankless.com/read/coinbase-expands-its-paypal-stablecoin-partnership</dc:source>
     </item>
     <item>
       <title>Circle Introduces Payments Network for Banks</title>
@@ -701,9 +563,7 @@
       <guid isPermaLink="false">presence:articles/2025-04-21_circle-introduces-payments-network-for-banks-8feabcdf</guid>
       <pubDate>Mon, 21 Apr 2025 00:00:00 GMT</pubDate>
       <description>Circle has unveiled a new product for payments and cross-border remittances.</description>
-      <dc:creator>Bankless</dc:creator>
       <dc:contributor>Zanna Gusatsenko</dc:contributor>
-      <dc:source>https://www.bankless.com/read/circle-launching-new-payments-network-for-banks</dc:source>
     </item>
     <item>
       <title>How Stablecoins Can Improve the World</title>
@@ -711,9 +571,7 @@
       <guid isPermaLink="false">presence:articles/2025-04-03_how-stablecoins-can-improve-the-world-1130628a</guid>
       <pubDate>Thu, 03 Apr 2025 00:00:00 GMT</pubDate>
       <description>This cycle, much of the crypto industry has focused on shaping the internet’s future by creating new tokens. Yet alongside the noise on Crypto Twitter, a quieter shift has been expanding access to financial services in parts of the world.</description>
-      <dc:creator>Nick Shaheen</dc:creator>
       <dc:contributor>Zanna Gusatsenko</dc:contributor>
-      <dc:source>https://www.bankless.com/read/how-stablecoins-make-the-world-better</dc:source>
     </item>
     <item>
       <title>A Beginner’s Guide to Coldlink</title>
@@ -721,9 +579,7 @@
       <guid isPermaLink="false">presence:articles/2025-04-02_a-beginner-s-guide-to-coldlink-2d670adb</guid>
       <pubDate>Wed, 02 Apr 2025 00:00:00 GMT</pubDate>
       <description>Coldlink is a verification tool for securely connecting blockchain addresses with other identifiers.</description>
-      <dc:creator>William M. Peaster</dc:creator>
       <dc:contributor>Zanna Gusatsenko</dc:contributor>
-      <dc:source>https://www.bankless.com/read/getting-started-with-coldlink</dc:source>
     </item>
     <item>
       <title>Coinboost: An Onchain Growth Engine for Zora Coins</title>
@@ -731,9 +587,7 @@
       <guid isPermaLink="false">presence:articles/2025-03-31_coinboost-an-onchain-growth-engine-for-zora-coins-4c12cf6b</guid>
       <pubDate>Mon, 31 Mar 2025 00:00:00 GMT</pubDate>
       <description>Coinboost is a new tool for encouraging trades and increasing the visibility of Zora Coins.</description>
-      <dc:creator>William M. Peaster</dc:creator>
       <dc:contributor>Zanna Gusatsenko</dc:contributor>
-      <dc:source>https://www.bankless.com/read/coinboost-zora-coins</dc:source>
     </item>
     <item>
       <title>Forgotten Runiverse 101: A Beginner’s Guide to Getting Started</title>
@@ -741,9 +595,7 @@
       <guid isPermaLink="false">presence:articles/2025-03-26_forgotten-runiverse-101-a-beginner-s-guide-to-getting-started-3d475a03</guid>
       <pubDate>Wed, 26 Mar 2025 00:00:00 GMT</pubDate>
       <description>Forgotten Runiverse has opened to players. The MMORPG on Ronin lets players explore, craft, battle, and earn.</description>
-      <dc:creator>William M. Peaster</dc:creator>
       <dc:contributor>Zanna Gusatsenko</dc:contributor>
-      <dc:source>https://www.bankless.com/read/forgotten-runiverse-101</dc:source>
     </item>
     <item>
       <title>MoonPay Buys Stablecoin Infrastructure Firm Iron for More Than $100 Million, The Block Reports</title>
@@ -751,9 +603,7 @@
       <guid isPermaLink="false">presence:articles/2025-03-13_moonpay-buys-stablecoin-infrastructure-firm-iron-for-more-than-100-million-the-b-9ef5705e</guid>
       <pubDate>Thu, 13 Mar 2025 00:00:00 GMT</pubDate>
       <description>The deal is another sign that major players in crypto see stablecoins as an established business.</description>
-      <dc:creator>Bankless</dc:creator>
       <dc:contributor>Zanna Gusatsenko</dc:contributor>
-      <dc:source>https://www.bankless.com/read/moonpay-acquires-stablecoin-infra-company-iron-the-block</dc:source>
     </item>
     <item>
       <title>California Regulators Close Dozens of Crypto Scam Websites</title>
@@ -761,9 +611,7 @@
       <guid isPermaLink="false">presence:articles/2025-03-11_california-regulators-close-dozens-of-crypto-scam-websites-780a7a4f</guid>
       <pubDate>Tue, 11 Mar 2025 00:00:00 GMT</pubDate>
       <description>While federal regulators are easing their crypto enforcement efforts, California authorities are intensifying theirs.</description>
-      <dc:creator>Bankless</dc:creator>
       <dc:contributor>Zanna Gusatsenko</dc:contributor>
-      <dc:source>https://www.bankless.com/read/california-regulators-shut-down-dozens-of-crypto-scam-sites</dc:source>
     </item>
     <item>
       <title>StarkWare Establishes a “Strategic Bitcoin Reserve”</title>
@@ -771,9 +619,7 @@
       <guid isPermaLink="false">presence:articles/2025-03-11_starkware-establishes-a-strategic-bitcoin-reserve-39f50876</guid>
       <pubDate>Tue, 11 Mar 2025 00:00:00 GMT</pubDate>
       <description>The reserve is part of StarkWare’s effort to connect the ETH and BTC ecosystems.</description>
-      <dc:creator>Bankless</dc:creator>
       <dc:contributor>Zanna Gusatsenko</dc:contributor>
-      <dc:source>https://www.bankless.com/read/starknet-creator-establishing-its-own-strategic-bitcoin-reserve</dc:source>
     </item>
     <item>
       <title>World Project Adds Chat to Its App</title>
@@ -781,9 +627,7 @@
       <guid isPermaLink="false">presence:articles/2025-03-06_world-project-adds-chat-to-its-app-5bdd26ab</guid>
       <pubDate>Thu, 06 Mar 2025 00:00:00 GMT</pubDate>
       <description>Sam Altman’s crypto startup is expanding its app’s all-in-one functionality.</description>
-      <dc:creator>Bankless</dc:creator>
       <dc:contributor>Zanna Gusatsenko</dc:contributor>
-      <dc:source>https://www.bankless.com/read/world-project-adds-chat-feature-to-app</dc:source>
     </item>
     <item>
       <title>Moving Funds Privately with Fluidkey</title>
@@ -791,9 +635,7 @@
       <guid isPermaLink="false">presence:articles/2025-03-04_moving-funds-privately-with-fluidkey-aae955f7</guid>
       <pubDate>Tue, 04 Mar 2025 00:00:00 GMT</pubDate>
       <description>Fluidkey, a privacy app on Base, has introduced support for convenient fiat on- and off-ramps.</description>
-      <dc:creator>William M. Peaster</dc:creator>
       <dc:contributor>Zanna Gusatsenko</dc:contributor>
-      <dc:source>https://www.bankless.com/read/fluidkey-bank-base</dc:source>
     </item>
     <item>
       <title>Bybit’s Post-Mortem Points to Safe Infrastructure in Hack</title>
@@ -801,9 +643,7 @@
       <guid isPermaLink="false">presence:articles/2025-02-26_bybit-s-post-mortem-points-to-safe-infrastructure-in-hack-356125e9</guid>
       <pubDate>Wed, 26 Feb 2025 00:00:00 GMT</pubDate>
       <description>Bybit’s breach analysis identified Safe infrastructure as the point of exploitation, raising questions about multisig security.</description>
-      <dc:creator>Bankless</dc:creator>
       <dc:contributor>Zanna Gusatsenko</dc:contributor>
-      <dc:source>https://www.bankless.com/read/bybit-hack-post-mortem-identifies-safe-infrastructure-as-exploit-point</dc:source>
     </item>
     <item>
       <title>Coinbase Adds the Roam Team to Advance Its Onchain Consumer Efforts</title>
@@ -811,9 +651,7 @@
       <guid isPermaLink="false">presence:articles/2025-01-08_coinbase-adds-the-roam-team-to-advance-its-onchain-consumer-efforts-7f2bf8f9</guid>
       <pubDate>Wed, 08 Jan 2025 00:00:00 GMT</pubDate>
       <description>The deal assigns the startup’s team to help Coinbase develop its consumer onchain initiatives.</description>
-      <dc:creator>Kazu Umemoto</dc:creator>
       <dc:contributor>Zanna Gusatsenko</dc:contributor>
-      <dc:source>https://www.bankless.com/read/coinbase-brings-on-team-at-onchain-browser-roam</dc:source>
     </item>
     <item>
       <title>Abstract L2: Building a Consumer-Focused Chain</title>
@@ -821,9 +659,7 @@
       <guid isPermaLink="false">presence:articles/2024-12-18_abstract-l2-building-a-consumer-focused-chain-348497f1</guid>
       <pubDate>Wed, 18 Dec 2024 00:00:00 GMT</pubDate>
       <description>Abstract is an Ethereum Layer 2 designed from the ground up to support consumer crypto applications.</description>
-      <dc:creator>William M. Peaster</dc:creator>
       <dc:contributor>Zanna Gusatsenko</dc:contributor>
-      <dc:source>https://www.bankless.com/read/consumer-chain-abstract-l2</dc:source>
     </item>
     <item>
       <title>Five New Hardware Wallets to Consider This Holiday Season</title>
@@ -831,9 +667,7 @@
       <guid isPermaLink="false">presence:articles/2024-11-29_five-new-hardware-wallets-to-consider-this-holiday-season-21640cfc</guid>
       <pubDate>Fri, 29 Nov 2024 00:00:00 GMT</pubDate>
       <description>Explore several of the latest hardware wallets as you consider ways to improve crypto security this holiday season.</description>
-      <dc:creator>William M. Peaster</dc:creator>
       <dc:contributor>Zanna Gusatsenko</dc:contributor>
-      <dc:source>https://www.bankless.com/read/5-new-hardware-wallets</dc:source>
     </item>
     <item>
       <title>Getting Started with rug.fun</title>
@@ -841,9 +675,7 @@
       <guid isPermaLink="false">presence:articles/2024-11-26_getting-started-with-rug-fun-7f3241a7</guid>
       <pubDate>Tue, 26 Nov 2024 00:00:00 GMT</pubDate>
       <description>As Base attracts more memecoin launchers, rug.fun sets itself apart with a gamified AI mechanism.</description>
-      <dc:creator>William M. Peaster</dc:creator>
       <dc:contributor>Zanna Gusatsenko</dc:contributor>
-      <dc:source>https://www.bankless.com/read/get-started-with-rug-fun</dc:source>
     </item>
     <item>
       <title>Detroit to Accept Cryptocurrency Payments for Taxes and Fees</title>
@@ -851,9 +683,7 @@
       <guid isPermaLink="false">presence:articles/2024-11-08_detroit-to-accept-cryptocurrency-payments-for-taxes-and-fees-450405e6</guid>
       <pubDate>Fri, 08 Nov 2024 00:00:00 GMT</pubDate>
       <description>Detroit is set to become the largest U.S. city to accept cryptocurrency for tax and other city-fee payments, following an announcement from the mayor. The move comes amid growing regulatory support for crypto.</description>
-      <dc:creator>Kazu Umemoto</dc:creator>
       <dc:contributor>Zanna Gusatsenko</dc:contributor>
-      <dc:source>https://www.bankless.com/detroit-set-to-accept-crypto-tax-payments</dc:source>
     </item>
     <item>
       <title>Stripe Reportedly in Talks to Buy Stablecoin Platform Bridge for $1 Billion</title>
@@ -861,9 +691,7 @@
       <guid isPermaLink="false">presence:articles/2024-10-18_stripe-reportedly-in-talks-to-buy-stablecoin-platform-bridge-for-1-billion-b6da9b55</guid>
       <pubDate>Fri, 18 Oct 2024 00:00:00 GMT</pubDate>
       <description>A potential acquisition could take the fintech company further into the crypto industry.</description>
-      <dc:creator>David Christopher</dc:creator>
       <dc:contributor>Zanna Gusatsenko</dc:contributor>
-      <dc:source>https://www.bankless.com/stripe-may-acquire-stablecoin-platform-bridge-for-1b</dc:source>
     </item>
     <item>
       <title>How to Get Started with Coinbase Smart Wallets</title>
@@ -871,9 +699,7 @@
       <guid isPermaLink="false">presence:articles/2024-09-30_how-to-get-started-with-coinbase-smart-wallets-2eeec9c1</guid>
       <pubDate>Mon, 30 Sep 2024 00:00:00 GMT</pubDate>
       <description>Coinbase’s approach to making crypto wallet onboarding smoother.</description>
-      <dc:creator>William M. Peaster</dc:creator>
       <dc:contributor>Zanna Gusatsenko</dc:contributor>
-      <dc:source>https://www.bankless.com/getting-started-with-coinbase-smart-wallets</dc:source>
     </item>
     <item>
       <title>PayPal Extends Crypto Custody to U.S. Business Accounts</title>
@@ -881,9 +707,7 @@
       <guid isPermaLink="false">presence:articles/2024-09-25_paypal-extends-crypto-custody-to-u-s-business-accounts-33166ee8</guid>
       <pubDate>Wed, 25 Sep 2024 00:00:00 GMT</pubDate>
       <description>The move marks another significant expansion into crypto for the fintech company.</description>
-      <dc:creator>Jack Inabinet</dc:creator>
       <dc:contributor>Zanna Gusatsenko</dc:contributor>
-      <dc:source>https://www.bankless.com/paypal-business-accounts</dc:source>
     </item>
     <item>
       <title>Venmo and PayPal Add Support for ENS Addresses</title>
@@ -891,9 +715,7 @@
       <guid isPermaLink="false">presence:articles/2024-09-10_venmo-and-paypal-add-support-for-ens-addresses-f67c1d2d</guid>
       <pubDate>Tue, 10 Sep 2024 00:00:00 GMT</pubDate>
       <description>Users in the United States can now send crypto payments to .eth addresses.</description>
-      <dc:creator>Jack Inabinet</dc:creator>
       <dc:contributor>Zanna Gusatsenko</dc:contributor>
-      <dc:source>https://www.bankless.com/venmo-paypal-integrate-ens-domains</dc:source>
     </item>
     <item>
       <title>Party’s Token and NFT Tools on Base: Sets V2 and Tokens V2</title>
@@ -901,9 +723,7 @@
       <guid isPermaLink="false">presence:articles/2024-09-02_party-s-token-and-nft-tools-on-base-sets-v2-and-tokens-v2-b8b2134b</guid>
       <pubDate>Mon, 02 Sep 2024 00:00:00 GMT</pubDate>
       <description>A look at Party’s updated tools for creating NFT collections and launching tokens on Base.</description>
-      <dc:creator>William M. Peaster</dc:creator>
       <dc:contributor>Zanna Gusatsenko</dc:contributor>
-      <dc:source>https://www.bankless.com/bases-best-token-launcher</dc:source>
     </item>
     <item>
       <title>Can Drift’s BET Challenge Polymarket on Solana?</title>
@@ -911,9 +731,7 @@
       <guid isPermaLink="false">presence:articles/2024-08-26_can-drift-s-bet-challenge-polymarket-on-solana-d339547d</guid>
       <pubDate>Mon, 26 Aug 2024 00:00:00 GMT</pubDate>
       <description>Drift’s BET brings prediction markets to Solana, with a broad range of supported tokens and a straightforward trading interface.</description>
-      <dc:creator>William M. Peaster</dc:creator>
       <dc:contributor>Zanna Gusatsenko</dc:contributor>
-      <dc:source>https://www.bankless.com/solanas-polymarket-challenger</dc:source>
     </item>
     <item>
       <title>Could Pump.fun Spell the End of Memecoins?</title>
@@ -921,9 +739,7 @@
       <guid isPermaLink="false">presence:articles/2024-08-16_could-pump-fun-spell-the-end-of-memecoins-63845d26</guid>
       <pubDate>Fri, 16 Aug 2024 00:00:00 GMT</pubDate>
       <description>Weekly recap: backlash against a memecoin launcher and the evolution of restaking protocols.</description>
-      <dc:creator>David Christopher</dc:creator>
       <dc:contributor>Zanna Gusatsenko</dc:contributor>
-      <dc:source>https://www.bankless.com/could-pump-fun-kill-memecoins-2</dc:source>
     </item>
     <item>
       <title>Schumer Calls for Clearer Crypto Rules at Crypto4Harris Town Hall</title>
@@ -931,9 +747,7 @@
       <guid isPermaLink="false">presence:articles/2024-08-15_schumer-calls-for-clearer-crypto-rules-at-crypto4harris-town-hall-9a218251</guid>
       <pubDate>Thu, 15 Aug 2024 00:00:00 GMT</pubDate>
       <description>Senate Majority Leader Chuck Schumer was one of the most prominent Democrats urging clearer regulatory action on crypto.</description>
-      <dc:creator>David Christopher</dc:creator>
       <dc:contributor>Zanna Gusatsenko</dc:contributor>
-      <dc:source>https://www.bankless.com/schumer-calls-for-regulatory-action-at-crypto4harris-town-hall</dc:source>
     </item>
     <item>
       <title>Apple’s New Feature Could Enable Tap-to-Pay Crypto Transactions</title>
@@ -941,9 +755,7 @@
       <guid isPermaLink="false">presence:articles/2024-08-14_apple-s-new-feature-could-enable-tap-to-pay-crypto-transactions-5f5defd2</guid>
       <pubDate>Wed, 14 Aug 2024 00:00:00 GMT</pubDate>
       <description>Soon, iPhone users may be able to pay with USDC through their device’s NFC features.</description>
-      <dc:creator>Jack Inabinet</dc:creator>
       <dc:contributor>Zanna Gusatsenko</dc:contributor>
-      <dc:source>https://www.bankless.com/new-apple-feature-will-enable-tap-to-pay-crypto-payments</dc:source>
     </item>
     <item>
       <title>Russia Moves to Legalize Cryptocurrency Mining</title>
@@ -951,9 +763,7 @@
       <guid isPermaLink="false">presence:articles/2024-07-31_russia-moves-to-legalize-cryptocurrency-mining-eb7c0b50</guid>
       <pubDate>Wed, 31 Jul 2024 00:00:00 GMT</pubDate>
       <description>Russia’s State Duma passed a law to legalize cryptocurrency mining from November 1, 2024.</description>
-      <dc:creator>David Christopher</dc:creator>
       <dc:contributor>Zanna Gusatsenko</dc:contributor>
-      <dc:source>https://www.bankless.com/russia-legalizes-crypto-mining</dc:source>
     </item>
     <item>
       <title>Uniswap Browser Extension Rolls Out to the Public</title>
@@ -961,9 +771,7 @@
       <guid isPermaLink="false">presence:articles/2024-07-16_uniswap-browser-extension-rolls-out-to-the-public-18b61637</guid>
       <pubDate>Tue, 16 Jul 2024 00:00:00 GMT</pubDate>
       <description>Uniswap Labs has released its Chrome browser extension to a waitlist of nearly 800,000 users.</description>
-      <dc:creator>William M. Peaster</dc:creator>
       <dc:contributor>Zanna Gusatsenko</dc:contributor>
-      <dc:source>https://www.bankless.com/uniswap-extension-browser</dc:source>
     </item>
     <item>
       <title>Promising Inflation Data Could Bring Rate Cuts Closer</title>
@@ -971,9 +779,7 @@
       <guid isPermaLink="false">presence:articles/2024-07-11_promising-inflation-data-could-bring-rate-cuts-closer-32f662bb</guid>
       <pubDate>Thu, 11 Jul 2024 00:00:00 GMT</pubDate>
       <description>U.S. consumer inflation is showing signs of easing.</description>
-      <dc:creator>Jack Inabinet</dc:creator>
       <dc:contributor>Zanna Gusatsenko</dc:contributor>
-      <dc:source>https://www.bankless.com/promising-inflation-numbers-could-signal-rates-cut-sooner</dc:source>
     </item>
     <item>
       <title>Solana’s Actions and Blinks Point Toward Crypto’s Mainstream Future</title>
@@ -981,9 +787,7 @@
       <guid isPermaLink="false">presence:articles/2024-07-04_solana-s-actions-and-blinks-point-toward-crypto-s-mainstream-future-0f78c342</guid>
       <pubDate>Thu, 04 Jul 2024 00:00:00 GMT</pubDate>
       <description>Solana’s Actions and Blinks offer a glimpse of how crypto could reach mainstream users.</description>
-      <dc:creator>Jun</dc:creator>
       <dc:contributor>Zanna Gusatsenko</dc:contributor>
-      <dc:source>https://www.bankless.com/solana-takes-action</dc:source>
     </item>
     <item>
       <title>Coinbase and Stripe Form Crypto Payments Partnership</title>
@@ -991,9 +795,7 @@
       <guid isPermaLink="false">presence:articles/2024-06-28_coinbase-and-stripe-form-crypto-payments-partnership-d6c51d10</guid>
       <pubDate>Fri, 28 Jun 2024 00:00:00 GMT</pubDate>
       <description>The deal brings Base support to Stripe and Stripe support to Coinbase Wallet.</description>
-      <dc:creator>David Christopher</dc:creator>
       <dc:contributor>Zanna Gusatsenko</dc:contributor>
-      <dc:source>https://www.bankless.com/coinbase-partners-with-stripe</dc:source>
     </item>
     <item>
       <title>Caching PRIME for PROMPT: A Guide to Wayfinder AI</title>
@@ -1001,9 +803,7 @@
       <guid isPermaLink="false">presence:articles/2024-06-13_caching-prime-for-prompt-a-guide-to-wayfinder-ai-18c98f92</guid>
       <pubDate>Thu, 13 Jun 2024 00:00:00 GMT</pubDate>
       <description>How to earn PROMPT rewards by caching PRIME in Wayfinder</description>
-      <dc:creator>William M. Peaster</dc:creator>
       <dc:contributor>Zanna Gusatsenko</dc:contributor>
-      <dc:source>https://www.bankless.com/cache-prime-prompt-wayfinder</dc:source>
     </item>
     <item>
       <title>Phantom Acquires Solana Wallet Startup Bitski</title>
@@ -1011,9 +811,7 @@
       <guid isPermaLink="false">presence:articles/2024-05-21_phantom-acquires-solana-wallet-startup-bitski-86d61a9b</guid>
       <pubDate>Tue, 21 May 2024 00:00:00 GMT</pubDate>
       <description>Venture-backed Phantom is acquiring venture-backed wallet startup Bitski.</description>
-      <dc:creator>William M. Peaster</dc:creator>
       <dc:contributor>Zanna Gusatsenko</dc:contributor>
-      <dc:source>https://www.bankless.com/bitski-phantom</dc:source>
     </item>
     <item>
       <title>How to Enter Blast Jackpot and Earn Gold</title>
@@ -1021,9 +819,7 @@
       <guid isPermaLink="false">presence:articles/2024-05-13_how-to-enter-blast-jackpot-and-earn-gold-2565a4b6</guid>
       <pubDate>Mon, 13 May 2024 00:00:00 GMT</pubDate>
       <description>Blast’s newest engagement campaign raises the rewards on offer once again.</description>
-      <dc:creator>William M. Peaster</dc:creator>
       <dc:contributor>Zanna Gusatsenko</dc:contributor>
-      <dc:source>https://www.bankless.com/get-started-with-blast-jackpot</dc:source>
     </item>
     <item>
       <title>Claimables Update: More Access and Wallet Tools</title>
@@ -1032,7 +828,6 @@
       <pubDate>Thu, 09 May 2024 00:00:00 GMT</pubDate>
       <description>Claimables are now faster, easier to use, and more flexible. This update removes the paywall for revealing eligible assets and adds wallet navigation, search, and alert improvements.</description>
       <dc:contributor>Zanna Gusatsenko</dc:contributor>
-      <dc:source>https://www.bankless.com/claimables-update</dc:source>
     </item>
     <item>
       <title>A Guide to Sanctum’s Wonderland on Solana</title>
@@ -1040,9 +835,7 @@
       <guid isPermaLink="false">presence:articles/2024-05-07_a-guide-to-sanctum-s-wonderland-on-solana-b89ba36f</guid>
       <pubDate>Tue, 07 May 2024 00:00:00 GMT</pubDate>
       <description>Solana’s liquid staking ecosystem offers a growing range of options, and Sanctum’s Wonderland adds a rewards program for eligible LST holders.</description>
-      <dc:creator>William M. Peaster</dc:creator>
       <dc:contributor>Zanna Gusatsenko</dc:contributor>
-      <dc:source>https://www.bankless.com/getting-started-in-sanctum-wonderland</dc:source>
     </item>
     <item>
       <title>How to Release an NFT Through Farcaster Frames</title>
@@ -1050,9 +843,7 @@
       <guid isPermaLink="false">presence:articles/2024-03-21_how-to-release-an-nft-through-farcaster-frames-4631b4e4</guid>
       <pubDate>Thu, 21 Mar 2024 00:00:00 GMT</pubDate>
       <description>A step-by-step guide to launching a free mint through Frames.</description>
-      <dc:creator>William M. Peaster</dc:creator>
       <dc:contributor>Zanna Gusatsenko</dc:contributor>
-      <dc:source>https://www.bankless.com/drop-an-nft-with-farcaster</dc:source>
     </item>
     <item>
       <title>How to Get Started with Bountycaster on Base</title>
@@ -1060,9 +851,7 @@
       <guid isPermaLink="false">presence:articles/2024-03-18_how-to-get-started-with-bountycaster-on-base-d17dfedf</guid>
       <pubDate>Mon, 18 Mar 2024 00:00:00 GMT</pubDate>
       <description>Base and Farcaster are rapidly emerging as hubs for onchain creativity.</description>
-      <dc:creator>William M. Peaster</dc:creator>
       <dc:contributor>Zanna Gusatsenko</dc:contributor>
-      <dc:source>https://www.bankless.com/get-started-with-bountycaster</dc:source>
     </item>
     <item>
       <title>Five Crypto Tools for Tracking Memecoins and Markets</title>
@@ -1070,9 +859,7 @@
       <guid isPermaLink="false">presence:articles/2024-03-12_five-crypto-tools-for-tracking-memecoins-and-markets-11803a25</guid>
       <pubDate>Tue, 12 Mar 2024 00:00:00 GMT</pubDate>
       <description>Missed BONK? These tools may help traders spot emerging memecoins and altcoins.</description>
-      <dc:creator>David Christopher</dc:creator>
       <dc:contributor>Zanna Gusatsenko</dc:contributor>
-      <dc:source>https://www.bankless.com/crypto-tools-2024-dexscreener-mastery</dc:source>
     </item>
     <item>
       <title>Choose the Right Crypto Wallet</title>
@@ -1080,9 +867,7 @@
       <guid isPermaLink="false">presence:articles/2023-10-20_choose-the-right-crypto-wallet-72217442</guid>
       <pubDate>Fri, 20 Oct 2023 00:00:00 GMT</pubDate>
       <description>New guides cover Coinbase Wallet and Rainbow Wallet.</description>
-      <dc:creator>Bankless</dc:creator>
       <dc:contributor>Zanna Gusatsenko</dc:contributor>
-      <dc:source>https://www.bankless.com/wallet-guides</dc:source>
     </item>
     <item>
       <title>A Guide to MetaMask</title>
@@ -1090,9 +875,7 @@
       <guid isPermaLink="false">presence:articles/2023-09-15_a-guide-to-metamask-103fd9a9</guid>
       <pubDate>Fri, 15 Sep 2023 00:00:00 GMT</pubDate>
       <description>Updated: Sept 2023</description>
-      <dc:creator>Bankless</dc:creator>
       <dc:contributor>Zanna Gusatsenko</dc:contributor>
-      <dc:source>https://www.bankless.com/guide-to-metamask</dc:source>
     </item>
     <item>
       <title>A Fantasy Sports Opportunity in Crypto</title>
@@ -1100,9 +883,7 @@
       <guid isPermaLink="false">presence:articles/2023-08-30_a-fantasy-sports-opportunity-in-crypto-b8b8917b</guid>
       <pubDate>Wed, 30 Aug 2023 00:00:00 GMT</pubDate>
       <description>As fantasy football season begins, crypto is joining the action. This guide looks at a popular fantasy project and explains how to get started. 🏈</description>
-      <dc:creator>William M. Peaster</dc:creator>
       <dc:contributor>Zanna Gusatsenko</dc:contributor>
-      <dc:source>https://www.bankless.com/read/the-fantasy-crypto-opp-2</dc:source>
     </item>
     <item>
       <title>A Guide to Ledger Hardware Wallets</title>
@@ -1110,9 +891,7 @@
       <guid isPermaLink="false">presence:articles/2023-04-28_a-guide-to-ledger-hardware-wallets-d5e78066</guid>
       <pubDate>Fri, 28 Apr 2023 00:00:00 GMT</pubDate>
       <description>Updated September 2023</description>
-      <dc:creator>Bankless</dc:creator>
       <dc:contributor>Zanna Gusatsenko</dc:contributor>
-      <dc:source>https://www.bankless.com/read/the-bankless-guide-to-ledger</dc:source>
     </item>
   </channel>
 </rss>
