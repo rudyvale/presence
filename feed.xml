@@ -7,7 +7,14 @@
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
     <description>Technology, crypto, science, and the companies shaping what comes next.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 23 Dec 2026 07:07:59 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 15:00:55 GMT</lastBuildDate>
+    <item>
+      <title>PlatON Patches Flaw Allowing Unauthorized LAT Minting</title>
+      <link>https://presence.news/articles/2026-12-23_platon-patches-flaw-allowing-unauthorized-lat-minting-7467b8e309/</link>
+      <guid isPermaLink="false">presence:articles/2026-12-23_platon-patches-flaw-allowing-unauthorized-lat-minting-7467b8e309</guid>
+      <pubDate>Wed, 23 Dec 2026 15:00:55 GMT</pubDate>
+      <description>PlatON patched a WASM smart contract flaw enabling unauthorized token minting while police investigate and an independent firm audits the network before mainnet restart.</description>
+    </item>
     <item>
       <title>Blockstream Launches Enterprise Swaps for Business Bitcoin Liquidity</title>
       <link>https://presence.news/articles/2026-12-23_blockstream-launches-enterprise-swaps-for-business-bitcoin-liquid-d561f29645/</link>
