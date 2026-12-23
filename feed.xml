@@ -7,7 +7,14 @@
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
     <description>Technology, crypto, science, and the companies shaping what comes next.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 22 Dec 2026 15:00:31 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 07:07:59 GMT</lastBuildDate>
+    <item>
+      <title>Blockstream Launches Enterprise Swaps for Business Bitcoin Liquidity</title>
+      <link>https://presence.news/articles/2026-12-23_blockstream-launches-enterprise-swaps-for-business-bitcoin-liquid-d561f29645/</link>
+      <guid isPermaLink="false">presence:articles/2026-12-23_blockstream-launches-enterprise-swaps-for-business-bitcoin-liquid-d561f29645</guid>
+      <pubDate>Wed, 23 Dec 2026 07:07:59 GMT</pubDate>
+      <description>Blockstream deploys atomic swap infrastructure allowing businesses to rebalance Lightning channels without custody risks, citing LQWD's recent rejection of nearly 600 rebalances due to cost inefficiencies.</description>
+    </item>
     <item>
       <title>Binance Tightens Leverage Caps on Altcoin Futures Amid Margin Rule Overhaul</title>
       <link>https://presence.news/articles/2026-12-22_binance-tightens-leverage-caps-on-altcoin-futures-amid-margin-rul-eebca2a1a2/</link>

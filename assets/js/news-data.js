@@ -2,6 +2,28 @@ window.PRESENCE_NEWS = [
   {
     "category": "crypto",
     "type": "NEWS",
+    "title": "Blockstream Launches Enterprise Swaps for Business Bitcoin Liquidity",
+    "summary": "Blockstream deploys atomic swap infrastructure allowing businesses to rebalance Lightning channels without custody risks, citing LQWD's recent rejection of nearly 600 rebalances due to cost inefficiencies.",
+    "author": "Presence Editorial",
+    "date": "2026-12-23",
+    "readingTime": "4 min read",
+    "url": "/articles/2026-12-23_blockstream-launches-enterprise-swaps-for-business-bitcoin-liquid-d561f29645/",
+    "promotable": true,
+    "image": "/assets/img/articles/2026-12-23_blockstream-launches-enterprise-swaps-for-business-bitcoin-liquid-d561f29645/illustration-a37609ba.webp",
+    "imageAlt": "A gold Bitcoin medallion against a layered mountain landscape.",
+    "thumbnail": "/assets/img/articles/2026-12-23_blockstream-launches-enterprise-swaps-for-business-bitcoin-liquid-d561f29645/thumbnail-a37609ba.webp",
+    "backdrop": "/assets/img/articles/2026-12-23_blockstream-launches-enterprise-swaps-for-business-bitcoin-liquid-d561f29645/backdrop-a37609ba.webp",
+    "preview": "/assets/img/articles/2026-12-23_blockstream-launches-enterprise-swaps-for-business-bitcoin-liquid-d561f29645/preview-1cadc0f83620.webp",
+    "previewAlt": "Colored spheres roll along parallel tracks, changing direction as they fall.",
+    "publishedAt": 1798009679,
+    "searchTopics": "Bitcoin",
+    "projects": [
+      "bitcoin"
+    ]
+  },
+  {
+    "category": "crypto",
+    "type": "NEWS",
     "title": "Binance Tightens Leverage Caps on Altcoin Futures Amid Margin Rule Overhaul",
     "summary": "Binance reduces maximum leverage on nine altcoins while adjusting position limits and maintenance margins for a broader set of 22 trading pairs starting Saturday.",
     "author": "Presence Editorial",
