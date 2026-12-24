@@ -2,6 +2,28 @@ window.PRESENCE_NEWS = [
   {
     "category": "crypto",
     "type": "NEWS",
+    "title": "DIA Price Surges Following Upbit Won Listing Announcement",
+    "summary": "DIA token price jumped over 188% after Upbit announced a Korean won trading pair, though gains retreated as the exchange prepared to open order books.",
+    "author": "Presence Editorial",
+    "date": "2026-12-24",
+    "readingTime": "4 min read",
+    "url": "/articles/2026-12-24_dia-price-surges-following-upbit-won-listing-announcement-554c8fa00d/",
+    "promotable": true,
+    "image": "/assets/img/articles/2026-12-24_dia-price-surges-following-upbit-won-listing-announcement-554c8fa00d/illustration-cd6a438b.webp",
+    "imageAlt": "A row of rising metallic bars against a sweeping beam of light.",
+    "thumbnail": "/assets/img/articles/2026-12-24_dia-price-surges-following-upbit-won-listing-announcement-554c8fa00d/thumbnail-cd6a438b.webp",
+    "backdrop": "/assets/img/articles/2026-12-24_dia-price-surges-following-upbit-won-listing-announcement-554c8fa00d/backdrop-cd6a438b.webp",
+    "preview": "/assets/img/articles/2026-12-24_dia-price-surges-following-upbit-won-listing-announcement-554c8fa00d/preview-26176c5b3f73.webp",
+    "previewAlt": "A lone figure climbs a suspended staircase toward a bright sun.",
+    "publishedAt": 1798096149,
+    "searchTopics": "Exchanges Markets",
+    "projects": [
+      "upbit"
+    ]
+  },
+  {
+    "category": "crypto",
+    "type": "NEWS",
     "title": "PlatON Patches Flaw Allowing Unauthorized LAT Minting",
     "summary": "PlatON patched a WASM smart contract flaw enabling unauthorized token minting while police investigate and an independent firm audits the network before mainnet restart.",
     "author": "Presence Editorial",
