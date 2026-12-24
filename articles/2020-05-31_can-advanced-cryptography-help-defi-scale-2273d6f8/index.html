@@ -1,0 +1,339 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; connect-src 'self'; font-src 'self'; form-action https://api.follow.it/subscription-form/V2w0UFFkM1RLNnc4YjRxR2FId1NSZnJkdWpTQjNHVnlWY0lBdzhJMmtCcytNMmFEaXN5WGR3WkpWUGpaZUpMQWYrcitCTXF1U3p4VGJMU2FMR1lHNDV3VG5tU2RvZUd5VGkxd20wSW5vcVp2MExYZm8vTUtlZzd2REFpV0JDamJ8aUFYRDNXQ0xLd3VXeDhCendaQVhaNDNvZDZIY2ZNd2NWdVBNWW92eTJVaz0=/8 https://follow.it; frame-src 'none'; img-src 'self'; manifest-src 'none'; media-src 'none'; object-src 'none'; script-src 'self'; style-src 'self'; worker-src 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="no-referrer">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Can Advanced Cryptography Help DeFi Scale? — PRESENCE</title>
+<meta name="description" content="How cryptographic proofs such as ZK-Rollups can scale DeFi without centralizing it">
+<link rel="icon" href="/assets/img/presence-icon.png" type="image/png">
+<script src="/assets/js/theme.js?v=6e6d87c6d2ac2486"></script>
+<link rel="stylesheet" href="/assets/css/presence-footers.css?v=44eca407f267c67a">
+<link rel="stylesheet" href="/assets/css/fonts.css?v=cada80bc581fd7fe">
+<link rel="stylesheet" href="/assets/css/site.css?v=a51f796c3b969214">
+<template data-presence-slot="SEO:START"></template>
+<link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="canonical" href="https://presence.news/articles/2020-05-31_can-advanced-cryptography-help-defi-scale-2273d6f8/">
+<link rel="alternate" type="application/rss+xml" title="PRESENCE RSS" href="https://presence.news/feed.xml">
+<meta name="robots" content="max-image-preview:large">
+<meta property="og:url" content="https://presence.news/articles/2020-05-31_can-advanced-cryptography-help-defi-scale-2273d6f8/">
+<meta property="og:image" content="https://presence.news/assets/img/presence-banner-82e5cd328f.png">
+<meta property="og:image:secure_url" content="https://presence.news/assets/img/presence-banner-82e5cd328f.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1500">
+<meta property="og:image:height" content="500">
+<meta property="og:image:alt" content="Presence — crypto, technology, and the people behind it.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://presence.news/assets/img/presence-banner-82e5cd328f.png">
+<meta name="twitter:image:alt" content="Presence — crypto, technology, and the people behind it.">
+<link rel="preload" href="/assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<meta property="article:published_time" content="2020-05-28">
+<meta property="article:modified_time" content="2020-05-31">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="PRESENCE">
+<meta property="og:title" content="Can Advanced Cryptography Help DeFi Scale?">
+<meta property="og:description" content="How cryptographic proofs such as ZK-Rollups can scale DeFi without centralizing it">
+<meta name="twitter:title" content="Can Advanced Cryptography Help DeFi Scale?">
+<meta name="twitter:description" content="How cryptographic proofs such as ZK-Rollups can scale DeFi without centralizing it">
+<meta name="twitter:site" content="@PresenceWeb3">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://presence.news/#organization",
+      "name": "PRESENCE",
+      "url": "https://presence.news/",
+      "logo": "https://presence.news/assets/img/presence-icon.png",
+      "sameAs": [
+        "https://t.me/presencemedia",
+        "https://x.com/PresenceWeb3"
+      ]
+    },
+    {
+      "@type": "Article",
+      "@id": "https://presence.news/articles/2020-05-31_can-advanced-cryptography-help-defi-scale-2273d6f8/#article",
+      "headline": "Can Advanced Cryptography Help DeFi Scale?",
+      "description": "How cryptographic proofs such as ZK-Rollups can scale DeFi without centralizing it",
+      "mainEntityOfPage": "https://presence.news/articles/2020-05-31_can-advanced-cryptography-help-defi-scale-2273d6f8/",
+      "image": [
+        "https://presence.news/assets/img/presence-banner-82e5cd328f.png"
+      ],
+      "thumbnailUrl": "https://presence.news/assets/img/presence-banner-82e5cd328f.png",
+      "publisher": {
+        "@id": "https://presence.news/#organization"
+      },
+      "datePublished": "2020-05-28",
+      "dateModified": "2020-05-31",
+      "articleSection": "Analysis / Crypto",
+      "about": [
+        {
+          "@type": "Thing",
+          "@id": "https://presence.news/projects/ethereum/#project",
+          "name": "Ethereum",
+          "url": "https://presence.news/projects/ethereum/"
+        },
+        {
+          "@type": "Thing",
+          "@id": "https://presence.news/projects/bitcoin/#project",
+          "name": "Bitcoin",
+          "url": "https://presence.news/projects/bitcoin/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<template data-presence-slot="SEO:END"></template>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav">
+  <div class="wrap nav__inner">
+    <a class="brand" href="/" aria-label="Presence home">
+      <img class="brand__mark" src="/assets/img/presence-logo.webp" alt="" decoding="async">
+      <span class="brand__word">PRESENCE</span>
+    </a>
+    <nav class="nav__links" id="nav-menu" aria-label="Primary navigation">
+      <a href="/news/" aria-current="page">News</a>
+      <a href="/crypto/">Crypto</a>
+      <a href="/technology/">Technology</a>
+      <a href="/companies/">Companies</a>
+      <a href="/mcp/">MCP</a>
+
+      <a href="/about/">About</a>
+      <a href="/contact/">Contact</a>
+      <a class="nav-premium" href="/premium/">Premium</a>
+    </nav>
+    <div class="nav__cta">
+      <a class="nav-search-link" href="/search/">Search</a>
+      <a class="nav-saved" href="/saved/" title="Saved stories and reading progress" aria-label="Saved"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v17l-7-5-7 5z"></path></svg><span>Saved</span></a>
+      <a class="nav-account-link" href="/account/" aria-label="Create an account or sign in"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 8a4 4 0 1 1-8 0 4 4 0 1 1 8 0M4.5 21a7.5 6 0 0 1 15 0"/></svg>Account</a>
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Menu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main" class="wrap article-layout">
+  <article class="article--news archive-entry" data-previous-urls="/articles/2020-05-28_can-advanced-cryptography-help-defi-scale-2273d6f8/">
+    <span class="article__cat">Analysis / Crypto</span>
+    <h1 class="article__title">Can Advanced Cryptography Help DeFi Scale?</h1>
+    <nav class="article-projects" aria-label="Related projects"><a href="/projects/ethereum/"><img class="project-mark" src="/assets/img/projects/ethereum.svg" alt="" width="80" height="80"><span>Ethereum</span></a><a href="/projects/bitcoin/"><img class="project-mark" src="/assets/img/projects/bitcoin.svg" alt="" width="80" height="80"><span>Bitcoin</span></a></nav>
+    <p class="article__meta"><span class="article__info"><time datetime="2020-05-31">May 31, 2020</time> <span class="article__duration"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 1 0 18 9 9 0 1 1 0-18M12 7v5l3 2"></path></svg>8 min read</span></span></p>
+
+    <figure class="article__hero-media">
+      <img src="/assets/img/series/crypto-1-f1221b2951-1280.webp" alt="An upright coin reflects the sunset on a green sea." width="1280" height="720" decoding="async" fetchpriority="high"><span class="cover-avatar" data-credit="presence" aria-hidden="true"></span>
+    </figure>
+    <div class="article-tools"></div>
+    <div class="article__body">
+<p>How cryptographic proofs such as ZK-Rollups can scale DeFi without centralizing it</p>
+<hr>
+<p>Do we fully appreciate the gift of cryptography?</p>
+<p>Cryptography helps level the playing field.</p>
+<p>Even the most powerful nation-state cannot hack your private key. Cryptography gives defenders an asymmetric advantage: it empowers individuals and helps make the small equal to the large.</p>
+<p>Cryptography is crypto’s CPU.</p>
+<p>When I was a child, my dad upgraded our Intel 486 PC to a Pentium. The faster processor made Windows 95 run more smoothly. Cryptography is crypto’s CPU, and it can be upgraded. New cryptography adds throughput, enabling entirely new trustless programs on-chain.</p>
+<p>It means we need not rely on their vaults, payment networks, fiat printing, banks, or shackles. It offers power to the people: coordination without institutional bondage, backed by cryptographic guarantees rather than kings.</p>
+<p>Cryptography is deep magic.</p>
+<p>It is fundamental to how crypto can scale—in transactions, privacy, fairness, and value. That role is central not only to crypto’s past, but also to its future. Let’s explore the new cryptography that could help scale an open financial system for the world.</p>
+<p>The CPU is getting upgraded.</p>
+<p>—RSA</p>
+<h3>A Guest Contribution from Shiri Perciger, a StarkWare Employee</h3>
+<p>Decentralized finance (DeFi) promises to make finance more democratic, fair, and transparent. To achieve these goals at global scale, decentralized blockchains such as Ethereum need to scale. That requires adopting new cryptographic proofs, sometimes called zero-knowledge proofs, or ZKPs.</p>
+<hr>
+<p><strong>Cryptographic proofs, or ZKPs, demonstrate that a computation was performed correctly.</strong></p>
+<hr>
+<p>This article explains the scaling challenges facing decentralized cryptocurrencies, how cryptographic proofs address them, and why zk-STARKs may be well suited to the task.</p>
+<h2>Preserving Decentralization While Scaling</h2>
+<p>Computer systems continue to scale: bandwidth, storage, and screen resolution all increase. Why, then, is it so difficult to increase the transaction-per-second (TPS) rate of Bitcoin and Ethereum?</p>
+<p>The answer lies in democratization. Permissionless blockchains are built on the premise that anyone with a standard laptop should be able to verify the integrity of the entire system. This principle, known as <em>inclusive accountability</em>, means these systems cannot scale too quickly without risking a shift toward centralized payment systems controlled by a small group—in effect, the existing financial system.</p>
+<h5>(Above) To build a decentralized financial system for the world that differs from the traditional one, we must address the blockchain trilemma.</h5>
+<p>As a result, all scaling approaches—including Plasma, Optimistic Rollups, and systems based on cryptographic proofs, often called ZK-Rollups—create two kinds of participants: a small group of “big” parties that perform resource-intensive computations, and a much larger group of nodes that hold them accountable and verify transactions.</p>
+<hr>
+<p><strong>How can scaling preserve decentralization? Big parties perform the computation while many smaller parties hold them accountable. The big entities can be malicious, but that does not matter if the smaller parties can verify their work.</strong></p>
+<hr>
+<p>More on that shortly. First, consider how cryptographic proofs work.</p>
+<h3>What You Need to Know About Cryptographic Proofs</h3>
+<p><a href="https://en.wikipedia.org/wiki/Interactive_proof_system" target="_blank" rel="noopener noreferrer">Cryptographic proofs</a> originated in the 1980s. Their usefulness for permissionless blockchains has contributed to a <a href="https://medium.com/starkware/the-cambrian-explosion-of-crypto-proofs-7ac080ac9aed?source=---------0-----------------------" target="_blank" rel="noopener noreferrer">Cambrian explosion</a> in new theoretical constructions and protocols in recent years. This article focuses on STARKs, a family of proofs that <a href="https://starkware.co/" target="_blank" rel="noopener noreferrer">StarkWare</a> is bringing to market.</p>
+<p>A cryptographic proof is a protocol between two participants: a <em>prover</em> and a <em>verifier</em>.</p>
+<ul>
+<li><strong>Prover.</strong> The prover seeks to show the verifier that a computational statement is correct—for example, “<em>I processed 10,000 transactions and the resulting account database hashes to X</em>.” The prover generates a proof for that statement and presents it to the verifier.</li>
+<li><strong>Verifier.</strong> Instead of naively re-running the original computation, the verifier checks the proof and can thereby determine whether the computation was correct.</li>
+</ul>
+<p>A key feature of systems such as STARKs is the <strong>asymmetry in computational load</strong> between the prover and verifier.</p>
+<p>The prover incurs reasonable computational overhead compared with performing the original computation. The verifier benefits from that work and can perform <em>exponentially</em> less computation than the original task—for example, checking work corresponding to 10 transactions rather than 10,000.</p>
+<p>Cryptographic proofs can also conceal private inputs. In the example above, the details of the 10,000 transactions that produced the account database’s new state could be hidden. Proofs with this property are called <em>zero knowledge (ZK)</em>; STARK proofs with the property are called ZK-STARKs.</p>
+<h2>How Cryptographic Proofs Can Scale DeFi</h2>
+<p>How are cryptographic proofs helping DeFi? They have three important applications:</p>
+<ol>
+<li>Scalability</li>
+<li>Privacy</li>
+<li>Fairness</li>
+</ol>
+<p>Let’s look at each.</p>
+<h3>1. STARKs for Scalability</h3>
+<p>To scale Ethereum while preserving inclusive accountability, we need technology that can substantially increase throughput by shifting work to a small group of “big” parties, while still enabling many “small” parties to verify those parties’ computational integrity without increasing their own workload. Other scaling approaches, such as Plasma and Optimistic Rollups, rely on fraud proofs. StarkWare explains <a href="https://medium.com/starkware/validity-proofs-vs-fraud-proofs-4ef8b4d3d87a" target="_blank" rel="noopener noreferrer">why it considers cryptographic proofs preferable</a>.</p>
+<p>STARKs make this possible through the exponential speedup of verification relative to proving. A prover could be any “big” entity—even one controlled by Darth Vader &amp; Sons—because every action must be accompanied by a concise proof that every “small” node can check easily. STARKs and other cryptographic proofs can therefore preserve inclusive accountability while enabling very substantial scaling—formally, exponential scaling.</p>
+<p>More specifically, ZK-Rollups move a large computation, or a large batch of smaller computations, off-chain, where resources are plentiful. A proof that the computation is valid is then sent to the blockchain alongside a commitment to the system’s new state. A verifier smart contract checks the proof. Network participants can then confirm the computation’s validity without adding trust assumptions. The absence of such assumptions means a valid proof can be accepted even if it was produced by Darth Vader &amp; Sons.</p>
+<h4>Already in Use: Scaling Products on Mainnet</h4>
+<p>The concepts are no longer purely theoretical. StarkWare reported that its StarkEx scaling engine had achieved <a href="https://twitter.com/StarkWareLtd/status/1214236179551412232?s=20" target="_blank" rel="noopener noreferrer">more than 9,000 self-custodial trades per second</a>, a stated 2,000-fold improvement over native Ethereum. StarkWare said throughput was not yet at its limit: the constraint was cloud resources, not blockchain resources.</p>
+<p>The original article also said end-to-end trading products were coming to mainnet, and described two anticipated integrations. It reported that the first StarkEx engine, powering <a href="https://twitter.com/deversifi/status/1262673383520690176?s=20" target="_blank" rel="noopener noreferrer">DeversiFi’s decentralized exchange, was expected to go live the following week</a>. It also said StarkEx would soon <a href="https://twitter.com/Immutable/status/1258736045694345218?s=20" target="_blank" rel="noopener noreferrer">power an NFT exchange being built by Immutable for Gods Unchained</a>, supporting trades in in-game assets.</p>
+<hr>
+<p><strong>Will ZK-Rollups help Eth2.0?</strong> Yes. The two approaches can complement and reinforce each other. If Ethereum becomes the foundational public good its proponents expect, it can benefit from every bit of scalability the ecosystem develops.</p>
+<hr>
+<h3>2. ZKPs for Privacy</h3>
+<p>Higher transaction throughput is not the only requirement for public blockchains to reach mainstream use. Privacy must scale, too.</p>
+<p>Early permissionless blockchain pioneers recognized the privacy benefits of ZKPs before their other applications became clear. <a href="https://z.cash/" target="_blank" rel="noopener noreferrer">Zcash</a>, launched in 2016, was the first project to implement a ZKP system for private transactions.</p>
+<p>Privacy is essential to efficient markets. Traders want to operate freely without exposing proprietary information to other participants. Permissionless blockchains, and therefore DeFi, are transparent by design: every transaction is posted on-chain so that all the “small” nodes can validate the blockchain’s state without relying on trust.</p>
+<p>The challenge is to preserve privacy without compromising DeFi’s trustless nature. This is where the zero-knowledge property of ZKPs matters.</p>
+<p>As noted above, zero-knowledge proofs can establish that a computational statement is true without revealing private inputs to the verifier. Applied to blockchains, this allows proprietary information to serve as private input to a proof. The result can combine privacy with the ability for anyone to validate the blockchain’s state without trust assumptions.</p>
+<h4>Privacy Solutions on Mainnet</h4>
+<p>Several teams are building ZKP-based privacy tools for Ethereum, including <a href="https://tornado.cash/" target="_blank" rel="noopener noreferrer">Tornado.cash</a> and <a href="https://www.aztecprotocol.com/" target="_blank" rel="noopener noreferrer">AZTEC</a>. Tornado.cash uses a mixer approach, while AZTEC uses a pooling approach, which one commentator described as <a href="https://twitter.com/hosseeb/status/1263980897084289024?s=20" target="_blank" rel="noopener noreferrer">more effective</a>. More projects may emerge.</p>
+<hr>
+<p>⚠️ <strong>Privacy does not mean a lack of regulation.</strong> Market participants’ need for privacy can coexist with regulators’ need to observe and monitor market health. For example, a business could create a zero-knowledge proof of its tax liability and present it to the tax authority rather than disclose its entire accounting ledger. The business’s privacy would be preserved while the regulator could verify that the taxes had been paid in full. An example involving <a href="https://tornadocash.eth.link/compliance/" target="_blank" rel="noopener noreferrer">Tornado Cash’s compliance tool</a> was cited in the original article.</p>
+<hr>
+<h3>3. ZKPs for Fairness</h3>
+<p>Market fairness is not merely a philosophical concern. Traders may avoid markets they consider unfair, and fairness can therefore support liquidity. Markets can be unfair in many ways, including when an operator such as an exchange exploits early or privileged access to information. ZKPs can help assure market participants that an operator cannot abuse its privileged position or depart from its impartial role.</p>
+<p>Front-running is one example. It is the illegal practice of market makers trading on advance information before others receive it. Estimates of its impact vary, but the article described broad agreement that the impact is substantial and harms market efficiency.</p>
+<p>ZKPs may address front-running by protecting traders’ information not only from one another but also from the operator. This could prevent the operator from acting on privileged information while still allowing it to perform its assigned role. The article anticipated that solutions would emerge soon.</p>
+<h2>The Road Ahead</h2>
+<p>Much remains to be done. These technologies need to become more accessible to developers and more efficient. Layer-2 scaling solutions must also preserve DeFi’s composability. For an example of how this might work, see <a href="https://medium.com/starkware/starkexchange-fast-withdrawals-using-cookie-jars-88eefea6a11a" target="_blank" rel="noopener noreferrer">Conditional Payments and their use in supporting Fast Withdrawals in StarkEx</a>.</p>
+<p>Cryptographic proofs that combine scalability and privacy could help transform DeFi from a niche sandbox for financial innovation into a global force capable of challenging the existing financial system. Proofs such as ZK-STARKs may not only scale better than other solutions; they may also enable improved market designs for privacy and fairness, helping create better markets worldwide.</p>
+<hr>
+<h3>Action Steps</h3>
+<ul>
+<li>Take a moment to appreciate the cryptography behind crypto.</li>
+<li>In what three ways could cryptographic proofs have the greatest impact on DeFi?</li>
+</ul>
+<hr>
+<p><em>Shiri Perciger is StarkWare’s head of marketing. She has more than a decade of experience in technology marketing. Before joining StarkWare, she co-founded a blockchain collectibles startup.</em></p>
+
+    </div>
+
+    <aside class="article-disclaimer" aria-label="Disclaimer">
+      <p>Views expressed in “posts” (including articles, podcasts, videos, and social media) are those of the individuals quoted therein and are not necessarily the views of AH Presence Media, L.L.C. (“Presence”) or its respective affiliates. Certain information contained in here has been obtained from third-party sources, including from portfolio companies of funds managed by Presence. While taken from sources believed to be reliable, Presence has not independently verified such information and makes no representations about the enduring accuracy of the information or its appropriateness for a given situation.</p>
+      <p>This content is provided for informational purposes only, and should not be relied upon as legal, business, investment, or tax advice. You should consult your own advisers as to those matters. References to any securities or digital assets are for illustrative purposes only, and do not constitute an investment recommendation or offer to provide investment advisory services.</p>
+      <p>Charts and graphs provided within are for informational purposes solely and should not be relied upon when making any investment decision. Past performance is not indicative of future results. The content speaks only as of the date indicated. Any projections, estimates, forecasts, targets, prospects, and/or opinions expressed in these materials are subject to change without notice and may differ or be contrary to opinions expressed by others.</p>
+    </aside>
+
+    <template data-presence-slot="FOLLOW:START"></template>
+    <footer class="presence-footer presence-minimal" lang="en" data-footer-id="F02"><h2>Presence Web3</h2>
+<p>Reporting on digital assets, emerging technology and decentralized systems.</p>
+<p><a href="https://presence.news/" target="_blank" rel="noopener noreferrer">Read more</a></p>
+</footer>
+    <template data-presence-slot="FOLLOW:END"></template>
+
+  </article>
+
+  <aside class="sidebar article-sidebar" aria-label="Related coverage">
+    <nav class="article-related" aria-labelledby="more-from-presence">
+      <h2 id="more-from-presence">More from Presence</h2>
+      <ul>
+        <li><a href="/articles/2020-06-07_defi-could-do-to-banks-what-the-internet-did-to-newspapers-f9898e4c/">DeFi Could Do to Banks What the Internet Did to Newspapers</a></li>
+        <li><a href="/articles/2020-05-21_three-lessons-defi-can-draw-from-the-financial-crisis-81ee7b07/">Three Lessons DeFi Can Draw from the Financial Crisis</a></li>
+        <li><a href="/articles/2020-06-24_why-venture-capital-is-missing-defi-80688e0b/">Why Venture Capital Is Missing DeFi</a></li>
+      </ul><div class="article-topics"><a href="/topics/defi/">DeFi</a></div>
+    </nav></aside>
+</main>
+
+<footer class="footer">
+  <div class="catalog-wrap footer__inner">
+    <div class="footer__brand">
+      <a class="brand" href="/">
+        <img class="brand__mark" src="/assets/img/presence-logo.webp" width="32" height="32" alt="" loading="lazy" decoding="async">
+        <span class="brand__word">PRESENCE</span>
+      </a>
+      <p>Independent reporting on crypto markets, technology and the companies behind them.</p>
+      <p class="footer__disclosure">Market coverage is for general information. Investment decisions are the reader’s own.</p>
+    </div>
+    <nav aria-label="Footer sections">
+      <ul>
+        <li><a href="/news/">News</a></li>
+        <li><a href="/crypto/">Crypto</a></li>
+        <li><a href="/technology/">Technology</a></li>
+        <li><a href="/companies/">Companies</a></li>
+      </ul>
+    </nav>
+    <nav aria-label="About and contact">
+      <ul>
+        <li><a href="/about/">About Presence</a></li>
+        <li><a href="/contact/">Tips &amp; corrections</a></li>
+        <li><a href="/contact/?reason=advertising#contact-form">Advertise with us</a></li>
+      </ul>
+    </nav>
+    <nav aria-label="Reader resources">
+      <ul>
+        <li><a href="/premium/">Presence Premium</a></li>
+        <li><a href="/search/">Search the archive</a></li>
+        <li><a href="/newsletter/feed.xml">Daily digest RSS</a></li>
+        <li><a href="/mcp/">MCP server</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="catalog-wrap footer__legal">
+    <span>&copy; <span data-year>2026</span> PRESENCE | All Rights Reserved.</span>
+    <nav class="footer__updates" aria-label="Publication updates">
+      <a href="/newsletter/">Newsletter</a>
+    </nav>
+    <nav class="footer__social" aria-label="Follow Presence">
+      <ul>
+        <li>
+          <a href="https://x.com/PresenceWeb3" target="_blank" rel="noopener noreferrer" aria-label="Presence on X" title="X">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+              <path d="M14.234 10.162 22.977 0h-2.072l-7.591 8.824L7.251 0H.258l9.168 13.343L.258 24H2.33l8.016-9.318L16.749 24h6.993zm-2.837 3.299-.929-1.329L3.076 1.56h3.182l5.965 8.532.929 1.329 7.754 11.09h-3.182z"/>
+            </svg>
+          </a>
+        </li>
+        <li>
+          <a href="https://t.me/presencemedia" target="_blank" rel="noopener noreferrer" aria-label="Presence on Telegram" title="Telegram">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+              <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+            </svg>
+          </a>
+        </li>
+        <li>
+          <a href="mailto:info@presence.news" aria-label="Email Presence" title="info@presence.news">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true" focusable="false">
+              <rect x="2" y="4.5" width="20" height="15" rx="1.5"/>
+              <path d="m3 6 9 7 9-7"/>
+            </svg>
+          </a>
+        </li>
+        <li>
+          <a href="/feed.xml" aria-label="Presence RSS feed" title="RSS">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true" focusable="false">
+              <circle cx="5" cy="19" r="2" fill="currentColor" stroke="none"/>
+              <path d="M4 11a9 9 0 0 1 9 9M4 4a16 16 0 0 1 16 16"/>
+            </svg>
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </div>
+  <template data-newsletter-invite>
+    <aside class="newsletter-invite" aria-label="Presence newsletter">
+      <p class="newsletter-invite__intro">Get new stories by email.</p>
+      <a class="newsletter-invite__cta" href="/newsletter/#subscribe">Subscribe</a>
+      <button class="newsletter-invite__dismiss" type="button" aria-label="Dismiss newsletter invitation"><span aria-hidden="true">&times;</span></button>
+      <form data-newsletter-subscribe hidden method="post" action="https://api.follow.it/subscription-form/V2w0UFFkM1RLNnc4YjRxR2FId1NSZnJkdWpTQjNHVnlWY0lBdzhJMmtCcytNMmFEaXN5WGR3WkpWUGpaZUpMQWYrcitCTXF1U3p4VGJMU2FMR1lHNDV3VG5tU2RvZUd5VGkxd20wSW5vcVp2MExYZm8vTUtlZzd2REFpV0JDamJ8aUFYRDNXQ0xLd3VXeDhCendaQVhaNDNvZDZIY2ZNd2NWdVBNWW92eTJVaz0=/8">
+        <label for="invite-newsletter-email">Email address</label>
+        <div class="newsletter-form-row">
+          <input type="email" name="email" id="invite-newsletter-email" placeholder="you@example.com" autocomplete="email" maxlength="254" required>
+          <button type="submit" class="btn btn--grad">Subscribe</button>
+        </div>
+        <p>Email delivery by follow.it. Unsubscribe in any email.</p>
+      </form>
+    </aside>
+  </template>
+</footer>
+
+<script src="/assets/js/reading.js?v=44d087d93b1461bc"></script>
+<script src="/assets/js/site.js?v=14653d670e76f897"></script>
+</body>
+</html>

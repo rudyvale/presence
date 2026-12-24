@@ -1,0 +1,329 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; connect-src 'self'; font-src 'self'; form-action https://api.follow.it/subscription-form/V2w0UFFkM1RLNnc4YjRxR2FId1NSZnJkdWpTQjNHVnlWY0lBdzhJMmtCcytNMmFEaXN5WGR3WkpWUGpaZUpMQWYrcitCTXF1U3p4VGJMU2FMR1lHNDV3VG5tU2RvZUd5VGkxd20wSW5vcVp2MExYZm8vTUtlZzd2REFpV0JDamJ8aUFYRDNXQ0xLd3VXeDhCendaQVhaNDNvZDZIY2ZNd2NWdVBNWW92eTJVaz0=/8 https://follow.it; frame-src 'none'; img-src 'self'; manifest-src 'none'; media-src 'none'; object-src 'none'; script-src 'self'; style-src 'self'; worker-src 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="no-referrer">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>UST and LUNA’s Collapse: What Happened? — PRESENCE</title>
+<meta name="description" content="A post-mortem on one of crypto’s largest collapses.">
+<link rel="icon" href="/assets/img/presence-icon.png" type="image/png">
+<script src="/assets/js/theme.js?v=6e6d87c6d2ac2486"></script>
+<link rel="stylesheet" href="/assets/css/presence-footers.css?v=44eca407f267c67a">
+<link rel="stylesheet" href="/assets/css/fonts.css?v=cada80bc581fd7fe">
+<link rel="stylesheet" href="/assets/css/site.css?v=a51f796c3b969214">
+<template data-presence-slot="SEO:START"></template>
+<link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="canonical" href="https://presence.news/articles/2022-05-19_ust-and-luna-s-collapse-what-happened-979d75a1/">
+<link rel="alternate" type="application/rss+xml" title="PRESENCE RSS" href="https://presence.news/feed.xml">
+<meta name="robots" content="max-image-preview:large">
+<meta property="og:url" content="https://presence.news/articles/2022-05-19_ust-and-luna-s-collapse-what-happened-979d75a1/">
+<meta property="og:image" content="https://presence.news/assets/img/presence-banner-82e5cd328f.png">
+<meta property="og:image:secure_url" content="https://presence.news/assets/img/presence-banner-82e5cd328f.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1500">
+<meta property="og:image:height" content="500">
+<meta property="og:image:alt" content="Presence — crypto, technology, and the people behind it.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://presence.news/assets/img/presence-banner-82e5cd328f.png">
+<meta name="twitter:image:alt" content="Presence — crypto, technology, and the people behind it.">
+<link rel="preload" href="/assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<meta property="article:published_time" content="2022-05-12">
+<meta property="article:modified_time" content="2022-05-19">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="PRESENCE">
+<meta property="og:title" content="UST and LUNA’s Collapse: What Happened?">
+<meta property="og:description" content="A post-mortem on one of crypto’s largest collapses.">
+<meta name="twitter:title" content="UST and LUNA’s Collapse: What Happened?">
+<meta name="twitter:description" content="A post-mortem on one of crypto’s largest collapses.">
+<meta name="twitter:site" content="@PresenceWeb3">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://presence.news/#organization",
+      "name": "PRESENCE",
+      "url": "https://presence.news/",
+      "logo": "https://presence.news/assets/img/presence-icon.png",
+      "sameAs": [
+        "https://t.me/presencemedia",
+        "https://x.com/PresenceWeb3"
+      ]
+    },
+    {
+      "@type": "Article",
+      "@id": "https://presence.news/articles/2022-05-19_ust-and-luna-s-collapse-what-happened-979d75a1/#article",
+      "headline": "UST and LUNA’s Collapse: What Happened?",
+      "description": "A post-mortem on one of crypto’s largest collapses.",
+      "mainEntityOfPage": "https://presence.news/articles/2022-05-19_ust-and-luna-s-collapse-what-happened-979d75a1/",
+      "image": [
+        "https://presence.news/assets/img/presence-banner-82e5cd328f.png"
+      ],
+      "thumbnailUrl": "https://presence.news/assets/img/presence-banner-82e5cd328f.png",
+      "publisher": {
+        "@id": "https://presence.news/#organization"
+      },
+      "datePublished": "2022-05-12",
+      "dateModified": "2022-05-19",
+      "articleSection": "Analysis / Crypto",
+      "about": [
+        {
+          "@type": "Thing",
+          "@id": "https://presence.news/projects/binance/#project",
+          "name": "Binance",
+          "url": "https://presence.news/projects/binance/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<template data-presence-slot="SEO:END"></template>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav">
+  <div class="wrap nav__inner">
+    <a class="brand" href="/" aria-label="Presence home">
+      <img class="brand__mark" src="/assets/img/presence-logo.webp" alt="" decoding="async">
+      <span class="brand__word">PRESENCE</span>
+    </a>
+    <nav class="nav__links" id="nav-menu" aria-label="Primary navigation">
+      <a href="/news/" aria-current="page">News</a>
+      <a href="/crypto/">Crypto</a>
+      <a href="/technology/">Technology</a>
+      <a href="/companies/">Companies</a>
+      <a href="/mcp/">MCP</a>
+
+      <a href="/about/">About</a>
+      <a href="/contact/">Contact</a>
+      <a class="nav-premium" href="/premium/">Premium</a>
+    </nav>
+    <div class="nav__cta">
+      <a class="nav-search-link" href="/search/">Search</a>
+      <a class="nav-saved" href="/saved/" title="Saved stories and reading progress" aria-label="Saved"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v17l-7-5-7 5z"></path></svg><span>Saved</span></a>
+      <a class="nav-account-link" href="/account/" aria-label="Create an account or sign in"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 8a4 4 0 1 1-8 0 4 4 0 1 1 8 0M4.5 21a7.5 6 0 0 1 15 0"/></svg>Account</a>
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Menu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main" class="wrap article-layout">
+  <article class="article--news archive-entry" data-previous-urls="/articles/2022-05-12_ust-and-luna-s-collapse-what-happened-979d75a1/">
+    <span class="article__cat">Analysis / Crypto</span>
+    <h1 class="article__title">UST and LUNA’s Collapse: What Happened?</h1>
+    <nav class="article-projects" aria-label="Related projects"><a href="/projects/binance/"><img class="project-mark" src="/assets/img/projects/binance.svg" alt="" width="80" height="80"><span>Binance</span></a></nav>
+    <p class="article__meta"><span class="article__info"><time datetime="2022-05-19">May 19, 2022</time> <span class="article__duration"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 1 0 18 9 9 0 1 1 0-18M12 7v5l3 2"></path></svg>10 min read</span></span></p>
+
+    <figure class="article__hero-media">
+      <img src="/assets/img/series/crypto-1-f1221b2951-1280.webp" alt="An upright coin reflects the sunset on a green sea." width="1280" height="720" decoding="async" fetchpriority="high"><span class="cover-avatar" data-credit="presence" aria-hidden="true"></span>
+    </figure>
+    <div class="article-tools"></div>
+    <div class="article__body">
+<p>A post-mortem on one of crypto’s largest collapses.</p>
+<p>The events of this week will be remembered in crypto history. The third-largest stablecoin and one of the largest blockchains collapsed. Retail investors lost savings, builders began leaving, and regulators signaled renewed interest in oversight.</p>
+<p>There is a long road to recovery. Understanding what happened is essential to learning from the failure, so this article traces the events of the past week step by step.</p>
+<h3><strong>Introduction</strong></h3>
+<p>Crypto is experiencing the largest collapse in its history. UST, the third-largest stablecoin and the largest not issued by a centralized entity, has depegged and was trading at $0.35 at the time of writing.</p>
+<p>Its seigniorage token, LUNA, has fallen 99.9% from its all-time high, erasing more than $41 billion in value in one of the largest single-asset wealth-destruction events in history.</p>
+<p>Some have speculated that the collapse resulted from an attack reminiscent of George Soros’s famous currency trades. It came as Terra seemed increasingly invincible. In less than two years, UST’s circulating supply grew to more than $18.46 billion, making it the third-largest stablecoin, while LUNA outperformed all other major crypto assets.</p>
+<p>Terra was led by Terraform Labs (TFL) CEO and co-founder Do Kwon, alongside the nonprofit Luna Foundation Guard (LFG). LFG had recently raised a reserve of BTC and AVAX worth more than $1.8 billion.</p>
+<p>Shortly before the crash, the team, in partnership with Frax Finance, was moving liquidity for Curve’s 4Pool. The pool on DeFi’s largest exchange paired UST, FRAX, USDC, and USDT, notably excluding DAI, and was intended to become the dominant trading pair.</p>
+<p>From the outside, these steps appeared to address key risks by giving UST external backing and creating opportunities to earn yield outside Anchor. Anchor, a Terra money market, had helped drive growth by paying fixed yields of 19–20% on UST deposits.</p>
+<p>Terra, which many had described as unsustainable, appeared to be moving in the right direction—until it was not.</p>
+<p>The following account examines how UST’s system broke down and what the failure could mean more broadly.</p>
+<h2>How UST and LUNA Worked</h2>
+<p>UST was a fully algorithmic stablecoin, <a href="https://docs.terra.money/" target="_blank" rel="noopener noreferrer">designed to maintain its peg through a 1:1 mint-and-redeem mechanism</a>.</p>
+<p>The process worked as follows:</p>
+<ol>
+<li>To mint UST, a user burned an equivalent dollar value of LUNA—for example, $1 of LUNA to create $1 of UST.</li>
+<li>To exit the system, a user could redeem UST for an equivalent value of LUNA.</li>
+</ol>
+<p>When UST traded above $1, arbitrageurs could profit from the difference by burning LUNA to mint UST. That increased UST’s supply and pushed its price down toward the peg.</p>
+<p>The mechanism also operated when LUNA traded below $1. An arbitrageur could redeem UST for $1 worth of LUNA, capturing the difference between UST’s market price and its target. This increased demand for UST and reduced its supply, pushing the stablecoin’s price upward.</p>
+<p>Until May 7, the algorithm had largely kept UST at its peg. Several features of the system are important to understanding what followed:</p>
+<ol>
+<li>Unlike stablecoins such as DAI, Terra’s UST had no exogenous collateral backing it. Instead, LUNA absorbed volatility within the system. LUNA’s value and liquidity therefore acted as the system’s effective backing, determining how much capacity UST holders had to exit.</li>
+<li>UST’s survival depended on market demand for LUNA. LUNA was primarily used to secure Terra, a layer-one network built with the Cosmos SDK on which UST was issued.</li>
+<li>UST also depended on open-market activity to maintain its peg. Third-party market makers such as Jump Crypto, <a href="https://twitter.com/terra_money/status/1437786236601708544?lang=en" target="_blank" rel="noopener noreferrer">a major stakeholder in the Terra ecosystem</a>, helped keep it trading at the target price.</li>
+<li>The design was more capital-efficient because it did not require overcollateralization, as DAI does, or demand for debt to expand UST’s circulating supply.</li>
+<li>The mechanism was vulnerable to a “death spiral.” If holders lost confidence in the peg, they could redeem UST and mint LUNA. A wave of simultaneous redemptions could drive down LUNA’s value and trigger a bank run. That would cause LUNA to inflate rapidly, lose further value, and leave UST holders trapped in the system. This is the scenario that unfolded over the past several days.</li>
+</ol>
+<h2>How the Crisis Unfolded</h2>
+<p>With the relationship between UST and LUNA, and the intended stability mechanism, established, the following timeline traces the crisis.</p>
+<h3>The Initial Panic: May 7–8</h3>
+<p><strong>Context:</strong> DeFi participants often use Curve pools—decentralized exchange pools optimized for trades between similar assets, such as stablecoins—to assess peg stability. Deeper liquidity and a more balanced pool generally make a depeg less likely. Changes in either can significantly affect market sentiment and confidence in a stablecoin.</p>
+<p>UST’s peg first came under pressure on Saturday, May 7, <a href="https://mhonkasalo.substack.com/p/navigating-the-ust-crash?s=r" target="_blank" rel="noopener noreferrer">after an $85 million swap from UST to USDC in the USTw-3CRV Curve pool</a>.</p>
+<p>The pool was designed to hold a 50:50 ratio of UST and 3CRV, Curve’s base trading pair containing USDC, USDT, and DAI. At the time, it held roughly 5–6% of UST’s supply and represented the stablecoin’s largest source of on-chain liquidity outside Terra.</p>
+<p>The large trade unsettled liquidity providers, who quickly withdrew their 3CRV. By May 8, the pool’s balance had shifted as far as 77% UST and 23% 3CRV.</p>
+<p>UST also began trading below its peg on Binance, the stablecoin’s most liquid centralized exchange, reaching a low of $0.985.</p>
+<p>Conditions were still relatively stable. An influx of about $250 million in 3CRV entered the Curve pool, and the ratio recovered to as much as 54.2% UST and 45.8% CRV, although it began weakening again almost immediately. UST’s price on Binance also recovered to about $0.995.</p>
+<p>On the night of May 8, <a href="https://twitter.com/LFG_org/status/1523512196965167104" target="_blank" rel="noopener noreferrer">the Luna Foundation Guard (LFG) stepped in</a>. LFG announced that it would deploy $1.5 billion from its reserves:</p>
+<ol>
+<li>Lend $750 million in BTC to market makers, who would sell it to defend UST’s peg.</li>
+<li>Lend another $750 million in UST, to be used to buy back BTC after volatility subsided.</li>
+</ol>
+<p>Despite the announcement and the initial defense of the peg, there were already signs that confidence in UST had been permanently damaged. From May 7 to May 8, Anchor saw more than $2.86 billion in outflows. Deposits fell about 20.4%, from $14.02 billion to $11.16 billion over the two days. LUNA’s price fell roughly 17.1%, from $76 to $63.</p>
+<p>Investors were heading for the exits, and the available paths out were narrowing.</p>
+<h3>The Second Depeg: May 9</h3>
+<p>On May 9, the peg began to fail again. UST’s price declined through the day, falling as low as $0.60 on Binance. At one point, the exchange prevented traders from placing bids below $0.70.</p>
+<p>Most of UST’s on-chain liquidity disappeared. The USTw-3CRV pool ended the day with a 95:5 ratio. Other Curve pools saw similar withdrawals as liquidity providers rushed to leave. The panic spread to Anchor, where users withdrew a further 3.83 billion UST from its money market.</p>
+<p>Another significant development that intensified the panic was UST overtaking LUNA in market capitalization. Before the crisis began on May 7, LUNA had a circulating market capitalization of <strong>about $25.2 billion</strong>, compared with <strong>$18.79 billion</strong> for the total UST supply.</p>
+<p>In theory, this meant that not every UST holder could exit through the mint-and-burn mechanism. In practice, however, the system would not necessarily have been able to support redemptions by all holders even before that point: limited liquidity and LUNA’s continued devaluation constrained its capacity.</p>
+<p>The “re-flippening” occurred when LUNA fell to about $51, bringing its market capitalization to roughly $17.5 billion. Although this did not directly change how the mechanism worked, it further undermined confidence and heightened market fears.</p>
+<p>LUNA ended the day down 48%, falling from $60 to $31 as redemptions accelerated and further reduced the time available for UST holders to exit.</p>
+<h3>The Hyperinflationary Death Spiral: May 10–12</h3>
+<p>UST briefly recovered to about $0.93 on Binance, but by then the outcome was largely determined.</p>
+<ol>
+<li>UST depegged sharply again, falling as low as $0.225 on the exchange.</li>
+<li>On-chain liquidity dried up. UST made up between 97% and 98% of the USTw-3CRV pool.</li>
+<li>Anchor depositors continued to leave in large numbers. The protocol held only 2.18 billion UST in deposits, down 84.49% from before the crisis began.</li>
+</ol>
+<p>With liquidity gone, UST holders could exit only through redemptions—minting new LUNA and selling it on the open market. This caused LUNA’s circulating supply to hyperinflate by 8,190%, from 386 million to more than 32 billion between May 10 and the time of writing on May 12. Over the same period, LUNA’s price fell 99.1%, from $31 to $0.01.</p>
+<p>At a market capitalization of $357 million, more than $41 billion in value had been erased since April 5, when LUNA was valued at $41.93 billion and traded at $119.</p>
+<p>The destruction of value also put the security of the Terra blockchain at risk. <a href="https://twitter.com/terra_money/status/1524785058296778752?t=KM1irYqECfyad9WAtqJuWg&amp;s=19" target="_blank" rel="noopener noreferrer">The chain had to be halted to prevent a 67% attack</a>, in which validators could collude to steal assets from the network. This followed a TFL governance proposal to stake 240 million LUNA to strengthen the chain’s security.</p>
+<p>Terra also proposed burning 1.4 billion UST held in the Terra community pool and bridged to Ethereum, with the aim of restoring the stablecoin’s peg and eliminating bad debt. That amount represented 11.8% of total UST supply, which then stood at 11.78 billion.</p>
+<p>These measures followed rumors on May 10 that LFG was seeking a “bailout” of $1 billion to $1.5 billion from prominent trading and market-making firms to stabilize the system. A day earlier, <a href="https://www.coindesk.com/tech/2022/05/11/usts-do-kwon-was-behind-earlier-failed-stablecoin-ex-terra-colleagues-say/" target="_blank" rel="noopener noreferrer">CoinDesk reported that Do Kwon was one of the founders of Basis Cash</a>, a failed algorithmic stablecoin project.</p>
+<p>The crisis also shook the wider crypto market, which had fallen more than 11.3% since May 10, losing more than $169 billion in value. Panic spread to other stablecoins, particularly Tether (USDT). The <a href="https://dune.com/1ronman/Curve.fi-3pool" target="_blank" rel="noopener noreferrer">3Pool on Curve was largely drained of USDC and DAI</a>, with balances at 8% USDC, 8.6% DAI, and 83.4% USDT. In the early hours of May 12, USDT fell as low as $0.952 on Binance.</p>
+<h2>Conclusion and Implications</h2>
+<p>The full consequences of Terra’s collapse had yet to emerge, but their reach was already clear.</p>
+<p>First, the collapse underscored the importance of genuine decentralization. A decentralized currency that can function as a medium of exchange is essential. UST claimed to meet that need, but in practice it was highly centralized. Proponents often argued that UST was decentralized because it was not backed by collateral that could theoretically be seized, as with USDC. In reality, the system depended on extensive human intervention and private, closed-door arrangements to function. It was another case of DINO: “Decentralized In Name Only.”</p>
+<p>The episode was also likely to invite greater regulatory scrutiny of crypto, particularly stablecoin issuers. According to CoinDesk reporting, the European Commission was considering rules that would cap issuance at €200 million for stablecoins processing more than one million transactions per day. U.S. Treasury Secretary Janet Yellen also cited UST’s collapse while discussing the need to oversee stablecoin issuers in congressional testimony.</p>
+<p>The wealth destruction was likely to deepen and extend the crypto bear market. Prices had already fallen sharply over the preceding days, and the many insolvent funds and liquidated traders were likely to affect markets for weeks to come.</p>
+<p>Most importantly, Terra and UST’s failure had—and would continue to have—a devastating effect on people’s lives. The r/TerraLuna subreddit contained many posts from users saying they were considering suicide after losing their life savings. Builders on Terra, retail traders and yield farmers, and even Web2 startups were facing enormous uncertainty in their personal and professional lives.</p>
+<p>Crypto is resilient, and the ecosystem may eventually emerge stronger, but recovery will take time. The events of the past several days are a stark reminder that what happens in the metaverse has consequences in the physical world.</p>
+<hr>
+<h3><strong>Action steps</strong></h3>
+<ul>
+<li><strong>☎️ Check in</strong> on the mental health of friends and family members with crypto investments.</li>
+</ul>
+
+    </div>
+
+    <aside class="article-disclaimer" aria-label="Disclaimer">
+      <p>Views expressed in “posts” (including articles, podcasts, videos, and social media) are those of the individuals quoted therein and are not necessarily the views of AH Presence Media, L.L.C. (“Presence”) or its respective affiliates. Certain information contained in here has been obtained from third-party sources, including from portfolio companies of funds managed by Presence. While taken from sources believed to be reliable, Presence has not independently verified such information and makes no representations about the enduring accuracy of the information or its appropriateness for a given situation.</p>
+      <p>This content is provided for informational purposes only, and should not be relied upon as legal, business, investment, or tax advice. You should consult your own advisers as to those matters. References to any securities or digital assets are for illustrative purposes only, and do not constitute an investment recommendation or offer to provide investment advisory services.</p>
+      <p>Charts and graphs provided within are for informational purposes solely and should not be relied upon when making any investment decision. Past performance is not indicative of future results. The content speaks only as of the date indicated. Any projections, estimates, forecasts, targets, prospects, and/or opinions expressed in these materials are subject to change without notice and may differ or be contrary to opinions expressed by others.</p>
+    </aside>
+
+    <template data-presence-slot="FOLLOW:START"></template>
+    <footer class="presence-footer presence-minimal" lang="en" data-footer-id="F02"><h2>Presence Web3</h2>
+<p>Reporting on digital assets, emerging technology and decentralized systems.</p>
+<p><a href="https://presence.news/" target="_blank" rel="noopener noreferrer">Read more</a></p>
+</footer>
+    <template data-presence-slot="FOLLOW:END"></template>
+
+  </article>
+
+  <aside class="sidebar article-sidebar" aria-label="Related coverage">
+    <nav class="article-related" aria-labelledby="more-from-presence">
+      <h2 id="more-from-presence">More from Presence</h2>
+      <ul>
+        <li><a href="/articles/2022-04-11_the-600m-axie-hack-c44be788/">The $600M Axie Hack</a></li>
+        <li><a href="/articles/2022-10-18_when-finance-can-be-stopped-b8c73616/">When Finance Can Be Stopped</a></li>
+        <li><a href="/articles/2022-12-02_is-cz-becoming-too-powerful-711bd948/">Is CZ Becoming Too Powerful?</a></li>
+      </ul>
+    </nav></aside>
+</main>
+
+<footer class="footer">
+  <div class="catalog-wrap footer__inner">
+    <div class="footer__brand">
+      <a class="brand" href="/">
+        <img class="brand__mark" src="/assets/img/presence-logo.webp" width="32" height="32" alt="" loading="lazy" decoding="async">
+        <span class="brand__word">PRESENCE</span>
+      </a>
+      <p>Independent reporting on crypto markets, technology and the companies behind them.</p>
+      <p class="footer__disclosure">Market coverage is for general information. Investment decisions are the reader’s own.</p>
+    </div>
+    <nav aria-label="Footer sections">
+      <ul>
+        <li><a href="/news/">News</a></li>
+        <li><a href="/crypto/">Crypto</a></li>
+        <li><a href="/technology/">Technology</a></li>
+        <li><a href="/companies/">Companies</a></li>
+      </ul>
+    </nav>
+    <nav aria-label="About and contact">
+      <ul>
+        <li><a href="/about/">About Presence</a></li>
+        <li><a href="/contact/">Tips &amp; corrections</a></li>
+        <li><a href="/contact/?reason=advertising#contact-form">Advertise with us</a></li>
+      </ul>
+    </nav>
+    <nav aria-label="Reader resources">
+      <ul>
+        <li><a href="/premium/">Presence Premium</a></li>
+        <li><a href="/search/">Search the archive</a></li>
+        <li><a href="/newsletter/feed.xml">Daily digest RSS</a></li>
+        <li><a href="/mcp/">MCP server</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="catalog-wrap footer__legal">
+    <span>&copy; <span data-year>2026</span> PRESENCE | All Rights Reserved.</span>
+    <nav class="footer__updates" aria-label="Publication updates">
+      <a href="/newsletter/">Newsletter</a>
+    </nav>
+    <nav class="footer__social" aria-label="Follow Presence">
+      <ul>
+        <li>
+          <a href="https://x.com/PresenceWeb3" target="_blank" rel="noopener noreferrer" aria-label="Presence on X" title="X">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+              <path d="M14.234 10.162 22.977 0h-2.072l-7.591 8.824L7.251 0H.258l9.168 13.343L.258 24H2.33l8.016-9.318L16.749 24h6.993zm-2.837 3.299-.929-1.329L3.076 1.56h3.182l5.965 8.532.929 1.329 7.754 11.09h-3.182z"/>
+            </svg>
+          </a>
+        </li>
+        <li>
+          <a href="https://t.me/presencemedia" target="_blank" rel="noopener noreferrer" aria-label="Presence on Telegram" title="Telegram">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+              <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+            </svg>
+          </a>
+        </li>
+        <li>
+          <a href="mailto:info@presence.news" aria-label="Email Presence" title="info@presence.news">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true" focusable="false">
+              <rect x="2" y="4.5" width="20" height="15" rx="1.5"/>
+              <path d="m3 6 9 7 9-7"/>
+            </svg>
+          </a>
+        </li>
+        <li>
+          <a href="/feed.xml" aria-label="Presence RSS feed" title="RSS">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true" focusable="false">
+              <circle cx="5" cy="19" r="2" fill="currentColor" stroke="none"/>
+              <path d="M4 11a9 9 0 0 1 9 9M4 4a16 16 0 0 1 16 16"/>
+            </svg>
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </div>
+  <template data-newsletter-invite>
+    <aside class="newsletter-invite" aria-label="Presence newsletter">
+      <p class="newsletter-invite__intro">Get new stories by email.</p>
+      <a class="newsletter-invite__cta" href="/newsletter/#subscribe">Subscribe</a>
+      <button class="newsletter-invite__dismiss" type="button" aria-label="Dismiss newsletter invitation"><span aria-hidden="true">&times;</span></button>
+      <form data-newsletter-subscribe hidden method="post" action="https://api.follow.it/subscription-form/V2w0UFFkM1RLNnc4YjRxR2FId1NSZnJkdWpTQjNHVnlWY0lBdzhJMmtCcytNMmFEaXN5WGR3WkpWUGpaZUpMQWYrcitCTXF1U3p4VGJMU2FMR1lHNDV3VG5tU2RvZUd5VGkxd20wSW5vcVp2MExYZm8vTUtlZzd2REFpV0JDamJ8aUFYRDNXQ0xLd3VXeDhCendaQVhaNDNvZDZIY2ZNd2NWdVBNWW92eTJVaz0=/8">
+        <label for="invite-newsletter-email">Email address</label>
+        <div class="newsletter-form-row">
+          <input type="email" name="email" id="invite-newsletter-email" placeholder="you@example.com" autocomplete="email" maxlength="254" required>
+          <button type="submit" class="btn btn--grad">Subscribe</button>
+        </div>
+        <p>Email delivery by follow.it. Unsubscribe in any email.</p>
+      </form>
+    </aside>
+  </template>
+</footer>
+
+<script src="/assets/js/reading.js?v=44d087d93b1461bc"></script>
+<script src="/assets/js/site.js?v=14653d670e76f897"></script>
+</body>
+</html>

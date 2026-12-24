@@ -47,6 +47,7 @@
 
   // Short project lists still support bookmarks and reading progress.
   if (!search) {
+    window.PresenceReader.spaceSeries(cards.map(card => card.element));
     window.PresenceReader.syncSaved();
     window.PresenceReader.showRead(grid);
     return;
@@ -254,6 +255,7 @@
     const visible = new Set(visibleStories);
     for (const card of cards) card.element.hidden = !visible.has(card);
     for (const group of groups) group.hidden = !group.querySelector(".news-card:not([hidden])");
+    window.PresenceReader.spaceSeries(visibleStories.map(card => card.element));
     window.PresenceReader.syncSaved();
     showRead(grid);
     empty.hidden = visibleStories.length > 0;

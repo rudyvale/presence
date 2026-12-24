@@ -16,6 +16,7 @@ const articles = [
   url: "/articles/2026-01-02_" + slug + "/", title, searchTopics, publishedAt,
   date: "2026-01-02", author: "Ren Wu", category: slug === "ai" ? "technology" : "crypto",
 }));
+articles.push({ ...articles[2], url: "/articles/2026-01-03_short/", editionOf: articles[2].url, publishedAt: 6 });
 const original = globalThis.fetch;
 before(async () => {
   globalThis.fetch = async (url) => {
@@ -23,6 +24,7 @@ before(async () => {
     if (path === "/assets/js/news-data.js") return new Response("window.PRESENCE_NEWS = " + JSON.stringify(articles) + ";");
     if (path === "/assets/data/article-redirects.json") return Response.json({"/articles/2026-01-01_old/": articles[2].url});
     if (path === articles[2].url) return new Response('<article><div class="article__body"><p>First.</p><p>Second.</p></div></article>');
+    if (path === articles.at(-1).url) return new Response('<article><div class="article__body"><p>Brief edition.</p></div></article>');
     throw new Error("Unexpected request");
   };
   const [a, b] = InMemoryTransport.createLinkedPair();
@@ -56,6 +58,13 @@ test("sort by release time within an edition and keep index fields private", asy
   const { articles: latest } = await call("list_recent_articles", { limit: 2 });
   assert.deepEqual(latest.map(x => x.id), ["2026-01-02_security", "2026-01-02_eth"]);
   assert.ok(!("searchText" in latest[0]));
+});
+
+test("additional editions stay readable via a direct link without duplicating search or recent stories", async () => {
+  const result = await call("get_article", { article: "2026-01-03_short" });
+  assert.equal(result.text, "Brief edition.");
+  assert.equal((await call("search_articles", { query: "governance" })).total, 1);
+  assert.equal((await call("list_recent_articles", { limit: 20 })).articles.length, 5);
 });
 
 test("legacy links resolve to the original text and canonical URL", async () => {

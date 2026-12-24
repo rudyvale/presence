@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; connect-src 'self'; font-src 'self'; form-action https://api.follow.it/subscription-form/V2w0UFFkM1RLNnc4YjRxR2FId1NSZnJkdWpTQjNHVnlWY0lBdzhJMmtCcytNMmFEaXN5WGR3WkpWUGpaZUpMQWYrcitCTXF1U3p4VGJMU2FMR1lHNDV3VG5tU2RvZUd5VGkxd20wSW5vcVp2MExYZm8vTUtlZzd2REFpV0JDamJ8aUFYRDNXQ0xLd3VXeDhCendaQVhaNDNvZDZIY2ZNd2NWdVBNWW92eTJVaz0=/8 https://follow.it; frame-src 'none'; img-src 'self'; manifest-src 'none'; media-src 'none'; object-src 'none'; script-src 'self'; style-src 'self'; worker-src 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="no-referrer">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>A Hitchhiker’s Guide to Riding an MEV Bot — PRESENCE</title>
+<meta name="description" content="In this essay, David Hoffman explores a new approach to DEX trades and swaps in DeFi. The discussion builds on a recent podcast with Dan Robinson about the emerging model.">
+<link rel="icon" href="/assets/img/presence-icon.png" type="image/png">
+<script src="/assets/js/theme.js?v=6e6d87c6d2ac2486"></script>
+<link rel="stylesheet" href="/assets/css/presence-sponsors.css?v=0b3402d03f3ad1ed">
+<link rel="stylesheet" href="/assets/css/fonts.css?v=cada80bc581fd7fe">
+<link rel="stylesheet" href="/assets/css/site.css?v=a51f796c3b969214">
+<template data-presence-slot="SEO:START"></template>
+<link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="canonical" href="https://presence.news/articles/2023-08-18_a-hitchhiker-s-guide-to-riding-an-mev-bot-dd9c3716/">
+<link rel="alternate" type="application/rss+xml" title="PRESENCE RSS" href="https://presence.news/feed.xml">
+<meta name="robots" content="noindex,follow">
+<meta property="og:url" content="https://presence.news/articles/2023-08-18_a-hitchhiker-s-guide-to-riding-an-mev-bot-dd9c3716/">
+<meta property="og:image" content="https://presence.news/assets/img/presence-banner-82e5cd328f.png">
+<meta property="og:image:secure_url" content="https://presence.news/assets/img/presence-banner-82e5cd328f.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1500">
+<meta property="og:image:height" content="500">
+<meta property="og:image:alt" content="Presence — crypto, technology, and the people behind it.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://presence.news/assets/img/presence-banner-82e5cd328f.png">
+<meta name="twitter:image:alt" content="Presence — crypto, technology, and the people behind it.">
+<link rel="preload" href="/assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<meta property="article:published_time" content="2023-08-14">
+<meta property="article:modified_time" content="2023-08-18">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="PRESENCE">
+<meta property="og:title" content="A Hitchhiker’s Guide to Riding an MEV Bot">
+<meta property="og:description" content="In this essay, David Hoffman explores a new approach to DEX trades and swaps in DeFi. The discussion builds on a recent podcast with Dan Robinson about the emerging model.">
+<meta name="twitter:title" content="A Hitchhiker’s Guide to Riding an MEV Bot">
+<meta name="twitter:description" content="In this essay, David Hoffman explores a new approach to DEX trades and swaps in DeFi. The discussion builds on a recent podcast with Dan Robinson about the emerging model.">
+<meta name="twitter:site" content="@PresenceWeb3">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://presence.news/#organization",
+      "name": "PRESENCE",
+      "url": "https://presence.news/",
+      "logo": "https://presence.news/assets/img/presence-icon.png",
+      "sameAs": [
+        "https://t.me/presencemedia",
+        "https://x.com/PresenceWeb3"
+      ]
+    },
+    {
+      "@type": "Article",
+      "@id": "https://presence.news/articles/2023-08-18_a-hitchhiker-s-guide-to-riding-an-mev-bot-dd9c3716/#article",
+      "headline": "A Hitchhiker’s Guide to Riding an MEV Bot",
+      "description": "In this essay, David Hoffman explores a new approach to DEX trades and swaps in DeFi. The discussion builds on a recent podcast with Dan Robinson about the emerging model.",
+      "mainEntityOfPage": "https://presence.news/articles/2023-08-18_a-hitchhiker-s-guide-to-riding-an-mev-bot-dd9c3716/",
+      "image": [
+        "https://presence.news/assets/img/presence-banner-82e5cd328f.png"
+      ],
+      "thumbnailUrl": "https://presence.news/assets/img/presence-banner-82e5cd328f.png",
+      "publisher": {
+        "@id": "https://presence.news/#organization"
+      },
+      "datePublished": "2023-08-14",
+      "dateModified": "2023-08-18",
+      "articleSection": "Editorial / Crypto",
+      "about": [
+        {
+          "@type": "Thing",
+          "@id": "https://presence.news/projects/ethereum/#project",
+          "name": "Ethereum",
+          "url": "https://presence.news/projects/ethereum/"
+        },
+        {
+          "@type": "Thing",
+          "@id": "https://presence.news/projects/uniswap/#project",
+          "name": "Uniswap",
+          "url": "https://presence.news/projects/uniswap/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<template data-presence-slot="SEO:END"></template>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav">
+  <div class="wrap nav__inner">
+    <a class="brand" href="/" aria-label="Presence home">
+      <img class="brand__mark" src="/assets/img/presence-logo.webp" alt="" decoding="async">
+      <span class="brand__word">PRESENCE</span>
+    </a>
+    <nav class="nav__links" id="nav-menu" aria-label="Primary navigation">
+      <a href="/news/" aria-current="page">News</a>
+      <a href="/crypto/">Crypto</a>
+      <a href="/technology/">Technology</a>
+      <a href="/companies/">Companies</a>
+      <a href="/mcp/">MCP</a>
+
+      <a href="/about/">About</a>
+      <a href="/contact/">Contact</a>
+      <a class="nav-premium" href="/premium/">Premium</a>
+    </nav>
+    <div class="nav__cta">
+      <a class="nav-search-link" href="/search/">Search</a>
+      <a class="nav-saved" href="/saved/" title="Saved stories and reading progress" aria-label="Saved"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v17l-7-5-7 5z"></path></svg><span>Saved</span></a>
+      <a class="nav-account-link" href="/account/" aria-label="Create an account or sign in"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 8a4 4 0 1 1-8 0 4 4 0 1 1 8 0M4.5 21a7.5 6 0 0 1 15 0"/></svg>Account</a>
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Menu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main" class="wrap article-layout">
+  <article class="article--news archive-entry" data-previous-urls="/articles/2023-08-14_a-hitchhiker-s-guide-to-riding-an-mev-bot-dd9c3716/">
+    <span class="article__cat">Editorial / Crypto</span>
+    <h1 class="article__title">A Hitchhiker’s Guide to Riding an MEV Bot</h1>
+    <nav class="article-projects" aria-label="Related projects"><a href="/projects/ethereum/"><img class="project-mark" src="/assets/img/projects/ethereum.svg" alt="" width="80" height="80"><span>Ethereum</span></a><a href="/projects/uniswap/"><img class="project-mark" src="/assets/img/projects/uniswap.svg" alt="" width="80" height="80"><span>Uniswap</span></a></nav>
+    <p class="article__meta"><span class="article__info"><time datetime="2023-08-18">August 18, 2023</time> <span class="article__duration"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 1 0 18 9 9 0 1 1 0-18M12 7v5l3 2"></path></svg>7 min read</span></span></p>
+
+    <figure class="article__hero-media">
+      <img src="/assets/img/series/crypto-3-86c78ca7b9-1280.webp" alt="A cluster of glass blocks surrounds a glowing orange core." width="1280" height="720" decoding="async" fetchpriority="high"><span class="cover-avatar" data-credit="presence" aria-hidden="true"></span>
+    </figure>
+    <div class="article-tools"></div>
+    <div class="article__body">
+<h2>David’s Take: A New Way to Navigate DeFi</h2>
+<p>In this essay, David Hoffman explores a new approach to DEX trades and swaps in DeFi. The discussion builds on a recent podcast with Dan Robinson about the emerging model. The article uses an extended metaphor rather than a technical walkthrough; the podcast provides a more technical explanation.</p>
+<p><strong>— David Hoffman</strong></p>
+<p>Ethereum is a reservoir of liquidity.</p>
+<p>Ethereum excels as a large exchange for digital assets. Its role as a settlement layer is reflected in the range of DEXs, tokens, and trading needs it supports, although much of the activity on Ethereum L1 is simply token swapping.</p>
+<p>As Ethereum has developed, the methods for swapping tokens have changed. From EtherDelta and 0x to Uniswap and today’s alternatives, the number of ways to achieve the same result has continued to grow.</p>
+<p>A swapper may only need to exchange Token A for Token B, but Ethereum now offers more possible routes than most users can easily assess. Choosing a poor route can expose a trade to MEV bots that exploit the resulting inefficiencies.</p>
+<p>For Ethereum swappers, the next step is a change of vessel: moving from gas-intensive, wake-producing transactions to streamlined options designed to navigate without disturbing the water.</p>
+<p><strong>Let’s dive in. 🏊‍♂️</strong></p>
+<h2>Upgrading Ships</h2>
+<p>Transactions moving through Ethereum’s liquidity disturb its waters. They rebalance pools and create visible changes in the market where prices are discovered—signals that onchain bots can track.</p>
+<p>The two boats in the illustration represent different approaches to navigating Ethereum’s liquidity and seeking a favorable token-swap rate.</p>
+<p>The first is a typical onchain DEX trade.</p>
+<p>A user selects the token to sell, the token to buy, the amount, and the acceptable slippage. The DEX front end then specifies a route and encodes it in an immutable transaction. The user must follow that route, while the transaction consumes gas as it moves through liquidity pools and creates opportunities for MEV bots.</p>
+<p>The alternative is an ✨<em><strong>offchain signed order</strong></em>✨.</p>
+<p>The details come later, but the contrast is straightforward: if an onchain DEX trade is a slow, heavy tugboat that leaves a wake and disturbs pools, an offchain order is more like a sleek, streamlined vessel. It moves without leaving a visible wake, making the route harder to track as it carries the user and their assets from one point to another.</p>
+<p>To avoid the monsters, avoid disturbing the water—leave no wake.</p>
+<p>The widely cited essay <a href="https://www.paradigm.xyz/2020/08/ethereum-is-a-dark-forest" target="_blank" rel="noopener noreferrer">“Ethereum is a Dark Forest”</a>, published by Paradigm, describes Ethereum as a perilous environment: there may be monsters in these waters.</p>
+<p>MEV bots are drawn to imbalances in liquidity pools. They exploit the disorder left by transactions as pools are rebalanced. These bots seek equilibrium: whenever Ethereum’s liquidity is not <em>perfectly still</em>, some bot may find an arbitrage opportunity.</p>
+<p>What if there were another way to cross Ethereum’s waters? Instead of relying on heavy, slow mechanisms for protection, traders could take a different approach: offchain signed orders.</p>
+<h2>Offchain Signed Orders, aka “intents”</h2>
+<p><em>Offchain signed orders</em> use a different strategy for navigating Ethereum. They are not transactions and are not broadcast to Ethereum.</p>
+<p>Instead, a user specifies the asset they want and the chain they want it on, then broadcasts that request to the <em>offchain world</em>. The user is effectively saying, “I want these things to happen, and I’ll auction off the right to be my service provider to the lowest bidder.” A marketplace of service providers—our metaphorical vessels—then evaluates the proposal and waits for terms that suit them.</p>
+<p><em>UniswapX</em> creates offchain signed orders that include <a href="https://www.investopedia.com/terms/d/dutchauction.asp#:~:text=A%20Dutch%20auction%20(also%20called,)%2C%20avoiding%20any%20bidding%20wars." target="_blank" rel="noopener noreferrer">Dutch auctions</a>.</p>
+<p>Suppose a user broadcasts an <em>intent</em> to buy 1 ETH on Optimism using 2,000 USDC, starting the offer at 2,010 USDC and stepping it down toward 2,000 USDC. Many ships appear to assess the offer, each waiting to see how the others respond.</p>
+<p>The order starts at 2,010 USDC, but that price is unreasonable: ETH is not worth even a tenth of a penny more than 2,003.75. Any experienced captain knows that is the current state of Ethereum’s liquidity pools. The ships wait as the offered price gradually falls.</p>
+<p>$2,009… $2,008… $2,007… The bots hold back, waiting for the right moment to capture the payload and deliver it to the other side of Ethereum.</p>
+<p>$2,006… $2,005… Then, suddenly—<em>pop!</em>—a single ship breaks from the group, grabs the payload, and speeds off to complete the trade.</p>
+<p>The execution price? <strong>$2,004.31.</strong> The MEV bots update their ETH price model: <strong>ETH is now $2,004.31.</strong></p>
+<p>The transaction is safely contained inside a ship that has picked the user up at the docks. This ship differs from the familiar vessels in several ways. First, it leaves no wake. It does not disturb the water’s surface, so other MEV bots cannot detect it.</p>
+<aside class="vizor-sponsor" data-sponsor-id="V01" aria-label="Sponsored by Vizor"><p><strong>PARTNER &amp; SPONSOR: VIZOR</strong></p>
+<p>Privacy should feel effortless. Vizor is an open-source, non-custodial Zcash wallet with shielded transactions by default, available across desktop and mobile.</p>
+<p><strong>Your ZEC. Your privacy. Your control.</strong></p>
+<p><a href="https://vizor.cash/" target="_blank" rel="noopener noreferrer sponsored">Explore Vizor</a></p>
+</aside>
+<p>Second, the user is not on Ethereum yet. The ship is offchain: it is an offchain signed order, and that changes the relationship between the swapper and MEV bots. The ship that executed the earlier order at an unexpectedly high price <em>was</em> an MEV bot. By using an offchain signed order, the user paid for passage across Ethereum aboard an MEV sea monster.</p>
+<p><strong>A</strong> <em><strong>threat</strong></em> <strong>became a</strong> <em><strong>service provider.</strong></em></p>
+<p>Rather than building our own ships to navigate Ethereum, we can hire a ride from an existing vessel shaped by the competitive forces of the MEV ecosystem. The free market can identify the most suitable ship for the task within a single Ethereum block.</p>
+<p>By encoding intent in an order rather than a transaction, the user creates a protective shield around the transaction’s contents. The message to MEV bots is: “you can do <em>anything</em> to me that you want… so long as you don’t penetrate this shield”. A Dutch auction then gradually narrows the shield until the smallest margin of the transaction is exposed. Once enough margin is available, the most efficient MEV bot can seize the opportunity before its competitors.</p>
+<p>Instead of fighting MEV bot monsters, <strong>we ride them</strong>!</p>
+<p>That is why offchain signed orders may become the new standard for swapping on Ethereum. Rather than working against MEV bots, traders can work <em>with</em> them by operating in the same environment. They may no longer need to build computationally heavy, constrained transactions.</p>
+<p>The free market can then find the right ship for the right job.</p>
+<h2>Finishing Thoughts</h2>
+<p>This emerging approach to swapping on Ethereum could create many new opportunities. Onchain order routing, offchain MEV, bridges, and market makers are converging. Competition will be fierce, with ordinary swappers positioned to benefit.</p>
+<p>Intent-based orders may also help address user-experience challenges across a multi-L2, multichain environment. Ethereum’s rollup-centric roadmap involves a trade-off: scaling while preserving decentralization, but creating asynchronous state across chains. That design could allow 10,000 networks to emerge, while making it harder to hide cross-chain complexity from end users.</p>
+<p>With intents, backend service providers can handle many of the complications involving cross-chain liquidity, switching chains, and choosing bridges. Users need only board the ship and take the ride. Providers take on the cognitive burden while competing for small margins. Intents could become an important part of solving Ethereum’s fragmented state across asynchronous chains.</p>
+<p>Transaction welfare is another consideration. Intents can benefit individuals, and those benefits may grow when trades are combined.</p>
+<p>In a highly inefficient system, every trader using the ETH-USDC Uniswap pool would queue in sequence, with each trade rebalancing the pool. The first user might add 50 USDC and withdraw some ETH; the second might withdraw 2,000 USDC and add ETH; a third would make another swap, and so on. The trades would then be bundled into a block and processed. Each swapper would pay gas for rebalancing the pool.</p>
+<p>With intents, orders can be aggregated so the relevant AMM pool needs to be rebalanced only once. Some trades may cancel each other out without affecting the pool. This is the approach behind CoW Swap, one of the original creators of the intent-based model. If onchain DEXs broadly adopt intents, Ethereum swaps could become more efficient by matching trades before they are put onchain.</p>
+<p><em>The author thanks <a href="https://twitter.com/hasufl" target="_blank" rel="noopener noreferrer">Hasu</a> for reviewing this piece.</em></p>
+
+    </div>
+
+    <aside class="article-disclaimer" aria-label="Disclaimer">
+      <p>Views expressed in “posts” (including articles, podcasts, videos, and social media) are those of the individuals quoted therein and are not necessarily the views of AH Presence Media, L.L.C. (“Presence”) or its respective affiliates. Certain information contained in here has been obtained from third-party sources, including from portfolio companies of funds managed by Presence. While taken from sources believed to be reliable, Presence has not independently verified such information and makes no representations about the enduring accuracy of the information or its appropriateness for a given situation.</p>
+      <p>This content is provided for informational purposes only, and should not be relied upon as legal, business, investment, or tax advice. You should consult your own advisers as to those matters. References to any securities or digital assets are for illustrative purposes only, and do not constitute an investment recommendation or offer to provide investment advisory services.</p>
+      <p>Charts and graphs provided within are for informational purposes solely and should not be relied upon when making any investment decision. Past performance is not indicative of future results. The content speaks only as of the date indicated. Any projections, estimates, forecasts, targets, prospects, and/or opinions expressed in these materials are subject to change without notice and may differ or be contrary to opinions expressed by others.</p>
+    </aside>
+
+    <template data-presence-slot="FOLLOW:START"></template>
+
+    <template data-presence-slot="FOLLOW:END"></template>
+
+  </article>
+
+  <aside class="sidebar article-sidebar" aria-label="Related coverage">
+    <nav class="article-related" aria-labelledby="more-from-presence">
+      <h2 id="more-from-presence">More from Presence</h2>
+      <ul>
+        <li><a href="/articles/2023-08-18_a-guide-to-avalanche-f1ff3c12/">A Guide to Avalanche</a></li>
+        <li><a href="/articles/2023-05-28_a-guide-to-curve-finance-0f2aa7cd/">A Guide to Curve Finance</a></li>
+        <li><a href="/articles/2023-03-28_a-guide-to-polygon-a2b16f99/">A Guide to Polygon</a></li>
+      </ul><div class="article-topics"><a href="/topics/defi/">DeFi</a></div>
+    </nav></aside>
+</main>
+
+<footer class="footer">
+  <div class="catalog-wrap footer__inner">
+    <div class="footer__brand">
+      <a class="brand" href="/">
+        <img class="brand__mark" src="/assets/img/presence-logo.webp" width="32" height="32" alt="" loading="lazy" decoding="async">
+        <span class="brand__word">PRESENCE</span>
+      </a>
+      <p>Independent reporting on crypto markets, technology and the companies behind them.</p>
+      <p class="footer__disclosure">Market coverage is for general information. Investment decisions are the reader’s own.</p>
+    </div>
+    <nav aria-label="Footer sections">
+      <ul>
+        <li><a href="/news/">News</a></li>
+        <li><a href="/crypto/">Crypto</a></li>
+        <li><a href="/technology/">Technology</a></li>
+        <li><a href="/companies/">Companies</a></li>
+      </ul>
+    </nav>
+    <nav aria-label="About and contact">
+      <ul>
+        <li><a href="/about/">About Presence</a></li>
+        <li><a href="/contact/">Tips &amp; corrections</a></li>
+        <li><a href="/contact/?reason=advertising#contact-form">Advertise with us</a></li>
+      </ul>
+    </nav>
+    <nav aria-label="Reader resources">
+      <ul>
+        <li><a href="/premium/">Presence Premium</a></li>
+        <li><a href="/search/">Search the archive</a></li>
+        <li><a href="/newsletter/feed.xml">Daily digest RSS</a></li>
+        <li><a href="/mcp/">MCP server</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="catalog-wrap footer__legal">
+    <span>&copy; <span data-year>2026</span> PRESENCE | All Rights Reserved.</span>
+    <nav class="footer__updates" aria-label="Publication updates">
+      <a href="/newsletter/">Newsletter</a>
+    </nav>
+    <nav class="footer__social" aria-label="Follow Presence">
+      <ul>
+        <li>
+          <a href="https://x.com/PresenceWeb3" target="_blank" rel="noopener noreferrer" aria-label="Presence on X" title="X">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+              <path d="M14.234 10.162 22.977 0h-2.072l-7.591 8.824L7.251 0H.258l9.168 13.343L.258 24H2.33l8.016-9.318L16.749 24h6.993zm-2.837 3.299-.929-1.329L3.076 1.56h3.182l5.965 8.532.929 1.329 7.754 11.09h-3.182z"/>
+            </svg>
+          </a>
+        </li>
+        <li>
+          <a href="https://t.me/presencemedia" target="_blank" rel="noopener noreferrer" aria-label="Presence on Telegram" title="Telegram">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+              <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+            </svg>
+          </a>
+        </li>
+        <li>
+          <a href="mailto:info@presence.news" aria-label="Email Presence" title="info@presence.news">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true" focusable="false">
+              <rect x="2" y="4.5" width="20" height="15" rx="1.5"/>
+              <path d="m3 6 9 7 9-7"/>
+            </svg>
+          </a>
+        </li>
+        <li>
+          <a href="/feed.xml" aria-label="Presence RSS feed" title="RSS">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true" focusable="false">
+              <circle cx="5" cy="19" r="2" fill="currentColor" stroke="none"/>
+              <path d="M4 11a9 9 0 0 1 9 9M4 4a16 16 0 0 1 16 16"/>
+            </svg>
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </div>
+  <template data-newsletter-invite>
+    <aside class="newsletter-invite" aria-label="Presence newsletter">
+      <p class="newsletter-invite__intro">Get new stories by email.</p>
+      <a class="newsletter-invite__cta" href="/newsletter/#subscribe">Subscribe</a>
+      <button class="newsletter-invite__dismiss" type="button" aria-label="Dismiss newsletter invitation"><span aria-hidden="true">&times;</span></button>
+      <form data-newsletter-subscribe hidden method="post" action="https://api.follow.it/subscription-form/V2w0UFFkM1RLNnc4YjRxR2FId1NSZnJkdWpTQjNHVnlWY0lBdzhJMmtCcytNMmFEaXN5WGR3WkpWUGpaZUpMQWYrcitCTXF1U3p4VGJMU2FMR1lHNDV3VG5tU2RvZUd5VGkxd20wSW5vcVp2MExYZm8vTUtlZzd2REFpV0JDamJ8aUFYRDNXQ0xLd3VXeDhCendaQVhaNDNvZDZIY2ZNd2NWdVBNWW92eTJVaz0=/8">
+        <label for="invite-newsletter-email">Email address</label>
+        <div class="newsletter-form-row">
+          <input type="email" name="email" id="invite-newsletter-email" placeholder="you@example.com" autocomplete="email" maxlength="254" required>
+          <button type="submit" class="btn btn--grad">Subscribe</button>
+        </div>
+        <p>Email delivery by follow.it. Unsubscribe in any email.</p>
+      </form>
+    </aside>
+  </template>
+</footer>
+
+<script src="/assets/js/reading.js?v=44d087d93b1461bc"></script>
+<script src="/assets/js/site.js?v=14653d670e76f897"></script>
+</body>
+</html>

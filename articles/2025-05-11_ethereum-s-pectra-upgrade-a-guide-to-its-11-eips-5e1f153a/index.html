@@ -1,0 +1,330 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; connect-src 'self'; font-src 'self'; form-action https://api.follow.it/subscription-form/V2w0UFFkM1RLNnc4YjRxR2FId1NSZnJkdWpTQjNHVnlWY0lBdzhJMmtCcytNMmFEaXN5WGR3WkpWUGpaZUpMQWYrcitCTXF1U3p4VGJMU2FMR1lHNDV3VG5tU2RvZUd5VGkxd20wSW5vcVp2MExYZm8vTUtlZzd2REFpV0JDamJ8aUFYRDNXQ0xLd3VXeDhCendaQVhaNDNvZDZIY2ZNd2NWdVBNWW92eTJVaz0=/8 https://follow.it; frame-src 'none'; img-src 'self'; manifest-src 'none'; media-src 'none'; object-src 'none'; script-src 'self'; style-src 'self'; worker-src 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="no-referrer">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ethereum’s Pectra Upgrade: A Guide to Its 11 EIPs — PRESENCE</title>
+<meta name="description" content="Ethereum’s next major hard fork went live this morning. Here is how its 11 included EIPs are designed to advance the network.">
+<link rel="icon" href="/assets/img/presence-icon.png" type="image/png">
+<script src="/assets/js/theme.js?v=6e6d87c6d2ac2486"></script>
+<link rel="stylesheet" href="/assets/css/fonts.css?v=cada80bc581fd7fe">
+<link rel="stylesheet" href="/assets/css/site.css?v=a51f796c3b969214">
+<template data-presence-slot="SEO:START"></template>
+<link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="canonical" href="https://presence.news/articles/2025-05-11_ethereum-s-pectra-upgrade-a-guide-to-its-11-eips-5e1f153a/">
+<link rel="alternate" type="application/rss+xml" title="PRESENCE RSS" href="https://presence.news/feed.xml">
+<meta name="robots" content="max-image-preview:large">
+<meta property="og:url" content="https://presence.news/articles/2025-05-11_ethereum-s-pectra-upgrade-a-guide-to-its-11-eips-5e1f153a/">
+<meta property="og:image" content="https://presence.news/assets/img/presence-banner-82e5cd328f.png">
+<meta property="og:image:secure_url" content="https://presence.news/assets/img/presence-banner-82e5cd328f.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1500">
+<meta property="og:image:height" content="500">
+<meta property="og:image:alt" content="Presence — crypto, technology, and the people behind it.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://presence.news/assets/img/presence-banner-82e5cd328f.png">
+<meta name="twitter:image:alt" content="Presence — crypto, technology, and the people behind it.">
+<link rel="preload" href="/assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<meta property="article:published_time" content="2025-05-07">
+<meta property="article:modified_time" content="2025-05-11">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="PRESENCE">
+<meta property="og:title" content="Ethereum’s Pectra Upgrade: A Guide to Its 11 EIPs">
+<meta property="og:description" content="Ethereum’s next major hard fork went live this morning. Here is how its 11 included EIPs are designed to advance the network.">
+<meta name="twitter:title" content="Ethereum’s Pectra Upgrade: A Guide to Its 11 EIPs">
+<meta name="twitter:description" content="Ethereum’s next major hard fork went live this morning. Here is how its 11 included EIPs are designed to advance the network.">
+<meta name="twitter:site" content="@PresenceWeb3">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://presence.news/#organization",
+      "name": "PRESENCE",
+      "url": "https://presence.news/",
+      "logo": "https://presence.news/assets/img/presence-icon.png",
+      "sameAs": [
+        "https://t.me/presencemedia",
+        "https://x.com/PresenceWeb3"
+      ]
+    },
+    {
+      "@type": "Article",
+      "@id": "https://presence.news/articles/2025-05-11_ethereum-s-pectra-upgrade-a-guide-to-its-11-eips-5e1f153a/#article",
+      "headline": "Ethereum’s Pectra Upgrade: A Guide to Its 11 EIPs",
+      "description": "Ethereum’s next major hard fork went live this morning. Here is how its 11 included EIPs are designed to advance the network.",
+      "mainEntityOfPage": "https://presence.news/articles/2025-05-11_ethereum-s-pectra-upgrade-a-guide-to-its-11-eips-5e1f153a/",
+      "image": [
+        "https://presence.news/assets/img/presence-banner-82e5cd328f.png"
+      ],
+      "thumbnailUrl": "https://presence.news/assets/img/presence-banner-82e5cd328f.png",
+      "publisher": {
+        "@id": "https://presence.news/#organization"
+      },
+      "datePublished": "2025-05-07",
+      "dateModified": "2025-05-11",
+      "articleSection": "Guide / Technology",
+      "about": [
+        {
+          "@type": "Thing",
+          "@id": "https://presence.news/projects/ethereum/#project",
+          "name": "Ethereum",
+          "url": "https://presence.news/projects/ethereum/"
+        },
+        {
+          "@type": "Thing",
+          "@id": "https://presence.news/projects/coinbase/#project",
+          "name": "Coinbase",
+          "url": "https://presence.news/projects/coinbase/"
+        },
+        {
+          "@type": "Thing",
+          "@id": "https://presence.news/projects/lido/#project",
+          "name": "Lido",
+          "url": "https://presence.news/projects/lido/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<template data-presence-slot="SEO:END"></template>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav">
+  <div class="wrap nav__inner">
+    <a class="brand" href="/" aria-label="Presence home">
+      <img class="brand__mark" src="/assets/img/presence-logo.webp" alt="" decoding="async">
+      <span class="brand__word">PRESENCE</span>
+    </a>
+    <nav class="nav__links" id="nav-menu" aria-label="Primary navigation">
+      <a href="/news/" aria-current="page">News</a>
+      <a href="/crypto/">Crypto</a>
+      <a href="/technology/">Technology</a>
+      <a href="/companies/">Companies</a>
+      <a href="/mcp/">MCP</a>
+
+      <a href="/about/">About</a>
+      <a href="/contact/">Contact</a>
+      <a class="nav-premium" href="/premium/">Premium</a>
+    </nav>
+    <div class="nav__cta">
+      <a class="nav-search-link" href="/search/">Search</a>
+      <a class="nav-saved" href="/saved/" title="Saved stories and reading progress" aria-label="Saved"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v17l-7-5-7 5z"></path></svg><span>Saved</span></a>
+      <a class="nav-account-link" href="/account/" aria-label="Create an account or sign in"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 8a4 4 0 1 1-8 0 4 4 0 1 1 8 0M4.5 21a7.5 6 0 0 1 15 0"/></svg>Account</a>
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Menu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main" class="wrap article-layout">
+  <article class="article--news archive-entry" data-previous-urls="/articles/2025-05-07_ethereum-s-pectra-upgrade-a-guide-to-its-11-eips-5e1f153a/">
+    <span class="article__cat">Guide / Technology</span>
+    <h1 class="article__title">Ethereum’s Pectra Upgrade: A Guide to Its 11 EIPs</h1>
+    <nav class="article-projects" aria-label="Related projects"><a href="/projects/ethereum/"><img class="project-mark" src="/assets/img/projects/ethereum.svg" alt="" width="80" height="80"><span>Ethereum</span></a><a href="/projects/coinbase/"><img class="project-mark" src="/assets/img/projects/coinbase.svg" alt="" width="80" height="80"><span>Coinbase</span></a><a href="/projects/lido/"><img class="project-mark" src="/assets/img/projects/lido.svg" alt="" width="80" height="80"><span>Lido</span></a></nav>
+    <p class="article__meta"><span class="article__info"><time datetime="2025-05-11">May 11, 2025</time> <span class="article__duration"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 1 0 18 9 9 0 1 1 0-18M12 7v5l3 2"></path></svg>4 min read</span></span></p>
+
+    <figure class="article__hero-media">
+      <img src="/assets/img/series/technology-3-746742502b-1280.webp" alt="A radio telescope receives signals above the mountains." width="1280" height="720" decoding="async" fetchpriority="high"><span class="cover-avatar" data-credit="presence" aria-hidden="true"></span>
+    </figure>
+    <div class="article-tools"></div>
+    <div class="article__body">
+<p>Ethereum’s next major hard fork went live this morning. Here is how its 11 included EIPs are designed to advance the network.</p>
+<p>After months of delays, bug fixes, and repeated testnet runs, the long-awaited Pectra upgrade has arrived.</p>
+<p>Initially planned for late 2024, Pectra introduces broad changes aimed at improving Ethereum’s staking experience, expanding account functionality, and refining core network performance.</p>
+<p>The path to launch was difficult. Developers addressed several critical bugs across the first two testnet upgrades, requiring a third testnet to resolve the remaining issues. That final delay moved the mainnet upgrade well beyond its original target date.</p>
+<p>Now Pectra is live. With <a href="https://blog.ethereum.org/2025/04/23/pectra-mainnet" target="_blank" rel="noopener noreferrer">11 major EIPs included</a>, it represents Ethereum’s most significant code change since The Merge.</p>
+<p>Here is a plain-language look at each EIP and its expected effects onchain.</p>
+<hr>
+<h2>The 11 EIPs in the Pectra Upgrade</h2>
+<h3>✍️ <a href="https://eips.ethereum.org/EIPS/eip-2537" target="_blank" rel="noopener noreferrer"><strong>EIP-2537</strong></a><strong>:</strong></h3>
+<p><strong>"Precompile for BLS12-381 curve operations"</strong> — Makes it faster and less expensive to verify multiple digital signatures together. This is particularly useful for staking and proof systems, and can help Ethereum scale securely.</p>
+<blockquote>
+<p><em>Aggregate signature verification in staking and bridging protocols should become faster, potentially lowering the gas costs of those operations.</em></p>
+</blockquote>
+<h3>🧮 <a href="https://eips.ethereum.org/EIPS/eip-2935" target="_blank" rel="noopener noreferrer"><strong>EIP-2935</strong></a><strong>:</strong></h3>
+<p><strong>"Save historical block hashes in state"</strong> — Gives Ethereum a record of its recent history by storing the last 8,192 block hashes. Clients and rollups can use these hashes to verify recent activity without requiring complete historical data.</p>
+<blockquote>
+<p><em>Light clients and stateless rollups should be able to operate more reliably, with fewer external data dependencies.</em></p>
+</blockquote>
+<h3>🏦 <a href="https://eips.ethereum.org/EIPS/eip-6110" target="_blank" rel="noopener noreferrer"><strong>EIP-6110</strong></a><strong>:</strong></h3>
+<p><strong>"Supply validator deposits onchain"</strong> — Embeds validator deposits directly in blocks, streamlining onboarding and removing slower offchain steps.</p>
+<blockquote>
+<p><em>New validator deposits will become visible and finalized onchain within one epoch (</em><a href="https://info.etherscan.com/epoch-in-ethereum/" target="_blank" rel="noopener noreferrer"><em>~6.4 mins</em></a><em>), bringing wait times down from hours to minutes.</em></p>
+</blockquote>
+<h3>🚪 <a href="https://eips.ethereum.org/EIPS/eip-7002" target="_blank" rel="noopener noreferrer"><strong>EIP-7002</strong></a><strong>:</strong></h3>
+<p><strong>"Execution layer triggerable exits"</strong> — Allows stakers to initiate withdrawals directly through smart contracts. This can improve fund safety if validator keys are lost or compromised.</p>
+<blockquote>
+<p><em>New non-custodial staking arrangements may let users exit without access to validator keys, reducing the trust required in staking providers.</em></p>
+</blockquote>
+<h3>⏫ <a href="https://eips.ethereum.org/EIPS/eip-7251" target="_blank" rel="noopener noreferrer"><strong>EIP-7251</strong></a><strong>:</strong></h3>
+<p><strong>"Increase the MAX_EFFECTIVE_BALANCE"</strong> — Increases the validator balance limit from 32 to 2,048 ETH. This permits fewer validators with larger balances and can reduce network overhead.</p>
+<blockquote>
+<p><em>Large staking pools such as Lido or Coinbase may consolidate smaller validators after implementation, reducing their overall validator counts.</em></p>
+</blockquote>
+<h3>🚛 <a href="https://eips.ethereum.org/EIPS/eip-7549" target="_blank" rel="noopener noreferrer"><strong>EIP-7549</strong></a><strong>:</strong></h3>
+<p><strong>"Move committee index outside Attestation"</strong> — Reorganizes vote data to sharply reduce consensus load, from 1,300+ votes to just 22.</p>
+<blockquote>
+<p><em>This change is expected to help blocks confirm faster, particularly when network activity is high.</em></p>
+</blockquote>
+<h3>💰 <a href="https://eips.ethereum.org/EIPS/eip-7623" target="_blank" rel="noopener noreferrer"><strong>EIP-7623</strong></a><strong>:</strong></h3>
+<p><strong>"Increase calldata cost"</strong> — Makes storing raw transaction data more expensive, encouraging developers to use blobs and helping reduce variability in block size.</p>
+<blockquote>
+<p><a href="https://hackernoon.com/eip-7623-the-proposal-that-will-re-price-calldata-for-ethereum-transactions" target="_blank" rel="noopener noreferrer"><em>Smaller rollups that still rely</em></a> <em>on calldata for storage may face higher gas costs, while rollups optimized for blobs may become more efficient.</em></p>
+</blockquote>
+<h3>⚙️ <a href="https://eips.ethereum.org/EIPS/eip-7685" target="_blank" rel="noopener noreferrer"><strong>EIP-7685</strong></a><strong>:</strong></h3>
+<p><strong>"General purpose execution layer requests"</strong> — Enables smart contracts to send requests directly to validators, creating new ways to coordinate onchain activity without changing block structure.</p>
+<blockquote>
+<p><em>Most users may not notice this change, but it provides a foundation for more advanced staking and validator tools.</em></p>
+</blockquote>
+<h3>📊 <a href="https://eips.ethereum.org/EIPS/eip-7691" target="_blank" rel="noopener noreferrer"><strong>EIP-7691</strong></a><strong>:</strong></h3>
+<p><strong>"Blob throughput increase"</strong> — Raises the number of blobs per block from 3 to 4 (target) and from 6 to 8 (maximum), giving rollups more capacity for data and scaling.</p>
+<blockquote>
+<p><em>More blob space could lower rollup transaction fees, especially when L2 activity is high.</em></p>
+</blockquote>
+<h3>🤖 <a href="https://eips.ethereum.org/EIPS/eip-7702" target="_blank" rel="noopener noreferrer"><strong>EIP-7702</strong></a><strong>:</strong></h3>
+<p><strong>"Set EOA (Externally Owned Account) account code"</strong> — Lets standard wallets function like smart contract wallets for a transaction, enabling features such as sponsored gas and temporary programmability.</p>
+<blockquote>
+<p><em>Wallets may soon support bundling multiple actions or paying gas with alternative tokens such as $USDC, without requiring users to switch fully to smart contract wallets.</em></p>
+</blockquote>
+<h3>🛠️ <a href="https://eips.ethereum.org/EIPS/eip-7840" target="_blank" rel="noopener noreferrer"><strong>EIP-7840</strong></a><strong>:</strong></h3>
+<p><strong>"Add blob schedule to EL config files"</strong> — Adds blob configuration to Ethereum’s settings, making it easier to adjust blob capacity over time and improving rollup cost estimates.</p>
+<blockquote>
+<p><em>Fee calculators and L2 dashboards should be able to show more accurate blob pricing without engine-level updates.</em></p>
+</blockquote>
+<p>Taken together, Pectra makes substantial changes beneath Ethereum’s surface. It refines validator operations, expands account flexibility, and prepares the way for rollup growth. Many of these updates are not immediately visible, but their effects may include faster validator onboarding, lower L2 costs, improved wallet experiences, and more programmable infrastructure.</p>
+<p>Pectra is a major milestone for ETH, with a particular focus on enabling L2 improvements. The next upgrade, Fusaka, is slated for September/October this year. More information on Fusaka and Pectra is available in a related overview.</p>
+<hr>
+<h2>Following the Pectra Upgrade Live</h2>
+<p>The Ethereum community is hosting a live <a href="https://www.reddit.com/r/ethstaker/comments/1keisdx/join_the_ethereum_community_for_the_pecta_upgrade/" target="_blank" rel="noopener noreferrer">Pectra Watch Call</a> early this morning, organized by <strong>EthStaker</strong> and the <strong>Ethereum Cat Herders</strong>.</p>
+<p>The call begins at <strong>5:30am ET</strong>, and the upgrade is expected at <strong>6:05am</strong>. Co-hosts David Hoffman and Anthony Sassano will lead the roughly 90-minute event, which will feature technical analysis and accessible explanations from <a href="https://x.com/nixorokish" target="_blank" rel="noopener noreferrer">Nixo</a> (Protocol Support at the EF), <a href="https://x.com/poojaranjan19" target="_blank" rel="noopener noreferrer">Pooja Ranjan</a> (ETH Cat Herders), <a href="https://x.com/superphiz" target="_blank" rel="noopener noreferrer">superphiz.eth</a> (a grassroots ETH community member), and others involved in the upgrade.</p>
+<p>Pectra is Ethereum’s most significant protocol change since The Merge.</p>
+
+    </div>
+
+    <aside class="article-disclaimer" aria-label="Disclaimer">
+      <p>Views expressed in “posts” (including articles, podcasts, videos, and social media) are those of the individuals quoted therein and are not necessarily the views of AH Presence Media, L.L.C. (“Presence”) or its respective affiliates. Certain information contained in here has been obtained from third-party sources, including from portfolio companies of funds managed by Presence. While taken from sources believed to be reliable, Presence has not independently verified such information and makes no representations about the enduring accuracy of the information or its appropriateness for a given situation.</p>
+      <p>This content is provided for informational purposes only, and should not be relied upon as legal, business, investment, or tax advice. You should consult your own advisers as to those matters. References to any securities or digital assets are for illustrative purposes only, and do not constitute an investment recommendation or offer to provide investment advisory services.</p>
+      <p>Charts and graphs provided within are for informational purposes solely and should not be relied upon when making any investment decision. Past performance is not indicative of future results. The content speaks only as of the date indicated. Any projections, estimates, forecasts, targets, prospects, and/or opinions expressed in these materials are subject to change without notice and may differ or be contrary to opinions expressed by others.</p>
+    </aside>
+
+    <template data-presence-slot="FOLLOW:START"></template>
+
+    <template data-presence-slot="FOLLOW:END"></template>
+
+  </article>
+
+  <aside class="sidebar article-sidebar" aria-label="Related coverage">
+    <nav class="article-related" aria-labelledby="more-from-presence">
+      <h2 id="more-from-presence">More from Presence</h2>
+      <ul>
+        <li><a href="/articles/2024-06-25_pectra-ethereum-s-next-major-upgrade-b0b02551/">Pectra: Ethereum’s Next Major Upgrade</a></li>
+        <li><a href="/articles/2024-11-09_ethereum-a-guide-to-the-network-f0d12973/">Ethereum: A Guide to the Network</a></li>
+        <li><a href="/articles/2024-07-05_a-guide-to-base-understanding-ethereum-s-layer-2-network-ef3b10f1/">A Guide to Base: Understanding Ethereum’s Layer 2 Network</a></li>
+      </ul><div class="article-topics"><a href="/topics/ethereum/">Ethereum</a><a href="/topics/networks/">Networks</a></div>
+    </nav></aside>
+</main>
+
+<footer class="footer">
+  <div class="catalog-wrap footer__inner">
+    <div class="footer__brand">
+      <a class="brand" href="/">
+        <img class="brand__mark" src="/assets/img/presence-logo.webp" width="32" height="32" alt="" loading="lazy" decoding="async">
+        <span class="brand__word">PRESENCE</span>
+      </a>
+      <p>Independent reporting on crypto markets, technology and the companies behind them.</p>
+      <p class="footer__disclosure">Market coverage is for general information. Investment decisions are the reader’s own.</p>
+    </div>
+    <nav aria-label="Footer sections">
+      <ul>
+        <li><a href="/news/">News</a></li>
+        <li><a href="/crypto/">Crypto</a></li>
+        <li><a href="/technology/">Technology</a></li>
+        <li><a href="/companies/">Companies</a></li>
+      </ul>
+    </nav>
+    <nav aria-label="About and contact">
+      <ul>
+        <li><a href="/about/">About Presence</a></li>
+        <li><a href="/contact/">Tips &amp; corrections</a></li>
+        <li><a href="/contact/?reason=advertising#contact-form">Advertise with us</a></li>
+      </ul>
+    </nav>
+    <nav aria-label="Reader resources">
+      <ul>
+        <li><a href="/premium/">Presence Premium</a></li>
+        <li><a href="/search/">Search the archive</a></li>
+        <li><a href="/newsletter/feed.xml">Daily digest RSS</a></li>
+        <li><a href="/mcp/">MCP server</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="catalog-wrap footer__legal">
+    <span>&copy; <span data-year>2026</span> PRESENCE | All Rights Reserved.</span>
+    <nav class="footer__updates" aria-label="Publication updates">
+      <a href="/newsletter/">Newsletter</a>
+    </nav>
+    <nav class="footer__social" aria-label="Follow Presence">
+      <ul>
+        <li>
+          <a href="https://x.com/PresenceWeb3" target="_blank" rel="noopener noreferrer" aria-label="Presence on X" title="X">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+              <path d="M14.234 10.162 22.977 0h-2.072l-7.591 8.824L7.251 0H.258l9.168 13.343L.258 24H2.33l8.016-9.318L16.749 24h6.993zm-2.837 3.299-.929-1.329L3.076 1.56h3.182l5.965 8.532.929 1.329 7.754 11.09h-3.182z"/>
+            </svg>
+          </a>
+        </li>
+        <li>
+          <a href="https://t.me/presencemedia" target="_blank" rel="noopener noreferrer" aria-label="Presence on Telegram" title="Telegram">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+              <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+            </svg>
+          </a>
+        </li>
+        <li>
+          <a href="mailto:info@presence.news" aria-label="Email Presence" title="info@presence.news">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true" focusable="false">
+              <rect x="2" y="4.5" width="20" height="15" rx="1.5"/>
+              <path d="m3 6 9 7 9-7"/>
+            </svg>
+          </a>
+        </li>
+        <li>
+          <a href="/feed.xml" aria-label="Presence RSS feed" title="RSS">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true" focusable="false">
+              <circle cx="5" cy="19" r="2" fill="currentColor" stroke="none"/>
+              <path d="M4 11a9 9 0 0 1 9 9M4 4a16 16 0 0 1 16 16"/>
+            </svg>
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </div>
+  <template data-newsletter-invite>
+    <aside class="newsletter-invite" aria-label="Presence newsletter">
+      <p class="newsletter-invite__intro">Get new stories by email.</p>
+      <a class="newsletter-invite__cta" href="/newsletter/#subscribe">Subscribe</a>
+      <button class="newsletter-invite__dismiss" type="button" aria-label="Dismiss newsletter invitation"><span aria-hidden="true">&times;</span></button>
+      <form data-newsletter-subscribe hidden method="post" action="https://api.follow.it/subscription-form/V2w0UFFkM1RLNnc4YjRxR2FId1NSZnJkdWpTQjNHVnlWY0lBdzhJMmtCcytNMmFEaXN5WGR3WkpWUGpaZUpMQWYrcitCTXF1U3p4VGJMU2FMR1lHNDV3VG5tU2RvZUd5VGkxd20wSW5vcVp2MExYZm8vTUtlZzd2REFpV0JDamJ8aUFYRDNXQ0xLd3VXeDhCendaQVhaNDNvZDZIY2ZNd2NWdVBNWW92eTJVaz0=/8">
+        <label for="invite-newsletter-email">Email address</label>
+        <div class="newsletter-form-row">
+          <input type="email" name="email" id="invite-newsletter-email" placeholder="you@example.com" autocomplete="email" maxlength="254" required>
+          <button type="submit" class="btn btn--grad">Subscribe</button>
+        </div>
+        <p>Email delivery by follow.it. Unsubscribe in any email.</p>
+      </form>
+    </aside>
+  </template>
+</footer>
+
+<script src="/assets/js/reading.js?v=44d087d93b1461bc"></script>
+<script src="/assets/js/site.js?v=14653d670e76f897"></script>
+</body>
+</html>

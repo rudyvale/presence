@@ -6,1378 +6,1346 @@
     <description>Articles edited by Brandon Christophe Porter on Presence.</description>
     <atom:link href="https://presence.news/author/brandon-christophe-porter/feed.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Hyperliquid Sets a New Weekly Revenue Record</title>
-      <link>https://presence.news/articles/2026-12-07_hyperliquid-sets-a-new-weekly-revenue-record-401ac8fe/</link>
-      <guid isPermaLink="false">presence:articles/2026-12-07_hyperliquid-sets-a-new-weekly-revenue-record-401ac8fe</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
-      <description>DefiLlama recorded $32.8 million in revenue from Nov. 30 to Dec. 6, with most of the total arriving during the midweek market crash.</description>
-      <dc:contributor>Brandon Christophe Porter</dc:contributor>
-    </item>
-    <item>
-      <title>NYSE Parent’s Futures Exchange Plans to Accept USDC as Margin</title>
-      <link>https://presence.news/articles/2026-12-07_nyse-parent-s-futures-exchange-plans-to-accept-usdc-as-margin-7e9c59ca/</link>
-      <guid isPermaLink="false">presence:articles/2026-12-07_nyse-parent-s-futures-exchange-plans-to-accept-usdc-as-margin-7e9c59ca</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Brokers at ICE Futures U.S. may be able to use Circle’s stablecoin as margin for selected crypto futures beginning Dec. 21.</description>
-      <dc:contributor>Brandon Christophe Porter</dc:contributor>
-    </item>
-    <item>
       <title>Nine Bitcoin Developers Put Post-Quantum Signatures at the Top of Their Agenda</title>
-      <link>https://presence.news/articles/2026-12-04_nine-bitcoin-developers-put-post-quantum-signatures-at-the-top-of-their-agenda-a3f2cc96/</link>
+      <link>https://presence.news/articles/2026-12-14_nine-bitcoin-developers-put-post-quantum-signatures-at-the-top-of-their-agenda-a3f2cc96/</link>
       <guid isPermaLink="false">presence:articles/2026-12-04_nine-bitcoin-developers-put-post-quantum-signatures-at-the-top-of-their-agenda-a3f2cc96</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
       <description>Draft proposals are due by the end of January 2027, and the developers are focusing on hash-based signatures.</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
-      <title>Quantum Concerns Push Bitcoin Lower</title>
-      <link>https://presence.news/articles/2026-12-03_quantum-concerns-push-bitcoin-lower-1e4bac1a/</link>
-      <guid isPermaLink="false">presence:articles/2026-12-03_quantum-concerns-push-bitcoin-lower-1e4bac1a</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Bitcoin fell to a two-year low following an NSA warning and a statement from eight companies. Neither named an algorithm nor demonstrated that a break had occurred.</description>
+      <title>NYSE Parent’s Futures Exchange Plans to Accept USDC as Margin</title>
+      <link>https://presence.news/articles/2026-12-13_nyse-parent-s-futures-exchange-plans-to-accept-usdc-as-margin-7e9c59ca/</link>
+      <guid isPermaLink="false">presence:articles/2026-12-07_nyse-parent-s-futures-exchange-plans-to-accept-usdc-as-margin-7e9c59ca</guid>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Brokers at ICE Futures U.S. may be able to use Circle’s stablecoin as margin for selected crypto futures beginning Dec. 21.</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
-      <title>Venice and the Fear Trade</title>
-      <link>https://presence.news/articles/2026-11-24_venice-and-the-fear-trade-7812c0e1/</link>
-      <guid isPermaLink="false">presence:articles/2026-11-24_venice-and-the-fear-trade-7812c0e1</guid>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
-      <description>VVV is developing a pattern of rallying when confidence in the companies handling AI begins to fade.</description>
+      <title>Hyperliquid Sets a New Weekly Revenue Record</title>
+      <link>https://presence.news/articles/2026-12-09_hyperliquid-sets-a-new-weekly-revenue-record-401ac8fe/</link>
+      <guid isPermaLink="false">presence:articles/2026-12-07_hyperliquid-sets-a-new-weekly-revenue-record-401ac8fe</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <description>DefiLlama recorded $32.8 million in revenue from Nov. 30 to Dec. 6, with most of the total arriving during the midweek market crash.</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
       <title>Bitwise Seeks to List Zcash ETF on the Texas Stock Exchange</title>
-      <link>https://presence.news/articles/2026-11-18_bitwise-seeks-to-list-zcash-etf-on-the-texas-stock-exchange-01fb09e6/</link>
+      <link>https://presence.news/articles/2026-11-24_bitwise-seeks-to-list-zcash-etf-on-the-texas-stock-exchange-01fb09e6/</link>
       <guid isPermaLink="false">presence:articles/2026-11-18_bitwise-seeks-to-list-zcash-etf-on-the-texas-stock-exchange-01fb09e6</guid>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
       <description>Bitwise's proposed spot ZEC fund would list on TXSE, behind Grayscale's ZCSH and a Winklevoss filing. It would not use shielded transactions.</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
       <title>Lighter Halts Withdrawals After a Trader’s API Key Is Leaked</title>
-      <link>https://presence.news/articles/2026-11-16_lighter-halts-withdrawals-after-a-trader-s-api-key-is-leaked-6d310b39/</link>
+      <link>https://presence.news/articles/2026-11-18_lighter-halts-withdrawals-after-a-trader-s-api-key-is-leaked-6d310b39/</link>
       <guid isPermaLink="false">presence:articles/2026-11-16_lighter-halts-withdrawals-after-a-trader-s-api-key-is-leaked-6d310b39</guid>
-      <pubDate>Mon, 16 Nov 2026 00:00:00 GMT</pubDate>
+      <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
       <description>The perpetual exchange says the incident stemmed from a trader’s exposed API key, not a flaw in its contracts, and it aims to resume withdrawals by Monday’s end.</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
       <title>Wintermute Captures 76% of Hyperliquid’s Top Data Auctions, Bloomberg Reports</title>
-      <link>https://presence.news/articles/2026-11-16_wintermute-captures-76-of-hyperliquid-s-top-data-auctions-bloomberg-reports-e66365e8/</link>
+      <link>https://presence.news/articles/2026-11-17_wintermute-captures-76-of-hyperliquid-s-top-data-auctions-bloomberg-reports-e66365e8/</link>
       <guid isPermaLink="false">presence:articles/2026-11-16_wintermute-captures-76-of-hyperliquid-s-top-data-auctions-bloomberg-reports-e66365e8</guid>
-      <pubDate>Mon, 16 Nov 2026 00:00:00 GMT</pubDate>
+      <pubDate>Tue, 17 Nov 2026 00:00:00 GMT</pubDate>
       <description>A wallet associated with the market maker secured most of the paid slots that provide traders with millisecond-early access to incoming orders—a system criticized by DRW founder Don Wilson.</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
       <title>Four More Crypto Attacks Follow Binance Hack</title>
-      <link>https://presence.news/articles/2026-11-02_four-more-crypto-attacks-follow-binance-hack-3b3142cd/</link>
+      <link>https://presence.news/articles/2026-11-06_four-more-crypto-attacks-follow-binance-hack-3b3142cd/</link>
       <guid isPermaLink="false">presence:articles/2026-11-02_four-more-crypto-attacks-follow-binance-hack-3b3142cd</guid>
-      <pubDate>Mon, 02 Nov 2026 00:00:00 GMT</pubDate>
+      <pubDate>Fri, 06 Nov 2026 00:00:00 GMT</pubDate>
       <description>Brazil’s largest exchange, an unnamed EU entity, BTCPay merchants, and a dozen DeFi websites were targeted from Friday through Monday.</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
-      <title>Binance Has Suffered Crypto’s Biggest Hack. What Comes Next?</title>
-      <link>https://presence.news/articles/2026-10-30_binance-has-suffered-crypto-s-biggest-hack-what-comes-next-c4554ada/</link>
-      <guid isPermaLink="false">presence:articles/2026-10-30_binance-has-suffered-crypto-s-biggest-hack-what-comes-next-c4554ada</guid>
-      <pubDate>Fri, 30 Oct 2026 00:00:00 GMT</pubDate>
-      <description>Binance says it will cover the $6.3 billion loss. Here is what is known about the attack and what to watch for before withdrawals resume.</description>
-      <dc:contributor>Brandon Christophe Porter</dc:contributor>
-    </item>
-    <item>
       <title>ICE and Druckenmiller Back trade.xyz’s Plan for US Hyperliquid Perpetuals</title>
-      <link>https://presence.news/articles/2026-10-29_ice-and-druckenmiller-back-trade-xyz-s-plan-for-us-hyperliquid-perpetuals-ddafdb40/</link>
+      <link>https://presence.news/articles/2026-11-05_ice-and-druckenmiller-back-trade-xyz-s-plan-for-us-hyperliquid-perpetuals-ddafdb40/</link>
       <guid isPermaLink="false">presence:articles/2026-10-29_ice-and-druckenmiller-back-trade-xyz-s-plan-for-us-hyperliquid-perpetuals-ddafdb40</guid>
-      <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
+      <pubDate>Thu, 05 Nov 2026 00:00:00 GMT</pubDate>
       <description>Intercontinental Exchange (ICE), owner of the New York Stock Exchange, is investing in trade.xyz and plans to launch a US version of its Hyperliquid markets, subject to CFTC approval.</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
-      <title>Why Papertrade Won’t Allow Its Token to Trade</title>
-      <link>https://presence.news/articles/2026-10-20_why-papertrade-won-t-allow-its-token-to-trade-e30f67ff/</link>
-      <guid isPermaLink="false">presence:articles/2026-10-20_why-papertrade-won-t-allow-its-token-to-trade-e30f67ff</guid>
-      <pubDate>Tue, 20 Oct 2026 00:00:00 GMT</pubDate>
-      <description>In a house pool exchange, the token represents the house. That is why Papertrade does not allow it to trade.</description>
-      <dc:contributor>Brandon Christophe Porter</dc:contributor>
-    </item>
-    <item>
-      <title>Bitget Suffers $351.6M Hack as Investigators Examine Possible DPRK Link</title>
-      <link>https://presence.news/articles/2026-09-25_bitget-suffers-351-6m-hack-as-investigators-examine-possible-dprk-link-4d377713/</link>
-      <guid isPermaLink="false">presence:articles/2026-09-25_bitget-suffers-351-6m-hack-as-investigators-examine-possible-dprk-link-4d377713</guid>
-      <pubDate>Fri, 25 Sep 2026 00:00:00 GMT</pubDate>
-      <description>A breach of a backend wallet system drained $351.6M, with attackers moving much of the stolen value into ETH and investigators probing a possible North Korean connection.</description>
+      <title>Binance Has Suffered Crypto’s Biggest Hack. What Comes Next?</title>
+      <link>https://presence.news/articles/2026-11-02_binance-has-suffered-crypto-s-biggest-hack-what-comes-next-c4554ada/</link>
+      <guid isPermaLink="false">presence:articles/2026-10-30_binance-has-suffered-crypto-s-biggest-hack-what-comes-next-c4554ada</guid>
+      <pubDate>Mon, 02 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Binance says it will cover the $6.3 billion loss. Here is what is known about the attack and what to watch for before withdrawals resume.</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
       <title>BlackRock Outlines Crypto’s Place in the AI Economy</title>
-      <link>https://presence.news/articles/2026-09-23_blackrock-outlines-crypto-s-place-in-the-ai-economy-ba9d5dab/</link>
+      <link>https://presence.news/articles/2026-10-01_blackrock-outlines-crypto-s-place-in-the-ai-economy-ba9d5dab/</link>
       <guid isPermaLink="false">presence:articles/2026-09-23_blackrock-outlines-crypto-s-place-in-the-ai-economy-ba9d5dab</guid>
-      <pubDate>Wed, 23 Sep 2026 00:00:00 GMT</pubDate>
+      <pubDate>Thu, 01 Oct 2026 00:00:00 GMT</pubDate>
       <description>BlackRock says autonomous AI agents may spur stablecoin payments and open the door to new markets for trading and financing compute.</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
+      <title>Bitget Suffers $351.6M Hack as Investigators Examine Possible DPRK Link</title>
+      <link>https://presence.news/articles/2026-09-28_bitget-suffers-351-6m-hack-as-investigators-examine-possible-dprk-link-4d377713/</link>
+      <guid isPermaLink="false">presence:articles/2026-09-25_bitget-suffers-351-6m-hack-as-investigators-examine-possible-dprk-link-4d377713</guid>
+      <pubDate>Mon, 28 Sep 2026 00:00:00 GMT</pubDate>
+      <description>A breach of a backend wallet system drained $351.6M, with attackers moving much of the stolen value into ETH and investigators probing a possible North Korean connection.</description>
+      <dc:contributor>Brandon Christophe Porter</dc:contributor>
+    </item>
+    <item>
       <title>JPMorgan Ended Polymarket’s Primary Banking Relationship Amid Regulatory Concerns</title>
-      <link>https://presence.news/articles/2026-08-14_jpmorgan-ended-polymarket-s-primary-banking-relationship-amid-regulatory-concern-3663fbdb/</link>
+      <link>https://presence.news/articles/2026-08-16_jpmorgan-ended-polymarket-s-primary-banking-relationship-amid-regulatory-concern-3663fbdb/</link>
       <guid isPermaLink="false">presence:articles/2026-08-14_jpmorgan-ended-polymarket-s-primary-banking-relationship-amid-regulatory-concern-3663fbdb</guid>
-      <pubDate>Fri, 14 Aug 2026 00:00:00 GMT</pubDate>
+      <pubDate>Sun, 16 Aug 2026 00:00:00 GMT</pubDate>
       <description>Last October, JPMorgan ended Polymarket’s primary banking relationship over regulatory concerns, while continuing to maintain significant ties with the platform.</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
       <title>Eigen Labs and Lighter Open Challenge to Accelerate Exchange Proving</title>
-      <link>https://presence.news/articles/2026-08-06_eigen-labs-and-lighter-open-challenge-to-accelerate-exchange-proving-2e07f48a/</link>
+      <link>https://presence.news/articles/2026-08-12_eigen-labs-and-lighter-open-challenge-to-accelerate-exchange-proving-2e07f48a/</link>
       <guid isPermaLink="false">presence:articles/2026-08-06_eigen-labs-and-lighter-open-challenge-to-accelerate-exchange-proving-2e07f48a</guid>
-      <pubDate>Thu, 06 Aug 2026 00:00:00 GMT</pubDate>
+      <pubDate>Wed, 12 Aug 2026 00:00:00 GMT</pubDate>
       <description>Eigen Labs’ challenge with Lighter has already made its zero-knowledge prover 3.3x faster, as developers and AI agents compete for 15K LIT.</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
       <title>As Some Crypto Firms Collapse, Others Buy Infrastructure</title>
-      <link>https://presence.news/articles/2026-07-27_as-some-crypto-firms-collapse-others-buy-infrastructure-407f5943/</link>
+      <link>https://presence.news/articles/2026-08-03_as-some-crypto-firms-collapse-others-buy-infrastructure-407f5943/</link>
       <guid isPermaLink="false">presence:articles/2026-07-27_as-some-crypto-firms-collapse-others-buy-infrastructure-407f5943</guid>
-      <pubDate>Mon, 27 Jul 2026 00:00:00 GMT</pubDate>
+      <pubDate>Mon, 03 Aug 2026 00:00:00 GMT</pubDate>
       <description>MoonPay, Circle, and Kraken all acquired infrastructure this month, but each did so for a different reason.</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
       <title>DTCC Completes First Live Trades in Tokenized Wall Street Securities</title>
-      <link>https://presence.news/articles/2026-07-15_dtcc-completes-first-live-trades-in-tokenized-wall-street-securities-df74573c/</link>
+      <link>https://presence.news/articles/2026-07-21_dtcc-completes-first-live-trades-in-tokenized-wall-street-securities-df74573c/</link>
       <guid isPermaLink="false">presence:articles/2026-07-15_dtcc-completes-first-live-trades-in-tokenized-wall-street-securities-df74573c</guid>
-      <pubDate>Wed, 15 Jul 2026 00:00:00 GMT</pubDate>
+      <pubDate>Tue, 21 Jul 2026 00:00:00 GMT</pubDate>
       <description>Wall Street’s $114 trillion clearing backbone has processed production trades using tokenized securities.</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
       <title>Jupiter Teams Up with Collector Crypt to Launch Pokémon Card Gacha</title>
-      <link>https://presence.news/articles/2026-07-13_jupiter-teams-up-with-collector-crypt-to-launch-pokemon-card-gacha-59b1721a/</link>
+      <link>https://presence.news/articles/2026-07-19_jupiter-teams-up-with-collector-crypt-to-launch-pokemon-card-gacha-59b1721a/</link>
       <guid isPermaLink="false">presence:articles/2026-07-13_jupiter-teams-up-with-collector-crypt-to-launch-pokemon-card-gacha-59b1721a</guid>
-      <pubDate>Mon, 13 Jul 2026 00:00:00 GMT</pubDate>
+      <pubDate>Sun, 19 Jul 2026 00:00:00 GMT</pubDate>
       <description>Jupiter has partnered with Collector Crypt to bring onchain gacha packs to its millions of users.</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
       <title>Kalshi Challenges Illinois Prediction Market Licensing Law in Court</title>
-      <link>https://presence.news/articles/2026-06-24_kalshi-challenges-illinois-prediction-market-licensing-law-in-court-eebaa7c4/</link>
+      <link>https://presence.news/articles/2026-07-01_kalshi-challenges-illinois-prediction-market-licensing-law-in-court-eebaa7c4/</link>
       <guid isPermaLink="false">presence:articles/2026-06-24_kalshi-challenges-illinois-prediction-market-licensing-law-in-court-eebaa7c4</guid>
-      <pubDate>Wed, 24 Jun 2026 00:00:00 GMT</pubDate>
+      <pubDate>Wed, 01 Jul 2026 00:00:00 GMT</pubDate>
       <description>Kalshi has sued Illinois over its new licensing law for prediction markets, arguing that federal Commodity Futures Trading Commission (CFTC) jurisdiction preempts state regulation.</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
       <title>ETH’s Supply in Loss Has Returned to Its Post-FTX Capitulation Low</title>
-      <link>https://presence.news/articles/2026-06-16_eth-s-supply-in-loss-has-returned-to-its-post-ftx-capitulation-low-b7341424/</link>
+      <link>https://presence.news/articles/2026-06-26_eth-s-supply-in-loss-has-returned-to-its-post-ftx-capitulation-low-b7341424/</link>
       <guid isPermaLink="false">presence:articles/2026-06-16_eth-s-supply-in-loss-has-returned-to-its-post-ftx-capitulation-low-b7341424</guid>
-      <pubDate>Tue, 16 Jun 2026 00:00:00 GMT</pubDate>
+      <pubDate>Fri, 26 Jun 2026 00:00:00 GMT</pubDate>
       <description>ETH’s supply held at an unrealized loss has reached levels last seen around the FTX crash bottom.</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
       <title>Blockworks Buys Messari to Build a Unified Crypto Data Infrastructure</title>
-      <link>https://presence.news/articles/2026-06-12_blockworks-buys-messari-to-build-a-unified-crypto-data-infrastructure-084e3efc/</link>
+      <link>https://presence.news/articles/2026-06-15_blockworks-buys-messari-to-build-a-unified-crypto-data-infrastructure-084e3efc/</link>
       <guid isPermaLink="false">presence:articles/2026-06-12_blockworks-buys-messari-to-build-a-unified-crypto-data-infrastructure-084e3efc</guid>
-      <pubDate>Fri, 12 Jun 2026 00:00:00 GMT</pubDate>
+      <pubDate>Mon, 15 Jun 2026 00:00:00 GMT</pubDate>
       <description>Blockworks has acquired Messari, bringing together issuer disclosure tools and the API infrastructure used by asset underwriters to consolidate crypto’s data layer.</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
       <title>Polymarket and Nasdaq Partner on Pre-IPO Prediction Contracts</title>
-      <link>https://presence.news/articles/2026-05-19_polymarket-and-nasdaq-partner-on-pre-ipo-prediction-contracts-aa98ece0/</link>
+      <link>https://presence.news/articles/2026-05-20_polymarket-and-nasdaq-partner-on-pre-ipo-prediction-contracts-aa98ece0/</link>
       <guid isPermaLink="false">presence:articles/2026-05-19_polymarket-and-nasdaq-partner-on-pre-ipo-prediction-contracts-aa98ece0</guid>
-      <pubDate>Tue, 19 May 2026 00:00:00 GMT</pubDate>
+      <pubDate>Wed, 20 May 2026 00:00:00 GMT</pubDate>
       <description>Nasdaq Private Market will provide the resolution data for Polymarket event contracts tied to privately held companies.</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
       <title>Circle Raises $222 Million for Arc Institutional Blockchain</title>
-      <link>https://presence.news/articles/2026-05-11_circle-raises-222-million-for-arc-institutional-blockchain-4c6b5151/</link>
+      <link>https://presence.news/articles/2026-05-19_circle-raises-222-million-for-arc-institutional-blockchain-4c6b5151/</link>
       <guid isPermaLink="false">presence:articles/2026-05-11_circle-raises-222-million-for-arc-institutional-blockchain-4c6b5151</guid>
-      <pubDate>Mon, 11 May 2026 00:00:00 GMT</pubDate>
+      <pubDate>Tue, 19 May 2026 00:00:00 GMT</pubDate>
       <description>Circle has raised $222 million in a presale for Arc , its not-yet-launched Layer 1 blockchain, at a $3 billion fully diluted valuation. Investors include a16z crypto, BlackRock, Apollo, and Intercontinental Exchange.</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
-      <title>Judge Rules for Caitlyn Jenner in Memecoin Lawsuit</title>
-      <link>https://presence.news/articles/2026-04-21_judge-rules-for-caitlyn-jenner-in-memecoin-lawsuit-773a1f7b/</link>
-      <guid isPermaLink="false">presence:articles/2026-04-21_judge-rules-for-caitlyn-jenner-in-memecoin-lawsuit-773a1f7b</guid>
-      <pubDate>Tue, 21 Apr 2026 00:00:00 GMT</pubDate>
-      <description>A federal judge has ruled that JENNER is not a security, in line with guidance the SEC issued last February.</description>
-      <dc:contributor>Brandon Christophe Porter</dc:contributor>
-    </item>
-    <item>
       <title>Brix Raises $5.5M to Tokenize Emerging-Market Assets, Starting with Turkish Lira</title>
-      <link>https://presence.news/articles/2026-04-15_brix-raises-5-5m-to-tokenize-emerging-market-assets-starting-with-turkish-lira-d978bb69/</link>
+      <link>https://presence.news/articles/2026-04-24_brix-raises-5-5m-to-tokenize-emerging-market-assets-starting-with-turkish-lira-d978bb69/</link>
       <guid isPermaLink="false">presence:articles/2026-04-15_brix-raises-5-5m-to-tokenize-emerging-market-assets-starting-with-turkish-lira-d978bb69</guid>
-      <pubDate>Wed, 15 Apr 2026 00:00:00 GMT</pubDate>
+      <pubDate>Fri, 24 Apr 2026 00:00:00 GMT</pubDate>
       <description>The MegaMafia-backed startup plans to focus on real-world assets in emerging markets, beginning with iTRY.</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
+      <title>Judge Rules for Caitlyn Jenner in Memecoin Lawsuit</title>
+      <link>https://presence.news/articles/2026-04-23_judge-rules-for-caitlyn-jenner-in-memecoin-lawsuit-773a1f7b/</link>
+      <guid isPermaLink="false">presence:articles/2026-04-21_judge-rules-for-caitlyn-jenner-in-memecoin-lawsuit-773a1f7b</guid>
+      <pubDate>Thu, 23 Apr 2026 00:00:00 GMT</pubDate>
+      <description>A federal judge has ruled that JENNER is not a security, in line with guidance the SEC issued last February.</description>
+      <dc:contributor>Brandon Christophe Porter</dc:contributor>
+    </item>
+    <item>
       <title>SEC Staff Says Some Crypto Interface Providers May Avoid Broker-Dealer Registration</title>
-      <link>https://presence.news/articles/2026-04-13_sec-staff-says-some-crypto-interface-providers-may-avoid-broker-dealer-registrat-651081b2/</link>
+      <link>https://presence.news/articles/2026-04-23_sec-staff-says-some-crypto-interface-providers-may-avoid-broker-dealer-registrat-651081b2/</link>
       <guid isPermaLink="false">presence:articles/2026-04-13_sec-staff-says-some-crypto-interface-providers-may-avoid-broker-dealer-registrat-651081b2</guid>
-      <pubDate>Mon, 13 Apr 2026 00:00:00 GMT</pubDate>
+      <pubDate>Thu, 23 Apr 2026 00:00:00 GMT</pubDate>
       <description>New guidance explains when crypto interfaces may operate without broker-dealer registration—and the boundaries of that relief.</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
       <title>Buyers Explore Partial Acquisition of Gemini Exchange, CoinDesk Reports</title>
-      <link>https://presence.news/articles/2026-04-09_buyers-explore-partial-acquisition-of-gemini-exchange-coindesk-reports-6a827ff9/</link>
+      <link>https://presence.news/articles/2026-04-10_buyers-explore-partial-acquisition-of-gemini-exchange-coindesk-reports-6a827ff9/</link>
       <guid isPermaLink="false">presence:articles/2026-04-09_buyers-explore-partial-acquisition-of-gemini-exchange-coindesk-reports-6a827ff9</guid>
-      <pubDate>Thu, 09 Apr 2026 00:00:00 GMT</pubDate>
+      <pubDate>Fri, 10 Apr 2026 00:00:00 GMT</pubDate>
       <description>Potential buyers may be seeking a regulatory shortcut to enter European and British crypto markets more easily.</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
       <title>Morgan Stanley Bitcoin ETF Set to Begin Trading Tomorrow</title>
-      <link>https://presence.news/articles/2026-04-07_morgan-stanley-bitcoin-etf-set-to-begin-trading-tomorrow-f5869bfe/</link>
+      <link>https://presence.news/articles/2026-04-08_morgan-stanley-bitcoin-etf-set-to-begin-trading-tomorrow-f5869bfe/</link>
       <guid isPermaLink="false">presence:articles/2026-04-07_morgan-stanley-bitcoin-etf-set-to-begin-trading-tomorrow-f5869bfe</guid>
-      <pubDate>Tue, 07 Apr 2026 00:00:00 GMT</pubDate>
+      <pubDate>Wed, 08 Apr 2026 00:00:00 GMT</pubDate>
       <description>The launch will mark the first bitcoin ETF introduced by a major U.S. commercial bank.</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
       <title>Circle Announces Upcoming Launch of Wrapped Bitcoin Product, cirBTC</title>
-      <link>https://presence.news/articles/2026-04-02_circle-announces-upcoming-launch-of-wrapped-bitcoin-product-cirbtc-2f908c7c/</link>
+      <link>https://presence.news/articles/2026-04-05_circle-announces-upcoming-launch-of-wrapped-bitcoin-product-cirbtc-2f908c7c/</link>
       <guid isPermaLink="false">presence:articles/2026-04-02_circle-announces-upcoming-launch-of-wrapped-bitcoin-product-cirbtc-2f908c7c</guid>
-      <pubDate>Thu, 02 Apr 2026 00:00:00 GMT</pubDate>
+      <pubDate>Sun, 05 Apr 2026 00:00:00 GMT</pubDate>
       <description>Circle's latest offering will be backed 1:1 by BTC, with reserves designed to be independently verifiable onchain.</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
-      <title>Intercontinental Exchange Completes $1.6B Polymarket Investment</title>
-      <link>https://presence.news/articles/2026-03-27_intercontinental-exchange-completes-1-6b-polymarket-investment-d804d87e/</link>
-      <guid isPermaLink="false">presence:articles/2026-03-27_intercontinental-exchange-completes-1-6b-polymarket-investment-d804d87e</guid>
-      <pubDate>Fri, 27 Mar 2026 00:00:00 GMT</pubDate>
-      <description>The parent company of the New York Stock Exchange had previously announced plans to invest up to $2 billion in the prediction market last October.</description>
-      <dc:contributor>Brandon Christophe Porter</dc:contributor>
-    </item>
-    <item>
       <title>Binance Seeks Greater Transparency From Market Makers Under Updated Trading Policy</title>
-      <link>https://presence.news/articles/2026-03-25_binance-seeks-greater-transparency-from-market-makers-under-updated-trading-poli-48621bae/</link>
+      <link>https://presence.news/articles/2026-04-04_binance-seeks-greater-transparency-from-market-makers-under-updated-trading-poli-48621bae/</link>
       <guid isPermaLink="false">presence:articles/2026-03-25_binance-seeks-greater-transparency-from-market-makers-under-updated-trading-poli-48621bae</guid>
-      <pubDate>Wed, 25 Mar 2026 00:00:00 GMT</pubDate>
+      <pubDate>Sat, 04 Apr 2026 00:00:00 GMT</pubDate>
       <description>The crypto exchange wants projects to disclose their market-maker agreements before launching or listing tokens.</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
+      <title>Intercontinental Exchange Completes $1.6B Polymarket Investment</title>
+      <link>https://presence.news/articles/2026-03-31_intercontinental-exchange-completes-1-6b-polymarket-investment-d804d87e/</link>
+      <guid isPermaLink="false">presence:articles/2026-03-27_intercontinental-exchange-completes-1-6b-polymarket-investment-d804d87e</guid>
+      <pubDate>Tue, 31 Mar 2026 00:00:00 GMT</pubDate>
+      <description>The parent company of the New York Stock Exchange had previously announced plans to invest up to $2 billion in the prediction market last October.</description>
+      <dc:contributor>Brandon Christophe Porter</dc:contributor>
+    </item>
+    <item>
       <title>Kraken Reportedly Puts IPO Plans on Hold as Market Conditions Weaken</title>
-      <link>https://presence.news/articles/2026-03-18_kraken-reportedly-puts-ipo-plans-on-hold-as-market-conditions-weaken-7cf3a7c3/</link>
+      <link>https://presence.news/articles/2026-03-27_kraken-reportedly-puts-ipo-plans-on-hold-as-market-conditions-weaken-7cf3a7c3/</link>
       <guid isPermaLink="false">presence:articles/2026-03-18_kraken-reportedly-puts-ipo-plans-on-hold-as-market-conditions-weaken-7cf3a7c3</guid>
-      <pubDate>Wed, 18 Mar 2026 00:00:00 GMT</pubDate>
+      <pubDate>Fri, 27 Mar 2026 00:00:00 GMT</pubDate>
       <description>CoinDesk reports that Kraken’s previously announced IPO plans are on pause, citing sources familiar with the matter.</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
+      <title>Polymarket Turns to AI to Protect Prediction Market Integrity</title>
+      <link>https://presence.news/articles/2026-03-20_polymarket-turns-to-ai-to-protect-prediction-market-integrity-96ac26c6/</link>
+      <guid isPermaLink="false">presence:articles/2026-03-10_polymarket-turns-to-ai-to-protect-prediction-market-integrity-96ac26c6</guid>
+      <pubDate>Fri, 20 Mar 2026 00:00:00 GMT</pubDate>
+      <description>Palantir and TWG AI have developed tools to help Polymarket prevent, detect, and report suspicious trading activity.</description>
+      <dc:contributor>Brandon Christophe Porter</dc:contributor>
+    </item>
+    <item>
       <title>CFTC Issues New Guidance for Regulated Prediction Market Operators</title>
-      <link>https://presence.news/articles/2026-03-12_cftc-issues-new-guidance-for-regulated-prediction-market-operators-ce36863e/</link>
+      <link>https://presence.news/articles/2026-03-19_cftc-issues-new-guidance-for-regulated-prediction-market-operators-ce36863e/</link>
       <guid isPermaLink="false">presence:articles/2026-03-12_cftc-issues-new-guidance-for-regulated-prediction-market-operators-ce36863e</guid>
-      <pubDate>Thu, 12 Mar 2026 00:00:00 GMT</pubDate>
+      <pubDate>Thu, 19 Mar 2026 00:00:00 GMT</pubDate>
       <description>The financial regulator cautioned exchanges against listing contracts that may be easily manipulated, including sports-related markets.</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
       <title>Federal Judge Questions Legality of Kalshi’s Sports Prediction Markets</title>
-      <link>https://presence.news/articles/2026-03-10_federal-judge-questions-legality-of-kalshi-s-sports-prediction-markets-de0c1eb6/</link>
+      <link>https://presence.news/articles/2026-03-18_federal-judge-questions-legality-of-kalshi-s-sports-prediction-markets-de0c1eb6/</link>
       <guid isPermaLink="false">presence:articles/2026-03-10_federal-judge-questions-legality-of-kalshi-s-sports-prediction-markets-de0c1eb6</guid>
-      <pubDate>Tue, 10 Mar 2026 00:00:00 GMT</pubDate>
+      <pubDate>Wed, 18 Mar 2026 00:00:00 GMT</pubDate>
       <description>A federal court has rejected Kalshi’s bid to block Ohio regulators from enforcing state gambling laws.</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
-      <title>Polymarket Turns to AI to Protect Prediction Market Integrity</title>
-      <link>https://presence.news/articles/2026-03-10_polymarket-turns-to-ai-to-protect-prediction-market-integrity-96ac26c6/</link>
-      <guid isPermaLink="false">presence:articles/2026-03-10_polymarket-turns-to-ai-to-protect-prediction-market-integrity-96ac26c6</guid>
-      <pubDate>Tue, 10 Mar 2026 00:00:00 GMT</pubDate>
-      <description>Palantir and TWG AI have developed tools to help Polymarket prevent, detect, and report suspicious trading activity.</description>
-      <dc:contributor>Brandon Christophe Porter</dc:contributor>
-    </item>
-    <item>
       <title>Kazakhstan Central Bank Plans Crypto-Asset Investments: Reuters</title>
-      <link>https://presence.news/articles/2026-03-06_kazakhstan-central-bank-plans-crypto-asset-investments-reuters-8807883d/</link>
+      <link>https://presence.news/articles/2026-03-16_kazakhstan-central-bank-plans-crypto-asset-investments-reuters-8807883d/</link>
       <guid isPermaLink="false">presence:articles/2026-03-06_kazakhstan-central-bank-plans-crypto-asset-investments-reuters-8807883d</guid>
-      <pubDate>Fri, 06 Mar 2026 00:00:00 GMT</pubDate>
+      <pubDate>Mon, 16 Mar 2026 00:00:00 GMT</pubDate>
       <description>The National Bank of Kazakhstan oversees $69 billion in international reserves and a $65 billion oil fund.</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
       <title>NYSE Owner Takes Strategic Stake in OKX at $25B Valuation</title>
-      <link>https://presence.news/articles/2026-03-05_nyse-owner-takes-strategic-stake-in-okx-at-25b-valuation-946215b5/</link>
+      <link>https://presence.news/articles/2026-03-14_nyse-owner-takes-strategic-stake-in-okx-at-25b-valuation-946215b5/</link>
       <guid isPermaLink="false">presence:articles/2026-03-05_nyse-owner-takes-strategic-stake-in-okx-at-25b-valuation-946215b5</guid>
-      <pubDate>Thu, 05 Mar 2026 00:00:00 GMT</pubDate>
+      <pubDate>Sat, 14 Mar 2026 00:00:00 GMT</pubDate>
       <description>Intercontinental Exchange (ICE) will join OKX’s board and license its price feeds for crypto futures products.</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
       <title>SuperRare’s Liquid Editions Turn Market Activity Into Art</title>
-      <link>https://presence.news/articles/2026-03-03_superrare-s-liquid-editions-turn-market-activity-into-art-252310c8/</link>
+      <link>https://presence.news/articles/2026-03-09_superrare-s-liquid-editions-turn-market-activity-into-art-252310c8/</link>
       <guid isPermaLink="false">presence:articles/2026-03-03_superrare-s-liquid-editions-turn-market-activity-into-art-252310c8</guid>
-      <pubDate>Tue, 03 Mar 2026 00:00:00 GMT</pubDate>
+      <pubDate>Mon, 09 Mar 2026 00:00:00 GMT</pubDate>
       <description>SuperRare’s new ERC-20 tokens use onchain market behavior as a creative medium.</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
       <title>BlackRock Starts Seeding Its ETH Staking ETF</title>
-      <link>https://presence.news/articles/2026-02-17_blackrock-starts-seeding-its-eth-staking-etf-a63c7012/</link>
+      <link>https://presence.news/articles/2026-02-25_blackrock-starts-seeding-its-eth-staking-etf-a63c7012/</link>
       <guid isPermaLink="false">presence:articles/2026-02-17_blackrock-starts-seeding-its-eth-staking-etf-a63c7012</guid>
-      <pubDate>Tue, 17 Feb 2026 00:00:00 GMT</pubDate>
+      <pubDate>Wed, 25 Feb 2026 00:00:00 GMT</pubDate>
       <description>The traditional finance asset manager is buying Ether to seed its latest investment product.</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
       <title>BlockFills Halts Deposits and Withdrawals</title>
-      <link>https://presence.news/articles/2026-02-12_blockfills-halts-deposits-and-withdrawals-ca79b952/</link>
+      <link>https://presence.news/articles/2026-02-14_blockfills-halts-deposits-and-withdrawals-ca79b952/</link>
       <guid isPermaLink="false">presence:articles/2026-02-12_blockfills-halts-deposits-and-withdrawals-ca79b952</guid>
-      <pubDate>Thu, 12 Feb 2026 00:00:00 GMT</pubDate>
+      <pubDate>Sat, 14 Feb 2026 00:00:00 GMT</pubDate>
       <description>The suspension may mark the first institutional crypto-credit casualty of the current market cycle.</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
       <title>Coinbase Adds Solana’s Jupiter to Its Trading Stack</title>
-      <link>https://presence.news/articles/2026-01-23_coinbase-adds-solana-s-jupiter-to-its-trading-stack-8db444b2/</link>
+      <link>https://presence.news/articles/2026-02-02_coinbase-adds-solana-s-jupiter-to-its-trading-stack-8db444b2/</link>
       <guid isPermaLink="false">presence:articles/2026-01-23_coinbase-adds-solana-s-jupiter-to-its-trading-stack-8db444b2</guid>
-      <pubDate>Fri, 23 Jan 2026 00:00:00 GMT</pubDate>
+      <pubDate>Mon, 02 Feb 2026 00:00:00 GMT</pubDate>
       <description>Coinbase users in Brazil and the United States, excluding New York, can now trade millions of Solana tokens through the main Coinbase exchange using their existing balances.</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
       <title>SEC Seeks to Drop Lawsuit Against Winklevoss-Backed Gemini</title>
-      <link>https://presence.news/articles/2026-01-23_sec-seeks-to-drop-lawsuit-against-winklevoss-backed-gemini-e792bf29/</link>
+      <link>https://presence.news/articles/2026-01-26_sec-seeks-to-drop-lawsuit-against-winklevoss-backed-gemini-e792bf29/</link>
       <guid isPermaLink="false">presence:articles/2026-01-23_sec-seeks-to-drop-lawsuit-against-winklevoss-backed-gemini-e792bf29</guid>
-      <pubDate>Fri, 23 Jan 2026 00:00:00 GMT</pubDate>
+      <pubDate>Mon, 26 Jan 2026 00:00:00 GMT</pubDate>
       <description>Gemini came under SEC scrutiny in 2023 over allegations that its Earn product offered unregistered securities to investors.</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
       <title>Galaxy CEO Michael Novogratz Sees Crypto Clarity Bill Advancing</title>
-      <link>https://presence.news/articles/2026-01-16_galaxy-ceo-michael-novogratz-sees-crypto-clarity-bill-advancing-4ebec8c9/</link>
+      <link>https://presence.news/articles/2026-01-24_galaxy-ceo-michael-novogratz-sees-crypto-clarity-bill-advancing-4ebec8c9/</link>
       <guid isPermaLink="false">presence:articles/2026-01-16_galaxy-ceo-michael-novogratz-sees-crypto-clarity-bill-advancing-4ebec8c9</guid>
-      <pubDate>Fri, 16 Jan 2026 00:00:00 GMT</pubDate>
+      <pubDate>Sat, 24 Jan 2026 00:00:00 GMT</pubDate>
       <description>Novogratz says crypto legislation need not be perfect to move forward.</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
       <title>Coinbase Pulls Support for Senate Crypto “Clarity” Bill</title>
-      <link>https://presence.news/articles/2026-01-14_coinbase-pulls-support-for-senate-crypto-clarity-bill-06ceaeb8/</link>
+      <link>https://presence.news/articles/2026-01-20_coinbase-pulls-support-for-senate-crypto-clarity-bill-06ceaeb8/</link>
       <guid isPermaLink="false">presence:articles/2026-01-14_coinbase-pulls-support-for-senate-crypto-clarity-bill-06ceaeb8</guid>
-      <pubDate>Wed, 14 Jan 2026 00:00:00 GMT</pubDate>
+      <pubDate>Tue, 20 Jan 2026 00:00:00 GMT</pubDate>
       <description>Brian Armstrong has withdrawn Coinbase’s backing of the Digital Asset Market Clarity Act.</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
       <title>SEC Clears Major U.S. Clearinghouse Subsidiary to Begin Asset Tokenization</title>
-      <link>https://presence.news/articles/2025-12-11_sec-clears-major-u-s-clearinghouse-subsidiary-to-begin-asset-tokenization-04b20e62/</link>
+      <link>https://presence.news/articles/2025-12-20_sec-clears-major-u-s-clearinghouse-subsidiary-to-begin-asset-tokenization-04b20e62/</link>
       <guid isPermaLink="false">presence:articles/2025-12-11_sec-clears-major-u-s-clearinghouse-subsidiary-to-begin-asset-tokenization-04b20e62</guid>
-      <pubDate>Thu, 11 Dec 2025 00:00:00 GMT</pubDate>
+      <pubDate>Sat, 20 Dec 2025 00:00:00 GMT</pubDate>
       <description>The SEC has authorized a DTCC subsidiary to offer tokenized assets.</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
       <title>Binance Names Co-Founder Yi He Co-CEO</title>
-      <link>https://presence.news/articles/2025-12-03_binance-names-co-founder-yi-he-co-ceo-9c034047/</link>
+      <link>https://presence.news/articles/2025-12-11_binance-names-co-founder-yi-he-co-ceo-9c034047/</link>
       <guid isPermaLink="false">presence:articles/2025-12-03_binance-names-co-founder-yi-he-co-ceo-9c034047</guid>
-      <pubDate>Wed, 03 Dec 2025 00:00:00 GMT</pubDate>
+      <pubDate>Thu, 11 Dec 2025 00:00:00 GMT</pubDate>
       <description>Binance has appointed co-founder Yi He, who is also Changpeng Zhao’s partner, as co-CEO in the exchange’s most significant leadership change since 2023.</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
       <title>Kalshi Brings Tokenized Prediction Market Shares to Solana</title>
-      <link>https://presence.news/articles/2025-12-01_kalshi-brings-tokenized-prediction-market-shares-to-solana-ac69dd00/</link>
+      <link>https://presence.news/articles/2025-12-09_kalshi-brings-tokenized-prediction-market-shares-to-solana-ac69dd00/</link>
       <guid isPermaLink="false">presence:articles/2025-12-01_kalshi-brings-tokenized-prediction-market-shares-to-solana-ac69dd00</guid>
-      <pubDate>Mon, 01 Dec 2025 00:00:00 GMT</pubDate>
+      <pubDate>Tue, 09 Dec 2025 00:00:00 GMT</pubDate>
       <description>Kalshi event-contract shares are now available onchain.</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
-      <title>Polymarket Secures Full CFTC Approval to Operate as a U.S. Exchange</title>
-      <link>https://presence.news/articles/2025-11-25_polymarket-secures-full-cftc-approval-to-operate-as-a-u-s-exchange-135662b6/</link>
-      <guid isPermaLink="false">presence:articles/2025-11-25_polymarket-secures-full-cftc-approval-to-operate-as-a-u-s-exchange-135662b6</guid>
-      <pubDate>Tue, 25 Nov 2025 00:00:00 GMT</pubDate>
-      <description>An amended CFTC designation allows Polymarket to run a regulated U.S. exchange, opening access to brokerages and direct customer trading under full oversight.</description>
-      <dc:contributor>Brandon Christophe Porter</dc:contributor>
-    </item>
-    <item>
       <title>Bitcoin Falls to $80K</title>
-      <link>https://presence.news/articles/2025-11-21_bitcoin-falls-to-80k-3a3eadef/</link>
+      <link>https://presence.news/articles/2025-12-01_bitcoin-falls-to-80k-3a3eadef/</link>
       <guid isPermaLink="false">presence:articles/2025-11-21_bitcoin-falls-to-80k-3a3eadef</guid>
-      <pubDate>Fri, 21 Nov 2025 00:00:00 GMT</pubDate>
+      <pubDate>Mon, 01 Dec 2025 00:00:00 GMT</pubDate>
       <description>$2.2 billion in liquidations swept through crypto markets as BTC and ETH each dropped around 10%.</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
       <title>Kraken “Confidently” Takes First Step Toward U.S. IPO</title>
-      <link>https://presence.news/articles/2025-11-19_kraken-confidently-takes-first-step-toward-u-s-ipo-5510b755/</link>
+      <link>https://presence.news/articles/2025-11-23_kraken-confidently-takes-first-step-toward-u-s-ipo-5510b755/</link>
       <guid isPermaLink="false">presence:articles/2025-11-19_kraken-confidently-takes-first-step-toward-u-s-ipo-5510b755</guid>
-      <pubDate>Wed, 19 Nov 2025 00:00:00 GMT</pubDate>
+      <pubDate>Sun, 23 Nov 2025 00:00:00 GMT</pubDate>
       <description>Kraken has made its first formal move toward becoming a publicly traded company.</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
-      <title>Czech National Bank Makes Historic First Bitcoin Purchase</title>
-      <link>https://presence.news/articles/2025-11-13_czech-national-bank-makes-historic-first-bitcoin-purchase-7d90bf58/</link>
-      <guid isPermaLink="false">presence:articles/2025-11-13_czech-national-bank-makes-historic-first-bitcoin-purchase-7d90bf58</guid>
-      <pubDate>Thu, 13 Nov 2025 00:00:00 GMT</pubDate>
-      <description>The CNB is the first central bank to disclose a BTC purchase.</description>
-      <dc:contributor>Brandon Christophe Porter</dc:contributor>
-    </item>
-    <item>
       <title>Grayscale Files to List on the New York Stock Exchange</title>
-      <link>https://presence.news/articles/2025-11-13_grayscale-files-to-list-on-the-new-york-stock-exchange-1693cc3a/</link>
+      <link>https://presence.news/articles/2025-11-21_grayscale-files-to-list-on-the-new-york-stock-exchange-1693cc3a/</link>
       <guid isPermaLink="false">presence:articles/2025-11-13_grayscale-files-to-list-on-the-new-york-stock-exchange-1693cc3a</guid>
-      <pubDate>Thu, 13 Nov 2025 00:00:00 GMT</pubDate>
+      <pubDate>Fri, 21 Nov 2025 00:00:00 GMT</pubDate>
       <description>The crypto-native asset manager has chosen GRAY as its ticker symbol.</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
+      <title>Czech National Bank Makes Historic First Bitcoin Purchase</title>
+      <link>https://presence.news/articles/2025-11-18_czech-national-bank-makes-historic-first-bitcoin-purchase-7d90bf58/</link>
+      <guid isPermaLink="false">presence:articles/2025-11-13_czech-national-bank-makes-historic-first-bitcoin-purchase-7d90bf58</guid>
+      <pubDate>Tue, 18 Nov 2025 00:00:00 GMT</pubDate>
+      <description>The CNB is the first central bank to disclose a BTC purchase.</description>
+      <dc:contributor>Brandon Christophe Porter</dc:contributor>
+    </item>
+    <item>
       <title>Monad to Launch Mainnet and Distribute MON on November 24</title>
-      <link>https://presence.news/articles/2025-11-05_monad-to-launch-mainnet-and-distribute-mon-on-november-24-047dec5b/</link>
+      <link>https://presence.news/articles/2025-11-14_monad-to-launch-mainnet-and-distribute-mon-on-november-24-047dec5b/</link>
       <guid isPermaLink="false">presence:articles/2025-11-05_monad-to-launch-mainnet-and-distribute-mon-on-november-24-047dec5b</guid>
-      <pubDate>Wed, 05 Nov 2025 00:00:00 GMT</pubDate>
+      <pubDate>Fri, 14 Nov 2025 00:00:00 GMT</pubDate>
       <description>Monad’s long-awaited Layer 1 blockchain is scheduled to launch on November 24, 2025, alongside an airdrop of its native MON token.</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
       <title>Bitcoin Falls Below $100,000</title>
-      <link>https://presence.news/articles/2025-11-04_bitcoin-falls-below-100-000-91e9176f/</link>
+      <link>https://presence.news/articles/2025-11-08_bitcoin-falls-below-100-000-91e9176f/</link>
       <guid isPermaLink="false">presence:articles/2025-11-04_bitcoin-falls-below-100-000-91e9176f</guid>
-      <pubDate>Tue, 04 Nov 2025 00:00:00 GMT</pubDate>
+      <pubDate>Sat, 08 Nov 2025 00:00:00 GMT</pubDate>
       <description>On Tuesday, BTC traded below $100,000 for the first time since June.</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
-      <title>Coinbase Posts Mixed Q3 2025 Results</title>
-      <link>https://presence.news/articles/2025-10-30_coinbase-posts-mixed-q3-2025-results-e3bd04d9/</link>
-      <guid isPermaLink="false">presence:articles/2025-10-30_coinbase-posts-mixed-q3-2025-results-e3bd04d9</guid>
-      <pubDate>Thu, 30 Oct 2025 00:00:00 GMT</pubDate>
-      <description>Coinbase shares had a mixed session as the company reported its latest quarterly results.</description>
-      <dc:contributor>Brandon Christophe Porter</dc:contributor>
-    </item>
-    <item>
       <title>Revolut Introduces 1:1 Stablecoin Conversions</title>
-      <link>https://presence.news/articles/2025-10-30_revolut-introduces-1-1-stablecoin-conversions-57e45148/</link>
+      <link>https://presence.news/articles/2025-11-07_revolut-introduces-1-1-stablecoin-conversions-57e45148/</link>
       <guid isPermaLink="false">presence:articles/2025-10-30_revolut-introduces-1-1-stablecoin-conversions-57e45148</guid>
-      <pubDate>Thu, 30 Oct 2025 00:00:00 GMT</pubDate>
+      <pubDate>Fri, 07 Nov 2025 00:00:00 GMT</pubDate>
       <description>Users can convert up to €500k every 30 days without fees or spreads.</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
-      <title>CS2 Skin Market Plunges After Game Update</title>
-      <link>https://presence.news/articles/2025-10-23_cs2-skin-market-plunges-after-game-update-3e2a7de0/</link>
-      <guid isPermaLink="false">presence:articles/2025-10-23_cs2-skin-market-plunges-after-game-update-3e2a7de0</guid>
-      <pubDate>Thu, 23 Oct 2025 00:00:00 GMT</pubDate>
-      <description>A change to crafting mechanics has left holders of valuable knife and glove skins facing steep losses.</description>
-      <dc:contributor>Brandon Christophe Porter</dc:contributor>
-    </item>
-    <item>
       <title>Polymarket and Kalshi Pursue Funding at Valuations Above $10B</title>
-      <link>https://presence.news/articles/2025-10-23_polymarket-and-kalshi-pursue-funding-at-valuations-above-10b-0aa6d4a6/</link>
+      <link>https://presence.news/articles/2025-11-02_polymarket-and-kalshi-pursue-funding-at-valuations-above-10b-0aa6d4a6/</link>
       <guid isPermaLink="false">presence:articles/2025-10-23_polymarket-and-kalshi-pursue-funding-at-valuations-above-10b-0aa6d4a6</guid>
-      <pubDate>Thu, 23 Oct 2025 00:00:00 GMT</pubDate>
+      <pubDate>Sun, 02 Nov 2025 00:00:00 GMT</pubDate>
       <description>Polymarket and Kalshi are seeking new investment as interest in prediction markets grows, with sports betting deals and U.S. expansion plans contributing to their momentum.</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
+      <title>Coinbase Posts Mixed Q3 2025 Results</title>
+      <link>https://presence.news/articles/2025-10-31_coinbase-posts-mixed-q3-2025-results-e3bd04d9/</link>
+      <guid isPermaLink="false">presence:articles/2025-10-30_coinbase-posts-mixed-q3-2025-results-e3bd04d9</guid>
+      <pubDate>Fri, 31 Oct 2025 00:00:00 GMT</pubDate>
+      <description>Coinbase shares had a mixed session as the company reported its latest quarterly results.</description>
+      <dc:contributor>Brandon Christophe Porter</dc:contributor>
+    </item>
+    <item>
+      <title>CS2 Skin Market Plunges After Game Update</title>
+      <link>https://presence.news/articles/2025-10-25_cs2-skin-market-plunges-after-game-update-3e2a7de0/</link>
+      <guid isPermaLink="false">presence:articles/2025-10-23_cs2-skin-market-plunges-after-game-update-3e2a7de0</guid>
+      <pubDate>Sat, 25 Oct 2025 00:00:00 GMT</pubDate>
+      <description>A change to crafting mechanics has left holders of valuable knife and glove skins facing steep losses.</description>
+      <dc:contributor>Brandon Christophe Porter</dc:contributor>
+    </item>
+    <item>
       <title>Federal Reserve Governor Michael Barr Flags Regulatory Gaps in the GENIUS Act</title>
-      <link>https://presence.news/articles/2025-10-16_federal-reserve-governor-michael-barr-flags-regulatory-gaps-in-the-genius-act-2c25589a/</link>
+      <link>https://presence.news/articles/2025-10-23_federal-reserve-governor-michael-barr-flags-regulatory-gaps-in-the-genius-act-2c25589a/</link>
       <guid isPermaLink="false">presence:articles/2025-10-16_federal-reserve-governor-michael-barr-flags-regulatory-gaps-in-the-genius-act-2c25589a</guid>
-      <pubDate>Thu, 16 Oct 2025 00:00:00 GMT</pubDate>
+      <pubDate>Thu, 23 Oct 2025 00:00:00 GMT</pubDate>
       <description>The sitting Fed governor and former vice chair for supervision is concerned about incentives for “regulatory arbitrage.”</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
-      <title>Binance Faces Backlash Over Limitless CEO’s Allegations of Token-Listing Demands</title>
-      <link>https://presence.news/articles/2025-10-14_binance-faces-backlash-over-limitless-ceo-s-allegations-of-token-listing-demands-26b3519a/</link>
-      <guid isPermaLink="false">presence:articles/2025-10-14_binance-faces-backlash-over-limitless-ceo-s-allegations-of-token-listing-demands-26b3519a</guid>
-      <pubDate>Tue, 14 Oct 2025 00:00:00 GMT</pubDate>
-      <description>Limitless CEO CJ Hetherington sparked a fierce debate on Crypto Twitter after describing what he said were Binance’s steep requirements for listing the project’s token.</description>
-      <dc:contributor>Brandon Christophe Porter</dc:contributor>
-    </item>
-    <item>
       <title>Jupiter Exchange to Launch JupUSD in Partnership with Ethena</title>
-      <link>https://presence.news/articles/2025-10-08_jupiter-exchange-to-launch-jupusd-in-partnership-with-ethena-d7379a3f/</link>
+      <link>https://presence.news/articles/2025-10-17_jupiter-exchange-to-launch-jupusd-in-partnership-with-ethena-d7379a3f/</link>
       <guid isPermaLink="false">presence:articles/2025-10-08_jupiter-exchange-to-launch-jupusd-in-partnership-with-ethena-d7379a3f</guid>
-      <pubDate>Wed, 08 Oct 2025 00:00:00 GMT</pubDate>
+      <pubDate>Fri, 17 Oct 2025 00:00:00 GMT</pubDate>
       <description>Solana-based Jupiter Exchange plans to integrate JupUSD across its range of products.</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
+      <title>Binance Faces Backlash Over Limitless CEO’s Allegations of Token-Listing Demands</title>
+      <link>https://presence.news/articles/2025-10-15_binance-faces-backlash-over-limitless-ceo-s-allegations-of-token-listing-demands-26b3519a/</link>
+      <guid isPermaLink="false">presence:articles/2025-10-14_binance-faces-backlash-over-limitless-ceo-s-allegations-of-token-listing-demands-26b3519a</guid>
+      <pubDate>Wed, 15 Oct 2025 00:00:00 GMT</pubDate>
+      <description>Limitless CEO CJ Hetherington sparked a fierce debate on Crypto Twitter after describing what he said were Binance’s steep requirements for listing the project’s token.</description>
+      <dc:contributor>Brandon Christophe Porter</dc:contributor>
+    </item>
+    <item>
       <title>ICE to Invest $2B in Polymarket, Bringing Prediction Markets to Wall Street</title>
-      <link>https://presence.news/articles/2025-10-07_ice-to-invest-2b-in-polymarket-bringing-prediction-markets-to-wall-street-9be4ae16/</link>
+      <link>https://presence.news/articles/2025-10-14_ice-to-invest-2b-in-polymarket-bringing-prediction-markets-to-wall-street-9be4ae16/</link>
       <guid isPermaLink="false">presence:articles/2025-10-07_ice-to-invest-2b-in-polymarket-bringing-prediction-markets-to-wall-street-9be4ae16</guid>
-      <pubDate>Tue, 07 Oct 2025 00:00:00 GMT</pubDate>
+      <pubDate>Tue, 14 Oct 2025 00:00:00 GMT</pubDate>
       <description>Intercontinental Exchange (ICE), the parent company of the New York Stock Exchange, announced a $2 billion investment in prediction-market platform Polymarket.</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
       <title>S&amp;P Global Introduces Hybrid Crypto Index Linking Traditional Finance and Digital Assets</title>
-      <link>https://presence.news/articles/2025-10-07_s-p-global-introduces-hybrid-crypto-index-linking-traditional-finance-and-digita-25181d47/</link>
+      <link>https://presence.news/articles/2025-10-09_s-p-global-introduces-hybrid-crypto-index-linking-traditional-finance-and-digita-25181d47/</link>
       <guid isPermaLink="false">presence:articles/2025-10-07_s-p-global-introduces-hybrid-crypto-index-linking-traditional-finance-and-digita-25181d47</guid>
-      <pubDate>Tue, 07 Oct 2025 00:00:00 GMT</pubDate>
+      <pubDate>Thu, 09 Oct 2025 00:00:00 GMT</pubDate>
       <description>The S&amp;P Digital Markets 50 combines 15 leading cryptocurrencies with 35 blockchain-related stocks in a single benchmark.</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
       <title>Morgan Stanley Sets Crypto Allocation Guidance for Growth-Focused Portfolios</title>
-      <link>https://presence.news/articles/2025-10-06_morgan-stanley-sets-crypto-allocation-guidance-for-growth-focused-portfolios-dbe54d7d/</link>
+      <link>https://presence.news/articles/2025-10-07_morgan-stanley-sets-crypto-allocation-guidance-for-growth-focused-portfolios-dbe54d7d/</link>
       <guid isPermaLink="false">presence:articles/2025-10-06_morgan-stanley-sets-crypto-allocation-guidance-for-growth-focused-portfolios-dbe54d7d</guid>
-      <pubDate>Mon, 06 Oct 2025 00:00:00 GMT</pubDate>
+      <pubDate>Tue, 07 Oct 2025 00:00:00 GMT</pubDate>
       <description>Morgan Stanley’s global wealth group has issued guidelines for cryptocurrency allocations.</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
       <title>Defunct ShapeShift Exchange Agrees to $750,000 Treasury Penalty Over Sanctions Allegations</title>
-      <link>https://presence.news/articles/2025-09-24_defunct-shapeshift-exchange-agrees-to-750-000-treasury-penalty-over-sanctions-al-24dfb0d3/</link>
+      <link>https://presence.news/articles/2025-09-28_defunct-shapeshift-exchange-agrees-to-750-000-treasury-penalty-over-sanctions-al-24dfb0d3/</link>
       <guid isPermaLink="false">presence:articles/2025-09-24_defunct-shapeshift-exchange-agrees-to-750-000-treasury-penalty-over-sanctions-al-24dfb0d3</guid>
-      <pubDate>Wed, 24 Sep 2025 00:00:00 GMT</pubDate>
+      <pubDate>Sun, 28 Sep 2025 00:00:00 GMT</pubDate>
       <description>The exchange, founded by crypto entrepreneur Erik Voorhees, had shut down in 2021.</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
-      <title>Polymarket Adds Chainlink to Automate Market Resolutions</title>
-      <link>https://presence.news/articles/2025-09-12_polymarket-adds-chainlink-to-automate-market-resolutions-4a40c8e8/</link>
-      <guid isPermaLink="false">presence:articles/2025-09-12_polymarket-adds-chainlink-to-automate-market-resolutions-4a40c8e8</guid>
-      <pubDate>Fri, 12 Sep 2025 00:00:00 GMT</pubDate>
-      <description>A new oracle setup is designed to reduce settlement delays and disputes while building trust.</description>
-      <dc:contributor>Brandon Christophe Porter</dc:contributor>
-    </item>
-    <item>
       <title>Mantle’s MNT Climbs Toward Its All-Time High</title>
-      <link>https://presence.news/articles/2025-09-10_mantle-s-mnt-climbs-toward-its-all-time-high-72c4a40c/</link>
+      <link>https://presence.news/articles/2025-09-16_mantle-s-mnt-climbs-toward-its-all-time-high-72c4a40c/</link>
       <guid isPermaLink="false">presence:articles/2025-09-10_mantle-s-mnt-climbs-toward-its-all-time-high-72c4a40c</guid>
-      <pubDate>Wed, 10 Sep 2025 00:00:00 GMT</pubDate>
+      <pubDate>Tue, 16 Sep 2025 00:00:00 GMT</pubDate>
       <description>MNT rose to $1.50 as enthusiasm grew around Mantle’s partnership with Bybit.</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
+      <title>Polymarket Adds Chainlink to Automate Market Resolutions</title>
+      <link>https://presence.news/articles/2025-09-13_polymarket-adds-chainlink-to-automate-market-resolutions-4a40c8e8/</link>
+      <guid isPermaLink="false">presence:articles/2025-09-12_polymarket-adds-chainlink-to-automate-market-resolutions-4a40c8e8</guid>
+      <pubDate>Sat, 13 Sep 2025 00:00:00 GMT</pubDate>
+      <description>A new oracle setup is designed to reduce settlement delays and disputes while building trust.</description>
+      <dc:contributor>Brandon Christophe Porter</dc:contributor>
+    </item>
+    <item>
       <title>Crypto Rallies as Powell Signals Rate Cuts May Be Near</title>
-      <link>https://presence.news/articles/2025-08-22_crypto-rallies-as-powell-signals-rate-cuts-may-be-near-3c4349ef/</link>
+      <link>https://presence.news/articles/2025-08-25_crypto-rallies-as-powell-signals-rate-cuts-may-be-near-3c4349ef/</link>
       <guid isPermaLink="false">presence:articles/2025-08-22_crypto-rallies-as-powell-signals-rate-cuts-may-be-near-3c4349ef</guid>
-      <pubDate>Fri, 22 Aug 2025 00:00:00 GMT</pubDate>
+      <pubDate>Mon, 25 Aug 2025 00:00:00 GMT</pubDate>
       <description>ETH jumped nearly 10% and BTC rose 3% as the Federal Reserve chair paved the way for a possible September rate cut.</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
       <title>ETHZilla Shares Slide Nearly 30% Amid Dilution Concerns</title>
-      <link>https://presence.news/articles/2025-08-22_ethzilla-shares-slide-nearly-30-amid-dilution-concerns-eb6cb480/</link>
+      <link>https://presence.news/articles/2025-08-25_ethzilla-shares-slide-nearly-30-amid-dilution-concerns-eb6cb480/</link>
       <guid isPermaLink="false">presence:articles/2025-08-22_ethzilla-shares-slide-nearly-30-amid-dilution-concerns-eb6cb480</guid>
-      <pubDate>Fri, 22 Aug 2025 00:00:00 GMT</pubDate>
+      <pubDate>Mon, 25 Aug 2025 00:00:00 GMT</pubDate>
       <description>A company filing sent ETHZilla’s stock sharply lower.</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
       <title>Federal Reserve Ends Its “Novel Activities” Supervision Program</title>
-      <link>https://presence.news/articles/2025-08-15_federal-reserve-ends-its-novel-activities-supervision-program-b0a97292/</link>
+      <link>https://presence.news/articles/2025-08-19_federal-reserve-ends-its-novel-activities-supervision-program-b0a97292/</link>
       <guid isPermaLink="false">presence:articles/2025-08-15_federal-reserve-ends-its-novel-activities-supervision-program-b0a97292</guid>
-      <pubDate>Fri, 15 Aug 2025 00:00:00 GMT</pubDate>
+      <pubDate>Tue, 19 Aug 2025 00:00:00 GMT</pubDate>
       <description>Crypto oversight is becoming part of standard banking supervision.</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
       <title>SEC Chair Pledges to Make the U.S. the Crypto Capital</title>
-      <link>https://presence.news/articles/2025-08-15_sec-chair-pledges-to-make-the-u-s-the-crypto-capital-4a7235ab/</link>
+      <link>https://presence.news/articles/2025-08-19_sec-chair-pledges-to-make-the-u-s-the-crypto-capital-4a7235ab/</link>
       <guid isPermaLink="false">presence:articles/2025-08-15_sec-chair-pledges-to-make-the-u-s-the-crypto-capital-4a7235ab</guid>
-      <pubDate>Fri, 15 Aug 2025 00:00:00 GMT</pubDate>
+      <pubDate>Tue, 19 Aug 2025 00:00:00 GMT</pubDate>
       <description>Paul Atkins says he plans to mobilize the entire agency to carry out President Trump's agenda.</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
       <title>Do Kwon Set to Plead Guilty to Fraud and Conspiracy Charges in U.S. Case</title>
-      <link>https://presence.news/articles/2025-08-12_do-kwon-set-to-plead-guilty-to-fraud-and-conspiracy-charges-in-u-s-case-05c7657c/</link>
+      <link>https://presence.news/articles/2025-08-18_do-kwon-set-to-plead-guilty-to-fraud-and-conspiracy-charges-in-u-s-case-05c7657c/</link>
       <guid isPermaLink="false">presence:articles/2025-08-12_do-kwon-set-to-plead-guilty-to-fraud-and-conspiracy-charges-in-u-s-case-05c7657c</guid>
-      <pubDate>Tue, 12 Aug 2025 00:00:00 GMT</pubDate>
+      <pubDate>Mon, 18 Aug 2025 00:00:00 GMT</pubDate>
       <description>After years of evading authorities, Do Kwon is set to plead guilty to charges stemming from the collapse of Terra.</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
-      <title>Art Blocks Enters a New Era</title>
-      <link>https://presence.news/articles/2025-08-08_art-blocks-enters-a-new-era-4a12ab6a/</link>
-      <guid isPermaLink="false">presence:articles/2025-08-08_art-blocks-enters-a-new-era-4a12ab6a</guid>
-      <pubDate>Fri, 08 Aug 2025 00:00:00 GMT</pubDate>
-      <description>A weekly recap of Art Blocks 500, GONDI’s $1 million USDC loan, and other developments in cryptoart and NFTs.</description>
-      <dc:contributor>Brandon Christophe Porter</dc:contributor>
-    </item>
-    <item>
       <title>Coinbase Brings In-App DEX Trading to U.S. Users</title>
-      <link>https://presence.news/articles/2025-08-08_coinbase-brings-in-app-dex-trading-to-u-s-users-6914e805/</link>
+      <link>https://presence.news/articles/2025-08-12_coinbase-brings-in-app-dex-trading-to-u-s-users-6914e805/</link>
       <guid isPermaLink="false">presence:articles/2025-08-08_coinbase-brings-in-app-dex-trading-to-u-s-users-6914e805</guid>
-      <pubDate>Fri, 08 Aug 2025 00:00:00 GMT</pubDate>
+      <pubDate>Tue, 12 Aug 2025 00:00:00 GMT</pubDate>
       <description>Coinbase is making decentralized exchange access available to users of its app in the United States.</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
+      <title>Art Blocks Enters a New Era</title>
+      <link>https://presence.news/articles/2025-08-10_art-blocks-enters-a-new-era-4a12ab6a/</link>
+      <guid isPermaLink="false">presence:articles/2025-08-08_art-blocks-enters-a-new-era-4a12ab6a</guid>
+      <pubDate>Sun, 10 Aug 2025 00:00:00 GMT</pubDate>
+      <description>A weekly recap of Art Blocks 500, GONDI’s $1 million USDC loan, and other developments in cryptoart and NFTs.</description>
+      <dc:contributor>Brandon Christophe Porter</dc:contributor>
+    </item>
+    <item>
       <title>Bullish Files for U.S. IPO</title>
-      <link>https://presence.news/articles/2025-08-04_bullish-files-for-u-s-ipo-fd4f14e7/</link>
+      <link>https://presence.news/articles/2025-08-08_bullish-files-for-u-s-ipo-fd4f14e7/</link>
       <guid isPermaLink="false">presence:articles/2025-08-04_bullish-files-for-u-s-ipo-fd4f14e7</guid>
-      <pubDate>Mon, 04 Aug 2025 00:00:00 GMT</pubDate>
+      <pubDate>Fri, 08 Aug 2025 00:00:00 GMT</pubDate>
       <description>The crypto exchange is the latest major industry player to prepare for a public listing.</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
       <title>Coinbase Shares Reach a New Record High</title>
-      <link>https://presence.news/articles/2025-07-18_coinbase-shares-reach-a-new-record-high-02d192bc/</link>
+      <link>https://presence.news/articles/2025-07-20_coinbase-shares-reach-a-new-record-high-02d192bc/</link>
       <guid isPermaLink="false">presence:articles/2025-07-18_coinbase-shares-reach-a-new-record-high-02d192bc</guid>
-      <pubDate>Fri, 18 Jul 2025 00:00:00 GMT</pubDate>
+      <pubDate>Sun, 20 Jul 2025 00:00:00 GMT</pubDate>
       <description>The rally followed passage of the GENIUS Act, a rebrand of the Base app, and growing optimism about crypto policy.</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
       <title>Coinbase and Perplexity Team Up on a Crypto Data Service</title>
-      <link>https://presence.news/articles/2025-07-10_coinbase-and-perplexity-team-up-on-a-crypto-data-service-70a69b15/</link>
+      <link>https://presence.news/articles/2025-07-18_coinbase-and-perplexity-team-up-on-a-crypto-data-service-70a69b15/</link>
       <guid isPermaLink="false">presence:articles/2025-07-10_coinbase-and-perplexity-team-up-on-a-crypto-data-service-70a69b15</guid>
-      <pubDate>Thu, 10 Jul 2025 00:00:00 GMT</pubDate>
+      <pubDate>Fri, 18 Jul 2025 00:00:00 GMT</pubDate>
       <description>The cryptocurrency exchange and AI services startup are developing tools to give users more timely access to crypto data.</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
       <title>Trump Media Considers Utility Token for Truth Social Streaming and Subscriptions</title>
-      <link>https://presence.news/articles/2025-07-10_trump-media-considers-utility-token-for-truth-social-streaming-and-subscriptions-ca22eaa6/</link>
+      <link>https://presence.news/articles/2025-07-12_trump-media-considers-utility-token-for-truth-social-streaming-and-subscriptions-ca22eaa6/</link>
       <guid isPermaLink="false">presence:articles/2025-07-10_trump-media-considers-utility-token-for-truth-social-streaming-and-subscriptions-ca22eaa6</guid>
-      <pubDate>Thu, 10 Jul 2025 00:00:00 GMT</pubDate>
+      <pubDate>Sat, 12 Jul 2025 00:00:00 GMT</pubDate>
       <description>Trump Media is exploring crypto rewards to support its expanding subscription and fintech ecosystem.</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
       <title>OpenAI Objects to Robinhood’s “Stock Tokens”</title>
-      <link>https://presence.news/articles/2025-07-03_openai-objects-to-robinhood-s-stock-tokens-f80cf2e9/</link>
+      <link>https://presence.news/articles/2025-07-10_openai-objects-to-robinhood-s-stock-tokens-f80cf2e9/</link>
       <guid isPermaLink="false">presence:articles/2025-07-03_openai-objects-to-robinhood-s-stock-tokens-f80cf2e9</guid>
-      <pubDate>Thu, 03 Jul 2025 00:00:00 GMT</pubDate>
+      <pubDate>Thu, 10 Jul 2025 00:00:00 GMT</pubDate>
       <description>Robinhood has clarified that the tokens are “derivatives” and do not represent equity stakes.</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
       <title>Galaxy Ventures Closes $175M Inaugural Venture Fund</title>
-      <link>https://presence.news/articles/2025-06-26_galaxy-ventures-closes-175m-inaugural-venture-fund-a02d2738/</link>
+      <link>https://presence.news/articles/2025-07-04_galaxy-ventures-closes-175m-inaugural-venture-fund-a02d2738/</link>
       <guid isPermaLink="false">presence:articles/2025-06-26_galaxy-ventures-closes-175m-inaugural-venture-fund-a02d2738</guid>
-      <pubDate>Thu, 26 Jun 2025 00:00:00 GMT</pubDate>
+      <pubDate>Fri, 04 Jul 2025 00:00:00 GMT</pubDate>
       <description>Galaxy Digital, a publicly traded asset manager, has raised a new fund to invest in crypto startups.</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
       <title>Robinhood Finalizes Its $200M Acquisition of Bitstamp</title>
-      <link>https://presence.news/articles/2025-06-03_robinhood-finalizes-its-200m-acquisition-of-bitstamp-88bca67e/</link>
+      <link>https://presence.news/articles/2025-06-07_robinhood-finalizes-its-200m-acquisition-of-bitstamp-88bca67e/</link>
       <guid isPermaLink="false">presence:articles/2025-06-03_robinhood-finalizes-its-200m-acquisition-of-bitstamp-88bca67e</guid>
-      <pubDate>Tue, 03 Jun 2025 00:00:00 GMT</pubDate>
+      <pubDate>Sat, 07 Jun 2025 00:00:00 GMT</pubDate>
       <description>The widely anticipated deal was first announced in June 2024.</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
       <title>Cetus DEX on Sui Hit by $260M Exploit</title>
-      <link>https://presence.news/articles/2025-05-22_cetus-dex-on-sui-hit-by-260m-exploit-7c9b38b6/</link>
+      <link>https://presence.news/articles/2025-05-28_cetus-dex-on-sui-hit-by-260m-exploit-7c9b38b6/</link>
       <guid isPermaLink="false">presence:articles/2025-05-22_cetus-dex-on-sui-hit-by-260m-exploit-7c9b38b6</guid>
-      <pubDate>Thu, 22 May 2025 00:00:00 GMT</pubDate>
+      <pubDate>Wed, 28 May 2025 00:00:00 GMT</pubDate>
       <description>The apparent exploit sent the prices of several leading Sui ecosystem tokens tumbling.</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
-      <title>FTX to Begin $5B in Creditor Payouts on May 30</title>
-      <link>https://presence.news/articles/2025-05-15_ftx-to-begin-5b-in-creditor-payouts-on-may-30-f66c4558/</link>
-      <guid isPermaLink="false">presence:articles/2025-05-15_ftx-to-begin-5b-in-creditor-payouts-on-may-30-f66c4558</guid>
-      <pubDate>Thu, 15 May 2025 00:00:00 GMT</pubDate>
-      <description>The long-running effort to repay creditors of the defunct exchange is nearing completion.</description>
-      <dc:contributor>Brandon Christophe Porter</dc:contributor>
-    </item>
-    <item>
       <title>Robinhood to Acquire WonderFi for $179M</title>
-      <link>https://presence.news/articles/2025-05-13_robinhood-to-acquire-wonderfi-for-179m-c50517bb/</link>
+      <link>https://presence.news/articles/2025-05-23_robinhood-to-acquire-wonderfi-for-179m-c50517bb/</link>
       <guid isPermaLink="false">presence:articles/2025-05-13_robinhood-to-acquire-wonderfi-for-179m-c50517bb</guid>
-      <pubDate>Tue, 13 May 2025 00:00:00 GMT</pubDate>
+      <pubDate>Fri, 23 May 2025 00:00:00 GMT</pubDate>
       <description>The deal marks Robinhood’s latest major investment in the crypto sector.</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
-      <title>Kraken’s Q1 Revenue Rose 19%</title>
-      <link>https://presence.news/articles/2025-05-02_kraken-s-q1-revenue-rose-19-e2bb6976/</link>
-      <guid isPermaLink="false">presence:articles/2025-05-02_kraken-s-q1-revenue-rose-19-e2bb6976</guid>
-      <pubDate>Fri, 02 May 2025 00:00:00 GMT</pubDate>
-      <description>The crypto exchange reported quarterly revenue of $472 million.</description>
-      <dc:contributor>Brandon Christophe Porter</dc:contributor>
-    </item>
-    <item>
-      <title>Coinbase to Delist $MOVE After CoinDesk Report</title>
-      <link>https://presence.news/articles/2025-05-01_coinbase-to-delist-move-after-coindesk-report-80bff983/</link>
-      <guid isPermaLink="false">presence:articles/2025-05-01_coinbase-to-delist-move-after-coindesk-report-80bff983</guid>
-      <pubDate>Thu, 01 May 2025 00:00:00 GMT</pubDate>
-      <description>A CoinDesk report alleging that Movement had made agreements with a market maker to inflate token prices and sell into retail demand is already prompting consequences.</description>
+      <title>FTX to Begin $5B in Creditor Payouts on May 30</title>
+      <link>https://presence.news/articles/2025-05-20_ftx-to-begin-5b-in-creditor-payouts-on-may-30-f66c4558/</link>
+      <guid isPermaLink="false">presence:articles/2025-05-15_ftx-to-begin-5b-in-creditor-payouts-on-may-30-f66c4558</guid>
+      <pubDate>Tue, 20 May 2025 00:00:00 GMT</pubDate>
+      <description>The long-running effort to repay creditors of the defunct exchange is nearing completion.</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
       <title>BlackRock Could Tokenize Shares in Its $150B Treasury Trust Money Market Fund</title>
-      <link>https://presence.news/articles/2025-04-30_blackrock-could-tokenize-shares-in-its-150b-treasury-trust-money-market-fund-a98f5ecf/</link>
+      <link>https://presence.news/articles/2025-05-08_blackrock-could-tokenize-shares-in-its-150b-treasury-trust-money-market-fund-a98f5ecf/</link>
       <guid isPermaLink="false">presence:articles/2025-04-30_blackrock-could-tokenize-shares-in-its-150b-treasury-trust-money-market-fund-a98f5ecf</guid>
-      <pubDate>Wed, 30 Apr 2025 00:00:00 GMT</pubDate>
+      <pubDate>Thu, 08 May 2025 00:00:00 GMT</pubDate>
       <description>The investment firm is continuing to expand its onchain activity.</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
-      <title>Securitize and Mantle Introduce an Institutional Fund</title>
-      <link>https://presence.news/articles/2025-04-25_securitize-and-mantle-introduce-an-institutional-fund-6ba06a16/</link>
-      <guid isPermaLink="false">presence:articles/2025-04-25_securitize-and-mantle-introduce-an-institutional-fund-6ba06a16</guid>
-      <pubDate>Fri, 25 Apr 2025 00:00:00 GMT</pubDate>
-      <description>The DeFi platform and tokenization firm are joining forces on a new digital asset fund.</description>
+      <title>Kraken’s Q1 Revenue Rose 19%</title>
+      <link>https://presence.news/articles/2025-05-04_kraken-s-q1-revenue-rose-19-e2bb6976/</link>
+      <guid isPermaLink="false">presence:articles/2025-05-02_kraken-s-q1-revenue-rose-19-e2bb6976</guid>
+      <pubDate>Sun, 04 May 2025 00:00:00 GMT</pubDate>
+      <description>The crypto exchange reported quarterly revenue of $472 million.</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
       <title>Bitcoin’s Market Capitalization Overtakes Google’s</title>
-      <link>https://presence.news/articles/2025-04-23_bitcoin-s-market-capitalization-overtakes-google-s-b4dce057/</link>
+      <link>https://presence.news/articles/2025-05-03_bitcoin-s-market-capitalization-overtakes-google-s-b4dce057/</link>
       <guid isPermaLink="false">presence:articles/2025-04-23_bitcoin-s-market-capitalization-overtakes-google-s-b4dce057</guid>
-      <pubDate>Wed, 23 Apr 2025 00:00:00 GMT</pubDate>
+      <pubDate>Sat, 03 May 2025 00:00:00 GMT</pubDate>
       <description>Bitcoin’s latest price rally, even as stocks decline, has lifted its total market value above Alphabet’s.</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
+      <title>Coinbase to Delist $MOVE After CoinDesk Report</title>
+      <link>https://presence.news/articles/2025-05-02_coinbase-to-delist-move-after-coindesk-report-80bff983/</link>
+      <guid isPermaLink="false">presence:articles/2025-05-01_coinbase-to-delist-move-after-coindesk-report-80bff983</guid>
+      <pubDate>Fri, 02 May 2025 00:00:00 GMT</pubDate>
+      <description>A CoinDesk report alleging that Movement had made agreements with a market maker to inflate token prices and sell into retail demand is already prompting consequences.</description>
+      <dc:contributor>Brandon Christophe Porter</dc:contributor>
+    </item>
+    <item>
+      <title>Securitize and Mantle Introduce an Institutional Fund</title>
+      <link>https://presence.news/articles/2025-04-27_securitize-and-mantle-introduce-an-institutional-fund-6ba06a16/</link>
+      <guid isPermaLink="false">presence:articles/2025-04-25_securitize-and-mantle-introduce-an-institutional-fund-6ba06a16</guid>
+      <pubDate>Sun, 27 Apr 2025 00:00:00 GMT</pubDate>
+      <description>The DeFi platform and tokenization firm are joining forces on a new digital asset fund.</description>
+      <dc:contributor>Brandon Christophe Porter</dc:contributor>
+    </item>
+    <item>
       <title>How to Coin Your Content on Zora</title>
-      <link>https://presence.news/articles/2025-04-14_how-to-coin-your-content-on-zora-72d1cee7/</link>
+      <link>https://presence.news/articles/2025-04-18_how-to-coin-your-content-on-zora-72d1cee7/</link>
       <guid isPermaLink="false">presence:articles/2025-04-14_how-to-coin-your-content-on-zora-72d1cee7</guid>
-      <pubDate>Mon, 14 Apr 2025 00:00:00 GMT</pubDate>
+      <pubDate>Fri, 18 Apr 2025 00:00:00 GMT</pubDate>
       <description>Zora’s latest tools make it easier to publish content onchain. Here’s how to turn your work into a coin.</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
       <title>Trump Memecoin Faces $320M Token Unlock as Price Reaches New Lows</title>
-      <link>https://presence.news/articles/2025-04-11_trump-memecoin-faces-320m-token-unlock-as-price-reaches-new-lows-70397293/</link>
+      <link>https://presence.news/articles/2025-04-17_trump-memecoin-faces-320m-token-unlock-as-price-reaches-new-lows-70397293/</link>
       <guid isPermaLink="false">presence:articles/2025-04-11_trump-memecoin-faces-320m-token-unlock-as-price-reaches-new-lows-70397293</guid>
-      <pubDate>Fri, 11 Apr 2025 00:00:00 GMT</pubDate>
+      <pubDate>Thu, 17 Apr 2025 00:00:00 GMT</pubDate>
       <description>TRUMP has continued to fall in the months since its launch, as insiders approach their first major unlock: 40 million tokens.</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
       <title>Apollo Invests Seven Figures in Plume’s Real-World Asset Platform</title>
-      <link>https://presence.news/articles/2025-04-08_apollo-invests-seven-figures-in-plume-s-real-world-asset-platform-ad823b48/</link>
+      <link>https://presence.news/articles/2025-04-09_apollo-invests-seven-figures-in-plume-s-real-world-asset-platform-ad823b48/</link>
       <guid isPermaLink="false">presence:articles/2025-04-08_apollo-invests-seven-figures-in-plume-s-real-world-asset-platform-ad823b48</guid>
-      <pubDate>Tue, 08 Apr 2025 00:00:00 GMT</pubDate>
+      <pubDate>Wed, 09 Apr 2025 00:00:00 GMT</pubDate>
       <description>The private equity giant has placed a seven-figure bet on Plume’s real-world asset platform.</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
-      <title>Where Berachain Depositors Can Find Rewards</title>
-      <link>https://presence.news/articles/2025-03-25_where-berachain-depositors-can-find-rewards-b0aab530/</link>
-      <guid isPermaLink="false">presence:articles/2025-03-25_where-berachain-depositors-can-find-rewards-b0aab530</guid>
-      <pubDate>Tue, 25 Mar 2025 00:00:00 GMT</pubDate>
-      <description>Berachain’s Proof of Liquidity is live. Which pools offer opportunities to earn BGT incentives?</description>
-      <dc:contributor>Brandon Christophe Porter</dc:contributor>
-    </item>
-    <item>
-      <title>Gotbit Founder Admits to Wire Fraud and Market Manipulation, Forfeits $23 Million</title>
-      <link>https://presence.news/articles/2025-03-20_gotbit-founder-admits-to-wire-fraud-and-market-manipulation-forfeits-23-million-860d2cb8/</link>
-      <guid isPermaLink="false">presence:articles/2025-03-20_gotbit-founder-admits-to-wire-fraud-and-market-manipulation-forfeits-23-million-860d2cb8</guid>
-      <pubDate>Thu, 20 Mar 2025 00:00:00 GMT</pubDate>
-      <description>Alex Andryunin, founder of Gotbit, has pleaded guilty to wire fraud and market manipulation.</description>
-      <dc:contributor>Brandon Christophe Porter</dc:contributor>
-    </item>
-    <item>
       <title>Pump.fun Introduces PumpSwap Decentralized Exchange</title>
-      <link>https://presence.news/articles/2025-03-20_pump-fun-introduces-pumpswap-decentralized-exchange-d9adf67a/</link>
+      <link>https://presence.news/articles/2025-03-29_pump-fun-introduces-pumpswap-decentralized-exchange-d9adf67a/</link>
       <guid isPermaLink="false">presence:articles/2025-03-20_pump-fun-introduces-pumpswap-decentralized-exchange-d9adf67a</guid>
-      <pubDate>Thu, 20 Mar 2025 00:00:00 GMT</pubDate>
+      <pubDate>Sat, 29 Mar 2025 00:00:00 GMT</pubDate>
       <description>The memecoin launch platform is expanding into DeFi with a venue for trading tokens that complete their bonding curves.</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
-      <title>Cathie Wood Plans to Bring Ark Invest Funds Onchain</title>
-      <link>https://presence.news/articles/2025-03-19_cathie-wood-plans-to-bring-ark-invest-funds-onchain-595425f9/</link>
-      <guid isPermaLink="false">presence:articles/2025-03-19_cathie-wood-plans-to-bring-ark-invest-funds-onchain-595425f9</guid>
-      <pubDate>Wed, 19 Mar 2025 00:00:00 GMT</pubDate>
-      <description>The investment firm’s CEO aims to position Ark Invest at the forefront of asset tokenization.</description>
-      <dc:contributor>Brandon Christophe Porter</dc:contributor>
-    </item>
-    <item>
-      <title>XRP Rallies After Ripple CEO Says SEC Case Is Over</title>
-      <link>https://presence.news/articles/2025-03-19_xrp-rallies-after-ripple-ceo-says-sec-case-is-over-553ec913/</link>
-      <guid isPermaLink="false">presence:articles/2025-03-19_xrp-rallies-after-ripple-ceo-says-sec-case-is-over-553ec913</guid>
-      <pubDate>Wed, 19 Mar 2025 00:00:00 GMT</pubDate>
-      <description>Ripple CEO Brad Garlinghouse said the U.S. Securities and Exchange Commission (SEC) has decided to drop its appeal in the company’s long-running legal dispute, prompting XRP to rise. The case followed four years of legal battles.</description>
+      <title>Where Berachain Depositors Can Find Rewards</title>
+      <link>https://presence.news/articles/2025-03-27_where-berachain-depositors-can-find-rewards-b0aab530/</link>
+      <guid isPermaLink="false">presence:articles/2025-03-25_where-berachain-depositors-can-find-rewards-b0aab530</guid>
+      <pubDate>Thu, 27 Mar 2025 00:00:00 GMT</pubDate>
+      <description>Berachain’s Proof of Liquidity is live. Which pools offer opportunities to earn BGT incentives?</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
       <title>Australian Exchange Swyftx Acquires New Zealand’s Easy Crypto</title>
-      <link>https://presence.news/articles/2025-03-18_australian-exchange-swyftx-acquires-new-zealand-s-easy-crypto-b5691a33/</link>
+      <link>https://presence.news/articles/2025-03-25_australian-exchange-swyftx-acquires-new-zealand-s-easy-crypto-b5691a33/</link>
       <guid isPermaLink="false">presence:articles/2025-03-18_australian-exchange-swyftx-acquires-new-zealand-s-easy-crypto-b5691a33</guid>
-      <pubDate>Tue, 18 Mar 2025 00:00:00 GMT</pubDate>
+      <pubDate>Tue, 25 Mar 2025 00:00:00 GMT</pubDate>
       <description>The acquisition advances Swyftx’s expansion across the region.</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
+      <title>Cathie Wood Plans to Bring Ark Invest Funds Onchain</title>
+      <link>https://presence.news/articles/2025-03-25_cathie-wood-plans-to-bring-ark-invest-funds-onchain-595425f9/</link>
+      <guid isPermaLink="false">presence:articles/2025-03-19_cathie-wood-plans-to-bring-ark-invest-funds-onchain-595425f9</guid>
+      <pubDate>Tue, 25 Mar 2025 00:00:00 GMT</pubDate>
+      <description>The investment firm’s CEO aims to position Ark Invest at the forefront of asset tokenization.</description>
+      <dc:contributor>Brandon Christophe Porter</dc:contributor>
+    </item>
+    <item>
+      <title>Gotbit Founder Admits to Wire Fraud and Market Manipulation, Forfeits $23 Million</title>
+      <link>https://presence.news/articles/2025-03-23_gotbit-founder-admits-to-wire-fraud-and-market-manipulation-forfeits-23-million-860d2cb8/</link>
+      <guid isPermaLink="false">presence:articles/2025-03-20_gotbit-founder-admits-to-wire-fraud-and-market-manipulation-forfeits-23-million-860d2cb8</guid>
+      <pubDate>Sun, 23 Mar 2025 00:00:00 GMT</pubDate>
+      <description>Alex Andryunin, founder of Gotbit, has pleaded guilty to wire fraud and market manipulation.</description>
+      <dc:contributor>Brandon Christophe Porter</dc:contributor>
+    </item>
+    <item>
+      <title>XRP Rallies After Ripple CEO Says SEC Case Is Over</title>
+      <link>https://presence.news/articles/2025-03-22_xrp-rallies-after-ripple-ceo-says-sec-case-is-over-553ec913/</link>
+      <guid isPermaLink="false">presence:articles/2025-03-19_xrp-rallies-after-ripple-ceo-says-sec-case-is-over-553ec913</guid>
+      <pubDate>Sat, 22 Mar 2025 00:00:00 GMT</pubDate>
+      <description>Ripple CEO Brad Garlinghouse said the U.S. Securities and Exchange Commission (SEC) has decided to drop its appeal in the company’s long-running legal dispute, prompting XRP to rise. The case followed four years of legal battles.</description>
+      <dc:contributor>Brandon Christophe Porter</dc:contributor>
+    </item>
+    <item>
       <title>Recession Fears Send Crypto Lower</title>
-      <link>https://presence.news/articles/2025-03-15_recession-fears-send-crypto-lower-17637309/</link>
+      <link>https://presence.news/articles/2025-03-20_recession-fears-send-crypto-lower-17637309/</link>
       <guid isPermaLink="false">presence:articles/2025-03-15_recession-fears-send-crypto-lower-17637309</guid>
-      <pubDate>Sat, 15 Mar 2025 00:00:00 GMT</pubDate>
+      <pubDate>Thu, 20 Mar 2025 00:00:00 GMT</pubDate>
       <description>Weekly recap: Trump’s tariff threats put ETH under pressure</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
       <title>Aave Introduces Horizon to Bring Institutions Into DeFi</title>
-      <link>https://presence.news/articles/2025-03-13_aave-introduces-horizon-to-bring-institutions-into-defi-e86db453/</link>
+      <link>https://presence.news/articles/2025-03-19_aave-introduces-horizon-to-bring-institutions-into-defi-e86db453/</link>
       <guid isPermaLink="false">presence:articles/2025-03-13_aave-introduces-horizon-to-bring-institutions-into-defi-e86db453</guid>
-      <pubDate>Thu, 13 Mar 2025 00:00:00 GMT</pubDate>
+      <pubDate>Wed, 19 Mar 2025 00:00:00 GMT</pubDate>
       <description>The established DeFi protocol is expanding its focus on real-world assets with a new initiative.</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
       <title>Garantex Co-Founder Arrested in India</title>
-      <link>https://presence.news/articles/2025-03-12_garantex-co-founder-arrested-in-india-a94ada42/</link>
+      <link>https://presence.news/articles/2025-03-19_garantex-co-founder-arrested-in-india-a94ada42/</link>
       <guid isPermaLink="false">presence:articles/2025-03-12_garantex-co-founder-arrested-in-india-a94ada42</guid>
-      <pubDate>Wed, 12 Mar 2025 00:00:00 GMT</pubDate>
+      <pubDate>Wed, 19 Mar 2025 00:00:00 GMT</pubDate>
       <description>The arrest of the Lithuanian national follows the shutdown of the Garantex exchange by U.S. authorities last week.</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
-      <title>Foundation Capital, an Early Solana Backer, Raises $600 Million for New Fund</title>
-      <link>https://presence.news/articles/2025-03-05_foundation-capital-an-early-solana-backer-raises-600-million-for-new-fund-083f9c3c/</link>
-      <guid isPermaLink="false">presence:articles/2025-03-05_foundation-capital-an-early-solana-backer-raises-600-million-for-new-fund-083f9c3c</guid>
-      <pubDate>Wed, 05 Mar 2025 00:00:00 GMT</pubDate>
-      <description>Crypto venture firms are beginning to raise new funds as enthusiasm returns to the U.S. crypto startup scene.</description>
-      <dc:contributor>Brandon Christophe Porter</dc:contributor>
-    </item>
-    <item>
       <title>Trump Tariffs Push Crypto Prices into a Slump</title>
-      <link>https://presence.news/articles/2025-03-04_trump-tariffs-push-crypto-prices-into-a-slump-6333c634/</link>
+      <link>https://presence.news/articles/2025-03-09_trump-tariffs-push-crypto-prices-into-a-slump-6333c634/</link>
       <guid isPermaLink="false">presence:articles/2025-03-04_trump-tariffs-push-crypto-prices-into-a-slump-6333c634</guid>
-      <pubDate>Tue, 04 Mar 2025 00:00:00 GMT</pubDate>
+      <pubDate>Sun, 09 Mar 2025 00:00:00 GMT</pubDate>
       <description>Crypto investors are questioning whether the Trump Pump has run its course.</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
+      <title>Foundation Capital, an Early Solana Backer, Raises $600 Million for New Fund</title>
+      <link>https://presence.news/articles/2025-03-08_foundation-capital-an-early-solana-backer-raises-600-million-for-new-fund-083f9c3c/</link>
+      <guid isPermaLink="false">presence:articles/2025-03-05_foundation-capital-an-early-solana-backer-raises-600-million-for-new-fund-083f9c3c</guid>
+      <pubDate>Sat, 08 Mar 2025 00:00:00 GMT</pubDate>
+      <description>Crypto venture firms are beginning to raise new funds as enthusiasm returns to the U.S. crypto startup scene.</description>
+      <dc:contributor>Brandon Christophe Porter</dc:contributor>
+    </item>
+    <item>
       <title>SEC Ends Investigation into OpenSea</title>
-      <link>https://presence.news/articles/2025-02-22_sec-ends-investigation-into-opensea-b289d721/</link>
+      <link>https://presence.news/articles/2025-02-24_sec-ends-investigation-into-opensea-b289d721/</link>
       <guid isPermaLink="false">presence:articles/2025-02-22_sec-ends-investigation-into-opensea-b289d721</guid>
-      <pubDate>Sat, 22 Feb 2025 00:00:00 GMT</pubDate>
+      <pubDate>Mon, 24 Feb 2025 00:00:00 GMT</pubDate>
       <description>After issuing the NFT marketplace a Wells Notice last year, the SEC has ended its investigation.</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
       <title>Bybit Suffers $1.5 Billion Hack, Likely Crypto’s Largest Dollar-Denominated Theft</title>
-      <link>https://presence.news/articles/2025-02-21_bybit-suffers-1-5-billion-hack-likely-crypto-s-largest-dollar-denominated-theft-ddc72167/</link>
+      <link>https://presence.news/articles/2025-02-22_bybit-suffers-1-5-billion-hack-likely-crypto-s-largest-dollar-denominated-theft-ddc72167/</link>
       <guid isPermaLink="false">presence:articles/2025-02-21_bybit-suffers-1-5-billion-hack-likely-crypto-s-largest-dollar-denominated-theft-ddc72167</guid>
-      <pubDate>Fri, 21 Feb 2025 00:00:00 GMT</pubDate>
+      <pubDate>Sat, 22 Feb 2025 00:00:00 GMT</pubDate>
       <description>The attack is likely the largest dollar-denominated hack in crypto history.</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
       <title>Ethereum Falls 18% as Tariffs Trigger Mass Liquidations</title>
-      <link>https://presence.news/articles/2025-02-03_ethereum-falls-18-as-tariffs-trigger-mass-liquidations-7c218ba1/</link>
+      <link>https://presence.news/articles/2025-02-05_ethereum-falls-18-as-tariffs-trigger-mass-liquidations-7c218ba1/</link>
       <guid isPermaLink="false">presence:articles/2025-02-03_ethereum-falls-18-as-tariffs-trigger-mass-liquidations-7c218ba1</guid>
-      <pubDate>Mon, 03 Feb 2025 00:00:00 GMT</pubDate>
+      <pubDate>Wed, 05 Feb 2025 00:00:00 GMT</pubDate>
       <description>Some buyers suspect that a major player or fund was liquidated, setting off the price decline.</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
       <title>Trump Media Broadens Its Crypto Ambitions with Truth.Fi</title>
-      <link>https://presence.news/articles/2025-01-29_trump-media-broadens-its-crypto-ambitions-with-truth-fi-3a69a6ff/</link>
+      <link>https://presence.news/articles/2025-01-31_trump-media-broadens-its-crypto-ambitions-with-truth-fi-3a69a6ff/</link>
       <guid isPermaLink="false">presence:articles/2025-01-29_trump-media-broadens-its-crypto-ambitions-with-truth-fi-3a69a6ff</guid>
-      <pubDate>Wed, 29 Jan 2025 00:00:00 GMT</pubDate>
+      <pubDate>Fri, 31 Jan 2025 00:00:00 GMT</pubDate>
       <description>Trump Media &amp; Technology Group is entering financial services with a new fintech venture tied to cryptocurrency.</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
       <title>Backpack Exchange Acquires FTX EU</title>
-      <link>https://presence.news/articles/2025-01-07_backpack-exchange-acquires-ftx-eu-79373e8b/</link>
+      <link>https://presence.news/articles/2025-01-16_backpack-exchange-acquires-ftx-eu-79373e8b/</link>
       <guid isPermaLink="false">presence:articles/2025-01-07_backpack-exchange-acquires-ftx-eu-79373e8b</guid>
-      <pubDate>Tue, 07 Jan 2025 00:00:00 GMT</pubDate>
+      <pubDate>Thu, 16 Jan 2025 00:00:00 GMT</pubDate>
       <description>Former FTX and Alameda employees acquire the defunct exchange’s European arm.</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
       <title>Coinbase Says Justin Sun’s Role in wBTC Poses an “Unacceptable Risk”</title>
-      <link>https://presence.news/articles/2024-12-18_coinbase-says-justin-sun-s-role-in-wbtc-poses-an-unacceptable-risk-aa06d86c/</link>
+      <link>https://presence.news/articles/2024-12-28_coinbase-says-justin-sun-s-role-in-wbtc-poses-an-unacceptable-risk-aa06d86c/</link>
       <guid isPermaLink="false">presence:articles/2024-12-18_coinbase-says-justin-sun-s-role-in-wbtc-poses-an-unacceptable-risk-aa06d86c</guid>
-      <pubDate>Wed, 18 Dec 2024 00:00:00 GMT</pubDate>
+      <pubDate>Sat, 28 Dec 2024 00:00:00 GMT</pubDate>
       <description>Coinbase has responded forcefully to BiT Global’s lawsuit over the exchange’s decision to delist wBTC.</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
-      <title>Pudgy Penguins NFTs Climb in Value</title>
-      <link>https://presence.news/articles/2024-12-09_pudgy-penguins-nfts-climb-in-value-d4d7147d/</link>
-      <guid isPermaLink="false">presence:articles/2024-12-09_pudgy-penguins-nfts-climb-in-value-d4d7147d</guid>
-      <pubDate>Mon, 09 Dec 2024 00:00:00 GMT</pubDate>
-      <description>Pudgy Penguins briefly overtook Bored Ape Yacht Club NFTs by total market capitalization.</description>
-      <dc:contributor>Brandon Christophe Porter</dc:contributor>
-    </item>
-    <item>
       <title>'Hawk Tuah' Memecoin Sinks After Controversial Launch</title>
-      <link>https://presence.news/articles/2024-12-05_hawk-tuah-memecoin-sinks-after-controversial-launch-9a9ee0b6/</link>
+      <link>https://presence.news/articles/2024-12-15_hawk-tuah-memecoin-sinks-after-controversial-launch-9a9ee0b6/</link>
       <guid isPermaLink="false">presence:articles/2024-12-05_hawk-tuah-memecoin-sinks-after-controversial-launch-9a9ee0b6</guid>
-      <pubDate>Thu, 05 Dec 2024 00:00:00 GMT</pubDate>
+      <pubDate>Sun, 15 Dec 2024 00:00:00 GMT</pubDate>
       <description>Solana's latest highly anticipated memecoin suffered a disastrous debut.</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
+      <title>Pudgy Penguins NFTs Climb in Value</title>
+      <link>https://presence.news/articles/2024-12-12_pudgy-penguins-nfts-climb-in-value-d4d7147d/</link>
+      <guid isPermaLink="false">presence:articles/2024-12-09_pudgy-penguins-nfts-climb-in-value-d4d7147d</guid>
+      <pubDate>Thu, 12 Dec 2024 00:00:00 GMT</pubDate>
+      <description>Pudgy Penguins briefly overtook Bored Ape Yacht Club NFTs by total market capitalization.</description>
+      <dc:contributor>Brandon Christophe Porter</dc:contributor>
+    </item>
+    <item>
       <title>Cambodia Blocks Access to 16 Crypto Exchanges</title>
-      <link>https://presence.news/articles/2024-12-03_cambodia-blocks-access-to-16-crypto-exchanges-a81129a1/</link>
+      <link>https://presence.news/articles/2024-12-05_cambodia-blocks-access-to-16-crypto-exchanges-a81129a1/</link>
       <guid isPermaLink="false">presence:articles/2024-12-03_cambodia-blocks-access-to-16-crypto-exchanges-a81129a1</guid>
-      <pubDate>Tue, 03 Dec 2024 00:00:00 GMT</pubDate>
+      <pubDate>Thu, 05 Dec 2024 00:00:00 GMT</pubDate>
       <description>The restrictions affect Binance and Coinbase among other platforms.</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
       <title>SEC Engages with Solana ETF Applicants as Gensler Prepares to Depart</title>
-      <link>https://presence.news/articles/2024-11-21_sec-engages-with-solana-etf-applicants-as-gensler-prepares-to-depart-b5b42a44/</link>
+      <link>https://presence.news/articles/2024-11-27_sec-engages-with-solana-etf-applicants-as-gensler-prepares-to-depart-b5b42a44/</link>
       <guid isPermaLink="false">presence:articles/2024-11-21_sec-engages-with-solana-etf-applicants-as-gensler-prepares-to-depart-b5b42a44</guid>
-      <pubDate>Thu, 21 Nov 2024 00:00:00 GMT</pubDate>
+      <pubDate>Wed, 27 Nov 2024 00:00:00 GMT</pubDate>
       <description>As Gary Gensler prepares to leave office, the U.S. Securities and Exchange Commission (SEC) is engaging with issuers seeking to launch spot Solana ETFs.</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
-      <title>States and DeFi Group Sue SEC Over Crypto Oversight</title>
-      <link>https://presence.news/articles/2024-11-15_states-and-defi-group-sue-sec-over-crypto-oversight-fe54ec4f/</link>
-      <guid isPermaLink="false">presence:articles/2024-11-15_states-and-defi-group-sue-sec-over-crypto-oversight-fe54ec4f</guid>
-      <pubDate>Fri, 15 Nov 2024 00:00:00 GMT</pubDate>
-      <description>A new lawsuit challenges the SEC’s approach to crypto under Chair Gary Gensler.</description>
-      <dc:contributor>Brandon Christophe Porter</dc:contributor>
-    </item>
-    <item>
       <title>Trump Selects Former SEC Chair Jay Clayton for SDNY Attorney Role</title>
-      <link>https://presence.news/articles/2024-11-15_trump-selects-former-sec-chair-jay-clayton-for-sdny-attorney-role-f9f3ae9f/</link>
+      <link>https://presence.news/articles/2024-11-22_trump-selects-former-sec-chair-jay-clayton-for-sdny-attorney-role-f9f3ae9f/</link>
       <guid isPermaLink="false">presence:articles/2024-11-15_trump-selects-former-sec-chair-jay-clayton-for-sdny-attorney-role-f9f3ae9f</guid>
-      <pubDate>Fri, 15 Nov 2024 00:00:00 GMT</pubDate>
+      <pubDate>Fri, 22 Nov 2024 00:00:00 GMT</pubDate>
       <description>President-elect Donald Trump has announced plans to nominate Jay Clayton to lead the influential U.S. Attorney’s Office for the Southern District of New York.</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
+      <title>States and DeFi Group Sue SEC Over Crypto Oversight</title>
+      <link>https://presence.news/articles/2024-11-20_states-and-defi-group-sue-sec-over-crypto-oversight-fe54ec4f/</link>
+      <guid isPermaLink="false">presence:articles/2024-11-15_states-and-defi-group-sue-sec-over-crypto-oversight-fe54ec4f</guid>
+      <pubDate>Wed, 20 Nov 2024 00:00:00 GMT</pubDate>
+      <description>A new lawsuit challenges the SEC’s approach to crypto under Chair Gary Gensler.</description>
+      <dc:contributor>Brandon Christophe Porter</dc:contributor>
+    </item>
+    <item>
       <title>Bitcoin Rises Above $90K as Crypto Market Cap Reaches $3.18T</title>
-      <link>https://presence.news/articles/2024-11-13_bitcoin-rises-above-90k-as-crypto-market-cap-reaches-3-18t-58743637/</link>
+      <link>https://presence.news/articles/2024-11-19_bitcoin-rises-above-90k-as-crypto-market-cap-reaches-3-18t-58743637/</link>
       <guid isPermaLink="false">presence:articles/2024-11-13_bitcoin-rises-above-90k-as-crypto-market-cap-reaches-3-18t-58743637</guid>
-      <pubDate>Wed, 13 Nov 2024 00:00:00 GMT</pubDate>
+      <pubDate>Tue, 19 Nov 2024 00:00:00 GMT</pubDate>
       <description>Bitcoin has climbed above $90,000, reaching $91,500, amid strong ETF inflows, optimism after Donald Trump’s election victory and an easing cycle that are supporting its momentum.</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
       <title>Trump’s Election Win Fuels a Broad Crypto Rally</title>
-      <link>https://presence.news/articles/2024-11-08_trump-s-election-win-fuels-a-broad-crypto-rally-2a11d2d0/</link>
+      <link>https://presence.news/articles/2024-11-13_trump-s-election-win-fuels-a-broad-crypto-rally-2a11d2d0/</link>
       <guid isPermaLink="false">presence:articles/2024-11-08_trump-s-election-win-fuels-a-broad-crypto-rally-2a11d2d0</guid>
-      <pubDate>Fri, 08 Nov 2024 00:00:00 GMT</pubDate>
+      <pubDate>Wed, 13 Nov 2024 00:00:00 GMT</pubDate>
       <description>Weekly Recap: Bitcoin reaches new all-time highs as Coinbase stages a sharp rebound.</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
       <title>Create Your Own AI Agent</title>
-      <link>https://presence.news/articles/2024-10-28_create-your-own-ai-agent-30eb6c30/</link>
+      <link>https://presence.news/articles/2024-11-03_create-your-own-ai-agent-30eb6c30/</link>
       <guid isPermaLink="false">presence:articles/2024-10-28_create-your-own-ai-agent-30eb6c30</guid>
-      <pubDate>Mon, 28 Oct 2024 00:00:00 GMT</pubDate>
+      <pubDate>Sun, 03 Nov 2024 00:00:00 GMT</pubDate>
       <description>Explore how Virtuals Protocol on Base brings tokenized AI agents to crypto through new revenue models and interactive gaming applications.</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
       <title>FBI Arrests Suspect Accused of Posting Fake SEC Bitcoin ETF Approval</title>
-      <link>https://presence.news/articles/2024-10-17_fbi-arrests-suspect-accused-of-posting-fake-sec-bitcoin-etf-approval-3b18fba4/</link>
+      <link>https://presence.news/articles/2024-10-27_fbi-arrests-suspect-accused-of-posting-fake-sec-bitcoin-etf-approval-3b18fba4/</link>
       <guid isPermaLink="false">presence:articles/2024-10-17_fbi-arrests-suspect-accused-of-posting-fake-sec-bitcoin-etf-approval-3b18fba4</guid>
-      <pubDate>Thu, 17 Oct 2024 00:00:00 GMT</pubDate>
+      <pubDate>Sun, 27 Oct 2024 00:00:00 GMT</pubDate>
       <description>The FBI has arrested a suspect in a major crypto market manipulation case this year.</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
       <title>Sui Says $400M Token Sale Was Not Made by Foundation or Investors</title>
-      <link>https://presence.news/articles/2024-10-15_sui-says-400m-token-sale-was-not-made-by-foundation-or-investors-345843df/</link>
+      <link>https://presence.news/articles/2024-10-23_sui-says-400m-token-sale-was-not-made-by-foundation-or-investors-345843df/</link>
       <guid isPermaLink="false">presence:articles/2024-10-15_sui-says-400m-token-sale-was-not-made-by-foundation-or-investors-345843df</guid>
-      <pubDate>Tue, 15 Oct 2024 00:00:00 GMT</pubDate>
+      <pubDate>Wed, 23 Oct 2024 00:00:00 GMT</pubDate>
       <description>Sui suggested that an “infrastructure partner” was likely responsible for a sale that drew attention on Crypto Twitter.</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
-      <title>SWIFT to Test Digital Asset Transactions in 2025</title>
-      <link>https://presence.news/articles/2024-10-03_swift-to-test-digital-asset-transactions-in-2025-d4fcbe8d/</link>
-      <guid isPermaLink="false">presence:articles/2024-10-03_swift-to-test-digital-asset-transactions-in-2025-d4fcbe8d</guid>
-      <pubDate>Thu, 03 Oct 2024 00:00:00 GMT</pubDate>
-      <description>The major banking communications network is preparing to support digital assets.</description>
-      <dc:contributor>Brandon Christophe Porter</dc:contributor>
-    </item>
-    <item>
       <title>Kraken to Delist Monero in Europe Amid Regulatory Pressure</title>
-      <link>https://presence.news/articles/2024-10-02_kraken-to-delist-monero-in-europe-amid-regulatory-pressure-dea4ebd6/</link>
+      <link>https://presence.news/articles/2024-10-09_kraken-to-delist-monero-in-europe-amid-regulatory-pressure-dea4ebd6/</link>
       <guid isPermaLink="false">presence:articles/2024-10-02_kraken-to-delist-monero-in-europe-amid-regulatory-pressure-dea4ebd6</guid>
-      <pubDate>Wed, 02 Oct 2024 00:00:00 GMT</pubDate>
+      <pubDate>Wed, 09 Oct 2024 00:00:00 GMT</pubDate>
       <description>XMR trading and deposits will stop at the end of October.</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
-      <title>Guggenheim Tokenizes $20M in Commercial Paper on Ethereum</title>
-      <link>https://presence.news/articles/2024-09-26_guggenheim-tokenizes-20m-in-commercial-paper-on-ethereum-fede0642/</link>
-      <guid isPermaLink="false">presence:articles/2024-09-26_guggenheim-tokenizes-20m-in-commercial-paper-on-ethereum-fede0642</guid>
-      <pubDate>Thu, 26 Sep 2024 00:00:00 GMT</pubDate>
-      <description>The experiment is the latest move by an investment firm to adopt Ethereum for tokenization.</description>
+      <title>SWIFT to Test Digital Asset Transactions in 2025</title>
+      <link>https://presence.news/articles/2024-10-07_swift-to-test-digital-asset-transactions-in-2025-d4fcbe8d/</link>
+      <guid isPermaLink="false">presence:articles/2024-10-03_swift-to-test-digital-asset-transactions-in-2025-d4fcbe8d</guid>
+      <pubDate>Mon, 07 Oct 2024 00:00:00 GMT</pubDate>
+      <description>The major banking communications network is preparing to support digital assets.</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
       <title>Visa to Launch Tokenized Asset Platform for Banks</title>
-      <link>https://presence.news/articles/2024-09-25_visa-to-launch-tokenized-asset-platform-for-banks-3f01fb63/</link>
+      <link>https://presence.news/articles/2024-10-04_visa-to-launch-tokenized-asset-platform-for-banks-3f01fb63/</link>
       <guid isPermaLink="false">presence:articles/2024-09-25_visa-to-launch-tokenized-asset-platform-for-banks-3f01fb63</guid>
-      <pubDate>Wed, 25 Sep 2024 00:00:00 GMT</pubDate>
+      <pubDate>Fri, 04 Oct 2024 00:00:00 GMT</pubDate>
       <description>Visa’s Tokenized Asset Platform will enable banks to issue fiat-backed tokens using smart contracts.</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
+      <title>Guggenheim Tokenizes $20M in Commercial Paper on Ethereum</title>
+      <link>https://presence.news/articles/2024-10-01_guggenheim-tokenizes-20m-in-commercial-paper-on-ethereum-fede0642/</link>
+      <guid isPermaLink="false">presence:articles/2024-09-26_guggenheim-tokenizes-20m-in-commercial-paper-on-ethereum-fede0642</guid>
+      <pubDate>Tue, 01 Oct 2024 00:00:00 GMT</pubDate>
+      <description>The experiment is the latest move by an investment firm to adopt Ethereum for tokenization.</description>
+      <dc:contributor>Brandon Christophe Porter</dc:contributor>
+    </item>
+    <item>
       <title>Judge Dismisses Consensys’ Lawsuit Against the SEC</title>
-      <link>https://presence.news/articles/2024-09-20_judge-dismisses-consensys-lawsuit-against-the-sec-7292ccae/</link>
+      <link>https://presence.news/articles/2024-09-28_judge-dismisses-consensys-lawsuit-against-the-sec-7292ccae/</link>
       <guid isPermaLink="false">presence:articles/2024-09-20_judge-dismisses-consensys-lawsuit-against-the-sec-7292ccae</guid>
-      <pubDate>Fri, 20 Sep 2024 00:00:00 GMT</pubDate>
+      <pubDate>Sat, 28 Sep 2024 00:00:00 GMT</pubDate>
       <description>Consensys had sought regulatory clarity on the security status of ETH and the offerings in its MetaMask wallet.</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
-      <title>Lawmakers Challenge SEC’s “Politicized” Crypto Regulation at Hearing</title>
-      <link>https://presence.news/articles/2024-09-18_lawmakers-challenge-sec-s-politicized-crypto-regulation-at-hearing-dd5d0296/</link>
-      <guid isPermaLink="false">presence:articles/2024-09-18_lawmakers-challenge-sec-s-politicized-crypto-regulation-at-hearing-dd5d0296</guid>
-      <pubDate>Wed, 18 Sep 2024 00:00:00 GMT</pubDate>
-      <description>The SEC came under renewed congressional scrutiny over its approach to regulating the crypto industry.</description>
-      <dc:contributor>Brandon Christophe Porter</dc:contributor>
-    </item>
-    <item>
       <title>Revolut Reportedly Plans to Launch a Stablecoin</title>
-      <link>https://presence.news/articles/2024-09-18_revolut-reportedly-plans-to-launch-a-stablecoin-1d1956cf/</link>
+      <link>https://presence.news/articles/2024-09-22_revolut-reportedly-plans-to-launch-a-stablecoin-1d1956cf/</link>
       <guid isPermaLink="false">presence:articles/2024-09-18_revolut-reportedly-plans-to-launch-a-stablecoin-1d1956cf</guid>
-      <pubDate>Wed, 18 Sep 2024 00:00:00 GMT</pubDate>
+      <pubDate>Sun, 22 Sep 2024 00:00:00 GMT</pubDate>
       <description>The London-based fintech is reportedly preparing to expand its crypto business.</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
+      <title>Lawmakers Challenge SEC’s “Politicized” Crypto Regulation at Hearing</title>
+      <link>https://presence.news/articles/2024-09-21_lawmakers-challenge-sec-s-politicized-crypto-regulation-at-hearing-dd5d0296/</link>
+      <guid isPermaLink="false">presence:articles/2024-09-18_lawmakers-challenge-sec-s-politicized-crypto-regulation-at-hearing-dd5d0296</guid>
+      <pubDate>Sat, 21 Sep 2024 00:00:00 GMT</pubDate>
+      <description>The SEC came under renewed congressional scrutiny over its approach to regulating the crypto industry.</description>
+      <dc:contributor>Brandon Christophe Porter</dc:contributor>
+    </item>
+    <item>
       <title>Judge Rules CFTC Cannot Block Election Event Contracts</title>
-      <link>https://presence.news/articles/2024-09-12_judge-rules-cftc-cannot-block-election-event-contracts-1c35c7cd/</link>
+      <link>https://presence.news/articles/2024-09-14_judge-rules-cftc-cannot-block-election-event-contracts-1c35c7cd/</link>
       <guid isPermaLink="false">presence:articles/2024-09-12_judge-rules-cftc-cannot-block-election-event-contracts-1c35c7cd</guid>
-      <pubDate>Thu, 12 Sep 2024 00:00:00 GMT</pubDate>
+      <pubDate>Sat, 14 Sep 2024 00:00:00 GMT</pubDate>
       <description>The CFTC’s effort to regulate prediction markets such as Polymarket is facing a legal setback.</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
-      <title>Bitcoin ETFs Record Their Longest Run of Net Outflows</title>
-      <link>https://presence.news/articles/2024-09-09_bitcoin-etfs-record-their-longest-run-of-net-outflows-b7ce408b/</link>
-      <guid isPermaLink="false">presence:articles/2024-09-09_bitcoin-etfs-record-their-longest-run-of-net-outflows-b7ce408b</guid>
-      <pubDate>Mon, 09 Sep 2024 00:00:00 GMT</pubDate>
-      <description>US-listed spot BTC ETFs saw $1.2 billion in outflows last week.</description>
-      <dc:contributor>Brandon Christophe Porter</dc:contributor>
-    </item>
-    <item>
       <title>Markets Waver After Latest U.S. Jobs Report</title>
-      <link>https://presence.news/articles/2024-09-06_markets-waver-after-latest-u-s-jobs-report-9195b9d9/</link>
+      <link>https://presence.news/articles/2024-09-14_markets-waver-after-latest-u-s-jobs-report-9195b9d9/</link>
       <guid isPermaLink="false">presence:articles/2024-09-06_markets-waver-after-latest-u-s-jobs-report-9195b9d9</guid>
-      <pubDate>Fri, 06 Sep 2024 00:00:00 GMT</pubDate>
+      <pubDate>Sat, 14 Sep 2024 00:00:00 GMT</pubDate>
       <description>Wall Street remains uneasy about the latest employment figures, even as the unemployment rate edged lower.</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
+      <title>Bitcoin ETFs Record Their Longest Run of Net Outflows</title>
+      <link>https://presence.news/articles/2024-09-11_bitcoin-etfs-record-their-longest-run-of-net-outflows-b7ce408b/</link>
+      <guid isPermaLink="false">presence:articles/2024-09-09_bitcoin-etfs-record-their-longest-run-of-net-outflows-b7ce408b</guid>
+      <pubDate>Wed, 11 Sep 2024 00:00:00 GMT</pubDate>
+      <description>US-listed spot BTC ETFs saw $1.2 billion in outflows last week.</description>
+      <dc:contributor>Brandon Christophe Porter</dc:contributor>
+    </item>
+    <item>
       <title>Donald Trump Promotes Sons’ ‘Digital Real Estate’ Project</title>
-      <link>https://presence.news/articles/2024-08-22_donald-trump-promotes-sons-digital-real-estate-project-a569de91/</link>
+      <link>https://presence.news/articles/2024-08-25_donald-trump-promotes-sons-digital-real-estate-project-a569de91/</link>
       <guid isPermaLink="false">presence:articles/2024-08-22_donald-trump-promotes-sons-digital-real-estate-project-a569de91</guid>
-      <pubDate>Thu, 22 Aug 2024 00:00:00 GMT</pubDate>
+      <pubDate>Sun, 25 Aug 2024 00:00:00 GMT</pubDate>
       <description>Trump is seeking to direct his Truth Social followers to his sons’ crypto project, “The DeFiant Ones.”</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
       <title>SEC Clears Leveraged MicroStrategy ETF</title>
-      <link>https://presence.news/articles/2024-08-15_sec-clears-leveraged-microstrategy-etf-ed9e36a9/</link>
+      <link>https://presence.news/articles/2024-08-17_sec-clears-leveraged-microstrategy-etf-ed9e36a9/</link>
       <guid isPermaLink="false">presence:articles/2024-08-15_sec-clears-leveraged-microstrategy-etf-ed9e36a9</guid>
-      <pubDate>Thu, 15 Aug 2024 00:00:00 GMT</pubDate>
+      <pubDate>Sat, 17 Aug 2024 00:00:00 GMT</pubDate>
       <description>MSTX aims to provide investors with 175% of MSTR’s daily returns through leverage.</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
       <title>Crypto Markets Recover After a Brutal Start to the Week</title>
-      <link>https://presence.news/articles/2024-08-06_crypto-markets-recover-after-a-brutal-start-to-the-week-3c950d16/</link>
+      <link>https://presence.news/articles/2024-08-16_crypto-markets-recover-after-a-brutal-start-to-the-week-3c950d16/</link>
       <guid isPermaLink="false">presence:articles/2024-08-06_crypto-markets-recover-after-a-brutal-start-to-the-week-3c950d16</guid>
-      <pubDate>Tue, 06 Aug 2024 00:00:00 GMT</pubDate>
+      <pubDate>Fri, 16 Aug 2024 00:00:00 GMT</pubDate>
       <description>Global markets rebounded on Tuesday, though bulls may have reason to remain cautious.</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
       <title>Five Reasons to Hold On to Your Crypto</title>
-      <link>https://presence.news/articles/2024-08-06_five-reasons-to-hold-on-to-your-crypto-aa59a8d1/</link>
+      <link>https://presence.news/articles/2024-08-14_five-reasons-to-hold-on-to-your-crypto-aa59a8d1/</link>
       <guid isPermaLink="false">presence:articles/2024-08-06_five-reasons-to-hold-on-to-your-crypto-aa59a8d1</guid>
-      <pubDate>Tue, 06 Aug 2024 00:00:00 GMT</pubDate>
+      <pubDate>Wed, 14 Aug 2024 00:00:00 GMT</pubDate>
       <description>Despite the recent downturn, there are still several reasons investors may remain optimistic about their crypto holdings.</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
+      <title>Three NFTs I Love for Under $100</title>
+      <link>https://presence.news/articles/2024-08-08_three-nfts-i-love-for-under-100-9ddd010b/</link>
+      <guid isPermaLink="false">presence:articles/2024-07-30_three-nfts-i-love-for-under-100-9ddd010b</guid>
+      <pubDate>Thu, 08 Aug 2024 00:00:00 GMT</pubDate>
+      <description>The NFT bear market has brought some compelling digital collectibles within reach.</description>
+      <dc:contributor>Brandon Christophe Porter</dc:contributor>
+    </item>
+    <item>
       <title>Solana Memecoins Slide in a Broader Crypto Sell-Off</title>
-      <link>https://presence.news/articles/2024-08-05_solana-memecoins-slide-in-a-broader-crypto-sell-off-ebc9dbfb/</link>
+      <link>https://presence.news/articles/2024-08-07_solana-memecoins-slide-in-a-broader-crypto-sell-off-ebc9dbfb/</link>
       <guid isPermaLink="false">presence:articles/2024-08-05_solana-memecoins-slide-in-a-broader-crypto-sell-off-ebc9dbfb</guid>
-      <pubDate>Mon, 05 Aug 2024 00:00:00 GMT</pubDate>
+      <pubDate>Wed, 07 Aug 2024 00:00:00 GMT</pubDate>
       <description>Solana’s leading memecoin sector is facing a sharp downturn.</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
       <title>Weak U.S. Jobs Data Rattles Markets</title>
-      <link>https://presence.news/articles/2024-08-02_weak-u-s-jobs-data-rattles-markets-37e08c2d/</link>
+      <link>https://presence.news/articles/2024-08-05_weak-u-s-jobs-data-rattles-markets-37e08c2d/</link>
       <guid isPermaLink="false">presence:articles/2024-08-02_weak-u-s-jobs-data-rattles-markets-37e08c2d</guid>
-      <pubDate>Fri, 02 Aug 2024 00:00:00 GMT</pubDate>
+      <pubDate>Mon, 05 Aug 2024 00:00:00 GMT</pubDate>
       <description>Volatility has returned.</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
-      <title>Three NFTs I Love for Under $100</title>
-      <link>https://presence.news/articles/2024-07-30_three-nfts-i-love-for-under-100-9ddd010b/</link>
-      <guid isPermaLink="false">presence:articles/2024-07-30_three-nfts-i-love-for-under-100-9ddd010b</guid>
-      <pubDate>Tue, 30 Jul 2024 00:00:00 GMT</pubDate>
-      <description>The NFT bear market has brought some compelling digital collectibles within reach.</description>
-      <dc:contributor>Brandon Christophe Porter</dc:contributor>
-    </item>
-    <item>
-      <title>Coinbase Reportedly Plans Tokenized Money-Market Fund</title>
-      <link>https://presence.news/articles/2024-07-24_coinbase-reportedly-plans-tokenized-money-market-fund-30e4104b/</link>
-      <guid isPermaLink="false">presence:articles/2024-07-24_coinbase-reportedly-plans-tokenized-money-market-fund-30e4104b</guid>
-      <pubDate>Wed, 24 Jul 2024 00:00:00 GMT</pubDate>
-      <description>The exchange is preparing to enter a fast-growing sector.</description>
-      <dc:contributor>Brandon Christophe Porter</dc:contributor>
-    </item>
-    <item>
       <title>dYdX Perpetuals Exchange Reportedly on the Block</title>
-      <link>https://presence.news/articles/2024-07-23_dydx-perpetuals-exchange-reportedly-on-the-block-7d2531d6/</link>
+      <link>https://presence.news/articles/2024-07-30_dydx-perpetuals-exchange-reportedly-on-the-block-7d2531d6/</link>
       <guid isPermaLink="false">presence:articles/2024-07-23_dydx-perpetuals-exchange-reportedly-on-the-block-7d2531d6</guid>
-      <pubDate>Tue, 23 Jul 2024 00:00:00 GMT</pubDate>
+      <pubDate>Tue, 30 Jul 2024 00:00:00 GMT</pubDate>
       <description>Reports of acquisition talks surfaced on a busy day for dYdX, just as its front end was compromised.</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
+      <title>Coinbase Reportedly Plans Tokenized Money-Market Fund</title>
+      <link>https://presence.news/articles/2024-07-27_coinbase-reportedly-plans-tokenized-money-market-fund-30e4104b/</link>
+      <guid isPermaLink="false">presence:articles/2024-07-24_coinbase-reportedly-plans-tokenized-money-market-fund-30e4104b</guid>
+      <pubDate>Sat, 27 Jul 2024 00:00:00 GMT</pubDate>
+      <description>The exchange is preparing to enter a fast-growing sector.</description>
+      <dc:contributor>Brandon Christophe Porter</dc:contributor>
+    </item>
+    <item>
       <title>CrowdStrike Update Triggers Widespread IT Disruptions</title>
-      <link>https://presence.news/articles/2024-07-19_crowdstrike-update-triggers-widespread-it-disruptions-ca0160fe/</link>
+      <link>https://presence.news/articles/2024-07-24_crowdstrike-update-triggers-widespread-it-disruptions-ca0160fe/</link>
       <guid isPermaLink="false">presence:articles/2024-07-19_crowdstrike-update-triggers-widespread-it-disruptions-ca0160fe</guid>
-      <pubDate>Fri, 19 Jul 2024 00:00:00 GMT</pubDate>
+      <pubDate>Wed, 24 Jul 2024 00:00:00 GMT</pubDate>
       <description>A software update from CrowdStrike caused widespread disruption across industries worldwide.</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
-      <title>BlockFi Begins Creditor Repayments This Month</title>
-      <link>https://presence.news/articles/2024-07-18_blockfi-begins-creditor-repayments-this-month-11fca9bf/</link>
-      <guid isPermaLink="false">presence:articles/2024-07-18_blockfi-begins-creditor-repayments-this-month-11fca9bf</guid>
-      <pubDate>Thu, 18 Jul 2024 00:00:00 GMT</pubDate>
-      <description>Eligible U.S. clients will start receiving distributions through Coinbase in July.</description>
-      <dc:contributor>Brandon Christophe Porter</dc:contributor>
-    </item>
-    <item>
-      <title>BlackRock Sets AUM Record as CEO Endorses Bitcoin</title>
-      <link>https://presence.news/articles/2024-07-15_blackrock-sets-aum-record-as-ceo-endorses-bitcoin-27e5d38a/</link>
-      <guid isPermaLink="false">presence:articles/2024-07-15_blackrock-sets-aum-record-as-ceo-endorses-bitcoin-27e5d38a</guid>
-      <pubDate>Mon, 15 Jul 2024 00:00:00 GMT</pubDate>
-      <description>BlackRock’s assets under management (AUM) reached a record $10.65 trillion in the second quarter.</description>
-      <dc:contributor>Brandon Christophe Porter</dc:contributor>
-    </item>
-    <item>
       <title>Trump Reaffirms Support for Bitcoin</title>
-      <link>https://presence.news/articles/2024-07-13_trump-reaffirms-support-for-bitcoin-89df9a3b/</link>
+      <link>https://presence.news/articles/2024-07-21_trump-reaffirms-support-for-bitcoin-89df9a3b/</link>
       <guid isPermaLink="false">presence:articles/2024-07-13_trump-reaffirms-support-for-bitcoin-89df9a3b</guid>
-      <pubDate>Sat, 13 Jul 2024 00:00:00 GMT</pubDate>
+      <pubDate>Sun, 21 Jul 2024 00:00:00 GMT</pubDate>
       <description>Weekly roundup: GOP adopts crypto-friendly positions, Germany completes Bitcoin sales</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
-      <title>MakerDAO’s $1 Billion Tokenized Treasury Plan Draws Strong Interest</title>
-      <link>https://presence.news/articles/2024-07-12_makerdao-s-1-billion-tokenized-treasury-plan-draws-strong-interest-80c45aa1/</link>
-      <guid isPermaLink="false">presence:articles/2024-07-12_makerdao-s-1-billion-tokenized-treasury-plan-draws-strong-interest-80c45aa1</guid>
-      <pubDate>Fri, 12 Jul 2024 00:00:00 GMT</pubDate>
-      <description>The $1 billion initiative could reshape the protocol’s reserve strategy.</description>
+      <title>BlackRock Sets AUM Record as CEO Endorses Bitcoin</title>
+      <link>https://presence.news/articles/2024-07-20_blackrock-sets-aum-record-as-ceo-endorses-bitcoin-27e5d38a/</link>
+      <guid isPermaLink="false">presence:articles/2024-07-15_blackrock-sets-aum-record-as-ceo-endorses-bitcoin-27e5d38a</guid>
+      <pubDate>Sat, 20 Jul 2024 00:00:00 GMT</pubDate>
+      <description>BlackRock’s assets under management (AUM) reached a record $10.65 trillion in the second quarter.</description>
+      <dc:contributor>Brandon Christophe Porter</dc:contributor>
+    </item>
+    <item>
+      <title>BlockFi Begins Creditor Repayments This Month</title>
+      <link>https://presence.news/articles/2024-07-20_blockfi-begins-creditor-repayments-this-month-11fca9bf/</link>
+      <guid isPermaLink="false">presence:articles/2024-07-18_blockfi-begins-creditor-repayments-this-month-11fca9bf</guid>
+      <pubDate>Sat, 20 Jul 2024 00:00:00 GMT</pubDate>
+      <description>Eligible U.S. clients will start receiving distributions through Coinbase in July.</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
       <title>SEC Ends Investigation Into Paxos Over BUSD</title>
-      <link>https://presence.news/articles/2024-07-11_sec-ends-investigation-into-paxos-over-busd-2594ecc0/</link>
+      <link>https://presence.news/articles/2024-07-20_sec-ends-investigation-into-paxos-over-busd-2594ecc0/</link>
       <guid isPermaLink="false">presence:articles/2024-07-11_sec-ends-investigation-into-paxos-over-busd-2594ecc0</guid>
-      <pubDate>Thu, 11 Jul 2024 00:00:00 GMT</pubDate>
+      <pubDate>Sat, 20 Jul 2024 00:00:00 GMT</pubDate>
       <description>Paxos is not expected to face charges over its Binance stablecoin, but the broader matter remains unresolved.</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
-      <title>Prediction Markets’ Liquidity Challenge</title>
-      <link>https://presence.news/articles/2024-07-09_prediction-markets-liquidity-challenge-93b5ffc7/</link>
-      <guid isPermaLink="false">presence:articles/2024-07-09_prediction-markets-liquidity-challenge-93b5ffc7</guid>
-      <pubDate>Tue, 09 Jul 2024 00:00:00 GMT</pubDate>
-      <description>Polymarket users are betting on the next U.S. president—but can the platform become a broader market for truth?</description>
-      <dc:contributor>Brandon Christophe Porter</dc:contributor>
-    </item>
-    <item>
       <title>Crypto Flows Suggest Institutions Are Still Buying</title>
-      <link>https://presence.news/articles/2024-07-08_crypto-flows-suggest-institutions-are-still-buying-f2402395/</link>
+      <link>https://presence.news/articles/2024-07-13_crypto-flows-suggest-institutions-are-still-buying-f2402395/</link>
       <guid isPermaLink="false">presence:articles/2024-07-08_crypto-flows-suggest-institutions-are-still-buying-f2402395</guid>
-      <pubDate>Mon, 08 Jul 2024 00:00:00 GMT</pubDate>
+      <pubDate>Sat, 13 Jul 2024 00:00:00 GMT</pubDate>
       <description>Despite market anxiety, crypto investment products recorded $441 million in inflows last week.</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
+      <title>MakerDAO’s $1 Billion Tokenized Treasury Plan Draws Strong Interest</title>
+      <link>https://presence.news/articles/2024-07-13_makerdao-s-1-billion-tokenized-treasury-plan-draws-strong-interest-80c45aa1/</link>
+      <guid isPermaLink="false">presence:articles/2024-07-12_makerdao-s-1-billion-tokenized-treasury-plan-draws-strong-interest-80c45aa1</guid>
+      <pubDate>Sat, 13 Jul 2024 00:00:00 GMT</pubDate>
+      <description>The $1 billion initiative could reshape the protocol’s reserve strategy.</description>
+      <dc:contributor>Brandon Christophe Porter</dc:contributor>
+    </item>
+    <item>
+      <title>Prediction Markets’ Liquidity Challenge</title>
+      <link>https://presence.news/articles/2024-07-12_prediction-markets-liquidity-challenge-93b5ffc7/</link>
+      <guid isPermaLink="false">presence:articles/2024-07-09_prediction-markets-liquidity-challenge-93b5ffc7</guid>
+      <pubDate>Fri, 12 Jul 2024 00:00:00 GMT</pubDate>
+      <description>Polymarket users are betting on the next U.S. president—but can the platform become a broader market for truth?</description>
+      <dc:contributor>Brandon Christophe Porter</dc:contributor>
+    </item>
+    <item>
       <title>Animoca Brands Reportedly Weighs Overseas IPO</title>
-      <link>https://presence.news/articles/2024-06-26_animoca-brands-reportedly-weighs-overseas-ipo-f67b53ca/</link>
+      <link>https://presence.news/articles/2024-07-06_animoca-brands-reportedly-weighs-overseas-ipo-f67b53ca/</link>
       <guid isPermaLink="false">presence:articles/2024-06-26_animoca-brands-reportedly-weighs-overseas-ipo-f67b53ca</guid>
-      <pubDate>Wed, 26 Jun 2024 00:00:00 GMT</pubDate>
+      <pubDate>Sat, 06 Jul 2024 00:00:00 GMT</pubDate>
       <description>The game developer could go public as early as 2025, potentially in Hong Kong or the Middle East.</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
       <title>Tether Debuts a Gold-Backed Stablecoin</title>
-      <link>https://presence.news/articles/2024-06-17_tether-debuts-a-gold-backed-stablecoin-df060a51/</link>
+      <link>https://presence.news/articles/2024-06-26_tether-debuts-a-gold-backed-stablecoin-df060a51/</link>
       <guid isPermaLink="false">presence:articles/2024-06-17_tether-debuts-a-gold-backed-stablecoin-df060a51</guid>
-      <pubDate>Mon, 17 Jun 2024 00:00:00 GMT</pubDate>
+      <pubDate>Wed, 26 Jun 2024 00:00:00 GMT</pubDate>
       <description>The issuer of USDT has introduced a stablecoin backed by gold.</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
       <title>Arbitrum DAO Approves $215M Gaming Fund</title>
-      <link>https://presence.news/articles/2024-06-10_arbitrum-dao-approves-215m-gaming-fund-5a1a35d3/</link>
+      <link>https://presence.news/articles/2024-06-18_arbitrum-dao-approves-215m-gaming-fund-5a1a35d3/</link>
       <guid isPermaLink="false">presence:articles/2024-06-10_arbitrum-dao-approves-215m-gaming-fund-5a1a35d3</guid>
-      <pubDate>Mon, 10 Jun 2024 00:00:00 GMT</pubDate>
+      <pubDate>Tue, 18 Jun 2024 00:00:00 GMT</pubDate>
       <description>The DAO will commit 225 million ARB to gaming projects on Arbitrum over three years.</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
       <title>Markets Focus on Interest Rates</title>
-      <link>https://presence.news/articles/2024-06-08_markets-focus-on-interest-rates-8c3e8601/</link>
+      <link>https://presence.news/articles/2024-06-16_markets-focus-on-interest-rates-8c3e8601/</link>
       <guid isPermaLink="false">presence:articles/2024-06-08_markets-focus-on-interest-rates-8c3e8601</guid>
-      <pubDate>Sat, 08 Jun 2024 00:00:00 GMT</pubDate>
+      <pubDate>Sun, 16 Jun 2024 00:00:00 GMT</pubDate>
       <description>As central banks around the world begin cutting rates, attention is turning to the United States.</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
       <title>Bitcoin at a Critical Turning Point</title>
-      <link>https://presence.news/articles/2024-06-03_bitcoin-at-a-critical-turning-point-518a599a/</link>
+      <link>https://presence.news/articles/2024-06-08_bitcoin-at-a-critical-turning-point-518a599a/</link>
       <guid isPermaLink="false">presence:articles/2024-06-03_bitcoin-at-a-critical-turning-point-518a599a</guid>
-      <pubDate>Mon, 03 Jun 2024 00:00:00 GMT</pubDate>
+      <pubDate>Sat, 08 Jun 2024 00:00:00 GMT</pubDate>
       <description>Can BTC break through its all-time highs?</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
       <title>Do Kwon and Terraform Labs Reach Settlement in Principle with SEC</title>
-      <link>https://presence.news/articles/2024-05-30_do-kwon-and-terraform-labs-reach-settlement-in-principle-with-sec-07c67994/</link>
+      <link>https://presence.news/articles/2024-06-06_do-kwon-and-terraform-labs-reach-settlement-in-principle-with-sec-07c67994/</link>
       <guid isPermaLink="false">presence:articles/2024-05-30_do-kwon-and-terraform-labs-reach-settlement-in-principle-with-sec-07c67994</guid>
-      <pubDate>Thu, 30 May 2024 00:00:00 GMT</pubDate>
+      <pubDate>Thu, 06 Jun 2024 00:00:00 GMT</pubDate>
       <description>Terraform Labs and its founder have reached a “settlement in principle” with the U.S. Securities and Exchange Commission (SEC), though further details are still pending.</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
       <title>Coinbase Seeks a New Appeal in SEC Case</title>
-      <link>https://presence.news/articles/2024-05-24_coinbase-seeks-a-new-appeal-in-sec-case-3e195dea/</link>
+      <link>https://presence.news/articles/2024-06-01_coinbase-seeks-a-new-appeal-in-sec-case-3e195dea/</link>
       <guid isPermaLink="false">presence:articles/2024-05-24_coinbase-seeks-a-new-appeal-in-sec-case-3e195dea</guid>
-      <pubDate>Fri, 24 May 2024 00:00:00 GMT</pubDate>
+      <pubDate>Sat, 01 Jun 2024 00:00:00 GMT</pubDate>
       <description>Coinbase is continuing its legal fight with the SEC.</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
       <title>ETH ETF Decision Deadline Looms</title>
-      <link>https://presence.news/articles/2024-05-23_eth-etf-decision-deadline-looms-414337dc/</link>
+      <link>https://presence.news/articles/2024-05-27_eth-etf-decision-deadline-looms-414337dc/</link>
       <guid isPermaLink="false">presence:articles/2024-05-23_eth-etf-decision-deadline-looms-414337dc</guid>
-      <pubDate>Thu, 23 May 2024 00:00:00 GMT</pubDate>
+      <pubDate>Mon, 27 May 2024 00:00:00 GMT</pubDate>
       <description>The first final decision on spot ETH ETF applications is due today</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
       <title>U.S. House Approves “FIT21” Crypto Bill</title>
-      <link>https://presence.news/articles/2024-05-22_u-s-house-approves-fit21-crypto-bill-7468cd21/</link>
+      <link>https://presence.news/articles/2024-05-27_u-s-house-approves-fit21-crypto-bill-7468cd21/</link>
       <guid isPermaLink="false">presence:articles/2024-05-22_u-s-house-approves-fit21-crypto-bill-7468cd21</guid>
-      <pubDate>Wed, 22 May 2024 00:00:00 GMT</pubDate>
+      <pubDate>Mon, 27 May 2024 00:00:00 GMT</pubDate>
       <description>The House has passed its first major piece of crypto legislation.</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
       <title>Altcoins Post Gains as Crypto Markets Seek Momentum</title>
-      <link>https://presence.news/articles/2024-05-17_altcoins-post-gains-as-crypto-markets-seek-momentum-40c466c0/</link>
+      <link>https://presence.news/articles/2024-05-24_altcoins-post-gains-as-crypto-markets-seek-momentum-40c466c0/</link>
       <guid isPermaLink="false">presence:articles/2024-05-17_altcoins-post-gains-as-crypto-markets-seek-momentum-40c466c0</guid>
-      <pubDate>Fri, 17 May 2024 00:00:00 GMT</pubDate>
+      <pubDate>Fri, 24 May 2024 00:00:00 GMT</pubDate>
       <description>Can a day of gains among some of crypto’s hardest-hit assets help lift the broader market?</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
       <title>SEC Rejects Coinbase’s Call for a New Crypto Framework</title>
-      <link>https://presence.news/articles/2024-05-13_sec-rejects-coinbase-s-call-for-a-new-crypto-framework-53b7be4e/</link>
+      <link>https://presence.news/articles/2024-05-19_sec-rejects-coinbase-s-call-for-a-new-crypto-framework-53b7be4e/</link>
       <guid isPermaLink="false">presence:articles/2024-05-13_sec-rejects-coinbase-s-call-for-a-new-crypto-framework-53b7be4e</guid>
-      <pubDate>Mon, 13 May 2024 00:00:00 GMT</pubDate>
+      <pubDate>Sun, 19 May 2024 00:00:00 GMT</pubDate>
       <description>Coinbase is asking the regulator to clarify how its rules apply to crypto.</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
       <title>Crypto’s Return to the Red</title>
-      <link>https://presence.news/articles/2024-05-11_crypto-s-return-to-the-red-4fd61cbf/</link>
+      <link>https://presence.news/articles/2024-05-16_crypto-s-return-to-the-red-4fd61cbf/</link>
       <guid isPermaLink="false">presence:articles/2024-05-11_crypto-s-return-to-the-red-4fd61cbf</guid>
-      <pubDate>Sat, 11 May 2024 00:00:00 GMT</pubDate>
+      <pubDate>Thu, 16 May 2024 00:00:00 GMT</pubDate>
       <description>Despite some signs of optimism, crypto markets had a difficult week.</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
-      <title>Will Bitcoin Follow Traditional Markets Higher?</title>
-      <link>https://presence.news/articles/2024-05-07_will-bitcoin-follow-traditional-markets-higher-6324471a/</link>
-      <guid isPermaLink="false">presence:articles/2024-05-07_will-bitcoin-follow-traditional-markets-higher-6324471a</guid>
-      <pubDate>Tue, 07 May 2024 00:00:00 GMT</pubDate>
-      <description>Bitcoin could be on course for new all-time highs if it builds on the rally in traditional financial markets.</description>
-      <dc:contributor>Brandon Christophe Porter</dc:contributor>
-    </item>
-    <item>
       <title>Airdrops and Macroeconomic Data Stir Crypto Markets</title>
-      <link>https://presence.news/articles/2024-05-04_airdrops-and-macroeconomic-data-stir-crypto-markets-12e393bb/</link>
+      <link>https://presence.news/articles/2024-05-12_airdrops-and-macroeconomic-data-stir-crypto-markets-12e393bb/</link>
       <guid isPermaLink="false">presence:articles/2024-05-04_airdrops-and-macroeconomic-data-stir-crypto-markets-12e393bb</guid>
-      <pubDate>Sat, 04 May 2024 00:00:00 GMT</pubDate>
+      <pubDate>Sun, 12 May 2024 00:00:00 GMT</pubDate>
       <description>Bitcoin rebounds as a wave of token launches brings fresh capital to crypto.</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
       <title>Is Crypto’s ETF Momentum Fading?</title>
-      <link>https://presence.news/articles/2024-05-02_is-crypto-s-etf-momentum-fading-55be9663/</link>
+      <link>https://presence.news/articles/2024-05-10_is-crypto-s-etf-momentum-fading-55be9663/</link>
       <guid isPermaLink="false">presence:articles/2024-05-02_is-crypto-s-etf-momentum-fading-55be9663</guid>
-      <pubDate>Thu, 02 May 2024 00:00:00 GMT</pubDate>
+      <pubDate>Fri, 10 May 2024 00:00:00 GMT</pubDate>
       <description>BTC ETFs have recorded their worst day so far.</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
+      <title>Will Bitcoin Follow Traditional Markets Higher?</title>
+      <link>https://presence.news/articles/2024-05-08_will-bitcoin-follow-traditional-markets-higher-6324471a/</link>
+      <guid isPermaLink="false">presence:articles/2024-05-07_will-bitcoin-follow-traditional-markets-higher-6324471a</guid>
+      <pubDate>Wed, 08 May 2024 00:00:00 GMT</pubDate>
+      <description>Bitcoin could be on course for new all-time highs if it builds on the rally in traditional financial markets.</description>
+      <dc:contributor>Brandon Christophe Porter</dc:contributor>
+    </item>
+    <item>
       <title>Memecoins Make a Comeback</title>
-      <link>https://presence.news/articles/2024-04-23_memecoins-make-a-comeback-98e41cce/</link>
+      <link>https://presence.news/articles/2024-05-03_memecoins-make-a-comeback-98e41cce/</link>
       <guid isPermaLink="false">presence:articles/2024-04-23_memecoins-make-a-comeback-98e41cce</guid>
-      <pubDate>Tue, 23 Apr 2024 00:00:00 GMT</pubDate>
+      <pubDate>Fri, 03 May 2024 00:00:00 GMT</pubDate>
       <description>Top memecoins are rallying—but could a larger sector-wide surge be taking shape?</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
       <title>Risky Bets Face a Sharp Reversal</title>
-      <link>https://presence.news/articles/2024-04-20_risky-bets-face-a-sharp-reversal-53a851eb/</link>
+      <link>https://presence.news/articles/2024-04-22_risky-bets-face-a-sharp-reversal-53a851eb/</link>
       <guid isPermaLink="false">presence:articles/2024-04-20_risky-bets-face-a-sharp-reversal-53a851eb</guid>
-      <pubDate>Sat, 20 Apr 2024 00:00:00 GMT</pubDate>
+      <pubDate>Mon, 22 Apr 2024 00:00:00 GMT</pubDate>
       <description>Major selloffs hit technology and crypto markets this week. What drove the downturn?</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
       <title>Altcoins Under Pressure as Bitcoin Dominance Rises</title>
-      <link>https://presence.news/articles/2024-04-12_altcoins-under-pressure-as-bitcoin-dominance-rises-b1aae19f/</link>
+      <link>https://presence.news/articles/2024-04-15_altcoins-under-pressure-as-bitcoin-dominance-rises-b1aae19f/</link>
       <guid isPermaLink="false">presence:articles/2024-04-12_altcoins-under-pressure-as-bitcoin-dominance-rises-b1aae19f</guid>
-      <pubDate>Fri, 12 Apr 2024 00:00:00 GMT</pubDate>
+      <pubDate>Mon, 15 Apr 2024 00:00:00 GMT</pubDate>
       <description>Bitcoin dominance climbed this week while altcoins fell sharply across the board.</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
       <title>Where Could Bitcoin Head Next?</title>
-      <link>https://presence.news/articles/2024-03-16_where-could-bitcoin-head-next-2a84da89/</link>
+      <link>https://presence.news/articles/2024-03-21_where-could-bitcoin-head-next-2a84da89/</link>
       <guid isPermaLink="false">presence:articles/2024-03-16_where-could-bitcoin-head-next-2a84da89</guid>
-      <pubDate>Sat, 16 Mar 2024 00:00:00 GMT</pubDate>
+      <pubDate>Thu, 21 Mar 2024 00:00:00 GMT</pubDate>
       <description>Is BTC poised to fall further, or might this be an opportunity to buy the dip?</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
       <title>ZKX Airdrop Strategy</title>
-      <link>https://presence.news/articles/2023-02-20_zkx-airdrop-strategy-e2fba03e/</link>
+      <link>https://presence.news/articles/2023-02-27_zkx-airdrop-strategy-e2fba03e/</link>
       <guid isPermaLink="false">presence:articles/2023-02-20_zkx-airdrop-strategy-e2fba03e</guid>
-      <pubDate>Mon, 20 Feb 2023 00:00:00 GMT</pubDate>
+      <pubDate>Mon, 27 Feb 2023 00:00:00 GMT</pubDate>
       <description>Last updated March 4th, 2023</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
       <title>Art Blocks 2.0: A New Chapter for Generative Art</title>
-      <link>https://presence.news/articles/2022-10-04_art-blocks-2-0-a-new-chapter-for-generative-art-5158f3ac/</link>
+      <link>https://presence.news/articles/2022-10-08_art-blocks-2-0-a-new-chapter-for-generative-art-5158f3ac/</link>
       <guid isPermaLink="false">presence:articles/2022-10-04_art-blocks-2-0-a-new-chapter-for-generative-art-5158f3ac</guid>
-      <pubDate>Tue, 04 Oct 2022 00:00:00 GMT</pubDate>
+      <pubDate>Sat, 08 Oct 2022 00:00:00 GMT</pubDate>
       <description>Art Blocks launched in November 2020 and has since become one of Ethereum’s most culturally significant generative art platforms.</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
       <title>Async Art opens its platform to all creators 🎨</title>
-      <link>https://presence.news/articles/2022-08-09_async-art-opens-its-platform-to-all-creators-a608d006/</link>
+      <link>https://presence.news/articles/2022-08-13_async-art-opens-its-platform-to-all-creators-a608d006/</link>
       <guid isPermaLink="false">presence:articles/2022-08-09_async-art-opens-its-platform-to-all-creators-a608d006</guid>
-      <pubDate>Tue, 09 Aug 2022 00:00:00 GMT</pubDate>
+      <pubDate>Sat, 13 Aug 2022 00:00:00 GMT</pubDate>
       <description>A guide to Async Art’s newly accessible creator tools.</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
       <title>Stay Through the Market’s Quiet Periods</title>
-      <link>https://presence.news/articles/2021-06-20_stay-through-the-market-s-quiet-periods-e49348e6/</link>
+      <link>https://presence.news/articles/2021-06-25_stay-through-the-market-s-quiet-periods-e49348e6/</link>
       <guid isPermaLink="false">presence:articles/2021-06-20_stay-through-the-market-s-quiet-periods-e49348e6</guid>
-      <pubDate>Sun, 20 Jun 2021 00:00:00 GMT</pubDate>
+      <pubDate>Fri, 25 Jun 2021 00:00:00 GMT</pubDate>
       <description>ETH has returned to its price level from 12 weeks ago, while BTC is back where it was 24 weeks ago. Anthony Sassano recently joined David Hoffman on a livestream to discuss recent price movements and how people have reacted to them.</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>
     <item>
       <title>Gradually, then Suddenly</title>
-      <link>https://presence.news/articles/2020-10-19_gradually-then-suddenly-e50edae4/</link>
+      <link>https://presence.news/articles/2020-10-26_gradually-then-suddenly-e50edae4/</link>
       <guid isPermaLink="false">presence:articles/2020-10-19_gradually-then-suddenly-e50edae4</guid>
-      <pubDate>Mon, 19 Oct 2020 00:00:00 GMT</pubDate>
+      <pubDate>Mon, 26 Oct 2020 00:00:00 GMT</pubDate>
       <description>Why crypto may be approaching a turning point in global recognition</description>
       <dc:contributor>Brandon Christophe Porter</dc:contributor>
     </item>

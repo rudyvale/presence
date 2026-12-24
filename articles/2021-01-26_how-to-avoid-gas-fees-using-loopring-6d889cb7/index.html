@@ -1,0 +1,369 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; connect-src 'self'; font-src 'self'; form-action https://api.follow.it/subscription-form/V2w0UFFkM1RLNnc4YjRxR2FId1NSZnJkdWpTQjNHVnlWY0lBdzhJMmtCcytNMmFEaXN5WGR3WkpWUGpaZUpMQWYrcitCTXF1U3p4VGJMU2FMR1lHNDV3VG5tU2RvZUd5VGkxd20wSW5vcVp2MExYZm8vTUtlZzd2REFpV0JDamJ8aUFYRDNXQ0xLd3VXeDhCendaQVhaNDNvZDZIY2ZNd2NWdVBNWW92eTJVaz0=/8 https://follow.it; frame-src 'none'; img-src 'self'; manifest-src 'none'; media-src 'none'; object-src 'none'; script-src 'self'; style-src 'self'; worker-src 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="no-referrer">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>How to avoid gas fees using Loopring — PRESENCE</title>
+<meta name="description" content="A guide to trading tokens with minimal fees through Loopring’s zk-rollup AMM">
+<link rel="icon" href="/assets/img/presence-icon.png" type="image/png">
+<script src="/assets/js/theme.js?v=6e6d87c6d2ac2486"></script>
+<link rel="stylesheet" href="/assets/css/fonts.css?v=cada80bc581fd7fe">
+<link rel="stylesheet" href="/assets/css/site.css?v=a51f796c3b969214">
+<template data-presence-slot="SEO:START"></template>
+<link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="canonical" href="https://presence.news/articles/2021-01-26_how-to-avoid-gas-fees-using-loopring-6d889cb7/">
+<link rel="alternate" type="application/rss+xml" title="PRESENCE RSS" href="https://presence.news/feed.xml">
+<meta name="robots" content="max-image-preview:large">
+<meta property="og:url" content="https://presence.news/articles/2021-01-26_how-to-avoid-gas-fees-using-loopring-6d889cb7/">
+<meta property="og:image" content="https://presence.news/assets/img/presence-banner-82e5cd328f.png">
+<meta property="og:image:secure_url" content="https://presence.news/assets/img/presence-banner-82e5cd328f.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1500">
+<meta property="og:image:height" content="500">
+<meta property="og:image:alt" content="Presence — crypto, technology, and the people behind it.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://presence.news/assets/img/presence-banner-82e5cd328f.png">
+<meta name="twitter:image:alt" content="Presence — crypto, technology, and the people behind it.">
+<link rel="preload" href="/assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<meta property="article:published_time" content="2021-01-19">
+<meta property="article:modified_time" content="2021-01-26">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="PRESENCE">
+<meta property="og:title" content="How to avoid gas fees using Loopring">
+<meta property="og:description" content="A guide to trading tokens with minimal fees through Loopring’s zk-rollup AMM">
+<meta name="twitter:title" content="How to avoid gas fees using Loopring">
+<meta name="twitter:description" content="A guide to trading tokens with minimal fees through Loopring’s zk-rollup AMM">
+<meta name="twitter:site" content="@PresenceWeb3">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://presence.news/#organization",
+      "name": "PRESENCE",
+      "url": "https://presence.news/",
+      "logo": "https://presence.news/assets/img/presence-icon.png",
+      "sameAs": [
+        "https://t.me/presencemedia",
+        "https://x.com/PresenceWeb3"
+      ]
+    },
+    {
+      "@type": "Article",
+      "@id": "https://presence.news/articles/2021-01-26_how-to-avoid-gas-fees-using-loopring-6d889cb7/#article",
+      "headline": "How to avoid gas fees using Loopring",
+      "description": "A guide to trading tokens with minimal fees through Loopring’s zk-rollup AMM",
+      "mainEntityOfPage": "https://presence.news/articles/2021-01-26_how-to-avoid-gas-fees-using-loopring-6d889cb7/",
+      "image": [
+        "https://presence.news/assets/img/presence-banner-82e5cd328f.png"
+      ],
+      "thumbnailUrl": "https://presence.news/assets/img/presence-banner-82e5cd328f.png",
+      "publisher": {
+        "@id": "https://presence.news/#organization"
+      },
+      "datePublished": "2021-01-19",
+      "dateModified": "2021-01-26",
+      "articleSection": "Guide / Crypto",
+      "about": [
+        {
+          "@type": "Thing",
+          "@id": "https://presence.news/projects/ethereum/#project",
+          "name": "Ethereum",
+          "url": "https://presence.news/projects/ethereum/"
+        },
+        {
+          "@type": "Thing",
+          "@id": "https://presence.news/projects/uniswap/#project",
+          "name": "Uniswap",
+          "url": "https://presence.news/projects/uniswap/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<template data-presence-slot="SEO:END"></template>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav">
+  <div class="wrap nav__inner">
+    <a class="brand" href="/" aria-label="Presence home">
+      <img class="brand__mark" src="/assets/img/presence-logo.webp" alt="" decoding="async">
+      <span class="brand__word">PRESENCE</span>
+    </a>
+    <nav class="nav__links" id="nav-menu" aria-label="Primary navigation">
+      <a href="/news/" aria-current="page">News</a>
+      <a href="/crypto/">Crypto</a>
+      <a href="/technology/">Technology</a>
+      <a href="/companies/">Companies</a>
+      <a href="/mcp/">MCP</a>
+
+      <a href="/about/">About</a>
+      <a href="/contact/">Contact</a>
+      <a class="nav-premium" href="/premium/">Premium</a>
+    </nav>
+    <div class="nav__cta">
+      <a class="nav-search-link" href="/search/">Search</a>
+      <a class="nav-saved" href="/saved/" title="Saved stories and reading progress" aria-label="Saved"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v17l-7-5-7 5z"></path></svg><span>Saved</span></a>
+      <a class="nav-account-link" href="/account/" aria-label="Create an account or sign in"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 8a4 4 0 1 1-8 0 4 4 0 1 1 8 0M4.5 21a7.5 6 0 0 1 15 0"/></svg>Account</a>
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Menu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main" class="wrap article-layout">
+  <article class="article--news archive-entry" data-previous-urls="/articles/2021-01-19_how-to-avoid-gas-fees-using-loopring-6d889cb7/">
+    <span class="article__cat">Guide / Crypto</span>
+    <h1 class="article__title">How to avoid gas fees using Loopring</h1>
+    <nav class="article-projects" aria-label="Related projects"><a href="/projects/ethereum/"><img class="project-mark" src="/assets/img/projects/ethereum.svg" alt="" width="80" height="80"><span>Ethereum</span></a><a href="/projects/uniswap/"><img class="project-mark" src="/assets/img/projects/uniswap.svg" alt="" width="80" height="80"><span>Uniswap</span></a></nav>
+    <p class="article__meta"><span class="article__info"><time datetime="2021-01-26">January 26, 2021</time> <span class="article__duration"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 1 0 18 9 9 0 1 1 0-18M12 7v5l3 2"></path></svg>11 min read</span></span></p>
+
+    <figure class="article__hero-media">
+      <img src="/assets/img/series/crypto-2-58b491acba-1280.webp" alt="An orange link connects two emerald links." width="1280" height="720" decoding="async" fetchpriority="high"><span class="cover-avatar" data-credit="presence" aria-hidden="true"></span>
+    </figure>
+    <div class="article-tools"></div>
+    <div class="article__body">
+<p>A guide to trading tokens with minimal fees through Loopring’s zk-rollup AMM</p>
+<p>High gas fees are painful.</p>
+<p>Of course, without them Ethereum might not be possible. They signal Ethereum’s <a href="https://cryptofees.info/" target="_blank" rel="noopener noreferrer">product-market fit</a>, help drive Layer 2 scaling, support Ethereum’s security, and could make ETH a better store of value.</p>
+<p>Over the long term, high fees can be beneficial. But for people using DeFi today, they are a serious obstacle.</p>
+<p>The aim of making trustless financial services accessible to everyone—not only large holders—is difficult to achieve if smaller users are priced out.</p>
+<p>That is why Ethereum is scaling, and Layer 2 solutions are beginning to take shape. Optimism <a href="https://www.coindesk.com/optimism-soft-launches-ethereum-throughput-solution-with-defis-synthetix" target="_blank" rel="noopener noreferrer">launched last week with Synthetix</a>, while <a href="https://www.youtube.com/watch?v=izvGYMZH2AM" target="_blank" rel="noopener noreferrer">Loopring</a> has been upgrading its protocol to support applications familiar from Ethereum’s base layer, including AMMs, yield farming and other DeFi activity.</p>
+<p>Users may soon spend much of their time in DeFi on Layer 2, making it useful to get familiar with these systems now.</p>
+<p>Here is how Loopring can help reduce gas costs.</p>
+<hr>
+<p><strong>Tactic Tuesday #75: Trading tokens without gas fees</strong></p>
+<p><em><strong>Guest writer:</strong> <a href="https://twitter.com/finestonematt" target="_blank" rel="noopener noreferrer">Matthew Finestone</a>, Head of Business at Loopring</em></p>
+<p><a href="https://loopring.io/" target="_blank" rel="noopener noreferrer">Loopring</a> is an Ethereum zkRollup protocol, a Layer 2 scaling solution designed to let users transact without gas costs or delays while retaining Ethereum’s self-custodial security.</p>
+<p>Demand for Ethereum block space is high, and users bid up the price of this scarce digital resource to have their transactions included.</p>
+<p>That demand reflects the value Ethereum provides, but high fees can make the network unusable for people who cannot afford to pay substantial amounts of ETH. Ethereum is the foundation of an open digital economy, and high costs risk excluding everyday users.</p>
+<p>This guide explains how to trade, transfer assets and provide liquidity on Loopring’s zkRollup while paying minimal fees.</p>
+<ul>
+<li><strong>Goal:</strong> Learn to use Loopring’s zkRollup</li>
+<li><strong>Skill:</strong> Beginner</li>
+<li><strong>Effort:</strong> 10 minutes</li>
+<li><strong>ROI:</strong> High and variable. Consider the <a href="https://fees.wtf/" target="_blank" rel="noopener noreferrer">fees you have paid</a> trading on Uniswap.</li>
+</ul>
+<hr>
+<h2>Trading tokens without gas fees</h2>
+<h4>A brief overview of Loopring L2</h4>
+<p>Loopring’s Layer 2 lets users access Ethereum while avoiding one of the network’s biggest current drawbacks: <strong>high gas costs</strong>.</p>
+<p>High fees and long delays can make users question DeFi’s viability, despite its advantages over traditional banking and fintech. If scaling solves those costs, Ethereum could compete with incumbent financial infrastructure across a wide range of services.</p>
+<p>Ethereum scaling is already available. Loopring, one of Ethereum’s first rollups, had been running on mainnet for more than a year by the time this guide was published. The protocol had also recently been upgraded to improve usability and efficiency.</p>
+<p>Alongside its open-source protocol, Loopring develops applications on top of its L2. These include an <a href="https://exchange.loopring.io/" target="_blank" rel="noopener noreferrer">AMM and order-book DEX</a> and a <a href="https://loopring.io/" target="_blank" rel="noopener noreferrer">mobile smart wallet</a> with zkRollup functionality. They aim to offer the speed and low or zero fees of a typical application while operating on Ethereum.</p>
+<p>High charges—such as $90 for a swap or $30 for a transfer—can price users out of Ethereum or force them to spend substantial amounts of ETH. The steps below explain how to use Loopring, beginning with a short introduction to zkRollups.</p>
+<h3><strong>zkRollups in a nutshell</strong></h3>
+<p>zkRollups use complex technology, but understanding the basic idea is useful.</p>
+<p>They keep the system’s state and activity off-chain in a data structure called a Merkle tree, which can be thought of as an off-chain database.</p>
+<p>Users first deposit assets on-chain into an Ethereum smart contract. Those assets are then represented in the Merkle tree. Once deposited, users can trade, transfer and perform other actions by signing transactions with their Ethereum mainnet address, without paying gas for each action because the activity takes place off-chain.</p>
+<p>After a batch of activity—for example, 750 trades and 250 transfers—the operator, also known as the relayer, aggregates and compresses the transactions using cryptographic techniques called zero-knowledge proofs.</p>
+<p>These proofs verify that off-chain computations followed the protocol’s publicly available rules. The rollup publishes a concise validity proof and some data to Ethereum. As a result, a zkRollup can inherit Ethereum’s security guarantees while processing more activity.</p>
+<p>One analogy is a congested highway: rather than having everyone drive and waste time and fuel, users board a fast train that moves freely above the traffic. Passengers pay a small fee to ride instead of filling a car with fuel, and can reach their destination much faster—almost immediately—without sitting in traffic.</p>
+<p>The key point is that a zkRollup relies on Ethereum and zero-knowledge cryptography for security. Users do not need to trust another party or system. As long as Ethereum exists, they can withdraw their funds from the rollup.</p>
+<hr>
+<hr>
+<p>With that background in place, here is how to use Loopring to reduce gas costs.</p>
+<h2>Using Loopring with minimal gas fees</h2>
+<p>Loopring is available through <a href="https://exchange.loopring.io/" target="_blank" rel="noopener noreferrer">Loopring Exchange</a> in a web browser or through the <a href="https://loopring.io/" target="_blank" rel="noopener noreferrer">Loopring smart wallet</a> on mobile, which at the time was available only for Android.</p>
+<p>This guide focuses on the web interface, but the same Layer 2 methods can also be used with the Loopring wallet. More technical users can access the functionality through the relayer <a href="https://docs3.loopring.io/en/" target="_blank" rel="noopener noreferrer">API</a>.</p>
+<h3>Getting started with Loopring L2 on desktop</h3>
+<ol>
+<li><strong>Open <a href="https://exchange.loopring.io/" target="_blank" rel="noopener noreferrer">Loopring Exchange</a>.</strong> Select ‘Connect Wallet’ and connect MetaMask or a WalletConnect-compatible wallet.</li>
+<li>Once connected, select ‘Deposit to Activate Layer-2’. Choose an asset and amount, then confirm the transaction in your wallet. After 18 Ethereum confirmations, the deposit will reach the zkRollup.</li>
+</ol>
+<hr>
+<p>⛽ <em>A deposit from Ethereum Layer 1 to Layer 2 is an on-chain transaction and therefore costs gas. At the time, the cost was approximately the same as a standard token transfer. Pay it once, then use those deposited assets on L2 without further gas fees for as long as you like.</em></p>
+<hr>
+<p>To access L2, you deposit assets into a smart contract. The contract receives them and maps them to your position in the Merkle tree, which only you control. You can withdraw your assets whenever you choose, even if Loopring disappears or acts maliciously; the security assumption is that Ethereum continues to exist.</p>
+<hr>
+<p>🧠 <em><strong>Pro tip:</strong> Some users hesitate to pay gas to enter L2. But a one-time L2 deposit can cost less than a single Uniswap trade. At the time, depositing ETH and most ERC-20 tokens on Loopring used about 60,000 gas, compared with roughly 120,000 gas for a Uniswap swap. You only need to migrate once; subsequent token swaps on L2 do not incur gas fees.</em></p>
+<hr>
+<ol>
+<li>Select ‘Unlock’. Your wallet will ask you to sign a message to unlock your L2 account. This is a signature, not a transaction, so it does not cost gas.</li>
+</ol>
+<p>The ‘Unlock’ button will appear each time you access your L2 account. It functions like logging in: you use your Ethereum address to sign with one click.</p>
+<p>After signing in, you can view your L2 balances, deposit more assets or withdraw to L1 by selecting the ‘Account’ tab.</p>
+<hr>
+<h2>Making instant transfers on Loopring</h2>
+<p>The ‘Account’ tab also lets you send L2 assets to any Ethereum address, whether or not the recipient has used Loopring L2 before. This can be useful for payments, especially when sending to multiple people.</p>
+<p>Enter an Ethereum address or ENS name, choose the asset and amount, and send an instant, gas-free L2 transfer. You can also include a memo. Select ‘Transfer’, sign the request and it will be sent.</p>
+<hr>
+<p>🗒️ <em><strong>Note:</strong> At the time, transfers on Loopring were free unless the recipient was a ‘new’ account that had never interacted on L2. In that case, a small flat fee of a few cents covered account activation. The guide anticipated that all transfers would eventually carry a very small flat fee.</em></p>
+<hr>
+<h2>Swapping tokens without gas fees</h2>
+<p>Loopring L2 supports two types of Ethereum DEX market structures: order books and automated market makers (AMMs). First, consider AMM swaps.</p>
+<p>On <a href="https://exchange.loopring.io/" target="_blank" rel="noopener noreferrer">Loopring Exchange</a>, select the ‘Swap’ tab. Choose a pool—the pools each contain two assets—and select the direction and amount of the swap.</p>
+<p>The AMM pool displays the exchange rate automatically.</p>
+<p>It also shows the minimum amount you are guaranteed to receive. Adjust slippage tolerance using the gear icon near the upper-right corner. Be mindful of price impact in pools with low liquidity.</p>
+<p>At the time, Loopring charged a 0.25% swap fee. Of this, 0.15% went to liquidity providers (LPs), while the remaining 0.1% went to the relayer and protocol fee. Fees were taken from the token being purchased. There were no gas fees for the swap.</p>
+<p>When ready, select ‘Swap’ to execute the transaction instantly, without delay or a gas fee. Your L2 balance will then update. <strong>Your swap history and fees are available in the ‘Orders’ tab.</strong></p>
+<hr>
+<h3>Adding liquidity to an L2 AMM pool</h3>
+<p>At the time, liquidity providers earned 0.15% of the fees from trades in their pools, in proportion to their share. As with Uniswap and other AMMs, becoming an LP required depositing equal values of both assets. Adding liquidity to a pool incurred no fees and did not require gas.</p>
+<p>To provide liquidity on Loopring, open the ‘Pool’ tab and select a pool from the drop-down menu. Then select ‘Add’.</p>
+<p>You need to deposit equal values of both assets, calculated at the pool’s current exchange rate. For example, joining the LRC-ETH pool with $100 of LRC would require $100 of ETH as well. The guide said single-asset deposits were planned and under development.</p>
+<p>Choose the amount of either asset. The interface calculates the quantity of the other asset needed to maintain equal value at the current exchange rate. Then select ‘Add’.</p>
+<p>The deposit is processed immediately.</p>
+<p>Your position is represented by LP tokens held on L2. The ‘Pool’ page displays your tokens for each pool and the percentage they represent. You can also see them under ‘Balance’ in ‘Account’, since an LP token functions like any other asset. For the LRC-ETH pool, for example, the LP token would be named <em>LP-LRC-ETH</em>.</p>
+<p>To review the history of adding or removing liquidity, select ‘Account’ and then ‘AMM Transactions’.</p>
+<hr>
+<p>👉 <em><strong>Note:</strong> Providing liquidity is not risk-free. As with most AMMs, LPs may face <a href="https://academy.binance.com/en/articles/impermanent-loss-explained" target="_blank" rel="noopener noreferrer">impermanent loss</a>.</em></p>
+<hr>
+<h3>Finding the highest-earning Loopring pools</h3>
+<p>Under the ‘AMM Info’ tab, select ‘AMM pools’. The page shows liquidity, trading volume and fees earned for each pool, as well as whether LRC liquidity mining or other incentive programs are available.</p>
+<p>These figures feed into an APY (annual percentage yield) column, which estimates the return from providing liquidity to each pool.</p>
+<p>For details on liquidity mining on Loopring L2, read the <a href="https://medium.com/loopring-protocol/loopring-to-launch-amm-liquidity-mining-on-layer-2-6cabbcf4801c" target="_blank" rel="noopener noreferrer">Loopring announcement</a>. At the time, certain AMM pools offered incentives in LRC and other tokens. Campaigns ran in 14-day cycles, so users were advised to check the AMM pools page and Loopring’s <a href="https://discord.gg/KkYccYp" target="_blank" rel="noopener noreferrer">Discord</a> for updated APYs and cycle details.</p>
+<p>To participate in liquidity mining, users only needed to provide liquidity to the eligible pools; no additional action was required.</p>
+<p>Rewards were automatically sent to L2 accounts at the end of each 14-day cycle.</p>
+<hr>
+<p>🤑 <em><strong>Traders could also earn rewards.</strong> Users with high swap volume in a pool were rewarded. The ‘AMM Swap Tournament’ page showed which pools had incentives and the available rewards. These programs also changed in 14-day cycles.</em></p>
+<hr>
+<h3>Removing liquidity from an AMM pool</h3>
+<p>On the ‘Pool’ tab, ‘My Pools’ shows the pools in which you currently hold assets. Select ‘Remove’ to begin.</p>
+<p>Choose how much to withdraw. This effectively redeems the corresponding share of your LP tokens for the two underlying assets.</p>
+<p>The interface shows how much of each token you will receive. Removing liquidity also incurs a small fee.</p>
+<hr>
+<p>⌨️ <em><strong>Writer’s note:</strong> The amount withdrawn includes any fees earned while providing liquidity. LP fees of 0.15% accrue to the pool each time someone makes a swap. This increases the pool’s size, and withdrawing liquidity returns your proportional share of those fees.</em></p>
+<hr>
+<h3>Withdrawing from L2 to L1</h3>
+<p>On the ‘Account’ tab, you can withdraw assets from your Loopring L2 account to Ethereum L1. One stated advantage of zkRollups is that users can withdraw at any time; Loopring cannot steal, freeze or seize the funds.</p>
+<p>Select the asset and amount to withdraw. You can send the assets to an address other than your own, either another address you control or someone else’s. By default, the interface enters your own address. Select ‘Withdraw’ and sign the message to proceed.</p>
+<p>Because a withdrawal is an L2-to-L1 interaction processed through the zkRollup, it can take time—like waiting for the next train to leave L2 for L1.</p>
+<p>At the time, withdrawals could take between 5 and 30 minutes, or a few hours depending on several factors. The guide suggested that greater L2 activity could shorten the wait, as trains would depart more frequently when their capacity filled faster.</p>
+<p>A small flat fee covered the relayer’s withdrawal-processing costs, including the computing power needed for ZK proofs and the overhead gas cost of publishing a rollup block to Ethereum.</p>
+<p>For users in a hurry, Loopring had enabled ‘fast withdrawals’. This feature allowed a withdrawal to reach L1 in the very next Ethereum block, in exchange for a higher fee.</p>
+<h3>The future of Ethereum on Layer 2</h3>
+<p>Using Loopring puts you at the forefront of Ethereum’s Layer 2 ecosystem.</p>
+<p>Layer 2 was becoming a practical option for active Ethereum users. The original article argued that it could be part of Ethereum’s future, alongside Eth2, and that this shift was already underway.</p>
+<p>The article anticipated that 2021 could be a strong year for Layer 2 networks, with Loopring and Optimism potentially supporting significant economic activity on Ethereum.</p>
+<p>Completing these steps offers an early view of how financial services might evolve on Ethereum. The experience is still based on Ethereum, but can be faster and help users save on gas.</p>
+<p>Android users could also try Loopring’s mobile smart wallet to access Ethereum L2 from a phone.</p>
+
+    </div>
+
+    <aside class="article-disclaimer" aria-label="Disclaimer">
+      <p>Views expressed in “posts” (including articles, podcasts, videos, and social media) are those of the individuals quoted therein and are not necessarily the views of AH Presence Media, L.L.C. (“Presence”) or its respective affiliates. Certain information contained in here has been obtained from third-party sources, including from portfolio companies of funds managed by Presence. While taken from sources believed to be reliable, Presence has not independently verified such information and makes no representations about the enduring accuracy of the information or its appropriateness for a given situation.</p>
+      <p>This content is provided for informational purposes only, and should not be relied upon as legal, business, investment, or tax advice. You should consult your own advisers as to those matters. References to any securities or digital assets are for illustrative purposes only, and do not constitute an investment recommendation or offer to provide investment advisory services.</p>
+      <p>Charts and graphs provided within are for informational purposes solely and should not be relied upon when making any investment decision. Past performance is not indicative of future results. The content speaks only as of the date indicated. Any projections, estimates, forecasts, targets, prospects, and/or opinions expressed in these materials are subject to change without notice and may differ or be contrary to opinions expressed by others.</p>
+    </aside>
+
+    <template data-presence-slot="FOLLOW:START"></template>
+
+    <template data-presence-slot="FOLLOW:END"></template>
+
+  </article>
+
+  <aside class="sidebar article-sidebar" aria-label="Related coverage">
+    <nav class="article-related" aria-labelledby="more-from-presence">
+      <h2 id="more-from-presence">More from Presence</h2>
+      <ul>
+        <li><a href="/articles/2021-06-02_six-ways-to-save-on-ethereum-gas-fees-2eeadf78/">Six Ways to Save on Ethereum Gas Fees</a></li>
+        <li><a href="/articles/2021-06-06_how-to-earn-trading-fees-with-uniswap-v3-ee2b88d6/">How to Earn Trading Fees with Uniswap V3</a></li>
+        <li><a href="/articles/2021-06-10_using-perpetuals-for-hedging-not-speculation-bd1a8a6e/">Using Perpetuals for Hedging, Not Speculation</a></li>
+      </ul>
+    </nav></aside>
+</main>
+
+<footer class="footer">
+  <div class="catalog-wrap footer__inner">
+    <div class="footer__brand">
+      <a class="brand" href="/">
+        <img class="brand__mark" src="/assets/img/presence-logo.webp" width="32" height="32" alt="" loading="lazy" decoding="async">
+        <span class="brand__word">PRESENCE</span>
+      </a>
+      <p>Independent reporting on crypto markets, technology and the companies behind them.</p>
+      <p class="footer__disclosure">Market coverage is for general information. Investment decisions are the reader’s own.</p>
+    </div>
+    <nav aria-label="Footer sections">
+      <ul>
+        <li><a href="/news/">News</a></li>
+        <li><a href="/crypto/">Crypto</a></li>
+        <li><a href="/technology/">Technology</a></li>
+        <li><a href="/companies/">Companies</a></li>
+      </ul>
+    </nav>
+    <nav aria-label="About and contact">
+      <ul>
+        <li><a href="/about/">About Presence</a></li>
+        <li><a href="/contact/">Tips &amp; corrections</a></li>
+        <li><a href="/contact/?reason=advertising#contact-form">Advertise with us</a></li>
+      </ul>
+    </nav>
+    <nav aria-label="Reader resources">
+      <ul>
+        <li><a href="/premium/">Presence Premium</a></li>
+        <li><a href="/search/">Search the archive</a></li>
+        <li><a href="/newsletter/feed.xml">Daily digest RSS</a></li>
+        <li><a href="/mcp/">MCP server</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="catalog-wrap footer__legal">
+    <span>&copy; <span data-year>2026</span> PRESENCE | All Rights Reserved.</span>
+    <nav class="footer__updates" aria-label="Publication updates">
+      <a href="/newsletter/">Newsletter</a>
+    </nav>
+    <nav class="footer__social" aria-label="Follow Presence">
+      <ul>
+        <li>
+          <a href="https://x.com/PresenceWeb3" target="_blank" rel="noopener noreferrer" aria-label="Presence on X" title="X">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+              <path d="M14.234 10.162 22.977 0h-2.072l-7.591 8.824L7.251 0H.258l9.168 13.343L.258 24H2.33l8.016-9.318L16.749 24h6.993zm-2.837 3.299-.929-1.329L3.076 1.56h3.182l5.965 8.532.929 1.329 7.754 11.09h-3.182z"/>
+            </svg>
+          </a>
+        </li>
+        <li>
+          <a href="https://t.me/presencemedia" target="_blank" rel="noopener noreferrer" aria-label="Presence on Telegram" title="Telegram">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+              <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+            </svg>
+          </a>
+        </li>
+        <li>
+          <a href="mailto:info@presence.news" aria-label="Email Presence" title="info@presence.news">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true" focusable="false">
+              <rect x="2" y="4.5" width="20" height="15" rx="1.5"/>
+              <path d="m3 6 9 7 9-7"/>
+            </svg>
+          </a>
+        </li>
+        <li>
+          <a href="/feed.xml" aria-label="Presence RSS feed" title="RSS">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true" focusable="false">
+              <circle cx="5" cy="19" r="2" fill="currentColor" stroke="none"/>
+              <path d="M4 11a9 9 0 0 1 9 9M4 4a16 16 0 0 1 16 16"/>
+            </svg>
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </div>
+  <template data-newsletter-invite>
+    <aside class="newsletter-invite" aria-label="Presence newsletter">
+      <p class="newsletter-invite__intro">Get new stories by email.</p>
+      <a class="newsletter-invite__cta" href="/newsletter/#subscribe">Subscribe</a>
+      <button class="newsletter-invite__dismiss" type="button" aria-label="Dismiss newsletter invitation"><span aria-hidden="true">&times;</span></button>
+      <form data-newsletter-subscribe hidden method="post" action="https://api.follow.it/subscription-form/V2w0UFFkM1RLNnc4YjRxR2FId1NSZnJkdWpTQjNHVnlWY0lBdzhJMmtCcytNMmFEaXN5WGR3WkpWUGpaZUpMQWYrcitCTXF1U3p4VGJMU2FMR1lHNDV3VG5tU2RvZUd5VGkxd20wSW5vcVp2MExYZm8vTUtlZzd2REFpV0JDamJ8aUFYRDNXQ0xLd3VXeDhCendaQVhaNDNvZDZIY2ZNd2NWdVBNWW92eTJVaz0=/8">
+        <label for="invite-newsletter-email">Email address</label>
+        <div class="newsletter-form-row">
+          <input type="email" name="email" id="invite-newsletter-email" placeholder="you@example.com" autocomplete="email" maxlength="254" required>
+          <button type="submit" class="btn btn--grad">Subscribe</button>
+        </div>
+        <p>Email delivery by follow.it. Unsubscribe in any email.</p>
+      </form>
+    </aside>
+  </template>
+</footer>
+
+<script src="/assets/js/reading.js?v=44d087d93b1461bc"></script>
+<script src="/assets/js/site.js?v=14653d670e76f897"></script>
+</body>
+</html>

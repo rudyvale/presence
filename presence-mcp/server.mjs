@@ -32,7 +32,7 @@ async function archive() {
   if (!catalog) throw new Error("The Presence archive format has changed.");
   const articles = JSON.parse(catalog[1])
     .filter((entry) => entry && typeof entry.title === "string" && publicArticleId(entry.url))
-    .sort((a, b) => timestamp(b) - timestamp(a))
+    .sort((a, b) => timestamp(b) - timestamp(a) || (a.url < b.url ? -1 : a.url > b.url ? 1 : 0))
     .map((entry) => {
       const id = publicArticleId(entry.url);
       const article = {
@@ -46,7 +46,7 @@ async function archive() {
         published: entry.date,
         republished: entry.republishedDate,
       };
-      return { article, searchText: search.storySearchText(entry) };
+      return { article, alternate: Boolean(entry.editionOf), searchText: search.storySearchText(entry) };
     });
   if (!articles.length) throw new Error("The Presence archive is temporarily empty.");
   cachedCatalog = { articles, expiresAt: Date.now() + catalogLifetime };
@@ -74,7 +74,7 @@ export function createPresenceServer() {
     const terms = search.searchTerms(query);
     if (!terms.length) throw new Error("Enter a word or number to search.");
     const matches = (await archive()).filter((item) =>
-      (!topic || item.article.topic === topic) && search.matchesTerms(item, terms));
+      !item.alternate && (!topic || item.article.topic === topic) && search.matchesTerms(item, terms));
     return response({ total: matches.length, articles: matches.slice(0, limit).map(item => item.article) });
   });
 
@@ -84,7 +84,7 @@ export function createPresenceServer() {
     annotations: readOnly,
   }, async ({ topic, limit }) => {
     const articles = await archive();
-    const recent = articles.filter(item => !topic || item.article.topic === topic).slice(0, limit);
+    const recent = articles.filter(item => !item.alternate && (!topic || item.article.topic === topic)).slice(0, limit);
     return response({ articles: recent.map(item => item.article) });
   });
 

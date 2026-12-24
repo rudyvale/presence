@@ -1,0 +1,381 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; connect-src 'self'; font-src 'self'; form-action https://api.follow.it/subscription-form/V2w0UFFkM1RLNnc4YjRxR2FId1NSZnJkdWpTQjNHVnlWY0lBdzhJMmtCcytNMmFEaXN5WGR3WkpWUGpaZUpMQWYrcitCTXF1U3p4VGJMU2FMR1lHNDV3VG5tU2RvZUd5VGkxd20wSW5vcVp2MExYZm8vTUtlZzd2REFpV0JDamJ8aUFYRDNXQ0xLd3VXeDhCendaQVhaNDNvZDZIY2ZNd2NWdVBNWW92eTJVaz0=/8 https://follow.it; frame-src 'none'; img-src 'self'; manifest-src 'none'; media-src 'none'; object-src 'none'; script-src 'self'; style-src 'self'; worker-src 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="no-referrer">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>How a Crypto Portfolio Risk Score Is Calculated — PRESENCE</title>
+<meta name="description" content="Risk is determined by the types of tokens you hold and their proportions. Each token category receives a weight corresponding to its risk level:">
+<link rel="icon" href="/assets/img/presence-icon.png" type="image/png">
+<script src="/assets/js/theme.js?v=6e6d87c6d2ac2486"></script>
+<link rel="stylesheet" href="/assets/css/fonts.css?v=cada80bc581fd7fe">
+<link rel="stylesheet" href="/assets/css/site.css?v=a51f796c3b969214">
+<template data-presence-slot="SEO:START"></template>
+<link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="canonical" href="https://presence.news/articles/2024-12-12_how-a-crypto-portfolio-risk-score-is-calculated-d0a039cc/">
+<link rel="alternate" type="application/rss+xml" title="PRESENCE RSS" href="https://presence.news/feed.xml">
+<meta name="robots" content="max-image-preview:large">
+<meta property="og:url" content="https://presence.news/articles/2024-12-12_how-a-crypto-portfolio-risk-score-is-calculated-d0a039cc/">
+<meta property="og:image" content="https://presence.news/assets/img/presence-banner-82e5cd328f.png">
+<meta property="og:image:secure_url" content="https://presence.news/assets/img/presence-banner-82e5cd328f.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1500">
+<meta property="og:image:height" content="500">
+<meta property="og:image:alt" content="Presence — crypto, technology, and the people behind it.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://presence.news/assets/img/presence-banner-82e5cd328f.png">
+<meta name="twitter:image:alt" content="Presence — crypto, technology, and the people behind it.">
+<link rel="preload" href="/assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<meta property="article:published_time" content="2024-12-11">
+<meta property="article:modified_time" content="2024-12-12">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="PRESENCE">
+<meta property="og:title" content="How a Crypto Portfolio Risk Score Is Calculated">
+<meta property="og:description" content="Risk is determined by the types of tokens you hold and their proportions. Each token category receives a weight corresponding to its risk level:">
+<meta name="twitter:title" content="How a Crypto Portfolio Risk Score Is Calculated">
+<meta name="twitter:description" content="Risk is determined by the types of tokens you hold and their proportions. Each token category receives a weight corresponding to its risk level:">
+<meta name="twitter:site" content="@PresenceWeb3">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://presence.news/#organization",
+      "name": "PRESENCE",
+      "url": "https://presence.news/",
+      "logo": "https://presence.news/assets/img/presence-icon.png",
+      "sameAs": [
+        "https://t.me/presencemedia",
+        "https://x.com/PresenceWeb3"
+      ]
+    },
+    {
+      "@type": "Article",
+      "@id": "https://presence.news/articles/2024-12-12_how-a-crypto-portfolio-risk-score-is-calculated-d0a039cc/#article",
+      "headline": "How a Crypto Portfolio Risk Score Is Calculated",
+      "description": "Risk is determined by the types of tokens you hold and their proportions. Each token category receives a weight corresponding to its risk level:",
+      "mainEntityOfPage": "https://presence.news/articles/2024-12-12_how-a-crypto-portfolio-risk-score-is-calculated-d0a039cc/",
+      "image": [
+        "https://presence.news/assets/img/presence-banner-82e5cd328f.png"
+      ],
+      "thumbnailUrl": "https://presence.news/assets/img/presence-banner-82e5cd328f.png",
+      "publisher": {
+        "@id": "https://presence.news/#organization"
+      },
+      "datePublished": "2024-12-11",
+      "dateModified": "2024-12-12",
+      "articleSection": "Guide / Crypto",
+      "about": [
+        {
+          "@type": "Thing",
+          "@id": "https://presence.news/projects/ethereum/#project",
+          "name": "Ethereum",
+          "url": "https://presence.news/projects/ethereum/"
+        },
+        {
+          "@type": "Thing",
+          "@id": "https://presence.news/projects/bitcoin/#project",
+          "name": "Bitcoin",
+          "url": "https://presence.news/projects/bitcoin/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<template data-presence-slot="SEO:END"></template>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav">
+  <div class="wrap nav__inner">
+    <a class="brand" href="/" aria-label="Presence home">
+      <img class="brand__mark" src="/assets/img/presence-logo.webp" alt="" decoding="async">
+      <span class="brand__word">PRESENCE</span>
+    </a>
+    <nav class="nav__links" id="nav-menu" aria-label="Primary navigation">
+      <a href="/news/" aria-current="page">News</a>
+      <a href="/crypto/">Crypto</a>
+      <a href="/technology/">Technology</a>
+      <a href="/companies/">Companies</a>
+      <a href="/mcp/">MCP</a>
+
+      <a href="/about/">About</a>
+      <a href="/contact/">Contact</a>
+      <a class="nav-premium" href="/premium/">Premium</a>
+    </nav>
+    <div class="nav__cta">
+      <a class="nav-search-link" href="/search/">Search</a>
+      <a class="nav-saved" href="/saved/" title="Saved stories and reading progress" aria-label="Saved"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v17l-7-5-7 5z"></path></svg><span>Saved</span></a>
+      <a class="nav-account-link" href="/account/" aria-label="Create an account or sign in"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 8a4 4 0 1 1-8 0 4 4 0 1 1 8 0M4.5 21a7.5 6 0 0 1 15 0"/></svg>Account</a>
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Menu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main" class="wrap article-layout">
+  <article class="article--news archive-entry" data-previous-urls="/articles/2024-12-11_how-a-crypto-portfolio-risk-score-is-calculated-d0a039cc/">
+    <span class="article__cat">Guide / Crypto</span>
+    <h1 class="article__title">How a Crypto Portfolio Risk Score Is Calculated</h1>
+    <nav class="article-projects" aria-label="Related projects"><a href="/projects/ethereum/"><img class="project-mark" src="/assets/img/projects/ethereum.svg" alt="" width="80" height="80"><span>Ethereum</span></a><a href="/projects/bitcoin/"><img class="project-mark" src="/assets/img/projects/bitcoin.svg" alt="" width="80" height="80"><span>Bitcoin</span></a></nav>
+    <p class="article__meta"><span class="article__info"><time datetime="2024-12-12">December 12, 2024</time> <span class="article__duration"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 1 0 18 9 9 0 1 1 0-18M12 7v5l3 2"></path></svg>4 min read</span></span></p>
+
+    <figure class="article__hero-media">
+      <img src="/assets/img/series/crypto-2-58b491acba-1280.webp" alt="An orange link connects two emerald links." width="1280" height="720" decoding="async" fetchpriority="high"><span class="cover-avatar" data-credit="presence" aria-hidden="true"></span>
+    </figure>
+    <div class="article-tools"></div>
+    <div class="article__body">
+<h3><strong>1. Risk Calculation (R): How Risky Is Your Portfolio?</strong></h3>
+<p>Risk is determined by the types of tokens you hold and their proportions. Each token category receives a <strong>weight</strong> corresponding to its risk level:</p>
+<ul>
+<li><strong>USD (Stablecoins):</strong> 0.1 (lowest risk)</li>
+<li><strong>Bitcoin/Ethereum:</strong> 0.3</li>
+<li><strong>Blue Chip Tokens:</strong> 0.6</li>
+<li><strong>Other Tokens:</strong> 1.0 (highest risk)</li>
+</ul>
+<h4>Step 1: Calculate Weighted Risk</h4>
+<p>For each token category, multiply its portfolio percentage by its risk weight:<br>
+<code>Weighted Risk = (Percentage of Token × Risk Weight)</code><br>
+Sum the results across all categories.</p>
+<h4>Step 2: Normalize Risk</h4>
+<p>Convert the result to a scale where 0% represents the lowest risk and 100% the highest:<br>
+<code>Normalized Risk = ((Weighted Risk - 10) / 90) × 100</code></p>
+<h4>Example Portfolio:</h4>
+<ul>
+<li>40% USD, 30% Ethereum, 20% Blue Chips, 10% Other Tokens</li>
+</ul>
+<ol>
+<li>Calculate Weighted Risk:
+<ul>
+<li>USD: 40% × 0.1 = 4</li>
+<li>Ethereum: 30% × 0.3 = 9</li>
+<li>Blue Chips: 20% × 0.6 = 12</li>
+<li>Other Tokens: 10% × 1.0 = 10<br>
+Total Weighted Risk = 4 + 9 + 12 + 10 = 35</li>
+</ul>
+</li>
+<li>Normalize Risk:<br>
+<code>Normalized Risk = ((35 - 10) / 90) × 100 = 27.78%</code></li>
+</ol>
+<hr>
+<h3><strong>2. Sentiment Score (S): What Is the Market Mood Around Your Tokens?</strong></h3>
+<p>The sentiment score reflects market confidence in the tokens held. Each token receives a sentiment weight:</p>
+<ul>
+<li><strong>Bullish:</strong> 1.0</li>
+<li><strong>Neutral:</strong> 0.5</li>
+<li><strong>Bearish:</strong> 0.0</li>
+</ul>
+<h4>Step 1: Normalize the Portfolio</h4>
+<p>Exclude unrated tokens, then rescale the percentages of the remaining tokens to total 100%.<br>
+<code>Normalized Percentage = (Original Percentage / Total Rated Percentage) × 100</code></p>
+<h4>Step 2: Calculate the Sentiment Score</h4>
+<p>For each rated token, multiply its normalized percentage by its sentiment weight:<br>
+<code>Sentiment Contribution = (Normalized Percentage × Sentiment Weight)</code><br>
+Add the contributions for all rated tokens.</p>
+<h4>Example Portfolio Sentiment:</h4>
+<ul>
+<li>40% Bullish, 30% Bearish, 20% Neutral, 10% Unrated</li>
+</ul>
+<ol>
+<li>Normalize Portfolio:
+<ul>
+<li>Bullish: (40% / 90%) × 100 = 44.4%</li>
+<li>Bearish: (30% / 90%) × 100 = 33.3%</li>
+<li>Neutral: (20% / 90%) × 100 = 22.2%</li>
+</ul>
+</li>
+<li>Calculate Sentiment Score:<br>
+<code>Sentiment Score = (44.4 × 1.0) + (33.3 × 0.0) + (22.2 × 0.5) = 55.5%</code></li>
+</ol>
+<hr>
+<h3><strong>3. Diversification Score (D): How Balanced Is Your Portfolio?</strong></h3>
+<p>The diversification score consists of three sub-scores:</p>
+<h4><strong>a) Distribution Score (40%)</strong></h4>
+<p>This component measures how evenly token percentages are distributed, using the Herfindahl-Hirschman Index (HHI):<br>
+<code>HHI = Sum of (Percentage of Each Token in Decimal Form²)   Distribution Score = ((1 - HHI) / 0.8) × 100</code></p>
+<h4><strong>b) Category Coverage (30%)</strong></h4>
+<p>This measures how many of the five main token categories are represented, such as stablecoins, BTC/ETH, and Blue Chips:<br>
+<code>Category Score = (Number of Categories Represented / 5) × 100</code></p>
+<h4><strong>c) Asset Balance Score (30%)</strong></h4>
+<p>This component is based on the share of stable assets (USD):</p>
+<ul>
+<li>If Stable Assets &lt; 20%: <code>Balance Score = (Stable Assets / 20) × 100</code></li>
+<li>If Stable Assets &gt; 40%: <code>Balance Score = ((60 - Stable Assets) / 20) × 100</code></li>
+<li>If Stable Assets are between 20%-40%: <code>Balance Score = 100</code></li>
+</ul>
+<h4>Final Diversification Score:</h4>
+<p><code>Diversification Score = (Distribution Score × 0.4) + (Category Score × 0.3) + (Balance Score × 0.3)</code></p>
+<h4>Example Portfolio:</h4>
+<ul>
+<li>30% Ethereum, 30% Bitcoin, 20% USD, 20% Blue Chips</li>
+</ul>
+<ol>
+<li>Distribution Score:<br>
+<code>HHI = (0.3² + 0.3² + 0.2² + 0.2²) = 0.26   Distribution Score = ((1 - 0.26) / 0.8) × 100 = 92.5</code></li>
+<li>Category Score:<br>
+4 categories represented.<br>
+<code>Category Score = (4 / 5) × 100 = 80</code></li>
+<li>Asset Balance Score:<br>
+USD percentage = 20% (optimal range).<br>
+<code>Balance Score = 100</code></li>
+<li>Final Diversification Score:<br>
+<code>Diversification Score = (92.5 × 0.4) + (80 × 0.3) + (100 × 0.3) = 91</code></li>
+</ol>
+<hr>
+<h3><strong>4. Transaction Activity (T): How Active Are You?</strong></h3>
+<p>This component compares your transaction count with the average user's activity.<br>
+<code>Transaction Score = min((Your Transactions / 20), 5)</code></p>
+<h4>Example:</h4>
+<p>If your transactions are 150% of the average user's:<br>
+<code>Transaction Score = min(150 / 20, 5) = 5</code></p>
+<hr>
+<p>The final score uses <strong>Risk (R)</strong>, <strong>Diversification (D)</strong>, and <strong>Transaction Activity (T)</strong>:</p>
+<h4>Step 1: Calculate the Composite Score (C):</h4>
+<p><code>Composite Score = (((100 - Risk Score) × 0.5) + (Diversification Score × 0.5)) / 10</code></p>
+<h4>Step 2: Calculate the Final Score:</h4>
+<p><code>Final Score = (((Composite Score + Transaction Score) / 15) × 100)</code></p>
+<h4>Example:</h4>
+<ul>
+<li>Risk Score = 30</li>
+<li>Diversification Score = 80</li>
+<li>Transaction Score = 5</li>
+</ul>
+<ol>
+<li>Composite Score:<br>
+<code>Composite Score = (((100 - 30) × 0.5) + (80 × 0.5)) / 10 = 7.5</code></li>
+<li>Final Score:<br>
+<code>Final Score = (((7.5 + 5) / 15) × 100 = 83.33%</code></li>
+</ol>
+<hr>
+<ul>
+<li><strong>High Score (&gt;80):</strong> Strong portfolio balance and activity.</li>
+<li><strong>Medium Score (50-80):</strong> Moderate performance with scope for improvement.</li>
+<li><strong>Low Score (&lt;50):</strong> The portfolio may be risky, inactive, or insufficiently diversified.</li>
+</ul>
+
+    </div>
+
+    <aside class="article-disclaimer" aria-label="Disclaimer">
+      <p>Views expressed in “posts” (including articles, podcasts, videos, and social media) are those of the individuals quoted therein and are not necessarily the views of AH Presence Media, L.L.C. (“Presence”) or its respective affiliates. Certain information contained in here has been obtained from third-party sources, including from portfolio companies of funds managed by Presence. While taken from sources believed to be reliable, Presence has not independently verified such information and makes no representations about the enduring accuracy of the information or its appropriateness for a given situation.</p>
+      <p>This content is provided for informational purposes only, and should not be relied upon as legal, business, investment, or tax advice. You should consult your own advisers as to those matters. References to any securities or digital assets are for illustrative purposes only, and do not constitute an investment recommendation or offer to provide investment advisory services.</p>
+      <p>Charts and graphs provided within are for informational purposes solely and should not be relied upon when making any investment decision. Past performance is not indicative of future results. The content speaks only as of the date indicated. Any projections, estimates, forecasts, targets, prospects, and/or opinions expressed in these materials are subject to change without notice and may differ or be contrary to opinions expressed by others.</p>
+    </aside>
+
+    <template data-presence-slot="FOLLOW:START"></template>
+
+    <template data-presence-slot="FOLLOW:END"></template>
+
+  </article>
+
+  <aside class="sidebar article-sidebar" aria-label="Related coverage">
+    <nav class="article-related" aria-labelledby="more-from-presence">
+      <h2 id="more-from-presence">More from Presence</h2>
+      <ul>
+        <li><a href="/articles/2020-11-12_a-guide-to-leading-defi-indices-for-a-crypto-portfolio-7c4865a9/">A guide to leading DeFi indices for a crypto portfolio</a></li>
+        <li><a href="/articles/2020-01-31_how-to-build-a-crypto-native-portfolio-427809a1/">How to Build a Crypto-Native Portfolio</a></li>
+        <li><a href="/articles/2024-08-09_how-to-make-your-portfolio-more-resilient-to-a-crypto-downturn-d977a0e5/">How to Make Your Portfolio More Resilient to a Crypto Downturn</a></li>
+      </ul>
+    </nav></aside>
+</main>
+
+<footer class="footer">
+  <div class="catalog-wrap footer__inner">
+    <div class="footer__brand">
+      <a class="brand" href="/">
+        <img class="brand__mark" src="/assets/img/presence-logo.webp" width="32" height="32" alt="" loading="lazy" decoding="async">
+        <span class="brand__word">PRESENCE</span>
+      </a>
+      <p>Independent reporting on crypto markets, technology and the companies behind them.</p>
+      <p class="footer__disclosure">Market coverage is for general information. Investment decisions are the reader’s own.</p>
+    </div>
+    <nav aria-label="Footer sections">
+      <ul>
+        <li><a href="/news/">News</a></li>
+        <li><a href="/crypto/">Crypto</a></li>
+        <li><a href="/technology/">Technology</a></li>
+        <li><a href="/companies/">Companies</a></li>
+      </ul>
+    </nav>
+    <nav aria-label="About and contact">
+      <ul>
+        <li><a href="/about/">About Presence</a></li>
+        <li><a href="/contact/">Tips &amp; corrections</a></li>
+        <li><a href="/contact/?reason=advertising#contact-form">Advertise with us</a></li>
+      </ul>
+    </nav>
+    <nav aria-label="Reader resources">
+      <ul>
+        <li><a href="/premium/">Presence Premium</a></li>
+        <li><a href="/search/">Search the archive</a></li>
+        <li><a href="/newsletter/feed.xml">Daily digest RSS</a></li>
+        <li><a href="/mcp/">MCP server</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="catalog-wrap footer__legal">
+    <span>&copy; <span data-year>2026</span> PRESENCE | All Rights Reserved.</span>
+    <nav class="footer__updates" aria-label="Publication updates">
+      <a href="/newsletter/">Newsletter</a>
+    </nav>
+    <nav class="footer__social" aria-label="Follow Presence">
+      <ul>
+        <li>
+          <a href="https://x.com/PresenceWeb3" target="_blank" rel="noopener noreferrer" aria-label="Presence on X" title="X">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+              <path d="M14.234 10.162 22.977 0h-2.072l-7.591 8.824L7.251 0H.258l9.168 13.343L.258 24H2.33l8.016-9.318L16.749 24h6.993zm-2.837 3.299-.929-1.329L3.076 1.56h3.182l5.965 8.532.929 1.329 7.754 11.09h-3.182z"/>
+            </svg>
+          </a>
+        </li>
+        <li>
+          <a href="https://t.me/presencemedia" target="_blank" rel="noopener noreferrer" aria-label="Presence on Telegram" title="Telegram">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+              <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+            </svg>
+          </a>
+        </li>
+        <li>
+          <a href="mailto:info@presence.news" aria-label="Email Presence" title="info@presence.news">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true" focusable="false">
+              <rect x="2" y="4.5" width="20" height="15" rx="1.5"/>
+              <path d="m3 6 9 7 9-7"/>
+            </svg>
+          </a>
+        </li>
+        <li>
+          <a href="/feed.xml" aria-label="Presence RSS feed" title="RSS">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true" focusable="false">
+              <circle cx="5" cy="19" r="2" fill="currentColor" stroke="none"/>
+              <path d="M4 11a9 9 0 0 1 9 9M4 4a16 16 0 0 1 16 16"/>
+            </svg>
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </div>
+  <template data-newsletter-invite>
+    <aside class="newsletter-invite" aria-label="Presence newsletter">
+      <p class="newsletter-invite__intro">Get new stories by email.</p>
+      <a class="newsletter-invite__cta" href="/newsletter/#subscribe">Subscribe</a>
+      <button class="newsletter-invite__dismiss" type="button" aria-label="Dismiss newsletter invitation"><span aria-hidden="true">&times;</span></button>
+      <form data-newsletter-subscribe hidden method="post" action="https://api.follow.it/subscription-form/V2w0UFFkM1RLNnc4YjRxR2FId1NSZnJkdWpTQjNHVnlWY0lBdzhJMmtCcytNMmFEaXN5WGR3WkpWUGpaZUpMQWYrcitCTXF1U3p4VGJMU2FMR1lHNDV3VG5tU2RvZUd5VGkxd20wSW5vcVp2MExYZm8vTUtlZzd2REFpV0JDamJ8aUFYRDNXQ0xLd3VXeDhCendaQVhaNDNvZDZIY2ZNd2NWdVBNWW92eTJVaz0=/8">
+        <label for="invite-newsletter-email">Email address</label>
+        <div class="newsletter-form-row">
+          <input type="email" name="email" id="invite-newsletter-email" placeholder="you@example.com" autocomplete="email" maxlength="254" required>
+          <button type="submit" class="btn btn--grad">Subscribe</button>
+        </div>
+        <p>Email delivery by follow.it. Unsubscribe in any email.</p>
+      </form>
+    </aside>
+  </template>
+</footer>
+
+<script src="/assets/js/reading.js?v=44d087d93b1461bc"></script>
+<script src="/assets/js/site.js?v=14653d670e76f897"></script>
+</body>
+</html>

@@ -1,0 +1,466 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; connect-src 'self'; font-src 'self'; form-action https://api.follow.it/subscription-form/V2w0UFFkM1RLNnc4YjRxR2FId1NSZnJkdWpTQjNHVnlWY0lBdzhJMmtCcytNMmFEaXN5WGR3WkpWUGpaZUpMQWYrcitCTXF1U3p4VGJMU2FMR1lHNDV3VG5tU2RvZUd5VGkxd20wSW5vcVp2MExYZm8vTUtlZzd2REFpV0JDamJ8aUFYRDNXQ0xLd3VXeDhCendaQVhaNDNvZDZIY2ZNd2NWdVBNWW92eTJVaz0=/8 https://follow.it; frame-src 'none'; img-src 'self'; manifest-src 'none'; media-src 'none'; object-src 'none'; script-src 'self'; style-src 'self'; worker-src 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="no-referrer">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>📒 Guide: Becoming an Eth2 Validator — PRESENCE</title>
+<meta name="description" content="A practical guide to setting up an Eth2 validator node">
+<link rel="icon" href="/assets/img/presence-icon.png" type="image/png">
+<script src="/assets/js/theme.js?v=6e6d87c6d2ac2486"></script>
+<link rel="stylesheet" href="/assets/css/presence-footers.css?v=44eca407f267c67a">
+<link rel="stylesheet" href="/assets/css/fonts.css?v=cada80bc581fd7fe">
+<link rel="stylesheet" href="/assets/css/site.css?v=a51f796c3b969214">
+<template data-presence-slot="SEO:START"></template>
+<link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="canonical" href="https://presence.news/articles/2020-11-06_guide-becoming-an-eth2-validator-09afb982/">
+<link rel="alternate" type="application/rss+xml" title="PRESENCE RSS" href="https://presence.news/feed.xml">
+<meta name="robots" content="max-image-preview:large">
+<meta property="og:url" content="https://presence.news/articles/2020-11-06_guide-becoming-an-eth2-validator-09afb982/">
+<meta property="og:image" content="https://presence.news/assets/img/presence-banner-82e5cd328f.png">
+<meta property="og:image:secure_url" content="https://presence.news/assets/img/presence-banner-82e5cd328f.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1500">
+<meta property="og:image:height" content="500">
+<meta property="og:image:alt" content="Presence — crypto, technology, and the people behind it.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://presence.news/assets/img/presence-banner-82e5cd328f.png">
+<meta name="twitter:image:alt" content="Presence — crypto, technology, and the people behind it.">
+<link rel="preload" href="/assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<meta property="article:published_time" content="2020-11-04">
+<meta property="article:modified_time" content="2020-11-06">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="PRESENCE">
+<meta property="og:title" content="📒 Guide: Becoming an Eth2 Validator">
+<meta property="og:description" content="A practical guide to setting up an Eth2 validator node">
+<meta name="twitter:title" content="📒 Guide: Becoming an Eth2 Validator">
+<meta name="twitter:description" content="A practical guide to setting up an Eth2 validator node">
+<meta name="twitter:site" content="@PresenceWeb3">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://presence.news/#organization",
+      "name": "PRESENCE",
+      "url": "https://presence.news/",
+      "logo": "https://presence.news/assets/img/presence-icon.png",
+      "sameAs": [
+        "https://t.me/presencemedia",
+        "https://x.com/PresenceWeb3"
+      ]
+    },
+    {
+      "@type": "Article",
+      "@id": "https://presence.news/articles/2020-11-06_guide-becoming-an-eth2-validator-09afb982/#article",
+      "headline": "📒 Guide: Becoming an Eth2 Validator",
+      "description": "A practical guide to setting up an Eth2 validator node",
+      "mainEntityOfPage": "https://presence.news/articles/2020-11-06_guide-becoming-an-eth2-validator-09afb982/",
+      "image": [
+        "https://presence.news/assets/img/presence-banner-82e5cd328f.png"
+      ],
+      "thumbnailUrl": "https://presence.news/assets/img/presence-banner-82e5cd328f.png",
+      "publisher": {
+        "@id": "https://presence.news/#organization"
+      },
+      "datePublished": "2020-11-04",
+      "dateModified": "2020-11-06",
+      "articleSection": "Guide / Crypto"
+    }
+  ]
+}
+</script>
+<template data-presence-slot="SEO:END"></template>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav">
+  <div class="wrap nav__inner">
+    <a class="brand" href="/" aria-label="Presence home">
+      <img class="brand__mark" src="/assets/img/presence-logo.webp" alt="" decoding="async">
+      <span class="brand__word">PRESENCE</span>
+    </a>
+    <nav class="nav__links" id="nav-menu" aria-label="Primary navigation">
+      <a href="/news/" aria-current="page">News</a>
+      <a href="/crypto/">Crypto</a>
+      <a href="/technology/">Technology</a>
+      <a href="/companies/">Companies</a>
+      <a href="/mcp/">MCP</a>
+
+      <a href="/about/">About</a>
+      <a href="/contact/">Contact</a>
+      <a class="nav-premium" href="/premium/">Premium</a>
+    </nav>
+    <div class="nav__cta">
+      <a class="nav-search-link" href="/search/">Search</a>
+      <a class="nav-saved" href="/saved/" title="Saved stories and reading progress" aria-label="Saved"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v17l-7-5-7 5z"></path></svg><span>Saved</span></a>
+      <a class="nav-account-link" href="/account/" aria-label="Create an account or sign in"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 8a4 4 0 1 1-8 0 4 4 0 1 1 8 0M4.5 21a7.5 6 0 0 1 15 0"/></svg>Account</a>
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Menu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main" class="wrap article-layout">
+  <article class="article--news archive-entry" data-previous-urls="/articles/2020-11-04_guide-becoming-an-eth2-validator-09afb982/">
+    <span class="article__cat">Guide / Crypto</span>
+    <h1 class="article__title">📒 Guide: Becoming an Eth2 Validator</h1>
+    <p class="article__meta"><span class="article__info"><time datetime="2020-11-06">November 6, 2020</time> <span class="article__duration"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 1 0 18 9 9 0 1 1 0-18M12 7v5l3 2"></path></svg>7 min read</span></span></p>
+
+    <figure class="article__hero-media">
+      <img src="/assets/img/series/crypto-2-58b491acba-1280.webp" alt="An orange link connects two emerald links." width="1280" height="720" decoding="async" fetchpriority="high"><span class="cover-avatar" data-credit="presence" aria-hidden="true"></span>
+    </figure>
+    <div class="article-tools"></div>
+    <div class="article__body">
+<p>A practical guide to setting up an Eth2 validator node</p>
+<p><em>Last updated: November 4th, 2020</em></p>
+<hr>
+<p><a href="https://blog.ethereum.org/2020/11/04/eth2-quick-update-no-19/" target="_blank" rel="noopener noreferrer">Eth2 has arrived</a>.</p>
+<p>That means <a href="https://twitter.com/RyanSAdams/status/1324016362939973632?s=20" target="_blank" rel="noopener noreferrer">ETH staking is now possible</a>. It also marks the birth of ether as a digital bond.</p>
+<p>The staking contract is open, and Eth2 is scheduled to launch on December 1st, 2020. After years of work, the project is nearing this milestone. The moment has generated considerable excitement.</p>
+<p>This guide is for people who want to run a validator node on Mainnet. A previous guide helped users get set up on the Medalla testnet in August; the testnet guide remains available for practice.</p>
+<p>Now the Mainnet launch is approaching, and the stakes are real.</p>
+<p>Thanks to <a href="https://twitter.com/StakeETH" target="_blank" rel="noopener noreferrer">Collin Myers</a> and <a href="https://twitter.com/MaraSchmiedt" target="_blank" rel="noopener noreferrer">Mara Schmiedt</a> of <a href="https://consensys.net/" target="_blank" rel="noopener noreferrer">ConsenSys</a>, <a href="https://codefi.consensys.net/" target="_blank" rel="noopener noreferrer">CodeFi</a>, and <a href="https://bisontrails.co/" target="_blank" rel="noopener noreferrer">Bison Trails</a> for putting this guide together. It is intended to help members of the Ethereum community get started with Eth2. 👏</p>
+<p>This is the frontier.</p>
+<p>— Ryan Sean Adams</p>
+<hr>
+<h2>Running an Eth2 Validator Node: A Guide</h2>
+<p>This guide covers:</p>
+<ol>
+<li>Recommended hardware</li>
+<li>Eth2 staking and Ethereum staking</li>
+<li>How to stake Ethereum</li>
+<li>Choosing and installing a client</li>
+<li>Setting up an Eth1 node</li>
+<li>Using the Eth2 Launch Pad</li>
+<li>Additional resources</li>
+</ol>
+<hr>
+<h2><strong>1. Hardware Requirements</strong></h2>
+<p>Eth2’s decentralized design is expected to support validators running on a range of infrastructure, including on-premises hardware and cloud services.</p>
+<hr>
+<p>👉 <em>If you have not staked ETH before, the Medalla Testnet offers a way to get involved and time to determine which setup provides reliable performance.</em></p>
+<p><em>Test your setup before starting. To try it on the Medalla testnet, visit the <a href="https://medalla.launchpad.ethereum.org/" target="_blank" rel="noopener noreferrer">Medalla Launchpad</a>.</em></p>
+<hr>
+<p>The recommendations below include hardware specifications, resource links, and guides to help you prepare.</p>
+<h4><strong>Recommended Specifications</strong></h4>
+<ul>
+<li><strong>Operating System:</strong> 64-bit Linux, Mac OS X, Windows</li>
+<li><strong>Processor:</strong> Intel Core i7-4770 or AMD FX-8310 (or better)</li>
+<li><strong>Memory:</strong> 8GB RAM</li>
+<li><strong>Storage:</strong> 100GB available space SSD</li>
+<li><strong>Internet:</strong> Broadband internet connection (10 Mbps)</li>
+<li><strong>Power:</strong> Uninterruptible power supply (UPS)</li>
+</ul>
+<p><strong>DigitalOcean equivalent (<em><strong>cloud provider</strong></em>):</strong></p>
+<ul>
+<li>
+<p><a href="https://www.digitalocean.com/pricing/" target="_blank" rel="noopener noreferrer">Standard Droplet</a></p>
+<ul>
+<li><strong>Memory:</strong> 8GB RAM</li>
+<li><strong>Storage:</strong> 160GB available space SSD</li>
+<li><strong>Uptime:</strong> 99.99%</li>
+<li><strong>Availability:</strong> 8 data centers</li>
+<li><strong>$/HR:</strong> $0.060</li>
+<li><strong>$/MO:</strong> $40</li>
+</ul>
+</li>
+</ul>
+<p><strong>Hardware equivalent:</strong></p>
+<ul>
+<li><a href="https://www.amazon.com/ZOTAC-Passive-Cooled-Quad-core-Barebones-ZBOX-CI662NANO-U/dp/B08CVW7ZTC/ref=sr_1_14?crid=3H3C58N0E4ADZ&amp;dchild=1&amp;keywords=mini+pc+barebones+i7&amp;qid=1598263033&amp;sprefix=mini+PC+barebones+%2Caps%2C767&amp;sr=8-14" target="_blank" rel="noopener noreferrer">ZOTAC ZBOX CI662 Nano Silent Passive-Cooled Mini PC 10th Gen Intel Core i7</a></li>
+<li>SanDisk Ultra 3D NAND 2TB Internal SSD</li>
+<li><a href="https://www.amazon.com/Corsair-Vengeance-Performance-Unbuffered-Generation/dp/B08BLVHWXD/ref=sr_1_2?dchild=1&amp;keywords=CORSAIR+VENGEANCE+SODIMM+16GB+%282x8GB%29&amp;qid=1598262850&amp;sr=8-2" target="_blank" rel="noopener noreferrer">Corsair Vengeance Performance SODIMM Memory 16GB (2x8GB)</a></li>
+</ul>
+<h4><strong>Minimum Requirements</strong></h4>
+<ul>
+<li><strong>Operating System:</strong> 64-bit Linux, Mac OS X, Windows</li>
+<li><strong>Processor:</strong> Intel Core i5-760 or AMD FX-8110 (or better)</li>
+<li><strong>Memory:</strong> 4GB RAM</li>
+<li><strong>Storage:</strong> 20GB available space SSD</li>
+<li><strong>Internet:</strong> Broadband internet connection (10 Mbps)</li>
+<li><strong>Power:</strong> Uninterruptible power supply (UPS)</li>
+</ul>
+<p><strong>DigitalOcean equivalent:</strong></p>
+<ul>
+<li>
+<p><a href="https://www.digitalocean.com/pricing/" target="_blank" rel="noopener noreferrer">Standard Droplet</a></p>
+<ul>
+<li><strong>Memory:</strong> 4GB RAM</li>
+<li><strong>Storage:</strong> 80GB available space SSD</li>
+<li><strong>Uptime:</strong> 99.99%</li>
+<li><strong>Availability:</strong> 8 data centers</li>
+<li><strong>$/HR:</strong> $0.030</li>
+<li><strong>$/MO:</strong> $20</li>
+</ul>
+</li>
+</ul>
+<p><strong>Hardware equivalent:</strong></p>
+<ul>
+<li><a href="https://www.amazon.com/ZOTAC-Passive-Cooled-Quad-core-Barebones-ZBOX-CI642NANO-U/dp/B08BBN3LS5?dchild=1&amp;keywords=mini+pc+barebones+i5&amp;qid=1598263166&amp;sr=8-41" target="_blank" rel="noopener noreferrer">ZOTAC ZBOX CI642 Nano Silent Passive-Cooled Mini PC 10th Gen Intel Core i5</a></li>
+<li>SanDisk Ultra 3D NAND 2TB Internal SSD</li>
+<li><a href="https://www.amazon.com/Corsair-Vengeance-Performance-CMSX8GX4M1A2400C16-2400MHz/dp/B077SB72QN?dchild=1&amp;keywords=CORSAIR+VENGEANCE+SODIMM+8GB&amp;qid=1598263273&amp;sr=8-1" target="_blank" rel="noopener noreferrer">Corsair Vengeance Performance SODIMM Memory 8GB</a></li>
+</ul>
+<hr>
+<h2><strong>2. Choosing and Installing a Client</strong></h2>
+<p>Eth2 launches with several client implementations, giving validators a choice of software for operating their validators.</p>
+<p>At the time of writing, four client teams have production-ready implementations available to try:</p>
+<h4><strong>Client Teams</strong></h4>
+<ul>
+<li>
+<p><strong>Prysm by Prysmatic Labs</strong> (<a href="https://discord.gg/KSA7rPr" target="_blank" rel="noopener noreferrer">Discord</a></p>
+<p><a href="https://github.com/prysmaticlabs/prysm" target="_blank" rel="noopener noreferrer">Prysm</a> is an Ethereum 2.0 protocol implementation written in Go, with an emphasis on usability, security, and reliability. It is released under the GPL-3.0 license.</p>
+<ul>
+<li><em>Instructions:</em> <a href="https://docs.prylabs.network/docs/getting-started/" target="_blank" rel="noopener noreferrer">Prysm documentation</a></li>
+<li><em>GitHub:</em> <a href="https://github.com/prysmaticlabs/prysm/" target="_blank" rel="noopener noreferrer">Prysm repository</a></li>
+</ul>
+</li>
+<li>
+<p><strong>Lighthouse by Sigma Prime</strong> (<a href="https://discord.gg/cyAszAh" target="_blank" rel="noopener noreferrer">Discord</a></p>
+<p><a href="https://github.com/sigp/lighthouse" target="_blank" rel="noopener noreferrer">Lighthouse</a> is an Eth2 client implemented in Rust, with a strong focus on speed and security. Its developer, <a href="https://sigmaprime.io/" target="_blank" rel="noopener noreferrer">Sigma Prime</a>, is an information-security and software-engineering firm. Lighthouse is available under the Apache 2.0 License.</p>
+<ul>
+<li><em>Instructions:</em> <a href="https://lighthouse-book.sigmaprime.io/" target="_blank" rel="noopener noreferrer">Lighthouse documentation</a></li>
+<li><em>GitHub:</em> <a href="https://github.com/sigp/lighthouse" target="_blank" rel="noopener noreferrer">Lighthouse repository</a></li>
+</ul>
+</li>
+<li>
+<p><strong>Teku by ConsenSys</strong> (<a href="https://discord.gg/7hPv2T6" target="_blank" rel="noopener noreferrer">Discord</a></p>
+<p><a href="https://pegasys.tech/teku/" target="_blank" rel="noopener noreferrer">PegaSys Teku</a> is a Java-based Ethereum 2.0 client designed to meet institutional needs and security requirements. It is written in Java and released under the Apache 2 license; Java is noted for its maturity and ubiquity.</p>
+<ul>
+<li><em>Instructions:</em> <a href="https://docs.teku.pegasys.tech/en/latest/HowTo/Get-Started/Build-From-Source/" target="_blank" rel="noopener noreferrer">Teku documentation</a></li>
+<li><em>GitHub:</em> <a href="https://github.com/PegaSysEng/teku" target="_blank" rel="noopener noreferrer">Teku repository</a></li>
+</ul>
+</li>
+<li>
+<p><strong>Nimbus by Status</strong> (<a href="https://discord.gg/XRxWahP" target="_blank" rel="noopener noreferrer">Discord</a></p>
+<p><a href="https://our.status.im/tag/nimbus/" target="_blank" rel="noopener noreferrer">Nimbus</a> is a research project and an Ethereum 2.0 client designed to work well on embedded systems and personal mobile devices, including older phones with limited resources. Nimbus is written in Nim, a language with Python-like syntax that compiles to C, and is released under Apache 2.</p>
+<ul>
+<li><em>Instructions:</em> <a href="https://nimbus.team/docs/" target="_blank" rel="noopener noreferrer">Nimbus documentation</a></li>
+<li><em>GitHub:</em> <a href="https://github.com/status-im/nim-beacon-chain" target="_blank" rel="noopener noreferrer">Nimbus repository</a></li>
+</ul>
+</li>
+</ul>
+<hr>
+<h2><strong>3. Install an Eth1 Node</strong></h2>
+<p>To run an Eth2 validator, you also need an Eth1 node to monitor deposits of 32 ETH into the validator deposit contract. Several options are available for setting up an Eth1 node:</p>
+<p><strong>Self-hosted:</strong></p>
+<ul>
+<li><a href="https://www.parity.io/ethereum/" target="_blank" rel="noopener noreferrer">OpenEthereum</a></li>
+<li><a href="https://geth.ethereum.org/" target="_blank" rel="noopener noreferrer">Geth</a></li>
+<li><a href="https://besu.hyperledger.org/en/stable/" target="_blank" rel="noopener noreferrer">Besu</a></li>
+<li><a href="https://www.nethermind.io/" target="_blank" rel="noopener noreferrer">Nethermind</a></li>
+</ul>
+<p><strong>Third-party hosted:</strong></p>
+<ul>
+<li><a href="https://infura.io/" target="_blank" rel="noopener noreferrer">Infura</a></li>
+</ul>
+<hr>
+<h2><strong>4. Running an Eth2 Validator</strong></h2>
+<h4><strong>Step 1: Obtain ETH</strong></h4>
+<p>If you are new to Ethereum, acquiring ETH is an important first step. Each Eth2 validator requires 32 ETH. Becoming a validator is a long-term commitment—potentially lasting years.</p>
+<p>If you need to acquire ETH, the exchanges listed below are options:</p>
+<ul>
+<li><strong>Fiat on-ramp exchange (U.S.):</strong> Coinbase or <a href="https://gemini.com/" target="_blank" rel="noopener noreferrer">Gemini</a></li>
+<li><strong>Fiat on-ramp exchange (non-U.S.):</strong> Binance or Kraken</li>
+<li><strong>Ethereum DEX:</strong> <a href="https://app.uniswap.org/#/" target="_blank" rel="noopener noreferrer">Uniswap</a></li>
+</ul>
+<h4><strong>Step 2: Visit the <a href="https://launchpad.ethereum.org/" target="_blank" rel="noopener noreferrer">Eth2 Launchpad</a></strong></h4>
+<p>Over the preceding months, the <a href="https://ethereum.org/en/foundation/" target="_blank" rel="noopener noreferrer">Ethereum Foundation (EF)</a>, Codefi Activate, and Deep Work Studio have worked on an interface to help users stake and become Ethereum 2.0 validators.</p>
+<p>Their work resulted in the <a href="https://launchpad.ethereum.org/" target="_blank" rel="noopener noreferrer">Eth2 Launch Pad</a>, an application that guides users through generating Eth2 key pairs and depositing 32 ETH into the official Eth2 Mainnet contract.</p>
+<p>The Launch Pad is intended for home validators: hobbyists who plan to operate their own validator and are comfortable using commands in a computer terminal.</p>
+<h4><strong>Step 2a: Review the overview and do your due diligence</strong></h4>
+<p>Read the material in this section carefully. The overview is designed to explain the process and the risks involved in staking ETH.</p>
+<h4><strong>Step 3: Generate your key pairs and mnemonic phrase</strong></h4>
+<p>For each validator, you must generate a validator key pair and a mnemonic phrase, which can later be used to generate your withdrawal key.</p>
+<p>Start by selecting how many validators you plan to run and the operating system you will use.</p>
+<p>The Launchpad provides two ways to generate deposit keys.</p>
+<p>Instructions for your operating system are available <a href="https://github.com/ethereum/eth2.0-deposit-cli/blob/master/README.md" target="_blank" rel="noopener noreferrer">in the deposit CLI README</a>.</p>
+<p>The first option is to download the binary executable from the <a href="https://github.com/ethereum/eth2.0-deposit-cli/releases/" target="_blank" rel="noopener noreferrer">Eth2 GitHub repository</a> and run the <code>./deposit</code> command in a terminal.</p>
+<p><strong>Verify the URL and confirm that you are using the correct one.</strong></p>
+<p>Alternatively, build the deposit CLI tool from its Python source code. Follow the instructions to install the required development libraries and the tool itself.</p>
+<p>After installing and running the deposit CLI in a terminal, you will be prompted to:</p>
+<ol>
+<li>Choose the number of validators to run.</li>
+<li>Select the language for generating your mnemonic phrase.</li>
+<li>Specify the network (mainnet) for your validator.</li>
+</ol>
+<p><strong>Make sure you set <code>--chain mainnet</code> for Mainnet; otherwise, the deposit will be invalid.</strong></p>
+<p>Next, set and confirm a password to generate your mnemonic phrase. <strong>Write it down, store it in a safe place, and keep it offline.</strong></p>
+<p>After completing this step, the tool should display a confirmation screen.</p>
+<p>For questions about the deposit CLI, consult the <a href="https://github.com/ethereum/eth2.0-deposit-cli" target="_blank" rel="noopener noreferrer">GitHub repository</a>.</p>
+<h4><strong>Step 4: Upload your deposit file</strong></h4>
+<p>Upload the deposit <code>.json</code> file generated in the previous step.</p>
+<p>It is in the <code>/eth2.0-deposit-cli/validator_keys</code> directory and is named <code>deposit-data-[timestamp].json</code>.</p>
+<h4><strong>Step 5: Connect your wallet</strong></h4>
+<p>Connect your Web3 wallet, then select Continue. <strong>Make sure Mainnet is selected in your wallet settings.</strong></p>
+<hr>
+<h4><strong>Step 6: Review the transaction and initiate the deposit</strong></h4>
+<p>After connecting your wallet and confirming your address, you will see a summary showing the total ETH to send to the deposit contract, based on the number of validators you selected.</p>
+<p>Accept the alert checks and click Confirm to proceed to the deposit.</p>
+<p>Select ‘<em>Initiate the Transaction</em>’ to send your ETH to the official Eth2 Deposit Contract.</p>
+<p>Confirm the 32 ETH deposit for each validator through your wallet.</p>
+<p>Once the transaction is confirmed, the deposit is complete and you can take part as a staker in this milestone for Web3.</p>
+<p>Congratulations! 🥳</p>
+<hr>
+<h2><strong>6. Additional Content and Resources</strong></h2>
+<p>Before beginning, validators should also review client-specific guides. The steps above may occur in a different order depending on the client selected.</p>
+<p>The following resources provide further detail on the process.</p>
+<h4><strong>Recommended Resources for Eth2 Validators</strong></h4>
+<p><em>These resources are recommended after you have chosen a client:</em></p>
+<p><strong>Eth2 block explorers:</strong></p>
+<ul>
+<li><a href="https://eth2stats.io/medalla-testnet" target="_blank" rel="noopener noreferrer">Eth2Stats</a></li>
+<li><a href="https://beaconcha.in/" target="_blank" rel="noopener noreferrer">Beaconcha.in</a></li>
+<li><a href="https://beaconscan.com/" target="_blank" rel="noopener noreferrer">BeaconScan</a></li>
+</ul>
+<p><strong>Infrastructure and hardware</strong></p>
+<ul>
+<li><a href="https://hudsonjameson.com/2020-05-18-eth-2-0-staking-and-more-with-topaz-and-dappnode-for-under-750/" target="_blank" rel="noopener noreferrer">Hudson Jameson: Running Eth2 on DappNode</a></li>
+<li><a href="https://quantstamp.com/blog/how-to-be-an-eth-2-0-validator-on-the-topaz-testnet" target="_blank" rel="noopener noreferrer">Quantstamp article</a></li>
+</ul>
+<p><strong>CoinCashew guides:</strong></p>
+<ul>
+<li><a href="https://www.coincashew.com/coins/overview-eth/guide-how-to-stake-on-eth2" target="_blank" rel="noopener noreferrer">How to stake on the ETH2 Medalla Testnet with Prysm on Ubuntu</a></li>
+<li><a href="https://www.coincashew.com/coins/overview-eth/guide-how-to-stake-on-eth2-with-lighthouse" target="_blank" rel="noopener noreferrer">How to stake on the ETH2 Medalla Testnet with Lighthouse on Ubuntu</a></li>
+<li><a href="https://www.coincashew.com/coins/overview-eth/guide-how-to-stake-on-eth2-with-teku-on-ubuntu" target="_blank" rel="noopener noreferrer">How to stake on the ETH2 Medalla Testnet with Teku on Ubuntu</a></li>
+<li><a href="https://www.coincashew.com/coins/overview-eth/guide-how-to-stake-on-eth2-with-nimbus" target="_blank" rel="noopener noreferrer">How to stake on the ETH2 Medalla Testnet with Nimbus on Ubuntu</a></li>
+</ul>
+<p><strong>Somer Esat guides:</strong></p>
+<ul>
+<li><a href="https://medium.com/@SomerEsat/guide-to-staking-on-ethereum-2-0-ubuntu-medalla-lighthouse-c6f3c34597a8" target="_blank" rel="noopener noreferrer">Guide to staking on Ethereum 2.0 (Ubuntu/Medalla/Lighthouse)</a></li>
+<li><a href="https://medium.com/@SomerEsat/guide-to-staking-on-ethereum-2-0-ubuntu-medalla-prysm-4d2a86cc637b" target="_blank" rel="noopener noreferrer">Guide to staking on Ethereum 2.0 (Ubuntu/Medalla/Prysm)</a></li>
+</ul>
+<p><strong>Follow Eth2 developments:</strong></p>
+<ul>
+<li><a href="https://hackmd.io/@benjaminion/eth2_news/https%3A%2F%2Fhackmd.io%2F%40benjaminion%2Fwnie2_200817" target="_blank" rel="noopener noreferrer">What's New in Eth2 (Ben Edgington)</a></li>
+<li><a href="https://blog.ethereum.org/" target="_blank" rel="noopener noreferrer">Ethereum Blog (Danny Ryan's Quick Updates)</a></li>
+<li><a href="https://benjaminion.xyz/eth2-annotated-spec/phase0/beacon-chain/#introduction" target="_blank" rel="noopener noreferrer">Ben Edgington (Annotated Eth2 Spec)</a></li>
+<li><a href="https://www.attestant.io/posts/" target="_blank" rel="noopener noreferrer">Jim Mcdonald (Attestant posts)</a></li>
+</ul>
+<p><strong>Protecting validator keys:</strong></p>
+<ul>
+<li><a href="https://www.ledger.com/first-ever-firmware-update-coming-to-the-ledger-nano-x" target="_blank" rel="noopener noreferrer">Ledger Nano X (BLS firmware update)</a></li>
+<li><a href="https://www.attestant.io/posts/protecting-validator-keys/" target="_blank" rel="noopener noreferrer">Attestant: Protecting Validator Keys</a></li>
+</ul>
+<p>Collect <a href="https://beaconcha.in/poap" target="_blank" rel="noopener noreferrer">POAPs</a> by running different clients and assembling the set.</p>
+
+    </div>
+
+    <aside class="article-disclaimer" aria-label="Disclaimer">
+      <p>Views expressed in “posts” (including articles, podcasts, videos, and social media) are those of the individuals quoted therein and are not necessarily the views of AH Presence Media, L.L.C. (“Presence”) or its respective affiliates. Certain information contained in here has been obtained from third-party sources, including from portfolio companies of funds managed by Presence. While taken from sources believed to be reliable, Presence has not independently verified such information and makes no representations about the enduring accuracy of the information or its appropriateness for a given situation.</p>
+      <p>This content is provided for informational purposes only, and should not be relied upon as legal, business, investment, or tax advice. You should consult your own advisers as to those matters. References to any securities or digital assets are for illustrative purposes only, and do not constitute an investment recommendation or offer to provide investment advisory services.</p>
+      <p>Charts and graphs provided within are for informational purposes solely and should not be relied upon when making any investment decision. Past performance is not indicative of future results. The content speaks only as of the date indicated. Any projections, estimates, forecasts, targets, prospects, and/or opinions expressed in these materials are subject to change without notice and may differ or be contrary to opinions expressed by others.</p>
+    </aside>
+
+    <template data-presence-slot="FOLLOW:START"></template>
+    <footer class="presence-footer presence-editorial" data-footer-id="F04" lang="en"><h2>PRESENCE</h2><h3 class="presence-editorial-kicker">THE EDITORIAL</h3>
+<p>Reporting and analysis across decentralized markets, technological innovation and the companies shaping them.</p>
+<p>Explore our <a href="https://presence.news/" target="_blank" rel="noopener noreferrer">editorial archive</a> or follow our <a href="https://t.me/presencemedia" target="_blank" rel="noopener noreferrer">Telegram channel</a> for editorial updates.</p>
+</footer>
+    <template data-presence-slot="FOLLOW:END"></template>
+
+  </article>
+
+  <aside class="sidebar article-sidebar" aria-label="Related coverage" hidden></aside>
+</main>
+
+<footer class="footer">
+  <div class="catalog-wrap footer__inner">
+    <div class="footer__brand">
+      <a class="brand" href="/">
+        <img class="brand__mark" src="/assets/img/presence-logo.webp" width="32" height="32" alt="" loading="lazy" decoding="async">
+        <span class="brand__word">PRESENCE</span>
+      </a>
+      <p>Independent reporting on crypto markets, technology and the companies behind them.</p>
+      <p class="footer__disclosure">Market coverage is for general information. Investment decisions are the reader’s own.</p>
+    </div>
+    <nav aria-label="Footer sections">
+      <ul>
+        <li><a href="/news/">News</a></li>
+        <li><a href="/crypto/">Crypto</a></li>
+        <li><a href="/technology/">Technology</a></li>
+        <li><a href="/companies/">Companies</a></li>
+      </ul>
+    </nav>
+    <nav aria-label="About and contact">
+      <ul>
+        <li><a href="/about/">About Presence</a></li>
+        <li><a href="/contact/">Tips &amp; corrections</a></li>
+        <li><a href="/contact/?reason=advertising#contact-form">Advertise with us</a></li>
+      </ul>
+    </nav>
+    <nav aria-label="Reader resources">
+      <ul>
+        <li><a href="/premium/">Presence Premium</a></li>
+        <li><a href="/search/">Search the archive</a></li>
+        <li><a href="/newsletter/feed.xml">Daily digest RSS</a></li>
+        <li><a href="/mcp/">MCP server</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="catalog-wrap footer__legal">
+    <span>&copy; <span data-year>2026</span> PRESENCE | All Rights Reserved.</span>
+    <nav class="footer__updates" aria-label="Publication updates">
+      <a href="/newsletter/">Newsletter</a>
+    </nav>
+    <nav class="footer__social" aria-label="Follow Presence">
+      <ul>
+        <li>
+          <a href="https://x.com/PresenceWeb3" target="_blank" rel="noopener noreferrer" aria-label="Presence on X" title="X">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+              <path d="M14.234 10.162 22.977 0h-2.072l-7.591 8.824L7.251 0H.258l9.168 13.343L.258 24H2.33l8.016-9.318L16.749 24h6.993zm-2.837 3.299-.929-1.329L3.076 1.56h3.182l5.965 8.532.929 1.329 7.754 11.09h-3.182z"/>
+            </svg>
+          </a>
+        </li>
+        <li>
+          <a href="https://t.me/presencemedia" target="_blank" rel="noopener noreferrer" aria-label="Presence on Telegram" title="Telegram">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+              <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+            </svg>
+          </a>
+        </li>
+        <li>
+          <a href="mailto:info@presence.news" aria-label="Email Presence" title="info@presence.news">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true" focusable="false">
+              <rect x="2" y="4.5" width="20" height="15" rx="1.5"/>
+              <path d="m3 6 9 7 9-7"/>
+            </svg>
+          </a>
+        </li>
+        <li>
+          <a href="/feed.xml" aria-label="Presence RSS feed" title="RSS">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true" focusable="false">
+              <circle cx="5" cy="19" r="2" fill="currentColor" stroke="none"/>
+              <path d="M4 11a9 9 0 0 1 9 9M4 4a16 16 0 0 1 16 16"/>
+            </svg>
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </div>
+  <template data-newsletter-invite>
+    <aside class="newsletter-invite" aria-label="Presence newsletter">
+      <p class="newsletter-invite__intro">Get new stories by email.</p>
+      <a class="newsletter-invite__cta" href="/newsletter/#subscribe">Subscribe</a>
+      <button class="newsletter-invite__dismiss" type="button" aria-label="Dismiss newsletter invitation"><span aria-hidden="true">&times;</span></button>
+      <form data-newsletter-subscribe hidden method="post" action="https://api.follow.it/subscription-form/V2w0UFFkM1RLNnc4YjRxR2FId1NSZnJkdWpTQjNHVnlWY0lBdzhJMmtCcytNMmFEaXN5WGR3WkpWUGpaZUpMQWYrcitCTXF1U3p4VGJMU2FMR1lHNDV3VG5tU2RvZUd5VGkxd20wSW5vcVp2MExYZm8vTUtlZzd2REFpV0JDamJ8aUFYRDNXQ0xLd3VXeDhCendaQVhaNDNvZDZIY2ZNd2NWdVBNWW92eTJVaz0=/8">
+        <label for="invite-newsletter-email">Email address</label>
+        <div class="newsletter-form-row">
+          <input type="email" name="email" id="invite-newsletter-email" placeholder="you@example.com" autocomplete="email" maxlength="254" required>
+          <button type="submit" class="btn btn--grad">Subscribe</button>
+        </div>
+        <p>Email delivery by follow.it. Unsubscribe in any email.</p>
+      </form>
+    </aside>
+  </template>
+</footer>
+
+<script src="/assets/js/reading.js?v=44d087d93b1461bc"></script>
+<script src="/assets/js/site.js?v=14653d670e76f897"></script>
+</body>
+</html>

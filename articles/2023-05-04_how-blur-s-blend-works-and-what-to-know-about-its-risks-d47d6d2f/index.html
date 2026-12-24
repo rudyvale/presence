@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; connect-src 'self'; font-src 'self'; form-action https://api.follow.it/subscription-form/V2w0UFFkM1RLNnc4YjRxR2FId1NSZnJkdWpTQjNHVnlWY0lBdzhJMmtCcytNMmFEaXN5WGR3WkpWUGpaZUpMQWYrcitCTXF1U3p4VGJMU2FMR1lHNDV3VG5tU2RvZUd5VGkxd20wSW5vcVp2MExYZm8vTUtlZzd2REFpV0JDamJ8aUFYRDNXQ0xLd3VXeDhCendaQVhaNDNvZDZIY2ZNd2NWdVBNWW92eTJVaz0=/8 https://follow.it; frame-src 'none'; img-src 'self'; manifest-src 'none'; media-src 'none'; object-src 'none'; script-src 'self'; style-src 'self'; worker-src 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="no-referrer">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>How Blur’s Blend Works—and What to Know About Its Risks — PRESENCE</title>
+<meta name="description" content="Could Blend usher in a new era of NFT lending?">
+<link rel="icon" href="/assets/img/presence-icon.png" type="image/png">
+<script src="/assets/js/theme.js?v=6e6d87c6d2ac2486"></script>
+<link rel="stylesheet" href="/assets/css/fonts.css?v=cada80bc581fd7fe">
+<link rel="stylesheet" href="/assets/css/site.css?v=a51f796c3b969214">
+<template data-presence-slot="SEO:START"></template>
+<link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="canonical" href="https://presence.news/articles/2023-05-04_how-blur-s-blend-works-and-what-to-know-about-its-risks-d47d6d2f/">
+<link rel="alternate" type="application/rss+xml" title="PRESENCE RSS" href="https://presence.news/feed.xml">
+<meta name="robots" content="max-image-preview:large">
+<meta property="og:url" content="https://presence.news/articles/2023-05-04_how-blur-s-blend-works-and-what-to-know-about-its-risks-d47d6d2f/">
+<meta property="og:image" content="https://presence.news/assets/img/presence-banner-82e5cd328f.png">
+<meta property="og:image:secure_url" content="https://presence.news/assets/img/presence-banner-82e5cd328f.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1500">
+<meta property="og:image:height" content="500">
+<meta property="og:image:alt" content="Presence — crypto, technology, and the people behind it.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://presence.news/assets/img/presence-banner-82e5cd328f.png">
+<meta name="twitter:image:alt" content="Presence — crypto, technology, and the people behind it.">
+<link rel="preload" href="/assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<meta property="article:published_time" content="2023-05-02">
+<meta property="article:modified_time" content="2023-05-04">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="PRESENCE">
+<meta property="og:title" content="How Blur’s Blend Works—and What to Know About Its Risks">
+<meta property="og:description" content="Could Blend usher in a new era of NFT lending?">
+<meta name="twitter:title" content="How Blur’s Blend Works—and What to Know About Its Risks">
+<meta name="twitter:description" content="Could Blend usher in a new era of NFT lending?">
+<meta name="twitter:site" content="@PresenceWeb3">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://presence.news/#organization",
+      "name": "PRESENCE",
+      "url": "https://presence.news/",
+      "logo": "https://presence.news/assets/img/presence-icon.png",
+      "sameAs": [
+        "https://t.me/presencemedia",
+        "https://x.com/PresenceWeb3"
+      ]
+    },
+    {
+      "@type": "Article",
+      "@id": "https://presence.news/articles/2023-05-04_how-blur-s-blend-works-and-what-to-know-about-its-risks-d47d6d2f/#article",
+      "headline": "How Blur’s Blend Works—and What to Know About Its Risks",
+      "description": "Could Blend usher in a new era of NFT lending?",
+      "mainEntityOfPage": "https://presence.news/articles/2023-05-04_how-blur-s-blend-works-and-what-to-know-about-its-risks-d47d6d2f/",
+      "image": [
+        "https://presence.news/assets/img/presence-banner-82e5cd328f.png"
+      ],
+      "thumbnailUrl": "https://presence.news/assets/img/presence-banner-82e5cd328f.png",
+      "publisher": {
+        "@id": "https://presence.news/#organization"
+      },
+      "datePublished": "2023-05-02",
+      "dateModified": "2023-05-04",
+      "articleSection": "Analysis / Crypto",
+      "about": [
+        {
+          "@type": "Thing",
+          "@id": "https://presence.news/projects/cryptopunks/#project",
+          "name": "CryptoPunks",
+          "url": "https://presence.news/projects/cryptopunks/"
+        },
+        {
+          "@type": "Thing",
+          "@id": "https://presence.news/projects/opensea/#project",
+          "name": "OpenSea",
+          "url": "https://presence.news/projects/opensea/"
+        },
+        {
+          "@type": "Thing",
+          "@id": "https://presence.news/projects/ethereum/#project",
+          "name": "Ethereum",
+          "url": "https://presence.news/projects/ethereum/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<template data-presence-slot="SEO:END"></template>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav">
+  <div class="wrap nav__inner">
+    <a class="brand" href="/" aria-label="Presence home">
+      <img class="brand__mark" src="/assets/img/presence-logo.webp" alt="" decoding="async">
+      <span class="brand__word">PRESENCE</span>
+    </a>
+    <nav class="nav__links" id="nav-menu" aria-label="Primary navigation">
+      <a href="/news/" aria-current="page">News</a>
+      <a href="/crypto/">Crypto</a>
+      <a href="/technology/">Technology</a>
+      <a href="/companies/">Companies</a>
+      <a href="/mcp/">MCP</a>
+
+      <a href="/about/">About</a>
+      <a href="/contact/">Contact</a>
+      <a class="nav-premium" href="/premium/">Premium</a>
+    </nav>
+    <div class="nav__cta">
+      <a class="nav-search-link" href="/search/">Search</a>
+      <a class="nav-saved" href="/saved/" title="Saved stories and reading progress" aria-label="Saved"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v17l-7-5-7 5z"></path></svg><span>Saved</span></a>
+      <a class="nav-account-link" href="/account/" aria-label="Create an account or sign in"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 8a4 4 0 1 1-8 0 4 4 0 1 1 8 0M4.5 21a7.5 6 0 0 1 15 0"/></svg>Account</a>
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Menu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main" class="wrap article-layout">
+  <article class="article--news archive-entry" data-previous-urls="/articles/2023-05-02_how-blur-s-blend-works-and-what-to-know-about-its-risks-d47d6d2f/">
+    <span class="article__cat">Analysis / Crypto</span>
+    <h1 class="article__title">How Blur’s Blend Works—and What to Know About Its Risks</h1>
+    <nav class="article-projects" aria-label="Related projects"><a href="/projects/cryptopunks/"><span class="project-mark" aria-hidden="true">CP</span><span>CryptoPunks</span></a><a href="/projects/opensea/"><img class="project-mark" src="/assets/img/projects/opensea.svg" alt="" width="80" height="80"><span>OpenSea</span></a><a href="/projects/ethereum/"><img class="project-mark" src="/assets/img/projects/ethereum.svg" alt="" width="80" height="80"><span>Ethereum</span></a></nav>
+    <p class="article__meta"><span class="article__info"><time datetime="2023-05-04">May 4, 2023</time> <span class="article__duration"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 1 0 18 9 9 0 1 1 0-18M12 7v5l3 2"></path></svg>4 min read</span></span></p>
+
+    <figure class="article__hero-media">
+      <img src="/assets/img/series/crypto-1-f1221b2951-1280.webp" alt="An upright coin reflects the sunset on a green sea." width="1280" height="720" decoding="async" fetchpriority="high"><span class="cover-avatar" data-credit="presence" aria-hidden="true"></span>
+    </figure>
+    <div class="article-tools"></div>
+    <div class="article__body">
+<p>Could Blend usher in a new era of NFT lending?</p>
+<p>Blur’s latest release, Blend, has drawn considerable attention. The new NFT lending protocol offers significant potential, but it also carries substantial risks.</p>
+<p>Here’s an overview of how the platform works and why it has prompted debate.</p>
+<hr>
+<h2><strong>Blend’s core design</strong></h2>
+<blockquote>
+<p>Created by Paradigm researchers and implemented by Blur, Blend is a peer-to-peer lending protocol that lets users borrow ETH against NFTs.</p>
+<p>Blend differs from earlier NFTfi lending protocols in two key ways: it has no oracle dependencies and no fixed expiries. Loan positions can therefore remain open indefinitely until repaid or liquidated, while interest rates are set by the market.</p>
+<p>Unlike onchain peer-to-pool lending models such as <a href="https://www.benddao.xyz/" target="_blank" rel="noopener noreferrer">BendDAO</a>, Blend matches NFT-backed borrowers with lenders making competitive offers through an offchain protocol. Borrowers may repay at any time. Lenders can leave a position by starting a Dutch auction to find a replacement lender at a different rate. If the auction fails, the borrower is liquidated and ownership of the collateral transfers to the lender.</p>
+<p>For more detail on Blend’s mechanics, see the <a href="https://www.paradigm.xyz/2023/05/blend" target="_blank" rel="noopener noreferrer">protocol whitepaper</a> and <a href="https://twitter.com/danrobinson/status/1653052209431724034" target="_blank" rel="noopener noreferrer">a primer thread</a> by Paradigm’s Dan Robinson.</p>
+</blockquote>
+<hr>
+<h2><strong>Borrowing and BNPL</strong></h2>
+<blockquote>
+<p>Blur used Blend’s design to launch two products on its platform: <strong>Borrowing</strong> and <strong>Buy Now Pay Later</strong> (BNPL).</p>
+</blockquote>
+<blockquote>
+<p>At launch, the products supported three collections—<strong>CryptoPunks, Azuki, and Milady Maker</strong>—with more planned for future integration.</p>
+<p>Borrowing lets holders of those collections borrow ETH against their NFTs without selling the underlying collectibles. BNPL works more like a mortgage: buyers make an initial down payment, then use a Blend loan to cover the remaining cost, which they repay over time.</p>
+</blockquote>
+<hr>
+<h2><strong>Lending ETH on Blend</strong></h2>
+<blockquote>
+<p>Blend Borrowing is paired with a lending product.</p>
+<p>Lenders on Blend can earn yield and Lending Points on Blur. Previously, users put funds in the Blur Pool wallet to place <em>bids</em> on the platform; they can now also use those funds to make loan offers.</p>
+<p>To make an offer, a lender selects the “Loans” tab on a collection page, chooses the maximum amount of ETH that can be borrowed against one NFT, and sets the desired APY. A higher “Max Borrow” value earns more points.</p>
+<p>When a borrower accepts an offer, their NFT is locked and the lender begins earning interest in ETH. The lender can close the loan at any time to claim the principal and interest. The borrower then has 30 hours to repay or refinance with another offer; otherwise, the lender receives the NFT.</p>
+</blockquote>
+<hr>
+<h2><strong>Blend’s early activity</strong></h2>
+<blockquote>
+<p>According to the <a href="https://dune.com/beetle/blur-loans" target="_blank" rel="noopener noreferrer">Blur Loans</a> Dune dashboard by <a href="https://twitter.com/1kbeetlejuice" target="_blank" rel="noopener noreferrer">beetle</a>, Blend had facilitated more than 900 loans and over 9,700 ETH in lending shortly after launch. At the time of writing, the platform had 450 active loans, representing more than 5,600 ETH.</p>
+</blockquote>
+<hr>
+<h2><strong>Why Blend matters</strong></h2>
+<blockquote>
+<p>• Blend could help Blur expand its presence in NFTfi, supported by its large user base and $BLUR incentives.</p>
+<p>• The protocol strengthens Blur’s position in its ongoing competition with NFT marketplace OpenSea.</p>
+<p>• Blend adds utility to the $BLUR token: $BLUR governance controls the protocol’s parameters and fees.</p>
+<p>• Its “no oracle” design may encourage other NFT protocols to experiment with systems that do not depend on oracles.</p>
+</blockquote>
+<hr>
+<h2><strong>Blend’s controversy and risks</strong></h2>
+<blockquote>
+<p>Many NFT users are not experienced DeFi participants. Some may lack a firm grasp of borrowing mechanics or understand the risks associated with leverage and liquidation.</p>
+<p>Critics argue that Blend contributes to the over-financialization of NFTs and fuels a “<a href="https://twitter.com/HollanderAdam/status/1653082955030446086" target="_blank" rel="noopener noreferrer">gambling economy</a>.” Others worry that less experienced users could be drawn into sophisticated NFTfi products, such as NFT mortgages, and suffer losses.</p>
+<p>Understanding Blend’s basic mechanics and place in the current ETH ecosystem can help readers stay informed about developments in the sector. Using the protocol is a different matter: its risks and complexities make it appropriate only for <a href="https://twitter.com/Tyler_Did_It/status/1653412643569389568" target="_blank" rel="noopener noreferrer">advanced NFTfi users</a>. For most people, watching from the sidelines is a reasonable choice for now.</p>
+</blockquote>
+<hr>
+<h2><strong>The broader picture</strong></h2>
+<blockquote>
+<p>Blend is an interesting experiment in mechanism design that could expand the NFTfi sector. It may also prompt more DeFi projects to explore “no oracle” designs. But Blend is riskier than more basic NFT products and is not suitable for everyone; newcomers who use it without understanding the system may face serious consequences.</p>
+<p>Anyone considering trying Blend should treat it as an experiment and proceed cautiously, after thoroughly learning how the system works.</p>
+</blockquote>
+
+    </div>
+
+    <aside class="article-disclaimer" aria-label="Disclaimer">
+      <p>Views expressed in “posts” (including articles, podcasts, videos, and social media) are those of the individuals quoted therein and are not necessarily the views of AH Presence Media, L.L.C. (“Presence”) or its respective affiliates. Certain information contained in here has been obtained from third-party sources, including from portfolio companies of funds managed by Presence. While taken from sources believed to be reliable, Presence has not independently verified such information and makes no representations about the enduring accuracy of the information or its appropriateness for a given situation.</p>
+      <p>This content is provided for informational purposes only, and should not be relied upon as legal, business, investment, or tax advice. You should consult your own advisers as to those matters. References to any securities or digital assets are for illustrative purposes only, and do not constitute an investment recommendation or offer to provide investment advisory services.</p>
+      <p>Charts and graphs provided within are for informational purposes solely and should not be relied upon when making any investment decision. Past performance is not indicative of future results. The content speaks only as of the date indicated. Any projections, estimates, forecasts, targets, prospects, and/or opinions expressed in these materials are subject to change without notice and may differ or be contrary to opinions expressed by others.</p>
+    </aside>
+
+    <template data-presence-slot="FOLLOW:START"></template>
+
+    <template data-presence-slot="FOLLOW:END"></template>
+
+  </article>
+
+  <aside class="sidebar article-sidebar" aria-label="Related coverage">
+    <nav class="article-related" aria-labelledby="more-from-presence">
+      <h2 id="more-from-presence">More from Presence</h2>
+      <ul>
+        <li><a href="/articles/2023-02-25_trending-project-blur-0ede95af/">Trending Project: Blur</a></li>
+        <li><a href="/articles/2023-08-07_base-nfts-what-to-know-678c0922/">Base NFTs: What to Know 🔵</a></li>
+        <li><a href="/articles/2021-10-29_coinbase-s-nft-platform-what-we-know-so-far-76ba7f8a/">Coinbase’s NFT Platform: What We Know So Far 👀</a></li>
+      </ul><div class="article-topics"><a href="/topics/nfts/">NFTs</a></div>
+    </nav></aside>
+</main>
+
+<footer class="footer">
+  <div class="catalog-wrap footer__inner">
+    <div class="footer__brand">
+      <a class="brand" href="/">
+        <img class="brand__mark" src="/assets/img/presence-logo.webp" width="32" height="32" alt="" loading="lazy" decoding="async">
+        <span class="brand__word">PRESENCE</span>
+      </a>
+      <p>Independent reporting on crypto markets, technology and the companies behind them.</p>
+      <p class="footer__disclosure">Market coverage is for general information. Investment decisions are the reader’s own.</p>
+    </div>
+    <nav aria-label="Footer sections">
+      <ul>
+        <li><a href="/news/">News</a></li>
+        <li><a href="/crypto/">Crypto</a></li>
+        <li><a href="/technology/">Technology</a></li>
+        <li><a href="/companies/">Companies</a></li>
+      </ul>
+    </nav>
+    <nav aria-label="About and contact">
+      <ul>
+        <li><a href="/about/">About Presence</a></li>
+        <li><a href="/contact/">Tips &amp; corrections</a></li>
+        <li><a href="/contact/?reason=advertising#contact-form">Advertise with us</a></li>
+      </ul>
+    </nav>
+    <nav aria-label="Reader resources">
+      <ul>
+        <li><a href="/premium/">Presence Premium</a></li>
+        <li><a href="/search/">Search the archive</a></li>
+        <li><a href="/newsletter/feed.xml">Daily digest RSS</a></li>
+        <li><a href="/mcp/">MCP server</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="catalog-wrap footer__legal">
+    <span>&copy; <span data-year>2026</span> PRESENCE | All Rights Reserved.</span>
+    <nav class="footer__updates" aria-label="Publication updates">
+      <a href="/newsletter/">Newsletter</a>
+    </nav>
+    <nav class="footer__social" aria-label="Follow Presence">
+      <ul>
+        <li>
+          <a href="https://x.com/PresenceWeb3" target="_blank" rel="noopener noreferrer" aria-label="Presence on X" title="X">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+              <path d="M14.234 10.162 22.977 0h-2.072l-7.591 8.824L7.251 0H.258l9.168 13.343L.258 24H2.33l8.016-9.318L16.749 24h6.993zm-2.837 3.299-.929-1.329L3.076 1.56h3.182l5.965 8.532.929 1.329 7.754 11.09h-3.182z"/>
+            </svg>
+          </a>
+        </li>
+        <li>
+          <a href="https://t.me/presencemedia" target="_blank" rel="noopener noreferrer" aria-label="Presence on Telegram" title="Telegram">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+              <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+            </svg>
+          </a>
+        </li>
+        <li>
+          <a href="mailto:info@presence.news" aria-label="Email Presence" title="info@presence.news">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true" focusable="false">
+              <rect x="2" y="4.5" width="20" height="15" rx="1.5"/>
+              <path d="m3 6 9 7 9-7"/>
+            </svg>
+          </a>
+        </li>
+        <li>
+          <a href="/feed.xml" aria-label="Presence RSS feed" title="RSS">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true" focusable="false">
+              <circle cx="5" cy="19" r="2" fill="currentColor" stroke="none"/>
+              <path d="M4 11a9 9 0 0 1 9 9M4 4a16 16 0 0 1 16 16"/>
+            </svg>
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </div>
+  <template data-newsletter-invite>
+    <aside class="newsletter-invite" aria-label="Presence newsletter">
+      <p class="newsletter-invite__intro">Get new stories by email.</p>
+      <a class="newsletter-invite__cta" href="/newsletter/#subscribe">Subscribe</a>
+      <button class="newsletter-invite__dismiss" type="button" aria-label="Dismiss newsletter invitation"><span aria-hidden="true">&times;</span></button>
+      <form data-newsletter-subscribe hidden method="post" action="https://api.follow.it/subscription-form/V2w0UFFkM1RLNnc4YjRxR2FId1NSZnJkdWpTQjNHVnlWY0lBdzhJMmtCcytNMmFEaXN5WGR3WkpWUGpaZUpMQWYrcitCTXF1U3p4VGJMU2FMR1lHNDV3VG5tU2RvZUd5VGkxd20wSW5vcVp2MExYZm8vTUtlZzd2REFpV0JDamJ8aUFYRDNXQ0xLd3VXeDhCendaQVhaNDNvZDZIY2ZNd2NWdVBNWW92eTJVaz0=/8">
+        <label for="invite-newsletter-email">Email address</label>
+        <div class="newsletter-form-row">
+          <input type="email" name="email" id="invite-newsletter-email" placeholder="you@example.com" autocomplete="email" maxlength="254" required>
+          <button type="submit" class="btn btn--grad">Subscribe</button>
+        </div>
+        <p>Email delivery by follow.it. Unsubscribe in any email.</p>
+      </form>
+    </aside>
+  </template>
+</footer>
+
+<script src="/assets/js/reading.js?v=44d087d93b1461bc"></script>
+<script src="/assets/js/site.js?v=14653d670e76f897"></script>
+</body>
+</html>

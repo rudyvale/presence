@@ -251,8 +251,9 @@
 
   const makeStoryTime = (story) => {
     const time = makePublicationTime(listingDate(story));
-    if (time && story.republishedDate) time.prepend("On Presence · ");
-    else if (time && (story.archiveSource || Array.isArray(story.archiveTopics)) && story.date < "2019-01-01") time.prepend("Archive · ");
+    const imported = Array.isArray(story.archiveTopics);
+    if (time && story.republishedDate && !imported) time.prepend("On Presence · ");
+    else if (time && (story.archiveSource || imported) && listingDate(story) < "2019-01-01") time.prepend("Archive · ");
     return time;
   };
 
@@ -371,9 +372,10 @@
       : null
   );
 
+  const seriesImage = /^\/assets\/img\/series\/(crypto|technology|companies)-[123]-[a-f0-9]{10}-(?:1280|640)\.webp$/;
   const safeStoryImage = (value) => (
     typeof value === "string" &&
-    /^\/assets\/img\/articles\/\d{4}-\d{2}-\d{2}_[a-z0-9]+(?:-[a-z0-9]+)*\/(?:images\/)?[a-z0-9]+(?:[-_][a-z0-9]+)*\.(?:avif|jpe?g|png|webp)$/.test(value)
+    (seriesImage.test(value) || /^\/assets\/img\/articles\/\d{4}-\d{2}-\d{2}_[a-z0-9]+(?:-[a-z0-9]+)*\/(?:images\/)?[a-z0-9]+(?:[-_][a-z0-9]+)*\.(?:avif|jpe?g|png|webp)$/.test(value))
       ? value
       : null
   );
@@ -462,6 +464,16 @@
     return link;
   };
 
+  const appendCredit = (parent, credit) => {
+    if (!credit) return;
+    const badge = document.createElement("span");
+    badge.className = "cover-avatar";
+    badge.dataset.credit = credit;
+    badge.setAttribute("aria-hidden", "true");
+    if (/^[\p{Lu}\d]{1,2}$/u.test(credit)) badge.textContent = credit;
+    parent.append(badge);
+  };
+
   const addArticleRecommendation = (body) => {
     // Prefer a section or interview break. Keep inline figures and their captions together.
     const paragraphs = body.querySelectorAll(":scope > p:not(.article__image, .article__image + p)");
@@ -487,9 +499,13 @@
     image.alt = "";
     image.loading = "lazy";
     image.decoding = "async";
-    image.addEventListener("error", () => image.remove(), { once: true });
+    const art = document.createElement("span");
+    art.className = "article-recommendation__art";
+    image.addEventListener("error", () => art.remove(), { once: true });
     image.src = thumbnail;
-    link.append(copy, image);
+    art.append(image);
+    if (seriesImage.test(thumbnail)) appendCredit(art, data.recommendBadge);
+    link.append(copy, art);
     target.before(link);
   };
 
@@ -1050,6 +1066,7 @@
     } else {
       selected.forEach((url) => addRow(list, catalog.get(url)));
     }
+    if (!quoting) spaceSeries(container.children);
     showRead(library);
     empty.hidden = Boolean(list.childElementCount || reading.childElementCount || quoteList.childElementCount);
     if (!empty.hidden) {
@@ -1471,11 +1488,54 @@
   };
 
   const latestRoot = document.getElementById("latest-edits");
-  const publishedStories = [...stories].sort((left, right) => (
+  const publishedStories = stories.filter((story) => !story.editionOf).sort((left, right) => (
     right.publishedAt - left.publishedAt ||
     (left.url < right.url ? -1 : left.url > right.url ? 1 : 0)
   ));
   const editorialStories = publishedStories.filter((story) => story.promotable !== false);
+
+  // A filter can bring two identical section covers together. Keep the original
+  // choice on each card so clearing a filter always restores the same sequence.
+  const sectionArt = new Map();
+  const originalArt = new WeakMap();
+  const rememberArt = (src, alt) => {
+    const section = seriesImage.exec(src)?.[1];
+    if (!section) return null;
+    if (!sectionArt.has(section)) sectionArt.set(section, new Map());
+    const choices = sectionArt.get(section);
+    if (!choices.has(src)) choices.set(src, {src, alt});
+    return choices;
+  };
+  for (const story of stories) rememberArt(story.thumbnail, story.imageAlt);
+  for (const image of document.querySelectorAll('img[src^="/assets/img/series/"][src$="-640.webp"]')) {
+    rememberArt(image.getAttribute("src"), image.alt);
+  }
+  const spaceSeries = (rows) => {
+    let previous;
+    let before;
+    for (const row of rows) {
+      const image = row.querySelector('img[src^="/assets/img/series/"]');
+      if (!image) {
+        previous = before = null;
+        continue;
+      }
+      const src = image.getAttribute("src");
+      const choices = rememberArt(src, image.alt);
+      if (!choices) continue;
+      if (!originalArt.has(image)) originalArt.set(image, choices.get(src));
+      let art = originalArt.get(image);
+      if (art.src === previous && choices.size > 1) {
+        const options = [...choices.values()].filter(item => item.src !== previous);
+        art = options.find(item => item.src !== before) || options[0];
+      }
+      if (src !== art.src) {
+        image.alt = art.alt;
+        image.src = art.src;
+      }
+      before = previous;
+      previous = art.src;
+    }
+  };
 
   const storyImageLink = (story, className) => {
     const link = document.createElement("a");
@@ -1488,6 +1548,7 @@
     image.loading = "lazy";
     link.append(image);
     image.src = story.image;
+    if (seriesImage.test(story.image)) appendCredit(link, story.coverBadge);
     return link;
   };
 
@@ -1580,7 +1641,7 @@
 
   // The static section pages load news.js after this shared script.
   if (document.querySelector("[data-listing]")) {
-    window.PresenceReader = Object.freeze({ makeBookmark, syncSaved, getList, storeList, announce, readStories, showRead });
+    window.PresenceReader = Object.freeze({ makeBookmark, syncSaved, getList, storeList, announce, readStories, showRead, spaceSeries });
     window.PresenceSearch = Object.freeze({
       normalize, normalizeSearch, searchTerms, matchesTerms, keywordHint, suggestedQuery, saveSearchState
     });
@@ -1858,6 +1919,7 @@
     const rows = visible.slice(previousCount).map(makeArchiveRow);
     if (append) archiveRoot.append(...rows);
     else archiveRoot.replaceChildren(...rows);
+    spaceSeries(archiveRoot.children);
     showRead(archiveRoot);
     if (focusNew) rows[0]?.querySelector("h3 a")?.focus();
     archiveMore.hidden = visible.length >= filtered.length;
@@ -1963,6 +2025,7 @@
     category: story.category,
     image: story.thumbnail,
     imageAlt: story.imageAlt,
+    coverBadge: story.coverBadge,
     localUrl: story.url
   }));
 

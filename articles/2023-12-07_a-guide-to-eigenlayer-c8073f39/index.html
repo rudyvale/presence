@@ -1,0 +1,320 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; connect-src 'self'; font-src 'self'; form-action https://api.follow.it/subscription-form/V2w0UFFkM1RLNnc4YjRxR2FId1NSZnJkdWpTQjNHVnlWY0lBdzhJMmtCcytNMmFEaXN5WGR3WkpWUGpaZUpMQWYrcitCTXF1U3p4VGJMU2FMR1lHNDV3VG5tU2RvZUd5VGkxd20wSW5vcVp2MExYZm8vTUtlZzd2REFpV0JDamJ8aUFYRDNXQ0xLd3VXeDhCendaQVhaNDNvZDZIY2ZNd2NWdVBNWW92eTJVaz0=/8 https://follow.it; frame-src 'none'; img-src 'self'; manifest-src 'none'; media-src 'none'; object-src 'none'; script-src 'self'; style-src 'self'; worker-src 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="no-referrer">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>A Guide to EigenLayer — PRESENCE</title>
+<meta name="description" content="Updated: June 2024">
+<link rel="icon" href="/assets/img/presence-icon.png" type="image/png">
+<script src="/assets/js/theme.js?v=6e6d87c6d2ac2486"></script>
+<link rel="stylesheet" href="/assets/css/fonts.css?v=cada80bc581fd7fe">
+<link rel="stylesheet" href="/assets/css/site.css?v=a51f796c3b969214">
+<template data-presence-slot="SEO:START"></template>
+<link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="canonical" href="https://presence.news/articles/2023-12-07_a-guide-to-eigenlayer-c8073f39/">
+<link rel="alternate" type="application/rss+xml" title="PRESENCE RSS" href="https://presence.news/feed.xml">
+<meta name="robots" content="max-image-preview:large">
+<meta property="og:url" content="https://presence.news/articles/2023-12-07_a-guide-to-eigenlayer-c8073f39/">
+<meta property="og:image" content="https://presence.news/assets/img/presence-banner-82e5cd328f.png">
+<meta property="og:image:secure_url" content="https://presence.news/assets/img/presence-banner-82e5cd328f.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1500">
+<meta property="og:image:height" content="500">
+<meta property="og:image:alt" content="Presence — crypto, technology, and the people behind it.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://presence.news/assets/img/presence-banner-82e5cd328f.png">
+<meta name="twitter:image:alt" content="Presence — crypto, technology, and the people behind it.">
+<link rel="preload" href="/assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<meta property="article:published_time" content="2023-12-01">
+<meta property="article:modified_time" content="2023-12-07">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="PRESENCE">
+<meta property="og:title" content="A Guide to EigenLayer">
+<meta property="og:description" content="Updated: June 2024">
+<meta name="twitter:title" content="A Guide to EigenLayer">
+<meta name="twitter:description" content="Updated: June 2024">
+<meta name="twitter:site" content="@PresenceWeb3">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://presence.news/#organization",
+      "name": "PRESENCE",
+      "url": "https://presence.news/",
+      "logo": "https://presence.news/assets/img/presence-icon.png",
+      "sameAs": [
+        "https://t.me/presencemedia",
+        "https://x.com/PresenceWeb3"
+      ]
+    },
+    {
+      "@type": "Article",
+      "@id": "https://presence.news/articles/2023-12-07_a-guide-to-eigenlayer-c8073f39/#article",
+      "headline": "A Guide to EigenLayer",
+      "description": "Updated: June 2024",
+      "mainEntityOfPage": "https://presence.news/articles/2023-12-07_a-guide-to-eigenlayer-c8073f39/",
+      "image": [
+        "https://presence.news/assets/img/presence-banner-82e5cd328f.png"
+      ],
+      "thumbnailUrl": "https://presence.news/assets/img/presence-banner-82e5cd328f.png",
+      "publisher": {
+        "@id": "https://presence.news/#organization"
+      },
+      "datePublished": "2023-12-01",
+      "dateModified": "2023-12-07",
+      "articleSection": "Guide / Crypto",
+      "about": [
+        {
+          "@type": "Thing",
+          "@id": "https://presence.news/projects/ethereum/#project",
+          "name": "Ethereum",
+          "url": "https://presence.news/projects/ethereum/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<template data-presence-slot="SEO:END"></template>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav">
+  <div class="wrap nav__inner">
+    <a class="brand" href="/" aria-label="Presence home">
+      <img class="brand__mark" src="/assets/img/presence-logo.webp" alt="" decoding="async">
+      <span class="brand__word">PRESENCE</span>
+    </a>
+    <nav class="nav__links" id="nav-menu" aria-label="Primary navigation">
+      <a href="/news/" aria-current="page">News</a>
+      <a href="/crypto/">Crypto</a>
+      <a href="/technology/">Technology</a>
+      <a href="/companies/">Companies</a>
+      <a href="/mcp/">MCP</a>
+
+      <a href="/about/">About</a>
+      <a href="/contact/">Contact</a>
+      <a class="nav-premium" href="/premium/">Premium</a>
+    </nav>
+    <div class="nav__cta">
+      <a class="nav-search-link" href="/search/">Search</a>
+      <a class="nav-saved" href="/saved/" title="Saved stories and reading progress" aria-label="Saved"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v17l-7-5-7 5z"></path></svg><span>Saved</span></a>
+      <a class="nav-account-link" href="/account/" aria-label="Create an account or sign in"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 8a4 4 0 1 1-8 0 4 4 0 1 1 8 0M4.5 21a7.5 6 0 0 1 15 0"/></svg>Account</a>
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Menu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main" class="wrap article-layout">
+  <article class="article--news archive-entry" data-previous-urls="/articles/2023-12-01_a-guide-to-eigenlayer-c8073f39/">
+    <span class="article__cat">Guide / Crypto</span>
+    <h1 class="article__title">A Guide to EigenLayer</h1>
+    <nav class="article-projects" aria-label="Related projects"><a href="/projects/ethereum/"><img class="project-mark" src="/assets/img/projects/ethereum.svg" alt="" width="80" height="80"><span>Ethereum</span></a></nav>
+    <p class="article__meta"><span class="article__info"><time datetime="2023-12-07">December 7, 2023</time> <span class="article__duration"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 1 0 18 9 9 0 1 1 0-18M12 7v5l3 2"></path></svg>6 min read</span></span></p>
+
+    <figure class="article__hero-media">
+      <img src="/assets/img/series/crypto-3-86c78ca7b9-1280.webp" alt="A cluster of glass blocks surrounds a glowing orange core." width="1280" height="720" decoding="async" fetchpriority="high"><span class="cover-avatar" data-credit="presence" aria-hidden="true"></span>
+    </figure>
+    <div class="article-tools"></div>
+    <div class="article__body">
+<p>Updated: June 2024</p>
+<p>Launched on Ethereum mainnet in June 2023, EigenLayer is a collection of smart contracts that lets ETH stakers use their staked ETH to validate additional projects—a process known as <strong>restaking</strong>.</p>
+<p>More than 32 million ETH is staked to help validate Ethereum, giving the blockchain substantial crypto-economic security. EigenLayer aims to let services such as consensus networks, data availability (DA) layers, and oracle networks draw on <strong>Ethereum’s extensive security</strong>, rather than having to build their own chain infrastructure.</p>
+<p>Stakers can deposit into EigenLayer contracts, allowing the protocol to apply additional slashing conditions to their staked ETH. In return, they may <strong>earn additional fees on top of their 4–6% staking yields</strong> from projects they help secure.</p>
+<hr>
+<h2><strong>How EigenLayer works</strong></h2>
+<p>EigenLayer is built around pooled security through restaking: multiple participants combine their staked ETH to provide greater security. This can happen through <strong>native restaking</strong> or <strong>liquid restaking</strong>.</p>
+<p>Native restaking is intended for advanced users. It involves running an Ethereum validator and depositing regular ETH into an <a href="https://docs.eigenlayer.xyz/restaking-guides/restaking-user-guide/native-restaking/create-eigenpod-and-set-withdrawal-credentials" target="_blank" rel="noopener noreferrer"><strong>EigenPod</strong></a>.</p>
+<p>Liquid restaking is more straightforward: users deposit <strong>liquid staking tokens (LSTs)</strong> such as Coinbase cbETH, Rocket Pool rETH, or Lido stETH into EigenLayer.</p>
+<p>The aim is for EigenLayer to operate as <strong>a restaking marketplace</strong>, giving depositors the choice of which projects or modules to support. Restakers can make those choices according to their interests, risk tolerance, and potential rewards.</p>
+<hr>
+<h2><strong>EigenLayer at a glance</strong></h2>
+<p>When this guide was updated in June 2024, <a href="https://dune.com/hahahash/eigenlayer" target="_blank" rel="noopener noreferrer">more than 5 million ETH</a>, worth <strong>over $20 billion</strong>, had been restaked through EigenLayer. More than 3.59 million ETH of that total came from native restaking, with the remainder supplied through LSTs. The leading LST contributors were stETH (1.17 million ETH), swETH (132,800 ETH), and mETH (156,500 ETH).</p>
+<hr>
+<h2><strong>How to restake on EigenLayer</strong></h2>
+<ol>
+<li><strong>🪙 Choose an LST</strong> — EigenLayer supports LSTs including cbETH, rETH, and stETH, among others. Acquire the LST you want to use, if you do not already hold it, and transfer it to your preferred wallet.</li>
+<li><strong>📱 Open the EigenLayer app</strong> — Visit <a href="https://app.eigenlayer.xyz/" target="_blank" rel="noopener noreferrer">app.eigenlayer.xyz</a> and connect your wallet. Select the asset you want to restake.</li>
+<li><strong>✅ Deposit your asset</strong> — Enter the amount to deposit in the interface. Then use your wallet to approve the transaction and complete the final authorization to begin restaking.</li>
+</ol>
+<p>After depositing, you can monitor your assets from the <strong>main EigenLayer app page</strong>. You can also withdraw through the “Unstake” button in the deposit interface. EigenLayer currently imposes a seven-day withdrawal delay, so funds take a week to reach your wallet.</p>
+<hr>
+<h2><strong>Delegating restaked ETH on EigenLayer</strong></h2>
+<p>An <strong>Actively Validated Service (AVS)</strong> is a project that relies on Ethereum’s security through EigenLayer to support its core functions.</p>
+<p>AVSs can include data availability services and layer 2 networks, such as optimistic or zero-knowledge rollups. <strong>Operators</strong> run these services and help maintain their integrity and performance by managing the underlying nodes and operations.</p>
+<p>AVSs can extend Ethereum’s capabilities with <strong>scalable and efficient solutions</strong> for blockchain applications. Operators, in turn, help make those services reliable and secure, supporting the trust and functionality of the AVSs they operate.</p>
+<h3><strong>The first AVSs on EigenLayer</strong></h3>
+<p>EigenLayer began a phased <strong>rollout of its first AVSs</strong> in April 2024, starting with its own EigenDA service. Since then, <a href="https://www.blog.eigenlayer.xyz/avs-launch/" target="_blank" rel="noopener noreferrer">eight additional services have launched</a> on the restaking protocol. Five of the most active AVSs at the time were:</p>
+<ol>
+<li><a href="https://app.eigenlayer.xyz/avs/0x870679e138bcdf293b7ff14dd44b70fc97e12fc0" target="_blank" rel="noopener noreferrer"><strong>EigenDA</strong></a> — A data availability network designed for high throughput and low costs, helping scale Ethereum’s data handling. <em>Current TVL: 2.63M ETH</em></li>
+<li><a href="https://app.eigenlayer.xyz/avs/0x23221c5bb90c7c57ecc1e75513e2e4257673f0ef" target="_blank" rel="noopener noreferrer"><strong>eoracle</strong></a> — A decentralized oracle network that brings real-world data to Ethereum to support decentralized applications. <em>Current TVL: 1.54M ETH</em></li>
+<li><a href="https://app.eigenlayer.xyz/avs/0xd25c2c5802198cb8541987b73a8db4c9bcae5cc7" target="_blank" rel="noopener noreferrer"><strong>Witness Chain</strong></a> — Coordinates decentralized physical infrastructure networks and creates an additional layer of economic activity for blockchain projects. <em>Current TVL: 1.52M ETH</em></li>
+<li><a href="https://app.eigenlayer.xyz/avs/0x9fc952bdcbb7daca7d420fa55b942405b073a89d" target="_blank" rel="noopener noreferrer"><strong>Brevis coChain AVS</strong></a> — Uses zero-knowledge proofs to let smart contracts efficiently access and compute large amounts of historical blockchain data. <em>Current TVL: 1.40M ETH</em></li>
+<li><a href="https://app.eigenlayer.xyz/avs/0x71a77037870169d47aad6c2c9360861a4c0df2bf" target="_blank" rel="noopener noreferrer"><strong>AltLayer MACH</strong></a> — Aims to provide fast transaction finality for rollups, improving the speed and reliability of Ethereum-based transactions. <em>Current TVL: 1.06M ETH</em></li>
+</ol>
+<h3><strong>Choosing an AVS and operator</strong></h3>
+<p>Before choosing an AVS and an operator, understand the <strong>specific services</strong> and <strong>benefits</strong> each one provides.</p>
+<p>For instance, <a href="https://app.eigenlayer.xyz/operator/0x5accc90436492f24e6af278569691e2c942a676d" target="_blank" rel="noopener noreferrer"><strong>EigenYields</strong></a>, an EigenDA operator, says it will share airdrops with its delegators. Direct AVS incentives were limited at the time, though more explicit rewards of this kind could become available.</p>
+<p>EigenLayer vetted its first group of AVSs, but the ecosystem is moving toward <strong>a permissionless model</strong> in which operators can register themselves. As a result, evaluating each operator’s risks and potential will become increasingly important.</p>
+<p>EigenLayer does not guarantee that operators are fit for purpose. Once slashing is activated, poor operator performance could lead to <strong>slashing events</strong> affecting delegators. Due diligence before delegating is therefore important. Redelegating to another operator also takes seven days, so choose carefully.</p>
+<h3><strong>How to delegate to AVS operators</strong></h3>
+<p>If you have ETH or LSTs restaked in EigenLayer, these steps explain how to <strong>delegate your restaked ETH</strong> to an operator for an AVS you want to help secure:</p>
+<ol>
+<li><strong>Open the EigenLayer AVS dashboard</strong> — Go to <a href="https://app.eigenlayer.xyz/avs" target="_blank" rel="noopener noreferrer">the AVS dashboard</a> and connect your wallet.</li>
+<li><strong>Choose an AVS</strong> — Review the available services and select one that fits your investment strategy and risk tolerance.</li>
+<li><strong>Select an operator</strong> — Open an AVS’s operator list and assess operators based on their performance and any additional incentives.</li>
+<li><strong>Delegate your stake</strong> — Click the “Delegate” button beside your selected operator, then confirm the delegation in your wallet.</li>
+</ol>
+<hr>
+<h2><strong>The EIGEN token</strong></h2>
+<p>Claims for the <strong>EIGEN airdrop</strong> opened on May 10, 2024. Five percent of the total supply was allocated to restakers who deposited before the March 15, 2024 snapshot.</p>
+<p>Most tokens could be claimed immediately, while 10% of the distribution was reserved for users with <strong>complex interactions</strong> with EigenLayer through liquid restaking tokens (LRTs). That portion was scheduled for distribution later in 2024.</p>
+<p>Restakers who joined earlier, participated for longer, and maintained their stake received <strong>boosted allocations</strong>. Native restakers also received additional rewards.</p>
+<p>Initially, EIGEN was intended to let recipients stake tokens to <strong>secure the EigenDA network</strong>. Future distributions were expected to consider users’ full interaction history with EigenLayer and follow similar allocation patterns.</p>
+<p>The token’s planned features include governance through <strong>intersubjective forking</strong>, which would allow holders to challenge incorrect slashing behavior. Starting a fork requires bonding a significant share of EIGEN tokens, after which the community votes on its legitimacy.</p>
+<p>At launch, EIGEN’s total supply was approximately <strong>1.67 billion tokens</strong>. Fifteen percent was allocated to stakedrops, 30% to community development, and the remainder to private investors and the core team. EigenLayer planned to introduce inflationary tokenomics in the future to sustain deposits, with the community controlling the policy.</p>
+<hr>
+<h2><strong>Risks of EigenLayer</strong></h2>
+<p>Ethereum validators seeking extra staking rewards through EigenLayer should weigh the risks against the potential gains. Validators who do not follow rules set by protocols at the EigenLayer level may face <strong>slashing penalties</strong> on their ETH. Restakers should therefore carefully assess the services they choose to support.</p>
+<p>Projects built on EigenLayer should also be designed so that even a complete failure would limit losses to the validators and users who opted into the protocol. This can help <a href="https://vitalik.eth.limo/general/2023/05/21/dont_overload.html" target="_blank" rel="noopener noreferrer"><strong>prevent systemic risks</strong></a> that might otherwise have far-reaching consequences for Ethereum and its community.</p>
+<hr>
+<h2><strong>Further EigenLayer resources</strong></h2>
+<p>For more information about the EigenLayer ecosystem, consult these resources:</p>
+<ol>
+<li><strong>📚</strong> <a href="https://docs.eigenlayer.xyz/overview/readme" target="_blank" rel="noopener noreferrer"><strong>EigenLayer Docs</strong></a></li>
+<li><strong>🧠</strong> <a href="https://2039955362-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FPy2Kmkwju3mPSo9jrKKt%2Fuploads%2F9tExk4U2OdiRKGEsUWqW%2FEigenLayer_WhitePaper.pdf?alt=media&amp;token=c20ac4bd-badd-4826-9fb6-492923741c9e" target="_blank" rel="noopener noreferrer"><strong>EigenLayer Whitepaper</strong></a></li>
+<li><strong>📝</strong> <a href="https://www.blog.eigenlayer.xyz/" target="_blank" rel="noopener noreferrer"><strong>EigenLayer Blog</strong></a></li>
+<li><strong>🪙</strong> <a href="https://docs.eigenfoundation.org/faq/token" target="_blank" rel="noopener noreferrer"><strong>EIGEN FAQ</strong></a></li>
+</ol>
+<hr>
+<h2><strong>The bigger picture</strong></h2>
+<p>By combining pooled security with a system for both native and liquid restaking, EigenLayer extends Ethereum’s crypto-economic security into <strong>a marketplace of decentralized trust</strong>. The protocol continues to develop, including <a href="https://docs.eigenlayer.xyz/eigenda-guides/eigenda-overview" target="_blank" rel="noopener noreferrer">its own DA solution</a>, and the potential for new projects to be built on this infrastructure is broad.</p>
+
+    </div>
+
+    <aside class="article-disclaimer" aria-label="Disclaimer">
+      <p>Views expressed in “posts” (including articles, podcasts, videos, and social media) are those of the individuals quoted therein and are not necessarily the views of AH Presence Media, L.L.C. (“Presence”) or its respective affiliates. Certain information contained in here has been obtained from third-party sources, including from portfolio companies of funds managed by Presence. While taken from sources believed to be reliable, Presence has not independently verified such information and makes no representations about the enduring accuracy of the information or its appropriateness for a given situation.</p>
+      <p>This content is provided for informational purposes only, and should not be relied upon as legal, business, investment, or tax advice. You should consult your own advisers as to those matters. References to any securities or digital assets are for illustrative purposes only, and do not constitute an investment recommendation or offer to provide investment advisory services.</p>
+      <p>Charts and graphs provided within are for informational purposes solely and should not be relied upon when making any investment decision. Past performance is not indicative of future results. The content speaks only as of the date indicated. Any projections, estimates, forecasts, targets, prospects, and/or opinions expressed in these materials are subject to change without notice and may differ or be contrary to opinions expressed by others.</p>
+    </aside>
+
+    <template data-presence-slot="FOLLOW:START"></template>
+
+    <template data-presence-slot="FOLLOW:END"></template>
+
+  </article>
+
+  <aside class="sidebar article-sidebar" aria-label="Related coverage">
+    <nav class="article-related" aria-labelledby="more-from-presence">
+      <h2 id="more-from-presence">More from Presence</h2>
+      <ul>
+        <li><a href="/articles/2023-12-14_a-guide-to-magic-eden-the-multichain-nft-marketplace-963a50f7/">A Guide to Magic Eden: The Multichain NFT Marketplace</a></li>
+        <li><a href="/articles/2023-11-24_what-is-parallel-colony-a-beginner-s-guide-15e2c664/">What Is Parallel Colony? A Beginner’s Guide 🦾</a></li>
+        <li><a href="/articles/2023-12-23_a-guide-to-bitcoin-stamps-and-src-20-tokens-a8b9c452/">A Guide to Bitcoin Stamps and SRC-20 Tokens</a></li>
+      </ul>
+    </nav></aside>
+</main>
+
+<footer class="footer">
+  <div class="catalog-wrap footer__inner">
+    <div class="footer__brand">
+      <a class="brand" href="/">
+        <img class="brand__mark" src="/assets/img/presence-logo.webp" width="32" height="32" alt="" loading="lazy" decoding="async">
+        <span class="brand__word">PRESENCE</span>
+      </a>
+      <p>Independent reporting on crypto markets, technology and the companies behind them.</p>
+      <p class="footer__disclosure">Market coverage is for general information. Investment decisions are the reader’s own.</p>
+    </div>
+    <nav aria-label="Footer sections">
+      <ul>
+        <li><a href="/news/">News</a></li>
+        <li><a href="/crypto/">Crypto</a></li>
+        <li><a href="/technology/">Technology</a></li>
+        <li><a href="/companies/">Companies</a></li>
+      </ul>
+    </nav>
+    <nav aria-label="About and contact">
+      <ul>
+        <li><a href="/about/">About Presence</a></li>
+        <li><a href="/contact/">Tips &amp; corrections</a></li>
+        <li><a href="/contact/?reason=advertising#contact-form">Advertise with us</a></li>
+      </ul>
+    </nav>
+    <nav aria-label="Reader resources">
+      <ul>
+        <li><a href="/premium/">Presence Premium</a></li>
+        <li><a href="/search/">Search the archive</a></li>
+        <li><a href="/newsletter/feed.xml">Daily digest RSS</a></li>
+        <li><a href="/mcp/">MCP server</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="catalog-wrap footer__legal">
+    <span>&copy; <span data-year>2026</span> PRESENCE | All Rights Reserved.</span>
+    <nav class="footer__updates" aria-label="Publication updates">
+      <a href="/newsletter/">Newsletter</a>
+    </nav>
+    <nav class="footer__social" aria-label="Follow Presence">
+      <ul>
+        <li>
+          <a href="https://x.com/PresenceWeb3" target="_blank" rel="noopener noreferrer" aria-label="Presence on X" title="X">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+              <path d="M14.234 10.162 22.977 0h-2.072l-7.591 8.824L7.251 0H.258l9.168 13.343L.258 24H2.33l8.016-9.318L16.749 24h6.993zm-2.837 3.299-.929-1.329L3.076 1.56h3.182l5.965 8.532.929 1.329 7.754 11.09h-3.182z"/>
+            </svg>
+          </a>
+        </li>
+        <li>
+          <a href="https://t.me/presencemedia" target="_blank" rel="noopener noreferrer" aria-label="Presence on Telegram" title="Telegram">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+              <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+            </svg>
+          </a>
+        </li>
+        <li>
+          <a href="mailto:info@presence.news" aria-label="Email Presence" title="info@presence.news">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true" focusable="false">
+              <rect x="2" y="4.5" width="20" height="15" rx="1.5"/>
+              <path d="m3 6 9 7 9-7"/>
+            </svg>
+          </a>
+        </li>
+        <li>
+          <a href="/feed.xml" aria-label="Presence RSS feed" title="RSS">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true" focusable="false">
+              <circle cx="5" cy="19" r="2" fill="currentColor" stroke="none"/>
+              <path d="M4 11a9 9 0 0 1 9 9M4 4a16 16 0 0 1 16 16"/>
+            </svg>
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </div>
+  <template data-newsletter-invite>
+    <aside class="newsletter-invite" aria-label="Presence newsletter">
+      <p class="newsletter-invite__intro">Get new stories by email.</p>
+      <a class="newsletter-invite__cta" href="/newsletter/#subscribe">Subscribe</a>
+      <button class="newsletter-invite__dismiss" type="button" aria-label="Dismiss newsletter invitation"><span aria-hidden="true">&times;</span></button>
+      <form data-newsletter-subscribe hidden method="post" action="https://api.follow.it/subscription-form/V2w0UFFkM1RLNnc4YjRxR2FId1NSZnJkdWpTQjNHVnlWY0lBdzhJMmtCcytNMmFEaXN5WGR3WkpWUGpaZUpMQWYrcitCTXF1U3p4VGJMU2FMR1lHNDV3VG5tU2RvZUd5VGkxd20wSW5vcVp2MExYZm8vTUtlZzd2REFpV0JDamJ8aUFYRDNXQ0xLd3VXeDhCendaQVhaNDNvZDZIY2ZNd2NWdVBNWW92eTJVaz0=/8">
+        <label for="invite-newsletter-email">Email address</label>
+        <div class="newsletter-form-row">
+          <input type="email" name="email" id="invite-newsletter-email" placeholder="you@example.com" autocomplete="email" maxlength="254" required>
+          <button type="submit" class="btn btn--grad">Subscribe</button>
+        </div>
+        <p>Email delivery by follow.it. Unsubscribe in any email.</p>
+      </form>
+    </aside>
+  </template>
+</footer>
+
+<script src="/assets/js/reading.js?v=44d087d93b1461bc"></script>
+<script src="/assets/js/site.js?v=14653d670e76f897"></script>
+</body>
+</html>
