@@ -290,7 +290,7 @@ window.PresenceReading = (() => {
     });
     const update = () => {
       const done = readStories().has(url);
-      mark.textContent = done ? "✓ Read · Mark unread" : "Mark as read";
+      mark.textContent = done ? "Mark as unread" : "Mark as read";
     };
     update();
     window.addEventListener("storage", update);

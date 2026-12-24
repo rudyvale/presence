@@ -6474,22 +6474,6 @@ button.bookmark { color: var(--muted); align-self: start; }
 .feed-intro:not([hidden]) { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 22px; }
 .feed-intro p { margin: 0; flex: 1 1 18rem; overflow-wrap: anywhere; }
 .story-read :is(h2,h3) a:not(:hover,:focus-visible) { color: var(--muted); }
-.story-read :is(.news-card__media, .archive-thumb, .front-image) { position: relative; }
-.story-read :is(.news-card__media, .archive-thumb, .front-image)::after {
-  content: "✓";
-  display: grid;
-  place-items: center;
-  position: absolute;
-  top: 5px;
-  left: 5px;
-  width: 21px;
-  height: 21px;
-  background: #0c0b10ee;
-  color: #79e4fd;
-  border-radius: 50%;
-  font: 650 13px/1 var(--font-body);
-  pointer-events: none;
-}
 @container catalog (width < 44rem) {
   .feed-nav:not([hidden]), .feed-nav[hidden] { justify-content: space-between; gap: 0 10px; }
   .feed-modes { justify-content: space-between; width: 100%; border-bottom: 1px solid var(--line); gap: 0 10px; }
