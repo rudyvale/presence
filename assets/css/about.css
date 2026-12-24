@@ -271,6 +271,8 @@
 .profile-x { --icon: url("/assets/img/social-x.svg"); }
 .profile-linkedin { --icon: url("/assets/img/social-linkedin.svg"); }
 .profile-telegram { --icon: url("/assets/img/social-telegram.svg"); }
+.profile-email { --icon: url("/assets/img/social-email.svg"); }
+.profile-social .profile-email::before { width: 17px; height: 17px; }
 
 .profile-stories {
   margin-top: 48px;

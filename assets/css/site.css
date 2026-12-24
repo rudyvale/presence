@@ -104,6 +104,16 @@ img {
   max-width: 100%;
 }
 
+/* Reserve the image box without painting its accessible name while it loads. */
+img[alt]:not([alt=""]) {
+  color: transparent;
+  font-size: 0;
+}
+
+:is(.news-card__media, .archive-thumb, .front-image, .article__hero-media, .x-articles__grid) img {
+  background-color: var(--bg-soft);
+}
+
 a {
   color: inherit;
   text-decoration: none;
@@ -2456,7 +2466,7 @@ html:has(.figure-viewer[open]) { overflow: hidden; }
   align-items: center;
   justify-content: flex-end;
   vertical-align: middle;
-  color: white;
+  color: var(--text);
 }
 
 .footer__social a > svg {
@@ -2975,6 +2985,24 @@ html:has(.figure-viewer[open]) { overflow: hidden; }
   color: var(--muted);
   font-size: 0.78rem;
 }
+
+.contact-email {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 12px;
+  color: var(--text);
+  font-size: .94rem;
+  text-underline-offset: .22em;
+}
+.contact-email::before {
+  content: "";
+  width: 18px;
+  height: 18px;
+  background-color: currentColor;
+  mask: url("/assets/img/social-email.svg") center / contain no-repeat;
+}
+.contact-email:is(:hover, :focus-visible) { text-decoration: underline; }
 
 .contact-form__head > p span,
 .field b {
