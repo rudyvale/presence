@@ -1,10 +1,10 @@
 <?xml version='1.0' encoding='utf-8'?>
 <rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
   <channel>
-    <title>Future Editorial — PRESENCE</title>
-    <link>https://presence.news/author/future-editorial/</link>
-    <description>Articles from Future Editorial on Presence.</description>
-    <atom:link href="https://presence.news/author/future-editorial/feed.xml" rel="self" type="application/rss+xml" />
+    <title>Presence archive</title>
+    <link>https://presence.news/author/presence/</link>
+    <description>Four archived articles from Presence.</description>
+    <atom:link href="https://presence.news/author/presence/feed.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>DeSci in the First Half of 2022: Research Meets Web3</title>
       <link>https://presence.news/articles/2022-06-30_desci-in-the-first-half-of-2022-research-meets-web3/</link>

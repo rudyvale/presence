@@ -42,7 +42,7 @@
     else element.prepend(mark);
     const tags = (element.dataset.tags || "").split(" ").filter(Boolean);
     const date = element.querySelector(".news-card__date").dateTime;
-    return { element, category, title, authors, url, date, tags, searchText: normalizeSearch([title, summary, authors, category, type, topic, element.dataset.sourceTitle].join(" ")) };
+    return { element, category, title, authors, url, date, tags, searchText: normalizeSearch([title, summary, authors, category, type, topic].join(" ")) };
   });
 
   // Short project lists still support bookmarks and reading progress.

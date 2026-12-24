@@ -24,7 +24,7 @@
   const normalizeSearch = (text) => normalize(text.normalize("NFKC")
     .replace(/['’]s\b/gi, "").replace(/\bc\+\+/gi, "cplusplus").replace(/\bc#/gi, "csharp"));
   const storySearchText = (item) => normalizeSearch(
-    [item.title, item.author, item.editor, item.summary, item.category, item.type, item.searchTopics, item.archiveSource?.title].join(" ")
+    [item.title, item.author, item.editor, item.summary, item.category, item.type, item.searchTopics].join(" ")
   );
   // A dotted initialism is one search term, not several one-letter substrings.
   const searchTerms = (value) => {

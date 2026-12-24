@@ -3040,11 +3040,6 @@ window.PRESENCE_NEWS = [
     "previewAlt": "Two people meet on a bridge high above the city.",
     "publishedAt": 1664978413,
     "searchTopics": "AI Science",
-    "archiveSource": {
-      "name": "Future",
-      "url": "https://future.com/why-applying-machine-learning-to-biology-is-hard-but-worth-it/",
-      "title": "Why Applying Machine Learning to Biology is Hard – But Worth It"
-    },
     "coverBadge": "jimmy-lin",
     "previousUrls": [
       "/articles/2022-10-05_why-applying-machine-learning-to-biology-is-hard-but-worth-it/"
@@ -3069,11 +3064,6 @@ window.PRESENCE_NEWS = [
     "previewAlt": "Long shadows fall across an oval boardroom table.",
     "publishedAt": 1664287205,
     "searchTopics": "Software",
-    "archiveSource": {
-      "name": "Future",
-      "url": "https://future.com/did-we-overeat-on-software/",
-      "title": "Did We Overeat on Software?"
-    },
     "coverBadge": "andrej-safundzic",
     "previousUrls": [
       "/articles/2022-09-27_did-we-overeat-on-software/"
@@ -3095,11 +3085,6 @@ window.PRESENCE_NEWS = [
     "previewAlt": "Office towers catch the last light of day.",
     "publishedAt": 1663081228,
     "searchTopics": "",
-    "archiveSource": {
-      "name": "Future",
-      "url": "https://future.com/cities-broken-api/",
-      "title": "Our Cities Have an API Problem. Startups Can Fix It."
-    },
     "coverBadge": "zach-caceres",
     "previousUrls": [
       "/articles/2022-09-13_cities-broken-api/"
@@ -3124,11 +3109,6 @@ window.PRESENCE_NEWS = [
     "previewAlt": "A founder seated in a high tower speaks directly to a customer on the street through a long copper listening tube.",
     "publishedAt": 1788962409,
     "searchTopics": "",
-    "archiveSource": {
-      "name": "Future",
-      "url": "https://future.com/user-research-as-you-grow/",
-      "title": "Research Twice, Build Once: How to Know Your Users as You Grow"
-    },
     "previousUrls": [
       "/articles/2022-09-01_user-research-as-you-grow/",
       "/articles/2026-09-09_user-research-as-you-grow/"
@@ -3150,11 +3130,6 @@ window.PRESENCE_NEWS = [
     "previewAlt": "Two people meet on a bridge high above the city.",
     "publishedAt": 1661970166,
     "searchTopics": "",
-    "archiveSource": {
-      "name": "Future",
-      "url": "https://future.com/grow-or-die-supergoals/",
-      "title": "Grow or Die: A Framework for Turning Your Company Around Fast"
-    },
     "coverBadge": "michael-mignano",
     "previousUrls": [
       "/articles/2022-08-31_grow-or-die-supergoals/"
@@ -3180,11 +3155,6 @@ window.PRESENCE_NEWS = [
     "previewAlt": "A processor glows at the centre of a circuit board.",
     "publishedAt": 1661870432,
     "searchTopics": "Science",
-    "archiveSource": {
-      "name": "Future",
-      "url": "https://future.com/what-synthetic-embryos-can-do/",
-      "title": "What Synthetic Embryos Can and Can’t Do, Now and in the Future"
-    },
     "coverBadge": "magda-zernicka-goetz",
     "previousUrls": [
       "/articles/2022-08-30_what-synthetic-embryos-can-do/"
@@ -3206,11 +3176,6 @@ window.PRESENCE_NEWS = [
     "previewAlt": "Long shadows fall across an oval boardroom table.",
     "publishedAt": 1661785253,
     "searchTopics": "",
-    "archiveSource": {
-      "name": "Future",
-      "url": "https://future.com/jason-fried-basecamp-hey-interview/",
-      "title": "Jason Fried on Why He Doesn’t Do Planning or Politics at Work"
-    },
     "coverBadge": "jason-fried",
     "previousUrls": [
       "/articles/2022-08-29_jason-fried-basecamp-hey-interview/"
@@ -3234,11 +3199,6 @@ window.PRESENCE_NEWS = [
     "featuredRank": 3,
     "publishedAt": 1661526011,
     "searchTopics": "NFTs",
-    "archiveSource": {
-      "name": "Future",
-      "url": "https://future.com/thinking-through-cc0-and-ip-for-nfts/",
-      "title": "Thinking Through CC0 and IP for NFT Communities"
-    },
     "preview": "/assets/img/series/crypto-3-86c78ca7b9-640.webp",
     "previewAlt": "A cluster of glass blocks surrounds a glowing orange core.",
     "coverBadge": "chase-chapman",
@@ -3266,11 +3226,6 @@ window.PRESENCE_NEWS = [
     "previewAlt": "Office towers catch the last light of day.",
     "publishedAt": 1661263240,
     "searchTopics": "Startups",
-    "archiveSource": {
-      "name": "Future",
-      "url": "https://future.com/remote-startups-hire-top-talent/",
-      "title": "Remote Startups Will Win the War for Top Talent"
-    },
     "coverBadge": "chris-herd",
     "previousUrls": [
       "/articles/2022-08-23_remote-startups-hire-top-talent/"
@@ -3292,11 +3247,6 @@ window.PRESENCE_NEWS = [
     "previewAlt": "A radio telescope receives signals above the mountains.",
     "publishedAt": 1660834800,
     "searchTopics": "OpenAI AI Science",
-    "archiveSource": {
-      "name": "Future",
-      "url": "https://future.com/how-to-build-gpt-3-for-science/",
-      "title": "How to Build a GPT-3 for Science"
-    },
     "coverBadge": "josh-nicholson",
     "previousUrls": [
       "/articles/2022-08-18_how-to-build-gpt-3-for-science/"
@@ -3321,11 +3271,6 @@ window.PRESENCE_NEWS = [
     "previewAlt": "A processor glows at the centre of a circuit board.",
     "publishedAt": 1660744814,
     "searchTopics": "",
-    "archiveSource": {
-      "name": "Future",
-      "url": "https://future.com/cycle-of-tech-panics-build-for-tomorrow/",
-      "title": "Tech Fear-Mongering Isn’t New—But It’s Time to Break the Cycle"
-    },
     "coverBadge": "jason-feifer",
     "previousUrls": [
       "/articles/2022-08-17_cycle-of-tech-panics-build-for-tomorrow/"
@@ -3347,11 +3292,6 @@ window.PRESENCE_NEWS = [
     "previewAlt": "An orange link connects two emerald links.",
     "publishedAt": 1660316442,
     "searchTopics": "",
-    "archiveSource": {
-      "name": "Future",
-      "url": "https://future.com/unbundling-digital-identity-unlocks-new-ways-to-play-and-build/",
-      "title": "Unbundling Digital Identity Unlocks New Ways to Play and Build"
-    },
     "coverBadge": "jon-radoff",
     "previousUrls": [
       "/articles/2022-08-12_unbundling-digital-identity-unlocks-new-ways-to-play-and-build/"
@@ -3377,11 +3317,6 @@ window.PRESENCE_NEWS = [
     "previewAlt": "A radio telescope receives signals above the mountains.",
     "publishedAt": 1660226444,
     "searchTopics": "",
-    "archiveSource": {
-      "name": "Future",
-      "url": "https://future.com/headless-commerce-change-how-we-buy/",
-      "title": "How Headless Commerce Will Change How and Where We Buy"
-    },
     "coverBadge": "dirk-hoerig",
     "previousUrls": [
       "/articles/2022-08-11_headless-commerce-change-how-we-buy/"
@@ -3406,11 +3341,6 @@ window.PRESENCE_NEWS = [
     "previewAlt": "A processor glows at the centre of a circuit board.",
     "publishedAt": 1660053643,
     "searchTopics": "Software",
-    "archiveSource": {
-      "name": "Future",
-      "url": "https://future.com/developers-side-projects/",
-      "title": "Why Developers Are Building So Many Side Projects"
-    },
     "coverBadge": "ben-stokes",
     "previousUrls": [
       "/articles/2022-08-09_developers-side-projects/"
@@ -3432,11 +3362,6 @@ window.PRESENCE_NEWS = [
     "previewAlt": "Green fibres form a human profile around a point of light.",
     "publishedAt": 1659625219,
     "searchTopics": "AI Science",
-    "archiveSource": {
-      "name": "Future",
-      "url": "https://future.com/applications-ai-models-of-the-brain-aka-neuroai/",
-      "title": "AI’s Next Frontier: Brains on Demand"
-    },
     "coverBadge": "patrick-mineault",
     "previousUrls": [
       "/articles/2022-08-04_applications-ai-models-of-the-brain-aka-neuroai/"
@@ -3461,11 +3386,6 @@ window.PRESENCE_NEWS = [
     "previewAlt": "A processor glows at the centre of a circuit board.",
     "publishedAt": 1659538854,
     "searchTopics": "AI OpenAI",
-    "archiveSource": {
-      "name": "Future",
-      "url": "https://future.com/will-gpt-3-ai-change-seo/",
-      "title": "How AI Copywriters Are Changing SEO"
-    },
     "coverBadge": "chris-tweten",
     "previousUrls": [
       "/articles/2022-08-03_will-gpt-3-ai-change-seo/"
@@ -3490,11 +3410,6 @@ window.PRESENCE_NEWS = [
     "previewAlt": "Green fibres form a human profile around a point of light.",
     "publishedAt": 1659448801,
     "searchTopics": "Software",
-    "archiveSource": {
-      "name": "Future",
-      "url": "https://future.com/planetscale-cloud-prem-engineering-management/",
-      "title": "PlanetScale CEO on Cloud-Prem and Climbing the Engineering Ladder"
-    },
     "coverBadge": "sam-lambert",
     "previousUrls": [
       "/articles/2022-08-02_planetscale-cloud-prem-engineering-management/"
@@ -3521,11 +3436,6 @@ window.PRESENCE_NEWS = [
     "previewAlt": "An upright coin reflects the sunset on a green sea.",
     "publishedAt": 1658935908,
     "searchTopics": "Ethereum",
-    "archiveSource": {
-      "name": "Future",
-      "url": "https://future.com/how-the-merge-will-impact-future-ethereum-upgrades/",
-      "title": "What’s After Proof of Stake for Ethereum?"
-    },
     "coverBadge": "danny-ryan",
     "previousUrls": [
       "/articles/2022-07-27_how-the-merge-will-impact-future-ethereum-upgrades/"
@@ -3550,11 +3460,6 @@ window.PRESENCE_NEWS = [
     "previewAlt": "A cluster of glass blocks surrounds a glowing orange core.",
     "publishedAt": 1658935018,
     "searchTopics": "Ethereum Security Software",
-    "archiveSource": {
-      "name": "Future",
-      "url": "https://future.com/what-the-merge-means-for-ethereum-with-danny-ryan/",
-      "title": "What the Merge Means for Ethereum"
-    },
     "coverBadge": "danny-ryan",
     "previousUrls": [
       "/articles/2022-07-27_what-the-merge-means-for-ethereum-with-danny-ryan/"
@@ -3580,11 +3485,6 @@ window.PRESENCE_NEWS = [
     "previewAlt": "Two people meet on a bridge high above the city.",
     "publishedAt": 1658844004,
     "searchTopics": "",
-    "archiveSource": {
-      "name": "Future",
-      "url": "https://future.com/kubernetes-networking-and-finding-the-vmware-of-cloud-native/",
-      "title": "Cilium, Service Meshes, and the Future of Enterprise Networking"
-    },
     "coverBadge": "thomas-graf",
     "previousUrls": [
       "/articles/2022-07-26_kubernetes-networking-and-finding-the-vmware-of-cloud-native/"
@@ -3610,11 +3510,6 @@ window.PRESENCE_NEWS = [
     "previewAlt": "A radio telescope receives signals above the mountains.",
     "publishedAt": 1658412043,
     "searchTopics": "AI",
-    "archiveSource": {
-      "name": "Future",
-      "url": "https://future.com/the-rise-of-domain-experts-in-deep-learning/",
-      "title": "The Rise of Domain Experts in Deep Learning"
-    },
     "coverBadge": "jeremy-howard",
     "previousUrls": [
       "/articles/2022-07-21_the-rise-of-domain-experts-in-deep-learning/"
@@ -3639,11 +3534,6 @@ window.PRESENCE_NEWS = [
     "previewAlt": "Long shadows fall across an oval boardroom table.",
     "publishedAt": 1658156428,
     "searchTopics": "",
-    "archiveSource": {
-      "name": "Future",
-      "url": "https://future.com/when-where-how-to-expand-marketplace-businesses/",
-      "title": "When to Expand Your Marketplace Business, According to 14 Operators"
-    },
     "coverBadge": "justine-moore",
     "previousUrls": [
       "/articles/2022-07-18_when-where-how-to-expand-marketplace-businesses/"
@@ -3665,11 +3555,6 @@ window.PRESENCE_NEWS = [
     "previewAlt": "An orange link connects two emerald links.",
     "publishedAt": 1657876124,
     "searchTopics": "Creators",
-    "archiveSource": {
-      "name": "Future",
-      "url": "https://future.com/info-diet-a16z-crypto-elena-burger/",
-      "title": "Info Diet: a16z Crypto’s Elena Burger"
-    },
     "coverBadge": "elena-burger",
     "previousUrls": [
       "/articles/2022-07-15_info-diet-a16z-crypto-elena-burger/"
@@ -3694,11 +3579,6 @@ window.PRESENCE_NEWS = [
     "previewAlt": "Office towers catch the last light of day.",
     "publishedAt": 1657634412,
     "searchTopics": "",
-    "archiveSource": {
-      "name": "Future",
-      "url": "https://future.com/sales-enablement-the-underrated-cog-of-enterprise-commercial-engines/",
-      "title": "Sales Enablement: The Underrated Cog of Enterprise Commercial Engines"
-    },
     "coverBadge": "vassilis-tziokas",
     "previousUrls": [
       "/articles/2022-07-12_sales-enablement-the-underrated-cog-of-enterprise-commercial-engines/"
@@ -3709,7 +3589,7 @@ window.PRESENCE_NEWS = [
     "type": "ARTICLE",
     "title": "DeSci in the First Half of 2022: Research Meets Web3",
     "summary": "The first half of 2022 saw momentum gains for a movement at the intersection of web3 and science: decentralized science (DeSci).",
-    "author": "Future Editorial",
+    "author": "",
     "date": "2022-06-30",
     "readingTime": "2 min read",
     "url": "/articles/2022-06-30_desci-in-the-first-half-of-2022-research-meets-web3/",
@@ -3720,12 +3600,7 @@ window.PRESENCE_NEWS = [
     "previewAlt": "An upright coin reflects the sunset on a green sea.",
     "publishedAt": 1656601255,
     "searchTopics": "Science Governance",
-    "archiveSource": {
-      "name": "Future",
-      "url": "https://future.com/first-half-2022-web3-decentralized-science-desci/",
-      "title": "Mid-year Recap: Web3 x Science Movement Gains Momentum"
-    },
-    "coverBadge": "future-editorial",
+    "coverBadge": "presence",
     "previousUrls": [
       "/articles/2022-06-30_first-half-2022-web3-decentralized-science-desci/"
     ],
@@ -3739,7 +3614,7 @@ window.PRESENCE_NEWS = [
     "type": "ARTICLE",
     "title": "Seven Crypto and Web3 Ideas From the First Half of 2022",
     "summary": "Seven pieces that cover some of the big ideas, movements, and research areas in crypto and web3 over the last several months.",
-    "author": "Future Editorial",
+    "author": "",
     "date": "2022-06-29",
     "readingTime": "4 min read",
     "url": "/articles/2022-06-29_seven-crypto-and-web3-ideas-from-the-first-half-of-2022/",
@@ -3750,12 +3625,7 @@ window.PRESENCE_NEWS = [
     "previewAlt": "A cluster of glass blocks surrounds a glowing orange core.",
     "publishedAt": 1656514850,
     "searchTopics": "",
-    "archiveSource": {
-      "name": "Future",
-      "url": "https://future.com/crypto-web3-so-far-in-2022/",
-      "title": "Crypto/Web3 So Far in 2022"
-    },
-    "coverBadge": "future-editorial",
+    "coverBadge": "presence",
     "previousUrls": [
       "/articles/2022-06-29_crypto-web3-so-far-in-2022/"
     ],
@@ -3768,7 +3638,7 @@ window.PRESENCE_NEWS = [
     "type": "ARTICLE",
     "title": "AI in Early 2022: Bigger Models and Practical Applications",
     "summary": "A recap of artificial intelligence and machine learning coverage so far in 2022, as well as the biggest advances in AI/ML research.",
-    "author": "Future Editorial",
+    "author": "",
     "date": "2022-06-27",
     "readingTime": "3 min read",
     "url": "/articles/2022-06-27_ai-in-early-2022-bigger-models-and-practical-applications/",
@@ -3779,12 +3649,7 @@ window.PRESENCE_NEWS = [
     "previewAlt": "Green fibres form a human profile around a point of light.",
     "publishedAt": 1656338419,
     "searchTopics": "AI",
-    "archiveSource": {
-      "name": "Future",
-      "url": "https://future.com/the-year-in-ai-so-far-massive-models-and-how-to-use-them/",
-      "title": "The Year in AI So Far: Massive Models and How to Use Them"
-    },
-    "coverBadge": "future-editorial",
+    "coverBadge": "presence",
     "previousUrls": [
       "/articles/2022-06-27_the-year-in-ai-so-far-massive-models-and-how-to-use-them/"
     ],
@@ -3809,11 +3674,6 @@ window.PRESENCE_NEWS = [
     "previewAlt": "A processor glows at the centre of a circuit board.",
     "publishedAt": 1656087468,
     "searchTopics": "",
-    "archiveSource": {
-      "name": "Future",
-      "url": "https://future.com/forget-open-source-algorithms-focus-on-experiments-instead/",
-      "title": "How Recommendation Algorithms Actually Work"
-    },
     "coverBadge": "thomas-dimson",
     "previousUrls": [
       "/articles/2022-06-24_forget-open-source-algorithms-focus-on-experiments-instead/"
@@ -3835,11 +3695,6 @@ window.PRESENCE_NEWS = [
     "previewAlt": "A radio telescope receives signals above the mountains.",
     "publishedAt": 1655931034,
     "searchTopics": "AI Science",
-    "archiveSource": {
-      "name": "Future",
-      "url": "https://future.com/koller-insitro-drug-discovery-ai-alphafold/",
-      "title": "insitro CEO Daphne Koller on what we'll need for the next AlphaFold"
-    },
     "coverBadge": "daphne-koller",
     "previousUrls": [
       "/articles/2022-06-22_koller-insitro-drug-discovery-ai-alphafold/"
@@ -3865,11 +3720,6 @@ window.PRESENCE_NEWS = [
     "previewAlt": "A cluster of glass blocks surrounds a glowing orange core.",
     "publishedAt": 1655391193,
     "searchTopics": "NFTs",
-    "archiveSource": {
-      "name": "Future",
-      "url": "https://future.com/a-practical-guide-to-nft-memberships-for-creators/",
-      "title": "A Practical Guide to NFT Memberships for Creators"
-    },
     "coverBadge": "peter-yang",
     "previousUrls": [
       "/articles/2022-06-16_a-practical-guide-to-nft-memberships-for-creators/"
@@ -3894,11 +3744,6 @@ window.PRESENCE_NEWS = [
     "previewAlt": "Two people meet on a bridge high above the city.",
     "publishedAt": 1654887172,
     "searchTopics": "",
-    "archiveSource": {
-      "name": "Future",
-      "url": "https://future.com/synbio-algae-carbon-neutral-biomanufacturing/",
-      "title": "Can Synthetic Biology and Pond Scum Deliver Carbon-Neutral Manufacturing?"
-    },
     "coverBadge": "nusqe-spanton",
     "previousUrls": [
       "/articles/2022-06-10_synbio-algae-carbon-neutral-biomanufacturing/"
@@ -3923,11 +3768,6 @@ window.PRESENCE_NEWS = [
     "previewAlt": "A processor glows at the centre of a circuit board.",
     "publishedAt": 1654792227,
     "searchTopics": "Software Security",
-    "archiveSource": {
-      "name": "Future",
-      "url": "https://future.com/securing-the-software-supply-chain/",
-      "title": "Why the Software Supply Chain Needs More Security"
-    },
     "coverBadge": "kim-lewandowski",
     "previousUrls": [
       "/articles/2022-06-09_securing-the-software-supply-chain/"
@@ -3952,11 +3792,6 @@ window.PRESENCE_NEWS = [
     "previewAlt": "Office towers catch the last light of day.",
     "publishedAt": 1654267979,
     "searchTopics": "",
-    "archiveSource": {
-      "name": "Future",
-      "url": "https://future.com/info-diet-peanut-ceo-michelle-kennedy/",
-      "title": "Info Diet: Peanut CEO Michelle Kennedy"
-    },
     "coverBadge": "michelle-kennedy",
     "previousUrls": [
       "/articles/2022-06-03_info-diet-peanut-ceo-michelle-kennedy/"
@@ -3981,11 +3816,6 @@ window.PRESENCE_NEWS = [
     "previewAlt": "Long shadows fall across an oval boardroom table.",
     "publishedAt": 1654264859,
     "searchTopics": "Startups",
-    "archiveSource": {
-      "name": "Future",
-      "url": "https://future.com/the-iron-man-model-startups-military/",
-      "title": "The Iron Man Model: How Startups and the Military Can Work Together"
-    },
     "coverBadge": "jeff-decker",
     "previousUrls": [
       "/articles/2022-06-03_the-iron-man-model-startups-military/"
@@ -4007,11 +3837,6 @@ window.PRESENCE_NEWS = [
     "previewAlt": "Green fibres form a human profile around a point of light.",
     "publishedAt": 1653660044,
     "searchTopics": "AI",
-    "archiveSource": {
-      "name": "Future",
-      "url": "https://future.com/7-techniques-for-building-reliable-ai-models/",
-      "title": "7 Techniques for Building Reliable AI Models"
-    },
     "coverBadge": "beena-ammanath",
     "previousUrls": [
       "/articles/2022-05-27_7-techniques-for-building-reliable-ai-models/"
@@ -4033,11 +3858,6 @@ window.PRESENCE_NEWS = [
     "previewAlt": "Two people meet on a bridge high above the city.",
     "publishedAt": 1653058825,
     "searchTopics": "",
-    "archiveSource": {
-      "name": "Future",
-      "url": "https://future.com/practices-company-culture-design/",
-      "title": "How to Design (and Redesign) the Practices of Company Culture"
-    },
     "coverBadge": "melissa-daimler",
     "previousUrls": [
       "/articles/2022-05-20_practices-company-culture-design/"
@@ -4059,11 +3879,6 @@ window.PRESENCE_NEWS = [
     "previewAlt": "A radio telescope receives signals above the mountains.",
     "publishedAt": 1652968847,
     "searchTopics": "Software",
-    "archiveSource": {
-      "name": "Future",
-      "url": "https://future.com/negative-engineering-and-the-art-of-failing-successfully/",
-      "title": "What Is Negative Engineering?"
-    },
     "coverBadge": "jeremiah-lowin",
     "previousUrls": [
       "/articles/2022-05-19_negative-engineering-and-the-art-of-failing-successfully/"
@@ -4086,11 +3901,6 @@ window.PRESENCE_NEWS = [
     "previewAlt": "Long shadows fall across an oval boardroom table.",
     "publishedAt": 1776006049,
     "searchTopics": "Startups Governance",
-    "archiveSource": {
-      "name": "Future",
-      "url": "https://future.com/college-ambassador-program-how-to-for-startups/",
-      "title": "A Startup’s Guide to Launching College Ambassador Programs"
-    },
     "coverBadge": "jacob-westphal",
     "previousUrls": [
       "/articles/2022-05-18_college-ambassador-program-how-to-for-startups/",
@@ -4113,11 +3923,6 @@ window.PRESENCE_NEWS = [
     "previewAlt": "Office towers catch the last light of day.",
     "publishedAt": 1652715214,
     "searchTopics": "",
-    "archiveSource": {
-      "name": "Future",
-      "url": "https://future.com/hoppers-big-bet-all-travelers-worry-but-not-about-the-same-thing/",
-      "title": "Hopper CEO on Super-App Ambitions and Becoming an Everything Startup"
-    },
     "coverBadge": "frederic-lalonde",
     "previousUrls": [
       "/articles/2022-05-16_hoppers-big-bet-all-travelers-worry-but-not-about-the-same-thing/"
@@ -4142,11 +3947,6 @@ window.PRESENCE_NEWS = [
     "previewAlt": "Long shadows fall across an oval boardroom table.",
     "publishedAt": 1652382235,
     "searchTopics": "",
-    "archiveSource": {
-      "name": "Future",
-      "url": "https://future.com/info-diet-tandem-ceo-rajiv-ayyangar/",
-      "title": "Info Diet: Tandem CEO Rajiv Ayyangar"
-    },
     "coverBadge": "rajiv-ayyangar",
     "previousUrls": [
       "/articles/2022-05-12_info-diet-tandem-ceo-rajiv-ayyangar/"
@@ -4168,11 +3968,6 @@ window.PRESENCE_NEWS = [
     "previewAlt": "Office towers catch the last light of day.",
     "publishedAt": 1652277644,
     "searchTopics": "",
-    "archiveSource": {
-      "name": "Future",
-      "url": "https://future.com/how-to-make-talent-scouts-work-for-you/",
-      "title": "How to Make Talent Scouts Work for You"
-    },
     "coverBadge": "tyler-cowen",
     "previousUrls": [
       "/articles/2022-05-11_how-to-make-talent-scouts-work-for-you/"
@@ -4194,11 +3989,6 @@ window.PRESENCE_NEWS = [
     "previewAlt": "Two people meet on a bridge high above the city.",
     "publishedAt": 1652191255,
     "searchTopics": "Software",
-    "archiveSource": {
-      "name": "Future",
-      "url": "https://future.com/mongodb-cto-cloud-providers-southeast-asia/",
-      "title": "MongoDB CTO on (no)SQL, Superapps, and Southeast Asia"
-    },
     "coverBadge": "mark-porter",
     "previousUrls": [
       "/articles/2022-05-10_mongodb-cto-cloud-providers-southeast-asia/"
@@ -4224,11 +4014,6 @@ window.PRESENCE_NEWS = [
     "previewAlt": "An upright coin reflects the sunset on a green sea.",
     "publishedAt": 1651833075,
     "searchTopics": "",
-    "archiveSource": {
-      "name": "Future",
-      "url": "https://future.com/7-essential-ingredients-of-a-metaverse/",
-      "title": "7 Essential Ingredients of a Metaverse"
-    },
     "coverBadge": "liz-harkavy",
     "previousUrls": [
       "/articles/2022-05-06_7-essential-ingredients-of-a-metaverse/"
@@ -4254,11 +4039,6 @@ window.PRESENCE_NEWS = [
     "previewAlt": "Office towers catch the last light of day.",
     "publishedAt": 1651594319,
     "searchTopics": "",
-    "archiveSource": {
-      "name": "Future",
-      "url": "https://future.com/to-start-building-a-community-master-these-two-concepts/",
-      "title": "To Start Building a Community, Master These Two Concepts"
-    },
     "coverBadge": "amber-atherton",
     "previousUrls": [
       "/articles/2022-05-03_to-start-building-a-community-master-these-two-concepts/"
@@ -4280,11 +4060,6 @@ window.PRESENCE_NEWS = [
     "previewAlt": "A processor glows at the centre of a circuit board.",
     "publishedAt": 1651500029,
     "searchTopics": "",
-    "archiveSource": {
-      "name": "Future",
-      "url": "https://future.com/the-future-of-search-is-boutique/",
-      "title": "The Future of Search Is Boutique"
-    },
     "coverBadge": "sari-azout",
     "previousUrls": [
       "/articles/2022-05-02_the-future-of-search-is-boutique/"
@@ -4306,11 +4081,6 @@ window.PRESENCE_NEWS = [
     "previewAlt": "Two people meet on a bridge high above the city.",
     "publishedAt": 1651244402,
     "searchTopics": "",
-    "archiveSource": {
-      "name": "Future",
-      "url": "https://future.com/info-diet-sean-kim/",
-      "title": "Info Diet: Kajabi President Sean Kim"
-    },
     "coverBadge": "sean-kim",
     "previousUrls": [
       "/articles/2022-04-29_info-diet-sean-kim/"
@@ -4332,11 +4102,6 @@ window.PRESENCE_NEWS = [
     "previewAlt": "Long shadows fall across an oval boardroom table.",
     "publishedAt": 1650636048,
     "searchTopics": "Science",
-    "archiveSource": {
-      "name": "Future",
-      "url": "https://future.com/data-science-and-economics-art-of-ideas/",
-      "title": "Will It Scale? Applying Data, Science, and Economics to the Art of Ideas"
-    },
     "coverBadge": "john-list",
     "previousUrls": [
       "/articles/2022-04-22_data-science-and-economics-art-of-ideas/"
@@ -4358,11 +4123,6 @@ window.PRESENCE_NEWS = [
     "previewAlt": "An orange link connects two emerald links.",
     "publishedAt": 1650500211,
     "searchTopics": "Governance Science",
-    "archiveSource": {
-      "name": "Future",
-      "url": "https://future.com/a-guide-to-decentralized-biotech/",
-      "title": "A Guide to Decentralized Biotech"
-    },
     "coverBadge": "jocelynn-pearl",
     "previousUrls": [
       "/articles/2022-04-21_a-guide-to-decentralized-biotech/"
@@ -4388,11 +4148,6 @@ window.PRESENCE_NEWS = [
     "previewAlt": "Office towers catch the last light of day.",
     "publishedAt": 1650290409,
     "searchTopics": "Startups Science",
-    "archiveSource": {
-      "name": "Future",
-      "url": "https://future.com/managing-your-mental-health-while-running-a-startup/",
-      "title": "Managing Your Mental Health While Running a Startup"
-    },
     "coverBadge": "frederic-kerrest",
     "previousUrls": [
       "/articles/2022-04-18_managing-your-mental-health-while-running-a-startup/"
@@ -4414,11 +4169,6 @@ window.PRESENCE_NEWS = [
     "previewAlt": "Long shadows fall across an oval boardroom table.",
     "publishedAt": 1649916036,
     "searchTopics": "",
-    "archiveSource": {
-      "name": "Future",
-      "url": "https://future.com/marketplace-100/",
-      "title": "The Marketplace 100: 2022"
-    },
     "coverBadge": "olivia-moore",
     "previousUrls": [
       "/articles/2022-04-14_marketplace-100/"
@@ -4443,11 +4193,6 @@ window.PRESENCE_NEWS = [
     "previewAlt": "Two people meet on a bridge high above the city.",
     "publishedAt": 1649772000,
     "searchTopics": "",
-    "archiveSource": {
-      "name": "Future",
-      "url": "https://future.com/drive-business-growth-by-fostering-community-gtc/",
-      "title": "How to Drive Business Growth By Fostering Your Community"
-    },
     "coverBadge": "patrick-woods",
     "previousUrls": [
       "/articles/2022-04-12_drive-business-growth-by-fostering-community-gtc/"
@@ -4473,11 +4218,6 @@ window.PRESENCE_NEWS = [
     "previewAlt": "A cluster of glass blocks surrounds a glowing orange core.",
     "publishedAt": 1649322953,
     "searchTopics": "Governance Software",
-    "archiveSource": {
-      "name": "Future",
-      "url": "https://future.com/web3-decentralization-models-framework-principles-how-to/",
-      "title": "Decentralization for Web3 Builders: Principles, Models, How"
-    },
     "coverBadge": "miles-jennings",
     "previousUrls": [
       "/articles/2022-04-07_web3-decentralization-models-framework-principles-how-to/"
@@ -4502,11 +4242,6 @@ window.PRESENCE_NEWS = [
     "previewAlt": "An orange link connects two emerald links.",
     "publishedAt": 1649091728,
     "searchTopics": "",
-    "archiveSource": {
-      "name": "Future",
-      "url": "https://future.com/can-community-composability-help-web2-users-make-the-jump-to-web3/",
-      "title": "Can ‘Community Composability’ Help Web2 Users Make the Jump to Web3?"
-    },
     "coverBadge": "jenny-wang",
     "previousUrls": [
       "/articles/2022-04-04_can-community-composability-help-web2-users-make-the-jump-to-web3/"
@@ -4531,11 +4266,6 @@ window.PRESENCE_NEWS = [
     "previewAlt": "Two people meet on a bridge high above the city.",
     "publishedAt": 1648015243,
     "searchTopics": "Startups",
-    "archiveSource": {
-      "name": "Future",
-      "url": "https://future.com/data50/",
-      "title": "Data50: The World’s Top 50 Data Startups"
-    },
     "coverBadge": "jennifer-li",
     "previousUrls": [
       "/articles/2022-03-23_data50/"
@@ -4557,11 +4287,6 @@ window.PRESENCE_NEWS = [
     "previewAlt": "Long shadows fall across an oval boardroom table.",
     "publishedAt": 1647612031,
     "searchTopics": "Policy Software",
-    "archiveSource": {
-      "name": "Future",
-      "url": "https://future.com/data-rights-stifle-innovation-in-the-dod/",
-      "title": "How Data Rights Stifle Innovation in the DoD (and How to Fix Them)"
-    },
     "coverBadge": "babak-siavoshy",
     "previousUrls": [
       "/articles/2022-03-18_data-rights-stifle-innovation-in-the-dod/"
@@ -4583,11 +4308,6 @@ window.PRESENCE_NEWS = [
     "previewAlt": "Office towers catch the last light of day.",
     "publishedAt": 1647525608,
     "searchTopics": "",
-    "archiveSource": {
-      "name": "Future",
-      "url": "https://future.com/the-key-to-enterprise-sales/",
-      "title": "The Key to Enterprise Sales Is Understanding Enterprises"
-    },
     "coverBadge": "gary-hoberman",
     "previousUrls": [
       "/articles/2022-03-17_the-key-to-enterprise-sales/"
@@ -4609,11 +4329,6 @@ window.PRESENCE_NEWS = [
     "previewAlt": "Two people meet on a bridge high above the city.",
     "publishedAt": 1647023460,
     "searchTopics": "Science",
-    "archiveSource": {
-      "name": "Future",
-      "url": "https://future.com/what-modern-fertility-founder-afton-vechery-reads/",
-      "title": "Info Diet: Modern Fertility CEO Afton Vechery"
-    },
     "coverBadge": "afton-vechery",
     "previousUrls": [
       "/articles/2022-03-11_what-modern-fertility-founder-afton-vechery-reads/"
@@ -4638,11 +4353,6 @@ window.PRESENCE_NEWS = [
     "previewAlt": "A radio telescope receives signals above the mountains.",
     "publishedAt": 1646755207,
     "searchTopics": "OpenAI AI",
-    "archiveSource": {
-      "name": "Future",
-      "url": "https://future.com/alphafold-gpt-3-and-how-to-augment-intelligence-with-ai-pt-2/",
-      "title": "AlphaFold, GPT-3 and How to Augment Intelligence with AI (Pt. 2)"
-    },
     "coverBadge": "niko-grupen",
     "previousUrls": [
       "/articles/2022-03-08_alphafold-gpt-3-and-how-to-augment-intelligence-with-ai-pt-2/"
@@ -4667,11 +4377,6 @@ window.PRESENCE_NEWS = [
     "previewAlt": "Green fibres form a human profile around a point of light.",
     "publishedAt": 1646671542,
     "searchTopics": "OpenAI AI",
-    "archiveSource": {
-      "name": "Future",
-      "url": "https://future.com/alphafold-gpt-3-and-how-to-augment-intelligence-with-ai/",
-      "title": "AlphaFold, GPT-3 and How to Augment Intelligence with AI"
-    },
     "coverBadge": "niko-grupen",
     "previousUrls": [
       "/articles/2022-03-07_alphafold-gpt-3-and-how-to-augment-intelligence-with-ai/"
@@ -4697,11 +4402,6 @@ window.PRESENCE_NEWS = [
     "previewAlt": "Long shadows fall across an oval boardroom table.",
     "publishedAt": 1646236803,
     "searchTopics": "AI Startups",
-    "archiveSource": {
-      "name": "Future",
-      "url": "https://future.com/a-decade-of-deep-learning-ai-startup/",
-      "title": "A Decade of Deep Learning: How the AI Startup Experience Has Evolved"
-    },
     "coverBadge": "richard-socher",
     "previousUrls": [
       "/articles/2022-03-02_a-decade-of-deep-learning-ai-startup/"
@@ -4723,11 +4423,6 @@ window.PRESENCE_NEWS = [
     "previewAlt": "A processor glows at the centre of a circuit board.",
     "publishedAt": 1645641445,
     "searchTopics": "",
-    "archiveSource": {
-      "name": "Future",
-      "url": "https://future.com/announcing-search-new-host-the-a16z-podcast/",
-      "title": "The Future of the a16z Podcast"
-    },
     "coverBadge": "amelia-salyers",
     "previousUrls": [
       "/articles/2022-02-23_announcing-search-new-host-the-a16z-podcast/",
@@ -4753,11 +4448,6 @@ window.PRESENCE_NEWS = [
     "previewAlt": "An orange link connects two emerald links.",
     "publishedAt": 1645173079,
     "searchTopics": "",
-    "archiveSource": {
-      "name": "Future",
-      "url": "https://future.com/missing-link-web2-web3-custody-wallets/",
-      "title": "The Missing Link Between Web2 and Web3: Custody"
-    },
     "coverBadge": "mahesh-vellanki",
     "previousUrls": [
       "/articles/2022-02-18_missing-link-web2-web3-custody-wallets/"
@@ -4784,11 +4474,6 @@ window.PRESENCE_NEWS = [
     "previewAlt": "A radio telescope receives signals above the mountains.",
     "publishedAt": 1645113607,
     "searchTopics": "Software",
-    "archiveSource": {
-      "name": "Future",
-      "url": "https://future.com/sql-needs-software-libraries/",
-      "title": "Why SQL Needs Software Libraries"
-    },
     "coverBadge": "george-fraser",
     "previousUrls": [
       "/articles/2022-02-17_sql-needs-software-libraries/"
@@ -4813,11 +4498,6 @@ window.PRESENCE_NEWS = [
     "previewAlt": "Green fibres form a human profile around a point of light.",
     "publishedAt": 1645027210,
     "searchTopics": "Software",
-    "archiveSource": {
-      "name": "Future",
-      "url": "https://future.com/software-development-building-for-99-developers/",
-      "title": "Building for the 99% Developers"
-    },
     "coverBadge": "jean-yang",
     "previousUrls": [
       "/articles/2022-02-16_software-development-building-for-99-developers/"
@@ -4842,11 +4522,6 @@ window.PRESENCE_NEWS = [
     "previewAlt": "Office towers catch the last light of day.",
     "publishedAt": 1644870076,
     "searchTopics": "",
-    "archiveSource": {
-      "name": "Future",
-      "url": "https://future.com/what-replit-ceo-amjad-massad-reads/",
-      "title": "Info Diet: Replit CEO Amjad Masad"
-    },
     "coverBadge": "amjad-masad",
     "previousUrls": [
       "/articles/2022-02-14_what-replit-ceo-amjad-massad-reads/"
@@ -4871,11 +4546,6 @@ window.PRESENCE_NEWS = [
     "previewAlt": "Two people meet on a bridge high above the city.",
     "publishedAt": 1644591654,
     "searchTopics": "AI Startups",
-    "archiveSource": {
-      "name": "Future",
-      "url": "https://future.com/ai-ml-foundation-models-for-the-rest-of-us/",
-      "title": "How to Use Massive AI Models (Like GPT-3) in Your Startup"
-    },
     "coverBadge": "elliot-turner",
     "previousUrls": [
       "/articles/2022-02-11_ai-ml-foundation-models-for-the-rest-of-us/"
@@ -4900,11 +4570,6 @@ window.PRESENCE_NEWS = [
     "previewAlt": "An upright coin reflects the sunset on a green sea.",
     "publishedAt": 1644400146,
     "searchTopics": "Science",
-    "archiveSource": {
-      "name": "Future",
-      "url": "https://future.com/what-is-decentralized-science-aka-desci/",
-      "title": "A Guide to DeSci, the Latest Web3 Movement"
-    },
     "coverBadge": "sarah-hamburg",
     "previousUrls": [
       "/articles/2022-02-09_what-is-decentralized-science-aka-desci/"
@@ -4930,11 +4595,6 @@ window.PRESENCE_NEWS = [
     "previewAlt": "A cluster of glass blocks surrounds a glowing orange core.",
     "publishedAt": 1643976433,
     "searchTopics": "Governance",
-    "archiveSource": {
-      "name": "Future",
-      "url": "https://future.com/go-to-market-in-web3/",
-      "title": "Go-to-Market in Web3: New Mindsets, Tactics, Metrics"
-    },
     "coverBadge": "maggie-hsu",
     "previousUrls": [
       "/articles/2022-02-04_go-to-market-in-web3/"
@@ -4963,11 +4623,6 @@ window.PRESENCE_NEWS = [
     "previewAlt": "A processor glows at the centre of a circuit board.",
     "publishedAt": 1643385604,
     "searchTopics": "",
-    "archiveSource": {
-      "name": "Future",
-      "url": "https://future.com/excel-in-tech-without-learning-to-code/",
-      "title": "How to Excel in Tech Without Learning to Code"
-    },
     "coverBadge": "justin-gage",
     "previousUrls": [
       "/articles/2022-01-28_excel-in-tech-without-learning-to-code/"
@@ -4989,11 +4644,6 @@ window.PRESENCE_NEWS = [
     "previewAlt": "An orange link connects two emerald links.",
     "publishedAt": 1642097596,
     "searchTopics": "Policy DeFi",
-    "archiveSource": {
-      "name": "Future",
-      "url": "https://future.com/defi-gives-financial-privacy-will-regulation-take-it-away/",
-      "title": "DeFi Gives Financial Privacy — Will Regulation Take It Away?"
-    },
     "coverBadge": "eugene-volokh",
     "previousUrls": [
       "/articles/2022-01-13_defi-gives-financial-privacy-will-regulation-take-it-away/"
@@ -5015,11 +4665,6 @@ window.PRESENCE_NEWS = [
     "previewAlt": "A radio telescope receives signals above the mountains.",
     "publishedAt": 1641913220,
     "searchTopics": "Software",
-    "archiveSource": {
-      "name": "Future",
-      "url": "https://future.com/automated-design-apps-design-systems/",
-      "title": "Software Is Automating Design. What Does That Mean For Designers?"
-    },
     "coverBadge": "carly-ayres",
     "previousUrls": [
       "/articles/2022-01-11_automated-design-apps-design-systems/"
@@ -5044,11 +4689,6 @@ window.PRESENCE_NEWS = [
     "previewAlt": "An upright coin reflects the sunset on a green sea.",
     "publishedAt": 1639760251,
     "searchTopics": "Governance Networks",
-    "archiveSource": {
-      "name": "Future",
-      "url": "https://future.com/the-future-of-work-daos-crypto-networks/",
-      "title": "The Future of Work is Not Corporate — It’s DAOs and Crypto Networks"
-    },
     "coverBadge": "ben-schecter",
     "previousUrls": [
       "/articles/2021-12-17_the-future-of-work-daos-crypto-networks/"
@@ -5074,11 +4714,6 @@ window.PRESENCE_NEWS = [
     "previewAlt": "A cluster of glass blocks surrounds a glowing orange core.",
     "publishedAt": 1639091091,
     "searchTopics": "Governance Networks",
-    "archiveSource": {
-      "name": "Future",
-      "url": "https://future.com/the-web3-playbook-using-token-incentives-to-bootstrap-new-networks/",
-      "title": "The Web3 Playbook: Using Token Incentives to Bootstrap New Networks"
-    },
     "coverBadge": "chris-dixon",
     "previousUrls": [
       "/articles/2021-12-09_the-web3-playbook-using-token-incentives-to-bootstrap-new-networks/"
@@ -5104,11 +4739,6 @@ window.PRESENCE_NEWS = [
     "previewAlt": "Long shadows fall across an oval boardroom table.",
     "publishedAt": 1638975636,
     "searchTopics": "Markets",
-    "archiveSource": {
-      "name": "Future",
-      "url": "https://future.com/equity-compensation-in-tech/",
-      "title": "Rethinking Equity Compensation: From Lottery Ticket to Financial Wedge"
-    },
     "coverBadge": "niya-dragova",
     "previousUrls": [
       "/articles/2021-12-08_equity-compensation-in-tech/"
@@ -5130,11 +4760,6 @@ window.PRESENCE_NEWS = [
     "previewAlt": "A cluster of glass blocks surrounds a glowing orange core.",
     "publishedAt": 1637378766,
     "searchTopics": "Governance NFTs",
-    "archiveSource": {
-      "name": "Future",
-      "url": "https://future.com/dao-canon/",
-      "title": "DAOs, a Canon"
-    },
     "coverBadge": "sonal-chokshi",
     "previousUrls": [
       "/articles/2021-11-20_dao-canon/"
@@ -5159,11 +4784,6 @@ window.PRESENCE_NEWS = [
     "previewAlt": "An upright coin reflects the sunset on a green sea.",
     "publishedAt": 1637247622,
     "searchTopics": "Governance",
-    "archiveSource": {
-      "name": "Future",
-      "url": "https://future.com/decentralized-identity-on-chain-reputation/",
-      "title": "Decentralized Identity: Your Reputation Travels With You"
-    },
     "coverBadge": "scott-kominers",
     "previousUrls": [
       "/articles/2021-11-18_decentralized-identity-on-chain-reputation/"
@@ -5185,11 +4805,6 @@ window.PRESENCE_NEWS = [
     "previewAlt": "An upright coin reflects the sunset on a green sea.",
     "publishedAt": 1637105428,
     "searchTopics": "Networks",
-    "archiveSource": {
-      "name": "Future",
-      "url": "https://future.com/blockchain-networks-and-the-human-factor-how-to-know-whether-theyre-accessible/",
-      "title": "Blockchain Networks and the Human Factor: How to Know Whether They’re Accessible"
-    },
     "coverBadge": "dieter-shirley",
     "previousUrls": [
       "/articles/2021-11-16_blockchain-networks-and-the-human-factor-how-to-know-whether-theyre-accessible/"
@@ -5217,11 +4832,6 @@ window.PRESENCE_NEWS = [
     "previewAlt": "Green fibres form a human profile around a point of light.",
     "publishedAt": 1636556443,
     "searchTopics": "Creators",
-    "archiveSource": {
-      "name": "Future",
-      "url": "https://future.com/creator-economy-levels/",
-      "title": "The Overlooked Levels of the Creator Economy"
-    },
     "coverBadge": "dan-runcie",
     "previousUrls": [
       "/articles/2021-11-10_creator-economy-levels/"
@@ -5243,11 +4853,6 @@ window.PRESENCE_NEWS = [
     "previewAlt": "A processor glows at the centre of a circuit board.",
     "publishedAt": 1636038039,
     "searchTopics": "",
-    "archiveSource": {
-      "name": "Future",
-      "url": "https://future.com/web-browser-for-kids/",
-      "title": "The Future of Kidtech: A Web Browser for the Under-10 Set"
-    },
     "coverBadge": "keith-schacht",
     "previousUrls": [
       "/articles/2021-11-04_web-browser-for-kids/"
@@ -5269,11 +4874,6 @@ window.PRESENCE_NEWS = [
     "previewAlt": "A cluster of glass blocks surrounds a glowing orange core.",
     "publishedAt": 1635948039,
     "searchTopics": "Governance DeFi NFTs",
-    "archiveSource": {
-      "name": "Future",
-      "url": "https://future.com/building-and-running-a-dao-why-governance-matters/",
-      "title": "Building and Running a DAO: Why Governance Matters"
-    },
     "coverBadge": "tarun-chitra",
     "previousUrls": [
       "/articles/2021-11-03_building-and-running-a-dao-why-governance-matters/"
@@ -5301,11 +4901,6 @@ window.PRESENCE_NEWS = [
     "previewAlt": "Office towers catch the last light of day.",
     "publishedAt": 1635433242,
     "searchTopics": "Creators Payments",
-    "archiveSource": {
-      "name": "Future",
-      "url": "https://future.com/creator-platforms-neglect-the-sell/",
-      "title": "What’s Next for Creator Platforms? Learning to Sell"
-    },
     "coverBadge": "nathan-baschez",
     "previousUrls": [
       "/articles/2021-10-28_creator-platforms-neglect-the-sell/"
@@ -5327,11 +4922,6 @@ window.PRESENCE_NEWS = [
     "previewAlt": "A radio telescope receives signals above the mountains.",
     "publishedAt": 1634655619,
     "searchTopics": "",
-    "archiveSource": {
-      "name": "Future",
-      "url": "https://future.com/strategy-behind-china-tech/",
-      "title": "The Brazen Strategy Behind China Tech’s Growth"
-    },
     "coverBadge": "rui-ma",
     "previousUrls": [
       "/articles/2021-10-19_strategy-behind-china-tech/"
@@ -5353,11 +4943,6 @@ window.PRESENCE_NEWS = [
     "previewAlt": "An orange link connects two emerald links.",
     "publishedAt": 1634137255,
     "searchTopics": "",
-    "archiveSource": {
-      "name": "Future",
-      "url": "https://future.com/tokens-are-a-new-digital-primitive/",
-      "title": "Tokens: A New Digital Primitive"
-    },
     "coverBadge": "chris-dixon",
     "previousUrls": [
       "/articles/2021-10-13_tokens-are-a-new-digital-primitive/"
@@ -5379,11 +4964,6 @@ window.PRESENCE_NEWS = [
     "previewAlt": "An upright coin reflects the sunset on a green sea.",
     "publishedAt": 1634054834,
     "searchTopics": "",
-    "archiveSource": {
-      "name": "Future",
-      "url": "https://future.com/the-world-needs-a-new-protocol-for-global-travel/",
-      "title": "The World Needs a New Protocol for Global Travel"
-    },
     "coverBadge": "parag-khanna",
     "previousUrls": [
       "/articles/2021-10-12_the-world-needs-a-new-protocol-for-global-travel/"
@@ -5405,11 +4985,6 @@ window.PRESENCE_NEWS = [
     "previewAlt": "A processor glows at the centre of a circuit board.",
     "publishedAt": 1633707037,
     "searchTopics": "Software",
-    "archiveSource": {
-      "name": "Future",
-      "url": "https://future.com/software-style-over-branding/",
-      "title": "Why We Crave Software With Style Over “Branding”"
-    },
     "coverBadge": "molly-mielke",
     "previousUrls": [
       "/articles/2021-10-08_software-style-over-branding/"
@@ -5431,11 +5006,6 @@ window.PRESENCE_NEWS = [
     "previewAlt": "A cluster of glass blocks surrounds a glowing orange core.",
     "publishedAt": 1633611646,
     "searchTopics": "Networks Governance",
-    "archiveSource": {
-      "name": "Future",
-      "url": "https://future.com/why-web3-matters/",
-      "title": "Why Web3 Matters"
-    },
     "coverBadge": "chris-dixon",
     "previousUrls": [
       "/articles/2021-10-07_why-web3-matters/"
@@ -5460,11 +5030,6 @@ window.PRESENCE_NEWS = [
     "previewAlt": "Long shadows fall across an oval boardroom table.",
     "publishedAt": 1633451416,
     "searchTopics": "Creators",
-    "archiveSource": {
-      "name": "Future",
-      "url": "https://future.com/music-copyright-ugc/",
-      "title": "The Music Industry Is Built on Artists, but Shuns Creators"
-    },
     "coverBadge": "dave-edwards",
     "previousUrls": [
       "/articles/2021-10-05_music-copyright-ugc/"
@@ -5489,11 +5054,6 @@ window.PRESENCE_NEWS = [
     "previewAlt": "A cluster of glass blocks surrounds a glowing orange core.",
     "publishedAt": 1633014022,
     "searchTopics": "",
-    "archiveSource": {
-      "name": "Future",
-      "url": "https://future.com/reputation-based-systems/",
-      "title": "A Novel Framework for Reputation-Based Systems"
-    },
     "coverBadge": "jad-esber",
     "previousUrls": [
       "/articles/2021-09-30_reputation-based-systems/"
@@ -5518,11 +5078,6 @@ window.PRESENCE_NEWS = [
     "previewAlt": "A cluster of glass blocks surrounds a glowing orange core.",
     "publishedAt": 1632733237,
     "searchTopics": "Stablecoins",
-    "archiveSource": {
-      "name": "Future",
-      "url": "https://future.com/stablecoins-stability-and-financial-inclusion/",
-      "title": "Stablecoins, Stability, and Financial Inclusion"
-    },
     "coverBadge": "katie-haun",
     "previousUrls": [
       "/articles/2021-09-27_stablecoins-stability-and-financial-inclusion/"
@@ -5544,11 +5099,6 @@ window.PRESENCE_NEWS = [
     "previewAlt": "A radio telescope receives signals above the mountains.",
     "publishedAt": 1632322807,
     "searchTopics": "Creators",
-    "archiveSource": {
-      "name": "Future",
-      "url": "https://future.com/latin-america-creator-economy/",
-      "title": "Inside Latin America’s Creator Economy: Rich in Influence, Poor in Cash"
-    },
     "coverBadge": "julio-vasconcellos",
     "previousUrls": [
       "/articles/2021-09-22_latin-america-creator-economy/"
@@ -5570,11 +5120,6 @@ window.PRESENCE_NEWS = [
     "previewAlt": "Green fibres form a human profile around a point of light.",
     "publishedAt": 1632239330,
     "searchTopics": "Science",
-    "archiveSource": {
-      "name": "Future",
-      "url": "https://future.com/global-labs-pose-major-threat-heres-what-u-s-should-do/",
-      "title": "Global Labs Pose Major Threat — Here’s What U.S. Should Do"
-    },
     "coverBadge": "scott-gottlieb",
     "previousUrls": [
       "/articles/2021-09-21_global-labs-pose-major-threat-heres-what-u-s-should-do/"
@@ -5596,11 +5141,6 @@ window.PRESENCE_NEWS = [
     "previewAlt": "A radio telescope receives signals above the mountains.",
     "publishedAt": 1631718030,
     "searchTopics": "Science",
-    "archiveSource": {
-      "name": "Future",
-      "url": "https://future.com/economic-case-for-curbing-aging/",
-      "title": "The Average American Would Pay $242,000 For One Extra Year of Good Health"
-    },
     "coverBadge": "andrew-scott",
     "previousUrls": [
       "/articles/2021-09-15_economic-case-for-curbing-aging/"
@@ -5622,11 +5162,6 @@ window.PRESENCE_NEWS = [
     "previewAlt": "An upright coin reflects the sunset on a green sea.",
     "publishedAt": 1631567736,
     "searchTopics": "Creators",
-    "archiveSource": {
-      "name": "Future",
-      "url": "https://future.com/minimum-viable-participation-in-crypto-games-costs-accessibility/",
-      "title": "Minimum Viable Participation in Crypto: Games, Costs, & Accessibility"
-    },
     "coverBadge": "elena-burger",
     "previousUrls": [
       "/articles/2021-09-13_minimum-viable-participation-in-crypto-games-costs-accessibility/"
@@ -5653,11 +5188,6 @@ window.PRESENCE_NEWS = [
     "previewAlt": "A processor glows at the centre of a circuit board.",
     "publishedAt": 1631087986,
     "searchTopics": "",
-    "archiveSource": {
-      "name": "Future",
-      "url": "https://future.com/virtual-therapy-distanced-intimacy/",
-      "title": "The Therapist Will See You Now. But Where?"
-    },
     "coverBadge": "hannah-zeavin",
     "previousUrls": [
       "/articles/2021-09-08_virtual-therapy-distanced-intimacy/"
@@ -5679,11 +5209,6 @@ window.PRESENCE_NEWS = [
     "previewAlt": "Green fibres form a human profile around a point of light.",
     "publishedAt": 1631087910,
     "searchTopics": "Science",
-    "archiveSource": {
-      "name": "Future",
-      "url": "https://future.com/why-california-burns-the-facts-behind-the-flames/",
-      "title": "Why California Burns: The Facts Behind the Flames"
-    },
     "coverBadge": "jose-luis-ricon",
     "previousUrls": [
       "/articles/2021-09-08_why-california-burns-the-facts-behind-the-flames/"
@@ -5705,11 +5230,6 @@ window.PRESENCE_NEWS = [
     "previewAlt": "A radio telescope receives signals above the mountains.",
     "publishedAt": 1631087874,
     "searchTopics": "Software",
-    "archiveSource": {
-      "name": "Future",
-      "url": "https://future.com/the-case-for-developer-experience/",
-      "title": "The Case for ‘Developer Experience’"
-    },
     "coverBadge": "jean-yang",
     "previousUrls": [
       "/articles/2021-09-08_the-case-for-developer-experience/"
@@ -5731,11 +5251,6 @@ window.PRESENCE_NEWS = [
     "previewAlt": "Green fibres form a human profile around a point of light.",
     "publishedAt": 1631087812,
     "searchTopics": "",
-    "archiveSource": {
-      "name": "Future",
-      "url": "https://future.com/esports-business-models/",
-      "title": "It’s Time for Esports to Stop Idolizing Traditional Sports"
-    },
     "coverBadge": "marty-strenczewilk",
     "previousUrls": [
       "/articles/2021-09-08_esports-business-models/"
@@ -5757,11 +5272,6 @@ window.PRESENCE_NEWS = [
     "previewAlt": "A processor glows at the centre of a circuit board.",
     "publishedAt": 1624492809,
     "searchTopics": "",
-    "archiveSource": {
-      "name": "Future",
-      "url": "https://future.com/global-shipping-infrastructure-and-ever-given/",
-      "title": "Global Shipping Infrastructure and the Ever Given"
-    },
     "coverBadge": "ryan-petersen",
     "previousUrls": [
       "/articles/2021-06-24_global-shipping-infrastructure-and-ever-given/"
@@ -5783,11 +5293,6 @@ window.PRESENCE_NEWS = [
     "previewAlt": "Office towers catch the last light of day.",
     "publishedAt": 1623826865,
     "searchTopics": "",
-    "archiveSource": {
-      "name": "Future",
-      "url": "https://future.com/hybrid-anxiety-optimism-future-of-work/",
-      "title": "Hybrid Anxiety and Hybrid Optimism: The Near Future of Work"
-    },
     "coverBadge": "rajiv-ayyangar",
     "previousUrls": [
       "/articles/2021-06-16_hybrid-anxiety-optimism-future-of-work/"
@@ -5812,11 +5317,6 @@ window.PRESENCE_NEWS = [
     "previewAlt": "A radio telescope receives signals above the mountains.",
     "publishedAt": 1623801619,
     "searchTopics": "",
-    "archiveSource": {
-      "name": "Future",
-      "url": "https://future.com/extinction-mining-ancient-innovation-future-solutions/",
-      "title": "Extinction Isn’t an End: Mining Ancient Innovation for Future Solutions"
-    },
     "coverBadge": "betul-kacar",
     "previousUrls": [
       "/articles/2021-06-16_extinction-mining-ancient-innovation-future-solutions/"
@@ -5838,11 +5338,6 @@ window.PRESENCE_NEWS = [
     "previewAlt": "Green fibres form a human profile around a point of light.",
     "publishedAt": 1623715652,
     "searchTopics": "",
-    "archiveSource": {
-      "name": "Future",
-      "url": "https://future.com/on-workplace-productivity/",
-      "title": "On Workplace Productivity"
-    },
     "coverBadge": "nicole-forsgren",
     "previousUrls": [
       "/articles/2021-06-15_on-workplace-productivity/"
@@ -5864,11 +5359,6 @@ window.PRESENCE_NEWS = [
     "previewAlt": "A radio telescope receives signals above the mountains.",
     "publishedAt": 1623715611,
     "searchTopics": "Science",
-    "archiveSource": {
-      "name": "Future",
-      "url": "https://future.com/marshall-plan-to-solve-global-vaccine-shortfall/",
-      "title": "A Marshall Plan to Solve the Global Vaccine Shortfall"
-    },
     "coverBadge": "caleb-watney",
     "previousUrls": [
       "/articles/2021-06-15_marshall-plan-to-solve-global-vaccine-shortfall/"
@@ -5890,11 +5380,6 @@ window.PRESENCE_NEWS = [
     "previewAlt": "A processor glows at the centre of a circuit board.",
     "publishedAt": 1623715522,
     "searchTopics": "",
-    "archiveSource": {
-      "name": "Future",
-      "url": "https://future.com/cohort-based-courses/",
-      "title": "In Online Ed, Content Is No Longer King—Cohorts Are"
-    },
     "coverBadge": "wes-kao",
     "previousUrls": [
       "/articles/2021-06-15_cohort-based-courses/"
@@ -5916,11 +5401,6 @@ window.PRESENCE_NEWS = [
     "previewAlt": "An upright coin reflects the sunset on a green sea.",
     "publishedAt": 1623715453,
     "searchTopics": "DeFi Governance",
-    "archiveSource": {
-      "name": "Future",
-      "url": "https://future.com/what-is-decentralized-finance/",
-      "title": "Decentralized Finance: What It Is, Why It Matters"
-    },
     "coverBadge": "marvin-ammori",
     "previousUrls": [
       "/articles/2021-06-15_what-is-decentralized-finance/"
@@ -5948,11 +5428,6 @@ window.PRESENCE_NEWS = [
     "previewAlt": "Green fibres form a human profile around a point of light.",
     "publishedAt": 1623715438,
     "searchTopics": "Software",
-    "archiveSource": {
-      "name": "Future",
-      "url": "https://future.com/law-as-code/",
-      "title": "Law As Code: A Legal System Shaped By Software"
-    },
     "coverBadge": "joshua-browder",
     "previousUrls": [
       "/articles/2021-06-15_law-as-code/"
@@ -5977,11 +5452,6 @@ window.PRESENCE_NEWS = [
     "previewAlt": "A single luminous north star guides a small emerald sailboat through a maze of faint stars.",
     "publishedAt": 1788912127,
     "searchTopics": "",
-    "archiveSource": {
-      "name": "Future",
-      "url": "https://future.com/north-star-metrics/",
-      "title": "Choosing Your North Star Metric"
-    },
     "previousUrls": [
       "/articles/2021-06-15_north-star-metrics/",
       "/articles/2026-09-09_north-star-metrics/"
@@ -6003,11 +5473,6 @@ window.PRESENCE_NEWS = [
     "previewAlt": "A cluster of glass blocks surrounds a glowing orange core.",
     "publishedAt": 1623715313,
     "searchTopics": "Creators",
-    "archiveSource": {
-      "name": "Future",
-      "url": "https://future.com/creator-tokens-and-community-tokens/",
-      "title": "Why Creator Tokens Will Precede Community Tokens"
-    },
     "coverBadge": "alex-masmej",
     "previousUrls": [
       "/articles/2021-06-15_creator-tokens-and-community-tokens/"
@@ -6033,11 +5498,6 @@ window.PRESENCE_NEWS = [
     "previewAlt": "An upright coin reflects the sunset on a green sea.",
     "publishedAt": 1623715311,
     "searchTopics": "Creators",
-    "archiveSource": {
-      "name": "Future",
-      "url": "https://future.com/crypto-and-community-owned-characters/",
-      "title": "“Fantasy Hollywood” — Crypto and Community-Owned Characters"
-    },
     "coverBadge": "cuy-sheffield",
     "previousUrls": [
       "/articles/2021-06-15_crypto-and-community-owned-characters/"
@@ -6062,11 +5522,6 @@ window.PRESENCE_NEWS = [
     "previewAlt": "Two people meet on a bridge high above the city.",
     "publishedAt": 1623715311,
     "searchTopics": "Markets",
-    "archiveSource": {
-      "name": "Future",
-      "url": "https://future.com/speculation-is-necessary-governments-can-help/",
-      "title": "Speculation is Necessary. Governments Can Help."
-    },
     "coverBadge": "jamie-catherwood",
     "previousUrls": [
       "/articles/2021-06-15_speculation-is-necessary-governments-can-help/"
@@ -6094,11 +5549,6 @@ window.PRESENCE_NEWS = [
     "previewAlt": "A designer at a jade workbench studies several prototypes as one casts a heart-shaped shadow.",
     "publishedAt": 1788912107,
     "searchTopics": "",
-    "archiveSource": {
-      "name": "Future",
-      "url": "https://future.com/product-thinking/",
-      "title": "The Power of Product Thinking"
-    },
     "previousUrls": [
       "/articles/2021-06-15_product-thinking/",
       "/articles/2026-09-09_product-thinking/"
@@ -6120,11 +5570,6 @@ window.PRESENCE_NEWS = [
     "previewAlt": "An orange link connects two emerald links.",
     "publishedAt": 1623715305,
     "searchTopics": "",
-    "archiveSource": {
-      "name": "Future",
-      "url": "https://future.com/a-taxonomy-of-tokens-distinctions-with-a-difference/",
-      "title": "Designing Internet-Native Economies: A Guide to Crypto Tokens"
-    },
     "coverBadge": "patrick-rivera",
     "previousUrls": [
       "/articles/2021-06-15_a-taxonomy-of-tokens-distinctions-with-a-difference/"
@@ -6152,11 +5597,6 @@ window.PRESENCE_NEWS = [
     "previewAlt": "Long shadows fall across an oval boardroom table.",
     "publishedAt": 1623715304,
     "searchTopics": "",
-    "archiveSource": {
-      "name": "Future",
-      "url": "https://future.com/community-%e2%89%a0-marketing-why-we-need-go-to-community-not-just-go-to-market/",
-      "title": "Community ≠ Marketing: Why We Need Go-to-Community, Not Just Go-to-Market"
-    },
     "coverBadge": "patrick-woods",
     "previousUrls": [
       "/articles/2021-06-15_community-e2-89-a0-marketing-why-we-need-go-to-community-not-just-go-to-market/"
@@ -6178,11 +5618,6 @@ window.PRESENCE_NEWS = [
     "previewAlt": "A processor glows at the centre of a circuit board.",
     "publishedAt": 1623715303,
     "searchTopics": "Science",
-    "archiveSource": {
-      "name": "Future",
-      "url": "https://future.com/what-we-learned-doing-fast-grants/",
-      "title": "What We Learned Doing Fast Grants"
-    },
     "coverBadge": "patrick-collison",
     "previousUrls": [
       "/articles/2021-06-15_what-we-learned-doing-fast-grants/"
@@ -6207,11 +5642,6 @@ window.PRESENCE_NEWS = [
     "previewAlt": "A radio telescope receives signals above the mountains.",
     "publishedAt": 1623715288,
     "searchTopics": "",
-    "archiveSource": {
-      "name": "Future",
-      "url": "https://future.com/the-world-game/",
-      "title": "The World Game"
-    },
     "coverBadge": "bruno-macaes",
     "previousUrls": [
       "/articles/2021-06-15_the-world-game/"
@@ -6233,11 +5663,6 @@ window.PRESENCE_NEWS = [
     "previewAlt": "Green fibres form a human profile around a point of light.",
     "publishedAt": 1623715287,
     "searchTopics": "Creators",
-    "archiveSource": {
-      "name": "Future",
-      "url": "https://future.com/fans-drive-hit-ips/",
-      "title": "Fans, Not Professional Developers, Will Drive the Hit IPs of the Future"
-    },
     "coverBadge": "jade-raymond",
     "previousUrls": [
       "/articles/2021-06-15_fans-drive-hit-ips/"
@@ -6259,11 +5684,6 @@ window.PRESENCE_NEWS = [
     "previewAlt": "Office towers catch the last light of day.",
     "publishedAt": 1623715282,
     "searchTopics": "Markets",
-    "archiveSource": {
-      "name": "Future",
-      "url": "https://future.com/the-new-market-momentum-reading-the-technical-indicators/",
-      "title": "The New Market Momentum: Reading the Technical Indicators"
-    },
     "coverBadge": "katie-stockton",
     "previousUrls": [
       "/articles/2021-06-15_the-new-market-momentum-reading-the-technical-indicators/"
@@ -6285,11 +5705,6 @@ window.PRESENCE_NEWS = [
     "previewAlt": "An upright coin reflects the sunset on a green sea.",
     "publishedAt": 1623715275,
     "searchTopics": "Software Bitcoin Ethereum",
-    "archiveSource": {
-      "name": "Future",
-      "url": "https://future.com/how-composability-unlocks-crypto-and-everything-else/",
-      "title": "Composability is Innovation"
-    },
     "coverBadge": "linda-xie",
     "previousUrls": [
       "/articles/2021-06-15_how-composability-unlocks-crypto-and-everything-else/"
@@ -6317,11 +5732,6 @@ window.PRESENCE_NEWS = [
     "previewAlt": "Two people meet on a bridge high above the city.",
     "publishedAt": 1623715272,
     "searchTopics": "Exchanges",
-    "archiveSource": {
-      "name": "Future",
-      "url": "https://future.com/a-privacy-layer-for-the-web-can-change-everything/",
-      "title": "How the Coming Privacy Layer Will Fix the Broken Web"
-    },
     "coverBadge": "howard-wu",
     "previousUrls": [
       "/articles/2021-06-15_a-privacy-layer-for-the-web-can-change-everything/"
@@ -6343,11 +5753,6 @@ window.PRESENCE_NEWS = [
     "previewAlt": "A processor glows at the centre of a circuit board.",
     "publishedAt": 1623715271,
     "searchTopics": "",
-    "archiveSource": {
-      "name": "Future",
-      "url": "https://future.com/well-behaved-bubbles-history-innovation/",
-      "title": "Well-Behaved Bubbles Often Make History"
-    },
     "coverBadge": "byrne-hobart",
     "previousUrls": [
       "/articles/2021-06-15_well-behaved-bubbles-history-innovation/"
@@ -6369,11 +5774,6 @@ window.PRESENCE_NEWS = [
     "previewAlt": "A radio telescope receives signals above the mountains.",
     "publishedAt": 1623715270,
     "searchTopics": "Science",
-    "archiveSource": {
-      "name": "Future",
-      "url": "https://future.com/publomics-replication-crisis/",
-      "title": "An “Omics” Answer to the Replication Crisis"
-    },
     "coverBadge": "malcolm-macleod",
     "previousUrls": [
       "/articles/2021-06-15_publomics-replication-crisis/"
@@ -6395,11 +5795,6 @@ window.PRESENCE_NEWS = [
     "previewAlt": "Green fibres form a human profile around a point of light.",
     "publishedAt": 1623715266,
     "searchTopics": "",
-    "archiveSource": {
-      "name": "Future",
-      "url": "https://future.com/the-silicon-in-silicon-valley-again/",
-      "title": "The Silicon in Silicon Valley, Again"
-    },
     "coverBadge": "dan-wang",
     "previousUrls": [
       "/articles/2021-06-15_the-silicon-in-silicon-valley-again/"
@@ -6421,11 +5816,6 @@ window.PRESENCE_NEWS = [
     "previewAlt": "A processor glows at the centre of a circuit board.",
     "publishedAt": 1623715264,
     "searchTopics": "",
-    "archiveSource": {
-      "name": "Future",
-      "url": "https://future.com/the-untapped-potential-of-subtraction/",
-      "title": "The Untapped Potential of Less"
-    },
     "coverBadge": "leidy-klotz",
     "previousUrls": [
       "/articles/2021-06-15_the-untapped-potential-of-subtraction/"
@@ -6447,11 +5837,6 @@ window.PRESENCE_NEWS = [
     "previewAlt": "A radio telescope receives signals above the mountains.",
     "publishedAt": 1623715261,
     "searchTopics": "Creators",
-    "archiveSource": {
-      "name": "Future",
-      "url": "https://future.com/the-creator-economy-for-gaming/",
-      "title": "The Creator Economy Comes for Gaming"
-    },
     "coverBadge": "joost-van-dreunen",
     "previousUrls": [
       "/articles/2021-06-15_the-creator-economy-for-gaming/"
@@ -6477,11 +5862,6 @@ window.PRESENCE_NEWS = [
     "previewAlt": "An orange link connects two emerald links.",
     "publishedAt": 1617339644,
     "searchTopics": "NFTs Software",
-    "archiveSource": {
-      "name": "Future",
-      "url": "https://future.com/nft-canon/",
-      "title": "NFT Canon"
-    },
     "coverBadge": "sonal-chokshi",
     "previousUrls": [
       "/articles/2021-04-02_nft-canon/"
@@ -6508,11 +5888,6 @@ window.PRESENCE_NEWS = [
     "previewAlt": "An upright coin reflects the sunset on a green sea.",
     "publishedAt": 1614422196,
     "searchTopics": "NFTs Creators",
-    "archiveSource": {
-      "name": "Future",
-      "url": "https://future.com/nfts-thousand-true-fans/",
-      "title": "NFTs and a Thousand True Fans"
-    },
     "coverBadge": "chris-dixon",
     "previousUrls": [
       "/articles/2021-02-27_nfts-thousand-true-fans/"
@@ -6534,11 +5909,6 @@ window.PRESENCE_NEWS = [
     "previewAlt": "A cluster of glass blocks surrounds a glowing orange core.",
     "publishedAt": 1610600456,
     "searchTopics": "Networks Software",
-    "archiveSource": {
-      "name": "Future",
-      "url": "https://future.com/control-software-powers-internet/",
-      "title": "Who Will Control the Software That Powers the Internet?"
-    },
     "coverBadge": "chris-dixon",
     "previousUrls": [
       "/articles/2021-01-14_control-software-powers-internet/"
@@ -6549,7 +5919,7 @@ window.PRESENCE_NEWS = [
     "type": "ARTICLE",
     "title": "Lessons for Crypto Builders From the 2020 Startup School",
     "summary": "Crypto has gone through an eventful year. Decentralized exchanges and platforms that allow users to trade, loan, or borrow cryptocurrency have soared in volume. Developers are taking advantage of the flexible…",
-    "author": "Future Editorial",
+    "author": "",
     "date": "2020-12-28",
     "readingTime": "22 min read",
     "url": "/articles/2020-12-28_lessons-for-crypto-builders-from-the-2020-startup-school/",
@@ -6560,12 +5930,7 @@ window.PRESENCE_NEWS = [
     "previewAlt": "An orange link connects two emerald links.",
     "publishedAt": 1609146054,
     "searchTopics": "Startups Exchanges Governance Software",
-    "archiveSource": {
-      "name": "Future",
-      "url": "https://future.com/state-crypto-builders-guide/",
-      "title": "The State of Crypto: A Builder’s Guide From Crypto Startup School"
-    },
-    "coverBadge": "future-editorial",
+    "coverBadge": "presence",
     "previousUrls": [
       "/articles/2020-12-28_state-crypto-builders-guide/"
     ],
@@ -6591,11 +5956,6 @@ window.PRESENCE_NEWS = [
     "previewAlt": "A cluster of glass blocks surrounds a glowing orange core.",
     "publishedAt": 1586338782,
     "searchTopics": "Networks Software",
-    "archiveSource": {
-      "name": "Future",
-      "url": "https://future.com/crypto-business-model/",
-      "title": "Crypto’s Business Model is Familiar. What Isn’t is Who Benefits"
-    },
     "coverBadge": "jesse-walden",
     "previousUrls": [
       "/articles/2020-04-08_crypto-business-model/"
@@ -6625,11 +5985,6 @@ window.PRESENCE_NEWS = [
     "previewAlt": "Perfectly level scales above an open geometric public square cast two equal shadows. Distant figures stand at opposite sides.",
     "publishedAt": 1788912000,
     "searchTopics": "Governance Ethereum",
-    "archiveSource": {
-      "name": "Nakamoto",
-      "url": "https://balajis.com/p/credible-neutrality",
-      "title": "Credible Neutrality As A Guiding Principle"
-    },
     "previousUrls": [
       "/articles/2020-01-03_credible-neutrality-guiding-principle/",
       "/articles/2026-09-09_credible-neutrality-guiding-principle/"
@@ -6657,11 +6012,6 @@ window.PRESENCE_NEWS = [
     "previewAlt": "Office towers catch the last light of day.",
     "publishedAt": 1457370004,
     "searchTopics": "Networks",
-    "archiveSource": {
-      "name": "Future",
-      "url": "https://future.com/all-about-network-effects/",
-      "title": "All about Network Effects"
-    },
     "coverBadge": "anu-hariharan",
     "previousUrls": [
       "/articles/2016-03-07_all-about-network-effects/"

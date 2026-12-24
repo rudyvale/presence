@@ -253,7 +253,7 @@
     const time = makePublicationTime(listingDate(story));
     const imported = Array.isArray(story.archiveTopics);
     if (time && story.republishedDate && !imported) time.prepend("On Presence · ");
-    else if (time && (story.archiveSource || imported) && listingDate(story) < "2019-01-01") time.prepend("Archive · ");
+    else if (time && listingDate(story) < "2019-01-01") time.prepend("Archive · ");
     return time;
   };
 
@@ -1974,7 +1974,6 @@
     editor: story.editor,
     date: story.date,
     republishedDate: story.republishedDate,
-    archiveSource: story.archiveSource,
     archiveTopics: story.archiveTopics,
     readingTime: story.readingTime,
     category: story.category,
