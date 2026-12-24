@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>Ryan Petersen — PRESENCE</title>
+    <link>https://presence.news/author/ryan-petersen/</link>
+    <description>Articles by Ryan Petersen on Presence.</description>
+    <atom:link href="https://presence.news/author/ryan-petersen/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>What the Ever Given Exposed About Global Shipping</title>
+      <link>https://presence.news/articles/2021-06-24_what-the-ever-given-exposed-about-global-shipping/</link>
+      <guid isPermaLink="false">presence:future:2021-06-24_global-shipping-infrastructure-and-ever-given:2021-06-24</guid>
+      <pubDate>Thu, 24 Jun 2021 00:00:09 GMT</pubDate>
+      <description>The Ever Given container ship blocked the Suez Canal in March 2021 and cost the world time and money. This is not a one-off disaster. It’s an omen of a global problem.</description>
+    </item>
+  </channel>
+</rss>

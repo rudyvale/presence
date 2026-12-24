@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>Tarun Chitra — PRESENCE</title>
+    <link>https://presence.news/author/tarun-chitra/</link>
+    <description>Articles by Tarun Chitra on Presence.</description>
+    <atom:link href="https://presence.news/author/tarun-chitra/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>The Governance Choices That Shape a DAO</title>
+      <link>https://presence.news/articles/2021-11-03_the-governance-choices-that-shape-a-dao/</link>
+      <guid isPermaLink="false">presence:future:2021-11-03_building-and-running-a-dao-why-governance-matters:2021-11-03</guid>
+      <pubDate>Wed, 03 Nov 2021 14:00:39 GMT</pubDate>
+      <description>As DeFi and NFT communities grow enormously in size, how to govern decentralized protocols takes on added importance. Now and over the next few years, one of the most immediate challenges facing these communities is…</description>
+    </item>
+  </channel>
+</rss>

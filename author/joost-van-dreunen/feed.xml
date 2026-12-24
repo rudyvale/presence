@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>Joost van Dreunen — PRESENCE</title>
+    <link>https://presence.news/author/joost-van-dreunen/</link>
+    <description>Articles by Joost van Dreunen on Presence.</description>
+    <atom:link href="https://presence.news/author/joost-van-dreunen/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>How Players Are Becoming Creators and Earning Through Games</title>
+      <link>https://presence.news/articles/2021-06-15_how-players-are-becoming-creators-and-earning-through-games/</link>
+      <guid isPermaLink="false">presence:future:2021-06-15_the-creator-economy-for-gaming:2021-06-15</guid>
+      <pubDate>Tue, 15 Jun 2021 00:01:01 GMT</pubDate>
+      <description>Players are finding new ways to monetize, whether by building original game worlds, selling in-game goods, or engaging with fans using new streamer tools.</description>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>Caleb Watney — PRESENCE</title>
+    <link>https://presence.news/author/caleb-watney/</link>
+    <description>Articles by Caleb Watney on Presence.</description>
+    <atom:link href="https://presence.news/author/caleb-watney/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>A Plan to Close the Global COVID-19 Vaccine Gap</title>
+      <link>https://presence.news/articles/2021-06-15_a-plan-to-close-the-global-covid-19-vaccine-gap/</link>
+      <guid isPermaLink="false">presence:future:2021-06-15_marshall-plan-to-solve-global-vaccine-shortfall:2021-06-15</guid>
+      <pubDate>Tue, 15 Jun 2021 00:06:51 GMT</pubDate>
+      <description>While COVID-19 vaccinations in the U.S. are continuing apace, calls are growing for a more ambitious strategy to rapidly vaccinate the entire world, and especially in developing nations. Legal proceedings around this…</description>
+    </item>
+  </channel>
+</rss>

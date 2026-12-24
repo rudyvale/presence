@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>Future Editorial — PRESENCE</title>
+    <link>https://presence.news/author/future-editorial/</link>
+    <description>Articles from Future Editorial on Presence.</description>
+    <atom:link href="https://presence.news/author/future-editorial/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>DeSci in the First Half of 2022: Research Meets Web3</title>
+      <link>https://presence.news/articles/2022-06-30_desci-in-the-first-half-of-2022-research-meets-web3/</link>
+      <guid isPermaLink="false">presence:future:2022-06-30_first-half-2022-web3-decentralized-science-desci:2022-06-30</guid>
+      <pubDate>Thu, 30 Jun 2022 15:00:55 GMT</pubDate>
+      <description>The first half of 2022 saw momentum gains for a movement at the intersection of web3 and science: decentralized science (DeSci).</description>
+    </item>
+    <item>
+      <title>Seven Crypto and Web3 Ideas From the First Half of 2022</title>
+      <link>https://presence.news/articles/2022-06-29_seven-crypto-and-web3-ideas-from-the-first-half-of-2022/</link>
+      <guid isPermaLink="false">presence:future:2022-06-29_crypto-web3-so-far-in-2022:2022-06-29</guid>
+      <pubDate>Wed, 29 Jun 2022 15:00:50 GMT</pubDate>
+      <description>Seven pieces that cover some of the big ideas, movements, and research areas in crypto and web3 over the last several months.</description>
+    </item>
+    <item>
+      <title>AI in Early 2022: Bigger Models and Practical Applications</title>
+      <link>https://presence.news/articles/2022-06-27_ai-in-early-2022-bigger-models-and-practical-applications/</link>
+      <guid isPermaLink="false">presence:future:2022-06-27_the-year-in-ai-so-far-massive-models-and-how-to-use-them:2022-06-27</guid>
+      <pubDate>Mon, 27 Jun 2022 14:00:19 GMT</pubDate>
+      <description>A recap of artificial intelligence and machine learning coverage so far in 2022, as well as the biggest advances in AI/ML research.</description>
+    </item>
+    <item>
+      <title>Lessons for Crypto Builders From the 2020 Startup School</title>
+      <link>https://presence.news/articles/2020-12-28_lessons-for-crypto-builders-from-the-2020-startup-school/</link>
+      <guid isPermaLink="false">presence:future:2020-12-28_state-crypto-builders-guide:2020-12-28</guid>
+      <pubDate>Mon, 28 Dec 2020 09:00:54 GMT</pubDate>
+      <description>Crypto has gone through an eventful year. Decentralized exchanges and platforms that allow users to trade, loan, or borrow cryptocurrency have soared in volume. Developers are taking advantage of the flexible…</description>
+    </item>
+  </channel>
+</rss>

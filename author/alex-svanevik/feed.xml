@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>Alex Svanevik — PRESENCE</title>
+    <link>https://presence.news/author/alex-svanevik/</link>
+    <description>Articles by Alex Svanevik on Presence.</description>
+    <atom:link href="https://presence.news/author/alex-svanevik/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>AI, Asia and Onchain Intelligence: An Interview With Nansen’s Alex Svanevik</title>
+      <link>https://presence.news/articles/2023-09-20_nansen-alex-svanevik-ai-asia-onchain-intelligence/</link>
+      <guid isPermaLink="false">presence:future:2023-09-20_nansen-alex-svanevik-ai-asia-onchain-intelligence:2023-09-20</guid>
+      <pubDate>Wed, 20 Sep 2023 14:00:00 GMT</pubDate>
+      <description>Nansen CEO Alex Svanevik on building through the bear market, moving AI to the front of the product, exchange transparency after FTX, and why Asia matters for the next stage of crypto.</description>
+    </item>
+  </channel>
+</rss>

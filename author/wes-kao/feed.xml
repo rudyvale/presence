@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>Wes Kao — PRESENCE</title>
+    <link>https://presence.news/author/wes-kao/</link>
+    <description>Articles by Wes Kao on Presence.</description>
+    <atom:link href="https://presence.news/author/wes-kao/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Why Learning Together Gives Online Courses an Edge</title>
+      <link>https://presence.news/articles/2021-06-15_why-learning-together-gives-online-courses-an-edge/</link>
+      <guid isPermaLink="false">presence:future:2021-06-15_cohort-based-courses:2021-06-15</guid>
+      <pubDate>Tue, 15 Jun 2021 00:05:22 GMT</pubDate>
+      <description>Consumers pay for what’s scarce. And within the crowded, cheap, content-rich world of online education, what's scarce is community.</description>
+    </item>
+  </channel>
+</rss>

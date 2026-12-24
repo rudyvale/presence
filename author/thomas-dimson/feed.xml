@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>Thomas Dimson — PRESENCE</title>
+    <link>https://presence.news/author/thomas-dimson/</link>
+    <description>Articles by Thomas Dimson on Presence.</description>
+    <atom:link href="https://presence.news/author/thomas-dimson/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Recommendation Systems Need Experiments, Not Just Open Code</title>
+      <link>https://presence.news/articles/2022-06-24_recommendation-systems-need-experiments-not-just-open-code/</link>
+      <guid isPermaLink="false">presence:future:2022-06-24_forget-open-source-algorithms-focus-on-experiments-instead:2022-06-24</guid>
+      <pubDate>Fri, 24 Jun 2022 16:17:48 GMT</pubDate>
+      <description>What would meaningful transparency mean for social media platforms? The author of Instagram's original ranking algorithm lays out a vision.</description>
+    </item>
+  </channel>
+</rss>

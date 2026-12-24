@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>Patrick Mineault — PRESENCE</title>
+    <link>https://presence.news/author/patrick-mineault/</link>
+    <description>Articles by Patrick Mineault on Presence.</description>
+    <atom:link href="https://presence.news/author/patrick-mineault/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Modeling the Brain to Predict What People See and Hear</title>
+      <link>https://presence.news/articles/2022-08-04_modeling-the-brain-to-predict-what-people-see-and-hear/</link>
+      <guid isPermaLink="false">presence:future:2022-08-04_applications-ai-models-of-the-brain-aka-neuroai:2022-08-04</guid>
+      <pubDate>Thu, 04 Aug 2022 15:00:19 GMT</pubDate>
+      <description>AI-created models of the brain will enhance art, advertising, and health by predicting how our minds will respond to images and sounds.</description>
+    </item>
+  </channel>
+</rss>

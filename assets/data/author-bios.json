@@ -70,6 +70,12 @@
       "source": "https://future.com/author/carly-ayres/"
     },
     "Changpeng Zhao": {
+      "photoCredit": {
+        "by": "Aevozer",
+        "source": "https://commons.wikimedia.org/wiki/File:Changpeng_Zhao_in_2022.jpg",
+        "license": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
       "bio": "Changpeng Zhao, known as CZ, is the co-founder and former CEO of the cryptocurrency exchange Binance.",
       "source": "https://www.binance.com/en-ZA/square/post/01-14-2026-cz-binance-square-ama-recap-bitcoin-200k-altcoin-season-meme-coins-and-advice-for-beginners-35074723315594"
     },
@@ -446,6 +452,12 @@
       "source": "https://a16z.com/podcast/crypto-an-oral-essay/"
     },
     "Joe Lubin": {
+      "photoCredit": {
+        "by": "Ivo Näpflin for Lift conference",
+        "source": "https://commons.wikimedia.org/wiki/File:Joseph_Lubin_(24961256615).jpg",
+        "license": "CC BY 2.0",
+        "url": "https://creativecommons.org/licenses/by/2.0/"
+      },
       "bio": "Joe Lubin is co-founder of Ethereum and CEO of Consensys, a blockchain technology company building applications and infrastructure around Ethereum.",
       "source": "https://consensys.io/about"
     },

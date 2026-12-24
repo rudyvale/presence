@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>Katie Stockton — PRESENCE</title>
+    <link>https://presence.news/author/katie-stockton/</link>
+    <description>Articles by Katie Stockton on Presence.</description>
+    <atom:link href="https://presence.news/author/katie-stockton/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Using Technical Indicators to Read Shifts in Market Momentum</title>
+      <link>https://presence.news/articles/2021-06-15_using-technical-indicators-to-read-shifts-in-market-momentum/</link>
+      <guid isPermaLink="false">presence:future:2021-06-15_the-new-market-momentum-reading-the-technical-indicators:2021-06-15</guid>
+      <pubDate>Tue, 15 Jun 2021 00:01:22 GMT</pubDate>
+      <description>Given the emergence of new forms of unpredictability, mathematical indicators that can isolate breakouts and trend shifts are crucial.</description>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>Byrne Hobart — PRESENCE</title>
+    <link>https://presence.news/author/byrne-hobart/</link>
+    <description>Articles by Byrne Hobart on Presence.</description>
+    <atom:link href="https://presence.news/author/byrne-hobart/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>When Speculative Bubbles Help Coordinate Innovation</title>
+      <link>https://presence.news/articles/2021-06-15_when-speculative-bubbles-help-coordinate-innovation/</link>
+      <guid isPermaLink="false">presence:future:2021-06-15_well-behaved-bubbles-history-innovation:2021-06-15</guid>
+      <pubDate>Tue, 15 Jun 2021 00:01:11 GMT</pubDate>
+      <description>The right kind of bubble brings together the right group of people at the right time — it's a coordinating mechanism that can do a surprising amount of good.</description>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>Andrej Safundzic — PRESENCE</title>
+    <link>https://presence.news/author/andrej-safundzic/</link>
+    <description>Articles by Andrej Safundzic on Presence.</description>
+    <atom:link href="https://presence.news/author/andrej-safundzic/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>When More Software Stops Helping a Company</title>
+      <link>https://presence.news/articles/2022-09-27_when-more-software-stops-helping-a-company/</link>
+      <guid isPermaLink="false">presence:future:2022-09-27_did-we-overeat-on-software:2022-09-27</guid>
+      <pubDate>Tue, 27 Sep 2022 14:00:05 GMT</pubDate>
+      <description>Lumos CEO Andrej Safundzic explains why companies that use software wisely have a competitive advantage over those that blindly consume it.</description>
+    </item>
+  </channel>
+</rss>

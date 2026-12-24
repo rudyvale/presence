@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>Jenny Wang — PRESENCE</title>
+    <link>https://presence.news/author/jenny-wang/</link>
+    <description>Articles by Jenny Wang on Presence.</description>
+    <atom:link href="https://presence.news/author/jenny-wang/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Bringing Existing Communities From Web2 Into Web3</title>
+      <link>https://presence.news/articles/2022-04-04_bringing-existing-communities-from-web2-into-web3/</link>
+      <guid isPermaLink="false">presence:future:2022-04-04_can-community-composability-help-web2-users-make-the-jump-to-web3:2022-04-04</guid>
+      <pubDate>Mon, 04 Apr 2022 17:02:08 GMT</pubDate>
+      <description>A new idea to help web3 reach widespread adoption.</description>
+    </item>
+  </channel>
+</rss>

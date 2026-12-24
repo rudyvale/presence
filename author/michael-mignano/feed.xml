@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>Michael Mignano — PRESENCE</title>
+    <link>https://presence.news/author/michael-mignano/</link>
+    <description>Articles by Michael Mignano on Presence.</description>
+    <atom:link href="https://presence.news/author/michael-mignano/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Using One Urgent Goal to Turn a Company Around</title>
+      <link>https://presence.news/articles/2022-08-31_using-one-urgent-goal-to-turn-a-company-around/</link>
+      <guid isPermaLink="false">presence:future:2022-08-31_grow-or-die-supergoals:2022-08-31</guid>
+      <pubDate>Wed, 31 Aug 2022 18:22:46 GMT</pubDate>
+      <description>When your back's against the wall, you need a SuperGoal: a high stakes, focusing goal that instills a sense of urgency and clarity.</description>
+    </item>
+  </channel>
+</rss>

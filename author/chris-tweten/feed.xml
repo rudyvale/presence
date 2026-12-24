@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>Chris Tweten — PRESENCE</title>
+    <link>https://presence.news/author/chris-tweten/</link>
+    <description>Articles by Chris Tweten on Presence.</description>
+    <atom:link href="https://presence.news/author/chris-tweten/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>AI-Generated Copy and the Changing Work of SEO</title>
+      <link>https://presence.news/articles/2022-08-03_ai-generated-copy-and-the-changing-work-of-seo/</link>
+      <guid isPermaLink="false">presence:future:2022-08-03_will-gpt-3-ai-change-seo:2022-08-03</guid>
+      <pubDate>Wed, 03 Aug 2022 15:00:54 GMT</pubDate>
+      <description>GPT-3 is a neural network machine learning model used to generate text. Chris Tweten explores how AI copywriters compare to humans and their potential to change SEO.</description>
+    </item>
+  </channel>
+</rss>

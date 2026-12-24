@@ -208,17 +208,34 @@
   height: auto;
   aspect-ratio: 1;
   clip-path: circle(50%);
+  object-fit: cover;
+  background-color: var(--bg-soft);
 }
+.person-profile .portrait-mark {
+  object-fit: contain;
+  padding: 14%;
+  background-color: #0c0b10;
+}
+.person-profile .portrait-initials { font: 610 clamp(1.6rem, 3.8vw, 3rem)/1 var(--font-editorial); }
+.photo-credit {
+  display: block;
+  grid-column: 1 / -1;
+  margin-top: 12px;
+  font: 450 .8rem/1.45 var(--font-body);
+  color: var(--muted);
+}
+.photo-credit a { text-decoration: underline; text-underline-offset: .2em; }
+.photo-credit a:is(:hover, :focus-visible) { color: var(--text); }
 
 .profile-role {
   display: block;
   margin-bottom: 16px;
-  color: #ff6268;
+  color: var(--warm);
   font: 650 .8125rem/1.4 var(--font-body);
 }
 
 [data-paper] .profile-role {
-  color: #a52336;
+  color: #97460d;
 }
 
 .profile-copy :is(h1, h3) {
@@ -274,8 +291,45 @@
 .profile-email { --icon: url("/assets/img/social-email.svg"); }
 .profile-social .profile-email::before { width: 17px; height: 17px; }
 
-.profile-stories {
-  margin-top: 48px;
+.profile-heading {
+  display: flex;
+  align-items: baseline;
+  gap: .6rem;
+  margin-top: clamp(36px, 5vw, 64px);
+  padding: 0 0 18px;
+  border-bottom: 1px solid var(--line);
+  font: 600 clamp(1.65rem, 3vw, 2.2rem)/1.15 var(--font-editorial);
+  letter-spacing: -.035em;
+  overflow-wrap: anywhere;
+}
+.profile-heading span {
+  flex: none;
+  white-space: nowrap;
+  color: var(--muted);
+  font: 450 .92rem/1 var(--font-meta);
+  letter-spacing: 0;
+  font-variant-numeric: tabular-nums;
+}
+.archive-pagination {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  column-gap: clamp(.85rem, 2vw, 1.8rem);
+  padding-top: 2rem;
+  font: 500 .9rem/1.4 var(--font-body);
+  color: var(--muted);
+}
+.archive-pagination a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--text);
+}
+.archive-pagination a:is(:hover, :focus-visible) {
+  color: var(--cyan);
+  text-decoration: underline;
+  text-underline-offset: .2em;
 }
 
 @media (max-width: 44rem) {

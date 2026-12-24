@@ -143,10 +143,152 @@ html .cover-avatar[data-credit="presence"] {
   background-image: url("../img/presence-logo.webp");
   background-size: 78%;
 }
-html .cover-avatar[data-credit="ren-wu"] { background-image: url("../img/authors/ren-wu.jpg"); }
-html .cover-avatar[data-credit="zanna-gusatsenko"] { background-image: url("../img/authors/zanna-gusatsenko.jpg"); }
-html .cover-avatar[data-credit="adrian-keller"] { background-image: url("../img/authors/adrian-keller.jpg"); }
-html .cover-avatar[data-credit="brandon-christophe-porter"] { background-image: url("../img/authors/brandon-christophe-porter.jpg"); }
+/* Portraits:start */
+html .cover-avatar[data-credit="adrian-keller"] { background-image: url("/assets/img/authors/adrian-keller.jpg"); }
+html .cover-avatar[data-credit="afton-vechery"] { background-image: url("/assets/img/authors/afton-vechery.webp"); }
+html .cover-avatar[data-credit="alex-masmej"] { background-image: url("/assets/img/authors/alex-masmej.webp"); }
+html .cover-avatar[data-credit="alex-svanevik"] { background-image: url("/assets/img/authors/alex-svanevik.webp"); }
+html .cover-avatar[data-credit="amber-atherton"] { background-image: url("/assets/img/authors/amber-atherton.webp"); }
+html .cover-avatar[data-credit="amelia-salyers"] { background-image: url("/assets/img/authors/amelia-salyers.webp"); }
+html .cover-avatar[data-credit="amjad-masad"] { background-image: url("/assets/img/authors/amjad-masad.webp"); }
+html .cover-avatar[data-credit="andrej-safundzic"] { background-image: url("/assets/img/authors/andrej-safundzic.webp"); }
+html .cover-avatar[data-credit="andrew-scott"] { background-image: url("/assets/img/authors/andrew-scott.webp"); }
+html .cover-avatar[data-credit="anu-hariharan"] { background-image: url("/assets/img/authors/anu-hariharan.webp"); }
+html .cover-avatar[data-credit="arianna-simpson"] { background-image: url("/assets/img/authors/arianna-simpson.webp"); }
+html .cover-avatar[data-credit="austin-hurwitz"] { background-image: url("/assets/img/authors/austin-hurwitz.webp"); }
+html .cover-avatar[data-credit="babak-siavoshy"] { background-image: url("/assets/img/authors/babak-siavoshy.webp"); }
+html .cover-avatar[data-credit="beena-ammanath"] { background-image: url("/assets/img/authors/beena-ammanath.webp"); }
+html .cover-avatar[data-credit="ben-schecter"] { background-image: url("/assets/img/authors/ben-schecter.webp"); }
+html .cover-avatar[data-credit="ben-stokes"] { background-image: url("/assets/img/authors/ben-stokes.webp"); }
+html .cover-avatar[data-credit="benjamin-ebner"] { background-image: url("/assets/img/authors/benjamin-ebner.webp"); }
+html .cover-avatar[data-credit="betul-kacar"] { background-image: url("/assets/img/authors/betul-kacar.webp"); }
+html .cover-avatar[data-credit="brandon-barros"] { background-image: url("/assets/img/authors/brandon-barros.webp"); }
+html .cover-avatar[data-credit="brandon-christophe-porter"] { background-image: url("/assets/img/authors/brandon-christophe-porter.jpg"); }
+html .cover-avatar[data-credit="bruno-macaes"] { background-image: url("/assets/img/authors/bruno-macaes.webp"); }
+html .cover-avatar[data-credit="byrne-hobart"] { background-image: url("/assets/img/authors/byrne-hobart.webp"); }
+html .cover-avatar[data-credit="caleb-watney"] { background-image: url("/assets/img/authors/caleb-watney.webp"); }
+html .cover-avatar[data-credit="carly-ayres"] { background-image: url("/assets/img/authors/carly-ayres.webp"); }
+html .cover-avatar[data-credit="changpeng-zhao"] { background-image: url("/assets/img/authors/changpeng-zhao.webp"); }
+html .cover-avatar[data-credit="chase-chapman"] { background-image: url("/assets/img/authors/chase-chapman.webp"); }
+html .cover-avatar[data-credit="chris-dixon"] { background-image: url("/assets/img/authors/chris-dixon.webp"); }
+html .cover-avatar[data-credit="chris-herd"] { background-image: url("/assets/img/authors/chris-herd.webp"); }
+html .cover-avatar[data-credit="chris-tweten"] { background-image: url("/assets/img/authors/chris-tweten.webp"); }
+html .cover-avatar[data-credit="cuy-sheffield"] { background-image: url("/assets/img/authors/cuy-sheffield.webp"); }
+html .cover-avatar[data-credit="dan-runcie"] { background-image: url("/assets/img/authors/dan-runcie.webp"); }
+html .cover-avatar[data-credit="dan-wang"] { background-image: url("/assets/img/authors/dan-wang.webp"); }
+html .cover-avatar[data-credit="daniel-gross"] { background-image: url("/assets/img/authors/daniel-gross.webp"); }
+html .cover-avatar[data-credit="danny-ryan"] { background-image: url("/assets/img/authors/danny-ryan.webp"); }
+html .cover-avatar[data-credit="daphne-koller"] { background-image: url("/assets/img/authors/daphne-koller.webp"); }
+html .cover-avatar[data-credit="dave-edwards"] { background-image: url("/assets/img/authors/dave-edwards.webp"); }
+html .cover-avatar[data-credit="denis-nazarov"] { background-image: url("/assets/img/authors/denis-nazarov.webp"); }
+html .cover-avatar[data-credit="derrick-harris"] { background-image: url("/assets/img/authors/derrick-harris.webp"); }
+html .cover-avatar[data-credit="dieter-shirley"] { background-image: url("/assets/img/authors/dieter-shirley.webp"); }
+html .cover-avatar[data-credit="dirk-hoerig"] { background-image: url("/assets/img/authors/dirk-hoerig.webp"); }
+html .cover-avatar[data-credit="eddy-lazzarin"] { background-image: url("/assets/img/authors/eddy-lazzarin.webp"); }
+html .cover-avatar[data-credit="elena-burger"] { background-image: url("/assets/img/authors/elena-burger.webp"); }
+html .cover-avatar[data-credit="elliot-turner"] { background-image: url("/assets/img/authors/elliot-turner.webp"); }
+html .cover-avatar[data-credit="eugene-volokh"] { background-image: url("/assets/img/authors/eugene-volokh.webp"); }
+html .cover-avatar[data-credit="frederic-kerrest"] { background-image: url("/assets/img/authors/frederic-kerrest.webp"); }
+html .cover-avatar[data-credit="frederic-lalonde"] { background-image: url("/assets/img/authors/frederic-lalonde.webp"); }
+html .cover-avatar[data-credit="future-editorial"] { background-image: url("/assets/img/authors/future-editorial.webp"); }
+html .cover-avatar[data-credit="gary-hoberman"] { background-image: url("/assets/img/authors/gary-hoberman.webp"); }
+html .cover-avatar[data-credit="george-fraser"] { background-image: url("/assets/img/authors/george-fraser.webp"); }
+html .cover-avatar[data-credit="guy-wuollet"] { background-image: url("/assets/img/authors/guy-wuollet.webp"); }
+html .cover-avatar[data-credit="hannah-zeavin"] { background-image: url("/assets/img/authors/hannah-zeavin.webp"); }
+html .cover-avatar[data-credit="howard-wu"] { background-image: url("/assets/img/authors/howard-wu.webp"); }
+html .cover-avatar[data-credit="jacob-westphal"] { background-image: url("/assets/img/authors/jacob-westphal.webp"); }
+html .cover-avatar[data-credit="jad-esber"] { background-image: url("/assets/img/authors/jad-esber.webp"); }
+html .cover-avatar[data-credit="jade-raymond"] { background-image: url("/assets/img/authors/jade-raymond.webp"); }
+html .cover-avatar[data-credit="james-rathmell"] { background-image: url("/assets/img/authors/james-rathmell.webp"); }
+html .cover-avatar[data-credit="jamie-catherwood"] { background-image: url("/assets/img/authors/jamie-catherwood.webp"); }
+html .cover-avatar[data-credit="jamie-sullivan"] { background-image: url("/assets/img/authors/jamie-sullivan.webp"); }
+html .cover-avatar[data-credit="jason-feifer"] { background-image: url("/assets/img/authors/jason-feifer.webp"); }
+html .cover-avatar[data-credit="jason-fried"] { background-image: url("/assets/img/authors/jason-fried.webp"); }
+html .cover-avatar[data-credit="jean-yang"] { background-image: url("/assets/img/authors/jean-yang.webp"); }
+html .cover-avatar[data-credit="jeff-benson"] { background-image: url("/assets/img/authors/jeff-benson.webp"); }
+html .cover-avatar[data-credit="jeff-decker"] { background-image: url("/assets/img/authors/jeff-decker.webp"); }
+html .cover-avatar[data-credit="jennifer-li"] { background-image: url("/assets/img/authors/jennifer-li.webp"); }
+html .cover-avatar[data-credit="jenny-wang"] { background-image: url("/assets/img/authors/jenny-wang.webp"); }
+html .cover-avatar[data-credit="jeremiah-lowin"] { background-image: url("/assets/img/authors/jeremiah-lowin.webp"); }
+html .cover-avatar[data-credit="jeremy-howard"] { background-image: url("/assets/img/authors/jeremy-howard.webp"); }
+html .cover-avatar[data-credit="jesse-walden"] { background-image: url("/assets/img/authors/jesse-walden.webp"); }
+html .cover-avatar[data-credit="jimmy-lin"] { background-image: url("/assets/img/authors/jimmy-lin.webp"); }
+html .cover-avatar[data-credit="jocelynn-pearl"] { background-image: url("/assets/img/authors/jocelynn-pearl.webp"); }
+html .cover-avatar[data-credit="joe-lubin"] { background-image: url("/assets/img/authors/joe-lubin.webp"); }
+html .cover-avatar[data-credit="john-koelliker"] { background-image: url("/assets/img/authors/john-koelliker.webp"); }
+html .cover-avatar[data-credit="john-list"] { background-image: url("/assets/img/authors/john-list.webp"); }
+html .cover-avatar[data-credit="jon-radoff"] { background-image: url("/assets/img/authors/jon-radoff.webp"); }
+html .cover-avatar[data-credit="joost-van-dreunen"] { background-image: url("/assets/img/authors/joost-van-dreunen.webp"); }
+html .cover-avatar[data-credit="jose-luis-ricon"] { background-image: url("/assets/img/authors/jose-luis-ricon.webp"); }
+html .cover-avatar[data-credit="josh-nicholson"] { background-image: url("/assets/img/authors/josh-nicholson.webp"); }
+html .cover-avatar[data-credit="joshua-browder"] { background-image: url("/assets/img/authors/joshua-browder.webp"); }
+html .cover-avatar[data-credit="julie-zhuo"] { background-image: url("/assets/img/authors/julie-zhuo.webp"); }
+html .cover-avatar[data-credit="julio-vasconcellos"] { background-image: url("/assets/img/authors/julio-vasconcellos.webp"); }
+html .cover-avatar[data-credit="justin-gage"] { background-image: url("/assets/img/authors/justin-gage.webp"); }
+html .cover-avatar[data-credit="justine-moore"] { background-image: url("/assets/img/authors/justine-moore.webp"); }
+html .cover-avatar[data-credit="katie-haun"] { background-image: url("/assets/img/authors/katie-haun.webp"); }
+html .cover-avatar[data-credit="katie-stockton"] { background-image: url("/assets/img/authors/katie-stockton.webp"); }
+html .cover-avatar[data-credit="keith-schacht"] { background-image: url("/assets/img/authors/keith-schacht.webp"); }
+html .cover-avatar[data-credit="kim-lewandowski"] { background-image: url("/assets/img/authors/kim-lewandowski.webp"); }
+html .cover-avatar[data-credit="lauren-murrow"] { background-image: url("/assets/img/authors/lauren-murrow.webp"); }
+html .cover-avatar[data-credit="leidy-klotz"] { background-image: url("/assets/img/authors/leidy-klotz.webp"); }
+html .cover-avatar[data-credit="lenny-rachitsky"] { background-image: url("/assets/img/authors/lenny-rachitsky.webp"); }
+html .cover-avatar[data-credit="linda-xie"] { background-image: url("/assets/img/authors/linda-xie.webp"); }
+html .cover-avatar[data-credit="liz-harkavy"] { background-image: url("/assets/img/authors/liz-harkavy.webp"); }
+html .cover-avatar[data-credit="magda-zernicka-goetz"] { background-image: url("/assets/img/authors/magda-zernicka-goetz.webp"); }
+html .cover-avatar[data-credit="maggie-hsu"] { background-image: url("/assets/img/authors/maggie-hsu.webp"); }
+html .cover-avatar[data-credit="mahesh-vellanki"] { background-image: url("/assets/img/authors/mahesh-vellanki.webp"); }
+html .cover-avatar[data-credit="malcolm-macleod"] { background-image: url("/assets/img/authors/malcolm-macleod.webp"); }
+html .cover-avatar[data-credit="mark-porter"] { background-image: url("/assets/img/authors/mark-porter.webp"); }
+html .cover-avatar[data-credit="marty-strenczewilk"] { background-image: url("/assets/img/authors/marty-strenczewilk.webp"); }
+html .cover-avatar[data-credit="marvin-ammori"] { background-image: url("/assets/img/authors/marvin-ammori.webp"); }
+html .cover-avatar[data-credit="melissa-daimler"] { background-image: url("/assets/img/authors/melissa-daimler.webp"); }
+html .cover-avatar[data-credit="michael-chiang"] { background-image: url("/assets/img/authors/michael-chiang.webp"); }
+html .cover-avatar[data-credit="michael-mignano"] { background-image: url("/assets/img/authors/michael-mignano.webp"); }
+html .cover-avatar[data-credit="michelle-kennedy"] { background-image: url("/assets/img/authors/michelle-kennedy.webp"); }
+html .cover-avatar[data-credit="miles-jennings"] { background-image: url("/assets/img/authors/miles-jennings.webp"); }
+html .cover-avatar[data-credit="molly-mielke"] { background-image: url("/assets/img/authors/molly-mielke.webp"); }
+html .cover-avatar[data-credit="nathan-baschez"] { background-image: url("/assets/img/authors/nathan-baschez.webp"); }
+html .cover-avatar[data-credit="nicole-forsgren"] { background-image: url("/assets/img/authors/nicole-forsgren.webp"); }
+html .cover-avatar[data-credit="niko-grupen"] { background-image: url("/assets/img/authors/niko-grupen.webp"); }
+html .cover-avatar[data-credit="niya-dragova"] { background-image: url("/assets/img/authors/niya-dragova.webp"); }
+html .cover-avatar[data-credit="nusqe-spanton"] { background-image: url("/assets/img/authors/nusqe-spanton.webp"); }
+html .cover-avatar[data-credit="nuzayra-haque-shah"] { background-image: url("/assets/img/authors/nuzayra-haque-shah.webp"); }
+html .cover-avatar[data-credit="olivia-moore"] { background-image: url("/assets/img/authors/olivia-moore.webp"); }
+html .cover-avatar[data-credit="parag-khanna"] { background-image: url("/assets/img/authors/parag-khanna.webp"); }
+html .cover-avatar[data-credit="patrick-collison"] { background-image: url("/assets/img/authors/patrick-collison.webp"); }
+html .cover-avatar[data-credit="patrick-hsu"] { background-image: url("/assets/img/authors/patrick-hsu.webp"); }
+html .cover-avatar[data-credit="patrick-mineault"] { background-image: url("/assets/img/authors/patrick-mineault.webp"); }
+html .cover-avatar[data-credit="patrick-rivera"] { background-image: url("/assets/img/authors/patrick-rivera.webp"); }
+html .cover-avatar[data-credit="patrick-woods"] { background-image: url("/assets/img/authors/patrick-woods.webp"); }
+html .cover-avatar[data-credit="peter-yang"] { background-image: url("/assets/img/authors/peter-yang.webp"); }
+html .cover-avatar[data-credit="rajiv-ayyangar"] { background-image: url("/assets/img/authors/rajiv-ayyangar.webp"); }
+html .cover-avatar[data-credit="ren-wu"] { background-image: url("/assets/img/authors/ren-wu.jpg"); }
+html .cover-avatar[data-credit="richard-socher"] { background-image: url("/assets/img/authors/richard-socher.webp"); }
+html .cover-avatar[data-credit="rui-ma"] { background-image: url("/assets/img/authors/rui-ma.webp"); }
+html .cover-avatar[data-credit="ryan-glasgow"] { background-image: url("/assets/img/authors/ryan-glasgow.webp"); }
+html .cover-avatar[data-credit="ryan-petersen"] { background-image: url("/assets/img/authors/ryan-petersen.webp"); }
+html .cover-avatar[data-credit="sam-lambert"] { background-image: url("/assets/img/authors/sam-lambert.webp"); }
+html .cover-avatar[data-credit="sarah-hamburg"] { background-image: url("/assets/img/authors/sarah-hamburg.webp"); }
+html .cover-avatar[data-credit="sarah-wang"] { background-image: url("/assets/img/authors/sarah-wang.webp"); }
+html .cover-avatar[data-credit="sari-azout"] { background-image: url("/assets/img/authors/sari-azout.webp"); }
+html .cover-avatar[data-credit="scott-gottlieb"] { background-image: url("/assets/img/authors/scott-gottlieb.webp"); }
+html .cover-avatar[data-credit="scott-kominers"] { background-image: url("/assets/img/authors/scott-kominers.webp"); }
+html .cover-avatar[data-credit="sean-kim"] { background-image: url("/assets/img/authors/sean-kim.webp"); }
+html .cover-avatar[data-credit="sonal-chokshi"] { background-image: url("/assets/img/authors/sonal-chokshi.webp"); }
+html .cover-avatar[data-credit="tarun-chitra"] { background-image: url("/assets/img/authors/tarun-chitra.webp"); }
+html .cover-avatar[data-credit="thomas-dimson"] { background-image: url("/assets/img/authors/thomas-dimson.webp"); }
+html .cover-avatar[data-credit="thomas-graf"] { background-image: url("/assets/img/authors/thomas-graf.webp"); }
+html .cover-avatar[data-credit="tomicah-tillemann"] { background-image: url("/assets/img/authors/tomicah-tillemann.webp"); }
+html .cover-avatar[data-credit="tyler-cowen"] { background-image: url("/assets/img/authors/tyler-cowen.webp"); }
+html .cover-avatar[data-credit="vassilis-tziokas"] { background-image: url("/assets/img/authors/vassilis-tziokas.webp"); }
+html .cover-avatar[data-credit="vitalik-buterin"] { background-image: url("/assets/img/authors/vitalik-buterin.webp"); }
+html .cover-avatar[data-credit="wes-kao"] { background-image: url("/assets/img/authors/wes-kao.webp"); }
+html .cover-avatar[data-credit="yat-siu"] { background-image: url("/assets/img/authors/yat-siu.webp"); }
+html .cover-avatar[data-credit="zach-caceres"] { background-image: url("/assets/img/authors/zach-caceres.webp"); }
+html .cover-avatar[data-credit="zanna-gusatsenko"] { background-image: url("/assets/img/authors/zanna-gusatsenko.jpg"); }
+html .cover-avatar[data-credit="zoran-basich"] { background-image: url("/assets/img/authors/zoran-basich.webp"); }
+/* Portraits:end */
 
 a {
   color: inherit;
@@ -1262,46 +1404,91 @@ html .nav-search-link::after {
   text-wrap: balance;
 }
 
+.article-credits {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px 20px;
+  padding-block: 14px;
+  margin: clamp(24px, 2.4vw, 36px) 0 clamp(24px, 3vw, 42px);
+  border-block: 1px solid var(--line);
+}
 .article__meta {
   --resume-height: max(44px, 1.6em);
   display: flex;
+  min-width: 0;
   flex-wrap: wrap;
-  align-items: baseline;
-  gap: 0 1.15em;
-  font: 400 .925rem/1.65 var(--font-meta);
+  align-items: center;
+  gap: .45rem 1.2rem;
+  font: 450 .9rem/1.5 var(--font-meta);
   overflow-wrap: anywhere;
   color: var(--muted);
-  margin-bottom: var(--resume-height);
 }
 
-.article__meta:has(.resume-reading) {
-  margin-bottom: 0;
+.article-credits:has(.resume-reading) {
+  margin-bottom: max(50px, 3.5rem);
 }
-
-.article__byline {
+.article-credits .resume-reading {
+  position: absolute;
+  top: 100%;
+  inset-inline-start: 0;
+}
+.article__byline, .archive-editor, .publication-credit {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .35rem .7rem;
   color: var(--text);
   font-weight: 600;
   text-wrap: pretty;
 }
-
-.article__byline a,
-.archive-editor a,
+.article-credits :is(.article__byline, .archive-editor, .publication-credit) a {
+  display: inline-flex;
+  align-items: center;
+  gap: .7rem;
+  min-width: 0;
+  min-height: 40px;
+  text-decoration: none;
+}
+.credit-role {
+  color: var(--muted);
+  font: 450 .82rem/1.4 var(--font-meta);
+}
+.credit-portrait, .directory-avatar, .author-portrait {
+  flex: none;
+  object-fit: cover;
+  clip-path: circle(50%);
+  background-color: var(--bg-soft);
+}
+.credit-portrait { width: 36px; height: 36px; }
+.portrait-mark {
+  background-color: #0c0b10;
+  object-fit: contain;
+  padding: .12em;
+}
+.portrait-initials {
+  display: inline-grid;
+  place-items: center;
+  background: color-mix(in srgb, var(--cyan) 14%, var(--bg));
+  color: var(--text);
+  font: 620 .875rem/1 var(--font-body);
+}
+.portrait-initials::before { content: attr(data-initials); }
 .article__source a {
   text-decoration: underline;
   text-decoration-color: var(--muted);
   text-underline-offset: .22em;
 }
 
-.article__byline a:hover,
-.archive-editor a:is(:hover, :focus-visible),
-.article__source a:is(:hover, :focus-visible) {
+.article-credits a:is(:hover, :focus-visible) {
   color: var(--cyan);
   text-decoration-color: currentColor;
 }
 
 .article__meta > .article__source {
-  flex-basis: 100%;
-  margin-top: .25em;
+  font-size: .9em;
 }
 
 .archive-entry :is(.presence-footer, .vizor-sponsor) {
@@ -2307,9 +2494,14 @@ html:has(.figure-viewer[open]) { overflow: hidden; }
   border-color: var(--cyan);
 }
 
-.author__avatar img {
-  width: 66%;
-  height: auto;
+.author__avatar .author-portrait {
+  width: 100%;
+  height: 100%;
+  font-size: 1.1rem;
+}
+.author__avatar:has(.author-portrait) {
+  clip-path: circle(50%);
+  border: 0;
 }
 
 .author__bio {
@@ -6557,22 +6749,36 @@ button.bookmark { color: var(--muted); align-self: start; }
   width: var(--mark-size);
   height: var(--mark-size);
   clip-path: circle(50%);
+  object-fit: contain;
+  background: #f5f4f1;
+}
+.project-mark[src$="/anchor.svg"] {
+  padding: calc(var(--mark-size) * .13);
+  background: #bda9ff;
+}
+.project-mark[src$="/franklin-templeton.webp"] {
   object-fit: cover;
+  object-position: 3.8% center;
 }
-span.project-mark {
-  background: color-mix(in srgb, var(--cyan) 13%, var(--panel));
-  color: var(--cyan);
-  font: 650 calc(.4 * var(--mark-size))/1 var(--font-body);
-  letter-spacing: -.025em;
+.project-mark:is([src$="/slowmist.webp"], [src$="/zero-gravity.webp"], [src$="/x402.svg"],
+                 [src$="/ondo.webp"], [src$="/hopper.webp"], [src$="/fivetran.webp"],
+                 [src$="/ledn.webp"], [src$="/freenome.webp"], [src$="/fhenix.webp"],
+                 [src$="/multicoin-capital.webp"], [src$="/confiant.webp"], [src$="/remixpoint.webp"],
+                 [src$="/bitdeer.webp"], [src$="/blockworks.webp"], [src$="/messari.webp"],
+                 [src$="/commercetools.webp"]) {
+  padding: calc(var(--mark-size) * .1);
 }
+.project-mark:is([src$="/fhenix.webp"], [src$="/bitdeer.webp"], [src$="/insitro.webp"]) { background-color: #0a1623; }
 .article-projects {
   --mark-size: 20px;
   display: flex;
   flex-wrap: wrap;
+  align-items: center;
+  min-width: 0;
   gap: 8px;
-  margin: 0 0 16px;
 }
-.article-projects a {
+.article-projects a,
+.more-projects summary {
   display: inline-flex;
   align-items: center;
   gap: 8px;
@@ -6586,12 +6792,96 @@ span.project-mark {
   text-decoration: none;
   overflow-wrap: anywhere;
 }
-.article-projects a:is(:hover, :focus-visible) {
+.article-projects :is(a, summary):is(:hover, :focus-visible) {
   border-color: var(--cyan);
   color: var(--cyan);
 }
+.more-projects summary {
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  list-style: none;
+  padding-inline: 11px;
+  font-variant-numeric: tabular-nums;
+}
+/* Reserve space for both labels so the toggle stays in place when opened. */
+.more-projects summary > span { grid-area: 1 / 1; }
+.more-projects:not([open]) summary > :last-child,
+.more-projects[open] summary > :first-child { visibility: hidden; }
+.more-projects summary::-webkit-details-marker { display: none; }
+.article-credits:has(.more-projects) {
+  justify-content: flex-start;
+  gap: 8px;
+}
+.article-credits:has(.more-projects) .article__meta {
+  flex: 1 1 20rem;
+  padding-inline-end: 8px;
+}
+.article-projects:has(.more-projects),
+.more-projects[open], .more-projects[open]::details-content { display: contents; }
+.more-projects[open] > div {
+  display: flex;
+  flex-basis: 100%;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.more-projects[open] summary { color: var(--cyan); border-color: currentColor; }
+@media (width <= 52rem) {
+  .article-credits:has(.more-projects) .article__meta { flex-basis: 100%; padding-inline-end: 0; }
+}
 @media (pointer: coarse), (width <= 44rem) {
-  .article-projects a { min-height: 44px; }
+  .article-projects :is(a, summary) { min-height: 44px; }
+  .more-projects summary { min-width: 44px; justify-content: center; }
+}
+@media (width <= 44rem) {
+  .article-credits { padding-block: 12px; margin-block: 21px 24px; }
+  .article-credits .article__info { column-gap: .8rem; }
+  .article-projects, .article-credits:has(.more-projects), .more-projects[open] > div { gap: 6px; }
+  .article-projects a { padding-inline: 7px 9px; gap: 6px; }
+  .article__meta {
+    --portrait-gutter: 52px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 2px;
+    min-height: 46px;
+    padding-inline-start: var(--portrait-gutter);
+  }
+  .article__byline, .archive-editor, .publication-credit { gap: 0 .55rem; }
+  .article-credits :is(.article__byline, .archive-editor, .publication-credit) a {
+    position: relative;
+    min-height: 0;
+  }
+  .article__meta:not(:has(.article__byline a + a)) :is(.article__byline, .archive-editor, .publication-credit) a::before {
+    content: "";
+    position: absolute;
+    inset: -8px -4px -6px calc(-1 * var(--portrait-gutter));
+  }
+  .credit-portrait {
+    position: absolute;
+    inset-inline-start: calc(-1 * var(--portrait-gutter));
+    top: 2px;
+    height: 42px;
+    width: 42px;
+  }
+  .article__meta:has(.article__byline a + a) {
+    padding-inline-start: 0;
+    gap: 6px;
+  }
+  .article__byline:has(a + a) {
+    flex-direction: column;
+    align-items: flex-start;
+    font-size: 0;
+    gap: 2px;
+  }
+  .article-credits .article__byline:has(a + a) a {
+    font-size: .9rem;
+    min-height: 44px;
+  }
+  .article__byline:has(a + a) .credit-portrait {
+    position: static;
+    height: 36px;
+    width: 36px;
+  }
 }
 .project-kind, .project-matches > p, .project-list-label {
   color: var(--cyan);

@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>Melissa Daimler — PRESENCE</title>
+    <link>https://presence.news/author/melissa-daimler/</link>
+    <description>Articles by Melissa Daimler on Presence.</description>
+    <atom:link href="https://presence.news/author/melissa-daimler/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Changing Company Culture Through Everyday Practices</title>
+      <link>https://presence.news/articles/2022-05-20_changing-company-culture-through-everyday-practices/</link>
+      <guid isPermaLink="false">presence:future:2022-05-20_practices-company-culture-design:2022-05-20</guid>
+      <pubDate>Fri, 20 May 2022 15:00:25 GMT</pubDate>
+      <description>This book excerpt "ReCulturing" by Melissa Daimler shares mindsets for evolving the practices that shape a company culture, especially for communication.</description>
+    </item>
+  </channel>
+</rss>

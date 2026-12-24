@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>Thomas Graf — PRESENCE</title>
+    <link>https://presence.news/author/thomas-graf/</link>
+    <description>Articles by Thomas Graf on Presence.</description>
+    <atom:link href="https://presence.news/author/thomas-graf/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Thomas Graf on Cilium and Networking for Kubernetes</title>
+      <link>https://presence.news/articles/2022-07-26_thomas-graf-on-cilium-and-networking-for-kubernetes/</link>
+      <guid isPermaLink="false">presence:future:2022-07-26_kubernetes-networking-and-finding-the-vmware-of-cloud-native:2022-07-26</guid>
+      <pubDate>Tue, 26 Jul 2022 14:00:04 GMT</pubDate>
+      <description>Isovalent co-founder and Cilium creator Thomas Graf discusses the state of cloud native networking and where the future of enterprise Kubernetes lies.</description>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>James Rathmell — PRESENCE</title>
+    <link>https://presence.news/author/james-rathmell/</link>
+    <description>Articles by James Rathmell on Presence.</description>
+    <atom:link href="https://presence.news/author/james-rathmell/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>The Role Stablecoins Could Play in Financial Access</title>
+      <link>https://presence.news/articles/2021-09-27_the-role-stablecoins-could-play-in-financial-access/</link>
+      <guid isPermaLink="false">presence:future:2021-09-27_stablecoins-stability-and-financial-inclusion:2021-09-27</guid>
+      <pubDate>Mon, 27 Sep 2021 09:00:37 GMT</pubDate>
+      <description>The promise of providing financial services to underserved communities around the globe is a key motivation for our work, and we’ve been concerned by a counterintuitive trend that’s taken root in Western economies…</description>
+    </item>
+  </channel>
+</rss>

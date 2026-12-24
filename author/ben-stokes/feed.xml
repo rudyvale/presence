@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>Ben Stokes — PRESENCE</title>
+    <link>https://presence.news/author/ben-stokes/</link>
+    <description>Articles by Ben Stokes on Presence.</description>
+    <atom:link href="https://presence.news/author/ben-stokes/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Small Bets, New Skills: The Appeal of Developer Side Projects</title>
+      <link>https://presence.news/articles/2022-08-09_small-bets-new-skills-the-appeal-of-developer-side-projects/</link>
+      <guid isPermaLink="false">presence:future:2022-08-09_developers-side-projects:2022-08-09</guid>
+      <pubDate>Tue, 09 Aug 2022 14:00:43 GMT</pubDate>
+      <description>From unleashing creativity to mitigating risk, Ben Stokes of Tiny Projects shares some of the main reasons why developers are building so many side projects.</description>
+    </item>
+  </channel>
+</rss>

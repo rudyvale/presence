@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>Tyler Cowen — PRESENCE</title>
+    <link>https://presence.news/author/tyler-cowen/</link>
+    <description>Articles by Tyler Cowen on Presence.</description>
+    <atom:link href="https://presence.news/author/tyler-cowen/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Using Talent Scouts to Find People Others Overlook</title>
+      <link>https://presence.news/articles/2022-05-11_using-talent-scouts-to-find-people-others-overlook/</link>
+      <guid isPermaLink="false">presence:future:2022-05-11_how-to-make-talent-scouts-work-for-you:2022-05-11</guid>
+      <pubDate>Wed, 11 May 2022 14:00:44 GMT</pubDate>
+      <description>This excerpt from from Talent, by Tyler Cowen and Daniel Gross, focuses on how scouts can be useful for identifying talented entrepreneurs and employees.</description>
+    </item>
+    <item>
+      <title>Fast Grants and the Case for More Flexible Science Funding</title>
+      <link>https://presence.news/articles/2021-06-15_fast-grants-and-the-case-for-more-flexible-science-funding/</link>
+      <guid isPermaLink="false">presence:future:2021-06-15_what-we-learned-doing-fast-grants:2021-06-15</guid>
+      <pubDate>Tue, 15 Jun 2021 00:01:43 GMT</pubDate>
+      <description>We launched an abnormally fast source of emergency science funding during COVID-19. The results revealed flaws in current science funding models.</description>
+    </item>
+  </channel>
+</rss>

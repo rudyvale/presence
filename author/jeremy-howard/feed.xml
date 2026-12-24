@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>Jeremy Howard — PRESENCE</title>
+    <link>https://presence.news/author/jeremy-howard/</link>
+    <description>Articles by Jeremy Howard on Presence.</description>
+    <atom:link href="https://presence.news/author/jeremy-howard/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>How Deep Learning Became Accessible to Domain Specialists</title>
+      <link>https://presence.news/articles/2022-07-21_how-deep-learning-became-accessible-to-domain-specialists/</link>
+      <guid isPermaLink="false">presence:future:2022-07-21_the-rise-of-domain-experts-in-deep-learning:2022-07-21</guid>
+      <pubDate>Thu, 21 Jul 2022 14:00:43 GMT</pubDate>
+      <description>Jeremy Howard of fast.ai discusses the impacts of deep learning and AI now being accessible to people without PhDs in those spaces.</description>
+    </item>
+  </channel>
+</rss>

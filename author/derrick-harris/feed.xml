@@ -1,0 +1,79 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>Derrick Harris — PRESENCE</title>
+    <link>https://presence.news/author/derrick-harris/</link>
+    <description>Articles by Derrick Harris on Presence.</description>
+    <atom:link href="https://presence.news/author/derrick-harris/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Commerce Beyond the Storefront: The Headless Approach</title>
+      <link>https://presence.news/articles/2022-08-11_commerce-beyond-the-storefront-the-headless-approach/</link>
+      <guid isPermaLink="false">presence:future:2022-08-11_headless-commerce-change-how-we-buy:2022-08-11</guid>
+      <pubDate>Thu, 11 Aug 2022 14:00:44 GMT</pubDate>
+      <description>Commercetools CEO Dirk Hoerig explains headless commerce and microservices, and why we'll see innovation in AR, in-car, and B2B commerce.</description>
+    </item>
+    <item>
+      <title>Sam Lambert on Cloud-Prem Databases and Engineering Leadership</title>
+      <link>https://presence.news/articles/2022-08-02_sam-lambert-on-cloud-prem-databases-and-engineering-leadership/</link>
+      <guid isPermaLink="false">presence:future:2022-08-02_planetscale-cloud-prem-engineering-management:2022-08-02</guid>
+      <pubDate>Tue, 02 Aug 2022 14:00:01 GMT</pubDate>
+      <description>Sam Lambert is CEO of PlanetScale, a MySQL-compatiable serverless database provider. Prior to joining PlanetScale (then as chief product officer), he was VP of engineering at GitHub. In this interview, Lambert…</description>
+    </item>
+    <item>
+      <title>Thomas Graf on Cilium and Networking for Kubernetes</title>
+      <link>https://presence.news/articles/2022-07-26_thomas-graf-on-cilium-and-networking-for-kubernetes/</link>
+      <guid isPermaLink="false">presence:future:2022-07-26_kubernetes-networking-and-finding-the-vmware-of-cloud-native:2022-07-26</guid>
+      <pubDate>Tue, 26 Jul 2022 14:00:04 GMT</pubDate>
+      <description>Isovalent co-founder and Cilium creator Thomas Graf discusses the state of cloud native networking and where the future of enterprise Kubernetes lies.</description>
+    </item>
+    <item>
+      <title>How Deep Learning Became Accessible to Domain Specialists</title>
+      <link>https://presence.news/articles/2022-07-21_how-deep-learning-became-accessible-to-domain-specialists/</link>
+      <guid isPermaLink="false">presence:future:2022-07-21_the-rise-of-domain-experts-in-deep-learning:2022-07-21</guid>
+      <pubDate>Thu, 21 Jul 2022 14:00:43 GMT</pubDate>
+      <description>Jeremy Howard of fast.ai discusses the impacts of deep learning and AI now being accessible to people without PhDs in those spaces.</description>
+    </item>
+    <item>
+      <title>Protecting the Dependencies Behind Modern Software</title>
+      <link>https://presence.news/articles/2022-06-09_protecting-the-dependencies-behind-modern-software/</link>
+      <guid isPermaLink="false">presence:future:2022-06-09_securing-the-software-supply-chain:2022-06-09</guid>
+      <pubDate>Thu, 09 Jun 2022 16:30:27 GMT</pubDate>
+      <description>Chainguard's Kim Lewandowski explains why secure software supply chains are all the rage right now, and why open source is a double-edged security sword.</description>
+    </item>
+    <item>
+      <title>Mark Porter on Databases, Cloud Partnerships, and On-Prem Demand</title>
+      <link>https://presence.news/articles/2022-05-10_mark-porter-on-databases-cloud-partnerships-and-on-prem-demand/</link>
+      <guid isPermaLink="false">presence:future:2022-05-10_mongodb-cto-cloud-providers-southeast-asia:2022-05-10</guid>
+      <pubDate>Tue, 10 May 2022 14:00:55 GMT</pubDate>
+      <description>MongoDB CTO Mark Porter discusses working with cloud providers as frenemies, and building consumer services for Southeast Asia at Grab.</description>
+    </item>
+    <item>
+      <title>John List on Testing Whether an Idea Can Scale</title>
+      <link>https://presence.news/articles/2022-04-22_john-list-on-testing-whether-an-idea-can-scale/</link>
+      <guid isPermaLink="false">presence:future:2022-04-22_data-science-and-economics-art-of-ideas:2022-04-22</guid>
+      <pubDate>Fri, 22 Apr 2022 14:00:48 GMT</pubDate>
+      <description>Walmart Chief Economist John List on using data analysis and the scientific method to bridge the gap between idea and successful venture.</description>
+    </item>
+    <item>
+      <title>Selling to Enterprises Starts With Understanding How They Operate</title>
+      <link>https://presence.news/articles/2022-03-17_selling-to-enterprises-starts-with-understanding-how-they-operate/</link>
+      <guid isPermaLink="false">presence:future:2022-03-17_the-key-to-enterprise-sales:2022-03-17</guid>
+      <pubDate>Thu, 17 Mar 2022 14:00:08 GMT</pubDate>
+      <description>Unqork founder Gary Hoberman, who spent decades managing Wall Street IT budgets, gives advice for startups getting started with enterprise sales.</description>
+    </item>
+    <item>
+      <title>Richard Socher on Ten Years of Change in AI Startups</title>
+      <link>https://presence.news/articles/2022-03-02_richard-socher-on-ten-years-of-change-in-ai-startups/</link>
+      <guid isPermaLink="false">presence:future:2022-03-02_a-decade-of-deep-learning-ai-startup:2022-03-02</guid>
+      <pubDate>Wed, 02 Mar 2022 16:00:03 GMT</pubDate>
+      <description>Richard Socher discusses advances in NLP, and how the experience for AI startups has changed since the early days of deep learning.</description>
+    </item>
+    <item>
+      <title>The Case for Reusable Software Libraries in SQL</title>
+      <link>https://presence.news/articles/2022-02-17_the-case-for-reusable-software-libraries-in-sql/</link>
+      <guid isPermaLink="false">presence:future:2022-02-17_sql-needs-software-libraries:2022-02-17</guid>
+      <pubDate>Thu, 17 Feb 2022 16:00:07 GMT</pubDate>
+      <description>Fivetran CEO George Fraser discusses the lack of software libraries for SQL, and how their emergence could change the nature of data analysis.</description>
+    </item>
+  </channel>
+</rss>

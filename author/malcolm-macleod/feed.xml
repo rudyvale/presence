@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>Malcolm MacLeod — PRESENCE</title>
+    <link>https://presence.news/author/malcolm-macleod/</link>
+    <description>Articles by Malcolm MacLeod on Presence.</description>
+    <atom:link href="https://presence.news/author/malcolm-macleod/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Using Large-Scale Literature Analysis to Tackle the Replication Crisis</title>
+      <link>https://presence.news/articles/2021-06-15_using-large-scale-literature-analysis-to-tackle-the-replication-crisis/</link>
+      <guid isPermaLink="false">presence:future:2021-06-15_publomics-replication-crisis:2021-06-15</guid>
+      <pubDate>Tue, 15 Jun 2021 00:01:10 GMT</pubDate>
+      <description>One possible solution to the replication crisis is to apply big data, "omics"-like approaches to the scientific literature: aka Publomics.</description>
+    </item>
+  </channel>
+</rss>

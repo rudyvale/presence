@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>Parag Khanna — PRESENCE</title>
+    <link>https://presence.news/author/parag-khanna/</link>
+    <description>Articles by Parag Khanna on Presence.</description>
+    <atom:link href="https://presence.news/author/parag-khanna/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Rethinking the Rules That Govern Global Travel</title>
+      <link>https://presence.news/articles/2021-10-12_rethinking-the-rules-that-govern-global-travel/</link>
+      <guid isPermaLink="false">presence:future:2021-10-12_the-world-needs-a-new-protocol-for-global-travel:2021-10-12</guid>
+      <pubDate>Tue, 12 Oct 2021 16:07:14 GMT</pubDate>
+      <description>Parag Khanna makes the case for a global travel protocol that uses digital identity and blockchain to reduce the barriers to movement.</description>
+    </item>
+  </channel>
+</rss>

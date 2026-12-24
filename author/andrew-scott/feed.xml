@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>Andrew Scott — PRESENCE</title>
+    <link>https://presence.news/author/andrew-scott/</link>
+    <description>Articles by Andrew Scott on Presence.</description>
+    <atom:link href="https://presence.news/author/andrew-scott/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>The Economic Value of an Extra Year in Good Health</title>
+      <link>https://presence.news/articles/2021-09-15_the-economic-value-of-an-extra-year-in-good-health/</link>
+      <guid isPermaLink="false">presence:future:2021-09-15_economic-case-for-curbing-aging:2021-09-15</guid>
+      <pubDate>Wed, 15 Sep 2021 15:00:30 GMT</pubDate>
+      <description>New economic research supports a shift from the pursuit of longevity to a focus on healthspan: more healthy time over the duration of one’s life.</description>
+    </item>
+  </channel>
+</rss>

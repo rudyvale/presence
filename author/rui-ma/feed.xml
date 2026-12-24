@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>Rui Ma — PRESENCE</title>
+    <link>https://presence.news/author/rui-ma/</link>
+    <description>Articles by Rui Ma on Presence.</description>
+    <atom:link href="https://presence.news/author/rui-ma/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Why China’s Tech Companies Keep Reinventing Their Core Products</title>
+      <link>https://presence.news/articles/2021-10-19_why-chinas-tech-companies-keep-reinventing-their-core-products/</link>
+      <guid isPermaLink="false">presence:future:2021-10-19_strategy-behind-china-tech:2021-10-19</guid>
+      <pubDate>Tue, 19 Oct 2021 15:00:19 GMT</pubDate>
+      <description>Taking a page from China's relentless willingness to experiment with core apps.</description>
+    </item>
+  </channel>
+</rss>

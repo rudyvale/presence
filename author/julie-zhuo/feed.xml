@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>Julie Zhuo — PRESENCE</title>
+    <link>https://presence.news/author/julie-zhuo/</link>
+    <description>Articles by Julie Zhuo on Presence.</description>
+    <atom:link href="https://presence.news/author/julie-zhuo/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Developing the Judgment Behind Products People Love</title>
+      <link>https://presence.news/articles/2026-09-09_developing-the-judgment-behind-products-people-love/</link>
+      <guid isPermaLink="false">presence:future:2021-06-15_product-thinking:2021-06-15</guid>
+      <pubDate>Wed, 09 Sep 2026 00:01:47 GMT</pubDate>
+      <description>Product thinking is the skill of knowing what makes a product useful — and loved — by people. As with all skills, it can be nurtured and developed.</description>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>Amber Atherton — PRESENCE</title>
+    <link>https://presence.news/author/amber-atherton/</link>
+    <description>Articles by Amber Atherton on Presence.</description>
+    <atom:link href="https://presence.news/author/amber-atherton/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Two Foundations for Turning a Product’s Audience Into a Community</title>
+      <link>https://presence.news/articles/2022-05-03_two-foundations-for-turning-a-products-audience-into-a-community/</link>
+      <guid isPermaLink="false">presence:future:2022-05-03_to-start-building-a-community-master-these-two-concepts:2022-05-03</guid>
+      <pubDate>Tue, 03 May 2022 16:11:59 GMT</pubDate>
+      <description>Increasingly, building a successful startup involves not only building a product that people can’t get enough of, but also building an engaged, loyal community around that product. Today, most founders are acutely…</description>
+    </item>
+  </channel>
+</rss>

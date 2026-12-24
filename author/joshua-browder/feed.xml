@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>Joshua Browder — PRESENCE</title>
+    <link>https://presence.news/author/joshua-browder/</link>
+    <description>Articles by Joshua Browder on Presence.</description>
+    <atom:link href="https://presence.news/author/joshua-browder/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>How Software Could Reshape Legal Systems</title>
+      <link>https://presence.news/articles/2021-06-15_how-software-could-reshape-legal-systems/</link>
+      <guid isPermaLink="false">presence:future:2021-06-15_law-as-code:2021-06-15</guid>
+      <pubDate>Tue, 15 Jun 2021 00:03:58 GMT</pubDate>
+      <description>With software we can improve transparency, automate tedious processes, and in some cases, even avoid the need for costly lawyers altogether.</description>
+    </item>
+  </channel>
+</rss>

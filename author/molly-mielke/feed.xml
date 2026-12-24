@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>Molly Mielke — PRESENCE</title>
+    <link>https://presence.news/author/molly-mielke/</link>
+    <description>Articles by Molly Mielke on Presence.</description>
+    <atom:link href="https://presence.news/author/molly-mielke/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Making Software People Can Recognize Themselves In</title>
+      <link>https://presence.news/articles/2021-10-08_making-software-people-can-recognize-themselves-in/</link>
+      <guid isPermaLink="false">presence:future:2021-10-08_software-style-over-branding:2021-10-08</guid>
+      <pubDate>Fri, 08 Oct 2021 15:30:37 GMT</pubDate>
+      <description>Modern software’s uniformity has fueled a craving for more interesting, opinionated tools — turning inanimate pixels into something with soul.</description>
+    </item>
+  </channel>
+</rss>

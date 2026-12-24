@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>Mahesh Vellanki — PRESENCE</title>
+    <link>https://presence.news/author/mahesh-vellanki/</link>
+    <description>Articles by Mahesh Vellanki on Presence.</description>
+    <atom:link href="https://presence.news/author/mahesh-vellanki/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Why Custody Is Central to Bringing Web2 Users Into Crypto</title>
+      <link>https://presence.news/articles/2022-02-18_why-custody-is-central-to-bringing-web2-users-into-crypto/</link>
+      <guid isPermaLink="false">presence:future:2022-02-18_missing-link-web2-web3-custody-wallets:2022-02-18</guid>
+      <pubDate>Fri, 18 Feb 2022 08:31:19 GMT</pubDate>
+      <description>Crypto faces a major barrier when it comes to mainstream adoption: The user journey is complicated and not yet built-out, and it’s not at all easy or intuitive for people new to crypto to even do the simplest…</description>
+    </item>
+  </channel>
+</rss>

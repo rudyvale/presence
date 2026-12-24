@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>Jean Yang — PRESENCE</title>
+    <link>https://presence.news/author/jean-yang/</link>
+    <description>Articles by Jean Yang on Presence.</description>
+    <atom:link href="https://presence.news/author/jean-yang/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Developer Tools for the Teams Outside Big Tech</title>
+      <link>https://presence.news/articles/2022-02-16_developer-tools-for-the-teams-outside-big-tech/</link>
+      <guid isPermaLink="false">presence:future:2022-02-16_software-development-building-for-99-developers:2022-02-16</guid>
+      <pubDate>Wed, 16 Feb 2022 16:00:10 GMT</pubDate>
+      <description>Software development is not all clean code and automated processes -- and it never will be. Buyers and vendors both need to realize this.</description>
+    </item>
+    <item>
+      <title>Building Developer Tools for Messy, Evolving Systems</title>
+      <link>https://presence.news/articles/2021-09-08_building-developer-tools-for-messy-evolving-systems/</link>
+      <guid isPermaLink="false">presence:future:2021-09-08_the-case-for-developer-experience:2021-09-08</guid>
+      <pubDate>Wed, 08 Sep 2021 07:57:54 GMT</pubDate>
+      <description>How are developers supposed to manage and coordinate fast-moving, heterogeneous systems including maintenance &amp; operations — and free themselves to build?</description>
+    </item>
+  </channel>
+</rss>

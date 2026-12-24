@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>Jocelynn Pearl — PRESENCE</title>
+    <link>https://presence.news/author/jocelynn-pearl/</link>
+    <description>Articles by Jocelynn Pearl on Presence.</description>
+    <atom:link href="https://presence.news/author/jocelynn-pearl/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Shared Labs and DAOs: Rethinking How Biotech Gets Built</title>
+      <link>https://presence.news/articles/2022-04-21_shared-labs-and-daos-rethinking-how-biotech-gets-built/</link>
+      <guid isPermaLink="false">presence:future:2022-04-21_a-guide-to-decentralized-biotech:2022-04-21</guid>
+      <pubDate>Thu, 21 Apr 2022 00:16:51 GMT</pubDate>
+      <description>Shared lab space, DAO-funded projects, and other signs of big structural change in a traditionally centralized industry.</description>
+    </item>
+  </channel>
+</rss>

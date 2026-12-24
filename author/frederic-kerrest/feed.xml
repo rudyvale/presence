@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>Frederic Kerrest — PRESENCE</title>
+    <link>https://presence.news/author/frederic-kerrest/</link>
+    <description>Articles by Frederic Kerrest on Presence.</description>
+    <atom:link href="https://presence.news/author/frederic-kerrest/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Protecting Your Mental Health as a Startup Founder</title>
+      <link>https://presence.news/articles/2022-04-18_protecting-your-mental-health-as-a-startup-founder/</link>
+      <guid isPermaLink="false">presence:future:2022-04-18_managing-your-mental-health-while-running-a-startup:2022-04-18</guid>
+      <pubDate>Mon, 18 Apr 2022 14:00:09 GMT</pubDate>
+      <description>Okta co-founder Frederic Kerrest explains why all startup founders need to stay mentally, emotionally, and physically fit.</description>
+    </item>
+  </channel>
+</rss>

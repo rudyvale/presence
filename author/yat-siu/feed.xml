@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>Yat Siu — PRESENCE</title>
+    <link>https://presence.news/author/yat-siu/</link>
+    <description>Articles by Yat Siu on Presence.</description>
+    <atom:link href="https://presence.news/author/yat-siu/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Animoca chairman Yat Siu: Ownership economy ‘will be worth trillions’</title>
+      <link>https://presence.news/articles/2023-09-20_yat-siu-ownership-economy-will-be-worth-trillions/</link>
+      <guid isPermaLink="false">presence:future:2023-09-20_yat-siu-ownership-economy-will-be-worth-trillions:2023-09-20</guid>
+      <pubDate>Wed, 20 Sep 2023 14:00:00 GMT</pubDate>
+      <description>Yat Siu, one of the early major advocates of blockchain gaming and digital ownership, says gamers remain at the forefront of blockchain adoption.</description>
+    </item>
+  </channel>
+</rss>

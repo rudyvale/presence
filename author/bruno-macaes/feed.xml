@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>Bruno Macaes — PRESENCE</title>
+    <link>https://presence.news/author/bruno-macaes/</link>
+    <description>Articles by Bruno Macaes on Presence.</description>
+    <atom:link href="https://presence.news/author/bruno-macaes/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>How Technology Changes the Rules of Global Competition</title>
+      <link>https://presence.news/articles/2021-06-15_how-technology-changes-the-rules-of-global-competition/</link>
+      <guid isPermaLink="false">presence:future:2021-06-15_the-world-game:2021-06-15</guid>
+      <pubDate>Tue, 15 Jun 2021 00:01:28 GMT</pubDate>
+      <description>Technology is the set of rules that now governs global shifts. The task for builders and technologists is to discover all possibilities contained therein.</description>
+    </item>
+  </channel>
+</rss>

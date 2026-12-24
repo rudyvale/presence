@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>Daniel Gross — PRESENCE</title>
+    <link>https://presence.news/author/daniel-gross/</link>
+    <description>Articles by Daniel Gross on Presence.</description>
+    <atom:link href="https://presence.news/author/daniel-gross/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Using Talent Scouts to Find People Others Overlook</title>
+      <link>https://presence.news/articles/2022-05-11_using-talent-scouts-to-find-people-others-overlook/</link>
+      <guid isPermaLink="false">presence:future:2022-05-11_how-to-make-talent-scouts-work-for-you:2022-05-11</guid>
+      <pubDate>Wed, 11 May 2022 14:00:44 GMT</pubDate>
+      <description>This excerpt from from Talent, by Tyler Cowen and Daniel Gross, focuses on how scouts can be useful for identifying talented entrepreneurs and employees.</description>
+    </item>
+  </channel>
+</rss>

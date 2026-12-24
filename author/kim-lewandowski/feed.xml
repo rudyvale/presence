@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>Kim Lewandowski — PRESENCE</title>
+    <link>https://presence.news/author/kim-lewandowski/</link>
+    <description>Articles by Kim Lewandowski on Presence.</description>
+    <atom:link href="https://presence.news/author/kim-lewandowski/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Protecting the Dependencies Behind Modern Software</title>
+      <link>https://presence.news/articles/2022-06-09_protecting-the-dependencies-behind-modern-software/</link>
+      <guid isPermaLink="false">presence:future:2022-06-09_securing-the-software-supply-chain:2022-06-09</guid>
+      <pubDate>Thu, 09 Jun 2022 16:30:27 GMT</pubDate>
+      <description>Chainguard's Kim Lewandowski explains why secure software supply chains are all the rage right now, and why open source is a double-edged security sword.</description>
+    </item>
+  </channel>
+</rss>

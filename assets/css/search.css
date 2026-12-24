@@ -78,7 +78,7 @@
   padding: clamp(8px, 1.5vw, 20px) 0 54px;
 }
 
-/* A staff profile is searchable even before its first byline. */
+/* Use the same portrait on the search result and on its linked profile. */
 .archive-pages:has([data-author]) {
   display: block;
 }
@@ -95,7 +95,11 @@
   text-decoration: none;
   overflow-wrap: anywhere;
 }
-.archive-pages [data-author] img {
+.directory-avatar {
+  width: 60px;
+  height: 60px;
+}
+.archive-pages [data-author] .directory-avatar {
   grid-row: 1 / 3;
   clip-path: circle(50%);
 }
@@ -119,7 +123,7 @@
 .archive-pages [data-author]:is(:hover, :focus-visible) strong { color: var(--cyan); }
 @container results (width < 18rem) {
   .archive-pages a[data-author] { grid-template-columns: minmax(0, 1fr) auto; }
-  .archive-pages [data-author] img { grid-row: 1; }
+  .archive-pages [data-author] .directory-avatar { grid-row: 1; }
   .archive-pages [data-author] strong, .archive-pages [data-author] small { grid-column: 1 / -1; grid-row: auto; }
   .archive-pages [data-author]::after { grid-area: 1 / 2; }
 }

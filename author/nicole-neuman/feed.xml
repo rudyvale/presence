@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>Nicole Neuman — PRESENCE</title>
+    <link>https://presence.news/author/nicole-neuman/</link>
+    <description>Articles by Nicole Neuman on Presence.</description>
+    <atom:link href="https://presence.news/author/nicole-neuman/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>What It Takes to Make Machine Learning Work in Biology</title>
+      <link>https://presence.news/articles/2022-10-05_what-it-takes-to-make-machine-learning-work-in-biology/</link>
+      <guid isPermaLink="false">presence:future:2022-10-05_why-applying-machine-learning-to-biology-is-hard-but-worth-it:2022-10-05</guid>
+      <pubDate>Wed, 05 Oct 2022 14:00:13 GMT</pubDate>
+      <description>Computational genomics pioneer Jimmy Lin explains what many machine learning-focused biotech companies and get wrong about hiring, data, and communication.</description>
+    </item>
+    <item>
+      <title>Synthetic Embryos: Scientific Promise and Practical Limits</title>
+      <link>https://presence.news/articles/2022-08-30_synthetic-embryos-scientific-promise-and-practical-limits/</link>
+      <guid isPermaLink="false">presence:future:2022-08-30_what-synthetic-embryos-can-do:2022-08-30</guid>
+      <pubDate>Tue, 30 Aug 2022 14:40:32 GMT</pubDate>
+      <description>Caltech Professor Magda Zernicka-Goetz explains recent progress in building 'synthetic' embryos from stem cells and their applications.</description>
+    </item>
+    <item>
+      <title>Daphne Koller on the Ingredients for Another AlphaFold Breakthrough</title>
+      <link>https://presence.news/articles/2022-06-22_daphne-koller-on-the-ingredients-for-another-alphafold-breakthrough/</link>
+      <guid isPermaLink="false">presence:future:2022-06-22_koller-insitro-drug-discovery-ai-alphafold:2022-06-22</guid>
+      <pubDate>Wed, 22 Jun 2022 20:50:34 GMT</pubDate>
+      <description>AI expert Daphne Koller of insitro identifies what we'll need for future AlphaFold-level successes and explains why some fail the academia-to-biotech transition.</description>
+    </item>
+    <item>
+      <title>Microalgae and the Search for Cleaner Manufacturing</title>
+      <link>https://presence.news/articles/2022-06-10_microalgae-and-the-search-for-cleaner-manufacturing/</link>
+      <guid isPermaLink="false">presence:future:2022-06-10_synbio-algae-carbon-neutral-biomanufacturing:2022-06-10</guid>
+      <pubDate>Fri, 10 Jun 2022 18:52:52 GMT</pubDate>
+      <description>An interview with Provectus Algae CEO Nusqe Spanton about starting a synbio company, using microalgae as a platform, bioprospecting and more.</description>
+    </item>
+  </channel>
+</rss>

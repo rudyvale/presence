@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>Dave Edwards — PRESENCE</title>
+    <link>https://presence.news/author/dave-edwards/</link>
+    <description>Articles by Dave Edwards on Presence.</description>
+    <atom:link href="https://presence.news/author/dave-edwards/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>What Music Can Learn From Gaming’s Creator Ecosystem</title>
+      <link>https://presence.news/articles/2021-10-05_what-music-can-learn-from-gamings-creator-ecosystem/</link>
+      <guid isPermaLink="false">presence:future:2021-10-05_music-copyright-ugc:2021-10-05</guid>
+      <pubDate>Tue, 05 Oct 2021 16:30:16 GMT</pubDate>
+      <description>If the music business can revise its draconian approach to copyright and UGC, it will empower tech startups to do for audio what TikTok did for video.</description>
+    </item>
+  </channel>
+</rss>

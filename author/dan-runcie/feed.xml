@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>Dan Runcie — PRESENCE</title>
+    <link>https://presence.news/author/dan-runcie/</link>
+    <description>Articles by Dan Runcie on Presence.</description>
+    <atom:link href="https://presence.news/author/dan-runcie/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>From Hobbyist to Mogul: What Creators Need at Every Stage</title>
+      <link>https://presence.news/articles/2021-11-10_from-hobbyist-to-mogul-what-creators-need-at-every-stage/</link>
+      <guid isPermaLink="false">presence:future:2021-11-10_creator-economy-levels:2021-11-10</guid>
+      <pubDate>Wed, 10 Nov 2021 15:00:43 GMT</pubDate>
+      <description>Are creator platforms enabling the 99 percent to chase their childhood dreams? Or are they helping the 0.1 percent expand their wealth?</description>
+    </item>
+  </channel>
+</rss>

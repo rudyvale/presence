@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>Zach Caceres — PRESENCE</title>
+    <link>https://presence.news/author/zach-caceres/</link>
+    <description>Articles by Zach Caceres on Presence.</description>
+    <atom:link href="https://presence.news/author/zach-caceres/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Treating Cities Like Platforms: The Case for Better Land-Use Rules</title>
+      <link>https://presence.news/articles/2022-09-13_treating-cities-like-platforms-the-case-for-better-land-use-rules/</link>
+      <guid isPermaLink="false">presence:future:2022-09-13_cities-broken-api:2022-09-13</guid>
+      <pubDate>Tue, 13 Sep 2022 15:00:28 GMT</pubDate>
+      <description>What if we viewed America’s cities as technological systems? Startups need to compete directly with legacy cities to offer better Land Use APIs.</description>
+    </item>
+  </channel>
+</rss>

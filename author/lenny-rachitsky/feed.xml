@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>Lenny Rachitsky — PRESENCE</title>
+    <link>https://presence.news/author/lenny-rachitsky/</link>
+    <description>Articles by Lenny Rachitsky on Presence.</description>
+    <atom:link href="https://presence.news/author/lenny-rachitsky/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Finding the Metric That Guides Your Business</title>
+      <link>https://presence.news/articles/2026-09-09_finding-the-metric-that-guides-your-business/</link>
+      <guid isPermaLink="false">presence:future:2021-06-15_north-star-metrics:2021-06-15</guid>
+      <pubDate>Wed, 09 Sep 2026 00:02:07 GMT</pubDate>
+      <description>How to decide the guiding metrics for every type of business, based on a survey of employees at over 40 of today's most successful growth-stage companies.</description>
+    </item>
+  </channel>
+</rss>

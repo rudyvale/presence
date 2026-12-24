@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>Ben Schecter — PRESENCE</title>
+    <link>https://presence.news/author/ben-schecter/</link>
+    <description>Articles by Ben Schecter on Presence.</description>
+    <atom:link href="https://presence.news/author/ben-schecter/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Earning a Living Through DAOs and Crypto Networks</title>
+      <link>https://presence.news/articles/2021-12-17_earning-a-living-through-daos-and-crypto-networks/</link>
+      <guid isPermaLink="false">presence:future:2021-12-17_the-future-of-work-daos-crypto-networks:2021-12-17</guid>
+      <pubDate>Fri, 17 Dec 2021 16:57:31 GMT</pubDate>
+      <description>In the future, it’s likely that the average person will not work for a company. Instead, people will earn income in non-traditional ways by taking actions such as playing games, learning new skills, creating art, or…</description>
+    </item>
+  </channel>
+</rss>

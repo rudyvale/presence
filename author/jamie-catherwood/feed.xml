@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>Jamie Catherwood — PRESENCE</title>
+    <link>https://presence.news/author/jamie-catherwood/</link>
+    <description>Articles by Jamie Catherwood on Presence.</description>
+    <atom:link href="https://presence.news/author/jamie-catherwood/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Channeling Speculation Toward Productive Investment</title>
+      <link>https://presence.news/articles/2021-06-15_channeling-speculation-toward-productive-investment/</link>
+      <guid isPermaLink="false">presence:future:2021-06-15_speculation-is-necessary-governments-can-help:2021-06-15</guid>
+      <pubDate>Tue, 15 Jun 2021 00:01:51 GMT</pubDate>
+      <description>Instead of trying to eradicate speculative manias, we should channel investors’ innate affinity for speculation into productive ventures.</description>
+    </item>
+  </channel>
+</rss>

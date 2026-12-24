@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>Alex Masmej — PRESENCE</title>
+    <link>https://presence.news/author/alex-masmej/</link>
+    <description>Articles by Alex Masmej on Presence.</description>
+    <atom:link href="https://presence.news/author/alex-masmej/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>How Creator Tokens Could Pave the Way for Community Tokens</title>
+      <link>https://presence.news/articles/2021-06-15_how-creator-tokens-could-pave-the-way-for-community-tokens/</link>
+      <guid isPermaLink="false">presence:future:2021-06-15_creator-tokens-and-community-tokens:2021-06-15</guid>
+      <pubDate>Tue, 15 Jun 2021 00:01:53 GMT</pubDate>
+      <description>Over the past year, social tokens — those issued by creators and communities to access exclusive perks and invest in works — have taken off in the world of crypto and beyond. Celebrity artists and athletes like…</description>
+    </item>
+  </channel>
+</rss>

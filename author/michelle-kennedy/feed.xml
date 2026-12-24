@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>Michelle Kennedy — PRESENCE</title>
+    <link>https://presence.news/author/michelle-kennedy/</link>
+    <description>Articles by Michelle Kennedy on Presence.</description>
+    <atom:link href="https://presence.news/author/michelle-kennedy/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>What Michelle Kennedy Reads to Build and Unwind</title>
+      <link>https://presence.news/articles/2022-06-03_what-michelle-kennedy-reads-to-build-and-unwind/</link>
+      <guid isPermaLink="false">presence:future:2022-06-03_info-diet-peanut-ceo-michelle-kennedy:2022-06-03</guid>
+      <pubDate>Fri, 03 Jun 2022 14:52:59 GMT</pubDate>
+      <description>The London-based entrepreneur gets her daily fix of venture news, reads up on motherhood narratives, and winds down with sleep stories.</description>
+    </item>
+  </channel>
+</rss>

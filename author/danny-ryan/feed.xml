@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>Danny Ryan — PRESENCE</title>
+    <link>https://presence.news/author/danny-ryan/</link>
+    <description>Articles by Danny Ryan on Presence.</description>
+    <atom:link href="https://presence.news/author/danny-ryan/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Ethereum After the Merge: Scaling, Statelessness, and the Road Ahead</title>
+      <link>https://presence.news/articles/2022-07-27_ethereum-after-the-merge-scaling-statelessness-and-the-road-ahead/</link>
+      <guid isPermaLink="false">presence:future:2022-07-27_how-the-merge-will-impact-future-ethereum-upgrades:2022-07-27</guid>
+      <pubDate>Wed, 27 Jul 2022 15:31:48 GMT</pubDate>
+      <description>Danny Ryan details the path forward for scalability, explains the possibility of stateless Ethereum, and shares lessons learned from testing.</description>
+    </item>
+    <item>
+      <title>Danny Ryan on Ethereum’s Transition to Proof of Stake</title>
+      <link>https://presence.news/articles/2022-07-27_danny-ryan-on-ethereums-transition-to-proof-of-stake/</link>
+      <guid isPermaLink="false">presence:future:2022-07-27_what-the-merge-means-for-ethereum-with-danny-ryan:2022-07-27</guid>
+      <pubDate>Wed, 27 Jul 2022 15:16:58 GMT</pubDate>
+      <description>The Ethereum Foundation's Danny Ryan discusses how the Merge will increase security and explains how proof of stake impacts developers.</description>
+    </item>
+  </channel>
+</rss>

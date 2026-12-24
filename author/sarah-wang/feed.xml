@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>Sarah Wang — PRESENCE</title>
+    <link>https://presence.news/author/sarah-wang/</link>
+    <description>Articles by Sarah Wang on Presence.</description>
+    <atom:link href="https://presence.news/author/sarah-wang/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Data50: Mapping the Leading Data Startups of 2022</title>
+      <link>https://presence.news/articles/2022-03-23_data50-mapping-the-leading-data-startups-of-2022/</link>
+      <guid isPermaLink="false">presence:future:2022-03-23_data50:2022-03-23</guid>
+      <pubDate>Wed, 23 Mar 2022 06:00:43 GMT</pubDate>
+      <description>Over a decade after the idea of “big data” was first born, data continues to be one of the most important and furiously growing innovation drivers across both large enterprises and new startups. From providing pulse…</description>
+    </item>
+  </channel>
+</rss>

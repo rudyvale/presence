@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>Elliot Turner — PRESENCE</title>
+    <link>https://presence.news/author/elliot-turner/</link>
+    <description>Articles by Elliot Turner on Presence.</description>
+    <atom:link href="https://presence.news/author/elliot-turner/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>A Startup’s Options for Working With Large AI Models</title>
+      <link>https://presence.news/articles/2022-02-11_a-startups-options-for-working-with-large-ai-models/</link>
+      <guid isPermaLink="false">presence:future:2022-02-11_ai-ml-foundation-models-for-the-rest-of-us:2022-02-11</guid>
+      <pubDate>Fri, 11 Feb 2022 15:00:54 GMT</pubDate>
+      <description>Foundation models and cloud APIs bring opportunities, risks, and limitations for startups that want to innovate in AI and machine learning.</description>
+    </item>
+  </channel>
+</rss>

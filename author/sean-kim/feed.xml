@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>Sean Kim — PRESENCE</title>
+    <link>https://presence.news/author/sean-kim/</link>
+    <description>Articles by Sean Kim on Presence.</description>
+    <atom:link href="https://presence.news/author/sean-kim/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Inside Sean Kim’s Reading, Listening, and Viewing Routine</title>
+      <link>https://presence.news/articles/2022-04-29_inside-sean-kims-reading-listening-and-viewing-routine/</link>
+      <guid isPermaLink="false">presence:future:2022-04-29_info-diet-sean-kim:2022-04-29</guid>
+      <pubDate>Fri, 29 Apr 2022 15:00:02 GMT</pubDate>
+      <description>Info Diet offers a peek into the personally curated feeds and media habits of the people shaping the future. In each installment, a different builder spends two days chronicling everything they read, follow, listen…</description>
+    </item>
+  </channel>
+</rss>

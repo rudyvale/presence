@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>Olivia Moore — PRESENCE</title>
+    <link>https://presence.news/author/olivia-moore/</link>
+    <description>Articles by Olivia Moore on Presence.</description>
+    <atom:link href="https://presence.news/author/olivia-moore/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Inside the 2022 Marketplace 100 Rankings</title>
+      <link>https://presence.news/articles/2022-04-14_inside-the-2022-marketplace-100-rankings/</link>
+      <guid isPermaLink="false">presence:future:2022-04-14_marketplace-100:2022-04-14</guid>
+      <pubDate>Thu, 14 Apr 2022 06:00:36 GMT</pubDate>
+      <description>2022 marks our third year releasing the Marketplace 100, a ranking of the largest consumer-facing marketplace startups and private companies. When we started this series in early 2020 (based on data from 2019), we…</description>
+    </item>
+  </channel>
+</rss>

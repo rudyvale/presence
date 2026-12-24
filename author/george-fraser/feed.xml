@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>George Fraser — PRESENCE</title>
+    <link>https://presence.news/author/george-fraser/</link>
+    <description>Articles by George Fraser on Presence.</description>
+    <atom:link href="https://presence.news/author/george-fraser/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>The Case for Reusable Software Libraries in SQL</title>
+      <link>https://presence.news/articles/2022-02-17_the-case-for-reusable-software-libraries-in-sql/</link>
+      <guid isPermaLink="false">presence:future:2022-02-17_sql-needs-software-libraries:2022-02-17</guid>
+      <pubDate>Thu, 17 Feb 2022 16:00:07 GMT</pubDate>
+      <description>Fivetran CEO George Fraser discusses the lack of software libraries for SQL, and how their emergence could change the nature of data analysis.</description>
+    </item>
+  </channel>
+</rss>

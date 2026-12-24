@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>Mark Porter — PRESENCE</title>
+    <link>https://presence.news/author/mark-porter/</link>
+    <description>Articles by Mark Porter on Presence.</description>
+    <atom:link href="https://presence.news/author/mark-porter/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Mark Porter on Databases, Cloud Partnerships, and On-Prem Demand</title>
+      <link>https://presence.news/articles/2022-05-10_mark-porter-on-databases-cloud-partnerships-and-on-prem-demand/</link>
+      <guid isPermaLink="false">presence:future:2022-05-10_mongodb-cto-cloud-providers-southeast-asia:2022-05-10</guid>
+      <pubDate>Tue, 10 May 2022 14:00:55 GMT</pubDate>
+      <description>MongoDB CTO Mark Porter discusses working with cloud providers as frenemies, and building consumer services for Southeast Asia at Grab.</description>
+    </item>
+  </channel>
+</rss>

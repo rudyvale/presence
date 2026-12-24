@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>Beena Ammanath — PRESENCE</title>
+    <link>https://presence.news/author/beena-ammanath/</link>
+    <description>Articles by Beena Ammanath on Presence.</description>
+    <atom:link href="https://presence.news/author/beena-ammanath/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Seven Ways to Make AI Models Hold Up in Production</title>
+      <link>https://presence.news/articles/2022-05-27_seven-ways-to-make-ai-models-hold-up-in-production/</link>
+      <guid isPermaLink="false">presence:future:2022-05-27_7-techniques-for-building-reliable-ai-models:2022-05-27</guid>
+      <pubDate>Fri, 27 May 2022 14:00:44 GMT</pubDate>
+      <description>As enterprises grow their AI footprints, they must pay attention to data quality and real-world conditions to ensure what works in the lab works in production.</description>
+    </item>
+  </channel>
+</rss>

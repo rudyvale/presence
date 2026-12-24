@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>Carly Ayres — PRESENCE</title>
+    <link>https://presence.news/author/carly-ayres/</link>
+    <description>Articles by Carly Ayres on Presence.</description>
+    <atom:link href="https://presence.news/author/carly-ayres/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>How Design Automation Changes the Designer’s Role</title>
+      <link>https://presence.news/articles/2022-01-11_how-design-automation-changes-the-designers-role/</link>
+      <guid isPermaLink="false">presence:future:2022-01-11_automated-design-apps-design-systems:2022-01-11</guid>
+      <pubDate>Tue, 11 Jan 2022 15:00:20 GMT</pubDate>
+      <description>Popular design software like Figma and Canva force experienced designers to adopt new roles: project manager, systems architect, and user advocate.</description>
+    </item>
+  </channel>
+</rss>

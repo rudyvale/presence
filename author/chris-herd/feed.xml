@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>Chris Herd — PRESENCE</title>
+    <link>https://presence.news/author/chris-herd/</link>
+    <description>Articles by Chris Herd on Presence.</description>
+    <atom:link href="https://presence.news/author/chris-herd/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Why Flexible Startups Have an Edge in Hiring</title>
+      <link>https://presence.news/articles/2022-08-23_why-flexible-startups-have-an-edge-in-hiring/</link>
+      <guid isPermaLink="false">presence:future:2022-08-23_remote-startups-hire-top-talent:2022-08-23</guid>
+      <pubDate>Tue, 23 Aug 2022 14:00:40 GMT</pubDate>
+      <description>Forty percent of workers are considering quitting. Management that opts for empty arguments to force people back in-office will bleed talent to their competition.</description>
+    </item>
+  </channel>
+</rss>

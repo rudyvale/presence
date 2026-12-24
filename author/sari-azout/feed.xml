@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>Sari Azout — PRESENCE</title>
+    <link>https://presence.news/author/sari-azout/</link>
+    <description>Articles by Sari Azout on Presence.</description>
+    <atom:link href="https://presence.news/author/sari-azout/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Why Smaller, Curated Search Engines Deserve a Place</title>
+      <link>https://presence.news/articles/2022-05-02_why-smaller-curated-search-engines-deserve-a-place/</link>
+      <guid isPermaLink="false">presence:future:2022-05-02_the-future-of-search-is-boutique:2022-05-02</guid>
+      <pubDate>Mon, 02 May 2022 14:00:29 GMT</pubDate>
+      <description>The way to improve search is not to mimic Google, but instead to build boutique search engines that index, curate, and organize things in new ways.</description>
+    </item>
+  </channel>
+</rss>

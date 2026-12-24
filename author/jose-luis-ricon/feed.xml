@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>José Luis Ricón — PRESENCE</title>
+    <link>https://presence.news/author/jose-luis-ricon/</link>
+    <description>Articles by José Luis Ricón on Presence.</description>
+    <atom:link href="https://presence.news/author/jose-luis-ricon/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Understanding the Forces Behind California’s Wildfires</title>
+      <link>https://presence.news/articles/2021-09-08_understanding-the-forces-behind-californias-wildfires/</link>
+      <guid isPermaLink="false">presence:future:2021-09-08_why-california-burns-the-facts-behind-the-flames:2021-09-08</guid>
+      <pubDate>Wed, 08 Sep 2021 07:58:30 GMT</pubDate>
+      <description>“There is broad consensus in the scientific community that wildfire behavior is changing across the American West in general, and in California in particular. … All indicators shown—wildfire occurrence, total area…</description>
+    </item>
+  </channel>
+</rss>

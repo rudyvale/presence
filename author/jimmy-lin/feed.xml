@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>Jimmy Lin — PRESENCE</title>
+    <link>https://presence.news/author/jimmy-lin/</link>
+    <description>Articles by Jimmy Lin on Presence.</description>
+    <atom:link href="https://presence.news/author/jimmy-lin/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>What It Takes to Make Machine Learning Work in Biology</title>
+      <link>https://presence.news/articles/2022-10-05_what-it-takes-to-make-machine-learning-work-in-biology/</link>
+      <guid isPermaLink="false">presence:future:2022-10-05_why-applying-machine-learning-to-biology-is-hard-but-worth-it:2022-10-05</guid>
+      <pubDate>Wed, 05 Oct 2022 14:00:13 GMT</pubDate>
+      <description>Computational genomics pioneer Jimmy Lin explains what many machine learning-focused biotech companies and get wrong about hiring, data, and communication.</description>
+    </item>
+  </channel>
+</rss>

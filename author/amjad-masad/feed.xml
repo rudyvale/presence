@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>Amjad Masad — PRESENCE</title>
+    <link>https://presence.news/author/amjad-masad/</link>
+    <description>Articles by Amjad Masad on Presence.</description>
+    <atom:link href="https://presence.news/author/amjad-masad/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Amjad Masad’s Reading Routine at Replit</title>
+      <link>https://presence.news/articles/2022-02-14_amjad-masads-reading-routine-at-replit/</link>
+      <guid isPermaLink="false">presence:future:2022-02-14_what-replit-ceo-amjad-massad-reads:2022-02-14</guid>
+      <pubDate>Mon, 14 Feb 2022 20:21:16 GMT</pubDate>
+      <description>Info Diet offers a peek into the personally curated feeds and media habits of the people shaping the future. In each installment, a different builder spends two days chronicling everything they read, follow, listen…</description>
+    </item>
+  </channel>
+</rss>

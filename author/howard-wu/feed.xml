@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>Howard Wu — PRESENCE</title>
+    <link>https://presence.news/author/howard-wu/</link>
+    <description>Articles by Howard Wu on Presence.</description>
+    <atom:link href="https://presence.news/author/howard-wu/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Rebuilding the Web Around Personal Data Privacy</title>
+      <link>https://presence.news/articles/2021-06-15_rebuilding-the-web-around-personal-data-privacy/</link>
+      <guid isPermaLink="false">presence:future:2021-06-15_a-privacy-layer-for-the-web-can-change-everything:2021-06-15</guid>
+      <pubDate>Tue, 15 Jun 2021 00:01:12 GMT</pubDate>
+      <description>Our private lives have become a public commodity. Today, the business model of the web is to provide free services in exchange for personal data. Web services then sell this data. The user is not given a choice and…</description>
+    </item>
+  </channel>
+</rss>

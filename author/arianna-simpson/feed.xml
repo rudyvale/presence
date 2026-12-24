@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>Arianna Simpson — PRESENCE</title>
+    <link>https://presence.news/author/arianna-simpson/</link>
+    <description>Articles by Arianna Simpson on Presence.</description>
+    <atom:link href="https://presence.news/author/arianna-simpson/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>The Seven Building Blocks of an Open Metaverse</title>
+      <link>https://presence.news/articles/2022-05-06_the-seven-building-blocks-of-an-open-metaverse/</link>
+      <guid isPermaLink="false">presence:future:2022-05-06_7-essential-ingredients-of-a-metaverse:2022-05-06</guid>
+      <pubDate>Fri, 06 May 2022 10:31:15 GMT</pubDate>
+      <description>There has been a lot of buzz about “the metaverse” since its coinage in the ‘90s, but especially during the pandemic (given the surge in online activity), and even more so after Facebook changed its name to Meta. Is…</description>
+    </item>
+  </channel>
+</rss>

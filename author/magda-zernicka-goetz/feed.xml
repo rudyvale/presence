@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>Magda Zernicka-Goetz — PRESENCE</title>
+    <link>https://presence.news/author/magda-zernicka-goetz/</link>
+    <description>Articles by Magda Zernicka-Goetz on Presence.</description>
+    <atom:link href="https://presence.news/author/magda-zernicka-goetz/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Synthetic Embryos: Scientific Promise and Practical Limits</title>
+      <link>https://presence.news/articles/2022-08-30_synthetic-embryos-scientific-promise-and-practical-limits/</link>
+      <guid isPermaLink="false">presence:future:2022-08-30_what-synthetic-embryos-can-do:2022-08-30</guid>
+      <pubDate>Tue, 30 Aug 2022 14:40:32 GMT</pubDate>
+      <description>Caltech Professor Magda Zernicka-Goetz explains recent progress in building 'synthetic' embryos from stem cells and their applications.</description>
+    </item>
+  </channel>
+</rss>

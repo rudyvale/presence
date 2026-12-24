@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>Sam Lambert — PRESENCE</title>
+    <link>https://presence.news/author/sam-lambert/</link>
+    <description>Articles by Sam Lambert on Presence.</description>
+    <atom:link href="https://presence.news/author/sam-lambert/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Sam Lambert on Cloud-Prem Databases and Engineering Leadership</title>
+      <link>https://presence.news/articles/2022-08-02_sam-lambert-on-cloud-prem-databases-and-engineering-leadership/</link>
+      <guid isPermaLink="false">presence:future:2022-08-02_planetscale-cloud-prem-engineering-management:2022-08-02</guid>
+      <pubDate>Tue, 02 Aug 2022 14:00:01 GMT</pubDate>
+      <description>Sam Lambert is CEO of PlanetScale, a MySQL-compatiable serverless database provider. Prior to joining PlanetScale (then as chief product officer), he was VP of engineering at GitHub. In this interview, Lambert…</description>
+    </item>
+  </channel>
+</rss>

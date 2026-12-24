@@ -1066,7 +1066,6 @@
     } else {
       selected.forEach((url) => addRow(list, catalog.get(url)));
     }
-    if (!quoting) spaceSeries(container.children);
     showRead(library);
     empty.hidden = Boolean(list.childElementCount || reading.childElementCount || quoteList.childElementCount);
     if (!empty.hidden) {
@@ -1494,49 +1493,6 @@
   ));
   const editorialStories = publishedStories.filter((story) => story.promotable !== false);
 
-  // A filter can bring two identical section covers together. Keep the original
-  // choice on each card so clearing a filter always restores the same sequence.
-  const sectionArt = new Map();
-  const originalArt = new WeakMap();
-  const rememberArt = (src, alt) => {
-    const section = seriesImage.exec(src)?.[1];
-    if (!section) return null;
-    if (!sectionArt.has(section)) sectionArt.set(section, new Map());
-    const choices = sectionArt.get(section);
-    if (!choices.has(src)) choices.set(src, {src, alt});
-    return choices;
-  };
-  for (const story of stories) rememberArt(story.thumbnail, story.imageAlt);
-  for (const image of document.querySelectorAll('img[src^="/assets/img/series/"][src$="-640.webp"]')) {
-    rememberArt(image.getAttribute("src"), image.alt);
-  }
-  const spaceSeries = (rows) => {
-    let previous;
-    let before;
-    for (const row of rows) {
-      const image = row.querySelector('img[src^="/assets/img/series/"]');
-      if (!image) {
-        previous = before = null;
-        continue;
-      }
-      const src = image.getAttribute("src");
-      const choices = rememberArt(src, image.alt);
-      if (!choices) continue;
-      if (!originalArt.has(image)) originalArt.set(image, choices.get(src));
-      let art = originalArt.get(image);
-      if (art.src === previous && choices.size > 1) {
-        const options = [...choices.values()].filter(item => item.src !== previous);
-        art = options.find(item => item.src !== before) || options[0];
-      }
-      if (src !== art.src) {
-        image.alt = art.alt;
-        image.src = art.src;
-      }
-      before = previous;
-      previous = art.src;
-    }
-  };
-
   const storyImageLink = (story, className) => {
     const link = document.createElement("a");
     link.className = className;
@@ -1641,7 +1597,7 @@
 
   // The static section pages load news.js after this shared script.
   if (document.querySelector("[data-listing]")) {
-    window.PresenceReader = Object.freeze({ makeBookmark, syncSaved, getList, storeList, announce, readStories, showRead, spaceSeries });
+    window.PresenceReader = Object.freeze({ makeBookmark, syncSaved, getList, storeList, announce, readStories, showRead });
     window.PresenceSearch = Object.freeze({
       normalize, normalizeSearch, searchTerms, matchesTerms, keywordHint, suggestedQuery, saveSearchState
     });
@@ -1755,13 +1711,9 @@
     for (const project of matches.slice(0, 4)) {
       const link = appendText(projectResults, "a", "project-hit", "");
       link.href = `/projects/${project.slug}/`;
-      if (project.initials) {
-        appendText(link, "span", "project-mark", project.initials).setAttribute("aria-hidden", "true");
-      } else {
-        const image = appendText(link, "img", "project-mark", "");
-        image.alt = "";
-        image.src = `/assets/img/projects/${project.slug}.svg`;
-      }
+      const image = appendText(link, "img", "project-mark", "");
+      image.alt = "";
+      image.src = "/assets/img/projects/" + project.slug + (project.logo === "webp" ? ".webp" : ".svg");
       const copy = appendText(link, "span", "project-hit__copy", "");
       const label = appendText(copy, "strong", "", project.name);
       if (project.ticker && project.ticker !== project.name) {
@@ -1853,12 +1805,22 @@
   const renderMatchingPages = (terms) => {
     if (!pageResults) return;
     pageResults.replaceChildren();
-    if (terms.length && archiveState.category === "all") {
+    if (terms.length && archiveState.category === "all" && !archiveState.author) {
+      const people = [];
       for (const link of siteLinks) {
-        if (archiveState.author && (!link.profile || normalize(link.label) !== archiveState.author)) continue;
         if (!matchesTerms(link, terms)) continue;
-        if (link.profile) pageResults.append(link.profile.cloneNode(true));
+        if (link.profile) people.push(link);
         else appendText(pageResults, "a", "", link.label).href = link.href;
+      }
+      const query = normalizeSearch(archiveSearch.value);
+      if (query.length > 1) {
+        const rank = ({ searchText }) => {
+          if (searchText === query) return -1;
+          const index = searchText.indexOf(query);
+          return index < 0 ? Infinity : index;
+        };
+        people.sort((a, b) => rank(a) - rank(b));
+        for (const link of people.slice(0, 4)) pageResults.append(link.profile.cloneNode(true));
       }
     }
     pageResults.parentElement.hidden = !pageResults.childElementCount;
@@ -1874,22 +1836,16 @@
     if (!directory) return;
     document.querySelector(".writer-profile")?.remove();
     if (!archiveState.author) return;
-    const bio = [...directory.querySelectorAll("p[data-author]")].find(entry => normalize(entry.dataset.author) === archiveState.author);
+    const bio = [...directory.querySelectorAll("a[data-author]")].find(entry => normalize(entry.dataset.author) === archiveState.author);
     if (!bio) return;
     const panel = document.createElement("section");
     panel.className = "writer-profile";
     const name = bio.dataset.author;
-    const initials = name.split(" ").map(word => word[0]);
-    const mark = name === "Presence Editorial"
-      ? appendText(panel, "img", "writer-mark", "")
-      : appendText(panel, "div", "writer-initials", (initials[0] + (initials.length > 1 ? initials.at(-1) : "")).toUpperCase());
-    if (mark.tagName === "IMG") { mark.src = "/assets/img/presence-logo.webp"; mark.alt = ""; }
-    mark.setAttribute("aria-hidden", "true");
+    panel.append(bio.querySelector(".directory-avatar").cloneNode(true));
     const text = appendText(panel, "div", "", "");
-    appendText(text, "h2", "", name);
-    appendText(text, "p", "", name === "Presence Editorial"
-      ? "Reporting on crypto markets, policy and the technology behind digital assets."
-      : bio.textContent);
+    const heading = appendText(text, "h2", "", "");
+    appendText(heading, "a", "", name).href = bio.href;
+    appendText(text, "p", "", bio.dataset.bio);
     archiveStatus.before(panel);
   };
 
@@ -1919,7 +1875,6 @@
     const rows = visible.slice(previousCount).map(makeArchiveRow);
     if (append) archiveRoot.append(...rows);
     else archiveRoot.replaceChildren(...rows);
-    spaceSeries(archiveRoot.children);
     showRead(archiveRoot);
     if (focusNew) rows[0]?.querySelector("h3 a")?.focus();
     archiveMore.hidden = visible.length >= filtered.length;

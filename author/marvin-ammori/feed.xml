@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>Marvin Ammori — PRESENCE</title>
+    <link>https://presence.news/author/marvin-ammori/</link>
+    <description>Articles by Marvin Ammori on Presence.</description>
+    <atom:link href="https://presence.news/author/marvin-ammori/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Understanding the Building Blocks of Decentralized Finance</title>
+      <link>https://presence.news/articles/2021-06-15_understanding-the-building-blocks-of-decentralized-finance/</link>
+      <guid isPermaLink="false">presence:future:2021-06-15_what-is-decentralized-finance:2021-06-15</guid>
+      <pubDate>Tue, 15 Jun 2021 00:04:13 GMT</pubDate>
+      <description>There’s been a lot of hype, buzz, skepticism, confusion, and excitement around decentralized finance aka “DeFi,” the ecosystem of blockchain-enabled products and services that replace traditional financial…</description>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>Vassilis Tziokas — PRESENCE</title>
+    <link>https://presence.news/author/vassilis-tziokas/</link>
+    <description>Articles by Vassilis Tziokas on Presence.</description>
+    <atom:link href="https://presence.news/author/vassilis-tziokas/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>The People, Processes, and Tools Behind Effective Sales Teams</title>
+      <link>https://presence.news/articles/2022-07-12_the-people-processes-and-tools-behind-effective-sales-teams/</link>
+      <guid isPermaLink="false">presence:future:2022-07-12_sales-enablement-the-underrated-cog-of-enterprise-commercial-engines:2022-07-12</guid>
+      <pubDate>Tue, 12 Jul 2022 14:00:12 GMT</pubDate>
+      <description>Sales enablement — the use of people, processes, and tech to improve sales productivity — is key for a well-oiled, agile, and high-performing sales machine.</description>
+    </item>
+  </channel>
+</rss>

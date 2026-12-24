@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>Amelia Salyers — PRESENCE</title>
+    <link>https://presence.news/author/amelia-salyers/</link>
+    <description>Articles by Amelia Salyers on Presence.</description>
+    <atom:link href="https://presence.news/author/amelia-salyers/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>a16z Seeks a New Host for Its Flagship Podcast</title>
+      <link>https://presence.news/articles/2022-02-23_a16z-seeks-a-new-host-for-its-flagship-podcast/</link>
+      <guid isPermaLink="false">presence:future:2022-02-23_announcing-search-new-host-the-a16z-podcast:2022-02-23</guid>
+      <pubDate>Wed, 23 Feb 2022 18:37:25 GMT</pubDate>
+      <description>The long-running a16z Podcast is looking for a new host to lead the flagship show of the a16z podcast network into its next phase of growth.</description>
+    </item>
+  </channel>
+</rss>

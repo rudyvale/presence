@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>Jeff Decker — PRESENCE</title>
+    <link>https://presence.news/author/jeff-decker/</link>
+    <description>Articles by Jeff Decker on Presence.</description>
+    <atom:link href="https://presence.news/author/jeff-decker/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>How Defense Startups Can Build a Working Relationship With the Pentagon</title>
+      <link>https://presence.news/articles/2022-06-03_how-defense-startups-can-build-a-working-relationship-with-the-pentagon/</link>
+      <guid isPermaLink="false">presence:future:2022-06-03_the-iron-man-model-startups-military:2022-06-03</guid>
+      <pubDate>Fri, 03 Jun 2022 14:00:59 GMT</pubDate>
+      <description>In order to create Iron Man-like innovations, defense tech startups must optimally engage the Pentagon instead of treating it as just another customer.</description>
+    </item>
+  </channel>
+</rss>

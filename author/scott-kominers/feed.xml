@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>Scott Kominers — PRESENCE</title>
+    <link>https://presence.news/author/scott-kominers/</link>
+    <description>Articles by Scott Kominers on Presence.</description>
+    <atom:link href="https://presence.news/author/scott-kominers/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Making Online Reputation Portable With Decentralized Identity</title>
+      <link>https://presence.news/articles/2021-11-18_making-online-reputation-portable-with-decentralized-identity/</link>
+      <guid isPermaLink="false">presence:future:2021-11-18_decentralized-identity-on-chain-reputation:2021-11-18</guid>
+      <pubDate>Thu, 18 Nov 2021 15:00:22 GMT</pubDate>
+      <description>This is the second installment of a two-part series on reputation systems in web3. Read part one here. Web3 is based on the premise that each internet user will have a unique internet identifier, like an email…</description>
+    </item>
+    <item>
+      <title>Designing Reputation Systems That Reward Useful Contributions</title>
+      <link>https://presence.news/articles/2021-09-30_designing-reputation-systems-that-reward-useful-contributions/</link>
+      <guid isPermaLink="false">presence:future:2021-09-30_reputation-based-systems:2021-09-30</guid>
+      <pubDate>Thu, 30 Sep 2021 15:00:22 GMT</pubDate>
+      <description>Reputation systems present an opportunity for platforms to recognize—and thus incentivize—participants’ high-quality contributions, including content creation, moderation, community building, and gameplay. This is…</description>
+    </item>
+  </channel>
+</rss>

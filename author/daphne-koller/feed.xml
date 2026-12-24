@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>Daphne Koller — PRESENCE</title>
+    <link>https://presence.news/author/daphne-koller/</link>
+    <description>Articles by Daphne Koller on Presence.</description>
+    <atom:link href="https://presence.news/author/daphne-koller/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Daphne Koller on the Ingredients for Another AlphaFold Breakthrough</title>
+      <link>https://presence.news/articles/2022-06-22_daphne-koller-on-the-ingredients-for-another-alphafold-breakthrough/</link>
+      <guid isPermaLink="false">presence:future:2022-06-22_koller-insitro-drug-discovery-ai-alphafold:2022-06-22</guid>
+      <pubDate>Wed, 22 Jun 2022 20:50:34 GMT</pubDate>
+      <description>AI expert Daphne Koller of insitro identifies what we'll need for future AlphaFold-level successes and explains why some fail the academia-to-biotech transition.</description>
+    </item>
+  </channel>
+</rss>

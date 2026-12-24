@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>Dirk Hoerig — PRESENCE</title>
+    <link>https://presence.news/author/dirk-hoerig/</link>
+    <description>Articles by Dirk Hoerig on Presence.</description>
+    <atom:link href="https://presence.news/author/dirk-hoerig/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Commerce Beyond the Storefront: The Headless Approach</title>
+      <link>https://presence.news/articles/2022-08-11_commerce-beyond-the-storefront-the-headless-approach/</link>
+      <guid isPermaLink="false">presence:future:2022-08-11_headless-commerce-change-how-we-buy:2022-08-11</guid>
+      <pubDate>Thu, 11 Aug 2022 14:00:44 GMT</pubDate>
+      <description>Commercetools CEO Dirk Hoerig explains headless commerce and microservices, and why we'll see innovation in AR, in-car, and B2B commerce.</description>
+    </item>
+  </channel>
+</rss>

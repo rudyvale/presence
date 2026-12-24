@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>Justine Moore — PRESENCE</title>
+    <link>https://presence.news/author/justine-moore/</link>
+    <description>Articles by Justine Moore on Presence.</description>
+    <atom:link href="https://presence.news/author/justine-moore/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>How Marketplace Operators Decide When and Where to Expand</title>
+      <link>https://presence.news/articles/2022-07-18_how-marketplace-operators-decide-when-and-where-to-expand/</link>
+      <guid isPermaLink="false">presence:future:2022-07-18_when-where-how-to-expand-marketplace-businesses:2022-07-18</guid>
+      <pubDate>Mon, 18 Jul 2022 15:00:28 GMT</pubDate>
+      <description>Takeaways from 30 successful marketplaces—including Uber, Airbnb, Tinder, and Instacart—on when, where, and how to grow.</description>
+    </item>
+  </channel>
+</rss>

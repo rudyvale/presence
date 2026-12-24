@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>Patrick Woods — PRESENCE</title>
+    <link>https://presence.news/author/patrick-woods/</link>
+    <description>Articles by Patrick Woods on Presence.</description>
+    <atom:link href="https://presence.news/author/patrick-woods/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Creating Customer Value Through Community Building</title>
+      <link>https://presence.news/articles/2022-04-12_creating-customer-value-through-community-building/</link>
+      <guid isPermaLink="false">presence:future:2022-04-12_drive-business-growth-by-fostering-community-gtc:2022-04-12</guid>
+      <pubDate>Tue, 12 Apr 2022 14:00:00 GMT</pubDate>
+      <description>We know how to capture value via go-to-market campaigns. Here's how to create value for users via go-to-community (GTC) efforts.</description>
+    </item>
+    <item>
+      <title>Why Building a Community Requires More Than Marketing</title>
+      <link>https://presence.news/articles/2021-06-15_why-building-a-community-requires-more-than-marketing/</link>
+      <guid isPermaLink="false">presence:future:2021-06-15_community-e2-89-a0-marketing-why-we-need-go-to-community-not-just-go-to-market:2021-06-15</guid>
+      <pubDate>Tue, 15 Jun 2021 00:01:44 GMT</pubDate>
+      <description>Community is the “new” moat (or so some have said), and it’s true: Having a community helps protect against competitor companies or products entering your territory. Whether that community is a group of power users…</description>
+    </item>
+  </channel>
+</rss>

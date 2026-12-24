@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>Jacob Westphal — PRESENCE</title>
+    <link>https://presence.news/author/jacob-westphal/</link>
+    <description>Articles by Jacob Westphal on Presence.</description>
+    <atom:link href="https://presence.news/author/jacob-westphal/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Building a College Ambassador Program for Your Startup</title>
+      <link>https://presence.news/articles/2026-04-12_building-a-college-ambassador-program-for-your-startup/</link>
+      <guid isPermaLink="false">presence:future:2022-05-18_college-ambassador-program-how-to-for-startups:2022-05-18</guid>
+      <pubDate>Sun, 12 Apr 2026 15:00:49 GMT</pubDate>
+      <description>This 101 guide on college ambassador programs for consumer startup covers the what, why, and when, how to get started, incentive structures, metrics, and more.</description>
+    </item>
+  </channel>
+</rss>

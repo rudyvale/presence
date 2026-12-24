@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>Jeremiah Lowin — PRESENCE</title>
+    <link>https://presence.news/author/jeremiah-lowin/</link>
+    <description>Articles by Jeremiah Lowin on Presence.</description>
+    <atom:link href="https://presence.news/author/jeremiah-lowin/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>The Engineering Work That Keeps Small Failures Small</title>
+      <link>https://presence.news/articles/2022-05-19_the-engineering-work-that-keeps-small-failures-small/</link>
+      <guid isPermaLink="false">presence:future:2022-05-19_negative-engineering-and-the-art-of-failing-successfully:2022-05-19</guid>
+      <pubDate>Thu, 19 May 2022 14:00:47 GMT</pubDate>
+      <description>Negative engineering is the time-consuming and sometimes frustrating work that engineers do to ensure small bugs don't take down systems.</description>
+    </item>
+  </channel>
+</rss>

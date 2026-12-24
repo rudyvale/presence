@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>Betül Kaçar — PRESENCE</title>
+    <link>https://presence.news/author/betul-kacar/</link>
+    <description>Articles by Betül Kaçar on Presence.</description>
+    <atom:link href="https://presence.news/author/betul-kacar/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>What Extinct Life Can Teach Us About Solving New Problems</title>
+      <link>https://presence.news/articles/2021-06-16_what-extinct-life-can-teach-us-about-solving-new-problems/</link>
+      <guid isPermaLink="false">presence:future:2021-06-16_extinction-mining-ancient-innovation-future-solutions:2021-06-16</guid>
+      <pubDate>Wed, 16 Jun 2021 00:00:19 GMT</pubDate>
+      <description>It's easy to think extinction equals failure, but in fact, past life may encode the solutions to our most pressing future problems.</description>
+    </item>
+  </channel>
+</rss>

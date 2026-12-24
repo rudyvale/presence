@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>Anu Hariharan — PRESENCE</title>
+    <link>https://presence.news/author/anu-hariharan/</link>
+    <description>Articles by Anu Hariharan on Presence.</description>
+    <atom:link href="https://presence.news/author/anu-hariharan/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Understanding Network Effects, Platforms, and Marketplaces</title>
+      <link>https://presence.news/articles/2016-03-07_understanding-network-effects-platforms-and-marketplaces/</link>
+      <guid isPermaLink="false">presence:future:2016-03-07_all-about-network-effects:2016-03-07</guid>
+      <pubDate>Mon, 07 Mar 2016 17:00:04 GMT</pubDate>
+      <description>What is a network effect? How do we untangle the nuances of ‘network effects’ with ‘marketplaces’ and ‘platforms’? What’s the difference between network effects, virality, supply-side economies of scale?</description>
+    </item>
+  </channel>
+</rss>

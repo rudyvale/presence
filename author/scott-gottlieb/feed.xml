@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>Scott Gottlieb — PRESENCE</title>
+    <link>https://presence.news/author/scott-gottlieb/</link>
+    <description>Articles by Scott Gottlieb on Presence.</description>
+    <atom:link href="https://presence.news/author/scott-gottlieb/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Scott Gottlieb on Laboratory Risks and the U.S. Response</title>
+      <link>https://presence.news/articles/2021-09-21_scott-gottlieb-on-laboratory-risks-and-the-u-s-response/</link>
+      <guid isPermaLink="false">presence:future:2021-09-21_global-labs-pose-major-threat-heres-what-u-s-should-do:2021-09-21</guid>
+      <pubDate>Tue, 21 Sep 2021 15:48:50 GMT</pubDate>
+      <description>Scott Gottlieb argues for stronger oversight of high-risk laboratories and closer cooperation between public health and intelligence agencies to prepare for future pandemics.</description>
+    </item>
+  </channel>
+</rss>

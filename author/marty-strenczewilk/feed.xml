@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>Marty Strenczewilk — PRESENCE</title>
+    <link>https://presence.news/author/marty-strenczewilk/</link>
+    <description>Articles by Marty Strenczewilk on Presence.</description>
+    <atom:link href="https://presence.news/author/marty-strenczewilk/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Why Esports Needs Its Own Business Model</title>
+      <link>https://presence.news/articles/2021-09-08_why-esports-needs-its-own-business-model/</link>
+      <guid isPermaLink="false">presence:future:2021-09-08_esports-business-models:2021-09-08</guid>
+      <pubDate>Wed, 08 Sep 2021 07:56:52 GMT</pubDate>
+      <description>Esports are pioneering the future of sports engagement. But to succeed, they need to stop chasing the NBA and NFL.</description>
+    </item>
+  </channel>
+</rss>

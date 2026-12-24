@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>Leidy Klotz — PRESENCE</title>
+    <link>https://presence.news/author/leidy-klotz/</link>
+    <description>Articles by Leidy Klotz on Presence.</description>
+    <atom:link href="https://presence.news/author/leidy-klotz/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Solving Problems by Taking Things Away</title>
+      <link>https://presence.news/articles/2021-06-15_solving-problems-by-taking-things-away/</link>
+      <guid isPermaLink="false">presence:future:2021-06-15_the-untapped-potential-of-subtraction:2021-06-15</guid>
+      <pubDate>Tue, 15 Jun 2021 00:01:04 GMT</pubDate>
+      <description>To harness the untapped power of subtraction in the future, we need to understand why we haven’t embraced it in the past.</description>
+    </item>
+  </channel>
+</rss>

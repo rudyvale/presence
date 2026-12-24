@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>Nuzayra Haque-Shah — PRESENCE</title>
+    <link>https://presence.news/author/nuzayra-haque-shah/</link>
+    <description>Articles by Nuzayra Haque-Shah on Presence.</description>
+    <atom:link href="https://presence.news/author/nuzayra-haque-shah/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>CC0 or Commercial Rights: The Choice Facing NFT Communities</title>
+      <link>https://presence.news/articles/2022-08-26_cc0-or-commercial-rights-the-choice-facing-nft-communities/</link>
+      <guid isPermaLink="false">presence:future:2022-08-26_thinking-through-cc0-and-ip-for-nfts:2022-08-26</guid>
+      <pubDate>Fri, 26 Aug 2022 15:00:11 GMT</pubDate>
+      <description>A Slack chat to talk about CC0, commercial rights for NFTs, and the future of intellectual property in web3.</description>
+    </item>
+  </channel>
+</rss>

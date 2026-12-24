@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>Lauren Murrow — PRESENCE</title>
+    <link>https://presence.news/author/lauren-murrow/</link>
+    <description>Articles by Lauren Murrow on Presence.</description>
+    <atom:link href="https://presence.news/author/lauren-murrow/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Jason Fried on Small Teams, Short Cycles, and Building to Last</title>
+      <link>https://presence.news/articles/2022-08-29_jason-fried-on-small-teams-short-cycles-and-building-to-last/</link>
+      <guid isPermaLink="false">presence:future:2022-08-29_jason-fried-basecamp-hey-interview:2022-08-29</guid>
+      <pubDate>Mon, 29 Aug 2022 15:00:53 GMT</pubDate>
+      <description>The Basecamp and HEY cofounder discusses the power of short-term thinking, his framework for startup longevity, and the key thing he looks for when hiring remote.</description>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>Frederic Lalonde — PRESENCE</title>
+    <link>https://presence.news/author/frederic-lalonde/</link>
+    <description>Articles by Frederic Lalonde on Presence.</description>
+    <atom:link href="https://presence.news/author/frederic-lalonde/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Fred Lalonde on Hopper’s Expansion Beyond Travel Booking</title>
+      <link>https://presence.news/articles/2022-05-16_fred-lalonde-on-hoppers-expansion-beyond-travel-booking/</link>
+      <guid isPermaLink="false">presence:future:2022-05-16_hoppers-big-bet-all-travelers-worry-but-not-about-the-same-thing:2022-05-16</guid>
+      <pubDate>Mon, 16 May 2022 15:33:34 GMT</pubDate>
+      <description>A Q&amp;A with Fred Lalonde on building for Gen Z, the gamification of travel, and more.</description>
+    </item>
+  </channel>
+</rss>

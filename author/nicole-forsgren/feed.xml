@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>Nicole Forsgren — PRESENCE</title>
+    <link>https://presence.news/author/nicole-forsgren/</link>
+    <description>Articles by Nicole Forsgren on Presence.</description>
+    <atom:link href="https://presence.news/author/nicole-forsgren/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Measuring Productivity by Outcomes Instead of Activity</title>
+      <link>https://presence.news/articles/2021-06-15_measuring-productivity-by-outcomes-instead-of-activity/</link>
+      <guid isPermaLink="false">presence:future:2021-06-15_on-workplace-productivity:2021-06-15</guid>
+      <pubDate>Tue, 15 Jun 2021 00:07:32 GMT</pubDate>
+      <description>What does it mean to be productive? At the beginning of the pandemic, when many workers went remote, some managers were tempted to start counting things — whether hours, objects, or other things. But they’re about…</description>
+    </item>
+  </channel>
+</rss>
