@@ -26,13 +26,13 @@
   font-size: clamp(1.05rem, 2vw, 1.35rem);
   line-height: 1.5;
 }
-.newsletter-signup p, .newsletter-rss {
+.newsletter-signup p {
   margin: 12px 0 0;
   color: var(--muted);
   font-size: .88rem;
   line-height: 1.55;
 }
-.newsletter-signup a:not(.btn), .newsletter-rss a {
+.newsletter-signup a:not(.btn) {
   text-decoration: underline;
   text-underline-offset: .16em;
 }
@@ -131,7 +131,6 @@
   line-height: 1.5;
   color: var(--muted);
 }
-.newsletter-rss { margin-top: 24px; }
 @container newsletter (width < 46rem) {
   .newsletter-masthead { grid-template-columns: minmax(0, 1fr); gap: 28px; }
   .newsletter-intro h1 {

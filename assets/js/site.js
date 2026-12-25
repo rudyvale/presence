@@ -435,9 +435,9 @@
     });
   };
 
-  const stories = Array.isArray(window.PRESENCE_NEWS)
-    ? window.PRESENCE_NEWS.map(safeStory).filter(Boolean)
-    : [];
+  const frontStories = document.getElementById("front-stories");
+  const initialStories = frontStories ? JSON.parse(frontStories.content.textContent) : window.PRESENCE_NEWS;
+  const stories = Array.isArray(initialStories) ? initialStories.map(safeStory).filter(Boolean) : [];
 
   const normalize = (value) => String(value || "").toLowerCase().normalize("NFD")
     .replace(/\p{M}/gu, "").replace(/['’]/g, "").replace(/[^\p{L}\p{N}]+/gu, " ").trim();
@@ -1563,7 +1563,7 @@
     ticker.closest(".story-ticker")?.classList.add("is-ready");
   }
 
-  const { normalizeSearch, storySearchText, searchTerms, matchesTerm, matchesTerms } = window.PresenceTerms || {};
+  const { normalizeSearch, storySearchText, searchTerms, matchesTerm, matchesTerms, textLookup } = window.PresenceTerms || {};
   const keywordHint = (terms) => terms.length === 1 && !/[\p{L}\p{N}]/u.test(terms[0])
     ? "Enter a word or number to search. " : "";
 
@@ -1618,6 +1618,13 @@
 
   if (!archiveSearch || !archiveStatus || !archiveControls || !archiveMore) return;
 
+  const { readerCatalog, articleText } = document.querySelector("[data-reader-catalog]")?.dataset || {};
+  const initialTotal = Number(frontStories?.dataset.count) || 0;
+  let catalogReady = !readerCatalog;
+  let catalogLoading = false;
+  let catalogError = false;
+  let focusAfterLoad = false;
+
   const normalizeArchiveHash = () => {
     if (window.location.hash !== "#future-archive") return;
     const section = document.getElementById("search");
@@ -1640,7 +1647,7 @@
     archiveState.category = archiveCategories.has(category) ? category : "all";
     const visible = Number(params.get("count"));
     archiveState.visible = Number.isSafeInteger(visible) && visible >= 24
-      ? Math.min(visible, Math.max(24, archiveState.items.length))
+      ? Math.min(visible, Math.max(24, initialTotal, archiveState.items.length))
       : 24;
   };
 
@@ -1726,59 +1733,107 @@
     projectResults.parentElement.hidden = !projectResults.childElementCount;
   };
 
-  // Keep the text of archived articles off the initial page load.
-  const articleTextUrl = document.querySelector("script[data-article-text]")?.dataset.articleText;
-  const fullText = new Map();
-  let textRequested = false;
+  // A slow secondary search must never replace a focused result or change
+  // its rank. Only append matches that did not match the catalog itself.
+  let lookupText = null;
+  let textTimer = 0;
   let loadingText = false;
+  let textError = false;
   const searchArticleText = (terms, matches, key) =>
-    terms.length > 0 && !archiveState.author && !matches.some(project => project.keys.includes(key));
-  const loadArticleText = async () => {
-    if (!articleTextUrl || textRequested) return;
-    textRequested = true;
-    loadingText = true;
-    archiveRoot.setAttribute("aria-busy", "true");
+    articleText && !archiveState.author && terms.some(term => /[\p{L}\p{N}]/u.test(term)) &&
+    (terms.length > 1 || [...terms[0]].length > 1) && !matches.some(project => project.keys.includes(key));
+  const readIndex = async (url) => {
+    const controller = new AbortController();
+    const timeout = setTimeout(() => controller.abort(), 30000);
     try {
-      const response = await fetch(articleTextUrl);
-      if (!response.ok) throw new Error("Article index unavailable");
-      const texts = await response.json();
-      for (const item of archiveState.items) {
-        const body = texts[item.localUrl];
-        if (typeof body === "string" && body) {
-          fullText.set(item.localUrl, {searchText: item.searchText + " " + normalizeSearch(body)});
-        }
-      }
-    } catch {
-      // Keep local metadata searchable while offline.
-      window.addEventListener("online", () => {
-        textRequested = false;
-        const key = projectKey(archiveSearch.value);
-        if (searchArticleText(searchTerms(archiveSearch.value), findProjects(key), key)) loadArticleText();
-      }, { once: true });
+      const response = await fetch(url, { signal: controller.signal });
+      if (!response.ok) throw new Error("Archive unavailable");
+      return await response.json();
     } finally {
-      loadingText = false;
-      archiveRoot.removeAttribute("aria-busy");
+      clearTimeout(timeout);
     }
-    const key = projectKey(archiveSearch.value);
-    if (searchArticleText(searchTerms(archiveSearch.value), findProjects(key), key)) renderArchive();
   };
 
-  const filteredArchiveItems = (terms, matches, key) => {
+  const loadCatalog = async () => {
+    if (catalogLoading || catalogReady || catalogError) return;
+    catalogLoading = true;
+    try {
+      const data = await readIndex(readerCatalog);
+      if (!Array.isArray(data) || !data.length) throw new Error("Empty archive");
+      const entries = [];
+      let start = performance.now();
+      for (const row of data) {
+        const story = safeStory(row);
+        if (!story) throw new Error("Invalid archive");
+        registerPaths(story.url, story.previousUrls);
+        entries.push(archiveItem(story));
+        // Mobile readers must be able to type, clear or navigate while the
+        // catalog is being prepared. Only expose the finished array.
+        if (performance.now() - start > 10) {
+          if (window.scheduler?.yield) await window.scheduler.yield();
+          else await new Promise(resolve => setTimeout(resolve, 0));
+          start = performance.now();
+        }
+      }
+      archiveState.items = entries;
+      catalogReady = true;
+    } catch {
+      catalogError = true;
+    } finally {
+      catalogLoading = false;
+    }
+    const focusNew = focusAfterLoad && document.activeElement === archiveMore;
+    focusAfterLoad = false;
+    renderArchive({ append: true, focusNew });
+  };
+
+  const loadArticleText = async () => {
+    textTimer = 0;
+    loadingText = true;
+    try {
+      const index = await readIndex(articleText);
+      if (!Array.isArray(index.urls) || !Array.isArray(index.terms)) throw new Error("Invalid index");
+      lookupText = textLookup(index);
+    } catch {
+      textError = true;
+    } finally {
+      loadingText = false;
+    }
+    renderArchive({ append: true });
+  };
+
+  const retrySearch = () => {
+    if (!catalogError && !textError) return;
+    textError = catalogError = false;
+    renderArchive({ append: true });
+  };
+  window.addEventListener("online", retrySearch);
+
+  const filteredArchiveItems = (terms, matches, key, searchBody) => {
     const category = archiveState.category;
     const exactProjects = matches.filter(project => project.keys.includes(key));
     const projectSlugs = new Set(exactProjects.map(project => project.slug));
     const isTicker = exactProjects.some(project => projectKey(project.ticker) === key);
-    const searchBody = searchArticleText(terms, matches, key);
-    if (searchBody) loadArticleText();
-    return archiveState.items.filter((item) => {
-      const matchesCategory = category === "all" || item.category === category;
-      if (!terms.length && category === "all" && !archiveState.author && inEdition.has(item.localUrl)) return false;
-      if (archiveState.author) return matchesCategory && (byAuthor(item.authors, archiveState.author) ||
-        normalize(item.editor) === archiveState.author);
-      // Short tickers must not pick up substrings (HYPE in Hypergraph, for example).
-      return matchesCategory && (item.projects.some(slug => projectSlugs.has(slug)) ||
-        (!isTicker && matchesTerms(searchBody && fullText.get(item.localUrl) || item, terms)));
-    });
+    const direct = [], related = [], body = [];
+    for (const item of archiveState.items) {
+      if (category !== "all" && item.category !== category) continue;
+      if (archiveState.author) {
+        if (byAuthor(item.authors, archiveState.author) || normalize(item.editor) === archiveState.author) direct.push(item);
+      } else if (!terms.length) {
+        if (category !== "all" || !inEdition.has(item.localUrl)) direct.push(item);
+      } else if (item.projects.some(slug => projectSlugs.has(slug))) {
+        direct.push(item);
+      } else if (!isTicker) {
+        // Short tickers must not pick up substrings (HYPE in Hypergraph, for example).
+        if (matchesTerms(item, terms)) {
+          (terms.every(term => matchesTerm(item.headline, term)) ? direct : related).push(item);
+        } else if (searchBody && lookupText && terms.every(term =>
+          matchesTerm(item.searchText, term) || lookupText(term).has(item.localUrl))) {
+          body.push(item);
+        }
+      }
+    }
+    return direct.concat(related, body);
   };
 
   const pageResults = document.querySelector("[data-search-pages]");
@@ -1797,9 +1852,7 @@
     siteLinks.push(
       { label: "Our team", href: "/about/#team", searchText: "our team authors" },
       { label: "Topics", href: "/topics/", searchText: "topics" },
-      { label: "Advertise with us", href: "/contact/?reason=advertising#contact-form", searchText: "advertise advertising" },
-      { label: "RSS feed", href: "/feed.xml", searchText: "rss feed" },
-      { label: "Daily digest RSS", href: "/newsletter/feed.xml", searchText: "daily digest rss" }
+      { label: "Advertise with us", href: "/contact/?reason=advertising#contact-form", searchText: "advertise advertising" }
     );
   }
   const renderMatchingPages = (terms) => {
@@ -1853,11 +1906,20 @@
     const terms = searchTerms(archiveSearch.value);
     const key = projectKey(archiveSearch.value);
     const projectMatches = findProjects(key);
-    if (!append) renderProjects(archiveState.category === "all" ? projectMatches : []);
-    if (!append) renderAuthor();
+    if (!append) {
+      clearTimeout(textTimer);
+      textTimer = 0;
+      focusAfterLoad = false;
+      catalogError = textError = false;
+      renderProjects(archiveState.category === "all" ? projectMatches : []);
+      renderMatchingPages(terms);
+      renderAuthor();
+    }
     if (clearSearch) clearSearch.hidden = !archiveSearch.value;
-    renderMatchingPages(terms);
     archiveStatus.hidden = false;
+    archiveRoot.removeAttribute("aria-busy");
+    archiveMore.removeAttribute("aria-disabled");
+    archiveMore.textContent = "Show more";
     if (suggestions) {
       suggestions.hidden = terms.length > 0 || archiveState.category !== "all";
       archiveRoot.hidden = !suggestions.hidden;
@@ -1869,40 +1931,70 @@
         return;
       }
     }
-    const filtered = filteredArchiveItems(terms, projectMatches, key);
-    const visible = filtered.slice(0, archiveState.visible);
+    const browse = !terms.length && !archiveState.author && archiveState.category === "all";
+    const available = archiveState.items.length - inEdition.size;
+    const needCatalog = !catalogReady && (!browse || archiveState.visible > available);
+    if (needCatalog) {
+      if (focusNew) focusAfterLoad = true;
+      loadCatalog();
+    }
+    const searchBody = searchArticleText(terms, projectMatches, key);
+    if (searchBody && !textTimer && !loadingText && !lookupText && !textError && !catalogError) {
+      textTimer = setTimeout(loadArticleText, 320);
+    }
+    const busy = (needCatalog && catalogLoading) || (searchBody && (loadingText || textTimer));
+    if (busy) archiveRoot.setAttribute("aria-busy", "true");
+    const filtered = needCatalog && !browse ? [] : filteredArchiveItems(terms, projectMatches, key, searchBody);
+    const total = browse && !catalogReady ? Math.max(filtered.length, initialTotal - inEdition.size) : filtered.length;
+    const visible = filtered.slice(0, needCatalog && browse ? archiveRoot.childElementCount || 24 : archiveState.visible);
     const previousCount = append ? archiveRoot.children.length : 0;
     const rows = visible.slice(previousCount).map(makeArchiveRow);
     if (append) archiveRoot.append(...rows);
     else archiveRoot.replaceChildren(...rows);
     showRead(archiveRoot);
     if (focusNew) rows[0]?.querySelector("h3 a")?.focus();
-    archiveMore.hidden = visible.length >= filtered.length;
+    archiveMore.hidden = visible.length >= total;
+    if (browse && needCatalog && catalogLoading) {
+      archiveMore.setAttribute("aria-disabled", "true");
+      archiveMore.textContent = "Loading…";
+    }
     const section = archiveState.category === "all" ? "" : ` in ${categoryLabel(archiveState.category)}`;
     const message = document.createElement("span");
     archiveStatus.replaceChildren(message);
+    const searchIncomplete = (needCatalog && catalogError) || (searchBody && textError);
+    const offerRetry = () => {
+      message.append(needCatalog && catalogError ? " The archive couldn’t load. " : " Full text unavailable. ");
+      const retry = appendText(message, "button", "archive-correction", "Retry");
+      retry.type = "button";
+      retry.addEventListener("click", retrySearch);
+    };
     if (filtered.length) {
-      const prefix = visible.length < filtered.length ? `Showing ${visible.length} of ` : "";
+      const prefix = visible.length < total ? `Showing ${visible.length} of ` : "";
       const sameCoverage = !prefix && !section && projectMatches.length === 1 &&
         projectMatches[0].keys.includes(key) && projectMatches[0].count === filtered.length;
       if (sameCoverage) {
         message.className = "project-list-label";
         message.textContent = "Articles";
       } else {
-        message.textContent = `${prefix}${filtered.length} ${filtered.length === 1 ? "article" : "articles"}${section}`;
+        message.textContent = `${prefix}${total} ${total === 1 ? "article" : "articles"}${section}`;
       }
       if (inEdition.size && !terms.length && !archiveState.author && archiveState.category === "all") {
         message.textContent += " beyond today’s front page";
       }
+      if (searchIncomplete) offerRetry();
       offerAllSections();
+      return;
+    }
+    if (searchIncomplete) {
+      offerRetry();
+      return;
+    }
+    if (busy) {
+      message.textContent = "Searching articles…";
       return;
     }
     if (pageResults?.childElementCount || projectResults?.childElementCount) {
       archiveStatus.hidden = true;
-      return;
-    }
-    if (loadingText && searchArticleText(terms, projectMatches, key)) {
-      message.textContent = "Searching articles…";
       return;
     }
     const hint = keywordHint(terms);
@@ -1956,6 +2048,11 @@
     });
   }
   archiveMore?.addEventListener("click", (event) => {
+    if (archiveMore.getAttribute("aria-disabled") === "true") return;
+    if (catalogError) {
+      retrySearch();
+      return;
+    }
     archiveState.visible += 24;
     saveArchiveLocation();
     renderArchive({ append: true, focusNew: event.detail === 0 });
@@ -1965,10 +2062,11 @@
     renderArchive();
   });
 
-  const localArchiveItems = publishedStories.map((story) => Object.freeze({
+  const archiveItem = (story) => Object.freeze({
     key: `story:${story.url}`,
     projects: Array.isArray(story.projects) ? story.projects : [],
     searchText: storySearchText(story),
+    headline: normalizeSearch([story.title, story.author, story.editor].join(" ")),
     title: story.title,
     authors: story.author,
     editor: story.editor,
@@ -1981,20 +2079,12 @@
     imageAlt: story.imageAlt,
     coverBadge: story.coverBadge,
     localUrl: story.url
-  }));
+  });
 
-  const updateArchive = () => {
-    const unique = new Map();
-    localArchiveItems.forEach((item) => {
-      if (!unique.has(item.key)) unique.set(item.key, item);
-    });
-    archiveState.items = [...unique.values()];
-    archiveControls.hidden = archiveState.items.length === 0;
-    restoreArchiveLocation();
-    renderArchive();
-  };
-
-  updateArchive();
+  archiveState.items = publishedStories.map(archiveItem);
+  archiveControls.hidden = !readerCatalog && archiveState.items.length === 0;
+  restoreArchiveLocation();
+  renderArchive();
   if (suggestions && !window.location.search && document.activeElement === document.body && window.matchMedia("(pointer: fine)").matches) {
     archiveSearch.focus({ preventScroll: true });
   }
