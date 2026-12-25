@@ -2,6 +2,28 @@ window.PRESENCE_NEWS = [
   {
     "category": "crypto",
     "type": "NEWS",
+    "title": "Onyx Protocol Halts Bridge Withdrawals Following Dec. 24 Attack",
+    "summary": "Onyx Protocol blocked 354 million XCN in bridge withdrawals after a December 24 attack, though roughly $29,200 reached Ethereum before the team stopped payouts.",
+    "author": "Presence Editorial",
+    "date": "2026-12-25",
+    "readingTime": "4 min read",
+    "url": "/articles/2026-12-25_onyx-protocol-halts-bridge-withdrawals-following-dec-24-attack-7379f99b43/",
+    "promotable": true,
+    "image": "/assets/img/articles/2026-12-25_onyx-protocol-halts-bridge-withdrawals-following-dec-24-attack-7379f99b43/illustration-abc9fd22.webp",
+    "imageAlt": "A figure crosses a narrow bridge between two steep cliffs.",
+    "thumbnail": "/assets/img/articles/2026-12-25_onyx-protocol-halts-bridge-withdrawals-following-dec-24-attack-7379f99b43/thumbnail-abc9fd22.webp",
+    "backdrop": "/assets/img/articles/2026-12-25_onyx-protocol-halts-bridge-withdrawals-following-dec-24-attack-7379f99b43/backdrop-abc9fd22.webp",
+    "preview": "/assets/img/articles/2026-12-25_onyx-protocol-halts-bridge-withdrawals-following-dec-24-attack-7379f99b43/thumbnail-abc9fd22.webp",
+    "previewAlt": "A figure crosses a narrow bridge between two steep cliffs.",
+    "publishedAt": 1798182198,
+    "searchTopics": "Networks Ethereum",
+    "projects": [
+      "ethereum"
+    ]
+  },
+  {
+    "category": "crypto",
+    "type": "NEWS",
     "title": "Binance Monitoring Tag Flags Eight Altcoins Amid Ongoing Review",
     "summary": "Binance added eight altcoins to its monitoring list without deadlines, warning of potential volatility while keeping trading open.",
     "author": "Presence Editorial",
@@ -77064,16 +77086,17 @@ window.PRESENCE_NEWS = [
       "smart contracts",
       "technology design"
     ],
-    "image": "/assets/img/articles/2026-05-26_ethereum-s-wikipedia-for-smart-contracts-1745f80b/cover-2fc2678a20e5.webp",
-    "preview": "/assets/img/articles/2026-05-26_ethereum-s-wikipedia-for-smart-contracts-1745f80b/preview-2fc2678a20e5.webp",
-    "imageAlt": "A vast circular library houses glowing smart contracts around a hovering ether crystal.",
-    "previewAlt": "A vast circular library houses glowing smart contracts around a hovering ether crystal.",
+    "image": "/assets/img/series/technology-2-eb561a9e91-1280.webp",
+    "preview": "/assets/img/series/technology-2-eb561a9e91-640.webp",
+    "imageAlt": "Green fibres form a human profile around a point of light.",
+    "previewAlt": "Green fibres form a human profile around a point of light.",
     "publishedAt": 1779753600,
     "searchTopics": "Ethereum blockchain archaeology Digital preservation Ethereum history Onchain archives smart contracts technology design",
     "republishedDate": "2026-05-26",
     "previousUrls": [
       "/articles/2026-05-18_ethereum-s-wikipedia-for-smart-contracts-1745f80b/"
     ],
+    "coverBadge": "presence",
     "projects": [
       "ethereum"
     ]
