@@ -829,7 +829,7 @@
       <link>https://presence.news/articles/2026-09-18_the-standard-reserve-is-creating-a-new-kind-of-onchain-bank-e7c167fe/</link>
       <guid isPermaLink="false">presence:articles/2026-09-14_the-standard-reserve-is-creating-a-new-kind-of-onchain-bank-e7c167fe</guid>
       <pubDate>Fri, 18 Sep 2026 00:00:00 GMT</pubDate>
-      <description>The Standard Reserve turns bank charters into soulbound NFTs and monetary policy into code.</description>
+      <description>The Standard Reserve uses nontransferable NFTs for bank charters and puts monetary rules in software.</description>
     </item>
     <item>
       <title>Visa Adds Onchain Credit to Stablecoin Card Settlement</title>
@@ -2495,7 +2495,7 @@
       <link>https://presence.news/articles/2026-04-06_canton-network-equity-shares-announcement-5b595314/</link>
       <guid isPermaLink="false">presence:articles/2026-04-01_canton-network-equity-shares-announcement-5b595314</guid>
       <pubDate>Mon, 06 Apr 2026 00:00:00 GMT</pubDate>
-      <description>Canton Network Equity Shares Announcement</description>
+      <description>An April Fools’ post imagined a $69 million share sale on Canton. The proposed ticker and price were part of the joke.</description>
     </item>
     <item>
       <title>Kalshi Tightens Insider-Trading Controls with Automated Screening</title>
@@ -2677,7 +2677,7 @@
       <link>https://presence.news/articles/2026-03-26_u-s-regional-banks-choose-zksync-for-tokenized-deposit-network-7e56653c/</link>
       <guid isPermaLink="false">presence:articles/2026-03-17_u-s-regional-banks-choose-zksync-for-tokenized-deposit-network-7e56653c</guid>
       <pubDate>Thu, 26 Mar 2026 00:00:00 GMT</pubDate>
-      <description>Huntington Bancshares, First Horizon, M&amp;T Bank, KeyBank and Old National Bancorp are launching a tokenized settlement network built on ZKsync.</description>
+      <description>Five banks will use ZKsync to settle payments with tokens through a shared network.</description>
     </item>
     <item>
       <title>Understanding the SEC’s Crypto Token Categories</title>
@@ -4063,7 +4063,7 @@
       <link>https://presence.news/articles/2026-01-03_what-onchain-gaming-learned-in-2025-624286ba/</link>
       <guid isPermaLink="false">presence:articles/2025-12-30_what-onchain-gaming-learned-in-2025-624286ba</guid>
       <pubDate>Sat, 03 Jan 2026 00:00:00 GMT</pubDate>
-      <description>A field report on onchain gaming in 2025: what worked, plus titles to watch.</description>
+      <description>A look at the games that made onchain mechanics work in 2025 and the titles worth following next.</description>
     </item>
     <item>
       <title>Ten NFT Stories That Defined 2025</title>
@@ -5855,7 +5855,7 @@
       <link>https://presence.news/articles/2025-08-26_figure-a-crypto-lender-files-for-an-ipo-5fa44c01/</link>
       <guid isPermaLink="false">presence:articles/2025-08-19_figure-a-crypto-lender-files-for-an-ipo-5fa44c01</guid>
       <pubDate>Tue, 26 Aug 2025 00:00:00 GMT</pubDate>
-      <description>The crypto company’s private-market backers include Jump Crypto and Pantera Capital.</description>
+      <description>Before filing to go public, Figure raised private capital from investors including Pantera Capital and Jump Crypto.</description>
     </item>
     <item>
       <title>Gemini Moves Toward a Public Listing</title>
@@ -6786,7 +6786,7 @@
       <link>https://presence.news/articles/2025-06-06_metaplanet-s-bitcoin-treasury-reaches-8-888-btc-4e918ceb/</link>
       <guid isPermaLink="false">presence:articles/2025-06-02_metaplanet-s-bitcoin-treasury-reaches-8-888-btc-4e918ceb</guid>
       <pubDate>Fri, 06 Jun 2025 00:00:00 GMT</pubDate>
-      <description>The Japanese company now holds 8,888 BTC in its corporate treasury.</description>
+      <description>Japan’s Metaplanet expanded its holdings to 8,888 bitcoin.</description>
     </item>
     <item>
       <title>Consensys and Joe Lubin Lead $425M Investment in Public-Market Ethereum Treasury</title>
@@ -7892,7 +7892,7 @@
       <link>https://presence.news/articles/2025-03-07_three-strategies-for-maximizing-your-sonic-airdrop-b406c60b/</link>
       <guid isPermaLink="false">presence:articles/2025-03-03_three-strategies-for-maximizing-your-sonic-airdrop-b406c60b</guid>
       <pubDate>Fri, 07 Mar 2025 00:00:00 GMT</pubDate>
-      <description>Make the most of Sonic’s first airdrop season with these capital-efficient strategies.</description>
+      <description>Three ways to put capital to work during the first season of Sonic’s airdrop.</description>
     </item>
     <item>
       <title>A Week of Regulatory Progress</title>
@@ -9558,7 +9558,7 @@
       <link>https://presence.news/articles/2024-11-09_ethereum-a-guide-to-the-network-f0d12973/</link>
       <guid isPermaLink="false">presence:articles/2024-11-01_ethereum-a-guide-to-the-network-f0d12973</guid>
       <pubDate>Sat, 09 Nov 2024 00:00:00 GMT</pubDate>
-      <description>Ethereum, often called ETH or Ether, is a decentralized, open-source blockchain conceived by Vitalik Buterin in 2013 and launched in 2015.</description>
+      <description>Vitalik Buterin proposed Ethereum in 2013. The network went live in 2015 with its own currency, ether (ETH).</description>
     </item>
     <item>
       <title>Starknet’s Breakout Gaming Infrastructure</title>
@@ -11784,7 +11784,7 @@
       <link>https://presence.news/articles/2024-06-22_gary-gensler-still-declines-to-classify-eth-as-a-commodity-148c9dc0/</link>
       <guid isPermaLink="false">presence:articles/2024-06-13_gary-gensler-still-declines-to-classify-eth-as-a-commodity-148c9dc0</guid>
       <pubDate>Sat, 22 Jun 2024 00:00:00 GMT</pubDate>
-      <description>Gensler also said he expects to receive final S-1 forms sometime this summer.</description>
+      <description>SEC Chair Gary Gensler expects final S-1 filings for spot Ether funds over the summer.</description>
     </item>
     <item>
       <title>Did Trump Really Launch an Official Memecoin?</title>
@@ -13044,7 +13044,7 @@
       <link>https://presence.news/articles/2024-04-05_metaversal-is-getting-a-major-upgrade-65455bcf/</link>
       <guid isPermaLink="false">presence:articles/2024-03-30_metaversal-is-getting-a-major-upgrade-65455bcf</guid>
       <pubDate>Fri, 05 Apr 2024 00:00:00 GMT</pubDate>
-      <description>Weekly roundup: Azuki’s AnimeChain, NFTfi Foundation, and ERC-20 mints on Zora</description>
+      <description>The NFT roundup covers AnimeChain from Azuki, news from the NFTfi Foundation and ERC-20 minting on Zora.</description>
     </item>
     <item>
       <title>Bitcoin’s Record-Breaking Month</title>
@@ -13093,7 +13093,7 @@
       <link>https://presence.news/articles/2024-04-03_david-hoffman-takes-solana-foundation-role-as-vp-of-decentralization-f7a431de/</link>
       <guid isPermaLink="false">presence:articles/2024-04-01_david-hoffman-takes-solana-foundation-role-as-vp-of-decentralization-f7a431de</guid>
       <pubDate>Wed, 03 Apr 2024 00:00:00 GMT</pubDate>
-      <description>FOR IMMEDIATE RELEASE April 1, 2024</description>
+      <description>An April Fools’ spoof imagined David Hoffman heading to the Solana Foundation to take charge of decentralization.</description>
     </item>
     <item>
       <title>What to Expect from 'Crypto: The Game' Season 2</title>
@@ -17160,7 +17160,7 @@
       <link>https://presence.news/articles/2023-04-16_nft-profits-beyond-price-gains-872a2f6e/</link>
       <guid isPermaLink="false">presence:articles/2023-04-07_nft-profits-beyond-price-gains-872a2f6e</guid>
       <pubDate>Sun, 16 Apr 2023 00:00:00 GMT</pubDate>
-      <description>Weekly roundup: MetaMask NFT view, Nouns DAO esports, OpenSea Pro, and more</description>
+      <description>This week’s NFT news spans MetaMask’s viewing feature, esports at Nouns DAO and OpenSea Pro.</description>
     </item>
     <item>
       <title>Onchain Collectibles Roundup 🔗</title>
@@ -19456,7 +19456,7 @@
       <link>https://presence.news/articles/2022-06-29_seven-crypto-and-web3-ideas-from-the-first-half-of-2022/</link>
       <guid isPermaLink="false">presence:future:2022-06-29_crypto-web3-so-far-in-2022:2022-06-29</guid>
       <pubDate>Wed, 29 Jun 2022 15:00:50 GMT</pubDate>
-      <description>Seven pieces that cover some of the big ideas, movements, and research areas in crypto and web3 over the last several months.</description>
+      <description>Seven ideas that shaped the crypto conversation in early 2022, collected for readers catching up on Web3.</description>
     </item>
     <item>
       <title>NFT projects keep expanding 🧬</title>
@@ -20030,7 +20030,7 @@
       <link>https://presence.news/articles/2022-04-11_the-600m-axie-hack-c44be788/</link>
       <guid isPermaLink="false">presence:articles/2022-04-02_the-600m-axie-hack-c44be788</guid>
       <pubDate>Mon, 11 Apr 2022 00:00:00 GMT</pubDate>
-      <description>How trading security for speed led to the biggest sidechain hack in history</description>
+      <description>A look at the security trade-offs behind the $600 million loss on Axie’s sidechain.</description>
     </item>
     <item>
       <title>Wells Fargo Arena’s Naming Rights Change</title>
@@ -21262,7 +21262,7 @@
       <link>https://presence.news/articles/2021-09-29_crypto-s-caterpillar-effect-innovation-in-turbo-mode-dbcba8a5/</link>
       <guid isPermaLink="false">presence:articles/2021-09-20_crypto-s-caterpillar-effect-innovation-in-turbo-mode-dbcba8a5</guid>
       <pubDate>Wed, 29 Sep 2021 00:00:00 GMT</pubDate>
-      <description>“If you want to go fast, go alone. If you want to go far, go together.”</description>
+      <description>Open-source development lets teams build on each other’s work. What does that mean for the pace of innovation in crypto?</description>
     </item>
     <item>
       <title>How to earn fixed yield with BarnBridge</title>
@@ -21969,7 +21969,7 @@
       <link>https://presence.news/articles/2021-06-10_reflections-on-miami-a4b361f9/</link>
       <guid isPermaLink="false">presence:articles/2021-06-07_reflections-on-miami-a4b361f9</guid>
       <pubDate>Thu, 10 Jun 2021 00:00:00 GMT</pubDate>
-      <description>Some thoughts from this past week's crypto conference in Miami</description>
+      <description>A brief look back at the week’s gathering of the crypto community in Miami.</description>
     </item>
     <item>
       <title>Using Perpetuals for Hedging, Not Speculation</title>
@@ -22893,7 +22893,7 @@
       <link>https://presence.news/articles/2020-12-28_lessons-for-crypto-builders-from-the-2020-startup-school/</link>
       <guid isPermaLink="false">presence:future:2020-12-28_state-crypto-builders-guide:2020-12-28</guid>
       <pubDate>Mon, 28 Dec 2020 09:00:54 GMT</pubDate>
-      <description>Crypto has gone through an eventful year. Decentralized exchanges and platforms that allow users to trade, loan, or borrow cryptocurrency have soared in volume. Developers are taking advantage of the flexible…</description>
+      <description>Lessons from the 2020 Crypto Startup School for founders working through the first decisions in a new project.</description>
     </item>
     <item>
       <title>DeFi Arts Intelligencer: December 26, 2020</title>
@@ -23201,7 +23201,7 @@
       <link>https://presence.news/articles/2020-10-06_when-worlds-collide-ec142d27/</link>
       <guid isPermaLink="false">presence:articles/2020-10-05_when-worlds-collide-ec142d27</guid>
       <pubDate>Tue, 06 Oct 2020 00:00:00 GMT</pubDate>
-      <description>U.S. regulators bring down the hammer on crypto</description>
+      <description>An archive brief on the US regulatory crackdown on crypto.</description>
     </item>
     <item>
       <title>Weekly Action Roundup</title>
@@ -23341,7 +23341,7 @@
       <link>https://presence.news/articles/2020-09-03_are-fair-launches-fair-9fef6118/</link>
       <guid isPermaLink="false">presence:articles/2020-08-31_are-fair-launches-fair-9fef6118</guid>
       <pubDate>Thu, 03 Sep 2020 00:00:00 GMT</pubDate>
-      <description>Market Monday for the week of August 31st!</description>
+      <description>The August 31 market note asks who benefits when a project promises a fair launch.</description>
     </item>
     <item>
       <title>Bitcoin’s Scarcity Game</title>
@@ -23999,7 +23999,7 @@
       <link>https://presence.news/articles/2020-02-25_ether-a-new-model-for-money-re-release-14a3849b/</link>
       <guid isPermaLink="false">presence:articles/2020-02-19_ether-a-new-model-for-money-re-release-14a3849b</guid>
       <pubDate>Tue, 25 Feb 2020 00:00:00 GMT</pubDate>
-      <description>Ether: A New Model for Money Ethereum: Digital Finance Stack Dai is Not $1 MKR’s Tokenomics MakerDAO Decentralized Global Reserve Bank</description>
+      <description>Five essays by David Hoffman trace the connections between Ether, Ethereum’s financial applications and MakerDAO’s monetary system.</description>
     </item>
     <item>
       <title>The Rise of the Cryptodollar</title>
@@ -24321,7 +24321,7 @@
       <link>https://presence.news/articles/2019-10-24_how-to-evaluate-the-risks-of-lending-to-a-protocol-b0845bfd/</link>
       <guid isPermaLink="false">presence:articles/2019-10-22_how-to-evaluate-the-risks-of-lending-to-a-protocol-b0845bfd</guid>
       <pubDate>Thu, 24 Oct 2019 00:00:00 GMT</pubDate>
-      <description>A framework for assessing the risks of lending to a money protocol</description>
+      <description>How to evaluate what can go wrong before lending through a money protocol.</description>
     </item>
     <item>
       <title>Weekly Action Recap: October 13, 2019</title>
