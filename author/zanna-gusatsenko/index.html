@@ -10,8 +10,8 @@
 <link rel="icon" href="/assets/img/presence-icon.png" type="image/png">
 <script src="/assets/js/theme.js?v=6e6d87c6d2ac2486"></script>
 <link rel="stylesheet" href="/assets/css/fonts.css?v=cada80bc581fd7fe">
-<link rel="stylesheet" href="/assets/css/site.css?v=a670baa45d17c71a">
-<link rel="stylesheet" href="/assets/css/about.css?v=e46c78aa46c80bbe">
+<link rel="stylesheet" href="/assets/css/site.css?v=587578c058c94609">
+<link rel="stylesheet" href="/assets/css/about.css?v=7ab21b53f56cccbb">
 <template data-presence-slot="SEO:START"></template>
 <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -131,7 +131,7 @@
   </div>
 </header>
 
-<main id="main" class="wrap author-page">
+<main id="main" class="wrap author-page" data-listing="author">
       <article class="person-profile" id="zanna-gusatsenko" aria-labelledby="zanna-gusatsenko-name">
         <img class="profile-avatar" src="/assets/img/authors/zanna-gusatsenko.jpg" width="132" height="132" alt="" fetchpriority="high" decoding="async">
         <div class="profile-copy">
@@ -141,8 +141,15 @@
           <div class="profile-social"><a class="profile-x" href="https://x.com/zannagus" target="_blank" rel="noopener noreferrer" aria-label="Zanna Gusatsenko on X" title="Zanna Gusatsenko on X"></a><a class="profile-linkedin" href="https://www.linkedin.com/in/zannagus/" target="_blank" rel="noopener noreferrer" aria-label="Zanna Gusatsenko on LinkedIn" title="Zanna Gusatsenko on LinkedIn"></a><a class="profile-telegram" href="https://t.me/zannagus" target="_blank" rel="noopener noreferrer" aria-label="Zanna Gusatsenko on Telegram" title="Zanna Gusatsenko on Telegram"></a><a class="profile-email" href="mailto:zanna@presence.news" aria-label="Email Zanna Gusatsenko" title="zanna@presence.news"></a></div>
         </div>
       </article>
-    <h2 class="profile-heading" id="coverage">Articles edited by Zanna Gusatsenko <span>111</span></h2>
-    <section class="profile-stories news-grid is-filtered" aria-label="Articles edited by Zanna Gusatsenko">
+    <div class="project-tools profile-tools">
+      <h2 class="profile-heading" id="coverage">Articles edited by Zanna Gusatsenko <span>111</span></h2>
+      <div class="project-filter">
+        <label class="visually-hidden" for="news-search">Search articles by Zanna Gusatsenko</label>
+        <input type="search" id="news-search" data-news-search autocomplete="off" placeholder="Search these articles">
+        <span class="visually-hidden" data-news-results aria-live="polite"></span>
+      </div>
+    </div>
+    <section id="news-grid" class="profile-stories news-grid is-filtered" aria-label="Articles edited by Zanna Gusatsenko">
         <article class="news-card news-card--crypto news-card--with-image" data-previous-urls="/articles/2026-10-30_polymarket-to-repay-traders-3-9m-after-third-party-script-drain-0b0ed469/" data-topics="Prediction markets Markets Security frontend security Polymarket reimbursements script injection security breach wallet theft" data-tags="prediction-markets markets security">
           <a class="news-card__media" tabindex="-1" href="/articles/2026-11-03_polymarket-to-repay-traders-3-9m-after-third-party-script-drain-0b0ed469/" aria-label="Read Polymarket to Repay Traders $3.9M After Third-Party Script Drain">
             <img src="/assets/img/articles/2026-11-03_polymarket-to-repay-traders-3-9m-after-third-party-script-drain-0b0ed469/preview-f1b4d3349f3b.webp" alt="A large lens reveals a small figure on the horizon." width="1280" height="720" decoding="async" loading="lazy">
@@ -719,6 +726,7 @@
             <a class="digest-topic" href="/topics/startups/">Startups</a><span>2 min read</span>
           </div>
         </article>
+<noscript data-list-page class="news-grid is-filtered">
         <article class="news-card news-card--crypto news-card--with-image" data-previous-urls="/articles/2025-11-18_revolut-s-polygon-integration-tops-690m-in-transaction-volume-1f2fe3ae/" data-topics="crypto adoption network upgrades Polygon Revolut stablecoin payments" data-tags="">
           <a class="news-card__media" tabindex="-1" href="/articles/2025-11-22_revolut-s-polygon-integration-tops-690m-in-transaction-volume-1f2fe3ae/" aria-label="Read Revolut’s Polygon Integration Tops $690M in Transaction Volume">
             <img src="/assets/img/series/crypto-1-e96479a6bf-640.webp" alt="An upright ridged coin casts a long reflection on a quiet sea." width="1280" height="720" decoding="async" loading="lazy"><span class="cover-avatar" data-credit="zanna-gusatsenko" aria-hidden="true"></span>
@@ -1295,6 +1303,8 @@
             <span>3 min read</span>
           </div>
         </article>
+</noscript>
+<noscript data-list-page class="news-grid is-filtered">
         <article class="news-card news-card--crypto news-card--with-image" data-previous-urls="/articles/2025-03-31_coinboost-an-onchain-growth-engine-for-zora-coins-4c12cf6b/" data-topics="Base network Coinboost onchain growth token incentives Zora Coins" data-tags="">
           <a class="news-card__media" tabindex="-1" href="/articles/2025-04-01_coinboost-an-onchain-growth-engine-for-zora-coins-4c12cf6b/" aria-label="Read Coinboost: An Onchain Growth Engine for Zora Coins">
             <img src="/assets/img/series/crypto-3-0a98ea7178-640.webp" alt="Two triangles of light rise apart above a dark ridge." width="1280" height="720" decoding="async" loading="lazy"><span class="cover-avatar" data-credit="zanna-gusatsenko" aria-hidden="true"></span>
@@ -1871,7 +1881,9 @@
             <a class="digest-topic" href="/topics/coinbase/">Coinbase</a><span>2 min read</span>
           </div>
         </article>
-        <article class="news-card news-card--crypto news-card--with-image" data-previous-urls="/articles/2023-09-15_a-guide-to-metamask-103fd9a9/" data-topics="crypto wallets decentralized applications Ethereum MetaMask Snaps MetaMask wallet wallet security" data-tags="">
+</noscript>
+<noscript data-list-page class="news-grid is-filtered">
+        <article class="news-card news-card--crypto news-card--with-image" data-previous-urls="/articles/2023-09-15_a-guide-to-metamask-103fd9a9/" data-topics="Ethereum crypto wallets decentralized applications MetaMask Snaps MetaMask wallet wallet security" data-tags="ethereum">
           <a class="news-card__media" tabindex="-1" href="/articles/2023-09-19_a-guide-to-metamask-103fd9a9/" aria-label="Read A Guide to MetaMask">
             <img src="/assets/img/series/crypto-1-e96479a6bf-640.webp" alt="An upright ridged coin casts a long reflection on a quiet sea." width="1280" height="720" decoding="async" loading="lazy"><span class="cover-avatar" data-credit="zanna-gusatsenko" aria-hidden="true"></span>
           </a>
@@ -1881,10 +1893,10 @@
             <time class="news-card__date" datetime="2023-09-19">September 19, 2023</time>
           </div>
           <h2><a href="/articles/2023-09-19_a-guide-to-metamask-103fd9a9/">A Guide to MetaMask</a></h2>
-          <p class="news-card__summary">Updated: Sept 2023</p>
+          <p class="news-card__summary">How to set up MetaMask, manage Ethereum assets and connect to applications on compatible networks.</p>
           <div class="news-card__foot">
             <span>Editor · Zanna Gusatsenko</span>
-            <span>3 min read</span>
+            <a class="digest-topic" href="/topics/ethereum/">Ethereum</a><span>3 min read</span>
           </div>
         </article>
         <article class="news-card news-card--crypto news-card--with-image" data-previous-urls="/articles/2023-08-30_a-fantasy-sports-opportunity-in-crypto-b8b8917b/" data-topics="DraftKings fantasy sports Football NFTs Polygon Reignmakers" data-tags="">
@@ -1919,7 +1931,9 @@
             <span>3 min read</span>
           </div>
         </article>
+</noscript>
     </section>
+    <p class="news-empty" id="news-empty" hidden>No matching articles.</p>
 </main>
 
 <footer class="footer">
@@ -1989,6 +2003,8 @@
   </div>
 </footer>
 
-<script src="/assets/js/site.js?v=db704bafdf898ac0"></script>
+<script src="/assets/js/search-terms.js?v=9b2ccd2564cd306b"></script>
+<script src="/assets/js/site.js?v=5552b8544995e780"></script>
+<script src="/assets/js/news.js?v=791de71fe77dbb89"></script>
 </body>
 </html>

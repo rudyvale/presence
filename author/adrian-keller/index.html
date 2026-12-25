@@ -10,8 +10,8 @@
 <link rel="icon" href="/assets/img/presence-icon.png" type="image/png">
 <script src="/assets/js/theme.js?v=6e6d87c6d2ac2486"></script>
 <link rel="stylesheet" href="/assets/css/fonts.css?v=cada80bc581fd7fe">
-<link rel="stylesheet" href="/assets/css/site.css?v=a670baa45d17c71a">
-<link rel="stylesheet" href="/assets/css/about.css?v=e46c78aa46c80bbe">
+<link rel="stylesheet" href="/assets/css/site.css?v=587578c058c94609">
+<link rel="stylesheet" href="/assets/css/about.css?v=7ab21b53f56cccbb">
 <template data-presence-slot="SEO:START"></template>
 <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -130,7 +130,7 @@
   </div>
 </header>
 
-<main id="main" class="wrap author-page">
+<main id="main" class="wrap author-page" data-listing="author">
       <article class="person-profile" id="adrian-keller" aria-labelledby="adrian-keller-name">
         <img class="profile-avatar" src="/assets/img/authors/adrian-keller.jpg" width="132" height="132" alt="" fetchpriority="high" decoding="async">
         <div class="profile-copy">
@@ -140,8 +140,15 @@
           <div class="profile-social"><a class="profile-x" href="https://x.com/adrianklr" target="_blank" rel="noopener noreferrer" aria-label="Adrian Keller on X" title="Adrian Keller on X"></a><a class="profile-telegram" href="https://t.me/Keller_eth" target="_blank" rel="noopener noreferrer" aria-label="Adrian Keller on Telegram" title="Adrian Keller on Telegram"></a><a class="profile-email" href="mailto:adrian@presence.news" aria-label="Email Adrian Keller" title="adrian@presence.news"></a></div>
         </div>
       </article>
-    <h2 class="profile-heading" id="coverage">Articles edited by Adrian Keller <span>255</span></h2>
-    <section class="profile-stories news-grid is-filtered" aria-label="Articles edited by Adrian Keller">
+    <div class="project-tools profile-tools">
+      <h2 class="profile-heading" id="coverage">Articles edited by Adrian Keller <span>255</span></h2>
+      <div class="project-filter">
+        <label class="visually-hidden" for="news-search">Search articles by Adrian Keller</label>
+        <input type="search" id="news-search" data-news-search autocomplete="off" placeholder="Search these articles">
+        <span class="visually-hidden" data-news-results aria-live="polite"></span>
+      </div>
+    </div>
+    <section id="news-grid" class="profile-stories news-grid is-filtered" aria-label="Articles edited by Adrian Keller">
         <article class="news-card news-card--technology news-card--with-image" data-previous-urls="/articles/2026-12-10_trace-act-would-require-kyc-for-open-weight-ai-downloads-aa0ec83a/" data-topics="AI Policy AI regulation KYC requirements Open-weight AI Peer-to-peer networks U.S. legislation" data-tags="ai policy">
           <a class="news-card__media" tabindex="-1" href="/articles/2026-12-20_trace-act-would-require-kyc-for-open-weight-ai-downloads-aa0ec83a/" aria-label="Read TRACE Act Would Require KYC for Open-Weight AI Downloads">
             <img src="/assets/img/articles/2026-12-20_trace-act-would-require-kyc-for-open-weight-ai-downloads-aa0ec83a/preview-91be9b2de70c.webp" alt="An identity scanner controls a barrier in front of a download arrow." width="1280" height="720" decoding="async" loading="lazy">
@@ -192,7 +199,7 @@
         </article>
         <article class="news-card news-card--companies news-card--with-image" data-previous-urls="/articles/2026-12-07_payward-wins-conditional-occ-approval-for-national-trust-bank-99fd110e/" data-topics="bank charter crypto regulation Digital asset custody Kraken OCC Payward" data-tags="">
           <a class="news-card__media" tabindex="-1" href="/articles/2026-12-08_payward-wins-conditional-occ-approval-for-national-trust-bank-99fd110e/" aria-label="Read Payward Wins Conditional OCC Approval for National Trust Bank">
-            <img src="/assets/img/articles/2026-12-08_payward-wins-conditional-occ-approval-for-national-trust-bank-99fd110e/preview-a9192810d17c.webp" alt="Two figures meet across a narrow span between city towers." width="1280" height="720" decoding="async" loading="lazy">
+            <img src="/assets/img/articles/2026-12-08_payward-wins-conditional-occ-approval-for-national-trust-bank-99fd110e/preview-2609b0c524a8.webp" alt="A custodian holds a key outside a partly open gate to a bank vault." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
             <span class="news-card__category">Companies</span>
@@ -208,7 +215,7 @@
         </article>
         <article class="news-card news-card--companies news-card--with-image" data-previous-urls="/articles/2026-11-25_coinbase-resumes-coin-buybacks-as-shares-fall-59cc5429/" data-topics="Coinbase Markets Bitcoin ETFs COIN stock Crypto markets insider trading plan share buybacks" data-tags="coinbase markets">
           <a class="news-card__media" tabindex="-1" href="/articles/2026-12-01_coinbase-resumes-coin-buybacks-as-shares-fall-59cc5429/" aria-label="Read Coinbase Resumes COIN Buybacks as Shares Fall">
-            <img src="/assets/img/articles/2026-12-01_coinbase-resumes-coin-buybacks-as-shares-fall-59cc5429/preview-4eb7edd144fd.webp" alt="A figure climbs a staircase of coins against the setting sun." width="1280" height="720" decoding="async" loading="lazy">
+            <img src="/assets/img/articles/2026-12-01_coinbase-resumes-coin-buybacks-as-shares-fall-59cc5429/preview-1a74f429aceb.webp" alt="A hand gathers falling share certificates above a corporate office." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
             <span class="news-card__category">Companies</span>
@@ -224,7 +231,7 @@
         </article>
         <article class="news-card news-card--crypto news-card--with-image" data-previous-urls="/articles/2026-11-25_fidelity-seeks-approval-for-a-spot-chainlink-etf-58aef49b/" data-topics="Markets Chainlink Digital asset regulation ETF filings Fidelity Spot crypto ETFs" data-tags="markets">
           <a class="news-card__media" tabindex="-1" href="/articles/2026-12-01_fidelity-seeks-approval-for-a-spot-chainlink-etf-58aef49b/" aria-label="Read Fidelity Seeks Approval for a Spot Chainlink ETF">
-            <img src="/assets/img/articles/2026-12-01_fidelity-seeks-approval-for-a-spot-chainlink-etf-58aef49b/preview-b8ff6a3b60ba.webp" alt="A figure balances on a tilted beam resting on a sphere." width="1280" height="720" decoding="async" loading="lazy">
+            <img src="/assets/img/articles/2026-12-01_fidelity-seeks-approval-for-a-spot-chainlink-etf-58aef49b/preview-de87d0a92b11.webp" alt="A magnifying glass rests on a filing marked by a blue hexagon." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
             <span class="news-card__category">Crypto</span>
@@ -240,7 +247,7 @@
         </article>
         <article class="news-card news-card--crypto news-card--with-image" data-previous-urls="/articles/2026-11-19_how-backpack-built-its-u-s-perpetuals-stack-7c197ad5/" data-topics="Exchanges Backpack CFTC licensing Crypto market structure Onchain trading Perpetual futures U.S. derivatives regulation" data-tags="exchanges">
           <a class="news-card__media" tabindex="-1" href="/articles/2026-11-29_how-backpack-built-its-u-s-perpetuals-stack-7c197ad5/" aria-label="Read How Backpack Built Its U.S. Perpetuals Stack">
-            <img src="/assets/img/articles/2026-11-29_how-backpack-built-its-u-s-perpetuals-stack-7c197ad5/preview-5e1cad0d69c3.webp" alt="A bright seed floats between two outstretched hands." width="1280" height="720" decoding="async" loading="lazy">
+            <img src="/assets/img/articles/2026-11-29_how-backpack-built-its-u-s-perpetuals-stack-7c197ad5/preview-9863ce19e735.webp" alt="Three floors of one building house a broker, a clearing office and a trading desk." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
             <span class="news-card__category">Crypto</span>
@@ -256,7 +263,7 @@
         </article>
         <article class="news-card news-card--crypto news-card--with-image" data-previous-urls="/articles/2026-11-17_coinbase-brings-trading-to-chatgpt-with-a-new-plugin-ac8658f2/" data-topics="Coinbase OpenAI AI Markets AI trading ChatGPT Crypto trading OpenAI policy trading safeguards" data-tags="coinbase openai ai markets">
           <a class="news-card__media" tabindex="-1" href="/articles/2026-11-23_coinbase-brings-trading-to-chatgpt-with-a-new-plugin-ac8658f2/" aria-label="Read Coinbase Brings Trading to ChatGPT With a New Plugin">
-            <img src="/assets/img/articles/2026-11-23_coinbase-brings-trading-to-chatgpt-with-a-new-plugin-ac8658f2/preview-1184c526312d.webp" alt="A luminous chip hovers above a patterned field." width="1280" height="720" decoding="async" loading="lazy">
+            <img src="/assets/img/articles/2026-11-23_coinbase-brings-trading-to-chatgpt-with-a-new-plugin-ac8658f2/preview-6c5d04400dac.webp" alt="A customer confirms a trade in an AI conversation on a phone." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
             <span class="news-card__category">Crypto</span>
@@ -272,7 +279,7 @@
         </article>
         <article class="news-card news-card--crypto news-card--with-image" data-previous-urls="/articles/2026-11-13_trump-puts-forward-bipartisan-picks-for-the-sec-and-cftc-3474b098/" data-topics="Policy CFTC nominations CLARITY Act prediction markets SEC nominations Senate U.S. crypto regulation" data-tags="policy">
           <a class="news-card__media" tabindex="-1" href="/articles/2026-11-23_trump-puts-forward-bipartisan-picks-for-the-sec-and-cftc-3474b098/" aria-label="Read Trump Puts Forward Bipartisan Picks for the SEC and CFTC">
-            <img src="/assets/img/articles/2026-11-23_trump-puts-forward-bipartisan-picks-for-the-sec-and-cftc-3474b098/preview-fd9156859d2c.webp" alt="A fountain pen draws a glowing signature below a crescent of light." width="1280" height="720" decoding="async" loading="lazy">
+            <img src="/assets/img/articles/2026-11-23_trump-puts-forward-bipartisan-picks-for-the-sec-and-cftc-3474b098/preview-1ad0c526fb80.webp" alt="Four nomination folders sit on a desk facing the US Capitol." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
             <span class="news-card__category">Crypto</span>
@@ -288,7 +295,7 @@
         </article>
         <article class="news-card news-card--companies news-card--with-image" data-previous-urls="/articles/2026-11-19_kalshi-suffers-another-setback-as-states-tighten-restrictions-0853c91d/" data-topics="Prediction markets federal appeals courts Kalshi prediction markets sports wagering state regulation" data-tags="prediction-markets">
           <a class="news-card__media" tabindex="-1" href="/articles/2026-11-21_kalshi-suffers-another-setback-as-states-tighten-restrictions-0853c91d/" aria-label="Read Kalshi Suffers Another Setback as States Tighten Restrictions">
-            <img src="/assets/img/articles/2026-11-21_kalshi-suffers-another-setback-as-states-tighten-restrictions-0853c91d/preview-c9e8ea4c010b.webp" alt="A silhouette and its reflection meet over the surface of the water." width="1280" height="720" decoding="async" loading="lazy">
+            <img src="/assets/img/articles/2026-11-21_kalshi-suffers-another-setback-as-states-tighten-restrictions-0853c91d/preview-8aceddebf04d.webp" alt="A judge’s gavel bars the turnstiles at an American football stadium." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
             <span class="news-card__category">Companies</span>
@@ -304,7 +311,7 @@
         </article>
         <article class="news-card news-card--crypto news-card--with-image" data-previous-urls="/articles/2026-11-12_sec-backs-cftc-in-dispute-over-stock-perpetuals-65d40bc3/" data-topics="Policy Markets Coinbase Prediction markets CFTC Derivatives Kalshi SEC stock perpetuals U.S. regulation" data-tags="policy markets coinbase prediction-markets">
           <a class="news-card__media" tabindex="-1" href="/articles/2026-11-19_sec-backs-cftc-in-dispute-over-stock-perpetuals-65d40bc3/" aria-label="Read SEC Backs CFTC in Dispute Over Stock Perpetuals">
-            <img src="/assets/img/articles/2026-11-19_sec-backs-cftc-in-dispute-over-stock-perpetuals-65d40bc3/preview-0b9d31e70e35.webp" alt="An illuminated sphere waits at a barrier between massive pillars." width="1280" height="720" decoding="async" loading="lazy">
+            <img src="/assets/img/articles/2026-11-19_sec-backs-cftc-in-dispute-over-stock-perpetuals-65d40bc3/preview-4f1b40be2737.webp" alt="A continuous trading tape connects two government buildings." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
             <span class="news-card__category">Crypto</span>
@@ -320,7 +327,7 @@
         </article>
         <article class="news-card news-card--companies news-card--with-image" data-previous-urls="/articles/2026-11-11_coinbase-adds-server-side-limits-for-ai-trading-agents-84d9c9fd/" data-topics="Coinbase AI Markets Payments account security AI trading agents crypto derivatives trading controls" data-tags="coinbase ai markets payments">
           <a class="news-card__media" tabindex="-1" href="/articles/2026-11-17_coinbase-adds-server-side-limits-for-ai-trading-agents-84d9c9fd/" aria-label="Read Coinbase Adds Server-Side Limits for AI Trading Agents">
-            <img src="/assets/img/articles/2026-11-17_coinbase-adds-server-side-limits-for-ai-trading-agents-84d9c9fd/preview-9cd33c9cc7e9.webp" alt="An illuminated constellation extends from a face in profile." width="1280" height="720" decoding="async" loading="lazy">
+            <img src="/assets/img/articles/2026-11-17_coinbase-adds-server-side-limits-for-ai-trading-agents-84d9c9fd/preview-6bb5f240de6c.webp" alt="A person sets a physical limit on the coins a robotic arm can move." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
             <span class="news-card__category">Companies</span>
@@ -336,7 +343,7 @@
         </article>
         <article class="news-card news-card--companies news-card--with-image" data-previous-urls="/articles/2026-11-09_coinbase-wins-final-occ-approval-for-national-trust-bank-f565fc3d/" data-topics="Coinbase Banking regulation crypto custody OCC charter Stablecoins Trust banks" data-tags="coinbase">
           <a class="news-card__media" tabindex="-1" href="/articles/2026-11-17_coinbase-wins-final-occ-approval-for-national-trust-bank-f565fc3d/" aria-label="Read Coinbase Wins Final OCC Approval for National Trust Bank">
-            <img src="/assets/img/articles/2026-11-17_coinbase-wins-final-occ-approval-for-national-trust-bank-f565fc3d/preview-9a80dea43d50.webp" alt="Light falls between the pillars of a monumental building." width="1280" height="720" decoding="async" loading="lazy">
+            <img src="/assets/img/articles/2026-11-17_coinbase-wins-final-occ-approval-for-national-trust-bank-f565fc3d/preview-eb721c6eee74.webp" alt="Securities and a digital token sit inside a US bank vault." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
             <span class="news-card__category">Companies</span>
@@ -718,6 +725,7 @@
             <a class="digest-topic" href="/topics/prediction-markets/">Prediction markets</a><span>2 min read</span>
           </div>
         </article>
+<noscript data-list-page class="news-grid is-filtered">
         <article class="news-card news-card--crypto news-card--with-image" data-previous-urls="/articles/2026-07-09_hyperliquid-policy-center-and-phantom-urge-cftc-to-clear-the-way-for-onchain-inf-a29ab511/" data-topics="Policy DeFi CFTC regulation crypto policy financial infrastructure onchain derivatives self-custody" data-tags="policy defi">
           <a class="news-card__media" tabindex="-1" href="/articles/2026-07-17_hyperliquid-policy-center-and-phantom-urge-cftc-to-clear-the-way-for-onchain-inf-a29ab511/" aria-label="Read Hyperliquid Policy Center and Phantom Urge CFTC to Clear the Way for Onchain Infrastructure">
             <img src="/assets/img/articles/2026-07-17_hyperliquid-policy-center-and-phantom-urge-cftc-to-clear-the-way-for-onchain-inf-a29ab511/preview-a944685620b2.webp" alt="A fountain pen draws a glowing signature below a crescent of light." width="1280" height="720" decoding="async" loading="lazy">
@@ -1294,6 +1302,8 @@
             <a class="digest-topic" href="/topics/policy/">Policy</a><span>2 min read</span>
           </div>
         </article>
+</noscript>
+<noscript data-list-page class="news-grid is-filtered">
         <article class="news-card news-card--crypto news-card--with-image" data-previous-urls="/articles/2026-02-03_j-p-morgan-survey-finds-89-of-family-offices-have-no-crypto-exposure-93f3d20a/" data-topics="artificial intelligence crypto exposure family offices Gold Institutional investment J.P. Morgan" data-tags="">
           <a class="news-card__media" tabindex="-1" href="/articles/2026-02-10_j-p-morgan-survey-finds-89-of-family-offices-have-no-crypto-exposure-93f3d20a/" aria-label="Read J.P. Morgan Survey Finds 89% of Family Offices Have No Crypto Exposure">
             <img src="/assets/img/series/crypto-1-e96479a6bf-640.webp" alt="An upright ridged coin casts a long reflection on a quiet sea." width="1280" height="720" decoding="async" loading="lazy"><span class="cover-avatar" data-credit="adrian-keller" aria-hidden="true"></span>
@@ -1870,6 +1880,8 @@
             <a class="digest-topic" href="/topics/stablecoins/">Stablecoins</a><span>1 min read</span>
           </div>
         </article>
+</noscript>
+<noscript data-list-page class="news-grid is-filtered">
         <article class="news-card news-card--crypto news-card--with-image" data-previous-urls="/articles/2025-09-15_base-is-exploring-a-network-token-jesse-pollak-says-df106570/" data-topics="Networks Coinbase airdrop speculation Base crypto regulation Ethereum Layer 2 Network token" data-tags="networks coinbase">
           <a class="news-card__media" tabindex="-1" href="/articles/2025-09-18_base-is-exploring-a-network-token-jesse-pollak-says-df106570/" aria-label="Read Base Is Exploring a Network Token, Jesse Pollak Says">
             <img src="/assets/img/series/crypto-1-e96479a6bf-640.webp" alt="An upright ridged coin casts a long reflection on a quiet sea." width="1280" height="720" decoding="async" loading="lazy"><span class="cover-avatar" data-credit="adrian-keller" aria-hidden="true"></span>
@@ -2446,6 +2458,8 @@
             <a class="digest-topic" href="/topics/bitcoin/">Bitcoin</a><span>1 min read</span>
           </div>
         </article>
+</noscript>
+<noscript data-list-page class="news-grid is-filtered">
         <article class="news-card news-card--crypto news-card--with-image" data-previous-urls="/articles/2025-05-21_bitcoin-breaks-above-109k-to-set-a-new-all-time-high-0d96d52e/" data-topics="Bitcoin ETF inflows Institutional investment Treasury companies" data-tags="bitcoin">
           <a class="news-card__media" tabindex="-1" href="/articles/2025-05-31_bitcoin-breaks-above-109k-to-set-a-new-all-time-high-0d96d52e/" aria-label="Read Bitcoin Breaks Above $109K to Set a New All-Time High">
             <img src="/assets/img/series/crypto-1-e96479a6bf-640.webp" alt="An upright ridged coin casts a long reflection on a quiet sea." width="1280" height="720" decoding="async" loading="lazy"><span class="cover-avatar" data-credit="adrian-keller" aria-hidden="true"></span>
@@ -3022,6 +3036,8 @@
             <a class="digest-topic" href="/topics/governance/">Governance</a><span>4 min read</span>
           </div>
         </article>
+</noscript>
+<noscript data-list-page class="news-grid is-filtered">
         <article class="news-card news-card--crypto news-card--with-image" data-previous-urls="/articles/2025-02-19_binance-us-reopens-usd-deposits-2fd9b06f/" data-topics="Binance ACH transfers Binance.US crypto regulation SEC lawsuit U.S. dollar deposits" data-tags="binance">
           <a class="news-card__media" tabindex="-1" href="/articles/2025-02-24_binance-us-reopens-usd-deposits-2fd9b06f/" aria-label="Read Binance.US Reopens USD Deposits">
             <img src="/assets/img/series/crypto-1-e96479a6bf-640.webp" alt="An upright ridged coin casts a long reflection on a quiet sea." width="1280" height="720" decoding="async" loading="lazy"><span class="cover-avatar" data-credit="adrian-keller" aria-hidden="true"></span>
@@ -3598,6 +3614,8 @@
             <a class="digest-topic" href="/topics/bitcoin/">Bitcoin</a><span>1 min read</span>
           </div>
         </article>
+</noscript>
+<noscript data-list-page class="news-grid is-filtered">
         <article class="news-card news-card--crypto news-card--with-image" data-previous-urls="/articles/2024-10-04_eu-rules-prompt-coinbase-to-remove-stablecoins-that-do-not-comply-with-mica-ff748bae/" data-topics="Coinbase Stablecoins Tether Policy EU crypto regulation MiCA regulation Tether USDT" data-tags="coinbase stablecoins tether policy">
           <a class="news-card__media" tabindex="-1" href="/articles/2024-10-10_eu-rules-prompt-coinbase-to-remove-stablecoins-that-do-not-comply-with-mica-ff748bae/" aria-label="Read EU Rules Prompt Coinbase to Remove Stablecoins That Do Not Comply With MiCA">
             <img src="/assets/img/series/crypto-2-aba19f70d0-640.webp" alt="A chain of luminous links stretches across a dark sky." width="1280" height="720" decoding="async" loading="lazy"><span class="cover-avatar" data-credit="adrian-keller" aria-hidden="true"></span>
@@ -4174,6 +4192,8 @@
             <a class="digest-topic" href="/topics/defi/">DeFi</a><span>3 min read</span>
           </div>
         </article>
+</noscript>
+<noscript data-list-page class="news-grid is-filtered">
         <article class="news-card news-card--crypto news-card--with-image" data-previous-urls="/articles/2023-06-23_wall-street-is-moving-toward-bitcoin-4281be64/" data-topics="Bitcoin Bitcoin ETF Crypto markets Institutional crypto adoption Operation Choke Point 2.0 SEC regulation" data-tags="bitcoin">
           <a class="news-card__media" tabindex="-1" href="/articles/2023-07-03_wall-street-is-moving-toward-bitcoin-4281be64/" aria-label="Read Wall Street Is Moving Toward Bitcoin">
             <img src="/assets/img/series/crypto-3-0a98ea7178-640.webp" alt="Two triangles of light rise apart above a dark ridge." width="1280" height="720" decoding="async" loading="lazy"><span class="cover-avatar" data-credit="adrian-keller" aria-hidden="true"></span>
@@ -4222,7 +4242,9 @@
             <a class="digest-topic" href="/topics/ethereum/">Ethereum</a><span>3 min read</span>
           </div>
         </article>
+</noscript>
     </section>
+    <p class="news-empty" id="news-empty" hidden>No matching articles.</p>
 </main>
 
 <footer class="footer">
@@ -4292,6 +4314,8 @@
   </div>
 </footer>
 
-<script src="/assets/js/site.js?v=db704bafdf898ac0"></script>
+<script src="/assets/js/search-terms.js?v=9b2ccd2564cd306b"></script>
+<script src="/assets/js/site.js?v=5552b8544995e780"></script>
+<script src="/assets/js/news.js?v=791de71fe77dbb89"></script>
 </body>
 </html>

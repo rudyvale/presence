@@ -10,8 +10,8 @@
 <link rel="icon" href="/assets/img/presence-icon.png" type="image/png">
 <script src="/assets/js/theme.js?v=6e6d87c6d2ac2486"></script>
 <link rel="stylesheet" href="/assets/css/fonts.css?v=cada80bc581fd7fe">
-<link rel="stylesheet" href="/assets/css/site.css?v=a670baa45d17c71a">
-<link rel="stylesheet" href="/assets/css/about.css?v=e46c78aa46c80bbe">
+<link rel="stylesheet" href="/assets/css/site.css?v=587578c058c94609">
+<link rel="stylesheet" href="/assets/css/about.css?v=7ab21b53f56cccbb">
 <template data-presence-slot="SEO:START"></template>
 <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -119,7 +119,7 @@
   </div>
 </header>
 
-<main id="main" class="wrap author-page">
+<main id="main" class="wrap author-page" data-listing="author">
       <article class="person-profile" id="contributor" aria-labelledby="contributor-name">
         <img class="profile-avatar portrait-mark" src="/assets/img/presence-logo.webp" width="132" height="132" alt="" fetchpriority="high" decoding="async">
         <div class="profile-copy">
@@ -129,8 +129,11 @@
           <div class="profile-social"><a class="profile-email" href="mailto:info@presence.news" aria-label="Email Presence Editorial" title="info@presence.news"></a></div>
         </div>
       </article>
-    <h2 class="profile-heading" id="coverage">Articles from Presence Editorial <span>727</span></h2>
-    <section class="profile-stories news-grid is-filtered" aria-label="Articles from Presence Editorial">
+    <div class="project-tools profile-tools">
+      <h2 class="profile-heading" id="coverage">Articles from Presence Editorial <span>727</span></h2>
+
+    </div>
+    <section id="news-grid" class="profile-stories news-grid is-filtered" aria-label="Articles from Presence Editorial">
         <article class="news-card news-card--crypto news-card--with-image" data-previous-urls="/articles/2025-03-21_paul-atkins-sec-chair-confirmation-hearing-set-for-next-week-d095988e/" data-topics="Policy crypto regulation Gary Gensler Paul Atkins SEC Senate confirmation hearing" data-tags="policy">
           <a class="news-card__media" tabindex="-1" href="/articles/2025-03-28_paul-atkins-sec-chair-confirmation-hearing-set-for-next-week-d095988e/" aria-label="Read Paul Atkins’ SEC Chair Confirmation Hearing Set for Next Week">
             <img src="/assets/img/series/crypto-2-aba19f70d0-640.webp" alt="A chain of luminous links stretches across a dark sky." width="1280" height="720" decoding="async" loading="lazy"><span class="cover-avatar" data-credit="presence" aria-hidden="true"></span>
@@ -1091,7 +1094,8 @@
             <a class="digest-topic" href="/topics/bitcoin/">Bitcoin</a><span>1 min read</span>
           </div>
         </article>
-    </section><nav class="archive-pagination" aria-label="Article pages"><a href="/author/presence-editorial/page/9/#coverage" rel="prev">← Newer</a><span>Page 10 of 13</span><a href="/author/presence-editorial/page/11/#coverage" rel="next">Older →</a></nav>
+    </section>
+    <p class="news-empty" id="news-empty" hidden>No matching articles.</p><nav class="archive-pagination" aria-label="Article pages"><a href="/author/presence-editorial/page/9/#coverage" rel="prev">← Newer</a><span>Page 10 of 13</span><a href="/author/presence-editorial/page/11/#coverage" rel="next">Older →</a></nav>
 </main>
 
 <footer class="footer">
@@ -1161,6 +1165,8 @@
   </div>
 </footer>
 
-<script src="/assets/js/site.js?v=db704bafdf898ac0"></script>
+<script src="/assets/js/search-terms.js?v=9b2ccd2564cd306b"></script>
+<script src="/assets/js/site.js?v=5552b8544995e780"></script>
+<script src="/assets/js/news.js?v=791de71fe77dbb89"></script>
 </body>
 </html>

@@ -10,8 +10,8 @@
 <link rel="icon" href="/assets/img/presence-icon.png" type="image/png">
 <script src="/assets/js/theme.js?v=6e6d87c6d2ac2486"></script>
 <link rel="stylesheet" href="/assets/css/fonts.css?v=cada80bc581fd7fe">
-<link rel="stylesheet" href="/assets/css/site.css?v=a670baa45d17c71a">
-<link rel="stylesheet" href="/assets/css/about.css?v=e46c78aa46c80bbe">
+<link rel="stylesheet" href="/assets/css/site.css?v=587578c058c94609">
+<link rel="stylesheet" href="/assets/css/about.css?v=7ab21b53f56cccbb">
 <template data-presence-slot="SEO:START"></template>
 <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -119,7 +119,7 @@
   </div>
 </header>
 
-<main id="main" class="wrap author-page">
+<main id="main" class="wrap author-page" data-listing="author">
       <article class="person-profile" id="contributor" aria-labelledby="contributor-name">
         <img class="profile-avatar portrait-mark" src="/assets/img/presence-logo.webp" width="132" height="132" alt="" fetchpriority="high" decoding="async">
         <div class="profile-copy">
@@ -129,8 +129,11 @@
           <div class="profile-social"><a class="profile-email" href="mailto:info@presence.news" aria-label="Email Presence" title="info@presence.news"></a></div>
         </div>
       </article>
-    <h2 class="profile-heading" id="coverage">Presence archive <span>3507</span></h2>
-    <section class="profile-stories news-grid is-filtered" aria-label="Presence archive">
+    <div class="project-tools profile-tools">
+      <h2 class="profile-heading" id="coverage">Presence archive <span>3507</span></h2>
+
+    </div>
+    <section id="news-grid" class="profile-stories news-grid is-filtered" aria-label="Presence archive">
         <article class="news-card news-card--technology news-card--with-image" data-previous-urls="/articles/2023-05-16_erc-6551-a-new-utility-layer-for-nfts-72900515/" data-topics="NFTs Ethereum ERC-6551 NFT security smart contract accounts token bound accounts" data-tags="nfts ethereum">
           <a class="news-card__media" tabindex="-1" href="/articles/2023-05-24_erc-6551-a-new-utility-layer-for-nfts-72900515/" aria-label="Read ERC-6551: A New Utility Layer for NFTs">
             <img src="/assets/img/series/technology-3-7febfffb58-640.webp" alt="A ribbon of light links two distant towers." width="1280" height="720" decoding="async" loading="lazy"><span class="cover-avatar" data-credit="presence" aria-hidden="true"></span>
@@ -296,7 +299,7 @@
             <span>2 min read</span>
           </div>
         </article>
-        <article class="news-card news-card--crypto news-card--with-image" data-previous-urls="/articles/2023-05-10_are-bitcoin-memecoins-taking-off-6779bbe5/" data-topics="Bitcoin blockspace congestion BRC-20 tokens decentralized scaling Memecoins transaction fees" data-tags="bitcoin">
+        <article class="news-card news-card--crypto news-card--with-image" data-previous-urls="/articles/2023-05-10_are-bitcoin-memecoins-taking-off-6779bbe5/" data-topics="Bitcoin Ethereum blockspace congestion BRC-20 tokens decentralized scaling Memecoins transaction fees" data-tags="bitcoin ethereum">
           <a class="news-card__media" tabindex="-1" href="/articles/2023-05-13_are-bitcoin-memecoins-taking-off-6779bbe5/" aria-label="Read Are Bitcoin Memecoins Taking Off?">
             <img src="/assets/img/series/crypto-1-e96479a6bf-640.webp" alt="An upright ridged coin casts a long reflection on a quiet sea." width="1280" height="720" decoding="async" loading="lazy"><span class="cover-avatar" data-credit="presence" aria-hidden="true"></span>
           </a>
@@ -306,7 +309,7 @@
             <time class="news-card__date" datetime="2023-05-13">May 13, 2023</time>
           </div>
           <h2><a href="/articles/2023-05-13_are-bitcoin-memecoins-taking-off-6779bbe5/">Are Bitcoin Memecoins Taking Off?</a></h2>
-          <p class="news-card__summary">May 10, 2023</p>
+          <p class="news-card__summary">As the rush into Ethereum memecoins cools, Bitcoin traders are experimenting with a wave of new tokens on their own network.</p>
           <div class="news-card__foot">
             <a class="digest-topic" href="/topics/bitcoin/">Bitcoin</a><span>5 min read</span>
           </div>
@@ -966,7 +969,7 @@
             <time class="news-card__date" datetime="2023-04-12">April 12, 2023</time>
           </div>
           <h2><a href="/articles/2023-04-12_how-to-improve-your-chances-of-a-zksync-airdrop-4aa75606/">How to Improve Your Chances of a zkSync Airdrop</a></h2>
-          <p class="news-card__summary">** 🚨 This article is not financial advice. It is for educational purposes only. Do your own research. 🚨</p>
+          <p class="news-card__summary">An April 2023 guide to trying zkSync and its applications, with a look at why activity alone cannot guarantee an airdrop.</p>
           <div class="news-card__foot">
             <span>2 min read</span>
           </div>
@@ -1031,7 +1034,8 @@
             <span>6 min read</span>
           </div>
         </article>
-    </section><nav class="archive-pagination" aria-label="Article pages"><a href="/author/presence/page/40/#coverage" rel="prev">← Newer</a><span>Page 41 of 59</span><a href="/author/presence/page/42/#coverage" rel="next">Older →</a></nav>
+    </section>
+    <p class="news-empty" id="news-empty" hidden>No matching articles.</p><nav class="archive-pagination" aria-label="Article pages"><a href="/author/presence/page/40/#coverage" rel="prev">← Newer</a><span>Page 41 of 59</span><a href="/author/presence/page/42/#coverage" rel="next">Older →</a></nav>
 </main>
 
 <footer class="footer">
@@ -1101,6 +1105,8 @@
   </div>
 </footer>
 
-<script src="/assets/js/site.js?v=db704bafdf898ac0"></script>
+<script src="/assets/js/search-terms.js?v=9b2ccd2564cd306b"></script>
+<script src="/assets/js/site.js?v=5552b8544995e780"></script>
+<script src="/assets/js/news.js?v=791de71fe77dbb89"></script>
 </body>
 </html>

@@ -10,7 +10,7 @@
 <link rel="icon" href="/assets/img/presence-icon.png" type="image/png">
 <script src="/assets/js/theme.js?v=6e6d87c6d2ac2486"></script>
 <link rel="stylesheet" href="/assets/css/fonts.css?v=cada80bc581fd7fe">
-<link rel="stylesheet" href="/assets/css/site.css?v=a670baa45d17c71a">
+<link rel="stylesheet" href="/assets/css/site.css?v=587578c058c94609">
 <template data-presence-slot="SEO:START"></template>
 <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -139,7 +139,7 @@
 <h2><strong>How the options model works</strong></h2>
 <p>It remains to be seen whether a sophisticated stablecoin system based on this specific prediction-market approach will emerge. The underlying theory, however, is already outlined in Vitalik’s June 1 research post.</p>
 <p>For example, 1 ETH could be divided into two tokens, <em><strong>P</strong></em> and <em><strong>N</strong></em>, defined by a price index (such as USD/ETH), a strike price, and a maturity date. At maturity, an oracle reads the index once: P pays out up to the strike, while N receives everything above it. The key relationship is <strong>P + N always equals 1 ETH</strong>.</p>
-<p>Because the two tokens cannot together exceed their underlying collateral, the system cannot become insolvent. And without loans or margin accounts, there is nothing to liquidate**.** P holders receive a “cash-like” claim (<em>like ETH with its upside sold off</em>), while N holders receive leveraged upside (<em>essentially a call option—a bet that pays off above the strike</em>). The two tokens naturally serve as counterparties to each other.</p>
+<p>Because the two tokens cannot together exceed their underlying collateral, the system cannot become insolvent. And without loans or margin accounts, there is nothing to liquidate. P holders receive a “cash-like” claim (<em>like ETH with its upside sold off</em>), while N holders receive leveraged upside (<em>essentially a call option—a bet that pays off above the strike</em>). The two tokens naturally serve as counterparties to each other.</p>
 <p>Unlike liquidation-based systems, which require continuous price feeds, an options-based design like this would consult its oracle only once, at maturity. That makes it possible to use <strong>slow oracles</strong>, such as TWAPs (time-weighted average prices) or prediction-market-style resolutions, which are more resistant to tampering.</p>
 <p>Even sharp price declines can be absorbed because settlement depends only on the price at maturity. However, a stablecoin built this way would experience ongoing price drift. Vitalik estimated it could reach <strong>1–4% per year</strong>, while arguing that the trade-off might be worthwhile for those seeking <em>non-USD</em> price stability.</p>
 <h2><strong>Teams exploring the model</strong></h2>
@@ -262,6 +262,6 @@
 </footer>
 
 <script src="/assets/js/reading.js?v=56231dbb159e05a6"></script>
-<script src="/assets/js/site.js?v=db704bafdf898ac0"></script>
+<script src="/assets/js/site.js?v=5552b8544995e780"></script>
 </body>
 </html>

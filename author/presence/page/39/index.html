@@ -10,8 +10,8 @@
 <link rel="icon" href="/assets/img/presence-icon.png" type="image/png">
 <script src="/assets/js/theme.js?v=6e6d87c6d2ac2486"></script>
 <link rel="stylesheet" href="/assets/css/fonts.css?v=cada80bc581fd7fe">
-<link rel="stylesheet" href="/assets/css/site.css?v=a670baa45d17c71a">
-<link rel="stylesheet" href="/assets/css/about.css?v=e46c78aa46c80bbe">
+<link rel="stylesheet" href="/assets/css/site.css?v=587578c058c94609">
+<link rel="stylesheet" href="/assets/css/about.css?v=7ab21b53f56cccbb">
 <template data-presence-slot="SEO:START"></template>
 <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -119,7 +119,7 @@
   </div>
 </header>
 
-<main id="main" class="wrap author-page">
+<main id="main" class="wrap author-page" data-listing="author">
       <article class="person-profile" id="contributor" aria-labelledby="contributor-name">
         <img class="profile-avatar portrait-mark" src="/assets/img/presence-logo.webp" width="132" height="132" alt="" fetchpriority="high" decoding="async">
         <div class="profile-copy">
@@ -129,8 +129,11 @@
           <div class="profile-social"><a class="profile-email" href="mailto:info@presence.news" aria-label="Email Presence" title="info@presence.news"></a></div>
         </div>
       </article>
-    <h2 class="profile-heading" id="coverage">Presence archive <span>3507</span></h2>
-    <section class="profile-stories news-grid is-filtered" aria-label="Presence archive">
+    <div class="project-tools profile-tools">
+      <h2 class="profile-heading" id="coverage">Presence archive <span>3507</span></h2>
+
+    </div>
+    <section id="news-grid" class="profile-stories news-grid is-filtered" aria-label="Presence archive">
         <article class="news-card news-card--crypto news-card--with-image" data-previous-urls="/articles/2023-08-12_sam-bankman-fried-is-in-jail-a0e29c4d/" data-topics="Base Friend.Tech PayPal USD Sam Bankman-Fried Weekly crypto news X token" data-tags="">
           <a class="news-card__media" tabindex="-1" href="/articles/2023-08-19_sam-bankman-fried-is-in-jail-a0e29c4d/" aria-label="Read Sam Bankman-Fried Is in Jail">
             <img src="/assets/img/series/crypto-3-0a98ea7178-640.webp" alt="Two triangles of light rise apart above a dark ridge." width="1280" height="720" decoding="async" loading="lazy"><span class="cover-avatar" data-credit="presence" aria-hidden="true"></span>
@@ -591,7 +594,7 @@
             <time class="news-card__date" datetime="2023-07-31">July 31, 2023</time>
           </div>
           <h2><a href="/articles/2023-07-31_a-guide-to-the-frax-stablecoin-125a5fae/">A Guide to the FRAX Stablecoin</a></h2>
-          <p class="news-card__summary">Updated: July 2023</p>
+          <p class="news-card__summary">How the FRAX stablecoin targets the US dollar and what its collateral means for people who hold it.</p>
           <div class="news-card__foot">
             <a class="digest-topic" href="/topics/stablecoins/">Stablecoins</a><span>3 min read</span>
           </div>
@@ -1031,7 +1034,8 @@
             <span>3 min read</span>
           </div>
         </article>
-    </section><nav class="archive-pagination" aria-label="Article pages"><a href="/author/presence/page/38/#coverage" rel="prev">← Newer</a><span>Page 39 of 59</span><a href="/author/presence/page/40/#coverage" rel="next">Older →</a></nav>
+    </section>
+    <p class="news-empty" id="news-empty" hidden>No matching articles.</p><nav class="archive-pagination" aria-label="Article pages"><a href="/author/presence/page/38/#coverage" rel="prev">← Newer</a><span>Page 39 of 59</span><a href="/author/presence/page/40/#coverage" rel="next">Older →</a></nav>
 </main>
 
 <footer class="footer">
@@ -1101,6 +1105,8 @@
   </div>
 </footer>
 
-<script src="/assets/js/site.js?v=db704bafdf898ac0"></script>
+<script src="/assets/js/search-terms.js?v=9b2ccd2564cd306b"></script>
+<script src="/assets/js/site.js?v=5552b8544995e780"></script>
+<script src="/assets/js/news.js?v=791de71fe77dbb89"></script>
 </body>
 </html>

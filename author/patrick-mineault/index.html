@@ -10,8 +10,8 @@
 <link rel="icon" href="/assets/img/presence-icon.png" type="image/png">
 <script src="/assets/js/theme.js?v=6e6d87c6d2ac2486"></script>
 <link rel="stylesheet" href="/assets/css/fonts.css?v=cada80bc581fd7fe">
-<link rel="stylesheet" href="/assets/css/site.css?v=a670baa45d17c71a">
-<link rel="stylesheet" href="/assets/css/about.css?v=e46c78aa46c80bbe">
+<link rel="stylesheet" href="/assets/css/site.css?v=587578c058c94609">
+<link rel="stylesheet" href="/assets/css/about.css?v=7ab21b53f56cccbb">
 <template data-presence-slot="SEO:START"></template>
 <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -122,7 +122,7 @@
   </div>
 </header>
 
-<main id="main" class="wrap author-page">
+<main id="main" class="wrap author-page" data-listing="author">
       <article class="person-profile" id="contributor" aria-labelledby="contributor-name">
         <img class="profile-avatar" src="/assets/img/authors/patrick-mineault.webp" width="132" height="132" alt="" fetchpriority="high" decoding="async">
         <div class="profile-copy">
@@ -131,8 +131,11 @@
           <p>Patrick Mineault is a neurotechnologist and founder of xcorr neuroAI consulting. He was previously a brain-computer interface engineer at Meta and a software engineer at Google.</p>
         </div>
       </article>
-    <h2 class="profile-heading" id="coverage">Articles by Patrick Mineault <span>1</span></h2>
-    <section class="profile-stories news-grid is-filtered" aria-label="Articles by Patrick Mineault">
+    <div class="project-tools profile-tools">
+      <h2 class="profile-heading" id="coverage">Articles by Patrick Mineault <span>1</span></h2>
+
+    </div>
+    <section id="news-grid" class="profile-stories news-grid is-filtered" aria-label="Articles by Patrick Mineault">
         <article class="news-card news-card--technology news-card--with-image" data-previous-urls="/articles/2022-08-04_applications-ai-models-of-the-brain-aka-neuroai/" data-topics="AI Science" data-tags="ai science">
           <a class="news-card__media" tabindex="-1" href="/articles/2022-08-04_modeling-the-brain-to-predict-what-people-see-and-hear/" aria-label="Read Modeling the Brain to Predict What People See and Hear">
             <img src="/assets/img/series/technology-2-9dedef5ace-640.webp" alt="An illuminated constellation extends from a face in profile." width="1280" height="720" decoding="async" loading="lazy"><span class="cover-avatar" data-credit="patrick-mineault" aria-hidden="true"></span>
@@ -150,6 +153,7 @@
           </div>
         </article>
     </section>
+    <p class="news-empty" id="news-empty" hidden>No matching articles.</p>
 </main>
 
 <footer class="footer">
@@ -219,6 +223,8 @@
   </div>
 </footer>
 
-<script src="/assets/js/site.js?v=db704bafdf898ac0"></script>
+<script src="/assets/js/search-terms.js?v=9b2ccd2564cd306b"></script>
+<script src="/assets/js/site.js?v=5552b8544995e780"></script>
+<script src="/assets/js/news.js?v=791de71fe77dbb89"></script>
 </body>
 </html>

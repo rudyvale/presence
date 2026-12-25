@@ -1070,6 +1070,11 @@ html .nav-search-link::after {
   font-size: 0.84rem;
 }
 
+/* Keep the footer below the viewport when a search narrows to a few hits. */
+main[data-listing] {
+  min-height: calc(100vh - var(--nav-height));
+  min-height: calc(100svh - var(--nav-height));
+}
 .news-empty {
   padding: 24px 0;
   border-top: 1px solid var(--line);
@@ -5442,23 +5447,23 @@ html:not(:has(.reading-progress)) .article-sidebar,
   font-weight: 450;
 }
 
-:root .news-grid:not(.digest, .is-filtered) .news-card:nth-of-type(-n+6) {
+:root .news-grid:not(.digest, .is-filtered) > .news-card:nth-of-type(-n+6) {
   --card-inset: 22px;
   grid-column: auto;
   padding-right: 0;
 }
 
-:root .news-grid:not(.digest, .is-filtered) .news-card:nth-of-type(-n+6) .news-card__meta {
+:root .news-grid:not(.digest, .is-filtered) > .news-card:nth-of-type(-n+6) .news-card__meta {
   margin-right: 46px;
   margin-bottom: 14px;
 }
 
-:root .news-grid:not(.digest, .is-filtered) .news-card:nth-of-type(-n+6) .news-card__summary {
+:root .news-grid:not(.digest, .is-filtered) > .news-card:nth-of-type(-n+6) .news-card__summary {
   display: block;
   text-wrap: pretty;
 }
 
-:root .news-grid:not(.digest, .is-filtered) .news-card:nth-of-type(-n+6) .news-card__foot {
+:root .news-grid:not(.digest, .is-filtered) > .news-card:nth-of-type(-n+6) .news-card__foot {
   gap: 2px 12px;
   text-wrap: balance;
 }
@@ -5466,7 +5471,7 @@ html:not(:has(.reading-progress)) .article-sidebar,
 /* Count articles only. The publishing template is also a child of the grid.
    Share the four text rows so a longer headline never pushes one byline out of line. */
 @supports (grid-template-rows: subgrid) {
-  :root .news-grid:not(.digest, .is-filtered) .news-card:nth-of-type(-n+6) {
+  :root .news-grid:not(.digest, .is-filtered) > .news-card:nth-of-type(-n+6) {
     display: grid;
     grid-row: span 4;
     grid-template-columns: minmax(0, 1fr);
@@ -5474,12 +5479,12 @@ html:not(:has(.reading-progress)) .article-sidebar,
     align-items: start;
   }
 
-  .news-grid:not(.digest, .is-filtered) .news-card:nth-of-type(-n+6) .news-card__foot {
+  .news-grid:not(.digest, .is-filtered) > .news-card:nth-of-type(-n+6) .news-card__foot {
     margin-top: 0;
   }
 }
 
-:root .news-grid:not(.digest, .is-filtered) .news-card:nth-of-type(-n+6) .news-card__media {
+:root .news-grid:not(.digest, .is-filtered) > .news-card:nth-of-type(-n+6) .news-card__media {
   display: none;
 }
 
@@ -5500,18 +5505,18 @@ html:not(:has(.reading-progress)) .article-sidebar,
 }
 :root .archive-row .archive-thumb { grid-row: 1 / span 2; }
 :root .archive-row h3,
-:root :is([data-listing="articles"], [data-listing="project"]) :is(.news-card:nth-of-type(n+7), .is-filtered .news-card) h2 {
+:root :is([data-listing="articles"], [data-listing="project"], [data-listing="author"]) :is(.news-card:nth-of-type(n+7), .is-filtered .news-card) h2 {
   font-size: var(--story-size);
   letter-spacing: -.025em;
 }
-:root :is([data-listing="articles"], [data-listing="project"]) :is(.news-card:nth-of-type(n+7), .is-filtered .news-card) {
+:root :is([data-listing="articles"], [data-listing="project"], [data-listing="author"]) :is(.news-card:nth-of-type(n+7), .is-filtered .news-card) {
   --card-inset: var(--story-inset);
 }
-:root :is([data-listing="articles"], [data-listing="project"]) :is(.news-card:nth-of-type(n+7), .is-filtered .news-card) .news-card__meta {
+:root :is([data-listing="articles"], [data-listing="project"], [data-listing="author"]) :is(.news-card:nth-of-type(n+7), .is-filtered .news-card) .news-card__meta {
   order: 1;
   margin: 8px 0 0;
 }
-:root :is([data-listing="articles"], [data-listing="project"]) :is(.news-card:nth-of-type(n+7), .is-filtered .news-card) .news-card__foot {
+:root :is([data-listing="articles"], [data-listing="project"], [data-listing="author"]) :is(.news-card:nth-of-type(n+7), .is-filtered .news-card) .news-card__foot {
   order: 2;
   padding-top: 4px;
 }
@@ -5576,7 +5581,7 @@ html:not(:has(.reading-progress)) .article-sidebar,
     grid-template-columns: minmax(0, 1fr);
   }
 
-  :root .news-grid:not(.digest, .is-filtered) .news-card:nth-of-type(-n+6) {
+  :root .news-grid:not(.digest, .is-filtered) > .news-card:nth-of-type(-n+6) {
     --card-inset: 16px;
   }
 }
@@ -5808,12 +5813,12 @@ button.bookmark { color: var(--muted); align-self: start; }
 .resume-reading:hover { text-decoration: underline; }
 
 :root .archive-row:has(.bookmark),
-:root :is([data-listing="articles"], [data-listing="project"]) .news-card,
+:root :is([data-listing="articles"], [data-listing="project"], [data-listing="author"]) .news-card,
 .search-hit:has(.bookmark) {
   position: relative;
   padding-right: 44px;
 }
-:root :is(.search-hit, .archive-row, :is([data-listing="articles"], [data-listing="project"]) .news-card) > .bookmark {
+:root :is(.search-hit, .archive-row, :is([data-listing="articles"], [data-listing="project"], [data-listing="author"]) .news-card) > .bookmark {
   position: absolute;
   right: 0;
   top: calc(var(--card-inset, 18px) + var(--mark-offset));
@@ -5830,11 +5835,11 @@ button.bookmark { color: var(--muted); align-self: start; }
   width: 13px;
   transform-origin: right center;
 }
-:root .news-grid:not(.digest, .is-filtered) .news-card:nth-of-type(-n+6) > .bookmark {
+:root .news-grid:not(.digest, .is-filtered) > .news-card:nth-of-type(-n+6) > .bookmark {
   top: calc(var(--card-inset) + .527rem - 22px);
 }
 .bookmark:focus-visible { outline-offset: -2px; }
-:is([data-listing="articles"], [data-listing="project"]) .digest-topic { display: none; }
+:is([data-listing="articles"], [data-listing="project"], [data-listing="author"]) .digest-topic { display: none; }
 
 @container navigation (width <= 1056px) or (width <= 66rem) {
   .nav-saved span { display: none; }
@@ -5948,6 +5953,9 @@ button.bookmark { color: var(--muted); align-self: start; }
   --story-size: clamp(1.31rem, 2.1vw, 1.82rem);
 }
 :root .news-grid.digest { display: block; }
+.news-grid > noscript[data-list-page] { grid-column: 1 / -1; }
+:root .news-grid > noscript[data-list-page]:not(:has(.news-card)) { display: none; }
+
 .digest-day {
   display: grid;
   grid-template-columns: max(16%, 6.25 * var(--story-size)) minmax(0, 1fr);
@@ -6006,7 +6014,7 @@ button.bookmark { color: var(--muted); align-self: start; }
 /* Newsreader capitals extend slightly above the font's nominal cap height. */
 @supports (text-box: trim-start cap alphabetic) {
   .digest-date, .digest-copy h2, .library-row h3, .archive-row h3, .search-hit h3,
-  :is([data-listing="articles"], [data-listing="project"]) :is(.news-card:nth-of-type(n+7), .is-filtered .news-card) h2 {
+  :is([data-listing="articles"], [data-listing="project"], [data-listing="author"]) :is(.news-card:nth-of-type(n+7), .is-filtered .news-card) h2 {
     text-box: trim-start cap alphabetic;
     padding-block-start: .055em;
   }
@@ -6014,7 +6022,7 @@ button.bookmark { color: var(--muted); align-self: start; }
 /* Match the cap line in engines without text-box trimming, keeping the row itself in place. */
 @supports not (text-box: trim-start cap alphabetic) {
   :where(.digest-date, .digest-copy h2, .library-row h3, .archive-row h3, .search-hit h3,
-      :is([data-listing="articles"], [data-listing="project"]) :is(.news-card:nth-of-type(n+7), .is-filtered .news-card) h2) {
+      :is([data-listing="articles"], [data-listing="project"], [data-listing="author"]) :is(.news-card:nth-of-type(n+7), .is-filtered .news-card) h2) {
     display: flow-root;
     &::before {
       content: "";

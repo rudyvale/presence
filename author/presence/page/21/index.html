@@ -10,8 +10,8 @@
 <link rel="icon" href="/assets/img/presence-icon.png" type="image/png">
 <script src="/assets/js/theme.js?v=6e6d87c6d2ac2486"></script>
 <link rel="stylesheet" href="/assets/css/fonts.css?v=cada80bc581fd7fe">
-<link rel="stylesheet" href="/assets/css/site.css?v=a670baa45d17c71a">
-<link rel="stylesheet" href="/assets/css/about.css?v=e46c78aa46c80bbe">
+<link rel="stylesheet" href="/assets/css/site.css?v=587578c058c94609">
+<link rel="stylesheet" href="/assets/css/about.css?v=7ab21b53f56cccbb">
 <template data-presence-slot="SEO:START"></template>
 <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -119,7 +119,7 @@
   </div>
 </header>
 
-<main id="main" class="wrap author-page">
+<main id="main" class="wrap author-page" data-listing="author">
       <article class="person-profile" id="contributor" aria-labelledby="contributor-name">
         <img class="profile-avatar portrait-mark" src="/assets/img/presence-logo.webp" width="132" height="132" alt="" fetchpriority="high" decoding="async">
         <div class="profile-copy">
@@ -129,8 +129,11 @@
           <div class="profile-social"><a class="profile-email" href="mailto:info@presence.news" aria-label="Email Presence" title="info@presence.news"></a></div>
         </div>
       </article>
-    <h2 class="profile-heading" id="coverage">Presence archive <span>3507</span></h2>
-    <section class="profile-stories news-grid is-filtered" aria-label="Presence archive">
+    <div class="project-tools profile-tools">
+      <h2 class="profile-heading" id="coverage">Presence archive <span>3507</span></h2>
+
+    </div>
+    <section id="news-grid" class="profile-stories news-grid is-filtered" aria-label="Presence archive">
         <article class="news-card news-card--crypto news-card--with-image" data-previous-urls="/articles/2025-01-22_circle-acquires-the-largest-tokenized-money-market-fund-e006ec1e/" data-topics="Tokenization Markets Circle acquisition real-world assets Stablecoins tokenized money market funds USDC USYC" data-tags="tokenization markets">
           <a class="news-card__media" tabindex="-1" href="/articles/2025-01-31_circle-acquires-the-largest-tokenized-money-market-fund-e006ec1e/" aria-label="Read Circle Acquires the Largest Tokenized Money Market Fund">
             <img src="/assets/img/series/crypto-1-e96479a6bf-640.webp" alt="An upright ridged coin casts a long reflection on a quiet sea." width="1280" height="720" decoding="async" loading="lazy"><span class="cover-avatar" data-credit="presence" aria-hidden="true"></span>
@@ -716,7 +719,7 @@
             <a class="digest-topic" href="/topics/policy/">Policy</a><span>1 min read</span>
           </div>
         </article>
-        <article class="news-card news-card--crypto news-card--with-image" data-previous-urls="/articles/2025-01-04_vitalik-buterin-donates-to-tornado-cash-defendants-legal-fund-638f3ae7/" data-topics="Crypto market news crypto privacy NFTs onchain social Open-source software Tornado Cash legal case" data-tags="">
+        <article class="news-card news-card--crypto news-card--with-image" data-previous-urls="/articles/2025-01-04_vitalik-buterin-donates-to-tornado-cash-defendants-legal-fund-638f3ae7/" data-topics="Ethereum Crypto market news crypto privacy NFTs onchain social Open-source software Tornado Cash legal case" data-tags="ethereum">
           <a class="news-card__media" tabindex="-1" href="/articles/2025-01-11_vitalik-buterin-donates-to-tornado-cash-defendants-legal-fund-638f3ae7/" aria-label="Read Vitalik Buterin Donates to Tornado Cash Defendants’ Legal Fund">
             <img src="/assets/img/series/crypto-1-e96479a6bf-640.webp" alt="An upright ridged coin casts a long reflection on a quiet sea." width="1280" height="720" decoding="async" loading="lazy"><span class="cover-avatar" data-credit="presence" aria-hidden="true"></span>
           </a>
@@ -726,9 +729,9 @@
             <time class="news-card__date" datetime="2025-01-11">January 11, 2025</time>
           </div>
           <h2><a href="/articles/2025-01-11_vitalik-buterin-donates-to-tornado-cash-defendants-legal-fund-638f3ae7/">Vitalik Buterin Donates to Tornado Cash Defendants’ Legal Fund</a></h2>
-          <p class="news-card__summary">NEWS ROUNDUP</p>
+          <p class="news-card__summary">Vitalik Buterin contributed 50 ETH to the legal defense of Roman Storm and Alexey Pertsev. The roundup also looks at Pepe’s rise.</p>
           <div class="news-card__foot">
-            <span>2 min read</span>
+            <a class="digest-topic" href="/topics/ethereum/">Ethereum</a><span>2 min read</span>
           </div>
         </article>
         <article class="news-card news-card--crypto news-card--with-image" data-previous-urls="/articles/2025-01-03_why-leading-ai-agent-tokens-are-rallying-3a378f09/" data-topics="AI AI agent tokens Base Crypto markets decentralized autonomous organizations investment DAOs tokenized AI agents" data-tags="ai">
@@ -1031,7 +1034,8 @@
             <a class="digest-topic" href="/topics/ai/">AI</a><span>4 min read</span>
           </div>
         </article>
-    </section><nav class="archive-pagination" aria-label="Article pages"><a href="/author/presence/page/20/#coverage" rel="prev">← Newer</a><span>Page 21 of 59</span><a href="/author/presence/page/22/#coverage" rel="next">Older →</a></nav>
+    </section>
+    <p class="news-empty" id="news-empty" hidden>No matching articles.</p><nav class="archive-pagination" aria-label="Article pages"><a href="/author/presence/page/20/#coverage" rel="prev">← Newer</a><span>Page 21 of 59</span><a href="/author/presence/page/22/#coverage" rel="next">Older →</a></nav>
 </main>
 
 <footer class="footer">
@@ -1101,6 +1105,8 @@
   </div>
 </footer>
 
-<script src="/assets/js/site.js?v=db704bafdf898ac0"></script>
+<script src="/assets/js/search-terms.js?v=9b2ccd2564cd306b"></script>
+<script src="/assets/js/site.js?v=5552b8544995e780"></script>
+<script src="/assets/js/news.js?v=791de71fe77dbb89"></script>
 </body>
 </html>

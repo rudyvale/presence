@@ -10,8 +10,8 @@
 <link rel="icon" href="/assets/img/presence-icon.png" type="image/png">
 <script src="/assets/js/theme.js?v=6e6d87c6d2ac2486"></script>
 <link rel="stylesheet" href="/assets/css/fonts.css?v=cada80bc581fd7fe">
-<link rel="stylesheet" href="/assets/css/site.css?v=a670baa45d17c71a">
-<link rel="stylesheet" href="/assets/css/about.css?v=e46c78aa46c80bbe">
+<link rel="stylesheet" href="/assets/css/site.css?v=587578c058c94609">
+<link rel="stylesheet" href="/assets/css/about.css?v=7ab21b53f56cccbb">
 <template data-presence-slot="SEO:START"></template>
 <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -119,7 +119,7 @@
   </div>
 </header>
 
-<main id="main" class="wrap author-page">
+<main id="main" class="wrap author-page" data-listing="author">
       <article class="person-profile" id="contributor" aria-labelledby="contributor-name">
         <img class="profile-avatar portrait-mark" src="/assets/img/presence-logo.webp" width="132" height="132" alt="" fetchpriority="high" decoding="async">
         <div class="profile-copy">
@@ -129,8 +129,11 @@
           <div class="profile-social"><a class="profile-email" href="mailto:info@presence.news" aria-label="Email Presence" title="info@presence.news"></a></div>
         </div>
       </article>
-    <h2 class="profile-heading" id="coverage">Presence archive <span>3507</span></h2>
-    <section class="profile-stories news-grid is-filtered" aria-label="Presence archive">
+    <div class="project-tools profile-tools">
+      <h2 class="profile-heading" id="coverage">Presence archive <span>3507</span></h2>
+
+    </div>
+    <section id="news-grid" class="profile-stories news-grid is-filtered" aria-label="Presence archive">
         <article class="news-card news-card--crypto news-card--with-image" data-previous-urls="/articles/2024-07-11_why-venture-capitalists-are-betting-on-decentralized-ai-300f5879/" data-topics="AI Governance AI agents Crypto and AI Decentralized AI investment risk open-source development Venture capital" data-tags="ai governance">
           <a class="news-card__media" tabindex="-1" href="/articles/2024-07-20_why-venture-capitalists-are-betting-on-decentralized-ai-300f5879/" aria-label="Read Why Venture Capitalists Are Betting on Decentralized AI">
             <img src="/assets/img/series/crypto-2-aba19f70d0-640.webp" alt="A chain of luminous links stretches across a dark sky." width="1280" height="720" decoding="async" loading="lazy"><span class="cover-avatar" data-credit="presence" aria-hidden="true"></span>
@@ -551,7 +554,7 @@
             <a class="digest-topic" href="/topics/exchanges/">Exchanges</a><span>1 min read</span>
           </div>
         </article>
-        <article class="news-card news-card--crypto news-card--with-image" data-previous-urls="/articles/2024-06-27_a-guide-to-base-understanding-ethereum-s-layer-2-network-ef3b10f1/" data-topics="Ethereum Networks Base Base ecosystem DeFi Ethereum Layer 2 OP Stack Optimistic rollups" data-tags="ethereum networks">
+        <article class="news-card news-card--crypto news-card--with-image" data-previous-urls="/articles/2024-06-27_a-guide-to-base-understanding-ethereum-s-layer-2-network-ef3b10f1/" data-topics="Ethereum Networks Coinbase Base Base ecosystem DeFi Ethereum Layer 2 OP Stack Optimistic rollups" data-tags="ethereum networks coinbase">
           <a class="news-card__media" tabindex="-1" href="/articles/2024-07-05_a-guide-to-base-understanding-ethereum-s-layer-2-network-ef3b10f1/" aria-label="Read A Guide to Base: Understanding Ethereum’s Layer 2 Network">
             <img src="/assets/img/series/crypto-1-e96479a6bf-640.webp" alt="An upright ridged coin casts a long reflection on a quiet sea." width="1280" height="720" decoding="async" loading="lazy"><span class="cover-avatar" data-credit="presence" aria-hidden="true"></span>
           </a>
@@ -561,7 +564,7 @@
             <time class="news-card__date" datetime="2024-07-05">July 5, 2024</time>
           </div>
           <h2><a href="/articles/2024-07-05_a-guide-to-base-understanding-ethereum-s-layer-2-network-ef3b10f1/">A Guide to Base: Understanding Ethereum’s Layer 2 Network</a></h2>
-          <p class="news-card__summary">June 27, 2024</p>
+          <p class="news-card__summary">How Coinbase’s Base network processes transactions on Ethereum’s second layer and what users need to move assets onto it.</p>
           <div class="news-card__foot">
             <a class="digest-topic" href="/topics/ethereum/">Ethereum</a><span>4 min read</span>
           </div>
@@ -1031,7 +1034,8 @@
             <a class="digest-topic" href="/topics/bitcoin/">Bitcoin</a><span>3 min read</span>
           </div>
         </article>
-    </section><nav class="archive-pagination" aria-label="Article pages"><a href="/author/presence/page/27/#coverage" rel="prev">← Newer</a><span>Page 28 of 59</span><a href="/author/presence/page/29/#coverage" rel="next">Older →</a></nav>
+    </section>
+    <p class="news-empty" id="news-empty" hidden>No matching articles.</p><nav class="archive-pagination" aria-label="Article pages"><a href="/author/presence/page/27/#coverage" rel="prev">← Newer</a><span>Page 28 of 59</span><a href="/author/presence/page/29/#coverage" rel="next">Older →</a></nav>
 </main>
 
 <footer class="footer">
@@ -1101,6 +1105,8 @@
   </div>
 </footer>
 
-<script src="/assets/js/site.js?v=db704bafdf898ac0"></script>
+<script src="/assets/js/search-terms.js?v=9b2ccd2564cd306b"></script>
+<script src="/assets/js/site.js?v=5552b8544995e780"></script>
+<script src="/assets/js/news.js?v=791de71fe77dbb89"></script>
 </body>
 </html>

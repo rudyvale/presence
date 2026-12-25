@@ -10,8 +10,8 @@
 <link rel="icon" href="/assets/img/presence-icon.png" type="image/png">
 <script src="/assets/js/theme.js?v=6e6d87c6d2ac2486"></script>
 <link rel="stylesheet" href="/assets/css/fonts.css?v=cada80bc581fd7fe">
-<link rel="stylesheet" href="/assets/css/site.css?v=a670baa45d17c71a">
-<link rel="stylesheet" href="/assets/css/about.css?v=e46c78aa46c80bbe">
+<link rel="stylesheet" href="/assets/css/site.css?v=587578c058c94609">
+<link rel="stylesheet" href="/assets/css/about.css?v=7ab21b53f56cccbb">
 <template data-presence-slot="SEO:START"></template>
 <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -122,7 +122,7 @@
   </div>
 </header>
 
-<main id="main" class="wrap author-page">
+<main id="main" class="wrap author-page" data-listing="author">
       <article class="person-profile" id="contributor" aria-labelledby="contributor-name">
         <img class="profile-avatar" src="/assets/img/authors/jean-yang.webp" width="132" height="132" alt="" fetchpriority="high" decoding="async">
         <div class="profile-copy">
@@ -131,8 +131,11 @@
           <p>Jean Yang is the founder and CEO of Akita Software. Previously, she was a professor of Computer Science at Carnegie Mellon University.</p>
         </div>
       </article>
-    <h2 class="profile-heading" id="coverage">Articles by Jean Yang <span>2</span></h2>
-    <section class="profile-stories news-grid is-filtered" aria-label="Articles by Jean Yang">
+    <div class="project-tools profile-tools">
+      <h2 class="profile-heading" id="coverage">Articles by Jean Yang <span>2</span></h2>
+
+    </div>
+    <section id="news-grid" class="profile-stories news-grid is-filtered" aria-label="Articles by Jean Yang">
         <article class="news-card news-card--technology news-card--with-image" data-previous-urls="/articles/2022-02-16_software-development-building-for-99-developers/" data-topics="Software" data-tags="software">
           <a class="news-card__media" tabindex="-1" href="/articles/2022-02-16_developer-tools-for-the-teams-outside-big-tech/" aria-label="Read Developer Tools for the Teams Outside Big Tech">
             <img src="/assets/img/series/technology-2-9dedef5ace-640.webp" alt="An illuminated constellation extends from a face in profile." width="1280" height="720" decoding="async" loading="lazy"><span class="cover-avatar" data-credit="jean-yang" aria-hidden="true"></span>
@@ -166,6 +169,7 @@
           </div>
         </article>
     </section>
+    <p class="news-empty" id="news-empty" hidden>No matching articles.</p>
 </main>
 
 <footer class="footer">
@@ -235,6 +239,8 @@
   </div>
 </footer>
 
-<script src="/assets/js/site.js?v=db704bafdf898ac0"></script>
+<script src="/assets/js/search-terms.js?v=9b2ccd2564cd306b"></script>
+<script src="/assets/js/site.js?v=5552b8544995e780"></script>
+<script src="/assets/js/news.js?v=791de71fe77dbb89"></script>
 </body>
 </html>

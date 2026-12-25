@@ -1597,7 +1597,7 @@
 
   // The static section pages load news.js after this shared script.
   if (document.querySelector("[data-listing]")) {
-    window.PresenceReader = Object.freeze({ makeBookmark, syncSaved, getList, storeList, announce, readStories, showRead });
+    window.PresenceReader = Object.freeze({ makeBookmark, syncSaved, getList, storeList, announce, readStories, showRead, registerPaths });
     window.PresenceSearch = Object.freeze({
       normalize, normalizeSearch, searchTerms, matchesTerms, keywordHint, suggestedQuery, saveSearchState
     });

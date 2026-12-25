@@ -10,8 +10,8 @@
 <link rel="icon" href="/assets/img/presence-icon.png" type="image/png">
 <script src="/assets/js/theme.js?v=6e6d87c6d2ac2486"></script>
 <link rel="stylesheet" href="/assets/css/fonts.css?v=cada80bc581fd7fe">
-<link rel="stylesheet" href="/assets/css/site.css?v=a670baa45d17c71a">
-<link rel="stylesheet" href="/assets/css/about.css?v=e46c78aa46c80bbe">
+<link rel="stylesheet" href="/assets/css/site.css?v=587578c058c94609">
+<link rel="stylesheet" href="/assets/css/about.css?v=7ab21b53f56cccbb">
 <template data-presence-slot="SEO:START"></template>
 <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -122,7 +122,7 @@
   </div>
 </header>
 
-<main id="main" class="wrap author-page">
+<main id="main" class="wrap author-page" data-listing="author">
       <article class="person-profile" id="contributor" aria-labelledby="contributor-name">
         <img class="profile-avatar" src="/assets/img/authors/tarun-chitra.webp" width="132" height="132" alt="" fetchpriority="high" decoding="async">
         <div class="profile-copy">
@@ -131,8 +131,11 @@
           <p>Tarun Chitra led the risk management platform Gauntlet and was a general partner at Robot Ventures.</p>
         </div>
       </article>
-    <h2 class="profile-heading" id="coverage">Articles by Tarun Chitra <span>1</span></h2>
-    <section class="profile-stories news-grid is-filtered" aria-label="Articles by Tarun Chitra">
+    <div class="project-tools profile-tools">
+      <h2 class="profile-heading" id="coverage">Articles by Tarun Chitra <span>1</span></h2>
+
+    </div>
+    <section id="news-grid" class="profile-stories news-grid is-filtered" aria-label="Articles by Tarun Chitra">
         <article class="news-card news-card--crypto news-card--with-image" data-previous-urls="/articles/2021-11-03_building-and-running-a-dao-why-governance-matters/" data-topics="Governance" data-tags="governance">
           <a class="news-card__media" tabindex="-1" href="/articles/2021-11-03_the-governance-choices-that-shape-a-dao/" aria-label="Read The Governance Choices That Shape a DAO">
             <img src="/assets/img/series/crypto-3-0a98ea7178-640.webp" alt="Two triangles of light rise apart above a dark ridge." width="1280" height="720" decoding="async" loading="lazy"><span class="cover-avatar" data-credit="tarun-chitra" aria-hidden="true"></span>
@@ -150,6 +153,7 @@
           </div>
         </article>
     </section>
+    <p class="news-empty" id="news-empty" hidden>No matching articles.</p>
 </main>
 
 <footer class="footer">
@@ -219,6 +223,8 @@
   </div>
 </footer>
 
-<script src="/assets/js/site.js?v=db704bafdf898ac0"></script>
+<script src="/assets/js/search-terms.js?v=9b2ccd2564cd306b"></script>
+<script src="/assets/js/site.js?v=5552b8544995e780"></script>
+<script src="/assets/js/news.js?v=791de71fe77dbb89"></script>
 </body>
 </html>

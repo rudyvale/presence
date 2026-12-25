@@ -10,8 +10,8 @@
 <link rel="icon" href="/assets/img/presence-icon.png" type="image/png">
 <script src="/assets/js/theme.js?v=6e6d87c6d2ac2486"></script>
 <link rel="stylesheet" href="/assets/css/fonts.css?v=cada80bc581fd7fe">
-<link rel="stylesheet" href="/assets/css/site.css?v=a670baa45d17c71a">
-<link rel="stylesheet" href="/assets/css/about.css?v=e46c78aa46c80bbe">
+<link rel="stylesheet" href="/assets/css/site.css?v=587578c058c94609">
+<link rel="stylesheet" href="/assets/css/about.css?v=7ab21b53f56cccbb">
 <template data-presence-slot="SEO:START"></template>
 <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -130,7 +130,7 @@
   </div>
 </header>
 
-<main id="main" class="wrap author-page">
+<main id="main" class="wrap author-page" data-listing="author">
       <article class="person-profile" id="ren-wu" aria-labelledby="ren-wu-name">
         <img class="profile-avatar" src="/assets/img/authors/ren-wu.jpg" width="132" height="132" alt="" fetchpriority="high" decoding="async">
         <div class="profile-copy">
@@ -140,8 +140,15 @@
           <div class="profile-social"><a class="profile-x" href="https://x.com/0xRenny" target="_blank" rel="noopener noreferrer" aria-label="Ren Wu on X" title="Ren Wu on X"></a><a class="profile-telegram" href="https://t.me/rennywu" target="_blank" rel="noopener noreferrer" aria-label="Ren Wu on Telegram" title="Ren Wu on Telegram"></a><a class="profile-email" href="mailto:ren@presence.news" aria-label="Email Ren Wu" title="ren@presence.news"></a></div>
         </div>
       </article>
-    <h2 class="profile-heading" id="coverage">Articles edited by Ren Wu <span>354</span></h2>
-    <section class="profile-stories news-grid is-filtered" aria-label="Articles edited by Ren Wu">
+    <div class="project-tools profile-tools">
+      <h2 class="profile-heading" id="coverage">Articles edited by Ren Wu <span>354</span></h2>
+      <div class="project-filter">
+        <label class="visually-hidden" for="news-search">Search articles by Ren Wu</label>
+        <input type="search" id="news-search" data-news-search autocomplete="off" placeholder="Search these articles">
+        <span class="visually-hidden" data-news-results aria-live="polite"></span>
+      </div>
+    </div>
+    <section id="news-grid" class="profile-stories news-grid is-filtered" aria-label="Articles edited by Ren Wu">
         <article class="news-card news-card--crypto news-card--with-image" data-previous-urls="/articles/2026-12-11_ledger-confirms-bitcoin-app-vulnerability-and-urges-taproot-users-to-move-funds-7a5fdb77/" data-topics="Bitcoin Security Bitcoin security cryptocurrency wallets Ledger nonce generation Taproot" data-tags="bitcoin security">
           <a class="news-card__media" tabindex="-1" href="/articles/2026-12-21_ledger-confirms-bitcoin-app-vulnerability-and-urges-taproot-users-to-move-funds-7a5fdb77/" aria-label="Read Ledger Confirms Bitcoin App Vulnerability and Urges Taproot Users to Move Funds">
             <img src="/assets/img/articles/2026-12-21_ledger-confirms-bitcoin-app-vulnerability-and-urges-taproot-users-to-move-funds-7a5fdb77/preview-5cb88be1708f.webp" alt="A bitcoin moves from a cracked hardware wallet toward a safe." width="1280" height="720" decoding="async" loading="lazy">
@@ -224,7 +231,7 @@
         </article>
         <article class="news-card news-card--technology news-card--with-image" data-previous-urls="/articles/2026-12-01_venice-adds-a-plugin-to-nous-research-s-hermes-agent-catalog-fcd332a6/" data-topics="AI AI agents AI plugins Hermes Agent Open-source software privacy Venice" data-tags="ai">
           <a class="news-card__media" tabindex="-1" href="/articles/2026-12-11_venice-adds-a-plugin-to-nous-research-s-hermes-agent-catalog-fcd332a6/" aria-label="Read Venice Adds a Plugin to Nous Research’s Hermes Agent Catalog">
-            <img src="/assets/img/articles/2026-12-11_venice-adds-a-plugin-to-nous-research-s-hermes-agent-catalog-fcd332a6/preview-6a59b8aef046.webp" alt="An illuminated constellation extends from a face in profile." width="1280" height="720" decoding="async" loading="lazy">
+            <img src="/assets/img/articles/2026-12-11_venice-adds-a-plugin-to-nous-research-s-hermes-agent-catalog-fcd332a6/preview-47c0b4877dfb.webp" alt="A small orange plug-in fits into the side of a mechanical assistant." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
             <span class="news-card__category">Technology</span>
@@ -240,7 +247,7 @@
         </article>
         <article class="news-card news-card--technology news-card--with-image" data-previous-urls="/articles/2026-11-30_anthropic-publishes-long-anticipated-lattice-attack-research-648cf6c3/" data-topics="Anthropic cryptography standards Ethereum security lattice cryptography post-quantum cryptography quantum algorithms" data-tags="">
           <a class="news-card__media" tabindex="-1" href="/articles/2026-12-08_anthropic-publishes-long-anticipated-lattice-attack-research-648cf6c3/" aria-label="Read Anthropic Publishes Long-Anticipated Lattice Attack Research">
-            <img src="/assets/img/articles/2026-12-08_anthropic-publishes-long-anticipated-lattice-attack-research-648cf6c3/preview-834b05cd7dff.webp" alt="A lone figure shelters falling luminous droplets under an umbrella." width="1280" height="720" decoding="async" loading="lazy">
+            <img src="/assets/img/articles/2026-12-08_anthropic-publishes-long-anticipated-lattice-attack-research-648cf6c3/preview-f5dffdd370c4.webp" alt="New research papers rest beside an opened envelope in a university library." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
             <span class="news-card__category">Technology</span>
@@ -256,7 +263,7 @@
         </article>
         <article class="news-card news-card--crypto news-card--with-image" data-previous-urls="/articles/2026-11-30_galaxy-led-group-to-buy-103-million-in-sky-2cdcd5f7/" data-topics="Galaxy Digital Onchain settlement Sky Frontier Foundation SKY token sale stUSDS lending pool USDS" data-tags="">
           <a class="news-card__media" tabindex="-1" href="/articles/2026-12-07_galaxy-led-group-to-buy-103-million-in-sky-2cdcd5f7/" aria-label="Read Galaxy-Led Group to Buy $103 Million in SKY">
-            <img src="/assets/img/articles/2026-12-07_galaxy-led-group-to-buy-103-million-in-sky-2cdcd5f7/preview-5c6ac958c512.webp" alt="A young shoot unfurls between colorful hills." width="1280" height="720" decoding="async" loading="lazy">
+            <img src="/assets/img/articles/2026-12-07_galaxy-led-group-to-buy-103-million-in-sky-2cdcd5f7/preview-f214155f95e0.webp" alt="Investors pool their contributions around a blue token at a round table." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
             <span class="news-card__category">Crypto</span>
@@ -272,7 +279,7 @@
         </article>
         <article class="news-card news-card--technology news-card--with-image" data-previous-urls="/articles/2026-12-03_ethereum-developers-set-jan-26-target-for-glamsterdam-mainnet-8ba261d5/" data-topics="Ethereum Networks Software Client releases Glamsterdam upgrade Hoodi testnet Post-quantum security" data-tags="ethereum networks software">
           <a class="news-card__media" tabindex="-1" href="/articles/2026-12-05_ethereum-developers-set-jan-26-target-for-glamsterdam-mainnet-8ba261d5/" aria-label="Read Ethereum Developers Set Jan. 26 Target for Glamsterdam Mainnet">
-            <img src="/assets/img/articles/2026-12-05_ethereum-developers-set-jan-26-target-for-glamsterdam-mainnet-8ba261d5/preview-15c56a01e174.webp" alt="A luminous wave of vertical bars travels through a dark field." width="1280" height="720" decoding="async" loading="lazy">
+            <img src="/assets/img/articles/2026-12-05_ethereum-developers-set-jan-26-target-for-glamsterdam-mainnet-8ba261d5/preview-ef5a7064f408.webp" alt="A pencil circles a tentative Ethereum upgrade date on a paper calendar." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
             <span class="news-card__category">Technology</span>
@@ -288,7 +295,7 @@
         </article>
         <article class="news-card news-card--technology news-card--with-image" data-previous-urls="/articles/2026-11-25_model-verification-proofs-still-fall-short-1fa89eb0/" data-topics="AI AI model verification AI security cryptographic proofs inference markets model fingerprinting open-weight inference" data-tags="ai">
           <a class="news-card__media" tabindex="-1" href="/articles/2026-12-05_model-verification-proofs-still-fall-short-1fa89eb0/" aria-label="Read Model Verification Proofs Still Fall Short">
-            <img src="/assets/img/articles/2026-12-05_model-verification-proofs-still-fall-short-1fa89eb0/preview-ae71d46b1112.webp" alt="Colored spheres roll along parallel tracks, changing direction as they fall." width="1280" height="720" decoding="async" loading="lazy">
+            <img src="/assets/img/articles/2026-12-05_model-verification-proofs-still-fall-short-1fa89eb0/preview-666ff9939bab.webp" alt="A small inspection gate clears a short slip while a long report waits outside." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
             <span class="news-card__category">Technology</span>
@@ -304,7 +311,7 @@
         </article>
         <article class="news-card news-card--crypto news-card--with-image" data-previous-urls="/articles/2026-12-01_sky-s-stusds-crunch-eases-after-69m-repayment-d87590fb/" data-topics="Governance DeFi lending Galaxy Digital Rune Christensen Sky governance SKY sale stUSDS" data-tags="governance">
           <a class="news-card__media" tabindex="-1" href="/articles/2026-12-04_sky-s-stusds-crunch-eases-after-69m-repayment-d87590fb/" aria-label="Read Sky’s stUSDS Crunch Eases After $69M Repayment">
-            <img src="/assets/img/articles/2026-12-04_sky-s-stusds-crunch-eases-after-69m-repayment-d87590fb/preview-46ad18e8a74c.webp" alt="A glowing card is offered by a stylized hand." width="1280" height="720" decoding="async" loading="lazy">
+            <img src="/assets/img/articles/2026-12-04_sky-s-stusds-crunch-eases-after-69m-repayment-d87590fb/preview-8e2651f0bcd9.webp" alt="A circular pool fills again while a gate across its outlet stays closed." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
             <span class="news-card__category">Crypto</span>
@@ -320,7 +327,7 @@
         </article>
         <article class="news-card news-card--crypto news-card--with-image" data-previous-urls="/articles/2026-11-24_aave-horizon-adds-neuberger-s-high-yield-hinc-fund-as-collateral-fe28d4e7/" data-topics="Aave Horizon Collateral markets Credit risk DeFi lending real-world assets Tokenized credit" data-tags="">
           <a class="news-card__media" tabindex="-1" href="/articles/2026-11-30_aave-horizon-adds-neuberger-s-high-yield-hinc-fund-as-collateral-fe28d4e7/" aria-label="Read Aave Horizon Adds Neuberger’s High-Yield HINC Fund as Collateral">
-            <img src="/assets/img/articles/2026-11-30_aave-horizon-adds-neuberger-s-high-yield-hinc-fund-as-collateral-fe28d4e7/preview-29cc7812fada.webp" alt="Light falls between the pillars of a monumental building." width="1280" height="720" decoding="async" loading="lazy">
+            <img src="/assets/img/articles/2026-11-30_aave-horizon-adds-neuberger-s-high-yield-hinc-fund-as-collateral-fe28d4e7/preview-542ecf8fa3d4.webp" alt="A bond certificate balances against a smaller stack of coins on a limited scale." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
             <span class="news-card__category">Crypto</span>
@@ -336,7 +343,7 @@
         </article>
         <article class="news-card news-card--crypto news-card--with-image" data-previous-urls="/articles/2026-11-25_lighter-opens-its-evm-devnet-to-all-developers-d34f1a28/" data-topics="Networks Software Ethereum EVM Perpetuals rollups Testnets zero-knowledge proofs" data-tags="networks software">
           <a class="news-card__media" tabindex="-1" href="/articles/2026-11-28_lighter-opens-its-evm-devnet-to-all-developers-d34f1a28/" aria-label="Read Lighter Opens Its EVM Devnet to All Developers">
-            <img src="/assets/img/articles/2026-11-28_lighter-opens-its-evm-devnet-to-all-developers-d34f1a28/preview-85e3913c01ce.webp" alt="A tiny figure walks among towering luminous stems." width="1280" height="720" decoding="async" loading="lazy">
+            <img src="/assets/img/articles/2026-11-28_lighter-opens-its-evm-devnet-to-all-developers-d34f1a28/preview-8f257065af39.webp" alt="Developers enter an open workshop where a model exchange is being assembled." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
             <span class="news-card__category">Crypto</span>
@@ -352,7 +359,7 @@
         </article>
         <article class="news-card news-card--crypto news-card--with-image" data-previous-urls="/articles/2026-11-13_ethlabs-abandons-quick-slots-to-pursue-post-quantum-ethereum-by-2027-c6a905cd/" data-topics="Ethereum AI AI security censorship resistance consensus Ethereum upgrades post-quantum cryptography" data-tags="ethereum ai">
           <a class="news-card__media" tabindex="-1" href="/articles/2026-11-21_ethlabs-abandons-quick-slots-to-pursue-post-quantum-ethereum-by-2027-c6a905cd/" aria-label="Read Ethlabs Abandons Quick Slots to Pursue Post-Quantum Ethereum by 2027">
-            <img src="/assets/img/articles/2026-11-21_ethlabs-abandons-quick-slots-to-pursue-post-quantum-ethereum-by-2027-c6a905cd/preview-149feefceb44.webp" alt="Bright bodies orbit a sphere on intersecting paths." width="1280" height="720" decoding="async" loading="lazy">
+            <img src="/assets/img/articles/2026-11-21_ethlabs-abandons-quick-slots-to-pursue-post-quantum-ethereum-by-2027-c6a905cd/preview-6df2eecb63db.webp" alt="Engineers fit a protective casing over Ethereum beneath a quantum computer." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
             <span class="news-card__category">Crypto</span>
@@ -368,7 +375,7 @@
         </article>
         <article class="news-card news-card--crypto news-card--with-image" data-previous-urls="/articles/2026-11-16_vitalik-becomes-a-total-bull-on-leanpcs-a8ed5cbc/" data-topics="Ethereum EIP-8288 leanPCS post-quantum cryptography quantum-safe signatures STARK proofs" data-tags="ethereum">
           <a class="news-card__media" tabindex="-1" href="/articles/2026-11-20_vitalik-becomes-a-total-bull-on-leanpcs-a8ed5cbc/" aria-label="Read Vitalik Becomes a “Total Bull” on leanPCS">
-            <img src="/assets/img/articles/2026-11-20_vitalik-becomes-a-total-bull-on-leanpcs-a8ed5cbc/preview-cfecc1af9b86.webp" alt="Two triangles of light rise apart above a dark ridge." width="1280" height="720" decoding="async" loading="lazy">
+            <img src="/assets/img/articles/2026-11-20_vitalik-becomes-a-total-bull-on-leanpcs-a8ed5cbc/preview-4e51caa07412.webp" alt="Vitalik Buterin watches a long signature fold into a compact seal." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
             <span class="news-card__category">Crypto</span>
@@ -384,7 +391,7 @@
         </article>
         <article class="news-card news-card--crypto news-card--with-image" data-previous-urls="/articles/2026-11-11_aave-v3-8-launches-with-a-new-reentrancy-guard-befaf3b3/" data-topics="Security Governance Aave governance Aave V3.8 DeFi security Flash loans Reentrancy protection Transient storage" data-tags="security governance">
           <a class="news-card__media" tabindex="-1" href="/articles/2026-11-18_aave-v3-8-launches-with-a-new-reentrancy-guard-befaf3b3/" aria-label="Read Aave V3.8 Launches With a New Reentrancy Guard">
-            <img src="/assets/img/articles/2026-11-18_aave-v3-8-launches-with-a-new-reentrancy-guard-befaf3b3/preview-19c443c5c074.webp" alt="A young shoot unfurls between colorful hills." width="1280" height="720" decoding="async" loading="lazy">
+            <img src="/assets/img/articles/2026-11-18_aave-v3-8-launches-with-a-new-reentrancy-guard-befaf3b3/preview-02a94468f140.webp" alt="One Aave ghost waits behind a locked gate while another passes through the revolving door." width="1280" height="720" decoding="async" loading="lazy">
           </a>
           <div class="news-card__meta">
             <span class="news-card__category">Crypto</span>
@@ -718,6 +725,7 @@
             <a class="digest-topic" href="/topics/ai/">AI</a><span>1 min read</span>
           </div>
         </article>
+<noscript data-list-page class="news-grid is-filtered">
         <article class="news-card news-card--crypto news-card--with-image" data-previous-urls="/articles/2026-08-03_hip-4-needs-to-reach-mainnet-before-the-midterms-28464f66/" data-topics="Policy Networks DeFi HIP-4 Hyperliquid permissionless deployment prediction markets sports markets U.S. midterms" data-tags="policy networks defi">
           <a class="news-card__media" tabindex="-1" href="/articles/2026-08-10_hip-4-needs-to-reach-mainnet-before-the-midterms-28464f66/" aria-label="Read HIP-4 Needs to Reach Mainnet Before the Midterms">
             <img src="/assets/img/articles/2026-08-10_hip-4-needs-to-reach-mainnet-before-the-midterms-28464f66/preview-368bbf24763d.webp" alt="A ribbon of light links two distant towers." width="1280" height="720" decoding="async" loading="lazy">
@@ -1294,6 +1302,8 @@
             <span>1 min read</span>
           </div>
         </article>
+</noscript>
+<noscript data-list-page class="news-grid is-filtered">
         <article class="news-card news-card--technology news-card--with-image" data-previous-urls="/articles/2026-04-16_titles-studio-expands-artist-owned-ai-model-tools-f802fc44/" data-topics="AI Stablecoins AI-generated art artist ownership creative tools digital provenance NFTs USDC royalties" data-tags="ai stablecoins">
           <a class="news-card__media" tabindex="-1" href="/articles/2026-04-18_titles-studio-expands-artist-owned-ai-model-tools-f802fc44/" aria-label="Read TITLES Studio Expands Artist-Owned AI Model Tools">
             <img src="/assets/img/series/technology-2-9dedef5ace-640.webp" alt="An illuminated constellation extends from a face in profile." width="1280" height="720" decoding="async" loading="lazy"><span class="cover-avatar" data-credit="ren-wu" aria-hidden="true"></span>
@@ -1870,6 +1880,8 @@
             <a class="digest-topic" href="/topics/coinbase/">Coinbase</a><span>4 min read</span>
           </div>
         </article>
+</noscript>
+<noscript data-list-page class="news-grid is-filtered">
         <article class="news-card news-card--crypto news-card--with-image" data-previous-urls="/articles/2025-10-14_monad-opens-mon-airdrop-claims-ahead-of-mainnet-launch-1d713af3/" data-topics="Networks Airdrop eligibility DeFi Ethereum-compatible chains Mainnet launch MON airdrop Monad" data-tags="networks">
           <a class="news-card__media" tabindex="-1" href="/articles/2025-10-21_monad-opens-mon-airdrop-claims-ahead-of-mainnet-launch-1d713af3/" aria-label="Read Monad Opens MON Airdrop Claims Ahead of Mainnet Launch">
             <img src="/assets/img/series/crypto-2-aba19f70d0-640.webp" alt="A chain of luminous links stretches across a dark sky." width="1280" height="720" decoding="async" loading="lazy"><span class="cover-avatar" data-credit="ren-wu" aria-hidden="true"></span>
@@ -2446,6 +2458,8 @@
             <a class="digest-topic" href="/topics/ethereum/">Ethereum</a><span>5 min read</span>
           </div>
         </article>
+</noscript>
+<noscript data-list-page class="news-grid is-filtered">
         <article class="news-card news-card--crypto news-card--with-image" data-previous-urls="/articles/2025-07-05_azuki-opens-an-anime-studio-of-its-own-52f6815e/" data-topics="Anime Bitcoin rewards Ethereum Gaming Music and crypto NFTs" data-tags="">
           <a class="news-card__media" tabindex="-1" href="/articles/2025-07-09_azuki-opens-an-anime-studio-of-its-own-52f6815e/" aria-label="Read Azuki Opens an Anime Studio of Its Own">
             <img src="/assets/img/series/crypto-1-e96479a6bf-640.webp" alt="An upright ridged coin casts a long reflection on a quiet sea." width="1280" height="720" decoding="async" loading="lazy"><span class="cover-avatar" data-credit="ren-wu" aria-hidden="true"></span>
@@ -3022,6 +3036,8 @@
             <a class="digest-topic" href="/topics/ethereum/">Ethereum</a><span>1 min read</span>
           </div>
         </article>
+</noscript>
+<noscript data-list-page class="news-grid is-filtered">
         <article class="news-card news-card--crypto news-card--with-image" data-previous-urls="/articles/2025-02-24_zora-turns-every-post-into-a-tradable-coin-da5e8dee/" data-topics="NFTs creator monetization ERC-20 tokens onchain social Uniswap Zora" data-tags="nfts">
           <a class="news-card__media" tabindex="-1" href="/articles/2025-02-25_zora-turns-every-post-into-a-tradable-coin-da5e8dee/" aria-label="Read Zora Turns Every Post Into a Tradable Coin">
             <img src="/assets/img/series/crypto-3-0a98ea7178-640.webp" alt="Two triangles of light rise apart above a dark ridge." width="1280" height="720" decoding="async" loading="lazy"><span class="cover-avatar" data-credit="ren-wu" aria-hidden="true"></span>
@@ -3598,6 +3614,8 @@
             <a class="digest-topic" href="/topics/ethereum/">Ethereum</a><span>1 min read</span>
           </div>
         </article>
+</noscript>
+<noscript data-list-page class="news-grid is-filtered">
         <article class="news-card news-card--companies news-card--with-image" data-previous-urls="/articles/2024-09-25_caroline-ellison-gets-two-year-prison-sentence-for-role-in-ftx-collapse-5bcbfd0f/" data-topics="Caroline Ellison fraud charges FTX collapse prosecutorial cooperation sentencing" data-tags="">
           <a class="news-card__media" tabindex="-1" href="/articles/2024-09-27_caroline-ellison-gets-two-year-prison-sentence-for-role-in-ftx-collapse-5bcbfd0f/" aria-label="Read Caroline Ellison Gets Two-Year Prison Sentence for Role in FTX Collapse">
             <img src="/assets/img/series/companies-1-1a2307c80f-640.webp" alt="Two figures meet across a narrow span between city towers." width="1280" height="720" decoding="async" loading="lazy"><span class="cover-avatar" data-credit="ren-wu" aria-hidden="true"></span>
@@ -4174,6 +4192,8 @@
             <a class="digest-topic" href="/topics/policy/">Policy</a><span>2 min read</span>
           </div>
         </article>
+</noscript>
+<noscript data-list-page class="news-grid is-filtered">
         <article class="news-card news-card--crypto news-card--with-image" data-previous-urls="/articles/2024-05-30_are-the-good-times-ending-9271007e/" data-topics="Deflation Inflation Interest rates Macroeconomics risk assets U.S. GDP" data-tags="">
           <a class="news-card__media" tabindex="-1" href="/articles/2024-06-02_are-the-good-times-ending-9271007e/" aria-label="Read Are the Good Times Ending?">
             <img src="/assets/img/series/crypto-1-e96479a6bf-640.webp" alt="An upright ridged coin casts a long reflection on a quiet sea." width="1280" height="720" decoding="async" loading="lazy"><span class="cover-avatar" data-credit="ren-wu" aria-hidden="true"></span>
@@ -4750,6 +4770,8 @@
             <a class="digest-topic" href="/topics/defi/">DeFi</a><span>3 min read</span>
           </div>
         </article>
+</noscript>
+<noscript data-list-page class="news-grid is-filtered">
         <article class="news-card news-card--crypto news-card--with-image" data-previous-urls="/articles/2023-11-13_are-spot-etf-expectations-getting-ahead-of-the-evidence-53973635/" data-topics="Markets Bitcoin ETFs Bitcoin futures Canadian spot ETFs Crypto investment demand ETF market expectations Grayscale trusts" data-tags="markets">
           <a class="news-card__media" tabindex="-1" href="/articles/2023-11-17_are-spot-etf-expectations-getting-ahead-of-the-evidence-53973635/" aria-label="Read Are Spot ETF Expectations Getting Ahead of the Evidence?">
             <img src="/assets/img/series/crypto-3-0a98ea7178-640.webp" alt="Two triangles of light rise apart above a dark ridge." width="1280" height="720" decoding="async" loading="lazy"><span class="cover-avatar" data-credit="ren-wu" aria-hidden="true"></span>
@@ -4808,7 +4830,7 @@
             <time class="news-card__date" datetime="2023-10-27">October 27, 2023</time>
           </div>
           <h2><a href="/articles/2023-10-27_a-guide-to-rainbow-wallet-d5ca843d/">A Guide to Rainbow Wallet</a></h2>
-          <p class="news-card__summary">Updated: Oct 2023</p>
+          <p class="news-card__summary">A guide to using Rainbow as a self-custody wallet on mobile and desktop, from managing assets to connecting to apps.</p>
           <div class="news-card__foot">
             <span>Editor · Ren Wu</span>
             <span>2 min read</span>
@@ -4856,7 +4878,7 @@
             <time class="news-card__date" datetime="2023-07-31">July 31, 2023</time>
           </div>
           <h2><a href="/articles/2023-07-31_a-guide-to-aave-s-gho-stablecoin-8a159d07/">A Guide to Aave’s GHO Stablecoin</a></h2>
-          <p class="news-card__summary">Updated: July 2023</p>
+          <p class="news-card__summary">How borrowing against collateral on Aave creates GHO, and what helps the stablecoin maintain its dollar peg.</p>
           <div class="news-card__foot">
             <span>Editor · Ren Wu</span>
             <a class="digest-topic" href="/topics/stablecoins/">Stablecoins</a><span>3 min read</span>
@@ -5326,6 +5348,8 @@
             <span>2 min read</span>
           </div>
         </article>
+</noscript>
+<noscript data-list-page class="news-grid is-filtered">
         <article class="news-card news-card--crypto news-card--with-image" data-previous-urls="/articles/2022-07-26_lido-ldo-a-trending-project-1e48acf9/" data-topics="DeFi Ethereum Merge LDO price performance Lido liquid staking stETH" data-tags="">
           <a class="news-card__media" tabindex="-1" href="/articles/2022-08-03_lido-ldo-a-trending-project-1e48acf9/" aria-label="Read Lido (LDO): A Trending Project 📈">
             <img src="/assets/img/series/crypto-1-e96479a6bf-640.webp" alt="An upright ridged coin casts a long reflection on a quiet sea." width="1280" height="720" decoding="async" loading="lazy"><span class="cover-avatar" data-credit="ren-wu" aria-hidden="true"></span>
@@ -5806,7 +5830,9 @@
             <a class="digest-topic" href="/topics/ethereum/">Ethereum</a><span>1 min read</span>
           </div>
         </article>
+</noscript>
     </section>
+    <p class="news-empty" id="news-empty" hidden>No matching articles.</p>
 </main>
 
 <footer class="footer">
@@ -5876,6 +5902,8 @@
   </div>
 </footer>
 
-<script src="/assets/js/site.js?v=db704bafdf898ac0"></script>
+<script src="/assets/js/search-terms.js?v=9b2ccd2564cd306b"></script>
+<script src="/assets/js/site.js?v=5552b8544995e780"></script>
+<script src="/assets/js/news.js?v=791de71fe77dbb89"></script>
 </body>
 </html>

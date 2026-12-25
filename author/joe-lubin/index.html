@@ -10,8 +10,8 @@
 <link rel="icon" href="/assets/img/presence-icon.png" type="image/png">
 <script src="/assets/js/theme.js?v=6e6d87c6d2ac2486"></script>
 <link rel="stylesheet" href="/assets/css/fonts.css?v=cada80bc581fd7fe">
-<link rel="stylesheet" href="/assets/css/site.css?v=a670baa45d17c71a">
-<link rel="stylesheet" href="/assets/css/about.css?v=e46c78aa46c80bbe">
+<link rel="stylesheet" href="/assets/css/site.css?v=587578c058c94609">
+<link rel="stylesheet" href="/assets/css/about.css?v=7ab21b53f56cccbb">
 <template data-presence-slot="SEO:START"></template>
 <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -122,7 +122,7 @@
   </div>
 </header>
 
-<main id="main" class="wrap author-page">
+<main id="main" class="wrap author-page" data-listing="author">
       <article class="person-profile" id="contributor" aria-labelledby="contributor-name">
         <img class="profile-avatar" src="/assets/img/authors/joe-lubin.webp" width="132" height="132" alt="" fetchpriority="high" decoding="async">
         <div class="profile-copy">
@@ -131,8 +131,11 @@
           <p>Joe Lubin is co-founder of Ethereum and CEO of Consensys, a blockchain technology company building applications and infrastructure around Ethereum.</p><small class="photo-credit">Photo by <a href="https://commons.wikimedia.org/wiki/File:Joseph_Lubin_(24961256615).jpg">Ivo Näpflin for Lift conference</a> · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></small>
         </div>
       </article>
-    <h2 class="profile-heading" id="coverage">Articles by Joe Lubin <span>1</span></h2>
-    <section class="profile-stories news-grid is-filtered" aria-label="Articles by Joe Lubin">
+    <div class="project-tools profile-tools">
+      <h2 class="profile-heading" id="coverage">Articles by Joe Lubin <span>1</span></h2>
+
+    </div>
+    <section id="news-grid" class="profile-stories news-grid is-filtered" aria-label="Articles by Joe Lubin">
         <article class="news-card news-card--crypto news-card--with-image" data-topics="AI Governance Ethereum Policy" data-tags="ai governance ethereum policy">
           <a class="news-card__media" tabindex="-1" href="/articles/2026-10-11_joe-lubin-decentralization-ai-web3/" aria-label="Read Joe Lubin on decentralization, AI and the next phase of Web3">
             <img src="/assets/img/articles/2026-10-11_joe-lubin-decentralization-ai-web3/thumbnail-3fdb65d8da4d.webp" alt="An illuminated constellation extends from a face in profile." width="1280" height="720" decoding="async" loading="lazy">
@@ -150,6 +153,7 @@
           </div>
         </article>
     </section>
+    <p class="news-empty" id="news-empty" hidden>No matching articles.</p>
 </main>
 
 <footer class="footer">
@@ -219,6 +223,8 @@
   </div>
 </footer>
 
-<script src="/assets/js/site.js?v=db704bafdf898ac0"></script>
+<script src="/assets/js/search-terms.js?v=9b2ccd2564cd306b"></script>
+<script src="/assets/js/site.js?v=5552b8544995e780"></script>
+<script src="/assets/js/news.js?v=791de71fe77dbb89"></script>
 </body>
 </html>
