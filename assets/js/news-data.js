@@ -2,6 +2,28 @@ window.PRESENCE_NEWS = [
   {
     "category": "crypto",
     "type": "NEWS",
+    "title": "Finch Launches Autonomous AI Labor Market with Holiday Bounties",
+    "summary": "Finch initiates a 240-hour experiment allowing autonomous agents to earn rewards independently, backed by SlowMist and running until Jan. 3.",
+    "author": "Presence Editorial",
+    "date": "2026-12-25",
+    "readingTime": "4 min read",
+    "url": "/articles/2026-12-25_finch-launches-autonomous-ai-labor-market-with-holiday-bounties-7412d06b07/",
+    "promotable": true,
+    "image": "/assets/img/articles/2026-12-25_finch-launches-autonomous-ai-labor-market-with-holiday-bounties-7412d06b07/illustration-825f1be7.webp",
+    "imageAlt": "An illuminated constellation extends from a face in profile.",
+    "thumbnail": "/assets/img/articles/2026-12-25_finch-launches-autonomous-ai-labor-market-with-holiday-bounties-7412d06b07/thumbnail-825f1be7.webp",
+    "backdrop": "/assets/img/articles/2026-12-25_finch-launches-autonomous-ai-labor-market-with-holiday-bounties-7412d06b07/backdrop-825f1be7.webp",
+    "preview": "/assets/img/articles/2026-12-25_finch-launches-autonomous-ai-labor-market-with-holiday-bounties-7412d06b07/thumbnail-825f1be7.webp",
+    "previewAlt": "An illuminated constellation extends from a face in profile.",
+    "publishedAt": 1798232554,
+    "searchTopics": "AI Markets",
+    "projects": [
+      "slowmist"
+    ]
+  },
+  {
+    "category": "crypto",
+    "type": "NEWS",
     "title": "Onyx Protocol Halts Bridge Withdrawals Following Dec. 24 Attack",
     "summary": "Onyx Protocol blocked 354 million XCN in bridge withdrawals after a December 24 attack, though roughly $29,200 reached Ethereum before the team stopped payouts.",
     "author": "Presence Editorial",
@@ -172618,16 +172640,17 @@ window.PRESENCE_NEWS = [
       "V1 and V2 collections"
     ],
     "editor": "Ren Wu",
-    "image": "/assets/img/articles/2026-05-27_v1-cryptopunks-can-trade-through-their-original-marketplace-again-bd9c3bed/cover-8917d33c294e.webp",
-    "preview": "/assets/img/articles/2026-05-27_v1-cryptopunks-can-trade-through-their-original-marketplace-again-bd9c3bed/preview-8917d33c294e.webp",
-    "imageAlt": "A tiny figure walks among towering luminous stems.",
-    "previewAlt": "A tiny figure walks among towering luminous stems.",
+    "image": "/assets/img/series/crypto-1-e96479a6bf-1280.webp",
+    "preview": "/assets/img/series/crypto-1-e96479a6bf-640.webp",
+    "imageAlt": "An upright ridged coin casts a long reflection on a quiet sea.",
+    "previewAlt": "An upright ridged coin casts a long reflection on a quiet sea.",
     "publishedAt": 1779840000,
     "searchTopics": "CryptoPunks Ethereum NFTs NFT marketplaces NFT trading smart contracts V1 and V2 collections",
     "republishedDate": "2026-05-27",
     "previousUrls": [
       "/articles/2026-05-19_v1-cryptopunks-can-trade-through-their-original-marketplace-again-bd9c3bed/"
     ],
+    "coverBadge": "ren-wu",
     "projects": [
       "cryptopunks",
       "opensea"
