@@ -1491,7 +1491,8 @@
     right.publishedAt - left.publishedAt ||
     (left.url < right.url ? -1 : left.url > right.url ? 1 : 0)
   ));
-  const editorialStories = publishedStories.filter((story) => story.promotable !== false);
+  const frontEligible = story => story.image && !story.coverBadge && story.promotable !== false;
+  const editorialStories = publishedStories.filter(frontEligible);
 
   const storyImageLink = (story, className) => {
     const link = document.createElement("a");
@@ -1620,6 +1621,7 @@
 
   const { readerCatalog, articleText } = document.querySelector("[data-reader-catalog]")?.dataset || {};
   const initialTotal = Number(frontStories?.dataset.count) || 0;
+  const browseTotal = Number(frontStories?.dataset.featured) || initialTotal;
   let catalogReady = !readerCatalog;
   let catalogLoading = false;
   let catalogError = false;
@@ -1820,7 +1822,9 @@
       if (archiveState.author) {
         if (byAuthor(item.authors, archiveState.author) || normalize(item.editor) === archiveState.author) direct.push(item);
       } else if (!terms.length) {
-        if (category !== "all" || !inEdition.has(item.localUrl)) direct.push(item);
+        // Only the unfiltered home feed is curated. Keep older stories
+        // accessible through search, sections, authors and projects.
+        if (category !== "all" || (!inEdition.has(item.localUrl) && (!frontStories || frontEligible(item)))) direct.push(item);
       } else if (item.projects.some(slug => projectSlugs.has(slug))) {
         direct.push(item);
       } else if (!isTicker) {
@@ -1932,20 +1936,23 @@
       }
     }
     const browse = !terms.length && !archiveState.author && archiveState.category === "all";
-    const available = archiveState.items.length - inEdition.size;
+    const available = frontStories ? editorialStories.length - inEdition.size : archiveState.items.length;
     const needCatalog = !catalogReady && (!browse || archiveState.visible > available);
     if (needCatalog) {
       if (focusNew) focusAfterLoad = true;
       loadCatalog();
     }
     const searchBody = searchArticleText(terms, projectMatches, key);
-    if (searchBody && !textTimer && !loadingText && !lookupText && !textError && !catalogError) {
-      textTimer = setTimeout(loadArticleText, 320);
+    // A two-letter prefix often turns into a ticker. Let the smaller
+    // catalog finish first and give the reader time for the last letter.
+    const shortPrefix = terms.length === 1 && key.length === 2 && projectMatches.length > 0;
+    if (searchBody && (!shortPrefix || catalogReady) && !textTimer && !loadingText && !lookupText && !textError && !catalogError) {
+      textTimer = setTimeout(loadArticleText, shortPrefix ? 700 : 320);
     }
     const busy = (needCatalog && catalogLoading) || (searchBody && (loadingText || textTimer));
     if (busy) archiveRoot.setAttribute("aria-busy", "true");
     const filtered = needCatalog && !browse ? [] : filteredArchiveItems(terms, projectMatches, key, searchBody);
-    const total = browse && !catalogReady ? Math.max(filtered.length, initialTotal - inEdition.size) : filtered.length;
+    const total = browse && !catalogReady ? Math.max(filtered.length, browseTotal - inEdition.size) : filtered.length;
     const visible = filtered.slice(0, needCatalog && browse ? archiveRoot.childElementCount || 24 : archiveState.visible);
     const previousCount = append ? archiveRoot.children.length : 0;
     const rows = visible.slice(previousCount).map(makeArchiveRow);
@@ -2078,6 +2085,7 @@
     image: story.thumbnail,
     imageAlt: story.imageAlt,
     coverBadge: story.coverBadge,
+    promotable: story.promotable,
     localUrl: story.url
   });
 

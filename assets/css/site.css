@@ -1499,8 +1499,42 @@ main[data-listing] {
 .archive-entry .vizor-sponsor a { color: var(--cyan); }
 .news-card__summary:empty { display: none; }
 .archive-entry .presence-footer a:is(:hover, :focus-visible) { color: var(--cyan); }
-.archive-entry .table-scroll { overflow-x: auto; }
-.archive-entry .table-scroll table { display: table; }
+.archive-entry .table-scroll {
+  margin: 1.5em 0;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+}
+.archive-entry .table-scroll table {
+  display: table;
+  margin: 0;
+  width: 100%;
+}
+.archive-entry .table-scroll th {
+  background: var(--panel);
+  color: var(--text);
+}
+.archive-entry .market-table table {
+  font-variant-numeric: tabular-nums;
+}
+.archive-entry .market-table caption {
+  text-align: left;
+  font-weight: 700;
+  padding: 0 0 .6em;
+}
+.archive-entry .market-table :is(td, th):not(:first-child) {
+  text-align: right;
+}
+.archive-entry .market-table td:not(:first-child) {
+  white-space: nowrap;
+}
+.archive-entry .market-table :is(td, th) {
+  vertical-align: middle;
+}
+@media (max-width: 520px) {
+  .archive-entry .market-table :is(td, th) {
+    padding: .65em .36em;
+  }
+}
 
 .article__info,
 .article__duration {
