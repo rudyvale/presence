@@ -1785,7 +1785,7 @@
   const directory = document.getElementById("author-directory")?.content;
   const siteLinks = [];
   if (pageResults) {
-    for (const link of document.querySelectorAll('#nav-menu a[href], .nav-account-link, .nav-saved, .footer__updates a[href="/newsletter/"]')) {
+    for (const link of document.querySelectorAll('#nav-menu a[href], .nav-account-link, .nav-saved, .footer a[href="/newsletter/"]')) {
       const label = link.textContent.trim();
       const keywords = link.classList.contains("nav-saved") ? "bookmarks continue reading" : "";
       siteLinks.push({ label, href: link.href, searchText: normalize(label + " " + keywords) });
