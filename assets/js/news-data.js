@@ -2,6 +2,28 @@ window.PRESENCE_NEWS = [
   {
     "category": "crypto",
     "type": "NEWS",
+    "title": "Scroll DAO Approves Private AI Network Amid DeFi Exit",
+    "summary": "Scroll DAO voted to convert its layer 2 into a permissioned AI network by Jan. 6, 2027, while requiring users to migrate assets to Ethereum before Jan. 1.",
+    "author": "Presence Editorial",
+    "date": "2026-12-26",
+    "readingTime": "4 min read",
+    "url": "/articles/2026-12-26_scroll-dao-approves-private-ai-network-amid-defi-exit-0386e2aa3a/",
+    "promotable": true,
+    "image": "/assets/img/articles/2026-12-26_scroll-dao-approves-private-ai-network-amid-defi-exit-0386e2aa3a/illustration-0e9846ff.webp",
+    "imageAlt": "A glowing idea takes shape in a translucent light bulb.",
+    "thumbnail": "/assets/img/articles/2026-12-26_scroll-dao-approves-private-ai-network-amid-defi-exit-0386e2aa3a/thumbnail-0e9846ff.webp",
+    "backdrop": "/assets/img/articles/2026-12-26_scroll-dao-approves-private-ai-network-amid-defi-exit-0386e2aa3a/backdrop-0e9846ff.webp",
+    "preview": "/assets/img/articles/2026-12-26_scroll-dao-approves-private-ai-network-amid-defi-exit-0386e2aa3a/thumbnail-0e9846ff.webp",
+    "previewAlt": "A glowing idea takes shape in a translucent light bulb.",
+    "publishedAt": 1798269458,
+    "searchTopics": "AI DeFi Governance Networks Ethereum",
+    "projects": [
+      "ethereum"
+    ]
+  },
+  {
+    "category": "crypto",
+    "type": "NEWS",
     "title": "Finch Launches Autonomous AI Labor Market with Holiday Bounties",
     "summary": "Finch initiates a 240-hour experiment allowing autonomous agents to earn rewards independently, backed by SlowMist and running until Jan. 3.",
     "author": "Presence Editorial",
