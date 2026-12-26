@@ -855,12 +855,16 @@
     };
     const updateResume = (position) => {
       if (!position) {
-        resume?.remove();
+        if (resume) preserve(() => resume.remove());
         resume = null;
         return;
       }
       if (!resume) {
-        resume = appendText(articleMeta, "button", "resume-reading", "");
+        // Adding the button reserves space below the credits. Keep the line
+        // being read in view, including on browsers without scroll anchoring.
+        preserve(() => {
+          resume = appendText(articleMeta, "button", "resume-reading", "");
+        });
         resume.type = "button";
         resume.addEventListener("click", restore);
       }
