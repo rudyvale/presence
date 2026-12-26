@@ -6,7 +6,18 @@
     <description>A daily digest of news, interviews and essays published by Presence.</description>
     <language>en</language>
     <atom:link rel="self" type="application/rss+xml" href="https://presence.news/newsletter/feed.xml" />
-    <lastBuildDate>Fri, 25 Dec 2026 21:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 21:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Presence Newsletter · Saturday, December 26, 2026</title>
+      <link>https://presence.news/newsletter/#issue-2026-12-26</link>
+      <guid isPermaLink="true">https://presence.news/newsletter/#issue-2026-12-26</guid>
+      <pubDate>Sat, 26 Dec 2026 21:00:00 GMT</pubDate>
+      <description>&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://presence.news/articles/2026-12-26_strategy-s-bitcoin-per-share-drops-despite-massive-accumulation-157813e4dc/"&gt;Strategy&amp;#x27;s Bitcoin Per Share Drops Despite Massive Accumulation&lt;/a&gt;&lt;p&gt;Michael Saylor&amp;#x27;s Strategy saw its Bitcoin per share fall 8.7% in 2026 as share dilution and preferred stock buybacks outweighed a net purchase of 182,500 BTC.&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://presence.news/articles/2026-12-26_scroll-dao-approves-private-ai-network-amid-defi-exit-0386e2aa3a/"&gt;Scroll DAO Approves Private AI Network Amid DeFi Exit&lt;/a&gt;&lt;p&gt;Scroll DAO voted to convert its layer 2 into a permissioned AI network by Jan. 6, 2027, while requiring users to migrate assets to Ethereum before Jan. 1.&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://presence.news/articles/2026-12-25_finch-launches-autonomous-ai-labor-market-with-holiday-bounties-7412d06b07/"&gt;Finch Launches Autonomous AI Labor Market with Holiday Bounties&lt;/a&gt;&lt;p&gt;Finch initiates a 240-hour experiment allowing autonomous agents to earn rewards independently, backed by SlowMist and running until Jan. 3.&lt;/p&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
+    </item>
     <item>
       <title>Presence Newsletter · Friday, December 25, 2026</title>
       <link>https://presence.news/newsletter/#issue-2026-12-25</link>
@@ -157,19 +168,6 @@
 &lt;li&gt;&lt;a href="https://presence.news/articles/2026-12-13_nyse-parent-s-futures-exchange-plans-to-accept-usdc-as-margin-7e9c59ca/"&gt;NYSE Parent’s Futures Exchange Plans to Accept USDC as Margin&lt;/a&gt;&lt;p&gt;Brokers at ICE Futures U.S. may be able to use Circle’s stablecoin as margin for selected crypto futures beginning Dec. 21.&lt;/p&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href="https://presence.news/articles/2026-12-13_the-legal-fight-behind-robinhood-s-perps-2a0be1a8/"&gt;The Legal Fight Behind Robinhood’s Perps&lt;/a&gt;&lt;p&gt;Robinhood’s U.S. perpetual futures reach customers through a European venue, relying on a legal classification now being challenged in court by CME.&lt;/p&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href="https://presence.news/articles/2026-12-13_the-standard-reserve-ends-development-and-plans-eth-refunds-for-holders-dd35bf35/"&gt;The Standard Reserve Ends Development and Plans ETH Refunds for Holders&lt;/a&gt;&lt;p&gt;Eighty days after launch, the self-described onchain central bank on Robinhood Chain is ending active development, burning team fee revenue and refunding holders in ETH.&lt;/p&gt;&lt;/li&gt;
-&lt;/ul&gt;</description>
-    </item>
-    <item>
-      <title>Presence Newsletter · Saturday, December 12, 2026</title>
-      <link>https://presence.news/newsletter/#issue-2026-12-12</link>
-      <guid isPermaLink="true">https://presence.news/newsletter/#issue-2026-12-12</guid>
-      <pubDate>Sat, 12 Dec 2026 21:00:00 GMT</pubDate>
-      <description>&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://presence.news/articles/2026-12-12_tangem-executes-first-quantum-safe-ethereum-transfer-without-bloc-2c633f0587/"&gt;Tangem Executes First Quantum-Safe Ethereum Transfer Without Blockchain Upgrade&lt;/a&gt;&lt;p&gt;Swiss wallet maker Tangem successfully executed a quantum-protected transaction on Ethereum using a hybrid signature system that requires no protocol changes or hardware replacement.&lt;/p&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://presence.news/articles/2026-12-12_figure-technology-solutions-launches-first-aaa-rated-on-chain-bon-5ba30515fd/"&gt;Figure Technology Solutions Launches First AAA-Rated On-Chain Bonds&lt;/a&gt;&lt;p&gt;Figure Technology Solutions issued its first AAA-rated bonds on a blockchain via a $261 million securitization backed by home equity lines of credit.&lt;/p&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://presence.news/articles/2026-12-12_ethereum-developers-consider-q1-2027-route-to-quantum-safe-validators-34ca4fe8/"&gt;Ethereum Developers Consider Q1 2027 Route to Quantum-Safe Validators&lt;/a&gt;&lt;p&gt;Ethlabs’ pq-orbit proposal would limit the number of validators voting in each epoch, avoiding a wait for leanVM but reducing some finality security.&lt;/p&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://presence.news/articles/2026-12-12_fireblocks-releases-quantum-resistant-bitcoin-format-as-nsa-calls-for-action-46635bcb/"&gt;Fireblocks Releases Quantum-Resistant Bitcoin Format as NSA Calls for Action&lt;/a&gt;&lt;p&gt;Fireblocks says its open-source PQB format operates under Bitcoin’s current rules and costs about $3 in computing per spend. The NSA, meanwhile, is urging an immediate move to post-quantum cryptography.&lt;/p&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://presence.news/articles/2026-12-12_venice-s-diem-has-a-credit-market-and-buyers-are-paying-up-701aa8a1/"&gt;Venice’s DIEM Has a Credit Market, and Buyers Are Paying Up&lt;/a&gt;&lt;p&gt;Holders are reselling unused Venice credits at a premium. Here’s why that value has not yet reached VVV.&lt;/p&gt;&lt;/li&gt;
 &lt;/ul&gt;</description>
     </item>
   </channel>
