@@ -28,6 +28,8 @@
   );
   const plurals = new Map([...abbreviations].filter(([term, aliases]) => aliases.includes(term + "s"))
     .map(([term]) => [term + "s", term]));
+  const wordForms = new Map([...abbreviations].map(([term, aliases]) =>
+    [term, [term, term.split("").join(" "), ...aliases].map(word => " " + word + " ")]));
   // A dotted initialism is one search term, not several one-letter substrings.
   const searchTerms = (value) => {
     const query = value.replace(/\b(?:[a-z]\.)+[a-z]\b\.?/gi, (match) => {
@@ -39,29 +41,49 @@
     return terms.length || !query.trim() ? terms : [query.trim()];
   };
   const matchesTerm = (text, term) => {
-    const aliases = abbreviations.get(term);
-    if (!aliases) return text.includes(term);
+    const forms = wordForms.get(term);
+    if (!forms) return text.includes(term);
     const words = " " + text + " ";
-    return words.includes(" " + term + " ") || words.includes(" " + term.split("").join(" ") + " ") ||
-      aliases.some((alias) => words.includes(" " + alias + " "));
+    return forms.some(form => words.includes(form));
   };
   const matchesTerms = (item, terms) => terms.every((term) => matchesTerm(item.searchText, term));
 
   // Resolve the small metadata set immediately. Search the body index only
   // for words still missing from a story, preserving mixed-field queries.
-  const textLookup = ({ urls, terms }) => {
-    const words = new Map(terms);
+  const textLookup = ({ urls, terms, postings }) => {
+    if (!Array.isArray(urls) || !Array.isArray(terms) || !Array.isArray(postings) ||
+        !urls.length || !terms.length || terms.length !== postings.length ||
+        !terms.every(word => typeof word === "string") ||
+        !postings.every(codes => typeof codes === "string")) {
+      throw new Error("Invalid search index");
+    }
+    // Decode just the posting lists selected by this query. The five-bit
+    // gaps correspond to pack() in the search index builder.
+    const collect = (index, found) => {
+      const codes = postings[index];
+      let id = 0, scale = 1;
+      for (let i = 0; i < codes.length; ++i) {
+        const code = codes.charCodeAt(i) - 48;
+        id += (code & 31) * scale;
+        if (code < 32) {
+          found.add(urls[id]);
+          scale = 1;
+        } else {
+          scale *= 32;
+        }
+      }
+    };
     const cache = new Map();
     return (term) => {
       if (cache.has(term)) return cache.get(term);
       const found = new Set();
       if (abbreviations.has(term)) {
-        for (const id of words.get("@" + term) || []) found.add(urls[id]);
+        const index = terms.indexOf("@" + term);
+        if (index >= 0) collect(index, found);
       } else {
-        for (const [word, ids] of words) {
-          if (!word.startsWith("@") && word.includes(term)) {
-            for (const id of ids) found.add(urls[id]);
-          }
+        for (let i = 0; i < terms.length; ++i) {
+          const word = terms[i];
+          if (!word.startsWith("@") && word.includes(term)) collect(i, found);
         }
       }
       if (cache.size >= 24) cache.delete(cache.keys().next().value);
