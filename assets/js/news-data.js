@@ -2,6 +2,28 @@ window.PRESENCE_NEWS = [
   {
     "category": "crypto",
     "type": "NEWS",
+    "title": "Strategy's Bitcoin Per Share Drops Despite Massive Accumulation",
+    "summary": "Michael Saylor's Strategy saw its Bitcoin per share fall 8.7% in 2026 as share dilution and preferred stock buybacks outweighed a net purchase of 182,500 BTC.",
+    "author": "Presence Editorial",
+    "date": "2026-12-26",
+    "readingTime": "4 min read",
+    "url": "/articles/2026-12-26_strategy-s-bitcoin-per-share-drops-despite-massive-accumulation-157813e4dc/",
+    "promotable": true,
+    "image": "/assets/img/articles/2026-12-26_strategy-s-bitcoin-per-share-drops-despite-massive-accumulation-157813e4dc/illustration-04ac7053.webp",
+    "imageAlt": "A crack divides a luminous sphere into two halves.",
+    "thumbnail": "/assets/img/articles/2026-12-26_strategy-s-bitcoin-per-share-drops-despite-massive-accumulation-157813e4dc/thumbnail-04ac7053.webp",
+    "backdrop": "/assets/img/articles/2026-12-26_strategy-s-bitcoin-per-share-drops-despite-massive-accumulation-157813e4dc/backdrop-04ac7053.webp",
+    "preview": "/assets/img/articles/2026-12-26_strategy-s-bitcoin-per-share-drops-despite-massive-accumulation-157813e4dc/thumbnail-04ac7053.webp",
+    "previewAlt": "A crack divides a luminous sphere into two halves.",
+    "publishedAt": 1798297393,
+    "searchTopics": "Bitcoin",
+    "projects": [
+      "bitcoin"
+    ]
+  },
+  {
+    "category": "crypto",
+    "type": "NEWS",
     "title": "Scroll DAO Approves Private AI Network Amid DeFi Exit",
     "summary": "Scroll DAO voted to convert its layer 2 into a permissioned AI network by Jan. 6, 2027, while requiring users to migrate assets to Ethereum before Jan. 1.",
     "author": "Presence Editorial",
