@@ -9628,7 +9628,8 @@ window.PRESENCE_NEWS = [
     "republishedDate": "2026-10-03",
     "previousUrls": [
       "/articles/2026-09-23_nyse-and-blockchain-com-team-up-on-tokenized-stocks-a86a5b8a/"
-    ]
+    ],
+    "archiveBrief": true
   },
   {
     "category": "crypto",
@@ -24272,7 +24273,8 @@ window.PRESENCE_NEWS = [
     "coverBadge": "presence",
     "previousUrls": [
       "/articles/2021-05-31_layer-2s-a-new-frontier-for-opportunity-31ddde45/"
-    ]
+    ],
+    "archiveBrief": true
   },
   {
     "category": "crypto",
@@ -32544,6 +32546,7 @@ window.PRESENCE_NEWS = [
     "previousUrls": [
       "/articles/2020-07-16_ama-with-compound-founder-robert-leshner-9f1f76d7/"
     ],
+    "archiveBrief": true,
     "projects": [
       "compound"
     ]
@@ -37965,7 +37968,8 @@ window.PRESENCE_NEWS = [
     "coverBadge": "presence",
     "previousUrls": [
       "/articles/2026-12-11_venice-s-diem-credit-market-is-booming-e1c1977f/"
-    ]
+    ],
+    "archiveBrief": true
   },
   {
     "category": "crypto",
@@ -39799,7 +39803,8 @@ window.PRESENCE_NEWS = [
     "republishedDate": "2026-12-12",
     "previousUrls": [
       "/articles/2026-12-11_venice-s-diem-has-a-credit-market-and-buyers-are-paying-up-701aa8a1/"
-    ]
+    ],
+    "archiveBrief": true
   },
   {
     "category": "crypto",
@@ -44998,7 +45003,8 @@ window.PRESENCE_NEWS = [
     "coverBadge": "presence",
     "previousUrls": [
       "/articles/2021-05-03_the-flippening-0164080b/"
-    ]
+    ],
+    "archiveBrief": true
   },
   {
     "category": "crypto",
@@ -63963,7 +63969,8 @@ window.PRESENCE_NEWS = [
     "republishedDate": "2026-09-29",
     "previousUrls": [
       "/articles/2026-09-23_cftc-warns-prediction-markets-about-mention-contracts-8279d163/"
-    ]
+    ],
+    "archiveBrief": true
   },
   {
     "category": "crypto",
@@ -70313,7 +70320,8 @@ window.PRESENCE_NEWS = [
     "coverBadge": "presence",
     "previousUrls": [
       "/articles/2020-11-02_the-fight-still-ahead-a4a60c1e/"
-    ]
+    ],
+    "archiveBrief": true
   },
   {
     "category": "crypto",
@@ -72436,7 +72444,8 @@ window.PRESENCE_NEWS = [
     "republishedDate": "2026-09-26",
     "previousUrls": [
       "/articles/2026-09-17_senate-democrats-renew-push-for-clarity-talks-83bd7922/"
-    ]
+    ],
+    "archiveBrief": true
   },
   {
     "category": "crypto",
@@ -74290,7 +74299,7 @@ window.PRESENCE_NEWS = [
     "summary": "A new proposal would redirect Spark’s SPK buybacks into staking rewards. Here’s what stakers might earn—and what they would have to take on in return.",
     "author": "",
     "date": "2026-12-04",
-    "readingTime": "1 min read",
+    "readingTime": "2 min read",
     "url": "/articles/2026-12-08_spark-considers-turning-spk-buybacks-into-staking-rewards-2d44240e/",
     "promotable": true,
     "archiveTopics": [
@@ -92153,6 +92162,7 @@ window.PRESENCE_NEWS = [
     "previousUrls": [
       "/articles/2021-10-14_the-best-yield-opportunities-for-eth-usd-and-btc-in-q4-2021-fd027b9a/"
     ],
+    "archiveBrief": true,
     "projects": [
       "ethereum",
       "bitcoin"
@@ -102250,7 +102260,8 @@ window.PRESENCE_NEWS = [
     "coverBadge": "presence",
     "previousUrls": [
       "/articles/2021-06-04_nfts-remain-active-033892b3/"
-    ]
+    ],
+    "archiveBrief": true
   },
   {
     "category": "crypto",
@@ -102553,7 +102564,8 @@ window.PRESENCE_NEWS = [
     "coverBadge": "brandon-christophe-porter",
     "previousUrls": [
       "/articles/2020-10-19_gradually-then-suddenly-e50edae4/"
-    ]
+    ],
+    "archiveBrief": true
   },
   {
     "category": "crypto",
@@ -130862,7 +130874,8 @@ window.PRESENCE_NEWS = [
     "coverBadge": "presence",
     "previousUrls": [
       "/articles/2024-02-14_stacks-rallies-as-bitcoin-climbs-a76fc517/"
-    ]
+    ],
+    "archiveBrief": true
   },
   {
     "category": "crypto",
@@ -131815,7 +131828,8 @@ window.PRESENCE_NEWS = [
     "coverBadge": "presence",
     "previousUrls": [
       "/articles/2021-06-28_bull-market-unease-19de9e8a/"
-    ]
+    ],
+    "archiveBrief": true
   },
   {
     "category": "crypto",
@@ -135718,7 +135732,8 @@ window.PRESENCE_NEWS = [
     "republishedDate": "2026-09-25",
     "previousUrls": [
       "/articles/2026-09-17_s-p-global-to-acquire-openzeppelin-5c72566c/"
-    ]
+    ],
+    "archiveBrief": true
   },
   {
     "category": "crypto",
@@ -137045,6 +137060,7 @@ window.PRESENCE_NEWS = [
     "previousUrls": [
       "/articles/2021-10-25_ethereum-in-2025-076ee2cb/"
     ],
+    "archiveBrief": true,
     "projects": [
       "ethereum"
     ]
@@ -143632,7 +143648,8 @@ window.PRESENCE_NEWS = [
     "coverBadge": "presence",
     "previousUrls": [
       "/articles/2021-10-18_politicians-are-turning-their-attention-to-crypto-9f4ad789/"
-    ]
+    ],
+    "archiveBrief": true
   },
   {
     "category": "crypto",
@@ -148255,6 +148272,7 @@ window.PRESENCE_NEWS = [
     "previousUrls": [
       "/articles/2026-08-31_strategy-resumes-bitcoin-purchases-as-bitmine-extends-its-eth-buying-streak-d4ef831f/"
     ],
+    "archiveBrief": true,
     "projects": [
       "bitmine",
       "strategy",
@@ -172619,7 +172637,8 @@ window.PRESENCE_NEWS = [
     "republishedDate": "2026-09-22",
     "previousUrls": [
       "/articles/2026-09-17_vitalik-says-ai-could-improve-cybersecurity-4c4e914d/"
-    ]
+    ],
+    "archiveBrief": true
   },
   {
     "category": "crypto",
@@ -185803,7 +185822,8 @@ window.PRESENCE_NEWS = [
     "coverBadge": "presence",
     "previousUrls": [
       "/articles/2025-08-14_five-airdrop-opportunities-to-track-in-august-2025-9257bf6f/"
-    ]
+    ],
+    "archiveBrief": true
   },
   {
     "category": "crypto",
@@ -190228,7 +190248,8 @@ window.PRESENCE_NEWS = [
     "coverBadge": "presence",
     "previousUrls": [
       "/articles/2021-04-19_six-tips-for-succeeding-in-this-bull-market-b90204e0/"
-    ]
+    ],
+    "archiveBrief": true
   },
   {
     "category": "crypto",
@@ -199512,7 +199533,8 @@ window.PRESENCE_NEWS = [
     "coverBadge": "presence",
     "previousUrls": [
       "/articles/2022-08-04_webaverse-explained-d035f70f/"
-    ]
+    ],
+    "archiveBrief": true
   },
   {
     "category": "crypto",
@@ -200852,7 +200874,8 @@ window.PRESENCE_NEWS = [
     "coverBadge": "presence",
     "previousUrls": [
       "/articles/2021-06-21_time-to-put-down-roots-90e0e5c0/"
-    ]
+    ],
+    "archiveBrief": true
   },
   {
     "category": "crypto",

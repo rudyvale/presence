@@ -795,7 +795,7 @@
     };
     addReadingSize(body, preserve);
     window.PresenceReading?.start({body, blocks, url, preserve, announce, articleIcon,
-      getList, storeList, safeStoryUrl, markRead, readStories});
+      getList, storeList, safeStoryUrl});
     const savePosition = (position) => {
       const rest = positions().filter((entry) => entry.url !== url);
       const next = position ? [position, ...rest].slice(0, 20) : rest;
@@ -813,7 +813,7 @@
       if (bounds.bottom <= innerHeight + 1) {
         // Visiting the bio from the byline should leave an unfinished story in the library.
         if (!atProfile) {
-          if (!document.body.hasAttribute("data-keep-unread") && bounds.bottom >= top) markRead(url, true);
+          if (bounds.bottom >= top) markRead(url, true);
           savePosition(null);
         }
         return;

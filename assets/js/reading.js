@@ -266,7 +266,7 @@ window.PresenceReading = (() => {
   };
 
   const start = options => {
-    const {articleIcon, body, preserve, url, readStories, markRead, announce} = options;
+    const {articleIcon, preserve} = options;
     const bar = document.querySelector(".reading-progress");
     const commands = make(bar, "div", "reader-commands");
     const focus = button(commands, "", () => {
@@ -280,23 +280,6 @@ window.PresenceReading = (() => {
     focus.title = "Focus mode";
     focus.setAttribute("aria-label", "Focus mode");
     focus.setAttribute("aria-pressed", "false");
-    const end = make(body.parentNode, "div", "article-end");
-    body.after(end);
-    const mark = button(end, "", () => {
-      const complete = !readStories().has(url);
-      if (!markRead(url, complete)) return announce("Couldn’t save reading status");
-      document.body.toggleAttribute("data-keep-unread", !complete);
-      update();
-    });
-    const update = () => {
-      const done = readStories().has(url);
-      mark.textContent = done ? "Mark as unread" : "Mark as read";
-    };
-    update();
-    window.addEventListener("storage", update);
-    window.addEventListener("pageshow", update);
-    window.addEventListener("presence-read", update);
-    make(end, "a", "", "Saved stories →").href = "/saved/";
     selectPassage(options);
     bar.querySelector(".reading-size").before(commands);
   };
