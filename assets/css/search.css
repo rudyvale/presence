@@ -202,8 +202,7 @@
 /* The archive link follows the results. Wait for the initial query before
    showing it so it never jumps from the suggestions to the end of the list. */
 @media (scripting: enabled) {
-  .search-page main:has(.search-bar__field[hidden]) .search-browse,
-  .search-grid[aria-busy="true"] ~ .search-browse {
+  .search-page main:has(.search-bar__field[hidden]) .search-browse {
     visibility: hidden;
   }
 }

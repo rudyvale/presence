@@ -3,7 +3,7 @@
   const listing = document.querySelector("[data-listing]");
   const articleCategory = listing?.dataset.category;
   const newsPage = listing?.dataset.listing === "news";
-  const profilePage = ["project", "author"].includes(listing?.dataset.listing);
+  const projectPage = listing?.dataset.listing === "project";
 
   const redirectLegacyCategory = () => {
     const category = window.location.hash.slice(1).toLowerCase();
@@ -23,13 +23,12 @@
   const empty = document.getElementById("news-empty");
   const search = document.querySelector("[data-news-search]");
   const results = document.querySelector("[data-news-results]");
-  const profileCount = listing?.querySelector(".project-tools h2 span");
-  if (!listing || !grid || !empty || (!profilePage && !(search instanceof HTMLInputElement))) return;
+  const projectCount = listing?.querySelector("#project-heading span");
+  if (!listing || !grid || !empty || (!projectPage && !(search instanceof HTMLInputElement))) return;
 
   const { normalize, normalizeSearch, searchTerms, matchesTerms, keywordHint, suggestedQuery, saveSearchState } = window.PresenceSearch;
   const digest = newsPage || listing.dataset.listing === "topic";
-  const { makeBookmark, registerPaths, syncSaved } = window.PresenceReader;
-  const indexCard = (element) => {
+  const cards = Array.from(grid.querySelectorAll(".news-card"), (element) => {
     const category = normalize(element.querySelector(".news-card__category").textContent);
     const title = element.querySelector("h2").textContent;
     const authors = Array.from(element.querySelectorAll(".news-card__foot > span:not(:last-child)"),
@@ -37,95 +36,23 @@
     const summary = element.querySelector(".news-card__summary").textContent;
     const type = element.querySelector(".news-card__type")?.textContent || "";
     const topic = element.dataset.topics || element.querySelector(".digest-topic")?.textContent || "";
-    // A card in an inert template has no document base URL yet.
-    const url = element.querySelector("h2 a").getAttribute("href");
-    if (element.dataset.previousUrls) registerPaths(url, element.dataset.previousUrls.split(" "));
-    const tags = (element.dataset.tags || "").split(" ").filter(Boolean);
-    const date = element.querySelector(".news-card__date").dateTime;
-    const group = digest ? element.closest(".digest-day") : null;
-    return { element, category, title, authors, url, date, tags, group,
-      searchText: normalizeSearch([title, summary, authors, category, type, topic].join(" ")) };
-  };
-  const prepare = ({ element, url, title }) => {
-    if (element.querySelector(".bookmark")) return;
-    const mark = makeBookmark(url, title);
+    const url = element.querySelector("h2 a").pathname;
+    const mark = window.PresenceReader.makeBookmark(url, title);
     if (digest) element.append(mark);
     else element.prepend(mark);
-  };
-  const cards = Array.from(grid.querySelectorAll(".news-card"), indexCard);
-  cards.forEach(prepare);
+    const tags = (element.dataset.tags || "").split(" ").filter(Boolean);
+    const date = element.querySelector(".news-card__date").dateTime;
+    return { element, category, title, authors, url, date, tags, searchText: normalizeSearch([title, summary, authors, category, type, topic].join(" ")) };
+  });
 
-  // Short or already paginated profile lists still support bookmarks.
+  // Short project lists still support bookmarks and reading progress.
   if (!search) {
-    syncSaved();
+    window.PresenceReader.syncSaved();
     window.PresenceReader.showRead(grid);
     return;
   }
-  // Later batches are the same escaped HTML the server supplies without JS.
-  // Parse only local article markup, never query strings or browser storage.
-  const pending = Array.from(grid.querySelectorAll("noscript[data-list-page]"));
-  const paged = pending.length > 0;
-  const batchSize = cards.length || 36;
-  const nextBatch = () => {
-    const page = pending[0];
-    if (!page) return;
-    const template = document.createElement("template");
-    template.innerHTML = page.textContent;
-    cards.push(...Array.from(template.content.querySelectorAll(".news-card"), indexCard));
-    pending.shift();
-    page.remove();
-  };
-  // Only an active filter needs to index the entire archive. Yield between
-  // small runs so a new query, a scroll or clearing the input can interrupt it.
-  let indexing;
-  const indexRemaining = (finish) => {
-    const tick = () => {
-      const end = performance.now() + 8;
-      while (pending.length && performance.now() < end) nextBatch();
-      if (pending.length) indexing = setTimeout(tick, 0);
-      else finish();
-    };
-    indexing = setTimeout(tick, 0);
-  };
-  const more = document.createElement("button");
-  more.className = "archive-more";
-  more.type = "button";
-  more.hidden = true;
-  more.setAttribute("aria-controls", grid.id);
-  if (paged) grid.after(more);
-  let limit = batchSize;
-  let mounted = cards.slice();
-  const mount = (items, hasMore) => {
-    const rows = items.slice(0, limit);
-    more.hidden = items.length <= rows.length && !hasMore;
-    more.textContent = newsPage ? "Show more news" : "Show more articles";
-    const append = mounted.length <= rows.length && mounted.every((item, i) => rows[i] === item);
-    if (append && mounted.length === rows.length) return;
-    const fragment = document.createDocumentFragment();
-    const groups = new Map();
-    if (append && mounted.at(-1)?.group) {
-      const last = mounted.at(-1);
-      groups.set(last.group, last.element.parentElement);
-    }
-    for (const card of append ? rows.slice(mounted.length) : rows) {
-      prepare(card);
-      if (!card.group) {
-        fragment.append(card.element);
-        continue;
-      }
-      if (!groups.has(card.group)) {
-        const group = card.group.cloneNode(false);
-        const body = document.createElement("div");
-        group.append(card.group.querySelector("time").cloneNode(true), body);
-        groups.set(card.group, body);
-        fragment.append(group);
-      }
-      groups.get(card.group).append(card.element);
-    }
-    if (append) grid.append(fragment);
-    else grid.replaceChildren(fragment);
-    mounted = rows;
-  };
+  // Preserve the server-rendered rows and their image boxes while filtering.
+  const groups = Array.from(grid.querySelectorAll(".digest-day"));
   const filterNotice = document.createElement("p");
   filterNotice.className = "news-filter-notice";
   filterNotice.hidden = true;
@@ -306,28 +233,14 @@
   };
 
   const render = (requestedCategory) => {
-    clearTimeout(indexing);
     const category = !newsPage && categories.has(articleCategory)
       ? articleCategory
       : categories.has(requestedCategory) ? requestedCategory : "all";
+    const categoryStories = selectFeed(category === "all" ? cards : cards.filter((card) => card.category === category));
     const query = search.value.trim();
     const terms = searchTerms(query);
-    const mode = view();
-    const filtered = terms.length > 0 || (newsPage && category !== "all") || mode !== "all" || params().get("unread") === "1";
-    while (pending.length && !filtered && cards.length < limit) nextBatch();
-    const categoryStories = selectFeed(category === "all" ? cards : cards.filter((card) => card.category === category));
     const visibleStories = categoryStories.filter((card) => matchesTerms(card, terms));
-    const unconfigured = mode === "mine" && !followed().size;
-    const completeBrief = mode === "brief" && categoryStories.length === 5;
-    const busy = pending.length > 0 && filtered && !unconfigured && !completeBrief;
-    // All digests group complete days. Earlier days cannot displace five
-    // eligible reports from a more recent, already-indexed daily brief.
-    if (busy) indexRemaining(() => render(requestedCategory));
-    grid.setAttribute("aria-busy", String(busy));
-    if (profileCount) {
-      profileCount.dataset.total ??= profileCount.textContent;
-      profileCount.textContent = !terms.length ? profileCount.dataset.total : busy ? "…" : String(visibleStories.length);
-    }
+    if (projectCount) projectCount.textContent = String(visibleStories.length);
 
     filterNotice.hidden = !newsPage || category === "all";
     if (!filterNotice.hidden) {
@@ -337,14 +250,16 @@
       filterNotice.replaceChildren(category[0].toUpperCase() + category.slice(1) + " news", clear);
     }
 
-    grid.classList.toggle("is-filtered", profilePage || terms.length > 0);
-    mount(visibleStories, pending.length && !filtered);
-    syncSaved();
+    grid.classList.toggle("is-filtered", projectPage || terms.length > 0);
+    const visible = new Set(visibleStories);
+    for (const card of cards) card.element.hidden = !visible.has(card);
+    for (const group of groups) group.hidden = !group.querySelector(".news-card:not([hidden])");
+    window.PresenceReader.syncSaved();
     showRead(grid);
     empty.hidden = visibleStories.length > 0;
     if (!visibleStories.length) {
-      if (busy) empty.textContent = "Searching…";
-      else if (unconfigured) empty.hidden = true;
+      renderEmpty(terms, categoryStories, query);
+      if (view() === "mine" && !followed().size) empty.hidden = true;
       else if (!query && feed && params().get("unread") === "1") {
         empty.textContent = "You’re all caught up. ";
         const reset = document.createElement("button");
@@ -352,29 +267,18 @@
         reset.textContent = "Show read stories";
         reset.addEventListener("click", () => changeView(view()));
         empty.append(reset);
-      } else renderEmpty(terms, categoryStories, query);
+      }
     }
     if (results) {
       const count = visibleStories.length;
-      results.textContent = !query ? "" : busy ? "Searching…" : `${count} ${count === 1 ? "result" : "results"}`;
+      results.textContent = query ? `${count} ${count === 1 ? "result" : "results"}` : "";
     }
   };
 
   const categoryFromLocation = () => new URLSearchParams(window.location.search).get("category") || "all";
-  more.addEventListener("click", () => {
-    saveSearchState.flush();
-    const index = mounted.length;
-    limit += batchSize;
-    saveSearchState({ ...history.state, listingRows: limit }, location.href);
-    saveSearchState.flush();
-    render(categoryFromLocation());
-    mounted[index]?.element.querySelector("h2 a")?.focus();
-  });
   const restoreLocation = () => {
     if (redirectLegacyCategory()) return;
     setEditor(false);
-    const count = history.state?.listingRows;
-    limit = Number.isSafeInteger(count) && count > 0 ? Math.max(batchSize, count) : batchSize;
     search.value = (new URLSearchParams(window.location.search).get("q") || "").slice(0, search.maxLength);
     render(categoryFromLocation());
   };
@@ -382,7 +286,6 @@
   window.addEventListener("hashchange", restoreLocation);
   window.addEventListener("popstate", restoreLocation);
   search.addEventListener("input", () => {
-    limit = batchSize;
     const url = new URL(window.location.href);
     if (search.value.trim()) url.searchParams.set("q", search.value.trim());
     else url.searchParams.delete("q");

@@ -284,23 +284,20 @@
   mask: var(--icon) center / contain no-repeat;
 }
 
+.profile-rss { --icon: url("/assets/img/social-rss.svg"); }
 .profile-x { --icon: url("/assets/img/social-x.svg"); }
 .profile-linkedin { --icon: url("/assets/img/social-linkedin.svg"); }
 .profile-telegram { --icon: url("/assets/img/social-telegram.svg"); }
 .profile-email { --icon: url("/assets/img/social-email.svg"); }
 .profile-social .profile-email::before { width: 17px; height: 17px; }
 
-.profile-tools {
-  margin-top: clamp(36px, 5vw, 64px);
-}
-@media (max-width: 40rem) {
-  .profile-tools .project-filter { width: 100%; }
-}
 .profile-heading {
   display: flex;
   align-items: baseline;
   gap: .6rem;
-  min-width: 0;
+  margin-top: clamp(36px, 5vw, 64px);
+  padding: 0 0 18px;
+  border-bottom: 1px solid var(--line);
   font: 600 clamp(1.65rem, 3vw, 2.2rem)/1.15 var(--font-editorial);
   letter-spacing: -.035em;
   overflow-wrap: anywhere;

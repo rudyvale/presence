@@ -10,8 +10,8 @@
 <link rel="icon" href="/assets/img/presence-icon.png" type="image/png">
 <script src="/assets/js/theme.js?v=6e6d87c6d2ac2486"></script>
 <link rel="stylesheet" href="/assets/css/fonts.css?v=cada80bc581fd7fe">
-<link rel="stylesheet" href="/assets/css/site.css?v=ddc6735a52432425">
-<link rel="stylesheet" href="/assets/css/about.css?v=7ab21b53f56cccbb">
+<link rel="stylesheet" href="/assets/css/site.css?v=bab5d89884e71251">
+<link rel="stylesheet" href="/assets/css/about.css?v=eed2a05a25b33ff6">
 <template data-presence-slot="SEO:START"></template>
 <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -122,23 +122,21 @@
   </div>
 </header>
 
-<main id="main" class="wrap author-page" data-listing="author">
+<main id="main" class="wrap author-page">
       <article class="person-profile" id="contributor" aria-labelledby="contributor-name">
         <img class="profile-avatar" src="/assets/img/authors/niya-dragova.webp" width="132" height="132" alt="" fetchpriority="high" decoding="async">
         <div class="profile-copy">
           <span class="profile-role">Author</span>
           <h1 id="contributor-name">Niya Dragova</h1>
           <p>Niya Dragova is the cofounder of Candor, a startup that helps tech employees manage their RSU pay. She previously worked in senior roles in finance and banking.</p>
+          <div class="profile-social"><a class="profile-rss" href="/author/niya-dragova/feed.xml" type="application/rss+xml" aria-label="RSS feed for Niya Dragova" title="RSS feed for Niya Dragova"></a></div>
         </div>
       </article>
-    <div class="project-tools profile-tools">
-      <h2 class="profile-heading" id="coverage">Articles by Niya Dragova <span>1</span></h2>
-
-    </div>
-    <section id="news-grid" class="profile-stories news-grid is-filtered" aria-label="Articles by Niya Dragova">
+    <h2 class="profile-heading" id="coverage">Articles by Niya Dragova <span>1</span></h2>
+    <section class="profile-stories news-grid is-filtered" aria-label="Articles by Niya Dragova">
         <article class="news-card news-card--companies news-card--with-image" data-previous-urls="/articles/2021-12-08_equity-compensation-in-tech/" data-topics="Markets" data-tags="markets">
           <a class="news-card__media" tabindex="-1" href="/articles/2021-12-08_treating-employee-equity-as-an-investment-not-a-windfall/" aria-label="Read Treating Employee Equity as an Investment, Not a Windfall">
-            <img src="/assets/img/series/companies-1-744f8a938e-640.webp" alt="Commuters pass a glass tower split by sunlight." width="1280" height="720" decoding="async" loading="lazy"><span class="cover-avatar" data-credit="niya-dragova" aria-hidden="true"></span>
+            <img src="/assets/img/series/companies-2-167bca4ec0-640.webp" alt="Two bright spheres rest in the suspended pans of a balance." width="1280" height="720" decoding="async" loading="lazy"><span class="cover-avatar" data-credit="niya-dragova" aria-hidden="true"></span>
           </a>
           <div class="news-card__meta">
             <span class="news-card__category">Companies</span>
@@ -153,7 +151,6 @@
           </div>
         </article>
     </section>
-    <p class="news-empty" id="news-empty" hidden>No matching articles.</p>
 </main>
 
 <footer class="footer">
@@ -185,6 +182,7 @@
       <ul>
         <li><a href="/premium/">Presence Premium</a></li>
         <li><a href="/search/">Search the archive</a></li>
+        <li><a href="/newsletter/feed.xml">Daily digest RSS</a></li>
         <li><a href="/mcp/">MCP server</a></li>
       </ul>
     </nav>
@@ -218,13 +216,19 @@
             </svg>
           </a>
         </li>
+        <li>
+          <a href="/feed.xml" aria-label="Presence RSS feed" title="RSS">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true" focusable="false">
+              <circle cx="5" cy="19" r="2" fill="currentColor" stroke="none"/>
+              <path d="M4 11a9 9 0 0 1 9 9M4 4a16 16 0 0 1 16 16"/>
+            </svg>
+          </a>
+        </li>
       </ul>
     </nav>
   </div>
 </footer>
 
-<script src="/assets/js/search-terms.js?v=f81ca5613c3ff498"></script>
-<script src="/assets/js/site.js?v=6dcf520ed46dee00"></script>
-<script src="/assets/js/news.js?v=791de71fe77dbb89"></script>
+<script src="/assets/js/site.js?v=8c0008ef6839e2c2"></script>
 </body>
 </html>

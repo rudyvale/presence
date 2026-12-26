@@ -10,8 +10,8 @@
 <link rel="icon" href="/assets/img/presence-icon.png" type="image/png">
 <script src="/assets/js/theme.js?v=6e6d87c6d2ac2486"></script>
 <link rel="stylesheet" href="/assets/css/fonts.css?v=cada80bc581fd7fe">
-<link rel="stylesheet" href="/assets/css/site.css?v=ddc6735a52432425">
-<link rel="stylesheet" href="/assets/css/about.css?v=7ab21b53f56cccbb">
+<link rel="stylesheet" href="/assets/css/site.css?v=bab5d89884e71251">
+<link rel="stylesheet" href="/assets/css/about.css?v=eed2a05a25b33ff6">
 <template data-presence-slot="SEO:START"></template>
 <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -122,23 +122,21 @@
   </div>
 </header>
 
-<main id="main" class="wrap author-page" data-listing="author">
+<main id="main" class="wrap author-page">
       <article class="person-profile" id="contributor" aria-labelledby="contributor-name">
         <img class="profile-avatar" src="/assets/img/authors/scott-kominers.webp" width="132" height="132" alt="" fetchpriority="high" decoding="async">
         <div class="profile-copy">
           <span class="profile-role">Author</span>
           <h1 id="contributor-name">Scott Kominers</h1>
           <p>Scott Kominers taught at Harvard Business School.</p>
+          <div class="profile-social"><a class="profile-rss" href="/author/scott-kominers/feed.xml" type="application/rss+xml" aria-label="RSS feed for Scott Kominers" title="RSS feed for Scott Kominers"></a></div>
         </div>
       </article>
-    <div class="project-tools profile-tools">
-      <h2 class="profile-heading" id="coverage">Articles by Scott Kominers <span>2</span></h2>
-
-    </div>
-    <section id="news-grid" class="profile-stories news-grid is-filtered" aria-label="Articles by Scott Kominers">
+    <h2 class="profile-heading" id="coverage">Articles by Scott Kominers <span>2</span></h2>
+    <section class="profile-stories news-grid is-filtered" aria-label="Articles by Scott Kominers">
         <article class="news-card news-card--crypto news-card--with-image" data-previous-urls="/articles/2021-11-18_decentralized-identity-on-chain-reputation/" data-topics="Governance" data-tags="governance">
           <a class="news-card__media" tabindex="-1" href="/articles/2021-11-18_making-online-reputation-portable-with-decentralized-identity/" aria-label="Read Making Online Reputation Portable With Decentralized Identity">
-            <img src="/assets/img/series/crypto-2-90640fa661-640.webp" alt="Blue and copper links form a bridge across a deep canyon." width="1280" height="720" decoding="async" loading="lazy"><span class="cover-avatar" data-credit="scott-kominers" aria-hidden="true"></span>
+            <img src="/assets/img/series/crypto-1-e96479a6bf-640.webp" alt="An upright ridged coin casts a long reflection on a quiet sea." width="1280" height="720" decoding="async" loading="lazy"><span class="cover-avatar" data-credit="scott-kominers" aria-hidden="true"></span>
           </a>
           <div class="news-card__meta">
             <span class="news-card__category">Crypto</span>
@@ -154,7 +152,7 @@
         </article>
         <article class="news-card news-card--crypto news-card--with-image" data-previous-urls="/articles/2021-09-30_reputation-based-systems/" data-topics="" data-tags="">
           <a class="news-card__media" tabindex="-1" href="/articles/2021-09-30_designing-reputation-systems-that-reward-useful-contributions/" aria-label="Read Designing Reputation Systems That Reward Useful Contributions">
-            <img src="/assets/img/series/crypto-3-b9fe35fe4d-640.webp" alt="Many hands assemble a token from pieces of a mosaic." width="1280" height="720" decoding="async" loading="lazy"><span class="cover-avatar" data-credit="jad-esber" aria-hidden="true"></span>
+            <img src="/assets/img/series/crypto-3-0a98ea7178-640.webp" alt="Two triangles of light rise apart above a dark ridge." width="1280" height="720" decoding="async" loading="lazy"><span class="cover-avatar" data-credit="jad-esber" aria-hidden="true"></span>
           </a>
           <div class="news-card__meta">
             <span class="news-card__category">Crypto</span>
@@ -169,7 +167,6 @@
           </div>
         </article>
     </section>
-    <p class="news-empty" id="news-empty" hidden>No matching articles.</p>
 </main>
 
 <footer class="footer">
@@ -201,6 +198,7 @@
       <ul>
         <li><a href="/premium/">Presence Premium</a></li>
         <li><a href="/search/">Search the archive</a></li>
+        <li><a href="/newsletter/feed.xml">Daily digest RSS</a></li>
         <li><a href="/mcp/">MCP server</a></li>
       </ul>
     </nav>
@@ -234,13 +232,19 @@
             </svg>
           </a>
         </li>
+        <li>
+          <a href="/feed.xml" aria-label="Presence RSS feed" title="RSS">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true" focusable="false">
+              <circle cx="5" cy="19" r="2" fill="currentColor" stroke="none"/>
+              <path d="M4 11a9 9 0 0 1 9 9M4 4a16 16 0 0 1 16 16"/>
+            </svg>
+          </a>
+        </li>
       </ul>
     </nav>
   </div>
 </footer>
 
-<script src="/assets/js/search-terms.js?v=f81ca5613c3ff498"></script>
-<script src="/assets/js/site.js?v=6dcf520ed46dee00"></script>
-<script src="/assets/js/news.js?v=791de71fe77dbb89"></script>
+<script src="/assets/js/site.js?v=8c0008ef6839e2c2"></script>
 </body>
 </html>

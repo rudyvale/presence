@@ -73,25 +73,6 @@
     }, true);
   }
 
-  // Both candidates are resolutions of the same cover. A missing size
-  // during a cache refresh should not leave a broken image on the page.
-  const coverSources = new WeakMap();
-  for (const image of document.querySelectorAll(".article__hero-media img[srcset], .front-lead img[srcset]")) {
-    const pair = image.srcset.match(/^(\/assets\/img\/[^\s,]+) 640w, (\/assets\/img\/[^\s,]+) 1280w$/);
-    if (!pair) continue;
-    const small = new URL(pair[1], location.href).href;
-    const large = new URL(pair[2], location.href).href;
-    coverSources.set(image, large);
-    const tryAlternate = () => {
-      if (!image.srcset || image.naturalWidth) return;
-      const failed = image.currentSrc || image.src;
-      image.src = failed === small ? large : small;
-      image.removeAttribute("srcset");
-    };
-    image.addEventListener("error", tryAlternate, { once: true });
-    if (image.complete && !image.naturalWidth) tryAlternate();
-  }
-
   const year = document.querySelector("[data-year]");
   if (year) year.textContent = String(new Date().getFullYear());
 
@@ -454,9 +435,9 @@
     });
   };
 
-  const frontStories = document.getElementById("front-stories");
-  const initialStories = frontStories ? JSON.parse(frontStories.content.textContent) : window.PRESENCE_NEWS;
-  const stories = Array.isArray(initialStories) ? initialStories.map(safeStory).filter(Boolean) : [];
+  const stories = Array.isArray(window.PRESENCE_NEWS)
+    ? window.PRESENCE_NEWS.map(safeStory).filter(Boolean)
+    : [];
 
   const normalize = (value) => String(value || "").toLowerCase().normalize("NFD")
     .replace(/\p{M}/gu, "").replace(/['’]/g, "").replace(/[^\p{L}\p{N}]+/gu, " ").trim();
@@ -855,16 +836,12 @@
     };
     const updateResume = (position) => {
       if (!position) {
-        if (resume) preserve(() => resume.remove());
+        resume?.remove();
         resume = null;
         return;
       }
       if (!resume) {
-        // Adding the button reserves space below the credits. Keep the line
-        // being read in view, including on browsers without scroll anchoring.
-        preserve(() => {
-          resume = appendText(articleMeta, "button", "resume-reading", "");
-        });
+        resume = appendText(articleMeta, "button", "resume-reading", "");
         resume.type = "button";
         resume.addEventListener("click", restore);
       }
@@ -1295,10 +1272,6 @@
       };
       photo.onerror = () => {
         if (photo !== full) return;
-        if (cover && image.naturalWidth && image.currentSrc && image.currentSrc !== photo.src) {
-          photo.src = image.currentSrc;
-          return;
-        }
         canvas.removeAttribute("aria-busy");
         const notice = document.createElement("div");
         notice.setAttribute("role", "status");
@@ -1314,7 +1287,7 @@
       };
       // The cover can have a small animated preview. Inline diagrams can have a sharper source.
       if (!cover && image.srcset) photo.srcset = image.srcset;
-      photo.src = coverSources.get(image) || image.src;
+      photo.src = image.src;
     };
 
     const toggleZoom = (event) => {
@@ -1518,8 +1491,7 @@
     right.publishedAt - left.publishedAt ||
     (left.url < right.url ? -1 : left.url > right.url ? 1 : 0)
   ));
-  const frontEligible = story => story.image && !story.coverBadge && story.promotable !== false;
-  const editorialStories = publishedStories.filter(frontEligible);
+  const editorialStories = publishedStories.filter((story) => story.promotable !== false);
 
   const storyImageLink = (story, className) => {
     const link = document.createElement("a");
@@ -1591,7 +1563,7 @@
     ticker.closest(".story-ticker")?.classList.add("is-ready");
   }
 
-  const { normalizeSearch, storySearchText, searchTerms, matchesTerm, matchesTerms, textLookup } = window.PresenceTerms || {};
+  const { normalizeSearch, storySearchText, searchTerms, matchesTerm, matchesTerms } = window.PresenceTerms || {};
   const keywordHint = (terms) => terms.length === 1 && !/[\p{L}\p{N}]/u.test(terms[0])
     ? "Enter a word or number to search. " : "";
 
@@ -1606,26 +1578,16 @@
       (a[i] === b[i + 1] && a[i + 1] === b[i] && a.slice(i + 2) === b.slice(i + 2));
   };
 
-  const suggestionWords = new WeakMap();
-  const wordsFor = (item) => {
-    if (!suggestionWords.has(item)) {
-      const words = item.headline ? item.headline + " " + item.category :
-        normalizeSearch([item.title, item.authors, item.category].join(" "));
-      suggestionWords.set(item, [...new Set(words.split(" ").filter(word => word.length >= 4))]);
-    }
-    return suggestionWords.get(item);
-  };
   const suggestedQuery = (terms, items, category = "all") => {
-    if (!terms.some(term => term.length >= 4) || terms.length > 8) return "";
+    if (!terms.length || terms.length > 8) return "";
     const candidates = new Map();
     for (const item of items) {
       if (category !== "all" && item.category !== category) continue;
-      // Only called on an empty result set. A lone term is already known
-      // to be missing, so do not scan the summary of every story again.
-      const missing = terms.length === 1 ? terms : terms.filter((term) => !matchesTerm(item.searchText, term));
+      const missing = terms.filter((term) => !matchesTerm(item.searchText, term));
       if (missing.length !== 1 || missing[0].length < 4) continue;
-      for (const word of wordsFor(item)) {
-        if (!oneEditAway(missing[0], word)) continue;
+      const words = normalize([item.title, item.authors, item.category].join(" ")).split(" ");
+      for (const word of new Set(words)) {
+        if (word.length < 4 || !oneEditAway(missing[0], word)) continue;
         const query = terms.map((term) => term === missing[0] ? word : term).join(" ");
         candidates.set(query, (candidates.get(query) || 0) + 1);
       }
@@ -1635,7 +1597,7 @@
 
   // The static section pages load news.js after this shared script.
   if (document.querySelector("[data-listing]")) {
-    window.PresenceReader = Object.freeze({ makeBookmark, syncSaved, getList, storeList, announce, readStories, showRead, registerPaths });
+    window.PresenceReader = Object.freeze({ makeBookmark, syncSaved, getList, storeList, announce, readStories, showRead });
     window.PresenceSearch = Object.freeze({
       normalize, normalizeSearch, searchTerms, matchesTerms, keywordHint, suggestedQuery, saveSearchState
     });
@@ -1655,16 +1617,6 @@
   const archiveState = { items: [], visible: 24, category: "all", author: "" };
 
   if (!archiveSearch || !archiveStatus || !archiveControls || !archiveMore) return;
-
-  const { readerCatalog, articleText } = document.querySelector("[data-reader-catalog]")?.dataset || {};
-  const quickTerms = new Set(window.PresenceTerms.abbreviations);
-  let quickTermsReady = false;
-  const initialTotal = Number(frontStories?.dataset.count) || 0;
-  const browseTotal = Number(frontStories?.dataset.featured) || initialTotal;
-  let catalogReady = !readerCatalog;
-  let catalogLoading = false;
-  let catalogError = false;
-  let focusAfterLoad = false;
 
   const normalizeArchiveHash = () => {
     if (window.location.hash !== "#future-archive") return;
@@ -1688,7 +1640,7 @@
     archiveState.category = archiveCategories.has(category) ? category : "all";
     const visible = Number(params.get("count"));
     archiveState.visible = Number.isSafeInteger(visible) && visible >= 24
-      ? Math.min(visible, Math.max(24, initialTotal, archiveState.items.length))
+      ? Math.min(visible, Math.max(24, archiveState.items.length))
       : 24;
   };
 
@@ -1730,31 +1682,6 @@
 
     row.append(makeBookmark(item.localUrl, item.title));
     return row;
-  };
-
-  // Keep the same link, image and bookmark for a story while a query is
-  // refined or a slower index finishes loading. Discard off-screen results.
-  const archiveRows = new Map();
-  const displayArchiveRows = (items, focusNew = false) => {
-    const previousCount = archiveRows.size;
-    const visible = new Set(items.map(item => item.localUrl));
-    for (const [url, row] of archiveRows) {
-      if (visible.has(url)) continue;
-      row.remove();
-      archiveRows.delete(url);
-    }
-    let next = archiveRoot.firstElementChild;
-    for (const item of items) {
-      let row = archiveRows.get(item.localUrl);
-      if (!row) {
-        row = makeArchiveRow(item);
-        archiveRows.set(item.localUrl, row);
-      }
-      if (row !== next) archiveRoot.insertBefore(row, next);
-      next = row.nextElementSibling;
-    }
-    if (items.length) showRead(archiveRoot);
-    if (focusNew) archiveRoot.children[previousCount]?.querySelector("h3 a")?.focus();
   };
 
   const projectResults = document.querySelector("[data-search-projects]");
@@ -1799,121 +1726,59 @@
     projectResults.parentElement.hidden = !projectResults.childElementCount;
   };
 
-  // A slow secondary search must never replace a focused result or change
-  // its rank. Only append matches that did not match the catalog itself.
-  let lookupText = null;
-  let textTimer = 0;
+  // Keep the text of archived articles off the initial page load.
+  const articleTextUrl = document.querySelector("script[data-article-text]")?.dataset.articleText;
+  const fullText = new Map();
+  let textRequested = false;
   let loadingText = false;
-  let textError = false;
   const searchArticleText = (terms, matches, key) =>
-    articleText && !archiveState.author && terms.some(term => /[\p{L}\p{N}]/u.test(term)) &&
-    (terms.length > 1 || [...terms[0]].length > 1) && !matches.some(project => project.keys.includes(key));
-  const readIndex = async (url) => {
-    const controller = new AbortController();
-    const timeout = setTimeout(() => controller.abort(), 30000);
+    terms.length > 0 && !archiveState.author && !matches.some(project => project.keys.includes(key));
+  const loadArticleText = async () => {
+    if (!articleTextUrl || textRequested) return;
+    textRequested = true;
+    loadingText = true;
+    archiveRoot.setAttribute("aria-busy", "true");
     try {
-      const response = await fetch(url, { signal: controller.signal });
-      if (!response.ok) throw new Error("Archive unavailable");
-      return await response.json();
-    } finally {
-      clearTimeout(timeout);
-    }
-  };
-
-  const loadCatalog = async () => {
-    if (catalogLoading || catalogReady || catalogError) return;
-    catalogLoading = true;
-    try {
-      const data = await readIndex(readerCatalog);
-      if (!Array.isArray(data) || !data.length) throw new Error("Empty archive");
-      const entries = [];
-      let start = performance.now();
-      for (const row of data) {
-        const story = safeStory(row);
-        if (!story) throw new Error("Invalid archive");
-        registerPaths(story.url, story.previousUrls);
-        entries.push(archiveItem(story));
-        // Mobile readers must be able to type, clear or navigate while the
-        // catalog is being prepared. Only expose the finished array.
-        if (performance.now() - start > 10) {
-          if (window.scheduler?.yield) await window.scheduler.yield();
-          else await new Promise(resolve => setTimeout(resolve, 0));
-          start = performance.now();
+      const response = await fetch(articleTextUrl);
+      if (!response.ok) throw new Error("Article index unavailable");
+      const texts = await response.json();
+      for (const item of archiveState.items) {
+        const body = texts[item.localUrl];
+        if (typeof body === "string" && body) {
+          fullText.set(item.localUrl, {searchText: item.searchText + " " + normalizeSearch(body)});
         }
       }
-      archiveState.items = entries;
-      quickTermsReady = data.every(row => typeof row.bodyTerms === "string");
-      catalogReady = true;
     } catch {
-      catalogError = true;
-    } finally {
-      catalogLoading = false;
-    }
-    const focusNew = focusAfterLoad && document.activeElement === archiveMore;
-    focusAfterLoad = false;
-    renderArchive({ append: true, focusNew });
-  };
-
-  const loadArticleText = async () => {
-    textTimer = 0;
-    loadingText = true;
-    try {
-      const index = await readIndex(articleText);
-      lookupText = textLookup(index);
-    } catch {
-      textError = true;
+      // Keep local metadata searchable while offline.
+      window.addEventListener("online", () => {
+        textRequested = false;
+        const key = projectKey(archiveSearch.value);
+        if (searchArticleText(searchTerms(archiveSearch.value), findProjects(key), key)) loadArticleText();
+      }, { once: true });
     } finally {
       loadingText = false;
+      archiveRoot.removeAttribute("aria-busy");
     }
-    renderArchive({ append: true });
+    const key = projectKey(archiveSearch.value);
+    if (searchArticleText(searchTerms(archiveSearch.value), findProjects(key), key)) renderArchive();
   };
 
-  const retrySearch = () => {
-    if (!catalogError && !textError) return;
-    textError = catalogError = false;
-    renderArchive({ append: true });
-  };
-  window.addEventListener("online", retrySearch);
-
-  const filteredArchiveItems = (terms, matches, key, searchBody) => {
+  const filteredArchiveItems = (terms, matches, key) => {
     const category = archiveState.category;
     const exactProjects = matches.filter(project => project.keys.includes(key));
     const projectSlugs = new Set(exactProjects.map(project => project.slug));
     const isTicker = exactProjects.some(project => projectKey(project.ticker) === key);
-    const checks = terms.map(term => ({
-      term, quick: quickTermsReady && quickTerms.has(term) ? " " + term + " " : "", urls: null
-    }));
-    const direct = [], related = [], body = [];
-    for (const item of archiveState.items) {
-      if (category !== "all" && item.category !== category) continue;
-      if (archiveState.author) {
-        if (byAuthor(item.authors, archiveState.author) || normalize(item.editor) === archiveState.author) direct.push(item);
-      } else if (!terms.length) {
-        // Only the unfiltered home feed is curated. Keep older stories
-        // accessible through search, sections, authors and projects.
-        if (category !== "all" || (!inEdition.has(item.localUrl) && (!frontStories || frontEligible(item)))) direct.push(item);
-      } else if (projectSlugs.size && item.projects.some(slug => projectSlugs.has(slug))) {
-        direct.push(item);
-      } else if (!isTicker) {
-        // Short tickers must not pick up substrings (HYPE in Hypergraph, for example).
-        // Check each field at most once per term and resolve a posting
-        // list at most once per query, even for long pasted headlines.
-        let hits = direct;
-        for (const check of checks) {
-          if (matchesTerm(item.searchText, check.term)) {
-            if (hits === direct && !matchesTerm(item.headline, check.term)) hits = related;
-          } else if (searchBody && (check.quick ? item.bodyTerms.includes(check.quick) :
-              (check.urls ??= lookupText(check.term)).has(item.localUrl))) {
-            hits = body;
-          } else {
-            hits = null;
-            break;
-          }
-        }
-        hits?.push(item);
-      }
-    }
-    return direct.concat(related, body);
+    const searchBody = searchArticleText(terms, matches, key);
+    if (searchBody) loadArticleText();
+    return archiveState.items.filter((item) => {
+      const matchesCategory = category === "all" || item.category === category;
+      if (!terms.length && category === "all" && !archiveState.author && inEdition.has(item.localUrl)) return false;
+      if (archiveState.author) return matchesCategory && (byAuthor(item.authors, archiveState.author) ||
+        normalize(item.editor) === archiveState.author);
+      // Short tickers must not pick up substrings (HYPE in Hypergraph, for example).
+      return matchesCategory && (item.projects.some(slug => projectSlugs.has(slug)) ||
+        (!isTicker && matchesTerms(searchBody && fullText.get(item.localUrl) || item, terms)));
+    });
   };
 
   const pageResults = document.querySelector("[data-search-pages]");
@@ -1932,7 +1797,9 @@
     siteLinks.push(
       { label: "Our team", href: "/about/#team", searchText: "our team authors" },
       { label: "Topics", href: "/topics/", searchText: "topics" },
-      { label: "Advertise with us", href: "/contact/?reason=advertising#contact-form", searchText: "advertise advertising" }
+      { label: "Advertise with us", href: "/contact/?reason=advertising#contact-form", searchText: "advertise advertising" },
+      { label: "RSS feed", href: "/feed.xml", searchText: "rss feed" },
+      { label: "Daily digest RSS", href: "/newsletter/feed.xml", searchText: "daily digest rss" }
     );
   }
   const renderMatchingPages = (terms) => {
@@ -1986,99 +1853,56 @@
     const terms = searchTerms(archiveSearch.value);
     const key = projectKey(archiveSearch.value);
     const projectMatches = findProjects(key);
-    if (!append) {
-      clearTimeout(textTimer);
-      textTimer = 0;
-      focusAfterLoad = false;
-      catalogError = textError = false;
-      renderProjects(archiveState.category === "all" ? projectMatches : []);
-      renderMatchingPages(terms);
-      renderAuthor();
-    }
+    if (!append) renderProjects(archiveState.category === "all" ? projectMatches : []);
+    if (!append) renderAuthor();
     if (clearSearch) clearSearch.hidden = !archiveSearch.value;
+    renderMatchingPages(terms);
     archiveStatus.hidden = false;
-    archiveRoot.removeAttribute("aria-busy");
-    archiveMore.removeAttribute("aria-disabled");
-    archiveMore.textContent = "Show more";
     if (suggestions) {
       suggestions.hidden = terms.length > 0 || archiveState.category !== "all";
       archiveRoot.hidden = !suggestions.hidden;
       archiveStatus.hidden = !suggestions.hidden;
       if (!suggestions.hidden) {
         archiveMore.hidden = true;
-        displayArchiveRows([]);
+        archiveRoot.replaceChildren();
         archiveStatus.replaceChildren();
         return;
       }
     }
-    const browse = !terms.length && !archiveState.author && archiveState.category === "all";
-    const available = frontStories ? editorialStories.length - inEdition.size : archiveState.items.length;
-    const needCatalog = !catalogReady && (!browse || archiveState.visible > available);
-    if (needCatalog) {
-      if (focusNew) focusAfterLoad = true;
-      loadCatalog();
-    }
-    const searchBody = searchArticleText(terms, projectMatches, key);
-    // A two-letter prefix often turns into a ticker. Let the smaller
-    // catalog finish first and give the reader time for the last letter.
-    // Abbreviation postings (including their synonyms) are already in the
-    // catalog. A cached catalog without them can still use the full index.
-    const needsText = searchBody && (terms.some(term => !quickTerms.has(term)) || (catalogReady && !quickTermsReady));
-    const shortPrefix = terms.length === 1 && key.length === 2 && projectMatches.length > 0;
-    if (needsText && (!shortPrefix || catalogReady) && !textTimer && !loadingText && !lookupText && !textError && !catalogError) {
-      textTimer = setTimeout(loadArticleText, shortPrefix ? 700 : 320);
-    }
-    const busy = (needCatalog && catalogLoading) || (needsText && (loadingText || textTimer));
-    if (busy) archiveRoot.setAttribute("aria-busy", "true");
-    // Keep body hits in a single append. Partial matches for a mixed query
-    // could otherwise move above the first body row after its link was focused.
-    const showBody = searchBody && (!needsText || lookupText);
-    const filtered = needCatalog && !browse ? [] : filteredArchiveItems(terms, projectMatches, key, showBody);
-    const total = browse && !catalogReady ? Math.max(filtered.length, browseTotal - inEdition.size) : filtered.length;
-    const visible = filtered.slice(0, needCatalog && browse ? archiveRoot.childElementCount || 24 : archiveState.visible);
-    displayArchiveRows(visible, focusNew);
-    archiveMore.hidden = visible.length >= total;
-    if (browse && needCatalog && catalogLoading) {
-      archiveMore.setAttribute("aria-disabled", "true");
-      archiveMore.textContent = "Loading…";
-    }
+    const filtered = filteredArchiveItems(terms, projectMatches, key);
+    const visible = filtered.slice(0, archiveState.visible);
+    const previousCount = append ? archiveRoot.children.length : 0;
+    const rows = visible.slice(previousCount).map(makeArchiveRow);
+    if (append) archiveRoot.append(...rows);
+    else archiveRoot.replaceChildren(...rows);
+    showRead(archiveRoot);
+    if (focusNew) rows[0]?.querySelector("h3 a")?.focus();
+    archiveMore.hidden = visible.length >= filtered.length;
     const section = archiveState.category === "all" ? "" : ` in ${categoryLabel(archiveState.category)}`;
     const message = document.createElement("span");
     archiveStatus.replaceChildren(message);
-    const searchIncomplete = (needCatalog && catalogError) || (needsText && textError);
-    const offerRetry = () => {
-      message.append(needCatalog && catalogError ? " The archive couldn’t load. " : " Full text unavailable. ");
-      const retry = appendText(message, "button", "archive-correction", "Retry");
-      retry.type = "button";
-      retry.addEventListener("click", retrySearch);
-    };
     if (filtered.length) {
-      const prefix = visible.length < total ? `Showing ${visible.length} of ` : "";
+      const prefix = visible.length < filtered.length ? `Showing ${visible.length} of ` : "";
       const sameCoverage = !prefix && !section && projectMatches.length === 1 &&
         projectMatches[0].keys.includes(key) && projectMatches[0].count === filtered.length;
       if (sameCoverage) {
         message.className = "project-list-label";
         message.textContent = "Articles";
       } else {
-        message.textContent = `${prefix}${total} ${total === 1 ? "article" : "articles"}${section}`;
+        message.textContent = `${prefix}${filtered.length} ${filtered.length === 1 ? "article" : "articles"}${section}`;
       }
       if (inEdition.size && !terms.length && !archiveState.author && archiveState.category === "all") {
         message.textContent += " beyond today’s front page";
       }
-      if (searchIncomplete) offerRetry();
       offerAllSections();
-      return;
-    }
-    if (searchIncomplete) {
-      offerRetry();
-      return;
-    }
-    if (busy) {
-      message.textContent = "Searching articles…";
       return;
     }
     if (pageResults?.childElementCount || projectResults?.childElementCount) {
       archiveStatus.hidden = true;
+      return;
+    }
+    if (loadingText && searchArticleText(terms, projectMatches, key)) {
+      message.textContent = "Searching articles…";
       return;
     }
     const hint = keywordHint(terms);
@@ -2132,11 +1956,6 @@
     });
   }
   archiveMore?.addEventListener("click", (event) => {
-    if (archiveMore.getAttribute("aria-disabled") === "true") return;
-    if (catalogError) {
-      retrySearch();
-      return;
-    }
     archiveState.visible += 24;
     saveArchiveLocation();
     renderArchive({ append: true, focusNew: event.detail === 0 });
@@ -2146,12 +1965,10 @@
     renderArchive();
   });
 
-  const archiveItem = (story) => Object.freeze({
+  const localArchiveItems = publishedStories.map((story) => Object.freeze({
     key: `story:${story.url}`,
     projects: Array.isArray(story.projects) ? story.projects : [],
     searchText: storySearchText(story),
-    bodyTerms: " " + (story.bodyTerms || "") + " ",
-    headline: normalizeSearch([story.title, story.author, story.editor].join(" ")),
     title: story.title,
     authors: story.author,
     editor: story.editor,
@@ -2163,14 +1980,21 @@
     image: story.thumbnail,
     imageAlt: story.imageAlt,
     coverBadge: story.coverBadge,
-    promotable: story.promotable,
     localUrl: story.url
-  });
+  }));
 
-  archiveState.items = publishedStories.map(archiveItem);
-  archiveControls.hidden = !readerCatalog && archiveState.items.length === 0;
-  restoreArchiveLocation();
-  renderArchive();
+  const updateArchive = () => {
+    const unique = new Map();
+    localArchiveItems.forEach((item) => {
+      if (!unique.has(item.key)) unique.set(item.key, item);
+    });
+    archiveState.items = [...unique.values()];
+    archiveControls.hidden = archiveState.items.length === 0;
+    restoreArchiveLocation();
+    renderArchive();
+  };
+
+  updateArchive();
   if (suggestions && !window.location.search && document.activeElement === document.body && window.matchMedia("(pointer: fine)").matches) {
     archiveSearch.focus({ preventScroll: true });
   }

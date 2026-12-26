@@ -10,7 +10,7 @@
 <link rel="icon" href="/assets/img/presence-icon.png" type="image/png">
 <script src="/assets/js/theme.js?v=6e6d87c6d2ac2486"></script>
 <link rel="stylesheet" href="/assets/css/fonts.css?v=cada80bc581fd7fe">
-<link rel="stylesheet" href="/assets/css/site.css?v=ddc6735a52432425">
+<link rel="stylesheet" href="/assets/css/site.css?v=bab5d89884e71251">
 <template data-presence-slot="SEO:START"></template>
 <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -18,15 +18,15 @@
 <link rel="alternate" type="application/rss+xml" title="PRESENCE RSS" href="https://presence.news/feed.xml">
 <meta name="robots" content="max-image-preview:large">
 <meta property="og:url" content="https://presence.news/articles/2020-09-04_defi-lending-does-not-yet-exist-344c3503/">
-<meta property="og:image" content="https://presence.news/assets/img/series/crypto-2-90640fa661-1280.webp">
-<meta property="og:image:secure_url" content="https://presence.news/assets/img/series/crypto-2-90640fa661-1280.webp">
+<meta property="og:image" content="https://presence.news/assets/img/series/crypto-3-0a98ea7178-1280.webp">
+<meta property="og:image:secure_url" content="https://presence.news/assets/img/series/crypto-3-0a98ea7178-1280.webp">
 <meta property="og:image:type" content="image/webp">
 <meta property="og:image:width" content="1280">
 <meta property="og:image:height" content="720">
-<meta property="og:image:alt" content="Blue and copper links form a bridge across a deep canyon.">
+<meta property="og:image:alt" content="Two triangles of light rise apart above a dark ridge.">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://presence.news/assets/img/series/crypto-2-90640fa661-1280.webp">
-<meta name="twitter:image:alt" content="Blue and copper links form a bridge across a deep canyon.">
+<meta name="twitter:image" content="https://presence.news/assets/img/series/crypto-3-0a98ea7178-1280.webp">
+<meta name="twitter:image:alt" content="Two triangles of light rise apart above a dark ridge.">
 <link rel="preload" href="/assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <meta property="article:published_time" content="2020-09-03">
 <meta property="article:modified_time" content="2020-09-04">
@@ -59,9 +59,9 @@
       "description": "DeFi protocols enable many kinds of permissionless financial services, but lending is not yet among them.",
       "mainEntityOfPage": "https://presence.news/articles/2020-09-04_defi-lending-does-not-yet-exist-344c3503/",
       "image": [
-        "https://presence.news/assets/img/series/crypto-2-90640fa661-1280.webp"
+        "https://presence.news/assets/img/series/crypto-3-0a98ea7178-1280.webp"
       ],
-      "thumbnailUrl": "https://presence.news/assets/img/series/crypto-2-90640fa661-1280.webp",
+      "thumbnailUrl": "https://presence.news/assets/img/series/crypto-3-0a98ea7178-1280.webp",
       "publisher": {
         "@id": "https://presence.news/#organization"
       },
@@ -135,7 +135,7 @@
     </div>
 
     <figure class="article__hero-media">
-      <img src="/assets/img/series/crypto-2-90640fa661-1280.webp" alt="Blue and copper links form a bridge across a deep canyon." width="1280" height="720" srcset="/assets/img/series/crypto-2-90640fa661-640.webp 640w, /assets/img/series/crypto-2-90640fa661-1280.webp 1280w" sizes="(max-width: 760px) calc(100vw - 32px), (max-width: 900px) calc(100vw - 40px), (max-width: 1040px) calc(96vw - 312px), min(69vw - 47px, 992px)" decoding="async" fetchpriority="high"><span class="cover-avatar" data-credit="presence" aria-hidden="true"></span>
+      <img src="/assets/img/series/crypto-3-0a98ea7178-1280.webp" alt="Two triangles of light rise apart above a dark ridge." width="1280" height="720" decoding="async" fetchpriority="high"><span class="cover-avatar" data-credit="presence" aria-hidden="true"></span>
     </figure>
     <div class="article-tools"></div>
     <div class="article__body">
@@ -158,11 +158,11 @@
 <p>To use one of these protocols—which I will call “interest rate protocols” for convenience—users first supply assets as collateral. This can feel somewhat like depositing money into a bank account, but no third party takes custody: users retain exclusive control of their assets at all times.</p>
 <p>Users who supply assets can then borrow other assets from the protocol, up to a limit that is always below the value of their collateral. Because the value of the collateral must exceed the amount borrowed, their positions are <em><strong>overcollateralized</strong></em>.</p>
 <p>A position can be <em><strong>liquidated</strong></em> if market changes push it above its borrowing limit—for example, if the collateral loses value or the borrowed assets rise in value. A third party can repay some or all of the borrower’s assets and claim the supplied collateral as a reward, often at a discount.</p>
-<p>For example,<sup>2</sup> suppose you want to borrow DAI using ETH as collateral. You supply $1,000 worth of ETH to an interest rate protocol. Depending on its borrowing limit, you can then borrow a fraction of that amount in DAI. If the limit is 75% of the collateral’s value, you could pledge $1,000 in ETH to borrow $750 in DAI, leaving $250 of overcollateralization.</p>
+<p>For example,** suppose you want to borrow DAI using ETH as collateral. You supply $1,000 worth of ETH to an interest rate protocol. Depending on its borrowing limit, you can then borrow a fraction of that amount in DAI. If the limit is 75% of the collateral’s value, you could pledge $1,000 in ETH to borrow $750 in DAI, leaving $250 of overcollateralization.</p>
 <p>Now suppose the market price of ETH falls by 4%. Your supplied ETH is then worth $960. Although the position remains overcollateralized by $210, it exceeds the protocol’s borrowing limit: the $750 in DAI represents more than 78% of the reduced ETH value. A third-party liquidator can repay some of the DAI until the position is back within the limit. In this example, a liquidator might repay $150 in DAI and receive $160 worth of ETH, earning $10 while reducing the position to $600 borrowed against $800 in ETH, or 75%.</p>
 <p>Together, <em><strong>overcollateralization</strong></em> and <em><strong>liquidation</strong></em> are designed to keep interest rate protocols solvent—that is, to prevent users from being unable to recover their supplied assets because other users borrowed them and failed to repay. If positions are liquidated while they remain overcollateralized, the protocols should avoid losses, allowing users to withdraw their supplied assets at any time. So far, this system has secured billions of dollars in assets through the incentives of open-market liquidation rather than reliance on a trusted third party.</p>
 <h4><strong>The Heart of Lending: Credit and Debt</strong></h4>
-<p>Before considering why interest rate protocols do not enable “lending,” it helps to define a “loan.” Put simply, <em><strong>a loan is a transaction in which one person gives money to another person who promises to pay it back later</strong></em>, typically with interest.<sup>3</sup> Every loan has at least two parties: the person providing money (the “lender” or “creditor”) and the person receiving it (the “borrower” or “debtor”).</p>
+<p>Before considering why interest rate protocols do not enable “lending,” it helps to define a “loan.” Put simply, <em><strong>a loan is a transaction in which one person gives money to another person who promises to pay it back later</strong></em>, typically with interest.*** Every loan has at least two parties: the person providing money (the “lender” or “creditor”) and the person receiving it (the “borrower” or “debtor”).</p>
 <p>For most people, lending is a familiar part of financial life. You have probably made or received a loan at some point and may be party to one now. Perhaps you took out student loans to pay tuition or a mortgage to buy a home. You might make monthly payments on a leased car or a credit card, or have lent money to a friend or family member.</p>
 <p>In each of these examples, as in every loan, the same essential element is present: <em><strong>trust</strong></em>. When a creditor gives money to a debtor, the creditor trusts the debtor to repay it as promised. The government trusts you to repay your student loans; a credit card company trusts you to pay your bills; and you trust a friend or family member to return your money.</p>
 <p>Trust’s essential role in lending explains why the term “<em><strong>credit</strong></em>” is used. The word is rooted in the idea of “believing” or “putting faith” in something, and it has two related meanings in lending:</p>
@@ -207,9 +207,12 @@
 <p>The term “lending” also obscures the distinctive benefits of interest rate protocols. When people think about taking out a “loan,” they correctly think of going into debt. Invoking that prospect—and all the risks it entails—does these protocols a disservice.</p>
 <p>By recognizing that interest rate protocols do not compete with credit markets, we can appreciate their ability to generate yield without exposing users to credit risk. DeFi protocols do not provide lending—and that is a good thing!</p>
 <hr>
-<p><em><sup>2</sup> This example is a simplified hypothetical for illustrative purposes only, and would likely play out in somewhat more complex fashion under live conditions.</em></p>
-<p><em><sup>3</sup> For a more formal definition, the Merriam-Webster Online Dictionary defines the verb “lend” as “to give for temporary use on condition that the same or its equivalent be returned” or “to let out (money) for temporary use on condition of repayment with interest.”</em></p>
-</div>
+<p><em>** This example is a simplified hypothetical for illustrative purposes only, and would likely play out in somewhat more complex fashion under live conditions.</em></p>
+<p><em>*** For a more formal definition, the Merriam-Webster Online Dictionary defines the verb “lend” as “to give for temporary use on condition that the same or its equivalent be returned” or “to let out (money) for temporary use on condition of repayment with interest.”</em></p>
+<hr>
+<h3><strong>About the Author</strong></h3>
+
+    </div>
 
     <aside class="article-disclaimer" aria-label="Disclaimer">
       <p>The views expressed here belong to the authors and the people quoted. They may differ from those of Presence. Some information comes from third parties and has not been independently verified by Presence. Its accuracy and relevance may change over time.</p>
@@ -263,6 +266,7 @@
       <ul>
         <li><a href="/premium/">Presence Premium</a></li>
         <li><a href="/search/">Search the archive</a></li>
+        <li><a href="/newsletter/feed.xml">Daily digest RSS</a></li>
         <li><a href="/mcp/">MCP server</a></li>
       </ul>
     </nav>
@@ -296,6 +300,14 @@
             </svg>
           </a>
         </li>
+        <li>
+          <a href="/feed.xml" aria-label="Presence RSS feed" title="RSS">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true" focusable="false">
+              <circle cx="5" cy="19" r="2" fill="currentColor" stroke="none"/>
+              <path d="M4 11a9 9 0 0 1 9 9M4 4a16 16 0 0 1 16 16"/>
+            </svg>
+          </a>
+        </li>
       </ul>
     </nav>
   </div>
@@ -317,6 +329,6 @@
 </footer>
 
 <script src="/assets/js/reading.js?v=56231dbb159e05a6"></script>
-<script src="/assets/js/site.js?v=6dcf520ed46dee00"></script>
+<script src="/assets/js/site.js?v=8c0008ef6839e2c2"></script>
 </body>
 </html>
