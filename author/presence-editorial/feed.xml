@@ -6,6 +6,13 @@
     <description>Articles from Presence Editorial on Presence.</description>
     <atom:link href="https://presence.news/author/presence-editorial/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Curve Attacker Loses $63,000 After Failed Flash Loan Exploit</title>
+      <link>https://presence.news/articles/2026-12-27_curve-attacker-loses-63-000-after-failed-flash-loan-exploit-5347df06e8/</link>
+      <guid isPermaLink="false">presence:articles/2026-12-27_curve-attacker-loses-63-000-after-failed-flash-loan-exploit-5347df06e8</guid>
+      <pubDate>Sun, 27 Dec 2026 07:01:43 GMT</pubDate>
+      <description>A Curve Finance attacker lost nearly $63,000 after four hours of failed flash loan attempts, while block builders and arbitrageurs profited from the price distortion.</description>
+    </item>
+    <item>
       <title>Strategy's Bitcoin Per Share Drops Despite Massive Accumulation</title>
       <link>https://presence.news/articles/2026-12-26_strategy-s-bitcoin-per-share-drops-despite-massive-accumulation-157813e4dc/</link>
       <guid isPermaLink="false">presence:articles/2026-12-26_strategy-s-bitcoin-per-share-drops-despite-massive-accumulation-157813e4dc</guid>

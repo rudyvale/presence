@@ -2,6 +2,28 @@ window.PRESENCE_NEWS = [
   {
     "category": "crypto",
     "type": "NEWS",
+    "title": "Curve Attacker Loses $63,000 After Failed Flash Loan Exploit",
+    "summary": "A Curve Finance attacker lost nearly $63,000 after four hours of failed flash loan attempts, while block builders and arbitrageurs profited from the price distortion.",
+    "author": "Presence Editorial",
+    "date": "2026-12-27",
+    "readingTime": "4 min read",
+    "url": "/articles/2026-12-27_curve-attacker-loses-63-000-after-failed-flash-loan-exploit-5347df06e8/",
+    "promotable": true,
+    "image": "/assets/img/articles/2026-12-27_curve-attacker-loses-63-000-after-failed-flash-loan-exploit-5347df06e8/illustration-c4b49c85.webp",
+    "imageAlt": "Light pours through a giant keyhole in front of a small figure.",
+    "thumbnail": "/assets/img/articles/2026-12-27_curve-attacker-loses-63-000-after-failed-flash-loan-exploit-5347df06e8/thumbnail-c4b49c85.webp",
+    "backdrop": "/assets/img/articles/2026-12-27_curve-attacker-loses-63-000-after-failed-flash-loan-exploit-5347df06e8/backdrop-c4b49c85.webp",
+    "preview": "/assets/img/articles/2026-12-27_curve-attacker-loses-63-000-after-failed-flash-loan-exploit-5347df06e8/thumbnail-c4b49c85.webp",
+    "previewAlt": "Light pours through a giant keyhole in front of a small figure.",
+    "publishedAt": 1798354903,
+    "searchTopics": "Security",
+    "projects": [
+      "curve"
+    ]
+  },
+  {
+    "category": "crypto",
+    "type": "NEWS",
     "title": "Strategy's Bitcoin Per Share Drops Despite Massive Accumulation",
     "summary": "Michael Saylor's Strategy saw its Bitcoin per share fall 8.7% in 2026 as share dilution and preferred stock buybacks outweighed a net purchase of 182,500 BTC.",
     "author": "Presence Editorial",
