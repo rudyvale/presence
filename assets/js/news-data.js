@@ -2,6 +2,29 @@ window.PRESENCE_NEWS = [
   {
     "category": "crypto",
     "type": "NEWS",
+    "title": "Bitcoin Nears $50K as Pieverse and Ethereum Rally Amid Holiday Market Shifts",
+    "summary": "Bitcoin approached $50,000 on Sunday while Pieverse surged nearly 10% and U.S. spot ETFs recorded significant net inflows during the final weekend of 2026.",
+    "author": "Presence Editorial",
+    "date": "2026-12-27",
+    "readingTime": "4 min read",
+    "url": "/articles/2026-12-27_bitcoin-nears-50k-as-pieverse-and-ethereum-rally-amid-holiday-mar-876b9e702d/",
+    "promotable": true,
+    "image": "/assets/img/articles/2026-12-27_bitcoin-nears-50k-as-pieverse-and-ethereum-rally-amid-holiday-mar-876b9e702d/illustration-eb2f4532.webp",
+    "imageAlt": "A young shoot unfurls between colorful hills.",
+    "thumbnail": "/assets/img/articles/2026-12-27_bitcoin-nears-50k-as-pieverse-and-ethereum-rally-amid-holiday-mar-876b9e702d/thumbnail-eb2f4532.webp",
+    "backdrop": "/assets/img/articles/2026-12-27_bitcoin-nears-50k-as-pieverse-and-ethereum-rally-amid-holiday-mar-876b9e702d/backdrop-eb2f4532.webp",
+    "preview": "/assets/img/articles/2026-12-27_bitcoin-nears-50k-as-pieverse-and-ethereum-rally-amid-holiday-mar-876b9e702d/thumbnail-eb2f4532.webp",
+    "previewAlt": "A young shoot unfurls between colorful hills.",
+    "publishedAt": 1798388619,
+    "searchTopics": "Bitcoin Ethereum Markets",
+    "projects": [
+      "bitcoin",
+      "ethereum"
+    ]
+  },
+  {
+    "category": "crypto",
+    "type": "NEWS",
     "title": "Curve Attacker Loses $63,000 After Failed Flash Loan Exploit",
     "summary": "A Curve Finance attacker lost nearly $63,000 after four hours of failed flash loan attempts, while block builders and arbitrageurs profited from the price distortion.",
     "author": "Presence Editorial",
