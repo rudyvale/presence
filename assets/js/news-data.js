@@ -2,6 +2,28 @@ window.PRESENCE_NEWS = [
   {
     "category": "crypto",
     "type": "NEWS",
+    "title": "Binance Asia Assumes User Services Ahead of Bhutan Hub Launch",
+    "summary": "Binance Asia Pte. Ltd. will take over user services from Jan. 1, 2027, as the exchange secures regulatory approval for operations in Bhutan's Gelephu Mindfulness City.",
+    "author": "Presence Editorial",
+    "date": "2026-12-28",
+    "readingTime": "4 min read",
+    "url": "/articles/2026-12-28_binance-asia-assumes-user-services-ahead-of-bhutan-hub-launch-985b87bbf4/",
+    "promotable": true,
+    "image": "/assets/img/articles/2026-12-28_binance-asia-assumes-user-services-ahead-of-bhutan-hub-launch-985b87bbf4/illustration-4ce0390f.webp",
+    "imageAlt": "A ribbon of light links two distant towers.",
+    "thumbnail": "/assets/img/articles/2026-12-28_binance-asia-assumes-user-services-ahead-of-bhutan-hub-launch-985b87bbf4/thumbnail-4ce0390f.webp",
+    "backdrop": "/assets/img/articles/2026-12-28_binance-asia-assumes-user-services-ahead-of-bhutan-hub-launch-985b87bbf4/backdrop-4ce0390f.webp",
+    "preview": "/assets/img/articles/2026-12-28_binance-asia-assumes-user-services-ahead-of-bhutan-hub-launch-985b87bbf4/thumbnail-4ce0390f.webp",
+    "previewAlt": "A ribbon of light links two distant towers.",
+    "publishedAt": 1798441630,
+    "searchTopics": "Binance Exchanges Policy",
+    "projects": [
+      "binance"
+    ]
+  },
+  {
+    "category": "crypto",
+    "type": "NEWS",
     "title": "Bitcoin Nears $50K as Pieverse and Ethereum Rally Amid Holiday Market Shifts",
     "summary": "Bitcoin approached $50,000 on Sunday while Pieverse surged nearly 10% and U.S. spot ETFs recorded significant net inflows during the final weekend of 2026.",
     "author": "Presence Editorial",
