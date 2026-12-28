@@ -6,7 +6,17 @@
     <description>A daily digest of news, interviews and essays published by Presence.</description>
     <language>en</language>
     <atom:link rel="self" type="application/rss+xml" href="https://presence.news/newsletter/feed.xml" />
-    <lastBuildDate>Sun, 27 Dec 2026 21:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 21:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Presence Newsletter · Monday, December 28, 2026</title>
+      <link>https://presence.news/newsletter/#issue-2026-12-28</link>
+      <guid isPermaLink="true">https://presence.news/newsletter/#issue-2026-12-28</guid>
+      <pubDate>Mon, 28 Dec 2026 21:00:00 GMT</pubDate>
+      <description>&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://presence.news/articles/2026-12-28_upbit-restarts-onyxcoin-transfers-after-security-breach-c76a6d2f41/"&gt;Upbit Restarts Onyxcoin Transfers After Security Breach&lt;/a&gt;&lt;p&gt;South Korean exchange Upbit resumed Onyxcoin deposits and withdrawals on Ethereum after a four-day suspension following an attack that stole nearly 6.8 billion tokens.&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://presence.news/articles/2026-12-28_binance-asia-assumes-user-services-ahead-of-bhutan-hub-launch-985b87bbf4/"&gt;Binance Asia Assumes User Services Ahead of Bhutan Hub Launch&lt;/a&gt;&lt;p&gt;Binance Asia Pte. Ltd. will take over user services from Jan. 1, 2027, as the exchange secures regulatory approval for operations in Bhutan&amp;#x27;s Gelephu Mindfulness City.&lt;/p&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
+    </item>
     <item>
       <title>Presence Newsletter · Sunday, December 27, 2026</title>
       <link>https://presence.news/newsletter/#issue-2026-12-27</link>
@@ -146,23 +156,6 @@
 &lt;li&gt;&lt;a href="https://presence.news/articles/2026-12-15_ethereum-launches-hegot-devnet-to-test-quantum-resistant-security-e3b75f6606/"&gt;Ethereum Launches Hegotá Devnet to Test Quantum-Resistant Security&lt;/a&gt;&lt;p&gt;Ethereum launches Hegotá devnet-0 to test post-quantum security, with a proposed mainnet upgrade in early 2027.&lt;/p&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href="https://presence.news/articles/2026-12-15_ethereum-expands-post-quantum-testnet-as-vitalik-advocates-june-mainnet-upgrade-07c5373e/"&gt;Ethereum Expands Post-Quantum Testnet as Vitalik Advocates June Mainnet Upgrade&lt;/a&gt;&lt;p&gt;The new test network, pq-devnet-2, starts with 65,536 validators using quantum-resistant signatures—6.5 times the number on the first devnet.&lt;/p&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href="https://presence.news/articles/2026-12-15_french-bill-could-send-privacy-coin-users-to-prison-for-five-years-2e08140c/"&gt;French Bill Could Send Privacy-Coin Users to Prison for Five Years&lt;/a&gt;&lt;p&gt;Twenty-six left-wing lawmakers are proposing a €375,000 fine in addition to prison time for any transaction involving a privacy coin or mixer.&lt;/p&gt;&lt;/li&gt;
-&lt;/ul&gt;</description>
-    </item>
-    <item>
-      <title>Presence Newsletter · Monday, December 14, 2026</title>
-      <link>https://presence.news/newsletter/#issue-2026-12-14</link>
-      <guid isPermaLink="true">https://presence.news/newsletter/#issue-2026-12-14</guid>
-      <pubDate>Mon, 14 Dec 2026 21:00:00 GMT</pubDate>
-      <description>&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://presence.news/articles/2026-12-14_coinbase-delists-mog-coin-amid-listing-standards-review-8698f26061/"&gt;Coinbase Delists Mog Coin Amid Listing Standards Review&lt;/a&gt;&lt;p&gt;Coinbase suspends Mog Coin trading on January 11, 2027, following a standards review that leaves holders able to withdraw funds but unable to trade.&lt;/p&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://presence.news/articles/2026-12-14_binance-pay-launches-qr-code-payments-for-tourists-in-indonesia-5d8462d6ef/"&gt;Binance Pay Launches QR Code Payments for Tourists in Indonesia&lt;/a&gt;&lt;p&gt;Binance enables fee-free QR payments with a 10% discount for verified international tourists at millions of Indonesian merchants.&lt;/p&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://presence.news/articles/2026-12-14_cftc-sets-out-rulebook-for-sports-event-contracts-2a458b94/"&gt;CFTC Sets Out Rulebook for Sports Event Contracts&lt;/a&gt;&lt;p&gt;The agency replaces a blanket ban on “gaming” contracts with case-by-case review, and Kalshi is already calling it a win.&lt;/p&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://presence.news/articles/2026-12-14_ethena-is-a-swing-state-in-the-stablecoin-war-c217f49a/"&gt;Ethena Is a Swing State in the Stablecoin War&lt;/a&gt;&lt;p&gt;Tether plans to invest in Ethena, six months after Coinbase did. Here’s why both dollar giants want a stake in the protocol.&lt;/p&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://presence.news/articles/2026-12-14_nine-bitcoin-developers-put-post-quantum-signatures-at-the-top-of-their-agenda-a3f2cc96/"&gt;Nine Bitcoin Developers Put Post-Quantum Signatures at the Top of Their Agenda&lt;/a&gt;&lt;p&gt;Draft proposals are due by the end of January 2027, and the developers are focusing on hash-based signatures.&lt;/p&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://presence.news/articles/2026-12-14_report-ai-labs-identify-a-non-quantum-weakness-in-elliptic-curve-cryptography-79fbf388/"&gt;Report: AI Labs Identify a Non-Quantum Weakness in Elliptic Curve Cryptography&lt;/a&gt;&lt;p&gt;Sources cited by the New York Times say the attack is not theoretical and requires no quantum computer, but may affect only “a weaker version of E.C.C.”&lt;/p&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://presence.news/articles/2026-12-14_starknet-proposes-post-quantum-l1-and-names-nikita-bier-as-advisor-14d8cd5b/"&gt;Starknet Proposes Post-Quantum L1 and Names Nikita Bier as Advisor&lt;/a&gt;&lt;p&gt;StarkWare plans a minimal, hash-based base chain that would replace Ethereum as Starknet’s settlement layer.&lt;/p&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://presence.news/articles/2026-12-14_venice-sets-seventh-consecutive-record-with-535k-vvv-burn-65187db8/"&gt;Venice Sets Seventh Consecutive Record with $535K VVV Burn&lt;/a&gt;&lt;p&gt;Venice’s monthly VVV burns continue to rise in dollar value, but new token emissions still exceed the amount being burned.&lt;/p&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://presence.news/articles/2026-12-14_zcash-activates-its-first-quantum-defenses-on-testnet-with-nu8-a2b53f6e/"&gt;Zcash Activates Its First Quantum Defenses on Testnet With NU8&lt;/a&gt;&lt;p&gt;The upgrade introduces quantum-resistant transparent addresses and bars new deposits to Sapling, a shielded pool holding about 420,000 ZEC.&lt;/p&gt;&lt;/li&gt;
 &lt;/ul&gt;</description>
     </item>
   </channel>
