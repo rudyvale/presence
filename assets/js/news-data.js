@@ -2,6 +2,29 @@ window.PRESENCE_NEWS = [
   {
     "category": "crypto",
     "type": "NEWS",
+    "title": "Upbit Restarts Onyxcoin Transfers After Security Breach",
+    "summary": "South Korean exchange Upbit resumed Onyxcoin deposits and withdrawals on Ethereum after a four-day suspension following an attack that stole nearly 6.8 billion tokens.",
+    "author": "Presence Editorial",
+    "date": "2026-12-28",
+    "readingTime": "4 min read",
+    "url": "/articles/2026-12-28_upbit-restarts-onyxcoin-transfers-after-security-breach-c76a6d2f41/",
+    "promotable": true,
+    "image": "/assets/img/articles/2026-12-28_upbit-restarts-onyxcoin-transfers-after-security-breach-c76a6d2f41/illustration-a933340c.webp",
+    "imageAlt": "A pool of light falls across an open vault door.",
+    "thumbnail": "/assets/img/articles/2026-12-28_upbit-restarts-onyxcoin-transfers-after-security-breach-c76a6d2f41/thumbnail-a933340c.webp",
+    "backdrop": "/assets/img/articles/2026-12-28_upbit-restarts-onyxcoin-transfers-after-security-breach-c76a6d2f41/backdrop-a933340c.webp",
+    "preview": "/assets/img/articles/2026-12-28_upbit-restarts-onyxcoin-transfers-after-security-breach-c76a6d2f41/thumbnail-a933340c.webp",
+    "previewAlt": "A pool of light falls across an open vault door.",
+    "publishedAt": 1798470115,
+    "searchTopics": "Security Exchanges Ethereum",
+    "projects": [
+      "upbit",
+      "ethereum"
+    ]
+  },
+  {
+    "category": "crypto",
+    "type": "NEWS",
     "title": "Binance Asia Assumes User Services Ahead of Bhutan Hub Launch",
     "summary": "Binance Asia Pte. Ltd. will take over user services from Jan. 1, 2027, as the exchange secures regulatory approval for operations in Bhutan's Gelephu Mindfulness City.",
     "author": "Presence Editorial",
