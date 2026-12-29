@@ -2,6 +2,28 @@ window.PRESENCE_NEWS = [
   {
     "category": "crypto",
     "type": "NEWS",
+    "title": "Bitcoin rebounds above $49K as spot buying surges",
+    "summary": "Bitcoin recovered above $49,000 on Tuesday driven by a shift to net buying and strong inflows into US ETFs despite lingering technical downtrends.",
+    "author": "Presence Editorial",
+    "date": "2026-12-29",
+    "readingTime": "4 min read",
+    "url": "/articles/2026-12-29_bitcoin-rebounds-above-49k-as-spot-buying-surges-5c2546cf07/",
+    "promotable": true,
+    "image": "/assets/img/articles/2026-12-29_bitcoin-rebounds-above-49k-as-spot-buying-surges-5c2546cf07/illustration-d4ee6c61.webp",
+    "imageAlt": "A lone figure climbs a suspended staircase toward a bright sun.",
+    "thumbnail": "/assets/img/articles/2026-12-29_bitcoin-rebounds-above-49k-as-spot-buying-surges-5c2546cf07/thumbnail-d4ee6c61.webp",
+    "backdrop": "/assets/img/articles/2026-12-29_bitcoin-rebounds-above-49k-as-spot-buying-surges-5c2546cf07/backdrop-d4ee6c61.webp",
+    "preview": "/assets/img/articles/2026-12-29_bitcoin-rebounds-above-49k-as-spot-buying-surges-5c2546cf07/thumbnail-d4ee6c61.webp",
+    "previewAlt": "A lone figure climbs a suspended staircase toward a bright sun.",
+    "publishedAt": 1798537238,
+    "searchTopics": "Bitcoin",
+    "projects": [
+      "bitcoin"
+    ]
+  },
+  {
+    "category": "crypto",
+    "type": "NEWS",
     "title": "Upbit Restarts Onyxcoin Transfers After Security Breach",
     "summary": "South Korean exchange Upbit resumed Onyxcoin deposits and withdrawals on Ethereum after a four-day suspension following an attack that stole nearly 6.8 billion tokens.",
     "author": "Presence Editorial",
