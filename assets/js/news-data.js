@@ -2,6 +2,28 @@ window.PRESENCE_NEWS = [
   {
     "category": "crypto",
     "type": "NEWS",
+    "title": "Gala Games Restores Ethereum Transfers After Security Breach",
+    "summary": "Gala Games confirms normal GALA transfers on Ethereum following a phased restart plan after a December bridge exploit, while retaining some wallet restrictions.",
+    "author": "Presence Editorial",
+    "date": "2026-12-29",
+    "readingTime": "4 min read",
+    "url": "/articles/2026-12-29_gala-games-restores-ethereum-transfers-after-security-breach-bd805885b5/",
+    "promotable": true,
+    "image": "/assets/img/articles/2026-12-29_gala-games-restores-ethereum-transfers-after-security-breach-bd805885b5/illustration-65706005.webp",
+    "imageAlt": "A figure balances on a tilted beam resting on a sphere.",
+    "thumbnail": "/assets/img/articles/2026-12-29_gala-games-restores-ethereum-transfers-after-security-breach-bd805885b5/thumbnail-65706005.webp",
+    "backdrop": "/assets/img/articles/2026-12-29_gala-games-restores-ethereum-transfers-after-security-breach-bd805885b5/backdrop-65706005.webp",
+    "preview": "/assets/img/articles/2026-12-29_gala-games-restores-ethereum-transfers-after-security-breach-bd805885b5/thumbnail-65706005.webp",
+    "previewAlt": "A figure balances on a tilted beam resting on a sphere.",
+    "publishedAt": 1798556529,
+    "searchTopics": "Ethereum Security Creators",
+    "projects": [
+      "ethereum"
+    ]
+  },
+  {
+    "category": "crypto",
+    "type": "NEWS",
     "title": "Bitcoin rebounds above $49K as spot buying surges",
     "summary": "Bitcoin recovered above $49,000 on Tuesday driven by a shift to net buying and strong inflows into US ETFs despite lingering technical downtrends.",
     "author": "Presence Editorial",
