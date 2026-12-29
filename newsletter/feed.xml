@@ -6,7 +6,17 @@
     <description>A daily digest of news, interviews and essays published by Presence.</description>
     <language>en</language>
     <atom:link rel="self" type="application/rss+xml" href="https://presence.news/newsletter/feed.xml" />
-    <lastBuildDate>Mon, 28 Dec 2026 21:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 21:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Presence Newsletter · Tuesday, December 29, 2026</title>
+      <link>https://presence.news/newsletter/#issue-2026-12-29</link>
+      <guid isPermaLink="true">https://presence.news/newsletter/#issue-2026-12-29</guid>
+      <pubDate>Tue, 29 Dec 2026 21:00:00 GMT</pubDate>
+      <description>&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://presence.news/articles/2026-12-29_gala-games-restores-ethereum-transfers-after-security-breach-bd805885b5/"&gt;Gala Games Restores Ethereum Transfers After Security Breach&lt;/a&gt;&lt;p&gt;Gala Games confirms normal GALA transfers on Ethereum following a phased restart plan after a December bridge exploit, while retaining some wallet restrictions.&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://presence.news/articles/2026-12-29_bitcoin-rebounds-above-49k-as-spot-buying-surges-5c2546cf07/"&gt;Bitcoin rebounds above $49K as spot buying surges&lt;/a&gt;&lt;p&gt;Bitcoin recovered above $49,000 on Tuesday driven by a shift to net buying and strong inflows into US ETFs despite lingering technical downtrends.&lt;/p&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
+    </item>
     <item>
       <title>Presence Newsletter · Monday, December 28, 2026</title>
       <link>https://presence.news/newsletter/#issue-2026-12-28</link>
@@ -144,18 +154,6 @@
 &lt;li&gt;&lt;a href="https://presence.news/articles/2026-12-16_perak-police-discard-1-855-seized-bitcoin-rigs-after-legal-proces-8e0c03aa66/"&gt;Perak Police Discard 1,855 Seized Bitcoin Rigs After Legal Process Ends&lt;/a&gt;&lt;p&gt;Perak police disposed of 1,855 seized Bitcoin mining machines valued at RM371,000 after legal proceedings concluded for 86 cases.&lt;/p&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href="https://presence.news/articles/2026-12-16_polygon-chain-scales-capacity-and-launches-fast-confirmations-2d8c66be9b/"&gt;Polygon Chain Scales Capacity and Launches Fast Confirmations&lt;/a&gt;&lt;p&gt;Polygon Labs expanded execution capacity fivefold since July 2025 and introduced 200ms preliminary confirmations for institutional stablecoin payments.&lt;/p&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href="https://presence.news/articles/2026-12-16_starknet-releases-l1-code-for-a-proof-of-work-chain-10c1d98c/"&gt;Starknet Releases L1 Code for a Proof-of-Work Chain&lt;/a&gt;&lt;p&gt;The early, unaudited repository outlines a STRK-only network designed for merge-mining with Bitcoin, with a public testnet expected around Jan. 18, 2027.&lt;/p&gt;&lt;/li&gt;
-&lt;/ul&gt;</description>
-    </item>
-    <item>
-      <title>Presence Newsletter · Tuesday, December 15, 2026</title>
-      <link>https://presence.news/newsletter/#issue-2026-12-15</link>
-      <guid isPermaLink="true">https://presence.news/newsletter/#issue-2026-12-15</guid>
-      <pubDate>Tue, 15 Dec 2026 21:00:00 GMT</pubDate>
-      <description>&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://presence.news/articles/2026-12-15_russia-shifts-crypto-tax-agent-role-to-exchanges-343ca50b51/"&gt;Russia Shifts Crypto Tax Agent Role to Exchanges&lt;/a&gt;&lt;p&gt;Russia&amp;#x27;s Finance Ministry proposes making crypto exchanges tax agents for investors while exempting stablecoins from VAT pending a Dec. 17 review.&lt;/p&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://presence.news/articles/2026-12-15_ethereum-launches-hegot-devnet-to-test-quantum-resistant-security-e3b75f6606/"&gt;Ethereum Launches Hegotá Devnet to Test Quantum-Resistant Security&lt;/a&gt;&lt;p&gt;Ethereum launches Hegotá devnet-0 to test post-quantum security, with a proposed mainnet upgrade in early 2027.&lt;/p&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://presence.news/articles/2026-12-15_ethereum-expands-post-quantum-testnet-as-vitalik-advocates-june-mainnet-upgrade-07c5373e/"&gt;Ethereum Expands Post-Quantum Testnet as Vitalik Advocates June Mainnet Upgrade&lt;/a&gt;&lt;p&gt;The new test network, pq-devnet-2, starts with 65,536 validators using quantum-resistant signatures—6.5 times the number on the first devnet.&lt;/p&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://presence.news/articles/2026-12-15_french-bill-could-send-privacy-coin-users-to-prison-for-five-years-2e08140c/"&gt;French Bill Could Send Privacy-Coin Users to Prison for Five Years&lt;/a&gt;&lt;p&gt;Twenty-six left-wing lawmakers are proposing a €375,000 fine in addition to prison time for any transaction involving a privacy coin or mixer.&lt;/p&gt;&lt;/li&gt;
 &lt;/ul&gt;</description>
     </item>
   </channel>
