@@ -127,6 +127,20 @@
     emailForm.elements.email.focus();
   });
 
+  find("premium").addEventListener("click", async () => {
+    busy(true);
+    try {
+      const {data:{session}}=await auth.getSession();
+      if (!session || session.user.id!==verifiedUserId) throw Error();
+      const billing=await import("/assets/js/premium.js?v=4");
+      await billing.useEmailAccount(session.access_token);
+      window.location.assign("/premium/#payment");
+    } catch {
+      status.textContent="Couldn’t verify Premium for this email account. Try again later.";
+      busy(false);
+    }
+  });
+
   find("signout").addEventListener("click", async () => {
     busy(true);
     try {

@@ -900,49 +900,38 @@
   })();
 
   const library = document.querySelector("[data-library]");
-  const plans = document.querySelector(".plans");
-  if (plans) {
-    import("/assets/js/premium.js?v=3").then(m => m.start()).catch(() => {
-      document.querySelector("[data-payment-status]").textContent = "Couldn’t load wallet payments. Refresh this page before continuing.";
-    });
-  }
-  // Browser-only pass for reading preferences. Never authorize protected data with this cache.
-  const passKey = "presence-pass-v1";
-  let pass;
-  try { pass = JSON.parse(localStorage.getItem(passKey)); } catch {}
-  const qrReader = /^(BTC|SOL):[a-zA-Z0-9]{24,90}$/.test(pass?.user);
-  if ((qrReader || /^0x[0-9a-f]{40}$/.test(pass?.user)) && !document.querySelector("[data-reader-account]")) {
-    const receiptOK = qrReader ? /^(?:[0-9a-f]{64}|[1-9A-HJ-NP-Za-km-z]{85,88})$/.test(pass.hash) : /^0x[0-9a-f]{64}$/i.test(pass.hash);
-    const active = receiptOK && Number.isSafeInteger(pass.until) &&
-      pass.until > Date.now() && pass.until <= Date.now() + 365*86400000 + 30000;
-    const hasNotes = (() => {
-      try { return !!localStorage.getItem("presence-notes-" + pass.user); } catch { return false; }
-    })();
-    if (active || hasNotes) {
-      if (!plans) {
-        const css = document.createElement("link");
-        css.rel = "stylesheet";
-        css.href = "/assets/css/premium.css?v=3";
-        document.head.append(css);
-      }
+  const checkout = document.querySelector(".plans, [data-passkey-account]");
+  const sessionKey = "presence-reader-session-v2";
+  let signedIn = false;
+  try { signedIn = !!localStorage.getItem(sessionKey); } catch {}
+  if (checkout || signedIn) {
+    import("/assets/js/premium.js?v=4").then(async module => {
+      if (checkout) return module.start();
+      const reader = await module.currentReader();
+      if (!reader) return;
+      const user = reader.id;
+      const active = reader.active && reader.until > Date.now();
+      if (!active && !localStorage.getItem("presence-notes-" + user)) return;
+      const css = document.createElement("link");
+      css.rel = "stylesheet";
+      css.href = "/assets/css/premium.css?v=4";
+      document.head.append(css);
       document.documentElement.toggleAttribute("data-member",active);
-      if (library || readingArticle) import("/assets/js/members.js?v=1").then(module =>
-        module.openLibrary({...pass,until:active ? pass.until : 0,library,readingArticle,stories,safeStoryUrl,bookmarks,appendText,currentEntry}));
-    }
-  }
-  if (!document.querySelector("[data-reader-account]")) {
-    window.addEventListener("storage", event => {
-      if (event.key === passKey && event.oldValue !== event.newValue) location.reload();
-    });
-    window.addEventListener("pageshow", event => {
-      if (!event.persisted) return;
-      try {
-        const current = JSON.parse(localStorage.getItem(passKey));
-        if (current?.user !== pass?.user || current?.until !== pass?.until ||
-            (pass?.until && pass.until <= Date.now() && document.documentElement.hasAttribute("data-member"))) location.reload();
-      } catch {}
+      if (library || readingArticle) {
+        const tools = await import("/assets/js/members.js?v=1");
+        tools.openLibrary({user,until:active ? reader.until : 0,library,readingArticle,stories,safeStoryUrl,bookmarks,appendText,currentEntry});
+      }
+    }).catch(() => {
+      const status = document.querySelector("[data-payment-status]");
+      if (status) status.textContent = "Couldn’t verify your account. Reload this page before continuing.";
     });
   }
+  window.addEventListener("storage", event => {
+    if (event.key === sessionKey && event.oldValue !== event.newValue) location.reload();
+  });
+  window.addEventListener("pageshow", event => {
+    if (event.persisted && (signedIn || checkout)) location.reload();
+  });
 
   const librarySearch = library?.querySelector("input");
   const previousList = library && history.state?.readingList;

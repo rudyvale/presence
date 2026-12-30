@@ -1,0 +1,19 @@
+{
+  "name": "presence-payments",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test ../test-premium.mjs test/*.test.mjs",
+    "dev": "wrangler dev --local --port 8793 --inspector-port 9299",
+    "deploy": "wrangler deploy"
+  },
+  "engines": {
+    "node": ">=22.13"
+  },
+  "dependencies": {
+    "@simplewebauthn/server": "13.3.3"
+  },
+  "devDependencies": {
+    "wrangler": "4.176.0"
+  }
+}

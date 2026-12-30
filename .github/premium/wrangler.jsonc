@@ -1,0 +1,11 @@
+{
+  "name": "presence-premium",
+  "main": "worker.mjs",
+  "compatibility_date": "2026-03-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "workers_dev": true,
+  "preview_urls": false,
+  "vars": {"ORIGIN": "https://presence.news"},
+  "durable_objects": {"bindings":[{"name":"LEDGER","class_name":"Ledger"}]},
+  "migrations": [{"tag":"v1","new_sqlite_classes":["Ledger"]}]
+}

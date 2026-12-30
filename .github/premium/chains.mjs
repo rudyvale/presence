@@ -1,5 +1,3 @@
-// Public chain reads only. A QR payment is matched to a quote kept in this tab's browser.
-// Do not use this browser cache to authorize private content or server-side resources.
 export const assets = {
   USDC: {address:"0x664fBa038B10Ab0b12Cc9ed3d73966707c585D8e", network:"Base", decimals:6, explorer:"https://basescan.org/tx/", id:/^0x[0-9a-f]{64}$/i},
   BTC: {address:"bc1q4v0ucy7yqg9t682yudnt9asqga4r5kg9z260p3", network:"Bitcoin", decimals:8, explorer:"https://mempool.space/tx/", id:/^[0-9a-f]{64}$/i},
@@ -11,7 +9,7 @@ const bank = assets.USDC.address.toLowerCase();
 const receiverTopic="0x"+bank.slice(2).padStart(64,"0");
 const minute=60000;
 async function get(url,options={}) {
-  const r=await fetch(url,{cache:"no-store",credentials:"omit",redirect:"error",referrerPolicy:"no-referrer",
+  const r=await fetch(url,{cache:"no-store",credentials:"omit",redirect:"manual",referrerPolicy:"no-referrer",
     signal:AbortSignal.timeout(10000),...options});
   if (!r.ok) throw Error("Provider unavailable");
   return r.json();
@@ -28,11 +26,11 @@ export async function sol(method,params=[]) {
   if (response.error || response.result===undefined) throw Error("Solana unavailable");
   return response.result;
 }
-export async function quote(coin,plan,price,base) {
+export async function quote(coin,plan,price) {
   const {decimals}=assets[coin];
   let rate=1, height;
   if (coin==="USDC") {
-    height=await base(async rpc=>{
+    height=await onBase(async rpc=>{
       if(await rpc("eth_chainId")!=="0x2105") throw Error("Wrong chain");
       return Number(await rpc("eth_blockNumber"));
     });
@@ -49,7 +47,9 @@ export async function quote(coin,plan,price,base) {
   const units=Math.floor(price*scale/rate) - 1 - crypto.getRandomValues(new Uint32Array(1))[0] % Math.max(1,maxDiscount);
   if (!Number.isSafeInteger(units) || units<1) throw Error("Invalid amount");
   const start=Date.now();
-  return {coin,plan,units,height,start,expires:start+30*minute};
+  const ceiling=Math.floor(price*scale/rate);
+  if (!Number.isSafeInteger(ceiling) || maxDiscount<1 || ceiling<=maxDiscount) throw Error("Rate unavailable");
+  return {coin,plan,units,height,start,expires:start+30*minute,floor:ceiling-maxDiscount,span:maxDiscount};
 }
 export function displayAmount(q) {
   const digits=assets[q.coin].decimals;
@@ -58,7 +58,7 @@ export function displayAmount(q) {
 }
 export function accepts(q,seconds) {
   const ms=seconds*1000;
-  return Number.isSafeInteger(ms) && ms>=q.start-(q.coin==="BTC" ? 120*minute : 30000) && ms<=Date.now()+(q.coin==="BTC" ? 120*minute : 30000) &&
+  return Number.isSafeInteger(ms) && ms>=q.start-(q.coin==="BTC" ? 2*minute : 30000) && ms<=Date.now()+(q.coin==="BTC" ? 120*minute : 30000) &&
     ms<=q.expires+(q.coin==="BTC" ? 120*minute : 0);
 }
 export function bitcoinPayment(q,tx) {
@@ -66,8 +66,9 @@ export function bitcoinPayment(q,tx) {
     out.scriptpubkey_address===assets.BTC.address && out.value===q.units)) return null;
   const payer=tx.vin?.[0]?.prevout?.scriptpubkey_address;
   if (!/^[a-zA-Z0-9]{24,90}$/.test(payer) || tx.vin.some(i=>i.prevout?.scriptpubkey_address===assets.BTC.address)) return null;
-  if (!tx.status?.confirmed) return {pending:true,hash:tx.txid};
+  if (!tx.status?.confirmed) return Date.now()<=q.expires ? {pending:true,hash:tx.txid} : null;
   if (!(tx.status.block_height>q.height) || !accepts(q,tx.status.block_time)) return null;
+  if (tx.status.block_time*1000>q.expires+10*minute && q.pending!==tx.txid) return null;
   return {hash:tx.txid,user:"BTC:"+payer,paid:Math.min(Date.now(),tx.status.block_time*1000)};
 }
 export function solanaPayment(q,tx,id) {
@@ -97,9 +98,9 @@ async function scanSol(q,id) {
   }
   return null;
 }
-async function scanBase(q,id,rpc,verify) {
+export async function scanBase(q,id,rpc,verify) {
   const tip=Number(await rpc("eth_blockNumber"));
-  const end=Math.min(tip,q.height+1200);
+  const end=Math.min(tip,q.height+1000);
   if(end<=q.height) return null;
   const hex=n=>"0x"+n.toString(16);
   const logs=id ? (await rpc("eth_getTransactionReceipt",[id]))?.logs || [] :
@@ -115,9 +116,9 @@ async function scanBase(q,id,rpc,verify) {
   }
   return null;
 }
-export async function scan(q,base,verify,id="") {
+export async function checkChain(q,id="") {
   if (id && !assets[q.coin].id.test(id)) throw Error("Invalid transaction ID");
-  if (q.coin==="USDC") return base(rpc=>scanBase(q,id.toLowerCase(),rpc,verify));
+  if (q.coin==="USDC") return onBase(rpc=>scanBase(q,id.toLowerCase(),rpc,verify));
   if (q.coin==="SOL") return scanSol(q,id);
   const txs=id ? [await btc("tx/"+id.toLowerCase())] : await btc("address/"+assets.BTC.address+"/txs");
   for (const tx of txs) {
@@ -126,4 +127,36 @@ export async function scan(q,base,verify,id="") {
     if (proof) return proof;
   }
   return null;
+}
+
+export async function onBase(action) {
+  for (const host of ["base-rpc.publicnode.com","mainnet.base.org"]) {
+    const rpc=async(method,params=[])=>{
+      const response=await get("https://"+host,{method:"POST",headers:{"Content-Type":"application/json"},
+        body:JSON.stringify({jsonrpc:"2.0",id:1,method,params})});
+      if(response.error || response.result===undefined) throw Error("RPC unavailable");
+      return response.result;
+    };
+    try { return await action(rpc); } catch { /* Retry using the independent fallback. */ }
+  }
+  throw Error("Base unavailable");
+}
+export async function verify(rpc,user,hash,units) {
+  if (!assets.USDC.id.test(hash) || user===bank || !/^0x[0-9a-f]{40}$/.test(user)) return null;
+  const [chain,receipt,height]=await Promise.all([
+    rpc("eth_chainId"),rpc("eth_getTransactionReceipt",[hash]),rpc("eth_blockNumber")
+  ]);
+  if (chain!=="0x2105" || !Number.isSafeInteger(Number(height))) throw Error("Wrong chain");
+  if (!receipt || receipt.status!=="0x1" || receipt.transactionHash!==hash ||
+      receipt.to?.toLowerCase()!==usdc || receipt.from?.toLowerCase()!==user) return null;
+  if(!receipt.logs.some(l=>!l.removed && l.transactionHash===hash && l.blockNumber===receipt.blockNumber &&
+      l.address.toLowerCase()===usdc && l.topics[0]===transferEvent &&
+      l.topics[1]==="0x"+user.slice(2).padStart(64,"0") && l.topics[2]===receiverTopic &&
+      BigInt(l.data)===BigInt(units))) return null;
+  const n=Number(receipt.blockNumber);
+  if(!Number.isSafeInteger(n) || n<=0) return null;
+  if(Number(height)-n<12) return {pending:true};
+  const block=await rpc("eth_getBlockByNumber",[receipt.blockNumber,false]);
+  if(!block || !block.hash || block.hash!==receipt.blockHash) return null;
+  return {hash,user,paid:Number(block.timestamp)*1000};
 }

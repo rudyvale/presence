@@ -116,7 +116,13 @@
   <article class="reader-card" data-reader-account data-auth-url="https://cjcbyilefrieeshjlhor.supabase.co" data-auth-key="sb_publishable_1pncCoAIAAySvY8uwj9Mqg_VoAVvl_n" data-auth-providers="" aria-labelledby="account-title">
     <img class="reader-mark" src="/assets/img/presence-logo.webp" alt="" width="34" height="34">
     <h1 id="account-title">Reader account</h1>
-    <p class="reader-intro"><a href="/premium/#payment">Manage Premium with your wallet →</a></p>
+    <section data-passkey-account>
+      <p class="reader-intro" role="status" data-payment-status>Checking your account…</p>
+      <div class="reader-form" data-payment-controls></div>
+      <p class="reader-intro"><a href="/premium/#payment">Manage Premium →</a></p>
+    </section>
+    <details class="reader-intro" data-email-account>
+    <summary>Email sign-in</summary>
     <div data-account-signin hidden>
       <p class="reader-intro">Sign in or create an account with an email link.</p>
       <form class="reader-form" data-account-email>
@@ -135,10 +141,12 @@
     <section class="reader-state" data-account-session hidden>
       <h2>You’re signed in</h2>
       <p data-account-address></p>
+      <button class="reader-primary" type="button" data-account-premium>Use this email account for Premium</button>
       <button class="reader-secondary" type="button" data-account-signout>Sign out</button>
     </section>
     <p class="reader-intro" data-account-unavailable>Sign-in hasn’t loaded. Refresh this page to try again.</p>
     <p class="reader-status" data-account-status role="status" aria-live="polite"></p>
+    </details>
     <noscript><p class="reader-intro">Enable JavaScript to sign in.</p></noscript>
   </article>
 </main>
@@ -215,8 +223,8 @@
     </nav>
   </div>
 </footer>
-<script src="/assets/js/site.js?v=0907d00b49b60368" defer></script>
+<script src="/assets/js/site.js?v=e0c3542db533e284" defer></script>
 <script src="/assets/js/supabase-auth.js?v=5b06abb19843c508" defer></script>
-<script src="/assets/js/account.js?v=4f773e7712e50fb3" defer></script>
+<script src="/assets/js/account.js?v=31a0853ac980c4f6" defer></script>
 </body>
 </html>
