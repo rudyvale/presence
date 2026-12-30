@@ -900,6 +900,75 @@
   })();
 
   const library = document.querySelector("[data-library]");
+  const plans = document.querySelector(".plans");
+  if (plans) {
+    const action = document.querySelector("[data-plan-action]");
+    let enabled = false;
+    const update = () => {
+      const plan = plans.querySelector(":checked").value;
+      if (enabled) {
+        action.href = "/account/?plan=" + plan;
+        document.querySelector("[data-payment-link]").href = action.href;
+      }
+      document.querySelector("[data-plan-detail]").textContent = plan === "yearly"
+        ? "120 USDC for 365 days. No automatic renewal." : "12 USDC for 30 days. No automatic renewal.";
+    };
+    fetch("/assets/data/premium.json", {cache:"no-cache"}).then(r => r.json()).then(config => {
+      if (!config.enabled || !plans.isConnected) return;
+      enabled = true;
+      action.textContent = "Continue to account →";
+      document.querySelector("[data-plan-note]").textContent = "Review the amount and network fee in your wallet before confirming.";
+      document.querySelector("#payment-title").textContent = "Pay with USDC on Base";
+      document.querySelector("[data-payment-status]").textContent = "Start in your account with a browser wallet and ETH for fees. Direct transfers cannot activate your pass. Card payments are currently unavailable.";
+      document.querySelector("[data-payment-link]").textContent = "Continue to account →";
+      update();
+    }).catch(() => {});
+    plans.addEventListener("change", update);
+    update();
+  }
+  // This is a display cache only. The billing service checks the authenticated account.
+  const passKey = "presence-pass-v1";
+  let pass;
+  try { pass = JSON.parse(localStorage.getItem(passKey)); } catch {}
+  if (pass?.user && !document.querySelector("[data-reader-account]")) {
+    const active = Number.isFinite(pass.until) && pass.until > Date.now();
+    const hasNotes = (() => {
+      try { return !!localStorage.getItem("presence-notes-" + pass.user); } catch { return false; }
+    })();
+    if (active || hasNotes) {
+      if (!plans) {
+        const css = document.createElement("link");
+        css.rel = "stylesheet";
+        css.href = "/assets/css/premium.css?v=1";
+        document.head.append(css);
+      }
+      document.documentElement.toggleAttribute("data-member",active);
+      if (active && plans) {
+        document.querySelector("#payment").hidden = true;
+        document.querySelector("#membership").textContent = "Your membership";
+        plans.remove();
+        document.querySelector("[data-plan-detail]").textContent = "Access through " + new Date(pass.until).toLocaleDateString("en-US",{dateStyle:"long"});
+        const action = document.querySelector("[data-plan-action]");
+        action.href = "/account/";
+        action.textContent = "Manage membership →";
+        const feed = document.createElement("a");
+        feed.href = "/saved/#my-feed";
+        feed.textContent = "Open my feed and notes";
+        document.querySelector("[data-plan-note]").replaceChildren(feed);
+      }
+      if (library || readingArticle) import("/assets/js/members.js?v=1").then(module =>
+        module.openLibrary({...pass,library,readingArticle,stories,safeStoryUrl,bookmarks,appendText,currentEntry}));
+    }
+  }
+  if (!document.querySelector("[data-reader-account]")) {
+    window.addEventListener("storage", event => {
+      if (event.key === passKey && event.oldValue !== event.newValue) location.reload();
+    });
+    window.addEventListener("pageshow", event => {
+      if (event.persisted && pass?.user && pass.until && pass.until <= Date.now()) location.reload();
+    });
+  }
+
   const librarySearch = library?.querySelector("input");
   const previousList = library && history.state?.readingList;
   const quoteKey = "presence-quotes-v1";

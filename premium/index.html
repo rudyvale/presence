@@ -6,15 +6,16 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Premium — PRESENCE</title>
-<meta name="description" content="Review Presence Premium membership and ask about launch pricing. Payments are not open yet.">
+<meta name="description" content="Read Presence without display ads, follow your own feed and keep personal research notes. Plans start at 12 USDC for 30 days.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="PRESENCE">
 <meta property="og:title" content="Premium — PRESENCE">
-<meta property="og:description" content="Review Presence Premium membership and ask about launch pricing. Payments are not open yet.">
+<meta property="og:description" content="Read Presence without display ads, follow your own feed and keep personal research notes. Plans start at 12 USDC for 30 days.">
 <link rel="icon" href="/assets/img/presence-icon.png" type="image/png">
 <script src="/assets/js/theme.js?v=6e6d87c6d2ac2486"></script>
 <link rel="stylesheet" href="/assets/css/fonts.css?v=cada80bc581fd7fe">
 <link rel="stylesheet" href="/assets/css/site.css?v=345b46f847cdf7d3">
+<link rel="stylesheet" href="/assets/css/premium.css?v=1">
 <template data-presence-slot="SEO:START"></template>
 <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -32,7 +33,7 @@
 <meta name="twitter:image" content="https://presence.news/assets/img/presence-banner-82e5cd328f.png">
 <meta name="twitter:image:alt" content="Presence — crypto, technology, and the people behind it.">
 <meta name="twitter:title" content="Premium — PRESENCE">
-<meta name="twitter:description" content="Review Presence Premium membership and ask about launch pricing. Payments are not open yet.">
+<meta name="twitter:description" content="Read Presence without display ads, follow your own feed and keep personal research notes. Plans start at 12 USDC for 30 days.">
 <meta name="twitter:site" content="@PresenceWeb3">
 <script type="application/ld+json">
 {
@@ -63,7 +64,7 @@
       "@id": "https://presence.news/premium/#webpage",
       "url": "https://presence.news/premium/",
       "name": "Premium — PRESENCE",
-      "description": "Review Presence Premium membership and ask about launch pricing. Payments are not open yet.",
+      "description": "Read Presence without display ads, follow your own feed and keep personal research notes. Plans start at 12 USDC for 30 days.",
       "isPartOf": {
         "@id": "https://presence.news/#website"
       },
@@ -117,18 +118,38 @@
   <section class="premium-intro">
     <p class="front-section">Reader membership</p>
     <h1>Presence Premium</h1>
-    <p>Support independent reporting on crypto and technology.</p>
-    <p>Read <a href="/news/">the news</a>, search <a href="/search/">the archive</a> and get <a href="/newsletter/">the daily digest</a> for free.</p>
+    <p>Follow the stories you care about. Keep your research in one place.</p>
+    <ul class="benefits">
+      <li><strong>Ad-free reading</strong>Hide display ads on the homepage and in articles.</li>
+      <li><strong>My feed</strong>Choose your sections and filter the latest stories by keyword.</li>
+      <li><strong>Personal notes</strong>Write alongside articles and revisit your notes in Saved.</li>
+      <li><strong>Library export</strong>Download bookmarks and notes as a Markdown file.</li>
+    </ul>
   </section>
   <section class="premium-selection" aria-labelledby="membership" id="review">
-    <p class="front-section">Coming soon</p>
-    <h2 id="membership">Membership details</h2>
-    <dl>
-      <div><dt>Price</dt><dd>To be announced</dd></div>
-      <div><dt>Signups</dt><dd>Not open yet</dd></div>
-    </dl>
-    <a class="btn btn--grad" href="/contact/?reason=premium#contact-form">Ask about Premium <span aria-hidden="true">→</span></a>
-    <a href="/account/">Sign in to a free reader account</a>
+    <p class="front-section">Premium</p>
+    <h2 id="membership">Choose a plan</h2>
+    <fieldset class="plans">
+      <legend>One-time payments · USDC on Base</legend>
+      <label><input type="radio" name="plan" value="yearly" checked><span>365 days<small>Save 24 USDC vs. 12 short passes</small></span><b>120</b></label>
+      <label><input type="radio" name="plan" value="monthly"><span>30 days</span><b>12</b></label>
+    </fieldset>
+    <p data-plan-detail>120 USDC for 365 days. No automatic renewal.</p>
+    <a class="btn btn--grad" href="#payment" data-plan-action>Payment details <span aria-hidden="true">→</span></a>
+    <p data-plan-note>USDC payments are not open yet.</p>
+    <a href="#payment">Card payments are currently unavailable.</a>
+  </section>
+  <section class="payment-state" id="payment" aria-labelledby="payment-title" tabindex="-1">
+    <p class="front-section">Payment details</p>
+    <h2 id="payment-title">Payments are not open yet</h2>
+    <p data-payment-status>Card payments are unavailable. USDC payments on Base will open once our receiving wallet is connected. Please don’t send funds directly.</p>
+    <a data-payment-link href="/contact/?reason=premium#contact-form">Ask about Premium →</a>
+  </section>
+  <section class="membership-faq">
+    <h2>Membership questions</h2>
+    <details><summary>What stays free?</summary><p>All <a href="/news/">reporting</a>, <a href="/search/">archive search</a>, basic bookmarks and the <a href="/newsletter/">daily digest</a> stay free.</p></details>
+    <details><summary>Where is my research stored?</summary><p>Bookmarks, notes and feed preferences stay in this browser. Download your notes before clearing browser data or switching devices. Existing notes remain readable and downloadable after membership ends.</p></details>
+    <details><summary>How do I manage my membership?</summary><p>Open your <a href="/account/">reader account</a> to see when your access ends. Every pass is a one-time payment. You can renew after it expires.</p></details>
   </section>
 </main>
 
@@ -206,6 +227,6 @@
   </div>
 </footer>
 
-<script src="/assets/js/site.js?v=ec2fcd6a9a4d11b4"></script>
+<script src="/assets/js/site.js?v=63865c1676721867"></script>
 </body>
 </html>

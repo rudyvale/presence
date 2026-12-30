@@ -125,3 +125,13 @@
 .reader-status:empty {
   margin: 0;
 }
+
+.reader-pass { margin:24px 0 0; border-block:1px solid var(--line); padding-bottom:18px; }
+.reader-pass h2 { margin-top:18px; color:var(--warm); }
+.reader-pass p, .reader-pass a { display:block; margin-top:10px; font-size:.91rem; overflow-wrap:anywhere; }
+.reader-pass a { text-decoration:underline; text-underline-offset:3px; }
+.reader-pass button { margin-top:12px; }
+.reader-pass select, .reader-pass input { font:inherit; width:100%; min-width:0; background:var(--bg); color:var(--text); padding:10px; border:1px solid var(--line); }
+.reader-pass label { display:block; margin:14px 0 6px; }
+.reader-pass details { margin-top:16px; font-size:.9rem; }
+.reader-pass summary { cursor:pointer; }

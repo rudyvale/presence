@@ -11,7 +11,7 @@
 <script src="/assets/js/theme.js?v=6e6d87c6d2ac2486"></script>
 <link rel="stylesheet" href="/assets/css/fonts.css?v=cada80bc581fd7fe">
 <link rel="stylesheet" href="/assets/css/site.css?v=345b46f847cdf7d3">
-<link rel="stylesheet" href="/assets/css/account.css?v=b39bd1d82a959b3f">
+<link rel="stylesheet" href="/assets/css/account.css?v=efbcddae78566dda">
 <template data-presence-slot="SEO:START"></template>
 <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -134,6 +134,12 @@
     <section class="reader-state" data-account-session hidden>
       <h2>You’re signed in</h2>
       <p data-account-address></p>
+      <section class="reader-pass" data-membership aria-label="Presence Premium">
+        <h2>Presence Premium</h2>
+        <p data-pass-status role="status"></p>
+        <div data-pass-controls></div>
+        <a href="/premium/">Membership details</a>
+      </section>
       <button class="reader-secondary" type="button" data-account-signout>Sign out</button>
     </section>
     <p class="reader-intro" data-account-unavailable>Sign-in hasn’t loaded. Refresh this page to try again.</p>
@@ -214,8 +220,9 @@
     </nav>
   </div>
 </footer>
-<script src="/assets/js/site.js?v=ec2fcd6a9a4d11b4" defer></script>
+<script src="/assets/js/site.js?v=63865c1676721867" defer></script>
 <script src="/assets/js/supabase-auth.js?v=5b06abb19843c508" defer></script>
-<script src="/assets/js/account.js?v=4f773e7712e50fb3" defer></script>
+<script src="/assets/js/billing.js?v=6a2ee2661e2882f4" defer></script>
+<script src="/assets/js/account.js?v=73edfe444bf1a818" defer></script>
 </body>
 </html>
