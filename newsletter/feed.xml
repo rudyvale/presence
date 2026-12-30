@@ -6,7 +6,16 @@
     <description>A daily digest of news, interviews and essays published by Presence.</description>
     <language>en</language>
     <atom:link rel="self" type="application/rss+xml" href="https://presence.news/newsletter/feed.xml" />
-    <lastBuildDate>Tue, 29 Dec 2026 21:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 21:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Presence Newsletter · Wednesday, December 30, 2026</title>
+      <link>https://presence.news/newsletter/#issue-2026-12-30</link>
+      <guid isPermaLink="true">https://presence.news/newsletter/#issue-2026-12-30</guid>
+      <pubDate>Wed, 30 Dec 2026 21:00:00 GMT</pubDate>
+      <description>&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://presence.news/articles/2026-12-30_mark-paat-advises-on-vasp-and-casp-licensing-costs-191d18cfd6/"&gt;Mark Paat Advises on VASP and CASP Licensing Costs&lt;/a&gt;&lt;p&gt;Expert Mark Paat warns crypto firms to scrutinize consultant fees by comparing specific deliverables, timelines, and asset control responsibilities under EU MiCA rules.&lt;/p&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
+    </item>
     <item>
       <title>Presence Newsletter · Tuesday, December 29, 2026</title>
       <link>https://presence.news/newsletter/#issue-2026-12-29</link>
@@ -143,17 +152,6 @@
 &lt;li&gt;&lt;a href="https://presence.news/articles/2026-12-17_ethena-pay-makes-its-earn-vault-available-to-u-s-users-d15bec1a/"&gt;Ethena Pay Makes Its Earn+ Vault Available to U.S. Users&lt;/a&gt;&lt;p&gt;The opt-in vault generates yield through an approximately 11x leveraged USDe loop on Aave v4, with deposit caps and no insurance.&lt;/p&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href="https://presence.news/articles/2026-12-17_stock-perpetuals-are-overtaking-crypto-perpetuals-on-binance-and-hyperliquid-8d101dae/"&gt;Stock Perpetuals Are Overtaking Crypto Perpetuals on Binance and Hyperliquid&lt;/a&gt;&lt;p&gt;Perpetual futures tied to traditional assets reached a record 25% of total perpetual-futures volume in November, up from roughly 3% in February, according to Binance Research.&lt;/p&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href="https://presence.news/articles/2026-12-17_zk-teams-rush-to-respond-after-ethereum-foundation-warns-bn254-is-insecure-ad23996a/"&gt;ZK Teams Rush to Respond After Ethereum Foundation Warns BN254 Is Insecure&lt;/a&gt;&lt;p&gt;Most rollups say safeguards limit the risk, but Tornado Cash users are being advised to withdraw.&lt;/p&gt;&lt;/li&gt;
-&lt;/ul&gt;</description>
-    </item>
-    <item>
-      <title>Presence Newsletter · Wednesday, December 16, 2026</title>
-      <link>https://presence.news/newsletter/#issue-2026-12-16</link>
-      <guid isPermaLink="true">https://presence.news/newsletter/#issue-2026-12-16</guid>
-      <pubDate>Wed, 16 Dec 2026 21:00:00 GMT</pubDate>
-      <description>&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://presence.news/articles/2026-12-16_perak-police-discard-1-855-seized-bitcoin-rigs-after-legal-proces-8e0c03aa66/"&gt;Perak Police Discard 1,855 Seized Bitcoin Rigs After Legal Process Ends&lt;/a&gt;&lt;p&gt;Perak police disposed of 1,855 seized Bitcoin mining machines valued at RM371,000 after legal proceedings concluded for 86 cases.&lt;/p&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://presence.news/articles/2026-12-16_polygon-chain-scales-capacity-and-launches-fast-confirmations-2d8c66be9b/"&gt;Polygon Chain Scales Capacity and Launches Fast Confirmations&lt;/a&gt;&lt;p&gt;Polygon Labs expanded execution capacity fivefold since July 2025 and introduced 200ms preliminary confirmations for institutional stablecoin payments.&lt;/p&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://presence.news/articles/2026-12-16_starknet-releases-l1-code-for-a-proof-of-work-chain-10c1d98c/"&gt;Starknet Releases L1 Code for a Proof-of-Work Chain&lt;/a&gt;&lt;p&gt;The early, unaudited repository outlines a STRK-only network designed for merge-mining with Bitcoin, with a public testnet expected around Jan. 18, 2027.&lt;/p&gt;&lt;/li&gt;
 &lt;/ul&gt;</description>
     </item>
   </channel>
