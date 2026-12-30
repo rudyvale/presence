@@ -60,3 +60,62 @@ test("ignore malformed, expired or unbounded local passes",()=>{
     assert.equal(validPass(bad),false);
   }
 });
+
+import {assets,bitcoinPayment,solanaPayment,displayAmount,scan} from "../assets/js/qr-payment.js";
+function order(coin,units) {
+  return {coin,units,plan:"monthly",height:15,start:timestamp*1000-1000,expires:timestamp*1000+1800000};
+}
+test("Base QR requires the quoted units and a later block, with bounded discounts",async()=>{
+  const q=order("USDC",11999001);
+  const c=chain(12);
+  const log=c.eth_getTransactionReceipt.logs[0];
+  Object.assign(log,{transactionHash:hash,blockNumber:"0x10"});
+  c.eth_getLogs=[log];
+  const check=()=>scan(q,fn=>fn(async m=>c[m]),verify);
+  assert.equal(displayAmount(q),"11.999001");
+  assert.equal(await check(),null);
+  log.data="0x"+q.units.toString(16);
+  assert.deepEqual(await check(),{user,hash,paid:timestamp*1000,days:30});
+  q.height=16;
+  assert.equal(await check(),null);
+  q.height=15;
+  q.units=11899000;
+  log.data="0x"+q.units.toString(16);
+  assert.equal(await check(),null);
+});
+test("Bitcoin QR checks output, sender, amount, height, time and confirmation",()=>{
+  const q=order("BTC",19050);
+  const tx={txid:"1".repeat(64),vin:[{prevout:{scriptpubkey_address:"bc1q"+"a".repeat(38)}}],
+    vout:[{value:q.units,scriptpubkey_address:assets.BTC.address}],
+    status:{confirmed:true,block_height:16,block_time:timestamp}};
+  assert.equal(displayAmount(q),"0.0001905");
+  const proof=bitcoinPayment(q,tx);
+  assert.equal(proof.paid,timestamp*1000);
+  assert.ok(validPass({...proof,coin:"BTC",until:Date.now()+10000}));
+  for(const mutate of [t=>t.vout[0].value++,t=>t.vout[0].scriptpubkey_address="elsewhere",
+    t=>t.status.block_height=15,t=>t.status.block_time-=86400,t=>t.vin[0].prevout.scriptpubkey_address=assets.BTC.address]){
+    const bad=structuredClone(tx);
+    mutate(bad);
+    assert.equal(bitcoinPayment(q,bad),null);
+  }
+  tx.status.confirmed=false;
+  assert.deepEqual(bitcoinPayment(q,tx),{pending:true,hash:tx.txid});
+});
+test("Solana QR requires successful signed native transfer and matching balance change",()=>{
+  const q=order("SOL",200000001);
+  const signature="4".repeat(88), source="B".repeat(44);
+  const tx={slot:16,blockTime:timestamp,meta:{err:null,preBalances:[0],postBalances:[q.units]},
+    transaction:{signatures:[signature],message:{accountKeys:[{pubkey:assets.SOL.address},{signer:true,pubkey:source}],
+      instructions:[{programId:"1".repeat(32),parsed:{type:"transfer",info:{lamports:q.units,source,destination:assets.SOL.address}}}]}}};
+  assert.equal(displayAmount(q),"0.200000001");
+  const proof=solanaPayment(q,tx,signature);
+  assert.equal(proof.paid,timestamp*1000);
+  assert.ok(validPass({...proof,coin:"SOL",until:Date.now()+10000}));
+  for(const mutate of [t=>t.meta.err={},t=>t.meta.postBalances[0]--,t=>t.slot=15,t=>t.transaction.message.accountKeys[1].signer=false,
+    t=>t.transaction.message.instructions[0].programId="wrong",t=>t.transaction.message.instructions[0].parsed.info.lamports--,
+    t=>t.transaction.signatures[0]="wrong"]){
+    const bad=structuredClone(tx);
+    mutate(bad);
+    assert.equal(solanaPayment(q,bad,signature),null);
+  }
+});

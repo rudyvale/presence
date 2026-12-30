@@ -902,7 +902,7 @@
   const library = document.querySelector("[data-library]");
   const plans = document.querySelector(".plans");
   if (plans) {
-    import("/assets/js/premium.js?v=1").then(m => m.start()).catch(() => {
+    import("/assets/js/premium.js?v=3").then(m => m.start()).catch(() => {
       document.querySelector("[data-payment-status]").textContent = "Couldn’t load wallet payments. Refresh this page before continuing.";
     });
   }
@@ -910,8 +910,10 @@
   const passKey = "presence-pass-v1";
   let pass;
   try { pass = JSON.parse(localStorage.getItem(passKey)); } catch {}
-  if (/^0x[0-9a-f]{40}$/.test(pass?.user) && !document.querySelector("[data-reader-account]")) {
-    const active = /^0x[0-9a-f]{64}$/i.test(pass.hash) && Number.isSafeInteger(pass.until) &&
+  const qrReader = /^(BTC|SOL):[a-zA-Z0-9]{24,90}$/.test(pass?.user);
+  if ((qrReader || /^0x[0-9a-f]{40}$/.test(pass?.user)) && !document.querySelector("[data-reader-account]")) {
+    const receiptOK = qrReader ? /^(?:[0-9a-f]{64}|[1-9A-HJ-NP-Za-km-z]{85,88})$/.test(pass.hash) : /^0x[0-9a-f]{64}$/i.test(pass.hash);
+    const active = receiptOK && Number.isSafeInteger(pass.until) &&
       pass.until > Date.now() && pass.until <= Date.now() + 365*86400000 + 30000;
     const hasNotes = (() => {
       try { return !!localStorage.getItem("presence-notes-" + pass.user); } catch { return false; }
@@ -920,7 +922,7 @@
       if (!plans) {
         const css = document.createElement("link");
         css.rel = "stylesheet";
-        css.href = "/assets/css/premium.css?v=2";
+        css.href = "/assets/css/premium.css?v=3";
         document.head.append(css);
       }
       document.documentElement.toggleAttribute("data-member",active);

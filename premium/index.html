@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; connect-src 'self' https://mainnet.base.org https://base-rpc.publicnode.com; font-src 'self'; form-action 'none'; frame-src 'none'; img-src 'self'; manifest-src 'none'; media-src 'none'; object-src 'none'; script-src 'self'; style-src 'self'; worker-src 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; connect-src 'self' https://mainnet.base.org https://base-rpc.publicnode.com https://api.coinbase.com https://mempool.space https://blockstream.info https://solana-rpc.publicnode.com; font-src 'self'; form-action 'none'; frame-src 'none'; img-src 'self'; manifest-src 'none'; media-src 'none'; object-src 'none'; script-src 'self'; style-src 'self'; worker-src 'none'; upgrade-insecure-requests">
 <meta name="referrer" content="no-referrer">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -15,7 +15,7 @@
 <script src="/assets/js/theme.js?v=6e6d87c6d2ac2486"></script>
 <link rel="stylesheet" href="/assets/css/fonts.css?v=cada80bc581fd7fe">
 <link rel="stylesheet" href="/assets/css/site.css?v=345b46f847cdf7d3">
-<link rel="stylesheet" href="/assets/css/premium.css?v=2">
+<link rel="stylesheet" href="/assets/css/premium.css?v=3">
 <template data-presence-slot="SEO:START"></template>
 <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -116,9 +116,7 @@
 
 <main class="wrap premium" id="main">
   <section class="premium-intro">
-    <p class="front-section">Reader membership</p>
     <h1>Presence Premium</h1>
-    <p>Follow the stories you care about. Keep your research in one place.</p>
     <ul class="benefits">
       <li><strong>Ad-free reading</strong>Hide display ads on the homepage and in articles.</li>
       <li><strong>My feed</strong>Choose your sections and filter the latest stories by keyword.</li>
@@ -130,19 +128,19 @@
     <p class="front-section">Premium</p>
     <h2 id="membership">Choose a plan</h2>
     <fieldset class="plans">
-      <legend>One-time payments · USDC on Base</legend>
-      <label><input type="radio" name="plan" value="yearly" checked><span>365 days<small>Save 24 USDC over 12 passes</small></span><b>120 USDC</b></label>
-      <label><input type="radio" name="plan" value="monthly"><span>30 days</span><b>12 USDC</b></label>
+      <legend>One-time payment · USDC, BTC or SOL</legend>
+      <label><input type="radio" name="plan" value="yearly" checked><span>365 days<small>Save $24 over 12 passes</small></span><b>$120</b></label>
+      <label><input type="radio" name="plan" value="monthly"><span>30 days</span><b>$12</b></label>
     </fieldset>
-    <p data-plan-detail>120 USDC for 365 days. No automatic renewal.</p>
-    <a class="btn btn--grad" href="#payment" data-plan-action>Continue with USDC <span aria-hidden="true">→</span></a>
-    <p data-plan-note>You’ll review the amount and network fee in your wallet before confirming.</p>
+    <p data-plan-detail>$120 for 365 days. No automatic renewal.</p>
+    <a class="btn btn--grad" href="#payment" data-plan-action>Choose payment method <span aria-hidden="true">→</span></a>
+    <p data-plan-note>Scan a QR code or pay with a connected wallet.</p>
     <a href="#payment" data-plan-restore>Already paid? Restore access</a>
   </section>
   <section class="payment-state" id="payment" aria-labelledby="payment-title" tabindex="-1">
-    <p class="front-section">USDC · Base network</p>
-    <h2 id="payment-title">Pay with your wallet</h2>
-    <p data-payment-status role="status">Open this page in a wallet browser or connect a browser extension. You’ll need native USDC and ETH for fees on Base.</p>
+    <p class="front-section">Crypto payment</p>
+    <h2 id="payment-title">Choose a currency</h2>
+    <p data-payment-status role="status">Scan from your phone or connect a browser wallet for USDC on Base.</p>
     <div data-payment-controls></div>
     <noscript>Enable JavaScript to connect a wallet.</noscript>
     <a href="/contact/?reason=premium#contact-form">Get payment help →</a>
@@ -151,8 +149,8 @@
     <h2>Membership questions</h2>
     <details><summary>What stays free?</summary><p>All <a href="/news/">reporting</a>, <a href="/search/">archive search</a>, basic bookmarks and the <a href="/newsletter/">daily digest</a> stay free.</p></details>
     <details><summary>Where is my research stored?</summary><p>Bookmarks, notes and feed preferences stay in this browser. Download your notes before clearing browser data or switching devices. Existing notes remain readable and downloadable after membership ends.</p></details>
-    <details><summary>How do I restore or renew access?</summary><p>Keep your Base transaction hash. On another device, connect the wallet you paid with and enter the hash under Restore access. Renew once your pass ends. Your notes stay on the original device.</p></details>
-    <details><summary>Which wallets work?</summary><p>Use a personal wallet that supports Base and direct USDC transfers. Start your payment on this page. Exchange withdrawals, relayed transfers and smart wallet batches are unsupported. Transfers are public and irreversible.</p></details>
+    <details><summary>How do I restore or renew access?</summary><p>Save your transaction ID. For USDC on Base, connect the original wallet and select Restore access. Bitcoin and Solana QR passes stay in this browser. Contact us before clearing your data or switching devices. Renew after your pass expires.</p></details>
+    <details><summary>Which wallets work?</summary><p>Use a personal wallet and send the exact amount on the selected network. QR codes contain only the recipient address. Enter your transaction ID in this browser after sending. Exchange withdrawals and batch or relayed transactions are unsupported. Transfers are public and irreversible.</p></details>
   </section>
 </main>
 
@@ -230,6 +228,6 @@
   </div>
 </footer>
 
-<script src="/assets/js/site.js?v=e26700a1096efb3a"></script>
+<script src="/assets/js/site.js?v=0907d00b49b60368"></script>
 </body>
 </html>
