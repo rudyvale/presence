@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; connect-src 'self'; font-src 'self'; form-action 'none'; frame-src 'none'; img-src 'self'; manifest-src 'none'; media-src 'none'; object-src 'none'; script-src 'self'; style-src 'self'; worker-src 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; connect-src 'self' https://mainnet.base.org https://base-rpc.publicnode.com; font-src 'self'; form-action 'none'; frame-src 'none'; img-src 'self'; manifest-src 'none'; media-src 'none'; object-src 'none'; script-src 'self'; style-src 'self'; worker-src 'none'; upgrade-insecure-requests">
 <meta name="referrer" content="no-referrer">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -15,7 +15,7 @@
 <script src="/assets/js/theme.js?v=6e6d87c6d2ac2486"></script>
 <link rel="stylesheet" href="/assets/css/fonts.css?v=cada80bc581fd7fe">
 <link rel="stylesheet" href="/assets/css/site.css?v=345b46f847cdf7d3">
-<link rel="stylesheet" href="/assets/css/premium.css?v=1">
+<link rel="stylesheet" href="/assets/css/premium.css?v=2">
 <template data-presence-slot="SEO:START"></template>
 <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -131,25 +131,28 @@
     <h2 id="membership">Choose a plan</h2>
     <fieldset class="plans">
       <legend>One-time payments · USDC on Base</legend>
-      <label><input type="radio" name="plan" value="yearly" checked><span>365 days<small>Save 24 USDC vs. 12 short passes</small></span><b>120</b></label>
-      <label><input type="radio" name="plan" value="monthly"><span>30 days</span><b>12</b></label>
+      <label><input type="radio" name="plan" value="yearly" checked><span>365 days<small>Save 24 USDC over 12 passes</small></span><b>120 USDC</b></label>
+      <label><input type="radio" name="plan" value="monthly"><span>30 days</span><b>12 USDC</b></label>
     </fieldset>
     <p data-plan-detail>120 USDC for 365 days. No automatic renewal.</p>
-    <a class="btn btn--grad" href="#payment" data-plan-action>Payment details <span aria-hidden="true">→</span></a>
-    <p data-plan-note>USDC payments are not open yet.</p>
-    <a href="#payment">Card payments are currently unavailable.</a>
+    <a class="btn btn--grad" href="#payment" data-plan-action>Continue with USDC <span aria-hidden="true">→</span></a>
+    <p data-plan-note>You’ll review the amount and network fee in your wallet before confirming.</p>
+    <a href="#payment" data-plan-restore>Already paid? Restore access</a>
   </section>
   <section class="payment-state" id="payment" aria-labelledby="payment-title" tabindex="-1">
-    <p class="front-section">Payment details</p>
-    <h2 id="payment-title">Payments are not open yet</h2>
-    <p data-payment-status>Card payments are unavailable. USDC payments on Base will open once our receiving wallet is connected. Please don’t send funds directly.</p>
-    <a data-payment-link href="/contact/?reason=premium#contact-form">Ask about Premium →</a>
+    <p class="front-section">USDC · Base network</p>
+    <h2 id="payment-title">Pay with your wallet</h2>
+    <p data-payment-status role="status">Open this page in a wallet browser or connect a browser extension. You’ll need native USDC and ETH for fees on Base.</p>
+    <div data-payment-controls></div>
+    <noscript>Enable JavaScript to connect a wallet.</noscript>
+    <a href="/contact/?reason=premium#contact-form">Get payment help →</a>
   </section>
   <section class="membership-faq">
     <h2>Membership questions</h2>
     <details><summary>What stays free?</summary><p>All <a href="/news/">reporting</a>, <a href="/search/">archive search</a>, basic bookmarks and the <a href="/newsletter/">daily digest</a> stay free.</p></details>
     <details><summary>Where is my research stored?</summary><p>Bookmarks, notes and feed preferences stay in this browser. Download your notes before clearing browser data or switching devices. Existing notes remain readable and downloadable after membership ends.</p></details>
-    <details><summary>How do I manage my membership?</summary><p>Open your <a href="/account/">reader account</a> to see when your access ends. Every pass is a one-time payment. You can renew after it expires.</p></details>
+    <details><summary>How do I restore or renew access?</summary><p>Keep your Base transaction hash. On another device, connect the wallet you paid with and enter the hash under Restore access. Renew once your pass ends. Your notes stay on the original device.</p></details>
+    <details><summary>Which wallets work?</summary><p>Use a personal wallet that supports Base and direct USDC transfers. Start your payment on this page. Exchange withdrawals, relayed transfers and smart wallet batches are unsupported. Transfers are public and irreversible.</p></details>
   </section>
 </main>
 
@@ -227,6 +230,6 @@
   </div>
 </footer>
 
-<script src="/assets/js/site.js?v=63865c1676721867"></script>
+<script src="/assets/js/site.js?v=e26700a1096efb3a"></script>
 </body>
 </html>

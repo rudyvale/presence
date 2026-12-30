@@ -1,3 +1,0 @@
-[functions.premium]
-# The handler checks every bearer token via Supabase Auth before reading or writing membership.
-verify_jwt = false

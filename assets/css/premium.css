@@ -51,3 +51,15 @@ html[data-member] :is(.index-ad,.article-sponsor,.vizor-sponsor) { display:none 
 .payment-state { grid-column:1 / -1; padding-block:28px; border-block:1px solid var(--line); scroll-margin-top:90px; }
 .payment-state p:not(.front-section) { max-width:68ch; margin:14px 0; color:var(--muted); }
 .payment-state:target { border-top-color:var(--warm); }
+.plans b { font-size:clamp(.95rem,1.8vw,1.3rem); white-space:nowrap; }
+.payment-state p { overflow-wrap:anywhere; }
+.payment-state button, .payment-state input { min-height:46px; padding:10px 16px; font:inherit; border:1px solid var(--line); background:var(--bg-elev); color:var(--text); }
+.payment-state button { cursor:pointer; font-weight:600; }
+.payment-state button:first-of-type { background:var(--grad); color:#110b16; }
+.payment-state button:hover { border-color:var(--warm); }
+.payment-state input { min-width:0; width:min(30rem,100%); }
+.payment-state summary { cursor:pointer; margin:16px 0; }
+[data-payment-controls] { display:flex; flex-wrap:wrap; align-items:center; gap:12px; margin-bottom:18px; }
+[data-payment-controls] :is(details,p) { width:100%; }
+[data-payment-controls][aria-busy] { opacity:.65; pointer-events:none; }
+@media (width < 460px) { .plans label { padding:14px 10px; gap:8px; } }

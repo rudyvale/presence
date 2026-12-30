@@ -36,7 +36,6 @@
     persistSession: true
   });
 
-  const billing = window.PresenceBilling?.(account, auth);
   let verifiedUserId = null;
   let revision = 0;
 
@@ -44,7 +43,6 @@
     for (const section of [unavailable, signIn, pending, sessionPanel]) {
       section.hidden = section !== panel;
     }
-    if (panel === signIn) billing?.clear();
     status.textContent = message;
   }
 
@@ -72,7 +70,6 @@
     verifiedUserId = result.data.user.id;
     address.textContent = result.data.user.email || "";
     show(sessionPanel);
-    billing?.load(result.data.user);
   }
 
   function sessionError() {

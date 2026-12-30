@@ -13,4 +13,3 @@ exclude:
   - .gitignore
   - __pycache__
   - presence-mcp
-  - supabase
