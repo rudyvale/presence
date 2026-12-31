@@ -2,6 +2,28 @@ window.PRESENCE_NEWS = [
   {
     "category": "crypto",
     "type": "NEWS",
+    "title": "James Talarico Joins Senate Banking Committee Following Texas Bitcoin Reserve Vote",
+    "summary": "Texas Democrat James Talarico joins the Senate Banking Committee after voting for a state Bitcoin reserve, coinciding with Cynthia Lummis's departure.",
+    "author": "Presence Editorial",
+    "date": "2026-12-31",
+    "readingTime": "4 min read",
+    "url": "/articles/2026-12-31_james-talarico-joins-senate-banking-committee-following-texas-bit-90557edd53/",
+    "promotable": true,
+    "image": "/assets/img/articles/2026-12-31_james-talarico-joins-senate-banking-committee-following-texas-bit-90557edd53/illustration-2d67184f.webp",
+    "imageAlt": "Three silhouettes in contrasting colors look in the same direction.",
+    "thumbnail": "/assets/img/articles/2026-12-31_james-talarico-joins-senate-banking-committee-following-texas-bit-90557edd53/thumbnail-2d67184f.webp",
+    "backdrop": "/assets/img/articles/2026-12-31_james-talarico-joins-senate-banking-committee-following-texas-bit-90557edd53/backdrop-2d67184f.webp",
+    "preview": "/assets/img/articles/2026-12-31_james-talarico-joins-senate-banking-committee-following-texas-bit-90557edd53/thumbnail-2d67184f.webp",
+    "previewAlt": "Three silhouettes in contrasting colors look in the same direction.",
+    "publishedAt": 1798700826,
+    "searchTopics": "Bitcoin Governance",
+    "projects": [
+      "bitcoin"
+    ]
+  },
+  {
+    "category": "crypto",
+    "type": "NEWS",
     "title": "Mark Paat Advises on VASP and CASP Licensing Costs",
     "summary": "Expert Mark Paat warns crypto firms to scrutinize consultant fees by comparing specific deliverables, timelines, and asset control responsibilities under EU MiCA rules.",
     "author": "Presence Editorial",
