@@ -6,7 +6,16 @@
     <description>A daily digest of news, interviews and essays published by Presence.</description>
     <language>en</language>
     <atom:link rel="self" type="application/rss+xml" href="https://presence.news/newsletter/feed.xml" />
-    <lastBuildDate>Wed, 30 Dec 2026 21:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 21:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Presence Newsletter · Thursday, December 31, 2026</title>
+      <link>https://presence.news/newsletter/#issue-2026-12-31</link>
+      <guid isPermaLink="true">https://presence.news/newsletter/#issue-2026-12-31</guid>
+      <pubDate>Thu, 31 Dec 2026 21:00:00 GMT</pubDate>
+      <description>&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://presence.news/articles/2026-12-31_james-talarico-joins-senate-banking-committee-following-texas-bit-90557edd53/"&gt;James Talarico Joins Senate Banking Committee Following Texas Bitcoin Reserve Vote&lt;/a&gt;&lt;p&gt;Texas Democrat James Talarico joins the Senate Banking Committee after voting for a state Bitcoin reserve, coinciding with Cynthia Lummis&amp;#x27;s departure.&lt;/p&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
+    </item>
     <item>
       <title>Presence Newsletter · Wednesday, December 30, 2026</title>
       <link>https://presence.news/newsletter/#issue-2026-12-30</link>
@@ -139,19 +148,6 @@
       <description>&lt;ul&gt;
 &lt;li&gt;&lt;a href="https://presence.news/articles/2026-12-18_scallop-launches-perpetual-trading-beta-on-sui-with-nvidia-and-sp-24f1592380/"&gt;Scallop Launches Perpetual Trading Beta on Sui with Nvidia and SpaceX Markets&lt;/a&gt;&lt;p&gt;Decentralized finance protocol Scallop opened a public beta for perpetual trading on the Sui blockchain, featuring seven markets including tokenized assets like Nvidia and SpaceX.&lt;/p&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href="https://presence.news/articles/2026-12-18_vitalik-buterin-warns-satoshi-s-bitcoin-may-lack-recovery-path-in-386bdbe0a0/"&gt;Vitalik Buterin Warns Satoshi&amp;#x27;s Bitcoin May Lack Recovery Path in Quantum Migration&lt;/a&gt;&lt;p&gt;Ethereum co-founder Vitalik Buterin suggests Satoshi Nakamoto&amp;#x27;s early Bitcoin holdings might remain unrecoverable if a post-quantum upgrade relies on seed phrases absent in pre-deterministic wallets.&lt;/p&gt;&lt;/li&gt;
-&lt;/ul&gt;</description>
-    </item>
-    <item>
-      <title>Presence Newsletter · Thursday, December 17, 2026</title>
-      <link>https://presence.news/newsletter/#issue-2026-12-17</link>
-      <guid isPermaLink="true">https://presence.news/newsletter/#issue-2026-12-17</guid>
-      <pubDate>Thu, 17 Dec 2026 21:00:00 GMT</pubDate>
-      <description>&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://presence.news/articles/2026-12-17_dubai-dfsa-tightens-stablecoin-reserve-rules-for-2027-fee9a23779/"&gt;Dubai DFSA Tightens Stablecoin Reserve Rules for 2027&lt;/a&gt;&lt;p&gt;Starting Jan 1, 2027, Dubai&amp;#x27;s DFSA requires stablecoin reserves to consist entirely of the tracked currency or its denominated assets.&lt;/p&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://presence.news/articles/2026-12-17_sturne-automates-crypto-payments-and-stablecoin-conversion-for-me-a77c4a341d/"&gt;Sturne Automates Crypto Payments and Stablecoin Conversion for Merchants&lt;/a&gt;&lt;p&gt;Sturne automates crypto payments and stablecoin conversion for merchants, offering zero-fee exchange options and tools for revenue management.&lt;/p&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://presence.news/articles/2026-12-17_ethena-pay-makes-its-earn-vault-available-to-u-s-users-d15bec1a/"&gt;Ethena Pay Makes Its Earn+ Vault Available to U.S. Users&lt;/a&gt;&lt;p&gt;The opt-in vault generates yield through an approximately 11x leveraged USDe loop on Aave v4, with deposit caps and no insurance.&lt;/p&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://presence.news/articles/2026-12-17_stock-perpetuals-are-overtaking-crypto-perpetuals-on-binance-and-hyperliquid-8d101dae/"&gt;Stock Perpetuals Are Overtaking Crypto Perpetuals on Binance and Hyperliquid&lt;/a&gt;&lt;p&gt;Perpetual futures tied to traditional assets reached a record 25% of total perpetual-futures volume in November, up from roughly 3% in February, according to Binance Research.&lt;/p&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://presence.news/articles/2026-12-17_zk-teams-rush-to-respond-after-ethereum-foundation-warns-bn254-is-insecure-ad23996a/"&gt;ZK Teams Rush to Respond After Ethereum Foundation Warns BN254 Is Insecure&lt;/a&gt;&lt;p&gt;Most rollups say safeguards limit the risk, but Tornado Cash users are being advised to withdraw.&lt;/p&gt;&lt;/li&gt;
 &lt;/ul&gt;</description>
     </item>
   </channel>
