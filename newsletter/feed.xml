@@ -6,7 +6,18 @@
     <description>A daily digest of news, interviews and essays published by Presence.</description>
     <language>en</language>
     <atom:link rel="self" type="application/rss+xml" href="https://presence.news/newsletter/feed.xml" />
-    <lastBuildDate>Thu, 31 Dec 2026 21:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 21:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Presence Newsletter · Friday, January 1, 2027</title>
+      <link>https://presence.news/newsletter/#issue-2027-01-01</link>
+      <guid isPermaLink="true">https://presence.news/newsletter/#issue-2027-01-01</guid>
+      <pubDate>Fri, 01 Jan 2027 21:00:00 GMT</pubDate>
+      <description>&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://presence.news/articles/2027-01-01_putin-signs-law-making-exchanges-crypto-tax-collectors-d2210b75d2/"&gt;Putin Signs Law Making Exchanges Crypto Tax Collectors&lt;/a&gt;&lt;p&gt;Russia mandates crypto exchanges deduct taxes from ruble balances starting 2028 after major banks launch trading services.&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://presence.news/articles/2027-01-01_bitcoin-reclaims-51k-as-crypto-market-surges-on-privacy-coin-gain-c98159027e/"&gt;Bitcoin Reclaims $51K as Crypto Market Surges on Privacy Coin Gains and Quantum-Resistant Proposals&lt;/a&gt;&lt;p&gt;The crypto market gained 5% to $1.926T on Dec 31, 2026, driven by Bitcoin&amp;#x27;s recovery above $51,000 and significant jumps in privacy-focused assets like Zcash.&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://presence.news/articles/2026-12-31_flashmall-smart-contract-flaw-drains-trading-vault-eee7d0e71a/"&gt;FlashMall Smart Contract Flaw Drains Trading Vault&lt;/a&gt;&lt;p&gt;A smart contract vulnerability in FlashMall&amp;#x27;s trading vault allowed an attacker to drain approximately $143,700 by exploiting accounting errors in order processing.&lt;/p&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
+    </item>
     <item>
       <title>Presence Newsletter · Thursday, December 31, 2026</title>
       <link>https://presence.news/newsletter/#issue-2026-12-31</link>
@@ -138,16 +149,6 @@
 &lt;li&gt;&lt;a href="https://presence.news/articles/2026-12-19_constellation-network-announces-shutdown-of-hypergraph-blockchain-e4aa61fd22/"&gt;Constellation Network Announces Shutdown of Hypergraph Blockchain&lt;/a&gt;&lt;p&gt;Constellation Network plans to cease operations on its Hypergraph blockchain by January 2027 due to funding constraints, migrating assets to Base.&lt;/p&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href="https://presence.news/articles/2026-12-19_bitcoin-s-quantum-challenge-has-two-parts-b75064b3/"&gt;Bitcoin’s Quantum Challenge Has Two Parts&lt;/a&gt;&lt;p&gt;Bitcoin now has an initial design for quantum-resistant signatures. The dispute over inaccessible coins can be deferred—for now.&lt;/p&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href="https://presence.news/articles/2026-12-19_venice-plans-to-cut-annual-vvv-emissions-to-1m-by-march-d8478f27/"&gt;Venice Plans to Cut Annual VVV Emissions to 1M by March&lt;/a&gt;&lt;p&gt;Three reductions beginning Jan. 5 would narrow the gap between VVV burns and new issuance, while roughly halving staking rewards.&lt;/p&gt;&lt;/li&gt;
-&lt;/ul&gt;</description>
-    </item>
-    <item>
-      <title>Presence Newsletter · Friday, December 18, 2026</title>
-      <link>https://presence.news/newsletter/#issue-2026-12-18</link>
-      <guid isPermaLink="true">https://presence.news/newsletter/#issue-2026-12-18</guid>
-      <pubDate>Fri, 18 Dec 2026 21:00:00 GMT</pubDate>
-      <description>&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://presence.news/articles/2026-12-18_scallop-launches-perpetual-trading-beta-on-sui-with-nvidia-and-sp-24f1592380/"&gt;Scallop Launches Perpetual Trading Beta on Sui with Nvidia and SpaceX Markets&lt;/a&gt;&lt;p&gt;Decentralized finance protocol Scallop opened a public beta for perpetual trading on the Sui blockchain, featuring seven markets including tokenized assets like Nvidia and SpaceX.&lt;/p&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://presence.news/articles/2026-12-18_vitalik-buterin-warns-satoshi-s-bitcoin-may-lack-recovery-path-in-386bdbe0a0/"&gt;Vitalik Buterin Warns Satoshi&amp;#x27;s Bitcoin May Lack Recovery Path in Quantum Migration&lt;/a&gt;&lt;p&gt;Ethereum co-founder Vitalik Buterin suggests Satoshi Nakamoto&amp;#x27;s early Bitcoin holdings might remain unrecoverable if a post-quantum upgrade relies on seed phrases absent in pre-deterministic wallets.&lt;/p&gt;&lt;/li&gt;
 &lt;/ul&gt;</description>
     </item>
   </channel>
