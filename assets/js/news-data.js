@@ -2,6 +2,28 @@ window.PRESENCE_NEWS = [
   {
     "category": "crypto",
     "type": "NEWS",
+    "title": "Bitcoin AHR999 Index Remains Deeply Below Threshold Amid Prolonged Decline",
+    "summary": "Bitcoin's AHR999 index has stayed below 0.3 for 44 days while trading near $49,000, significantly under its historical benchmarks.",
+    "author": "Presence Editorial",
+    "date": "2027-01-02",
+    "readingTime": "4 min read",
+    "url": "/articles/2027-01-02_bitcoin-ahr999-index-remains-deeply-below-threshold-amid-prolonge-c9b80b1a0e/",
+    "promotable": true,
+    "image": "/assets/img/articles/2027-01-02_bitcoin-ahr999-index-remains-deeply-below-threshold-amid-prolonge-c9b80b1a0e/illustration-a1d639ea.webp",
+    "imageAlt": "An upright ridged coin casts a long reflection on a quiet sea.",
+    "thumbnail": "/assets/img/articles/2027-01-02_bitcoin-ahr999-index-remains-deeply-below-threshold-amid-prolonge-c9b80b1a0e/thumbnail-a1d639ea.webp",
+    "backdrop": "/assets/img/articles/2027-01-02_bitcoin-ahr999-index-remains-deeply-below-threshold-amid-prolonge-c9b80b1a0e/backdrop-a1d639ea.webp",
+    "preview": "/assets/img/articles/2027-01-02_bitcoin-ahr999-index-remains-deeply-below-threshold-amid-prolonge-c9b80b1a0e/thumbnail-a1d639ea.webp",
+    "previewAlt": "An upright ridged coin casts a long reflection on a quiet sea.",
+    "publishedAt": 1798881746,
+    "searchTopics": "Bitcoin",
+    "projects": [
+      "bitcoin"
+    ]
+  },
+  {
+    "category": "crypto",
+    "type": "NEWS",
     "title": "Putin Signs Law Making Exchanges Crypto Tax Collectors",
     "summary": "Russia mandates crypto exchanges deduct taxes from ruble balances starting 2028 after major banks launch trading services.",
     "author": "Presence Editorial",
